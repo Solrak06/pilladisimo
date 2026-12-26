@@ -3,6 +3,244 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# guerra de africa; que fue la guerra de africa; guerra de africa de 1859; guerra de marruecos de 1859; batalla de wad ras; expediciones de la union liberal | isabel-ii
+La guerra contra Marruecos de **1859 y 1860**, en el gobierno de la **Unión Liberal** de O'Donnell. Empieza por ataques cerca de Ceuta y acaba con la victoria de **Wad-Ras**. España gana poco territorio, pero mucho entusiasmo patriótico: es la política de prestigio de O'Donnell. Prim se hizo famoso allí.
+No la confundas con la **guerra de Marruecos** del siglo XX, la del Rif, con Annual (1921) y Alhucemas (1925).
+# guerra de marruecos; que fue la guerra de marruecos; guerra del rif; que fue la guerra del rif; causas de la guerra de marruecos; consecuencias de la guerra de marruecos; protectorado de marruecos | alfonso-xiii primo-de-rivera
+España recibe en 1912 un **protectorado** en el norte de Marruecos, y las tribus del Rif resisten.
+- **1909**: el envío de reservistas provoca la **Semana Trágica** de Barcelona.
+- **1921**: desastre de **Annual**. Abd el-Krim derrota al ejército y mueren unos diez mil soldados. El **expediente Picasso** busca responsables y salpica al rey.
+- **1925**: desembarco de **Alhucemas**, con Francia. En 1927 acaba la guerra.
+Pesó mucho en la política: gastó dinero, enfrentó al ejército con los políticos y ayudó al golpe de Primo de Rivera.
+# baja edad media; que es la baja edad media; alta edad media; diferencia entre alta y baja edad media; etapas de la edad media | reinos-cristianos al-andalus
+La **Edad Media** va de la caída de Roma en Occidente (476) hasta finales del siglo XV.
+- **Alta Edad Media**, hasta el siglo XI: en la Península, visigodos y dominio de al-Ándalus.
+- **Plena Edad Media**, siglos XI al XIII: los reinos cristianos crecen hacia el sur.
+- **Baja Edad Media**, siglos XIV y XV: peste, guerras civiles y, al final, Reyes Católicos.
+# caracteristicas de la constitucion de 1812; constitucion de 1812 caracteristicas; que decia la constitucion de 1812; contenido de la constitucion de 1812; soberania en la constitucion de 1812; derechos de la constitucion de 1812; por que es importante la constitucion de 1812 | cadiz-1812
+Aprobada en Cádiz el **19 de marzo de 1812**, durante la guerra contra Napoleón. Es la primera Constitución hecha por unas Cortes españolas.
+- **Soberanía nacional**: el poder viene de la nación, no del rey.
+- **División de poderes**: las leyes las hacen las Cortes con el rey; gobierna el rey; juzgan los tribunales.
+- **Unas Cortes de una sola cámara**, elegidas por **sufragio masculino indirecto**.
+- **Derechos**: libertad de imprenta, igualdad ante la ley, propiedad.
+- **Estado católico**, sin libertad de culto. Fue lo que se cedió a los absolutistas.
+Rigió de 1812 a 1814, de 1820 a 1823 y unos meses de 1836 y 1837. Inspiró a liberales de Europa y América.
+# caracteristicas de la constitucion de 1837; constitucion de 1837 caracteristicas; que decia la constitucion de 1837; contenido de la constitucion de 1837; soberania en la constitucion de 1837; derechos de la constitucion de 1837 | constituciones-desamortizacion
+Progresista, aunque con concesiones a los moderados.
+- **Soberanía nacional**.
+- **Dos cámaras**: Congreso, elegido, y Senado, nombrado por la reina entre una lista de elegidos.
+- La Corona gana poder: puede **vetar** leyes y disolver las Cortes.
+- Derechos, como la **libertad de imprenta** sin censura previa.
+- **Voto censitario**: solo quien paga cierta contribución.
+# caracteristicas de la constitucion de 1845; constitucion de 1845 caracteristicas; que decia la constitucion de 1845; contenido de la constitucion de 1845; soberania en la constitucion de 1845; derechos de la constitucion de 1845 | constituciones-desamortizacion
+Moderada, de la época de Narváez.
+- **Soberanía compartida** entre la reina y las Cortes.
+- **Dos cámaras**: el Senado lo nombra la Corona, y es vitalicio.
+- **Voto muy restringido**: en torno al 1 % de la población.
+- Estado **católico**, que mantiene a la Iglesia.
+- Desaparece la Milicia Nacional y los ayuntamientos quedan bajo control del Gobierno.
+# caracteristicas de la constitucion de 1869; constitucion de 1869 caracteristicas; que decia la constitucion de 1869; contenido de la constitucion de 1869; soberania en la constitucion de 1869; derechos de la constitucion de 1869 | sexenio constituciones-desamortizacion
+La primera **democrática** de España, tras la Gloriosa.
+- **Soberanía nacional**.
+- **Sufragio universal masculino**: votan los hombres mayores de 25 años.
+- **Derechos** amplios: reunión, asociación, correspondencia y, por primera vez, **libertad de culto**.
+- **Monarquía democrática**: el rey reina, pero manda el Gobierno que tiene apoyo en las Cortes. De ahí que hubiera que buscar rey: Amadeo I.
+# caracteristicas de la constitucion de 1876; constitucion de 1876 caracteristicas; que decia la constitucion de 1876; contenido de la constitucion de 1876; soberania en la constitucion de 1876; derechos de la constitucion de 1876 | restauracion
+La de la Restauración, pensada por Cánovas. Corta y **flexible**, para que gobernaran unos y otros.
+- **Soberanía compartida** entre el rey y las Cortes.
+- El **rey** tiene mucho poder: nombra al Gobierno, disuelve las Cortes, veta leyes y manda el ejército.
+- **Dos cámaras**: Congreso, elegido; Senado, en buena parte nombrado o por derecho propio.
+- El **voto** se deja para una ley: censitario en 1878 y universal masculino en 1890.
+- Estado **católico**, que tolera otros cultos solo en privado.
+Es la que más ha durado: hasta el golpe de Primo de Rivera, en 1923.
+# caracteristicas de la constitucion de 1931; constitucion de 1931 caracteristicas; que decia la constitucion de 1931; contenido de la constitucion de 1931; soberania en la constitucion de 1931; derechos de la constitucion de 1931 | segunda-republica
+España es una «República democrática de **trabajadores** de toda clase».
+- **Soberanía popular** y **una sola cámara**.
+- **Sufragio universal**, también para las **mujeres**, desde los 23 años.
+- **Estado laico**: separa Iglesia y Estado, y permite el **divorcio** y el matrimonio civil.
+- Las regiones pueden pedir un **estatuto de autonomía**.
+- La propiedad se puede **expropiar** por utilidad social, con indemnización.
+- Renuncia a la **guerra** como forma de hacer política.
+# caracteristicas de la constitucion de 1978; constitucion de 1978 caracteristicas; que decia la constitucion de 1978; contenido de la constitucion de 1978; soberania en la constitucion de 1978; derechos de la constitucion de 1978 | constitucion-1978
+Pactada entre partidos muy distintos y aprobada en referéndum el **6 de diciembre de 1978**.
+- **Estado social y democrático de Derecho**.
+- **Soberanía nacional**, que reside en el pueblo.
+- **Monarquía parlamentaria**: el rey reina, pero no gobierna.
+- **Dos cámaras**: Congreso y Senado.
+- Lista amplia de **derechos y libertades**, protegidos por los tribunales.
+- **Estado de las autonomías**: reconoce la autonomía de nacionalidades y regiones, y la unidad de España.
+- **Aconfesional**: ninguna religión es la del Estado.
+# causas de las guerras carlistas; causas de la primera guerra carlista; por que empezaron las guerras carlistas; origen del carlismo; que defendian los carlistas; que es el carlismo | isabel-ii fernando-vii
+- **Dinástica**: Fernando VII anula la Ley Sálica (Pragmática Sanción, 1830) para que reine su hija **Isabel**. Su hermano **Carlos** no lo acepta.
+- **Ideológica**, la de fondo: los carlistas quieren el **absolutismo**; los isabelinos se apoyan en los **liberales**.
+- **Foral**: el País Vasco y Navarra temen perder sus fueros.
+- **Religiosa y campesina**: la Iglesia y muchos campesinos ven en el liberalismo una amenaza.
+Lema carlista: «Dios, Patria, Rey y Fueros».
+# ayuda internacional en la guerra civil; ayuda extranjera en la guerra civil; intervencion extranjera en la guerra civil; dimension internacional de la guerra civil; paises que intervinieron en la guerra civil; que paises ayudaron en la guerra civil; brigadas internacionales; comite de no intervencion | guerra-civil
+| Bando | Quién ayuda | Con qué |
+| Sublevados | Alemania | La **Legión Cóndor**, su aviación |
+| | Italia | Decenas de miles de soldados y aviones |
+| | Portugal | Paso y apoyo por la frontera |
+| República | URSS | Tanques, aviones y asesores, pagados con oro del Banco de España |
+| | México | Armas y acogida de exiliados |
+| | Voluntarios | Las **Brigadas Internacionales** |
+Francia y Reino Unido crean el **Comité de No Intervención**. Alemania e Italia no lo cumplen, así que perjudica a la República.
+# familias del franquismo; familias politicas del franquismo; apoyos del franquismo; apoyos sociales del franquismo; quien apoyaba a franco; pilares del franquismo; bases del franquismo | franquismo economia-franquismo
+Franco repartía el poder entre grupos distintos, y ninguno mandaba solo:
+- **Militares**: el apoyo más firme.
+- **Falangistas**: el partido único, los sindicatos verticales y la propaganda. Pesan más al principio.
+- **Católicos**: la Iglesia da legitimidad, el **nacionalcatolicismo**, y controla la enseñanza.
+- **Monárquicos y carlistas**: conservadores que esperaban un rey.
+- **Tecnócratas** del Opus Dei: desde 1957 dirigen la economía.
+Detrás estaban también los grandes propietarios y buena parte de las clases medias.
+# rebelion de las alpujarras; guerra de las alpujarras; sublevacion de los moriscos; moriscos en las alpujarras; los moriscos | austrias-mayores austrias-menores
+La revuelta de los **moriscos** de Granada, de **1568 a 1571**, con Felipe II.
+- **Causa**: una orden de 1567 les prohíbe su lengua, su ropa y sus costumbres.
+- **Desarrollo**: guerra dura en la montaña. La termina Juan de Austria.
+- **Consecuencia**: decenas de miles son repartidos por Castilla. En **1609**, Felipe III expulsa a todos los moriscos.
+# politica exterior de felipe ii; guerras de felipe ii; reinado de felipe ii; que hizo felipe ii; imperio de felipe ii; conflictos de felipe ii | austrias-mayores
+Felipe II (1556-1598) defiende dos cosas: mantener su herencia y el **catolicismo**.
+- **Francia**: victoria en San Quintín (1557).
+- **Turcos**: victoria naval de **Lepanto** (1571), con Venecia y el papa.
+- **Flandes**: se rebela en 1568. La guerra dura ochenta años y arruina a la Hacienda.
+- **Inglaterra**: la **Armada Invencible** fracasa en 1588.
+- **Portugal**: hereda la corona en 1580 y une toda la Península.
+Dentro: fija la Corte en Madrid (1561), aplasta la rebelión de las Alpujarras y se enfrenta a Aragón (1591).
+# politica exterior de carlos i; guerras de carlos i; que hizo carlos i; reinado de carlos i; politica exterior de carlos v; que hizo carlos v; conflictos de carlos i | austrias-mayores
+Carlos I (1516-1556) quiere un **imperio cristiano** unido bajo su mando. Tiene tres frentes:
+- **Francia**: compite por Italia. Victoria de Pavía (1525).
+- **Turcos**: frena su avance hacia Viena (1529) y toma Túnez (1535).
+- **Protestantes** alemanes: gana en Mühlberg (1547), pero en la Paz de Augsburgo (1555) acepta que cada príncipe elija religión.
+Dentro: las **Comunidades** y las **Germanías**. Abdica en 1556: España y Flandes, para Felipe II; el Imperio, para su hermano Fernando.
+# crisis del siglo xvii; crisis del siglo xvii en espana; crisis del xvii; decadencia de los austrias; la crisis de los austrias menores; por que hubo crisis en el siglo xvii; causas de la decadencia espanola | austrias-menores
+- **Población**: peste, hambre, guerras y la expulsión de los moriscos (1609).
+- **Economía**: llega menos plata, la moneda pierde valor, suben los impuestos y la Hacienda quiebra varias veces.
+- **Política**: gobiernan **validos** y, en **1640**, se rebelan Cataluña y Portugal.
+- **Exterior**: España pierde la hegemonía. Westfalia (1648), independencia de Holanda; Paz de los Pirineos (1659), pérdida del Rosellón.
+En cambio, la cultura vive su **Siglo de Oro**.
+# crisis de 1640; que paso en 1640; rebelion de cataluna; causas de la crisis de 1640; rebelion de portugal; independencia de portugal | austrias-menores
+- **Causa**: la guerra es cara y Castilla ya no puede más. Olivares propone la **Unión de Armas** (1625): que todos los reinos pongan soldados y dinero.
+- **Cataluña**: en junio de 1640 estalla la revuelta, el **Corpus de Sangre**. Se pone bajo la protección de Francia. Vuelve en 1652.
+- **Portugal**: en diciembre de 1640 proclama rey al duque de Braganza. Su independencia se reconoce en **1668**.
+- **Consecuencia**: cae Olivares (1643) y se ve que la monarquía no era un Estado unido.
+# colonizaciones historicas; colonizaciones de la peninsula; pueblos colonizadores; fenicios griegos y cartagineses; colonizacion fenicia; colonizacion griega; que trajeron los fenicios; que trajeron los griegos | raices
+| Pueblo | Dónde | Ciudad |
+| Fenicios | Costa del sur | Gadir (Cádiz) |
+| Griegos | Costa del noreste | Emporion (Ampurias) |
+| Cartagineses | Sureste | Cartago Nova (Cartagena) |
+Venían a **comerciar**, sobre todo por los metales. Trajeron la escritura, la moneda, el torno de alfarero y el hierro, y extendieron el olivo y la vid. De ese trato salen Tartessos y la cultura íbera.
+# reino visigodo; los visigodos; visigodos en espana; reino visigodo de toledo; que hicieron los visigodos; monarquia visigoda; organizacion de los visigodos | roma-visigodos
+- **Llegada**: en 409 entran suevos, vándalos y alanos. Los visigodos vienen como aliados de Roma y acaban con reino propio y capital en **Toledo**.
+- **Unidad**: de territorio, con **Leovigildo** (585); de religión, con **Recaredo** (589, III Concilio de Toledo); de leyes, con **Recesvinto** (654).
+- **Gobierno**: monarquía **electiva**, con el Aula Regia y los concilios. Cada sucesión podía acabar en pelea.
+- **Final**: en **711**, una de esas peleas ayuda a la conquista musulmana.
+# conquista romana; conquista romana de hispania; fases de la conquista romana; etapas de la conquista romana; como conquisto roma la peninsula; cuando llegaron los romanos | roma-visigodos raices
+Duró dos siglos, de **218 a. C.** a **19 a. C.**:
+1. **Contra Cartago** (218-206 a. C.): Roma desembarca en Ampurias en la segunda guerra púnica y se queda el este y el sur.
+2. **La Meseta** (siglo II a. C.): resisten lusitanos, con **Viriato**, y celtíberos, con **Numancia**, que cae en 133 a. C.
+3. **El norte** (29-19 a. C.): Augusto somete a cántabros y astures.
+Después llega la **romanización**: latín, derecho, ciudades y calzadas.
+# origen de los reinos cristianos; formacion de los reinos cristianos; primeros nucleos cristianos; nucleos de resistencia cristiana; reinos cristianos; origen de la reconquista | reinos-cristianos
+Tras 711, en las montañas del norte quedan grupos cristianos:
+- **Asturias**: victoria de Pelayo en Covadonga, hacia 722. De ahí sale el reino de **León** y, de León, el condado y luego reino de **Castilla**.
+- **Pirineos**: **Navarra**, **Aragón** y los **condados catalanes**, nacidos como frontera de Carlomagno.
+Castilla y León se unen para siempre en **1230**. Aragón y Barcelona, en 1137: es la Corona de Aragón.
+# cortes medievales; las cortes medievales; que eran las cortes; cortes de castilla; cortes de aragon; instituciones medievales; organizacion politica de la corona de aragon; organizacion politica de la corona de castilla; el pactismo; diferencia entre la corona de castilla y la de aragon | reinos-cristianos monarquia-hispanica
+Reuniones del rey con los tres estamentos: **nobleza, clero y ciudades**. Las primeras con ciudades son las de **León, en 1188**.
+| | Castilla | Aragón |
+| Cortes | Una sola | Una por reino: Aragón, Cataluña y Valencia |
+| Poder | El rey manda más; votan impuestos | **Pactismo**: el rey jura las leyes antes de gobernar |
+| Institución propia | Consejo Real | La **Generalitat** (Diputación) y el Justicia de Aragón |
+# guerra de sucesion; guerra de sucesion espanola; bandos de la guerra de sucesion; que fue la guerra de sucesion; quien gano la guerra de sucesion; fases de la guerra de sucesion | borbones
+De 1701 a 1714. Carlos II muere sin hijos y hay dos candidatos:
+| Felipe de Anjou | Archiduque Carlos |
+| Borbón, nieto de Luis XIV | De la casa de Austria |
+| Francia | Austria, Inglaterra, Holanda y Portugal |
+| Casi toda Castilla | Casi toda la Corona de Aragón |
+- **Almansa** (1707) da Valencia y Aragón a Felipe. Barcelona cae el 11 de septiembre de 1714.
+- El archiduque hereda el Imperio en 1711, y sus aliados dejan de apoyarlo.
+- **Utrecht** (1713): Felipe V es rey, y España pierde sus tierras de Europa, Gibraltar y Menorca.
+# conquista de america; como se conquisto america; conquista del imperio azteca; conquista del imperio inca; hernan cortes; francisco pizarro; consecuencias de la conquista de america; consecuencias del descubrimiento de america | monarquia-hispanica austrias-mayores
+- **Hernán Cortés** vence a los aztecas entre 1519 y 1521.
+- **Francisco Pizarro** vence a los incas desde 1532.
+Eran pocos cientos de hombres. Contaron con **aliados indígenas**, armas de hierro, caballos y, sobre todo, enfermedades como la **viruela**.
+**Consecuencias**:
+- En América: la población indígena se hunde, por epidemias y trabajo forzado; se imponen lengua y religión, y nace una sociedad mestiza.
+- En España: llega plata, suben los precios y el dinero se va en guerras.
+- Viajan alimentos: maíz, patata y tomate hacia Europa; trigo, caballos y vacas hacia América.
+# organizacion del imperio americano; organizacion de america; administracion de america; gobierno de america; organizacion de las indias; virreinatos; la encomienda; que era la encomienda; la mita | monarquia-hispanica
+- Desde España: el **Consejo de Indias** gobierna y la **Casa de Contratación**, en Sevilla, controla el comercio.
+- En América: **virreinatos** (Nueva España y Perú; en el siglo XVIII, dos más), **audiencias** para la justicia y **cabildos** en las ciudades.
+- **Trabajo indígena**: la **encomienda**, un grupo de indígenas trabaja para un español que debe protegerlos y evangelizarlos; la **mita**, turnos forzados en las minas.
+- Bartolomé de las Casas denunció los abusos. Las **Leyes Nuevas** (1542) quisieron frenarlos, con poco éxito.
+# politica exterior del franquismo; politica exterior de franco; aislamiento internacional del franquismo; relaciones internacionales del franquismo; franquismo y la onu; apertura internacional del franquismo | franquismo economia-franquismo
+1. **Con el Eje** (1939-1945): ayuda a Alemania sin entrar del todo en la guerra. La **División Azul** lucha en Rusia. Desde 1943 vuelve a la neutralidad.
+2. **Aislamiento** (1945-1950): la ONU recomienda en 1946 retirar embajadores.
+3. **Vuelta** (1950-1959): con la Guerra Fría, su anticomunismo interesa. En **1953**, pactos con Estados Unidos y Concordato con el Vaticano. En **1955**, entra en la ONU.
+4. **Años sesenta y setenta**: la Comunidad Europea solo acepta un acuerdo comercial (1970), porque no es una democracia. En 1975, **Marcha Verde** y salida del Sáhara.
+# estatutos de autonomia de la republica; autonomia en la segunda republica; estatuto de cataluna de 1932; estatuto vasco de 1936; nacionalismos en la republica | reformas-republica nacionalismos-memoria
+- **Cataluña**: estatuto en **1932**, con Generalitat, parlamento y presidente. Suspendido tras octubre de 1934 y recuperado en 1936.
+- **País Vasco**: estatuto en **octubre de 1936**, ya en guerra. Su primer lehendakari es José Antonio Aguirre.
+- **Galicia**: lo vota en junio de 1936, pero la guerra impide aplicarlo.
+# origen de los nacionalismos; origen del nacionalismo catalan; origen del nacionalismo vasco; nacionalismos perifericos; nacionalismo catalan; nacionalismo vasco; nacionalismo gallego; nacionalismos en la restauracion; regionalismos y nacionalismos | nacionalismos-98 nacionalismos-memoria
+Nacen a finales del siglo XIX, contra el centralismo de la Restauración:
+- **Catalán**: empieza como movimiento cultural, la **Renaixença**. Pide autonomía en las **Bases de Manresa** (1892). En 1901 nace la **Lliga Regionalista**, de la burguesía industrial.
+- **Vasco**: **Sabino Arana** funda el **PNV** en 1895. Reacciona a la pérdida de los fueros y a la llegada de obreros de fuera. Defiende raza, lengua y religión.
+- **Gallego**: más cultural y rural, con el **Rexurdimento** y Rosalía de Castro. El galleguismo político llega ya en el siglo XX.
+# concordato de 1851; que fue el concordato de 1851 | isabel-ii constituciones-desamortizacion
+El acuerdo entre Isabel II y el papa, en la **Década Moderada**. La Iglesia **acepta** las ventas de la desamortización ya hechas. A cambio, el Estado paga al clero, reconoce el catolicismo como única religión y deja a la Iglesia vigilar la enseñanza.
+# institucion libre de ensenanza; que fue la institucion libre de ensenanza; francisco giner de los rios; giner de los rios; la ile | restauracion clases-ciudades
+Escuela privada fundada en **1876** por **Francisco Giner de los Ríos** y otros profesores apartados de la universidad por defender la libertad de cátedra.
+- Enseñanza **laica**, sin exámenes de memoria, con excursiones, ciencia y arte, y niños y niñas juntos.
+- Bebe del **krausismo**. De su espíritu salen la Residencia de Estudiantes y muchas reformas de la República.
+# ley electoral de 1890; sufragio universal masculino de 1890; ley de sufragio universal de 1890; cuando se aprobo el sufragio universal masculino | restauracion
+La aprueba el gobierno liberal de **Sagasta**: votan todos los hombres mayores de 25 años. Ya había existido en el Sexenio (desde 1868). No cambia los resultados: el **caciquismo** y el **pucherazo** los siguen decidiendo, sobre todo en el campo. Las mujeres esperarán hasta la Constitución de **1931**.
+# sociedad de al andalus; sociedad en al andalus; economia de al andalus; sociedad y economia de al andalus; grupos sociales de al andalus; mozarabes y muladies; que son los mozarabes; que son los muladies; diferencia entre mozarabe y mudejar; mudejares | tres-culturas-navarra al-andalus
+**Sociedad**:
+- Musulmanes: **árabes**, con las mejores tierras; **bereberes**, los más numerosos entre los llegados; **muladíes**, hispanos convertidos al islam.
+- Con otra religión, pagando un impuesto: **mozárabes** (cristianos) y **judíos**.
+**Economía**: urbana y comercial. Artesanía de seda, cuero y cerámica; moneda de oro y plata; regadío con acequias y norias, y cultivos nuevos como el arroz, la naranja y el algodón.
+No confundas: **mozárabe** es el cristiano en tierra musulmana; **mudéjar**, el musulmán en tierra cristiana.
+# legado de al andalus; legado cultural de al andalus; que nos dejo al andalus; herencia de al andalus; cultura de al andalus | tres-culturas-navarra al-andalus
+- **Lengua**: miles de palabras, como aceite, almohada, azúcar, alcalde u ojalá.
+- **Campo**: acequias, norias, arroz, naranjas, berenjenas.
+- **Ciencia y pensamiento**: astronomía, medicina, el cero y las cifras que usamos. **Averroes** comenta a Aristóteles y lo hace llegar a Europa.
+- **Arte**: la mezquita de Córdoba, la Giralda de Sevilla y la Alhambra de Granada.
+# crisis de la baja edad media; crisis bajomedieval; crisis del siglo xiv; peste negra en espana; la peste negra; crisis de los siglos xiv y xv | reinos-cristianos
+En los siglos **XIV y XV**:
+- **Población**: malas cosechas y la **peste negra**, desde 1348.
+- **Economía**: campos vacíos y menos rentas. Los señores aprietan a los campesinos: en Cataluña, revuelta de los **payeses de remensa**.
+- **Religión**: asaltos a las **juderías** en 1391.
+- **Política**: guerras civiles. En Castilla, los **Trastámara** toman la corona en 1369; en Aragón, el **Compromiso de Caspe** (1412) la da a otra rama de los Trastámara.
+# atapuerca; yacimiento de atapuerca; que se encontro en atapuerca; importancia de atapuerca; homo antecessor | raices
+Yacimientos en la sierra de Burgos, con algunos de los restos humanos **más antiguos de Europa**.
+- **Homo antecessor**: unos 800 000 años o más, en la Gran Dolina.
+- **Sima de los Huesos**: restos de casi treinta individuos de hace unos 430 000 años, emparentados con los neandertales.
+Enseña cómo vivieron y cazaron los primeros pobladores de la Península, en el Paleolítico.
+# concordia de segovia; que fue la concordia de segovia; union de castilla y aragon; union dinastica; union de los reyes catolicos | monarquia-hispanica
+El acuerdo de **1475** entre Isabel y Fernando para gobernar juntos Castilla. Al heredar Fernando Aragón, en 1479, queda una **unión dinástica**: los mismos reyes, pero cada corona conserva sus leyes, sus Cortes, su moneda y sus fronteras.
+# guerra de las germanias; las germanias; que fueron las germanias; diferencia entre comunidades y germanias; comunidades y germanias | austrias-mayores
+| | Comunidades | Germanías |
+| Dónde | Castilla | Valencia y Mallorca |
+| Cuándo | 1520-1521 | 1519-1523 |
+| Quién | Ciudades y pequeña nobleza: Padilla, Bravo y Maldonado | Artesanos y campesinos |
+| Contra | Los consejeros flamencos y los impuestos de Carlos I | Los abusos de la nobleza |
+| Final | Derrota en Villalar | Derrota; la nobleza se une al rey |
+# que hizo carlos ii; quien fue carlos ii; reinado de carlos ii; carlos ii el hechizado; muerte de carlos ii | austrias-menores borbones
+El último rey **Austria** (1665-1700). Enfermo y sin hijos, gobernaron su madre y varios validos. Se perdieron plazas frente a Francia, aunque al final del reinado la economía empezó a mejorar.
+Dejó en su testamento la corona a **Felipe de Anjou**, un Borbón. De ahí sale la **guerra de Sucesión**.
+# junta suprema central; que fue la junta suprema central; juntas de defensa; que fueron las juntas; juntas provinciales | crisis-antiguo-regimen cadiz-1812
+En 1808, sin rey y con los franceses dentro, las ciudades crean **juntas** que toman el poder en nombre de Fernando VII. En septiembre se unen en la **Junta Suprema Central**, que dirige la guerra y **convoca las Cortes de Cádiz**. En 1810 deja su sitio a una Regencia.
+Es la primera vez que el poder no viene del rey.
+# atentado del 11m; que paso el 11m; 11m; 11 m; 11 de marzo de 2004; atentados del 11 de marzo | democracia memoria
+El **11 de marzo de 2004**, varias bombas en trenes de cercanías de **Madrid** mataron a más de 190 personas e hirieron a casi dos mil. Lo cometió un grupo **yihadista**. Tres días después hubo elecciones, y las ganó el PSOE de Rodríguez Zapatero.
+# tratado de maastricht; que fue el tratado de maastricht; cuando se creo la union europea; espana en la union europea | espana-europa-mundo
+El tratado de **1992** que crea la **Unión Europea** y fija el camino a la moneda única, el **euro**, que llega en 1999 y en monedas y billetes en **2002**. España, dentro desde 1986, cumplió las condiciones y entró en el primer grupo.
+# mujer en la segunda republica; mujeres en la segunda republica; derechos de las mujeres en la republica; la mujer en la republica; voto femenino; cuando votaron las mujeres en espana; sufragio femenino; debate del voto femenino; victoria kent y clara campoamor | segunda-republica mujeres-movimientos
+- **Voto**: lo aprueba la Constitución de **1931**. **Clara Campoamor** lo defiende; **Victoria Kent** pide esperar, por miedo a que votaran lo que dijera la Iglesia. Votan por primera vez en unas generales en **noviembre de 1933**.
+- **Leyes**: igualdad ante la ley, matrimonio civil y **divorcio** (1932).
+- **Vida pública**: diputadas y, en 1936, la primera ministra, **Federica Montseny**.
+El franquismo lo anula casi todo: la casada necesita permiso del marido para trabajar o abrir una cuenta.
 # etapas de la dictadura de primo de rivera; fases de la dictadura de primo de rivera; directorio militar y directorio civil; directorio militar; directorio civil | primo-de-rivera
 1. **Directorio militar, 1923-1925**: gobiernan generales. Suspende la Constitución de 1876 y prohíbe la actividad de los partidos. En 1925, el desembarco de Alhucemas decide la guerra de Marruecos.
 2. **Directorio civil, 1925-1930**: entran también civiles. Obras públicas y monopolios como CAMPSA, con mucha deuda.
@@ -228,7 +466,7 @@ El rey aceptó el golpe de septiembre de 1923, y esa decisión lo arrastró en 1
 3. **929-1031, califato de Córdoba.** Abderramán III, el momento más brillante. Lo hunden las guerras internas tras Almanzor.
 4. **Desde 1031, taifas**, reinos pequeños que pagan parias. Los reunifican los **almorávides** (desde 1090) y los **almohades** (siglo XII).
 5. **1238-1492, reino nazarí de Granada**, lo último en caer.
-# tipos de repoblacion; formas de repoblacion; etapas de la repoblacion | reinos-cristianos
+# tipos de repoblacion; modelos de repoblacion; formas de repoblacion; etapas de la repoblacion | reinos-cristianos
 - **Presura** (siglos VIII al X, valle del Duero): la tierra es de quien la ocupa y la cultiva.
 - **Concejil** (siglos XI y XII, entre el Duero y el Tajo): el rey da fueros a los concejos para atraer gente a la frontera.
 - **De las órdenes militares** (siglos XII y XIII, La Mancha y Extremadura): grandes encomiendas, poca gente y mucho ganado.
@@ -390,6 +628,13 @@ Acaba con el golpe de Primo de Rivera, en 1923.
 4. **Qué pasó después**.
 5. **Qué vale**: intención de quien lo escribe y por qué importa.
 Cita entre comillas dos o tres palabras del texto en cada idea. No cuentes el tema entero sin mirarlo.
+# que paso el 23f; que paso el 23 f; 23f; 23 f; que fue el 23f; golpe del 23 de febrero; golpe de tejero; intento de golpe de estado de 1981 | democracia
+El **23 de febrero de 1981**, mientras el Congreso votaba a Leopoldo Calvo-Sotelo como presidente, el teniente coronel **Tejero** entró con guardias civiles y retuvo a los diputados.
+- En Valencia, el general **Milans del Bosch** sacó los tanques a la calle. El general **Armada** era el otro nombre clave.
+- De madrugada, el **rey** habló por televisión, con uniforme, en defensa de la Constitución.
+- Al día siguiente los diputados salieron libres. El golpe había **fracasado**.
+Consecuencia: la democracia salió reforzada, y en 1982 ganó el PSOE con mayoría absoluta.
+? Etapas de la Transición ; Constitución de 1978
 @ lengua
 # argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
 De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
@@ -817,6 +1062,299 @@ Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. 
 3. **Un contraargumento** y tu respuesta: demuestra que has pensado lo contrario.
 4. **Cierre** que vuelve a la tesis sin repetirla.
 Une los párrafos con conectores distintos y no uses «cosa», «hacer» ni «tener» si hay un verbo mejor.
+# etapas de antonio machado; caracteristicas de antonio machado; estilo de antonio machado; temas de antonio machado; rasgos de antonio machado; trayectoria de antonio machado; poesia de antonio machado; etapas de machado; caracteristicas de machado; estilo de machado; temas de machado; rasgos de machado; trayectoria de machado; poesia de machado | machado-valle lit-98-27
+Antonio Machado (1875-1939) va de lo íntimo a lo de todos:
+1. **Intimista y simbolista**: *Soledades* (1903), ampliado en 1907. El tiempo, el sueño y la infancia, con símbolos como el camino, la fuente y la tarde.
+2. ***Campos de Castilla*** (1912): el paisaje, la crítica de España y, en las ediciones siguientes, la muerte de Leonor, su mujer.
+3. **Última etapa**: *Nuevas canciones* (1924), la prosa de *Juan de Mairena* y los poemas de la guerra. Muere en Collioure, camino del exilio.
+Estilo: palabras sencillas y hondas. Definió la poesía como «palabra esencial en el tiempo».
+? Argumento de Campos de Castilla ; Características de la generación del 98
+# etapas de juan ramon jimenez; caracteristicas de juan ramon jimenez; estilo de juan ramon jimenez; temas de juan ramon jimenez; rasgos de juan ramon jimenez; trayectoria de juan ramon jimenez; poesia de juan ramon jimenez; etapas de juan ramon; caracteristicas de juan ramon; estilo de juan ramon; temas de juan ramon; rasgos de juan ramon; trayectoria de juan ramon; poesia de juan ramon | vanguardias lit-98-27
+Juan Ramón Jiménez (1881-1958), Nobel en 1956, dividió él mismo su obra en tres épocas:
+1. **Sensitiva**, hasta 1915: melancolía, jardines y música, cerca del modernismo. *Arias tristes* y, en prosa, *Platero y yo* (1914).
+2. **Intelectual**, desde 1916: la **poesía desnuda**, sin adornos, con la palabra exacta. Empieza con *Diario de un poeta recién casado* (1917).
+3. **Suficiente** o verdadera, en el exilio, desde 1937: busca la belleza absoluta, casi un dios. *Animal de fondo* (1949).
+Fue el maestro de la generación del 27.
+? Qué es el novecentismo ; Características de la generación del 27
+# etapas de lorca; caracteristicas de lorca; estilo de lorca; temas de lorca; rasgos de lorca; trayectoria de lorca; poesia de lorca; teatro de lorca; etapas de garcia lorca; caracteristicas de garcia lorca; estilo de garcia lorca; temas de garcia lorca; rasgos de garcia lorca; trayectoria de garcia lorca; poesia de garcia lorca; teatro de garcia lorca; etapas de federico garcia lorca; caracteristicas de federico garcia lorca; estilo de federico garcia lorca; temas de federico garcia lorca; rasgos de federico garcia lorca; trayectoria de federico garcia lorca; poesia de federico garcia lorca; teatro de federico garcia lorca | generacion-27 lit-teatro-xx
+Federico García Lorca (1898-1936). En **poesía**:
+1. **Neopopular**: *Poema del cante jondo* y *Romancero gitano* (1928). Junta la canción popular y la metáfora de vanguardia.
+2. **Surrealista**: *Poeta en Nueva York*, escrito en 1929 y 1930. La ciudad, la injusticia y la soledad.
+3. **Últimos libros**: *Diván del Tamarit*, *Llanto por Ignacio Sánchez Mejías* (1935) y los sonetos de amor.
+En **teatro**: farsas (*La zapatera prodigiosa*), teatro de vanguardia (*El público*) y las grandes tragedias rurales, *Bodas de sangre* (1933), *Yerma* (1934) y *La casa de Bernarda Alba* (1936).
+Tema de fondo: el **deseo** choca con la norma, y acaba en **muerte**. Símbolos: la luna y los cuchillos, la muerte; el caballo, la pasión.
+? Símbolos de Lorca ; Argumento de La casa de Bernarda Alba
+# etapas de valle inclan; caracteristicas de valle inclan; estilo de valle inclan; temas de valle inclan; rasgos de valle inclan; trayectoria de valle inclan; poesia de valle inclan; teatro de valle inclan; etapas de valle-inclan; caracteristicas de valle-inclan; estilo de valle-inclan; temas de valle-inclan; rasgos de valle-inclan; trayectoria de valle-inclan; poesia de valle-inclan; teatro de valle-inclan; etapas de ramon maria del valle inclan; caracteristicas de ramon maria del valle inclan; estilo de ramon maria del valle inclan; temas de ramon maria del valle inclan; rasgos de ramon maria del valle inclan; trayectoria de ramon maria del valle inclan; poesia de ramon maria del valle inclan; teatro de ramon maria del valle inclan | machado-valle
+Ramón María del Valle-Inclán (1866-1936) pasa de la belleza a la deformación:
+1. **Modernista**: las cuatro *Sonatas* (1902-1905), con el marqués de Bradomín. Prosa musical y decadente.
+2. **Mítica**: una Galicia arcaica y violenta, en las *Comedias bárbaras* y *Divinas palabras* (1920).
+3. **Esperpento**: *Luces de bohemia* (1920 y 1924), *Martes de carnaval* (1930) y la novela *Tirano Banderas* (1926). Deforma la realidad para enseñar lo grotesca que es.
+Estilo: acotaciones muy literarias, personajes convertidos en muñecos o animales, y habla culta mezclada con jerga.
+? Qué es el esperpento ; Personajes de Luces de bohemia
+# etapas de baroja; caracteristicas de baroja; estilo de baroja; temas de baroja; rasgos de baroja; trayectoria de baroja; novelas de baroja; etapas de pio baroja; caracteristicas de pio baroja; estilo de pio baroja; temas de pio baroja; rasgos de pio baroja; trayectoria de pio baroja; novelas de pio baroja; obras de baroja; obras de pio baroja; libros de baroja; libros de pio baroja | lit-98-27
+Pío Baroja (1872-1956) es el novelista del 98:
+1. **Hasta 1912**, lo mejor: *Camino de perfección* (1902), *La busca* (1904), *Zalacaín el aventurero* y *El árbol de la ciencia* (1911).
+2. **Hasta 1936**, sobre todo la serie histórica *Memorias de un hombre de acción*.
+3. **Después de la guerra**, sus memorias y novelas menos importantes.
+Estilo: **novela abierta**, donde cabe todo; mucha acción, diálogo, párrafos y frases cortas. Temas: el **pesimismo**, el sinsentido de la vida y personajes que no encajan, como Andrés Hurtado.
+? Argumento de El árbol de la ciencia ; Características de la generación del 98
+# etapas de unamuno; caracteristicas de unamuno; estilo de unamuno; temas de unamuno; rasgos de unamuno; trayectoria de unamuno; poesia de unamuno; etapas de miguel de unamuno; caracteristicas de miguel de unamuno; estilo de miguel de unamuno; temas de miguel de unamuno; rasgos de miguel de unamuno; trayectoria de miguel de unamuno; poesia de miguel de unamuno | lit-98-27
+Miguel de Unamuno (1864-1936). Una crisis religiosa, en 1897, parte su obra en dos: antes le preocupa sobre todo España; después, la muerte y la fe.
+- **España**: en *En torno al casticismo* propone la **intrahistoria**, la vida callada de la gente corriente.
+- **El sentido de la vida**: quiere creer y la razón no le deja. *Del sentimiento trágico de la vida* y *San Manuel Bueno, mártir* (1931).
+- **La identidad**: en *Niebla* (1914) el personaje discute con su autor. A sus novelas las llamó **nivolas**.
+Estilo: poca descripción, mucho diálogo, ideas en conflicto, paradojas.
+? Argumento de Niebla ; Argumento de San Manuel Bueno, mártir
+# etapas de azorin; caracteristicas de azorin; estilo de azorin; temas de azorin; rasgos de azorin; trayectoria de azorin; novelas de azorin; obras de azorin; libros de azorin | lit-98-27
+José Martínez Ruiz, «Azorín» (1873-1967), pone nombre a la generación del 98.
+- **Obras**: *La voluntad* (1902), *Las confesiones de un pequeño filósofo* (1904) y *Castilla* (1912).
+- **Temas**: el paso del **tiempo**, los pueblos y el paisaje de Castilla, los clásicos.
+- **Estilo**: frases breves, detalle minucioso, palabras precisas y muy poca acción. Sus novelas parecen una serie de cuadros.
+? Características de la generación del 98 ; Etapas de Baroja
+# etapas de ruben dario; caracteristicas de ruben dario; estilo de ruben dario; temas de ruben dario; rasgos de ruben dario; trayectoria de ruben dario; poesia de ruben dario | lit-98-27
+Rubén Darío (1867-1916), de Nicaragua, trae el **Modernismo** a la poesía en español:
+1. ***Azul…*** (1888): empieza todo. Cuentos y poemas, belleza y evasión.
+2. ***Prosas profanas*** (1896): la cumbre. Princesas, cisnes, mitología, sensualidad y una música nueva en el verso.
+3. ***Cantos de vida y esperanza*** (1905): más íntimo. La juventud perdida, el miedo a la muerte y la defensa de lo hispano.
+Estilo: palabras raras y sonoras, sinestesias y versos poco usados, como el alejandrino.
+? Características del modernismo ; Características de la generación del 98
+# etapas de cernuda; caracteristicas de cernuda; estilo de cernuda; temas de cernuda; rasgos de cernuda; trayectoria de cernuda; poesia de cernuda; etapas de luis cernuda; caracteristicas de luis cernuda; estilo de luis cernuda; temas de luis cernuda; rasgos de luis cernuda; trayectoria de luis cernuda; poesia de luis cernuda; obras de cernuda; obras de luis cernuda; libros de cernuda; libros de luis cernuda | generacion-27
+Luis Cernuda (1902-1963) reunió su poesía en un libro que fue creciendo: ***La realidad y el deseo***. El título es el tema: lo que quiere choca con lo que hay.
+1. **Poesía pura**: *Perfil del aire* (1927).
+2. **Surrealista**: *Un río, un amor* y *Los placeres prohibidos* (1931). Habla sin esconderse de su amor por los hombres.
+3. **Neorromántica**: *Donde habite el olvido* (1934).
+4. **Exilio**: *Las nubes* y *Desolación de la Quimera* (1962), con un tono de conversación.
+Temas: la soledad, el amor, el paso del tiempo y la patria perdida. Influyó mucho en los poetas del 50.
+? Características de la generación del 27 ; Etapas de Lorca
+# etapas de alberti; caracteristicas de alberti; estilo de alberti; temas de alberti; rasgos de alberti; trayectoria de alberti; poesia de alberti; etapas de rafael alberti; caracteristicas de rafael alberti; estilo de rafael alberti; temas de rafael alberti; rasgos de rafael alberti; trayectoria de rafael alberti; poesia de rafael alberti | generacion-27
+Rafael Alberti (1902-1999), gaditano, cambia mucho de estilo:
+1. **Neopopular**: *Marinero en tierra* (1925), la nostalgia del mar.
+2. **Vanguardia**: *Cal y canto* (1929), con homenaje a Góngora.
+3. **Surrealista**: *Sobre los ángeles* (1929), nacido de una crisis personal.
+4. **Compromiso** político desde los años treinta.
+5. **Exilio** hasta 1977: *Entre el clavel y la espada* y *Baladas y canciones del Paraná*.
+? Características de la generación del 27 ; Etapas de Cernuda
+# etapas de salinas; caracteristicas de salinas; estilo de salinas; temas de salinas; rasgos de salinas; trayectoria de salinas; poesia de salinas; etapas de pedro salinas; caracteristicas de pedro salinas; estilo de pedro salinas; temas de pedro salinas; rasgos de pedro salinas; trayectoria de pedro salinas; poesia de pedro salinas; obras de salinas; obras de pedro salinas; libros de salinas; libros de pedro salinas | generacion-27
+Pedro Salinas (1891-1951) es el poeta del **amor** en el 27:
+1. **Poesía pura**: *Presagios*, *Seguro azar* y *Fábula y signo*, con objetos modernos como la bombilla.
+2. **Amorosa**: *La voz a ti debida* (1933) y *Razón de amor* (1936). Un yo le habla a un **tú** y busca su verdadero ser.
+3. **Exilio**: *El contemplado*, sobre el mar de Puerto Rico, y *Todo más claro*.
+Estilo: verso corto, casi sin rima, y palabras corrientes para decir ideas complicadas.
+? Características de la generación del 27 ; Etapas de Jorge Guillén
+# etapas de jorge guillen; caracteristicas de jorge guillen; estilo de jorge guillen; temas de jorge guillen; rasgos de jorge guillen; trayectoria de jorge guillen; poesia de jorge guillen; obras de jorge guillen; libros de jorge guillen | generacion-27
+Jorge Guillén (1893-1984) es el poeta más cercano a la **poesía pura**. Reunió su obra en *Aire nuestro*:
+1. ***Cántico***, de 1928 y ampliado hasta 1950: la **alegría** de existir. «El mundo está bien hecho.»
+2. ***Clamor***, desde 1957: entran el dolor, la injusticia y la historia.
+3. ***Homenaje*** (1967): a las personas y los libros que admira.
+Estilo: frases muy cortas, muchos sustantivos y exclamaciones, estrofas cuidadas. Quita todo lo que sobra.
+? Características de la generación del 27 ; Etapas de Pedro Salinas
+# etapas de aleixandre; caracteristicas de aleixandre; estilo de aleixandre; temas de aleixandre; rasgos de aleixandre; trayectoria de aleixandre; poesia de aleixandre; etapas de vicente aleixandre; caracteristicas de vicente aleixandre; estilo de vicente aleixandre; temas de vicente aleixandre; rasgos de vicente aleixandre; trayectoria de vicente aleixandre; poesia de vicente aleixandre; obras de aleixandre; obras de vicente aleixandre; libros de aleixandre; libros de vicente aleixandre | generacion-27
+Vicente Aleixandre (1898-1984), Nobel en 1977:
+1. **Surrealista**: *Espadas como labios* (1932), *La destrucción o el amor* (1935) y *Sombra del paraíso* (1944). Amar es fundirse con la naturaleza, como morir.
+2. **Solidaria**: *Historia del corazón* (1954). El poeta se une a los demás.
+3. **De vejez**: *Poemas de la consumación* (1968).
+Estilo: verso libre muy largo e imágenes visionarias. Se quedó en España tras la guerra y ayudó a los poetas jóvenes.
+? Características de la generación del 27 ; Etapas de Cernuda
+# etapas de miguel hernandez; caracteristicas de miguel hernandez; estilo de miguel hernandez; temas de miguel hernandez; rasgos de miguel hernandez; trayectoria de miguel hernandez; poesia de miguel hernandez | poesia-posguerra generacion-27
+Miguel Hernández (1910-1942), de Orihuela, une la tradición y el 27:
+1. **Culto**: *Perito en lunas* (1933), a la manera de Góngora.
+2. **Amor y muerte**: *El rayo que no cesa* (1936), con sonetos y la «Elegía» a Ramón Sijé.
+3. **Guerra**: *Viento del pueblo* (1937), poesía de combate, y *El hombre acecha*, más triste.
+4. **Cárcel**: *Cancionero y romancero de ausencias*, breve y desnudo, con las «Nanas de la cebolla». Murió preso.
+Temas: **vida, amor y muerte**, sus «tres heridas». Símbolos: el toro, el rayo, el viento.
+? Características de la generación del 27 ; Características de la poesía de posguerra
+# etapas de galdos; caracteristicas de galdos; estilo de galdos; temas de galdos; rasgos de galdos; trayectoria de galdos; novelas de galdos; etapas de perez galdos; caracteristicas de perez galdos; estilo de perez galdos; temas de perez galdos; rasgos de perez galdos; trayectoria de perez galdos; novelas de perez galdos; etapas de benito perez galdos; caracteristicas de benito perez galdos; estilo de benito perez galdos; temas de benito perez galdos; rasgos de benito perez galdos; trayectoria de benito perez galdos; novelas de benito perez galdos | lit-realismo
+Benito Pérez Galdós (1843-1920) es el gran novelista del **Realismo**:
+1. **Novelas de tesis**: defienden una idea, contra la intolerancia. *Doña Perfecta* (1876).
+2. **Novelas contemporáneas**: el Madrid de su tiempo y todas sus clases. *Fortunata y Jacinta* (1886-1887).
+3. **Novelas espirituales**: la bondad y la compasión. *Misericordia* (1897).
+Aparte, los ***Episodios nacionales***: 46 novelas que cuentan el siglo XIX.
+Estilo: narrador que lo sabe todo y opina con ironía, estilo indirecto libre y una manera de hablar para cada personaje.
+? Argumento de Fortunata y Jacinta ; Diferencia entre Realismo y Naturalismo
+# etapas de clarin; caracteristicas de clarin; estilo de clarin; temas de clarin; rasgos de clarin; trayectoria de clarin; novelas de clarin; etapas de leopoldo alas; caracteristicas de leopoldo alas; estilo de leopoldo alas; temas de leopoldo alas; rasgos de leopoldo alas; trayectoria de leopoldo alas; novelas de leopoldo alas; etapas de leopoldo alas clarin; caracteristicas de leopoldo alas clarin; estilo de leopoldo alas clarin; temas de leopoldo alas clarin; rasgos de leopoldo alas clarin; trayectoria de leopoldo alas clarin; novelas de leopoldo alas clarin; obras de clarin; obras de leopoldo alas; obras de leopoldo alas clarin; libros de clarin; libros de leopoldo alas; libros de leopoldo alas clarin | la-regenta lit-realismo
+Leopoldo Alas, «Clarín» (1852-1901), fue novelista y un crítico muy temido.
+- **Obras**: *La Regenta* (1884-1885), *Su único hijo* (1891) y cuentos como «¡Adiós, Cordera!».
+- **Temas**: la hipocresía de una ciudad de provincias, el poder de la Iglesia, el deseo frente al deber.
+- **Estilo**: narrador que lo sabe todo e **ironía**; **estilo indirecto libre** para entrar en la cabeza de los personajes; rasgos del Naturalismo, como el peso del ambiente.
+? Argumento de La Regenta ; Personajes de La Regenta
+# etapas de pardo bazan; caracteristicas de pardo bazan; estilo de pardo bazan; temas de pardo bazan; rasgos de pardo bazan; trayectoria de pardo bazan; novelas de pardo bazan; etapas de emilia pardo bazan; caracteristicas de emilia pardo bazan; estilo de emilia pardo bazan; temas de emilia pardo bazan; rasgos de emilia pardo bazan; trayectoria de emilia pardo bazan; novelas de emilia pardo bazan | lit-realismo
+Emilia Pardo Bazán (1851-1921) abre en España el debate sobre el **Naturalismo** con los artículos de *La cuestión palpitante* (1883).
+- **Novelas**: *La tribuna* (1883), con una cigarrera como protagonista; *Los pazos de Ulloa* (1886) y su continuación, *La madre naturaleza* (1887).
+- **Temas**: la decadencia de la nobleza rural gallega, el peso del ambiente y de la herencia, la violencia contra las mujeres.
+- **Estilo**: descripciones exactas y duras. Es un Naturalismo sin determinismo total: como católica, cree en la libertad.
+Defendió la educación de las mujeres y fue catedrática en la universidad de Madrid.
+? Argumento de Los pazos de Ulloa ; Diferencia entre Realismo y Naturalismo
+# etapas de buero vallejo; caracteristicas de buero vallejo; estilo de buero vallejo; temas de buero vallejo; rasgos de buero vallejo; trayectoria de buero vallejo; teatro de buero vallejo; etapas de antonio buero vallejo; caracteristicas de antonio buero vallejo; estilo de antonio buero vallejo; temas de antonio buero vallejo; rasgos de antonio buero vallejo; trayectoria de antonio buero vallejo; teatro de antonio buero vallejo; etapas de buero; caracteristicas de buero; estilo de buero; temas de buero; rasgos de buero; trayectoria de buero; teatro de buero | teatro-posguerra
+Antonio Buero Vallejo (1916-2000) renueva el teatro de posguerra:
+1. **Existencial y realista**: *Historia de una escalera* (1949) y *En la ardiente oscuridad* (1950).
+2. **Social e histórico**: *Un soñador para un pueblo* (1958), *Las meninas* (1960) y *El tragaluz* (1967). Usa el pasado para hablar del presente y sortear la censura.
+3. **De nuevas técnicas**: *La Fundación* (1974). El público ve lo que ve el protagonista: es el **efecto de inmersión**.
+Temas: la búsqueda de la **verdad** y la **libertad**. Suele haber alguien ciego, sordo o loco que entiende más que los demás. Defendió el **posibilismo**: decir todo lo que la censura deje pasar.
+? Personajes de Historia de una escalera ; Características del teatro de posguerra
+# etapas de cela; caracteristicas de cela; estilo de cela; temas de cela; rasgos de cela; trayectoria de cela; novelas de cela; etapas de camilo jose cela; caracteristicas de camilo jose cela; estilo de camilo jose cela; temas de camilo jose cela; rasgos de camilo jose cela; trayectoria de camilo jose cela; novelas de camilo jose cela | lit-posguerra novela-experimental
+Camilo José Cela (1916-2002), Nobel en 1989, abre camino en cada etapa de la novela de posguerra:
+1. **Años cuarenta**: *La familia de Pascual Duarte* (1942). La vida más cruda: **tremendismo**.
+2. **Años cincuenta**: *La colmena* (1951). Unos trescientos personajes en el Madrid de la posguerra: protagonista **colectivo**, camino de la novela social.
+3. **Años sesenta**: *San Camilo, 1936* (1969). Novela **experimental**, un largo monólogo.
+También escribió libros de viajes, como *Viaje a la Alcarria* (1948).
+? Argumento de La familia de Pascual Duarte ; Argumento de La colmena
+# etapas de delibes; caracteristicas de delibes; estilo de delibes; temas de delibes; rasgos de delibes; trayectoria de delibes; novelas de delibes; etapas de miguel delibes; caracteristicas de miguel delibes; estilo de miguel delibes; temas de miguel delibes; rasgos de miguel delibes; trayectoria de miguel delibes; novelas de miguel delibes | lit-posguerra novela-experimental
+Miguel Delibes (1920-2010), de Valladolid:
+1. **Primeras novelas**, tradicionales: *La sombra del ciprés es alargada* (1948) y *El camino* (1950).
+2. **Crítica social**: *Las ratas* (1962).
+3. **Nuevas técnicas**: *Cinco horas con Mario* (1966), casi todo un monólogo ante un muerto.
+4. **Madurez**: *Los santos inocentes* (1981) y *El hereje* (1998).
+Temas: el campo de **Castilla**, la naturaleza, la infancia, la muerte y la defensa de los más débiles. Estilo: lengua rica y exacta, y mucho oído para el habla de los pueblos.
+? Argumento de Los santos inocentes ; Argumento de Cinco horas con Mario
+# etapas de laforet; caracteristicas de laforet; estilo de laforet; temas de laforet; rasgos de laforet; trayectoria de laforet; novelas de laforet; etapas de carmen laforet; caracteristicas de carmen laforet; estilo de carmen laforet; temas de carmen laforet; rasgos de carmen laforet; trayectoria de carmen laforet; novelas de carmen laforet; obras de laforet; obras de carmen laforet; libros de laforet; libros de carmen laforet | lit-posguerra
+Carmen Laforet (1921-2004) ganó con 23 años el primer premio Nadal, el de 1944, con ***Nada***.
+- **De qué va**: Andrea llega a Barcelona para estudiar y vive en la casa de sus parientes, llena de hambre, gritos y rencor.
+- **Estilo**: primera persona, impresiones y sensaciones, un tono seco. Es **novela existencial**: el vacío de la posguerra sin nombrarlo.
+- **Después**: *La isla y los demonios* (1952) y *La mujer nueva* (1955).
+? Personajes de Nada ; Características de la novela de posguerra
+# etapas de garcia marquez; caracteristicas de garcia marquez; estilo de garcia marquez; temas de garcia marquez; rasgos de garcia marquez; trayectoria de garcia marquez; novelas de garcia marquez; etapas de gabriel garcia marquez; caracteristicas de gabriel garcia marquez; estilo de gabriel garcia marquez; temas de gabriel garcia marquez; rasgos de gabriel garcia marquez; trayectoria de gabriel garcia marquez; novelas de gabriel garcia marquez | boom lit-actual-hispanoamerica
+Gabriel García Márquez (1927-2014), de Colombia, Nobel en 1982, es el nombre del **realismo mágico**: lo maravilloso se cuenta como algo normal.
+- **Obras**: *El coronel no tiene quien le escriba* (1961), *Cien años de soledad* (1967), *Crónica de una muerte anunciada* (1981) y *El amor en los tiempos del cólera* (1985).
+- **Temas**: la **soledad**, el poder, el amor, el destino y la historia de América.
+- **Estilo**: Macondo como lugar inventado, tiempo que da vueltas y se repite, exageración, y un narrador que no se sorprende de nada.
+? Argumento de Cien años de soledad ; Qué es el boom
+# etapas de borges; caracteristicas de borges; estilo de borges; temas de borges; rasgos de borges; trayectoria de borges; poesia de borges; etapas de jorge luis borges; caracteristicas de jorge luis borges; estilo de jorge luis borges; temas de jorge luis borges; rasgos de jorge luis borges; trayectoria de jorge luis borges; poesia de jorge luis borges | boom lit-actual-hispanoamerica
+Jorge Luis Borges (1899-1986), argentino, es sobre todo cuentista, aunque también poeta y ensayista.
+- **Obras**: *Fervor de Buenos Aires* (1923), en verso; *Ficciones* (1944) y *El Aleph* (1949), en cuento.
+- **Temas**: el infinito, el tiempo, el doble, el destino. Sus símbolos: el **laberinto**, el **espejo**, la **biblioteca**.
+- **Estilo**: cuentos muy medidos que parecen ensayos, con libros y autores inventados. Es literatura **fantástica** e intelectual, no realismo mágico.
+? Qué diferencia a Borges del realismo mágico ; Qué es el boom
+# etapas de cortazar; caracteristicas de cortazar; estilo de cortazar; temas de cortazar; rasgos de cortazar; trayectoria de cortazar; novelas de cortazar; etapas de julio cortazar; caracteristicas de julio cortazar; estilo de julio cortazar; temas de julio cortazar; rasgos de julio cortazar; trayectoria de julio cortazar; novelas de julio cortazar; obras de cortazar; obras de julio cortazar; libros de cortazar; libros de julio cortazar | boom lit-actual-hispanoamerica
+Julio Cortázar (1914-1984), argentino, mete lo **fantástico** en la vida diaria.
+- **Cuentos**: *Bestiario* (1951), *Final del juego* (1956) y *Las armas secretas* (1959). Algo extraño entra poco a poco en una situación corriente.
+- **Novela**: ***Rayuela*** (1963), que se puede leer en más de un orden.
+- **Juego**: *Historias de cronopios y de famas* (1962).
+- **Estilo**: humor, lenguaje inventado, finales que dan la vuelta a todo y un lector que participa.
+? Argumento de Rayuela ; Qué es el boom
+# etapas de vargas llosa; caracteristicas de vargas llosa; estilo de vargas llosa; temas de vargas llosa; rasgos de vargas llosa; trayectoria de vargas llosa; novelas de vargas llosa; etapas de mario vargas llosa; caracteristicas de mario vargas llosa; estilo de mario vargas llosa; temas de mario vargas llosa; rasgos de mario vargas llosa; trayectoria de mario vargas llosa; novelas de mario vargas llosa | boom lit-actual-hispanoamerica
+Mario Vargas Llosa (1936-2025), de Perú, Nobel en 2010:
+1. **Años sesenta**, novelas complejas: *La ciudad y los perros* (1963), *La casa verde* (1966) y *Conversación en La Catedral* (1969).
+2. **Humor**, en los setenta: *Pantaleón y las visitadoras* y *La tía Julia y el escribidor* (1977).
+3. **Novela histórica y política**: *La guerra del fin del mundo* (1981) y *La fiesta del Chivo* (2000).
+Temas: el **poder**, la violencia, la rebeldía. Estilo: mezcla tiempos, voces y diálogos que ocurren en sitios distintos.
+? Argumento de La ciudad y los perros ; Qué es el boom
+# etapas de neruda; caracteristicas de neruda; estilo de neruda; temas de neruda; rasgos de neruda; trayectoria de neruda; poesia de neruda; etapas de pablo neruda; caracteristicas de pablo neruda; estilo de pablo neruda; temas de pablo neruda; rasgos de pablo neruda; trayectoria de pablo neruda; poesia de pablo neruda; obras de neruda; obras de pablo neruda; libros de neruda; libros de pablo neruda | novela-hoy
+Pablo Neruda (1904-1973), de Chile, Nobel en 1971:
+1. **Amorosa**: *Veinte poemas de amor y una canción desesperada* (1924).
+2. **Surrealista**: *Residencia en la tierra* (1933 y 1935), con angustia e imágenes oscuras.
+3. **Comprometida**, desde la guerra civil española: *España en el corazón* y *Canto general* (1950), la historia de América en verso.
+4. **Sencilla**: *Odas elementales* (1954), a cosas como la cebolla.
+? Poesía hispanoamericana ; Características del Modernismo
+# etapas de blas de otero; caracteristicas de blas de otero; estilo de blas de otero; temas de blas de otero; rasgos de blas de otero; trayectoria de blas de otero; poesia de blas de otero; etapas de otero; caracteristicas de otero; estilo de otero; temas de otero; rasgos de otero; trayectoria de otero; poesia de otero; obras de blas de otero; obras de otero; libros de blas de otero; libros de otero | poesia-posguerra
+Blas de Otero (1916-1979), de Bilbao, resume la poesía de posguerra:
+1. **Existencial y desarraigada**: *Ángel fieramente humano* (1950) y *Redoble de conciencia* (1951), reunidos en *Ancia*. Le grita a un Dios que calla.
+2. **Social**: *Pido la paz y la palabra* (1955). Del yo pasa al nosotros. Escribe para «la inmensa mayoría».
+3. **Más libre**, desde los sesenta: prosa poética, collage, juegos.
+Estilo: sonetos rotos por encabalgamientos, repeticiones y frases hechas dadas la vuelta.
+? Características de la poesía de posguerra ; Etapas de Miguel Hernández
+# etapas de gil de biedma; caracteristicas de gil de biedma; estilo de gil de biedma; temas de gil de biedma; rasgos de gil de biedma; trayectoria de gil de biedma; poesia de gil de biedma; etapas de jaime gil de biedma; caracteristicas de jaime gil de biedma; estilo de jaime gil de biedma; temas de jaime gil de biedma; rasgos de jaime gil de biedma; trayectoria de jaime gil de biedma; poesia de jaime gil de biedma; obras de gil de biedma; obras de jaime gil de biedma; libros de gil de biedma; libros de jaime gil de biedma | poesia-posguerra
+Jaime Gil de Biedma (1929-1990), de Barcelona, es de la **generación del 50**.
+- **Libros**: *Compañeros de viaje* (1959), *Moralidades* (1966) y *Poemas póstumos* (1968), reunidos en *Las personas del verbo*.
+- **Temas**: el paso del tiempo, la juventud perdida, el amor y la mala conciencia de ser burgués.
+- **Estilo**: tono de **conversación** e ironía, también contra sí mismo. La poesía es experiencia contada, con mucho de Cernuda.
+? Características de la poesía de posguerra ; Etapas de Cernuda
+# personajes de luces de bohemia; quienes son los personajes de luces de bohemia; protagonistas de luces de bohemia | machado-valle
+- **Max Estrella**: poeta ciego y pobre, brillante y digno. En su última noche recorre Madrid.
+- **Don Latino de Hispalis**: su acompañante, cínico y aprovechado. Le quita la cartera con el billete de lotería premiado.
+- **Madame Collet** y **Claudinita**: su mujer y su hija.
+- **El preso**: un obrero anarquista catalán, a quien matan. Max llora con él en el calabozo.
+- **El ministro**: amigo de juventud que le da dinero en vez de justicia.
+- **Zaratustra**, el librero; la **Pisa Bien**, que vende lotería, y dos invitados de la literatura: **Rubén Darío** y el **marqués de Bradomín**.
+? Argumento de luces de bohemia
+# personajes de historia de una escalera; quienes son los personajes de historia de una escalera; protagonistas de historia de una escalera | teatro-posguerra
+Vecinos de una casa modesta, en tres momentos: 1919, 1929 y 1949.
+- **Fernando**: soñador, promete mucho y no hace nada. Se casa por dinero con Elvira.
+- **Urbano**: obrero y sindicalista. Se casa con Carmina, que no lo quiere.
+- **Carmina** y **Elvira**: la que Fernando quería y la que tiene dinero.
+- **Fernando y Carmina, hijos**: se enamoran y repiten las mismas palabras que él dijo treinta años antes.
+La **escalera** es casi un personaje más: todos suben y bajan y nadie sale de ella.
+? Argumento de historia de una escalera
+# personajes de la regenta; quienes son los personajes de la regenta; protagonistas de la regenta | la-regenta
+- **Ana Ozores**, la Regenta: sensible e insatisfecha, entre la religión y el deseo.
+- **Fermín de Pas**, el Magistral: su confesor, ambicioso, y enamorado de ella.
+- **Álvaro Mesía**: el donjuán de la ciudad y jefe del partido liberal.
+- **Víctor Quintanar**: su marido, mucho mayor, antiguo regente, aficionado a la caza y al teatro.
+- **Frígilis**: el amigo fiel. **Petra**: la criada que lo destapa todo.
+- **Vetusta**, la ciudad, que vigila y murmura: es Oviedo con otro nombre.
+? Argumento de la regenta
+# personajes de san manuel bueno martir; quienes son los personajes de san manuel bueno martir; protagonistas de san manuel bueno martir; personajes de san manuel bueno; quienes son los personajes de san manuel bueno; protagonistas de san manuel bueno | lit-98-27
+- **Don Manuel**: el cura de Valverde de Lucerna. Ha perdido la fe en la otra vida y lo calla para que el pueblo viva feliz.
+- **Ángela Carballino**: la narradora. Escribe su recuerdo años después.
+- **Lázaro**: su hermano. Vuelve de América sin fe y acaba ayudando a don Manuel.
+- **Blasillo**: el tonto del pueblo, que repite las palabras del cura sin entenderlas.
+El **lago** y la **montaña** son símbolos: la duda y la fe.
+? Argumento de san manuel bueno martir
+# personajes de niebla; quienes son los personajes de niebla; protagonistas de niebla | lit-98-27
+- **Augusto Pérez**: rico y sin rumbo. Se enamora, lo engañan y va a Salamanca a hablar con su autor.
+- **Eugenia**: la profesora de piano de la que se enamora. Lo deja y se va con **Mauricio**.
+- **Rosario**: la planchadora. **Víctor Goti**: el amigo que escribe una *nivola*.
+- **Orfeo**: el perro, que habla al final.
+- **Unamuno**: el propio autor sale como personaje y le dice que va a morir.
+? Argumento de niebla
+# personajes de el arbol de la ciencia; quienes son los personajes de el arbol de la ciencia; protagonistas de el arbol de la ciencia; personajes de arbol de la ciencia; quienes son los personajes de arbol de la ciencia; protagonistas de arbol de la ciencia | lit-98-27
+- **Andrés Hurtado**: estudiante de Medicina y luego médico. Busca un sentido a la vida y no lo encuentra.
+- **Iturrioz**: su tío, con quien discute de filosofía. Defiende la vida frente al saber.
+- **Lulú**: inteligente y sincera. Se casa con Andrés y muere en el parto.
+- **Luisito**: el hermano pequeño, que muere de tuberculosis.
+? Argumento de el arbol de la ciencia
+# personajes de nada; quienes son los personajes de nada; protagonistas de nada | lit-posguerra
+- **Andrea**: la narradora. Llega a Barcelona con 18 años para estudiar.
+- La casa de la calle de Aribau: la **abuela**; la tía **Angustias**, autoritaria; **Román**, músico y manipulador; **Juan**, violento, y su mujer, **Gloria**.
+- **Ena**: la amiga de la universidad, que le abre otra vida.
+? Argumento de nada
+# personajes de la colmena; quienes son los personajes de la colmena; protagonistas de la colmena | lit-posguerra
+Son unos trescientos, y no hay protagonista: es la ciudad entera.
+- **Doña Rosa**: la dueña del café, que maltrata a los camareros.
+- **Martín Marco**: escritor sin dinero que va de un sitio a otro. Es el que más hilos une.
+- Alrededor, gente que pasa hambre, miedo y frío en el Madrid de la posguerra.
+? Argumento de la colmena
+# personajes de los santos inocentes; quienes son los personajes de los santos inocentes; protagonistas de los santos inocentes; personajes de santos inocentes; quienes son los personajes de santos inocentes; protagonistas de santos inocentes | novela-experimental
+- **Paco el Bajo** y la **Régula**: trabajan en el cortijo y obedecen. Quieren que sus hijos estudien.
+- Sus hijos: **Nieves**, **Quirce** y la **Niña Chica**, que no puede moverse ni hablar.
+- **Azarías**: hermano de la Régula, con discapacidad intelectual. Cría una grajilla, su «milana bonita».
+- **El señorito Iván**: solo piensa en la caza. Mata al pájaro, y Azarías lo ahorca.
+? Argumento de los santos inocentes
+# personajes de cinco horas con mario; quienes son los personajes de cinco horas con mario; protagonistas de cinco horas con mario | novela-experimental
+- **Carmen**: habla sola una noche entera ante el cadáver de su marido. Es conservadora y está llena de reproches.
+- **Mario**: el muerto. Catedrático de instituto, honrado y crítico. Lo conocemos solo por lo que ella le echa en cara.
+- **Paco**: el amigo con quien ella casi fue infiel. Es lo que de verdad quiere confesar.
+Son también **las dos Españas**: la cerrada y la abierta.
+? Argumento de cinco horas con mario
+# personajes de cronica de una muerte anunciada; quienes son los personajes de cronica de una muerte anunciada; protagonistas de cronica de una muerte anunciada | boom
+- **Santiago Nasar**: el joven al que van a matar. Todo el pueblo lo sabe menos él.
+- **Ángela Vicario**: la novia devuelta la noche de bodas. Da el nombre de Santiago.
+- **Bayardo San Román**: el novio rico que la devuelve.
+- **Pedro y Pablo Vicario**: los hermanos, que matan para salvar el honor.
+- **El narrador**: un amigo que reconstruye los hechos años después.
+? Argumento de cronica de una muerte anunciada
+# personajes de cien anos de soledad; quienes son los personajes de cien anos de soledad; protagonistas de cien anos de soledad | boom
+- **José Arcadio Buendía** y **Úrsula Iguarán**: fundan Macondo. Ella sostiene la casa más de cien años.
+- **El coronel Aureliano Buendía**: hace treinta y dos guerras y las pierde todas.
+- **Melquíades**: el gitano que escribe la historia de la familia antes de que ocurra.
+- **Remedios, la bella**: sube al cielo mientras tiende las sábanas.
+- **Amaranta Úrsula** y **Aureliano Babilonia**: los últimos.
+Los nombres se repiten a propósito: el tiempo da vueltas.
+? Argumento de cien anos de soledad
+# personajes de bodas de sangre; quienes son los personajes de bodas de sangre; protagonistas de bodas de sangre | lit-teatro-xx
+- **La Novia**: se casa con uno y huye con otro.
+- **Leonardo**: su antiguo amor, ya casado. Es el único con nombre propio.
+- **El Novio** y **la Madre**, que ya ha perdido a su marido y a otro hijo a cuchillo.
+- **La mujer de Leonardo**.
+- **La Luna** y **la Mendiga**, que es la Muerte: figuras simbólicas del tercer acto.
+Los demás no tienen nombre porque representan a cualquiera.
+? Argumento de bodas de sangre
+# personajes de el tragaluz; quienes son los personajes de el tragaluz; protagonistas de el tragaluz | teatro-posguerra
+- **Vicente**: el hijo que subió al tren y se llevó la comida. Hoy tiene un buen puesto.
+- **Mario**: el que se quedó en el semisótano. No quiere ser verdugo de nadie.
+- **El padre**: ha perdido la razón y recorta figuras de postales. **La madre**: intenta que todo se olvide.
+- **Encarna**: la secretaria de Vicente, a quien quiere Mario.
+- **Él y Ella**: investigadores de un siglo futuro que reconstruyen la historia.
+? Argumento de el tragaluz
 @ filosofia
 # diferencia entre inductivo y deductivo; diferencia entre deductivo e inductivo; diferencia entre metodo inductivo y deductivo; diferencia entre induccion y deduccion; diferencia entre deduccion e induccion; metodo inductivo y deductivo; induccion y deduccion | revolucion-cientifica hume
 | | Inductivo | Deductivo |
@@ -983,7 +1521,479 @@ Son, con **Freud**, los **maestros de la sospecha**: detrás de lo que creemos h
 4. **Relaciona** con otra idea suya y con otro autor.
 5. **Opina** con un argumento, si te lo piden.
 Parte siempre del fragmento. Contar todo Platón sin tocarlo resta.
+# que autor elegir en filosofia; que filosofo elijo; que autores me estudio de filosofia; que filosofos me estudio; autores para cada problema de filosofia; problemas filosoficos y autores; que autor elijo para el problema; problemas de filosofia por autores | platon kant nietzsche
+En Madrid caen dos preguntas de «exponga el problema de… en un autor»: una de la época antigua o medieval y otra de la moderna o contemporánea. Con cinco o seis autores bien sabidos las cubres todas:
+| Problema | Antigua o medieval | Moderna | Contemporánea |
+| Realidad y conocimiento | Platón, Aristóteles | Descartes, Hume, Kant | Nietzsche, Ortega |
+| Ser humano | Platón, Aristóteles | Descartes, Kant | Marx, Sartre, Ortega |
+| Ética y moral | Aristóteles, Epicuro | Kant, Hume | Nietzsche, Sartre |
+| Sociedad y política | Platón, Aristóteles | Hobbes, Locke, Rousseau | Marx, Arendt |
+| Dios | Agustín, Tomás de Aquino | Descartes, Hume, Kant | Nietzsche, Marx |
+Un reparto que funciona: Platón, Aristóteles, Tomás de Aquino, Kant, Marx y Nietzsche. Pídeme cualquiera, por ejemplo «Dios en Descartes».
+? La ética de Kant ; El conocimiento en Platón ; ¿Cómo se redacta una pregunta de Filosofía?
+# conocimiento en platon; realidad en platon; realidad y conocimiento en platon; problema del conocimiento en platon; problema de la realidad en platon; problema de la realidad y el conocimiento en platon; teoria del conocimiento de platon; epistemologia de platon; ontologia de platon; metafisica de platon | platon
+- **Dos mundos.** El sensible es el que vemos, y cambia. El inteligible es el de las **Ideas**: eternas, perfectas y reales de verdad. Las cosas las imitan o participan de ellas, y arriba está la Idea de Bien.
+- **Conocer es recordar.** El alma vio las Ideas antes de unirse al cuerpo. Los sentidos solo la despiertan: es la **reminiscencia**.
+- **Dos niveles.** De lo sensible hay **opinión**; de las Ideas, **ciencia**. Se sube con las matemáticas y la dialéctica.
+- La **caverna** lo cuenta en una imagen: de las sombras a la luz.
+Para comparar: Aristóteles pone la forma en las cosas y empieza por los sentidos.
+? Mito de la caverna ; Diferencia entre Platón y Aristóteles
+# ser humano en platon; problema del ser humano en platon; antropologia de platon; concepcion del ser humano en platon; hombre en platon; alma y cuerpo en platon | alma-ciudad
+- Somos **alma y cuerpo**, dos cosas distintas. El alma es inmortal y está en el cuerpo de paso.
+- El alma tiene tres partes: **racional**, **irascible** (el coraje) y **concupiscible** (los deseos). Es el mito del carro alado: un auriga y dos caballos.
+- Nuestra tarea es que la razón lleve las riendas y conozca las Ideas.
+Para comparar: en Aristóteles el alma es la forma del cuerpo y no existe aparte de él.
+? Mito del carro alado ; La política de Platón
+# etica de platon; moral de platon; problema de la etica en platon; problema de la moral en platon; problema de la etica y la moral en platon; etica y moral en platon; virtud de platon | alma-ciudad socrates
+- Obrar bien pide **conocer el Bien**. Platón lo hereda de Sócrates: quien obra mal, ignora.
+- El bien no depende de cada uno, como decían los sofistas: hay una Idea de Bien, igual para todos.
+- Cada parte del alma tiene su **virtud**: la razón, sabiduría; el coraje, valor; los deseos, templanza.
+- Si cada una cumple su función hay **justicia**, y una vida justa es también la más feliz.
+Para comparar: para Aristóteles saberlo no basta; la virtud es un hábito.
+? La política de Platón ; La ética de Aristóteles
+# politica de platon; sociedad en platon; problema de la politica en platon; problema de la sociedad en platon; problema de la sociedad y la politica en platon; sociedad y politica en platon; estado en platon; teoria politica de platon | alma-ciudad
+- La ciudad se parece al alma. Tiene tres grupos: **gobernantes** (razón), **guardianes** (coraje) y **productores** (deseos).
+- Gobierna quien conoce el Bien: el **filósofo rey**. No es una democracia.
+- Hay **justicia** cuando cada grupo cumple su función.
+- Gobernantes y guardianes no tienen propiedades ni familia propia, para no buscar su interés. Las mujeres también pueden serlo.
+- La ciudad se estropea por pasos: aristocracia, timocracia, oligarquía, democracia y tiranía.
+Para comparar: Aristóteles prefiere un gobierno con mucha clase media.
+? La política de Aristóteles ; El ser humano en Platón
+# dios en platon; problema de dios en platon; existencia de dios en platon; religion en platon | platon medieval
+- Platón no habla de un Dios que cree el mundo de la nada.
+- En el *Timeo*, un artesano divino, el **demiurgo**, ordena una materia que ya existía mirando las Ideas.
+- Lo más alto de la realidad es la Idea de **Bien**, que no es una persona.
+Agustín de Hipona pondrá después esas Ideas en la mente de Dios. Para el problema de Dios en la época antigua o medieval dan más juego Agustín y Tomás de Aquino.
+? Dios en Tomás de Aquino ; Dios en San Agustín
+# conocimiento en aristoteles; realidad en aristoteles; realidad y conocimiento en aristoteles; problema del conocimiento en aristoteles; problema de la realidad en aristoteles; problema de la realidad y el conocimiento en aristoteles; teoria del conocimiento de aristoteles; epistemologia de aristoteles; ontologia de aristoteles; metafisica de aristoteles | aristoteles
+- Lo real son las cosas concretas, las **sustancias**. Cada una une **materia** (de qué está hecha) y **forma** (lo que es): hilemorfismo.
+- Cambiar es pasar de la **potencia** al **acto**. Así responde a Parménides.
+- Algo se explica del todo con sus **cuatro causas**: material, formal, eficiente y final.
+- Conocer empieza en los **sentidos**. El entendimiento **abstrae** lo común y forma el concepto.
+Para comparar: contra Platón, la forma no está en otro mundo; separarla solo lo duplica.
+? Cuatro causas de Aristóteles ; Diferencia entre Platón y Aristóteles
+# ser humano en aristoteles; problema del ser humano en aristoteles; antropologia de aristoteles; concepcion del ser humano en aristoteles; hombre en aristoteles; alma y cuerpo en aristoteles | etica-aristoteles
+- El alma es la **forma del cuerpo**: juntos son una sola sustancia. No viaja de un cuerpo a otro.
+- Hay tres clases de alma: **vegetativa** (plantas), **sensitiva** (animales) y **racional** (nosotros, que tenemos las tres funciones).
+- Lo propio del ser humano es la **razón**, y vivir según ella es la felicidad.
+- Es un **animal político**: tiene lenguaje y solo vive bien en la ciudad.
+Para comparar: Platón separa alma y cuerpo, y hace inmortal al alma.
+? La ética de Aristóteles ; La política de Aristóteles
+# etica de aristoteles; moral de aristoteles; problema de la etica en aristoteles; problema de la moral en aristoteles; problema de la etica y la moral en aristoteles; etica y moral en aristoteles; virtud de aristoteles | etica-aristoteles
+- Todo lo hacemos por un fin, y el último es la **felicidad** (*eudaimonía*).
+- Consiste en hacer bien lo que nos es propio: vivir **según la razón**.
+- La **virtud ética** es un hábito: elegir el **término medio** entre dos extremos, como el valor entre la cobardía y la temeridad.
+- Ese punto depende de la persona y de la situación. Lo decide alguien **prudente**, y la prudencia es una virtud intelectual.
+Para comparar: Kant no mira la felicidad, sino el deber. Platón confía más en saber qué es el Bien.
+? La ética de Kant ; La política de Aristóteles
+# politica de aristoteles; sociedad en aristoteles; problema de la politica en aristoteles; problema de la sociedad en aristoteles; problema de la sociedad y la politica en aristoteles; sociedad y politica en aristoteles; estado en aristoteles; teoria politica de aristoteles | etica-aristoteles
+- Somos **animales políticos**: la ciudad no es un pacto, es natural, y existe para vivir bien.
+- Un gobierno es **recto** si busca el bien común: monarquía, aristocracia y república.
+- Es **desviado** si mira por quien manda: tiranía, oligarquía y democracia o demagogia.
+- Prefiere una ciudad con mucha **clase media**, porque es más estable.
+- Justificó la esclavitud y dejó fuera a las mujeres. Dilo: suma como valoración crítica.
+Para comparar: Platón quiere que gobiernen los sabios; Hobbes dirá que el Estado es un pacto.
+? La política de Platón ; La ética de Aristóteles
+# dios en aristoteles; problema de dios en aristoteles; existencia de dios en aristoteles; religion en aristoteles | aristoteles tomas-aquino
+- Todo lo que se mueve lo mueve otra cosa, y la cadena no puede ser infinita.
+- Hace falta un **motor inmóvil**: es acto puro, mueve sin moverse y atrae, como lo amado a quien ama.
+- No crea el mundo, que es eterno, ni se ocupa de él. Solo se piensa a sí mismo.
+Tomás de Aquino usa este argumento en su primera vía, pero para llegar a un Dios creador.
+? Dios en Tomás de Aquino ; Cinco vías
+# conocimiento en agustin; realidad en agustin; realidad y conocimiento en agustin; problema del conocimiento en agustin; problema de la realidad en agustin; problema de la realidad y el conocimiento en agustin; teoria del conocimiento de agustin; epistemologia de agustin; ontologia de agustin; metafisica de agustin; conocimiento en san agustin; realidad en san agustin; realidad y conocimiento en san agustin; problema del conocimiento en san agustin; problema de la realidad en san agustin; problema de la realidad y el conocimiento en san agustin; teoria del conocimiento de san agustin; epistemologia de san agustin; ontologia de san agustin; metafisica de san agustin; conocimiento en agustin de hipona; realidad en agustin de hipona; realidad y conocimiento en agustin de hipona; problema del conocimiento en agustin de hipona; problema de la realidad en agustin de hipona; problema de la realidad y el conocimiento en agustin de hipona; teoria del conocimiento de agustin de hipona; epistemologia de agustin de hipona; ontologia de agustin de hipona; metafisica de agustin de hipona | medieval
+- Las **Ideas** de Platón están en la **mente de Dios**: son los modelos con los que creó las cosas.
+- Las verdades que no cambian, como 7 + 3 = 10, no vienen de los sentidos. Se buscan **en el interior**.
+- Las vemos porque Dios **ilumina** el alma: teoría de la iluminación.
+- Fe y razón colaboran: «cree para entender y entiende para creer».
+Para comparar: Tomás de Aquino, con Aristóteles, empieza por los sentidos.
+? Diferencia entre San Agustín y Santo Tomás ; Dios en San Agustín
+# ser humano en agustin; problema del ser humano en agustin; antropologia de agustin; concepcion del ser humano en agustin; hombre en agustin; alma y cuerpo en agustin; ser humano en san agustin; problema del ser humano en san agustin; antropologia de san agustin; concepcion del ser humano en san agustin; hombre en san agustin; alma y cuerpo en san agustin; ser humano en agustin de hipona; problema del ser humano en agustin de hipona; antropologia de agustin de hipona; concepcion del ser humano en agustin de hipona; hombre en agustin de hipona; alma y cuerpo en agustin de hipona | medieval
+- Somos cuerpo y **alma**. El alma es inmortal y vale más, como en Platón.
+- Dios nos ha dado **libre albedrío**. Usado mal, lleva al pecado.
+- Tras el pecado original hace falta la **gracia** de Dios para obrar bien.
+- El ser humano busca la felicidad y solo descansa en Dios.
+Para comparar: Tomás de Aquino entiende el alma como forma del cuerpo.
+? La ética de San Agustín ; Dios en San Agustín
+# etica de agustin; moral de agustin; problema de la etica en agustin; problema de la moral en agustin; problema de la etica y la moral en agustin; etica y moral en agustin; virtud de agustin; etica de san agustin; moral de san agustin; problema de la etica en san agustin; problema de la moral en san agustin; problema de la etica y la moral en san agustin; etica y moral en san agustin; virtud de san agustin; etica de agustin de hipona; moral de agustin de hipona; problema de la etica en agustin de hipona; problema de la moral en agustin de hipona; problema de la etica y la moral en agustin de hipona; etica y moral en agustin de hipona; virtud de agustin de hipona | medieval
+- Si Dios es bueno, ¿de dónde sale el mal? El **mal** no es una cosa: es **falta de bien**, como la sombra es falta de luz.
+- El mal moral entra por la **libertad** humana, cuando se prefiere un bien menor a Dios.
+- Con el libre albedrío elegimos. Para querer el bien de verdad hace falta la **gracia**.
+- Vivir bien es ordenar el amor: a Dios sobre todo, y a lo demás en su medida.
+Para comparar: así responde a los maniqueos, que creían en un principio del mal.
+? La política de San Agustín ; El ser humano en San Agustín
+# politica de agustin; sociedad en agustin; problema de la politica en agustin; problema de la sociedad en agustin; problema de la sociedad y la politica en agustin; sociedad y politica en agustin; estado en agustin; teoria politica de agustin; politica de san agustin; sociedad en san agustin; problema de la politica en san agustin; problema de la sociedad en san agustin; problema de la sociedad y la politica en san agustin; sociedad y politica en san agustin; estado en san agustin; teoria politica de san agustin; politica de agustin de hipona; sociedad en agustin de hipona; problema de la politica en agustin de hipona; problema de la sociedad en agustin de hipona; problema de la sociedad y la politica en agustin de hipona; sociedad y politica en agustin de hipona; estado en agustin de hipona; teoria politica de agustin de hipona | medieval
+- Roma es saqueada en 410 y muchos culpan a los cristianos. Agustín contesta con ***La ciudad de Dios***.
+- Hay dos ciudades, según lo que se ama: la **de Dios**, quienes aman a Dios sobre sí, y la **terrena**, quienes se aman sobre todo a sí mismos.
+- No son dos lugares: están mezcladas en cada pueblo hasta el final de la historia.
+- La historia avanza hacia un fin. El Estado puede dar paz, pero la justicia plena no está aquí.
+Para comparar: en Aristóteles la ciudad basta para vivir bien.
+? La política de Aristóteles ; Dios en San Agustín
+# dios en agustin; problema de dios en agustin; existencia de dios en agustin; religion en agustin; dios en san agustin; problema de dios en san agustin; existencia de dios en san agustin; religion en san agustin; dios en agustin de hipona; problema de dios en agustin de hipona; existencia de dios en agustin de hipona; religion en agustin de hipona | medieval
+- Dios **crea de la nada** y por voluntad propia, siguiendo las Ideas de su mente.
+- Se llega a él **desde el interior**: encontramos verdades eternas, y su fundamento tiene que ser eterno.
+- Es bueno, así que no es autor del **mal**, que es falta de bien.
+Para comparar: Tomás de Aquino llega a Dios desde el mundo, con las cinco vías.
+? Dios en Tomás de Aquino ; La ética de San Agustín
+# conocimiento en tomas de aquino; realidad en tomas de aquino; realidad y conocimiento en tomas de aquino; problema del conocimiento en tomas de aquino; problema de la realidad en tomas de aquino; problema de la realidad y el conocimiento en tomas de aquino; teoria del conocimiento de tomas de aquino; epistemologia de tomas de aquino; ontologia de tomas de aquino; metafisica de tomas de aquino; conocimiento en santo tomas; realidad en santo tomas; realidad y conocimiento en santo tomas; problema del conocimiento en santo tomas; problema de la realidad en santo tomas; problema de la realidad y el conocimiento en santo tomas; teoria del conocimiento de santo tomas; epistemologia de santo tomas; ontologia de santo tomas; metafisica de santo tomas; conocimiento en santo tomas de aquino; realidad en santo tomas de aquino; realidad y conocimiento en santo tomas de aquino; problema del conocimiento en santo tomas de aquino; problema de la realidad en santo tomas de aquino; problema de la realidad y el conocimiento en santo tomas de aquino; teoria del conocimiento de santo tomas de aquino; epistemologia de santo tomas de aquino; ontologia de santo tomas de aquino; metafisica de santo tomas de aquino | tomas-aquino ley-navaja
+- De Aristóteles toma que lo real son sustancias, con **materia y forma**.
+- Añade una idea propia: en las criaturas, **esencia** (qué es) y **existencia** (que sea) son distintas. Solo en Dios son lo mismo.
+- Conocer empieza en los **sentidos**, y el entendimiento abstrae.
+- **Fe y razón** son caminos distintos que no pueden contradecirse. Hay verdades comunes, los **preámbulos de la fe**, como que Dios existe.
+Para comparar: Agustín explica el conocimiento por iluminación, no por los sentidos.
+? Dios en Tomás de Aquino ; Diferencia entre San Agustín y Santo Tomás
+# ser humano en tomas de aquino; problema del ser humano en tomas de aquino; antropologia de tomas de aquino; concepcion del ser humano en tomas de aquino; hombre en tomas de aquino; alma y cuerpo en tomas de aquino; ser humano en santo tomas; problema del ser humano en santo tomas; antropologia de santo tomas; concepcion del ser humano en santo tomas; hombre en santo tomas; alma y cuerpo en santo tomas; ser humano en santo tomas de aquino; problema del ser humano en santo tomas de aquino; antropologia de santo tomas de aquino; concepcion del ser humano en santo tomas de aquino; hombre en santo tomas de aquino; alma y cuerpo en santo tomas de aquino | tomas-aquino etica-aristoteles
+- Alma y cuerpo forman **una sola sustancia**: el alma es la forma del cuerpo, como en Aristóteles.
+- Pero el alma humana es **inmortal**, y ahí se separa de él.
+- Tiene razón y voluntad **libre**.
+- Su fin último es la felicidad, que solo se cumple del todo en **Dios**.
+Para comparar: Platón y Agustín dan más distancia entre el alma y el cuerpo.
+? La ética de Tomás de Aquino ; El ser humano en Aristóteles
+# etica de tomas de aquino; moral de tomas de aquino; problema de la etica en tomas de aquino; problema de la moral en tomas de aquino; problema de la etica y la moral en tomas de aquino; etica y moral en tomas de aquino; virtud de tomas de aquino; etica de santo tomas; moral de santo tomas; problema de la etica en santo tomas; problema de la moral en santo tomas; problema de la etica y la moral en santo tomas; etica y moral en santo tomas; virtud de santo tomas; etica de santo tomas de aquino; moral de santo tomas de aquino; problema de la etica en santo tomas de aquino; problema de la moral en santo tomas de aquino; problema de la etica y la moral en santo tomas de aquino; etica y moral en santo tomas de aquino; virtud de santo tomas de aquino | ley-navaja tomas-aquino
+- Como en Aristóteles, todo se hace por un fin, y el último es la **felicidad**. Para Tomás, la plena es conocer a Dios, en la otra vida.
+- La **ley natural** es la parte de la ley eterna que la razón descubre: hacer el bien y evitar el mal.
+- Se lee en nuestras inclinaciones: conservar la vida, cuidar a los hijos, conocer, convivir.
+- A las virtudes de Aristóteles suma las **teologales**: fe, esperanza y caridad.
+Para comparar: Kant saca la ley de la propia razón, no de la naturaleza ni de Dios.
+? La política de Tomás de Aquino ; La ética de Aristóteles
+# politica de tomas de aquino; sociedad en tomas de aquino; problema de la politica en tomas de aquino; problema de la sociedad en tomas de aquino; problema de la sociedad y la politica en tomas de aquino; sociedad y politica en tomas de aquino; estado en tomas de aquino; teoria politica de tomas de aquino; politica de santo tomas; sociedad en santo tomas; problema de la politica en santo tomas; problema de la sociedad en santo tomas; problema de la sociedad y la politica en santo tomas; sociedad y politica en santo tomas; estado en santo tomas; teoria politica de santo tomas; politica de santo tomas de aquino; sociedad en santo tomas de aquino; problema de la politica en santo tomas de aquino; problema de la sociedad en santo tomas de aquino; problema de la sociedad y la politica en santo tomas de aquino; sociedad y politica en santo tomas de aquino; estado en santo tomas de aquino; teoria politica de santo tomas de aquino | ley-navaja
+- Somos sociables por naturaleza, como decía Aristóteles, y la sociedad busca el **bien común**.
+- Hay tres leyes, una dentro de otra: la **eterna**, el orden de Dios; la **natural**, lo que la razón descubre de ella; y la **humana**, la que se escribe.
+- Una ley humana que va contra la natural es **injusta**.
+- El Estado tiene su propio fin, pero la salvación está por encima.
+Para comparar: Hobbes no acepta ese límite; lo justo lo fija el soberano.
+? La política de Hobbes ; La ética de Tomás de Aquino
+# dios en tomas de aquino; problema de dios en tomas de aquino; existencia de dios en tomas de aquino; religion en tomas de aquino; dios en santo tomas; problema de dios en santo tomas; existencia de dios en santo tomas; religion en santo tomas; dios en santo tomas de aquino; problema de dios en santo tomas de aquino; existencia de dios en santo tomas de aquino; religion en santo tomas de aquino | tomas-aquino
+- Que Dios existe no es evidente para nosotros: hay que **demostrarlo**, y se puede con la razón.
+- La prueba es ***a posteriori***: parte de lo que vemos y llega a su causa. Por eso rechaza el argumento de Anselmo, que sale de la sola idea de Dios.
+- Las **cinco vías** parten del movimiento, la causa eficiente, lo que puede no existir, los grados de perfección y el orden del mundo.
+- En Dios, **esencia y existencia** son lo mismo: no puede no existir.
+Para comparar: Hume y Kant dirán que la causa no sirve para saltar fuera de la experiencia.
+? Cinco vías ; Dios en Hume
+# conocimiento en descartes; realidad en descartes; realidad y conocimiento en descartes; problema del conocimiento en descartes; problema de la realidad en descartes; problema de la realidad y el conocimiento en descartes; teoria del conocimiento de descartes; epistemologia de descartes; ontologia de descartes; metafisica de descartes | descartes mente-cuerpo
+- Busca una certeza y para eso duda de todo: de los **sentidos**, de estar despierto y hasta de las matemáticas, con el **genio maligno**. Es la duda **metódica**.
+- Algo resiste: **pienso, luego existo**. Se ve con claridad y distinción, y ese será el **criterio** de verdad.
+- Las ideas que importan son **innatas**: están en la razón, no vienen de fuera.
+- Hay tres sustancias, y las encuentra en este orden: el **yo** que piensa, **Dios** y el **mundo**, que ocupa espacio.
+Para comparar: para Hume, toda idea viene de una impresión.
+? Dios en Descartes ; Diferencia entre racionalismo y empirismo
+# ser humano en descartes; problema del ser humano en descartes; antropologia de descartes; concepcion del ser humano en descartes; hombre en descartes; alma y cuerpo en descartes | mente-cuerpo descartes
+- Es **dualista**: somos dos sustancias. La **mente** piensa y no ocupa sitio; el **cuerpo** ocupa sitio y no piensa.
+- El cuerpo es una máquina, sujeta a las leyes de la física. La mente es **libre**.
+- El problema: si no tienen nada en común, ¿cómo mueve la mente el brazo? Descartes habló de la **glándula pineal**, y convenció a pocos.
+Para comparar: para Spinoza hay una sola sustancia; para Aristóteles, el alma es la forma del cuerpo.
+? El conocimiento en Descartes ; El ser humano en Aristóteles
+# etica de descartes; moral de descartes; problema de la etica en descartes; problema de la moral en descartes; problema de la etica y la moral en descartes; etica y moral en descartes; virtud de descartes | descartes mente-cuerpo
+Descartes no llegó a escribir una ética completa. Mientras dudaba necesitaba reglas para vivir, y en el *Discurso del método* propuso una **moral provisional**:
+- Obedecer las leyes y costumbres de su país.
+- Ser firme en lo que haya decidido, aunque no sea seguro.
+- Cambiar sus deseos antes que el orden del mundo.
+Más tarde defendió que la razón debe guiar las **pasiones**. Para el problema de la moral en la época moderna, Kant y Hume dan más juego.
+? La ética de Kant ; La ética de Hume
+# politica de descartes; sociedad en descartes; problema de la politica en descartes; problema de la sociedad en descartes; problema de la sociedad y la politica en descartes; sociedad y politica en descartes; estado en descartes; teoria politica de descartes | politica-moderna
+Descartes no tiene una teoría política: en su moral provisional solo pide obedecer las leyes del país. Para la política en la época moderna elige a **Hobbes**, **Locke** o **Rousseau**.
+? La política de Hobbes ; La política de Rousseau
+# dios en descartes; problema de dios en descartes; existencia de dios en descartes; religion en descartes | descartes
+- Encuentro en mí la idea de un ser **perfecto e infinito**. Yo no lo soy, así que no la he fabricado: la ha puesto Dios.
+- También usa el **argumento ontológico**: a un ser perfecto no le puede faltar la existencia.
+- Dios es la **garantía**: si es perfecto, no me engaña, y lo que veo con claridad y distinción es verdad. Así recupera el **mundo**.
+- La crítica más conocida es el **círculo**: usa la claridad para probar a Dios, y a Dios para asegurar la claridad.
+Para comparar: Tomás parte del mundo; Descartes, de una idea.
+? Dios en Tomás de Aquino ; Dios en Kant
+# conocimiento en hume; realidad en hume; realidad y conocimiento en hume; problema del conocimiento en hume; problema de la realidad en hume; problema de la realidad y el conocimiento en hume; teoria del conocimiento de hume; epistemologia de hume; ontologia de hume; metafisica de hume; conocimiento en david hume; realidad en david hume; realidad y conocimiento en david hume; problema del conocimiento en david hume; problema de la realidad en david hume; problema de la realidad y el conocimiento en david hume; teoria del conocimiento de david hume; epistemologia de david hume; ontologia de david hume; metafisica de david hume | hume causa-yo-moral
+- Todo lo que hay en la mente son **percepciones**: **impresiones**, vivas, e **ideas**, sus copias. Si una idea no viene de ninguna impresión, está vacía.
+- Hay dos saberes: **relaciones de ideas**, seguras, como las matemáticas, y **cuestiones de hecho**, solo probables.
+- De la **causa** vemos que una cosa sigue a otra, no que la obligue. La necesidad la pone la **costumbre**.
+- Tampoco hay impresión de **sustancia**: solo de cualidades juntas.
+- Es un **escepticismo moderado**: del futuro hay creencia, y basta para vivir.
+Para comparar: Kant dirá que la causa la pone el entendimiento, igual para todos.
+? Diferencia entre Hume y Kant ; La ética de Hume
+# ser humano en hume; problema del ser humano en hume; antropologia de hume; concepcion del ser humano en hume; hombre en hume; alma y cuerpo en hume; ser humano en david hume; problema del ser humano en david hume; antropologia de david hume; concepcion del ser humano en david hume; hombre en david hume; alma y cuerpo en david hume | causa-yo-moral
+- Busca tu yo: encuentras frío, hambre, un sonido. Nunca una impresión fija del yo. Eres un **haz de percepciones**.
+- La **memoria** las une y nos hace creer que somos siempre lo mismo.
+- Tampoco hay impresión del **alma**: no se puede demostrar que sea una sustancia.
+- Nos mueven la costumbre y los **sentimientos** más que la razón, «esclava de las pasiones».
+Para comparar: Descartes está seguro de ser una cosa que piensa.
+? El ser humano en Descartes ; La ética de Hume
+# etica de hume; moral de hume; problema de la etica en hume; problema de la moral en hume; problema de la etica y la moral en hume; etica y moral en hume; virtud de hume; etica de david hume; moral de david hume; problema de la etica en david hume; problema de la moral en david hume; problema de la etica y la moral en david hume; etica y moral en david hume; virtud de david hume | causa-yo-moral
+- La razón cuenta qué ha pasado. El **sentimiento** dice si está bien o mal: es el **emotivismo**.
+- Nos ponemos en el lugar de los demás gracias a la **simpatía**, y aprobamos lo que es útil o agradable para uno mismo y para el resto.
+- De cómo **son** las cosas no se deduce cómo **deben ser**. Ese salto es la **falacia naturalista**.
+Para comparar: Kant funda la moral en la razón, y vale para todos sin condiciones.
+? La ética de Kant ; Diferencia entre Hume y Kant
+# politica de hume; sociedad en hume; problema de la politica en hume; problema de la sociedad en hume; problema de la sociedad y la politica en hume; sociedad y politica en hume; estado en hume; teoria politica de hume; politica de david hume; sociedad en david hume; problema de la politica en david hume; problema de la sociedad en david hume; problema de la sociedad y la politica en david hume; sociedad y politica en david hume; estado en david hume; teoria politica de david hume | causa-yo-moral politica-moderna
+- No cree en el **contrato social** como un hecho: casi todos los gobiernos nacieron de la fuerza.
+- Obedecemos por **costumbre** y porque es **útil**: sin gobierno no habría seguridad.
+- La **justicia** es un acuerdo que inventamos porque los bienes son pocos y nos importa sobre todo lo nuestro.
+Para la política en la época moderna, Hobbes, Locke y Rousseau dan más juego.
+? La política de Hobbes ; La ética de Hume
+# dios en hume; problema de dios en hume; existencia de dios en hume; religion en hume; dios en david hume; problema de dios en david hume; existencia de dios en david hume; religion en david hume | causa-yo-moral hume
+- De Dios no tenemos ninguna **impresión**, así que no podemos conocerlo.
+- Las pruebas que van del mundo a su causa fallan: la **causa** solo une cosas que hemos visto juntas, y a Dios no lo hemos visto nunca.
+- También critica el argumento del **orden** del mundo, en los *Diálogos sobre la religión natural*.
+- No dice que no exista: dice que no se puede saber. Es **agnosticismo**. La religión nace, para él, del miedo y la esperanza.
+Para comparar: justo lo contrario de las vías de Tomás de Aquino.
+? Dios en Tomás de Aquino ; Dios en Kant
+# conocimiento en kant; realidad en kant; realidad y conocimiento en kant; problema del conocimiento en kant; problema de la realidad en kant; problema de la realidad y el conocimiento en kant; teoria del conocimiento de kant; epistemologia de kant; ontologia de kant; metafisica de kant | kant
+- Conocer junta dos cosas: la **experiencia** pone la materia y el sujeto pone la **forma**.
+- La sensibilidad pone **espacio y tiempo**; el entendimiento, las **categorías**, como la causa. Son *a priori*.
+- Es el **giro copernicano**: los objetos se ajustan a nuestra manera de conocer.
+- Conocemos el **fenómeno**, lo que aparece, y nunca el **noúmeno**, la cosa en sí.
+- La ciencia usa **juicios sintéticos a priori**. La **metafísica** no puede ser ciencia: del alma, el mundo y Dios no hay experiencia.
+Para comparar: une el racionalismo de Descartes y el empirismo de Hume.
+? Diferencia entre Hume y Kant ; La ética de Kant
+# ser humano en kant; problema del ser humano en kant; antropologia de kant; concepcion del ser humano en kant; hombre en kant; alma y cuerpo en kant | etica-kant ilustracion-feminismo
+- Tenemos dos caras. Como parte de la naturaleza seguimos sus leyes. Como seres racionales somos **libres**.
+- La persona es un **fin en sí misma**: no tiene precio, tiene **dignidad**. Nunca es solo un medio.
+- Es **autónoma**: la ley moral se la da ella con su razón.
+- **Ilustrarse** es dejar de ser menor de edad y atreverse a pensar por uno mismo: *sapere aude*.
+Sus tres preguntas, qué puedo conocer, qué debo hacer y qué me cabe esperar, se resumen en una: qué es el ser humano.
+? La ética de Kant ; Qué es la Ilustración para Kant
+# etica de kant; moral de kant; problema de la etica en kant; problema de la moral en kant; problema de la etica y la moral en kant; etica y moral en kant; virtud de kant | etica-kant
+- Solo tiene valor moral actuar **por deber**, no por interés ni por el resultado.
+- La moral manda sin condiciones: es el **imperativo categórico**. «Obra solo según una máxima que puedas querer que sea ley universal.»
+- Otra fórmula: trata a la humanidad siempre como **fin**, nunca solo como medio.
+- Es una ética **formal**, dice cómo actuar y no qué hacer, y **autónoma**, la ley sale de tu razón.
+- La libertad, la inmortalidad y Dios son **postulados**: no se demuestran, la moral los supone.
+Para comparar: Aristóteles busca la felicidad; el utilitarismo cuenta consecuencias; Hume parte del sentimiento.
+? Diferencia entre éticas materiales y formales ; La ética de Hume
+# politica de kant; sociedad en kant; problema de la politica en kant; problema de la sociedad en kant; problema de la sociedad y la politica en kant; sociedad y politica en kant; estado en kant; teoria politica de kant | ilustracion-feminismo
+- La **Ilustración** es salir de la minoría de edad. Para eso hace falta libertad para usar la razón **en público**.
+- El **contrato social** no es un hecho: es una idea que sirve para juzgar si una ley es justa, es decir, si todo el pueblo podría aceptarla.
+- Defiende un Estado de **derecho**, con división de poderes y libertad e igualdad ante la ley.
+- En ***La paz perpetua*** (1795) propone una federación de Estados libres para acabar con las guerras.
+Para comparar: en Rousseau decide la voluntad general.
+? La política de Rousseau ; La ética de Kant
+# dios en kant; problema de dios en kant; existencia de dios en kant; religion en kant | kant etica-kant
+- La razón **teórica** no puede demostrar que Dios existe ni que no: de Dios no hay experiencia. Es una **idea de la razón**.
+- Contra el argumento ontológico: existir no es una cualidad más. Pensar cien monedas no las pone en mi bolsillo.
+- La razón **práctica** lo recupera como **postulado**: la moral supone a alguien que una la virtud con la felicidad.
+- La moral no depende de la religión. Es al revés: la fe se apoya en la moral.
+Para comparar: Descartes y Tomás creen que se puede demostrar.
+? Dios en Descartes ; La ética de Kant
+# conocimiento en marx; realidad en marx; realidad y conocimiento en marx; problema del conocimiento en marx; problema de la realidad en marx; problema de la realidad y el conocimiento en marx; teoria del conocimiento de marx; epistemologia de marx; ontologia de marx; metafisica de marx; conocimiento en karl marx; realidad en karl marx; realidad y conocimiento en karl marx; problema del conocimiento en karl marx; problema de la realidad en karl marx; problema de la realidad y el conocimiento en karl marx; teoria del conocimiento de karl marx; epistemologia de karl marx; ontologia de karl marx; metafisica de karl marx | marx ideologia
+- Es **materialista**: no es la conciencia la que determina la vida, sino la vida la que determina la conciencia.
+- La **infraestructura**, la economía, sostiene la **superestructura**: leyes, Estado, religión e ideas.
+- Toma de Hegel la dialéctica y le da la vuelta: lo que avanza por conflictos es la realidad material, no las ideas.
+- La **ideología** deforma lo que vemos: hace parecer natural lo que es histórico.
+- Conocer no basta: la filosofía tiene que **transformar** el mundo. Es la **praxis**.
+Para comparar: Hegel explicaba la historia por las ideas.
+? La política de Marx ; Dios en Marx
+# ser humano en marx; problema del ser humano en marx; antropologia de marx; concepcion del ser humano en marx; hombre en marx; alma y cuerpo en marx; ser humano en karl marx; problema del ser humano en karl marx; antropologia de karl marx; concepcion del ser humano en karl marx; hombre en karl marx; alma y cuerpo en karl marx | marx
+- El ser humano se hace **trabajando** y en sociedad: transforma la naturaleza y se transforma a sí mismo.
+- En el capitalismo está **alienado**: se le escapan lo que fabrica, su actividad, los demás y aquello que lo hace humano.
+- No hay una esencia fija: depende de las relaciones sociales de cada época.
+- Superar la alienación pide acabar con la propiedad privada de los medios de producción.
+Para comparar: para Aristóteles lo propio es la razón; para Marx, el trabajo libre.
+? La política de Marx ; Qué es la plusvalía
+# etica de marx; moral de marx; problema de la etica en marx; problema de la moral en marx; problema de la etica y la moral en marx; etica y moral en marx; virtud de marx; etica de karl marx; moral de karl marx; problema de la etica en karl marx; problema de la moral en karl marx; problema de la etica y la moral en karl marx; etica y moral en karl marx; virtud de karl marx | marx ideologia
+Marx no escribió una ética. Se puede contar así:
+- La moral es parte de la **superestructura**: la que domina en cada época suele convenir a la clase dominante.
+- Aun así denuncia una injusticia: la **explotación**, que el dueño se quede la plusvalía, y la **alienación** de quien trabaja.
+- Su respuesta no es un código moral, sino cambiar la sociedad: la **praxis**.
+Si puedes elegir autor contemporáneo para la moral, Nietzsche da más juego.
+? La ética de Nietzsche ; La política de Marx
+# politica de marx; sociedad en marx; problema de la politica en marx; problema de la sociedad en marx; problema de la sociedad y la politica en marx; sociedad y politica en marx; estado en marx; teoria politica de marx; politica de karl marx; sociedad en karl marx; problema de la politica en karl marx; problema de la sociedad en karl marx; problema de la sociedad y la politica en karl marx; sociedad y politica en karl marx; estado en karl marx; teoria politica de karl marx | marx ideologia
+- La historia avanza por la **lucha de clases**: amos y esclavos, señores y siervos, burguesía y proletariado.
+- El obrero produce más valor del que cobra. Esa diferencia es la **plusvalía**, y se la queda el dueño: **explotación**.
+- El **Estado** y las leyes son superestructura: protegen a la clase dominante, y la **ideología** lo hace parecer natural.
+- Propone la **revolución**: tras una etapa de dictadura del proletariado, una sociedad **sin clases**.
+Para comparar: para Locke la propiedad es un derecho natural; para Marx, la de los medios de producción es el origen del conflicto.
+? Qué es la plusvalía ; La política de Locke
+# dios en marx; problema de dios en marx; existencia de dios en marx; religion en marx; dios en karl marx; problema de dios en karl marx; existencia de dios en karl marx; religion en karl marx | marx ideologia
+- No es Dios quien crea al ser humano, sino al revés. Lo toma de **Feuerbach**.
+- La religión es «el **opio del pueblo**»: consuela de una vida miserable y quita las ganas de cambiarla.
+- Forma parte de la **superestructura** y es una forma de **alienación**.
+- Criticarla no basta: desaparecerá cuando desaparezca la miseria que la hace necesaria.
+Para comparar: para Nietzsche la religión desprecia la vida; para Marx, tapa la injusticia.
+? Dios en Nietzsche ; La política de Marx
+# conocimiento en nietzsche; realidad en nietzsche; realidad y conocimiento en nietzsche; problema del conocimiento en nietzsche; problema de la realidad en nietzsche; problema de la realidad y el conocimiento en nietzsche; teoria del conocimiento de nietzsche; epistemologia de nietzsche; ontologia de nietzsche; metafisica de nietzsche | nietzsche superhombre
+- No hay más mundo que **este**, que cambia siempre. El «mundo verdadero» de Platón es un invento para despreciarlo.
+- Los conceptos empezaron como **metáforas**. De tanto usarlos olvidamos que lo eran: «las verdades son ilusiones».
+- No hay hechos puros, solo **interpretaciones**: es el **perspectivismo**.
+- La realidad es vida que quiere crecer: **voluntad de poder**.
+Para comparar: Ortega también habla de perspectivas, pero las suma para llegar a una verdad.
+? El conocimiento en Ortega ; Dios en Nietzsche
+# ser humano en nietzsche; problema del ser humano en nietzsche; antropologia de nietzsche; concepcion del ser humano en nietzsche; hombre en nietzsche; alma y cuerpo en nietzsche | superhombre
+- Somos **cuerpo** e instinto, no un alma presa. En nosotros conviven lo **apolíneo**, la medida, y lo **dionisíaco**, la fuerza que desborda.
+- El espíritu pasa por tres fases: el **camello** obedece, el **león** rompe las órdenes y el **niño** crea valores.
+- El **superhombre** es quien pone sus propios valores y dice sí a esta vida. No es una raza ni alguien más fuerte.
+- La prueba es el **eterno retorno**: querer vivir esta misma vida otra vez, con sus dolores.
+Para comparar: Platón pide dominar el cuerpo; Nietzsche, afirmarlo.
+? La ética de Nietzsche ; Dios en Nietzsche
+# etica de nietzsche; moral de nietzsche; problema de la etica en nietzsche; problema de la moral en nietzsche; problema de la etica y la moral en nietzsche; etica y moral en nietzsche; virtud de nietzsche | nietzsche superhombre
+- Su método es la **genealogía**: preguntar quién inventó un valor y para qué.
+- La moral de **señores** llama bueno a lo que hace crecer. La de **esclavos** nace del **resentimiento** y llama malo a ser fuerte.
+- Con el cristianismo, dice, ha ganado la segunda, que niega la vida.
+- Propone la **transvaloración**: volver a llamar bueno a lo que afirma la vida. Es la tarea del superhombre.
+Para comparar: Kant busca un deber igual para todos; para Nietzsche, eso sigue siendo obedecer.
+? La ética de Kant ; Tres transformaciones de Nietzsche
+# politica de nietzsche; sociedad en nietzsche; problema de la politica en nietzsche; problema de la sociedad en nietzsche; problema de la sociedad y la politica en nietzsche; sociedad y politica en nietzsche; estado en nietzsche; teoria politica de nietzsche | nietzsche superhombre
+Nietzsche no tiene una teoría política. Se puede contar esto:
+- Critica la **democracia** y el **socialismo**: cree que igualan a todos y que heredan la moral cristiana.
+- También rechazó el nacionalismo alemán y el antisemitismo. El nazismo usó su nombre, en parte por las ediciones que hizo su hermana.
+Para la sociedad y la política en la época contemporánea dan más juego **Marx** y **Arendt**.
+? La política de Marx ; La política de Arendt
+# dios en nietzsche; problema de dios en nietzsche; existencia de dios en nietzsche; religion en nietzsche | nietzsche
+- «**Dios ha muerto**» no es una prueba de que no exista: es un **diagnóstico**. Ya no sostiene la verdad, el bien ni el sentido.
+- El hueco que deja es el **nihilismo**: **pasivo**, si te resignas; **activo**, si creas valores.
+- El cristianismo es «platonismo para el pueblo»: promete otro mundo y desprecia este.
+- La salida es crear valores nuevos: la tarea del **superhombre**.
+Para comparar: para Marx la religión es el opio del pueblo; para Kant, Dios es un postulado de la moral.
+? Dios en Marx ; Qué es el nihilismo
+# conocimiento en ortega; realidad en ortega; realidad y conocimiento en ortega; problema del conocimiento en ortega; problema de la realidad en ortega; problema de la realidad y el conocimiento en ortega; teoria del conocimiento de ortega; epistemologia de ortega; ontologia de ortega; metafisica de ortega; conocimiento en ortega y gasset; realidad en ortega y gasset; realidad y conocimiento en ortega y gasset; problema del conocimiento en ortega y gasset; problema de la realidad en ortega y gasset; problema de la realidad y el conocimiento en ortega y gasset; teoria del conocimiento de ortega y gasset; epistemologia de ortega y gasset; ontologia de ortega y gasset; metafisica de ortega y gasset | siglo-xx ortega-zambrano
+- La realidad primera es **mi vida**: yo y mi circunstancia, a la vez.
+- La razón es una función de la vida: **raciovitalismo**. Y como la vida cambia, la razón es **histórica**.
+- Cada persona ve una parte real: es el **perspectivismo**. La verdad completa se logra sumando puntos de vista.
+- Así evita dos errores: el racionalismo olvida la vida y el relativismo olvida la verdad.
+- Las **ideas** se tienen; en las **creencias** se está.
+Para comparar: para Nietzsche no hay hechos puros; para Ortega las perspectivas se completan.
+? El conocimiento en Nietzsche ; El ser humano en Ortega
+# ser humano en ortega; problema del ser humano en ortega; antropologia de ortega; concepcion del ser humano en ortega; hombre en ortega; alma y cuerpo en ortega; ser humano en ortega y gasset; problema del ser humano en ortega y gasset; antropologia de ortega y gasset; concepcion del ser humano en ortega y gasset; hombre en ortega y gasset; alma y cuerpo en ortega y gasset | siglo-xx
+- «Yo soy yo y mi **circunstancia**, y si no la salvo a ella no me salvo yo.» La circunstancia es todo lo que me rodea: cuerpo, familia, idioma, época.
+- La vida no viene hecha: hay que **decidir** en cada momento. Es un quehacer.
+- Más que una naturaleza fija, tenemos **historia**.
+- El **hombre-masa** es quien no se exige nada y cree que todo se le debe.
+Para comparar: Descartes parte de un yo que piensa solo; Ortega, de un yo en su mundo.
+? La política de Ortega ; El conocimiento en Ortega
+# etica de ortega; moral de ortega; problema de la etica en ortega; problema de la moral en ortega; problema de la etica y la moral en ortega; etica y moral en ortega; virtud de ortega; etica de ortega y gasset; moral de ortega y gasset; problema de la etica en ortega y gasset; problema de la moral en ortega y gasset; problema de la etica y la moral en ortega y gasset; etica y moral en ortega y gasset; virtud de ortega y gasset | siglo-xx ortega-zambrano
+Ortega no escribió un tratado de ética, pero de su idea de la vida sale una:
+- Vivir es **elegir**. Nadie puede decidir por mí.
+- Cada persona tiene un proyecto propio, una **vocación**. Ser fiel a ella es vivir con **autenticidad**.
+- Hay que ocuparse también de lo que nos rodea: «si no la salvo a ella no me salvo yo».
+- Lo contrario es el **hombre-masa**, que no se exige nada.
+? El ser humano en Ortega ; La política de Ortega
+# politica de ortega; sociedad en ortega; problema de la politica en ortega; problema de la sociedad en ortega; problema de la sociedad y la politica en ortega; sociedad y politica en ortega; estado en ortega; teoria politica de ortega; politica de ortega y gasset; sociedad en ortega y gasset; problema de la politica en ortega y gasset; problema de la sociedad en ortega y gasset; problema de la sociedad y la politica en ortega y gasset; sociedad y politica en ortega y gasset; estado en ortega y gasset; teoria politica de ortega y gasset | ortega-zambrano
+- En ***La rebelión de las masas*** (1930) describe al **hombre-masa**: no es un pobre ni un obrero, es quien no se exige nada y quiere imponer su opinión.
+- Una sociedad necesita **minorías** que se exijan más. No habla de clases sociales.
+- Critica el fascismo y el bolchevismo, y propone una **Europa unida**.
+- Cada **generación** comparte una sensibilidad, y así cambia la historia.
+Para comparar: Marx explica la sociedad por clases; Ortega, por masas y minorías.
+? La política de Marx ; El ser humano en Ortega
+# dios en ortega; problema de dios en ortega; existencia de dios en ortega; religion en ortega; dios en ortega y gasset; problema de dios en ortega y gasset; existencia de dios en ortega y gasset; religion en ortega y gasset | nietzsche
+Dios no es un tema central en Ortega. Para el problema de Dios en la época contemporánea elige a **Nietzsche** o a **Marx**.
+? Dios en Nietzsche ; Dios en Marx
+# conocimiento en arendt; realidad en arendt; realidad y conocimiento en arendt; problema del conocimiento en arendt; problema de la realidad en arendt; problema de la realidad y el conocimiento en arendt; teoria del conocimiento de arendt; epistemologia de arendt; ontologia de arendt; metafisica de arendt; conocimiento en hannah arendt; realidad en hannah arendt; realidad y conocimiento en hannah arendt; problema del conocimiento en hannah arendt; problema de la realidad en hannah arendt; problema de la realidad y el conocimiento en hannah arendt; teoria del conocimiento de hannah arendt; epistemologia de hannah arendt; ontologia de hannah arendt; metafisica de hannah arendt | arendt
+El conocimiento no es su tema principal. Lo más cercano es una distinción: **conocer** busca la verdad; **pensar** busca el sentido de lo que hacemos (*La vida del espíritu*). No pensar es lo que vio en Eichmann. Para este problema dan más juego Nietzsche, Ortega o Wittgenstein.
+? La ética de Arendt ; El conocimiento en Ortega
+# ser humano en arendt; problema del ser humano en arendt; antropologia de arendt; concepcion del ser humano en arendt; hombre en arendt; alma y cuerpo en arendt; ser humano en hannah arendt; problema del ser humano en hannah arendt; antropologia de hannah arendt; concepcion del ser humano en hannah arendt; hombre en hannah arendt; alma y cuerpo en hannah arendt | arendt
+- En ***La condición humana*** (1958) distingue tres actividades: **labor**, lo que se consume, como hacer pan; **trabajo**, lo que dura, como una mesa; y **acción**, actuar y hablar con los demás.
+- En la acción aparece **quién** es cada cual, y ahí nace la libertad.
+- Somos iguales y a la vez distintos: es la **pluralidad**.
+- **Natalidad**: con cada persona llega alguien capaz de empezar algo nuevo.
+Para comparar: Marx pone el trabajo en el centro; Arendt, la acción.
+? La política de Arendt ; El ser humano en Marx
+# etica de arendt; moral de arendt; problema de la etica en arendt; problema de la moral en arendt; problema de la etica y la moral en arendt; etica y moral en arendt; virtud de arendt; etica de hannah arendt; moral de hannah arendt; problema de la etica en hannah arendt; problema de la moral en hannah arendt; problema de la etica y la moral en hannah arendt; etica y moral en hannah arendt; virtud de hannah arendt | arendt
+- Asiste al juicio de **Eichmann**, que organizaba los trenes hacia los campos. No ve a un monstruo, sino a alguien que **no pensaba** lo que hacía.
+- Lo llama la **banalidad del mal**: se puede hacer un daño enorme sin maldad especial, solo obedeciendo.
+- Por eso pensar y juzgar por uno mismo es una obligación moral. **Obedecer** no quita la responsabilidad.
+Cuidado: banal es quien lo hace, no el daño. Para comparar: Kant también pide atreverse a pensar.
+? La política de Arendt ; La ética de Kant
+# politica de arendt; sociedad en arendt; problema de la politica en arendt; problema de la sociedad en arendt; problema de la sociedad y la politica en arendt; sociedad y politica en arendt; estado en arendt; teoria politica de arendt; politica de hannah arendt; sociedad en hannah arendt; problema de la politica en hannah arendt; problema de la sociedad en hannah arendt; problema de la sociedad y la politica en hannah arendt; sociedad y politica en hannah arendt; estado en hannah arendt; teoria politica de hannah arendt | arendt
+- ***Los orígenes del totalitarismo*** (1951): no es una tiranía más. Quiere controlar también lo que piensas.
+- Crece cuando se rompen los lazos y quedan **masas** de personas aisladas. Usa la **ideología**, la propaganda y el **terror**.
+- Destruye a la persona por pasos: sus **derechos**, su capacidad de obrar bien y lo que la hace única.
+- La política de verdad es la **acción**: hablar y actuar entre iguales. Ahí nace la **libertad**.
+Para comparar: Marx explica el poder por la economía; Arendt, por la acción y la palabra.
+? La ética de Arendt ; La política de Marx
+# ser humano en hobbes; problema del ser humano en hobbes; antropologia de hobbes; concepcion del ser humano en hobbes; hombre en hobbes; alma y cuerpo en hobbes | politica-moderna
+- Somos cuerpos que se mueven por el deseo de vivir y el miedo a morir.
+- Todos queremos lo mismo y nadie es tan fuerte como para estar seguro. De ahí, la **guerra de todos contra todos**: «el hombre es un lobo para el hombre».
+- La razón nos dice que salgamos de ahí con un **pacto**.
+Para comparar: para Rousseau nacemos buenos; para Aristóteles, sociables.
+? La política de Hobbes ; El ser humano en Rousseau
+# politica de hobbes; sociedad en hobbes; problema de la politica en hobbes; problema de la sociedad en hobbes; problema de la sociedad y la politica en hobbes; sociedad y politica en hobbes; estado en hobbes; teoria politica de hobbes | politica-moderna poderes
+- Sin Estado hay **guerra de todos contra todos**: la vida es corta y con miedo.
+- Por eso cada cual pacta y entrega **casi todo** su poder a un **soberano**, a cambio de **seguridad**.
+- El soberano es **absoluto**: dividir el poder devolvería la guerra. *Leviatán*, 1651.
+Para comparar: Locke limita al gobierno y permite rebelarse; en Rousseau el soberano es el pueblo.
+? Diferencia entre Hobbes, Locke y Rousseau ; La política de Locke
+# conocimiento en locke; realidad en locke; realidad y conocimiento en locke; problema del conocimiento en locke; problema de la realidad en locke; problema de la realidad y el conocimiento en locke; teoria del conocimiento de locke; epistemologia de locke; ontologia de locke; metafisica de locke | mente-cuerpo hume
+- Es **empirista**: la mente nace como un **papel en blanco**. No hay ideas innatas.
+- Todo viene de la experiencia, por dos caminos: la **sensación**, de fuera, y la **reflexión**, de dentro.
+- Con ideas **simples** formamos las **complejas**.
+Para comparar: Descartes defiende ideas innatas; Hume llevará el empirismo más lejos.
+? El conocimiento en Hume ; Diferencia entre racionalismo y empirismo
+# politica de locke; sociedad en locke; problema de la politica en locke; problema de la sociedad en locke; problema de la sociedad y la politica en locke; sociedad y politica en locke; estado en locke; teoria politica de locke | politica-moderna poderes
+- Sin Estado ya tenemos **derechos naturales**: vida, libertad y propiedad. Falta un juez imparcial.
+- El pacto crea un gobierno para **protegerlos**. Solo se le da el poder de hacer leyes y castigar.
+- Si rompe el trato, hay **derecho a la rebelión**.
+- De aquí salen el **liberalismo** y la separación de poderes.
+Para comparar: Hobbes entrega casi todo el poder; Marx ve en la propiedad el origen del conflicto.
+? Diferencia entre Hobbes, Locke y Rousseau ; La política de Rousseau
+# ser humano en rousseau; problema del ser humano en rousseau; antropologia de rousseau; concepcion del ser humano en rousseau; hombre en rousseau; alma y cuerpo en rousseau | politica-moderna primer-feminismo
+- En el estado de naturaleza el ser humano es **bueno**: no quiere hacer daño ni manda sobre nadie.
+- La **propiedad** trae la envidia y la desigualdad: la sociedad lo estropea.
+- No propone volver atrás, sino un nuevo **contrato** y una nueva **educación**, en el *Emilio*.
+Wollstonecraft le reprochó que en esa educación dejara a las mujeres en segundo plano. Para comparar: Hobbes nos ve en guerra por naturaleza.
+? La política de Rousseau ; El ser humano en Hobbes
+# politica de rousseau; sociedad en rousseau; problema de la politica en rousseau; problema de la sociedad en rousseau; problema de la sociedad y la politica en rousseau; sociedad y politica en rousseau; estado en rousseau; teoria politica de rousseau | politica-moderna poderes
+- La **propiedad** privada trajo la **desigualdad**, y los pactos de antes solo la protegían.
+- El nuevo **contrato**: cada cual se une a todos y obedece solo a la ley que **entre todos** se dan. Así sigue siendo libre.
+- Manda la **voluntad general**, lo que conviene a todos. No es la suma de lo que quiere cada uno.
+- La **soberanía** es del pueblo. De aquí salen ideas de la democracia moderna.
+Para comparar: Hobbes da el poder a un soberano absoluto; Locke, a un gobierno limitado.
+? Diferencia entre Hobbes, Locke y Rousseau ; Voluntad general
+# ser humano en sartre; problema del ser humano en sartre; antropologia de sartre; concepcion del ser humano en sartre; hombre en sartre; alma y cuerpo en sartre | existencialismo libertad-beauvoir
+- **La existencia precede a la esencia**: primero existes y después te haces, con lo que eliges. Un cortapapeles es al revés.
+- Estamos **condenados a ser libres**: no elegir también es elegir.
+- Esa responsabilidad da **angustia**. Fingir que no hay elección es **mala fe**.
+Para comparar: Aristóteles cree que hay una naturaleza humana.
+? La ética de Sartre ; El ser humano en Beauvoir
+# etica de sartre; moral de sartre; problema de la etica en sartre; problema de la moral en sartre; problema de la etica y la moral en sartre; etica y moral en sartre; virtud de sartre | libertad-beauvoir existencialismo
+- No hay valores escritos en ningún sitio: los pone cada cual al **elegir**.
+- Por eso somos **responsables** de lo que hacemos, sin excusas. Al elegir, propongo un modelo para todos.
+- Escudarse en el carácter, el oficio o las órdenes es **mala fe**.
+Para comparar: Kant también une libertad y ley, pero cree que el deber es igual para todos.
+? El ser humano en Sartre ; La ética de Kant
+# dios en sartre; problema de dios en sartre; existencia de dios en sartre; religion en sartre | existencialismo
+- Su existencialismo es **ateo**. Si no hay Dios, nadie ha pensado de antemano qué es el ser humano.
+- Por eso la existencia va antes que la esencia, y cada cual es **responsable** de lo que hace consigo.
+Para comparar: Nietzsche también saca consecuencias de la muerte de Dios. Marx ve en la religión un consuelo.
+? Dios en Nietzsche ; El ser humano en Sartre
+# ser humano en beauvoir; problema del ser humano en beauvoir; antropologia de beauvoir; concepcion del ser humano en beauvoir; hombre en beauvoir; alma y cuerpo en beauvoir; ser humano en simone de beauvoir; problema del ser humano en simone de beauvoir; antropologia de simone de beauvoir; concepcion del ser humano en simone de beauvoir; hombre en simone de beauvoir; alma y cuerpo en simone de beauvoir | libertad-beauvoir
+- «**No se nace mujer: se llega a serlo**.» Lo que se espera de una mujer lo enseña la sociedad, no la biología. *El segundo sexo*, 1949.
+- El varón se ha tomado como lo normal, y la mujer como **lo Otro**.
+- Es existencialista: somos libres, pero esa libertad necesita condiciones, como educación y trabajo.
+Para comparar: Sartre habla de una libertad de todos; Beauvoir muestra que no todos parten del mismo sitio.
+? El ser humano en Sartre ; Mujeres filósofas
+# etica de epicuro; moral de epicuro; problema de la etica en epicuro; problema de la moral en epicuro; problema de la etica y la moral en epicuro; etica y moral en epicuro; virtud de epicuro; etica de los epicureos; moral de los epicureos; problema de la etica en los epicureos; problema de la moral en los epicureos; problema de la etica y la moral en los epicureos; etica y moral en los epicureos; virtud de los epicureos | helenismo estoicos
+- El fin es la felicidad, y se alcanza con el **placer**, entendido como que no falte ni duela nada.
+- No todos los placeres valen: hay que calcular. Se eligen los **naturales y necesarios**, que son fáciles de conseguir.
+- La meta es la **ataraxia**, la calma del alma.
+- Para llegar hay que perder cuatro miedos: a los dioses, a la muerte, al dolor y a no alcanzar la felicidad.
+Para comparar: los estoicos buscan la virtud, no el placer.
+? Diferencia entre estoicos y epicúreos ; La ética de Aristóteles
+# etica de los estoicos; moral de los estoicos; problema de la etica en los estoicos; problema de la moral en los estoicos; problema de la etica y la moral en los estoicos; etica y moral en los estoicos; virtud de los estoicos; etica de el estoicismo; moral de el estoicismo; problema de la etica en el estoicismo; problema de la moral en el estoicismo; problema de la etica y la moral en el estoicismo; etica y moral en el estoicismo; virtud de el estoicismo | estoicos helenismo
+- El mundo sigue un orden racional. Vivir bien es vivir **de acuerdo con la naturaleza** y la razón.
+- Unas cosas dependen de ti y otras no: ocúpate de las primeras y acepta las demás.
+- La meta es la **apatía**: que las pasiones no manden.
+- La **virtud** basta para ser feliz, seas esclavo, como Epicteto, o emperador, como Marco Aurelio.
+Para comparar: Epicuro busca el placer tranquilo.
+? Diferencia entre estoicos y epicúreos ; La ética de Epicuro
 @ fisica
+# como se corrige la miopia; correccion de la miopia; que es la miopia; miopia; lente para la miopia; que lente corrige la miopia | ojo-espejos
+La **miopía** es ver mal **de lejos**: el ojo es demasiado largo o converge demasiado, y la imagen se forma **delante** de la retina.
+Se corrige con una lente **divergente** (potencia negativa), que separa un poco los rayos antes de entrar y lleva la imagen a la retina.
+# como se corrige la hipermetropia; correccion de la hipermetropia; que es la hipermetropia; hipermetropia; lente para la hipermetropia; que lente corrige la hipermetropia | ojo-espejos
+La **hipermetropía** es ver mal **de cerca**: el ojo es corto o converge poco, y la imagen se formaría **detrás** de la retina.
+Se corrige con una lente **convergente** (potencia positiva), que junta los rayos antes de entrar.
+# como se corrige la presbicia; correccion de la presbicia; que es la presbicia; presbicia; vista cansada; que es la vista cansada | ojo-espejos
+La **presbicia**, o vista cansada, llega con la edad: el cristalino pierde flexibilidad y ya no enfoca **de cerca**. Se corrige con lentes **convergentes** para leer.
+# como se corrige el astigmatismo; correccion del astigmatismo; que es el astigmatismo; astigmatismo | ojo-espejos
+El **astigmatismo** viene de una córnea que no se curva igual en todas las direcciones: un punto se ve como una línea o un borrón. Se corrige con lentes **cilíndricas**.
+# diferencia entre campo y potencial gravitatorio; campo y potencial gravitatorio; diferencia entre campo gravitatorio y potencial gravitatorio | potencial-gravitatorio campo-gravitatorio
+| | Campo $\vec g$ | Potencial $V$ |
+| Qué dice | La fuerza sobre cada kilo | La energía de cada kilo |
+| Qué es | Un vector | Un número, siempre negativo |
+| De una masa | $g=\dfrac{G\,M}{r^2}$ | $V=-\dfrac{G\,M}{r}$ |
+| Unidad | N/kg | J/kg |
+| Varias masas | Se suman como flechas | Se suman como números |
+# energia de un oscilador; energia de un oscilador armonico; energia de un mas; energia del mas; energia mecanica de un oscilador; energia en el movimiento armonico simple; energia cinetica y potencial en un mas | energia-mas
+La energía mecánica **no cambia**, si no hay rozamiento: va pasando de una forma a otra.
+- Potencial: $E_p=\tfrac12\,k\,x^2$. Máxima en los extremos.
+- Cinética: $E_c=\tfrac12\,k\,(A^2-x^2)$. Máxima en el centro.
+- Total: $E=\tfrac12\,k\,A^2$, con $k=m\,\omega^2$.
+Si doblas la amplitud, la energía se multiplica por **cuatro**.
 # diferencia entre velocidad y aceleracion; velocidad y aceleracion; que es la aceleracion | energia-orbital
 - **Velocidad**: cuánto cambia la posición en cada segundo, y hacia dónde. Se mide en m/s.
 - **Aceleración**: cuánto cambia la velocidad en cada segundo. Se mide en m/s².
@@ -1186,6 +2196,47 @@ $E_p=\dfrac12 k\,x^2$, con $k$ en N/m y $x$ lo que se ha estirado o encogido, en
 5. Número **con unidad**, y con dirección si es un vector.
 6. ¿Tiene sentido? Un satélite no va a 3 m/s.
 @ quimica
+# propiedades de los compuestos ionicos; caracteristicas de los compuestos ionicos; propiedades del enlace ionico; propiedades de los solidos ionicos; caracteristicas del enlace ionico; propiedades de las sustancias ionicas | enlace fuerzas-solidos
+- **Funden a temperatura alta**: hay que separar iones que se atraen mucho.
+- **Duros pero frágiles**: un golpe desplaza una capa, quedan juntos iones del mismo signo y se repelen.
+- **Conducen fundidos o disueltos**, porque los iones se mueven. En sólido, no: están fijos en la red.
+- Muchos **se disuelven en agua**, que rodea cada ion.
+Cuanto mayor es la carga y menor el tamaño de los iones, más energía de red y más alto el punto de fusión: el MgO funde mucho más tarde que el NaCl.
+# propiedades de los compuestos covalentes; caracteristicas de los compuestos covalentes; propiedades del enlace covalente; caracteristicas del enlace covalente; propiedades de las sustancias covalentes; propiedades de las sustancias moleculares; propiedades de los compuestos moleculares | enlace fuerzas-solidos
+Hay dos clases, y se comportan al revés:
+| | Moleculares | Redes covalentes |
+| Ejemplos | Agua, CO₂, yodo, azúcar | Diamante, sílice, grafito |
+| Qué se rompe al fundir | Fuerzas entre moléculas, flojas | Enlaces covalentes, muy fuertes |
+| Punto de fusión | Bajo | Altísimo |
+| Dureza | Blandos | Muy duros (el grafito, blando: va en capas) |
+| ¿Conducen? | No | No, salvo el grafito |
+Las moléculas polares se disuelven en agua; las apolares, en disolventes como el hexano.
+# propiedades de los metales; caracteristicas de los metales; propiedades del enlace metalico; caracteristicas del enlace metalico; propiedades de los compuestos metalicos; propiedades de los solidos metalicos | fuerzas-solidos enlace
+Todas salen del **mar de electrones**, que no son de ningún átomo:
+- **Conducen** la electricidad y el calor: los electrones se mueven por toda la pieza.
+- **Dúctiles y maleables**: si una capa de iones se desplaza, los electrones siguen uniéndola.
+- **Brillo**: sus electrones absorben la luz y la devuelven.
+- **Punto de fusión** casi siempre alto, y más cuantos más electrones pone cada átomo. El mercurio es líquido a temperatura ambiente.
+# por que el i2 es solido y el cl2 gas; por que el yodo es solido y el cloro gas; por que el i2 es solido y el f2 gas; por que el yodo es solido; por que el i2 es solido | intermoleculares
+Los dos son moléculas **apolares**, así que solo se atraen por **fuerzas de London**.
+- El I₂ es mucho mayor y tiene más electrones: su nube se deforma con facilidad y las fuerzas de London son más fuertes.
+- El Cl₂ es pequeño: se atraen poco, y a temperatura ambiente ya está en gas.
+En medio queda el Br₂, que es líquido.
+# por que el nacl tiene un punto de fusion alto; por que los compuestos ionicos tienen un punto de fusion alto; por que el nacl funde a tanta temperatura; por que funden tan tarde los compuestos ionicos; punto de fusion de los compuestos ionicos; que es la energia de red; de que depende la energia de red | enlace fuerzas-solidos
+Porque para fundirlo hay que separar iones de carga contraria, y cada uno está sujeto a todos sus vecinos. Esa fuerza se mide con la **energía de red**: la que se libera al formar un mol de cristal desde sus iones en gas.
+- Crece con la **carga** de los iones: MgO, con 2+ y 2−, funde mucho más tarde que NaCl.
+- Crece si los iones son **pequeños**: NaF funde más tarde que NaI.
+El NaCl funde a unos 801 °C.
+# por que el agua hierve a mas temperatura que el h2s; punto de ebullicion del h2o y el h2s; por que el h2o es liquida y el h2s gas; por que el agua es liquida y el h2s gas; por que el agua tiene mayor punto de ebullicion que el h2s | intermoleculares
+El **agua** forma **enlaces de hidrógeno**, porque su hidrógeno va unido a oxígeno, que es pequeño y muy electronegativo. El **H₂S** no: el azufre atrae menos los electrones, y entre sus moléculas solo hay fuerzas de London y dipolo-dipolo.
+- H₂O: hierve a 100 °C.
+- H₂S: hierve a unos −60 °C, aunque su molécula pesa casi el doble.
+# como se sabe si una reaccion redox es espontanea; cuando es espontanea una reaccion redox; espontaneidad de una redox; es espontanea la reaccion redox; como saber si una redox es espontanea; como saber si una pila funciona | pilas
+Con los **potenciales estándar** de reducción:
+1. Escribe las dos semirreacciones y mira quién se **reduce** y quién se **oxida**.
+2. Resta: $E^\circ=E^\circ_{\text{cátodo}}-E^\circ_{\text{ánodo}}$. El cátodo es donde se reduce.
+3. Si sale **positivo**, es **espontánea**, porque $\Delta G^\circ=-nFE^\circ$ es negativa. Si sale negativo, lo espontáneo es lo contrario.
+Atajo: el de **mayor** potencial se reduce y oxida al otro.
 # hibridacion del carbono; hibridacion del carbono en el eteno; hibridacion sp sp2 y sp3; hibridacion sp3 sp2 sp; hibridacion del eteno; hibridacion del metano; hibridacion del etino; tipos de hibridacion | geometria
 | Molécula | Hibridación del carbono | Forma y ángulo | Enlaces |
 | Metano, $\mathrm{CH_4}$ | $sp^3$ | Tetraedro, 109,5° | Cuatro sencillos |
@@ -1544,7 +2595,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 | ADN polimerasa | Añade nucleótidos en sentido 5′→3′ y corrige errores |
 | Ligasa | Une los fragmentos de Okazaki |
 Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas las dos hebras.
-# factores que afectan a las enzimas; factores que influyen en la actividad enzimatica; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
+# factores que afectan a las enzimas; factores que influyen en la actividad enzimatica; factores que afectan a la actividad enzimatica; factores que modifican la actividad enzimatica; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
 - **Temperatura**: sube la velocidad hasta un óptimo; después la enzima se desnaturaliza.
 - **pH**: cada enzima tiene el suyo.
 - **Sustrato**: sube la velocidad hasta que todas las enzimas están ocupadas.
@@ -1646,6 +2697,248 @@ Sus carbonos están **más reducidos**: llevan más hidrógenos y sueltan más e
 4. Saca los **gametos** y haz el cuadro.
 5. Da las proporciones de **genotipo y fenotipo**, por separado.
 Si en hombres y mujeres sale distinto, piensa en el **X**.
+# funcion de sales minerales; para que sirve sales minerales; tipos de sales minerales; clases de sales minerales | biomoleculas
+- **Precipitadas**, sólidas: dan dureza. Fosfato y carbonato de calcio en huesos, dientes y conchas.
+- **Disueltas**, en forma de iones: regulan la **ósmosis** y el **pH**, y hacen posibles el impulso nervioso (Na⁺ y K⁺) y la contracción del músculo (Ca²⁺).
+- **Unidas a otras moléculas**: el hierro en la hemoglobina, el magnesio en la clorofila.
+# funcion de glucidos; para que sirve glucidos; funcion de hidratos de carbono; para que sirve hidratos de carbono; funcion de carbohidratos; para que sirve carbohidratos | glucidos-lipidos
+- **Energía**: la glucosa es el combustible más usado. Se guarda como **almidón** en las plantas y como **glucógeno** en los animales.
+- **Estructura**: la **celulosa** de la pared vegetal y la **quitina** de insectos y hongos. La ribosa y la desoxirribosa forman parte del ARN y del ADN.
+- **Reconocimiento**: los de la cara externa de la membrana identifican a la célula, como en los grupos sanguíneos.
+# estructura de glucidos; partes de glucidos; estructura de hidratos de carbono; partes de hidratos de carbono; estructura de carbohidratos; partes de carbohidratos | glucidos-lipidos
+- Llevan carbono, hidrógeno y oxígeno. La pieza es el **monosacárido**, como la glucosa, que en agua se cierra en anillo.
+- Dos se unen con un enlace **O-glucosídico** y sueltan una molécula de agua: es un **disacárido**.
+- Muchos en cadena forman un **polisacárido**. Con enlaces alfa sirve de reserva (almidón, glucógeno); con enlaces beta, de estructura (celulosa).
+# funcion de monosacaridos; para que sirve monosacaridos; estructura de monosacaridos; partes de monosacaridos; tipos de monosacaridos; clases de monosacaridos | glucidos-lipidos
+- **Estructura**: de tres a siete carbonos, con varios grupos −OH y un grupo aldehído (**aldosas**) o cetona (**cetosas**). En agua, los de cinco y seis carbonos se cierran en anillo.
+- **Tipos**, por sus carbonos: **triosas**; **pentosas**, como la ribosa y la desoxirribosa; **hexosas**, como la glucosa, la fructosa y la galactosa.
+- **Función**: dan energía rápida y son las piezas de los demás glúcidos y de los ácidos nucleicos.
+# funcion de disacaridos; para que sirve disacaridos; estructura de disacaridos; partes de disacaridos; tipos de disacaridos; clases de disacaridos | glucidos-lipidos
+Dos monosacáridos unidos por un enlace **O-glucosídico**. Son dulces y se disuelven en agua.
+| Disacárido | Está hecho de | Dónde |
+| Sacarosa | Glucosa y fructosa | Azúcar de mesa; viaja por la savia |
+| Lactosa | Glucosa y galactosa | La leche |
+| Maltosa | Glucosa y glucosa | Cereal germinado |
+Sirven para dar energía rápida y para transportar azúcar.
+# funcion de polisacaridos; para que sirve polisacaridos; estructura de polisacaridos; partes de polisacaridos; tipos de polisacaridos; clases de polisacaridos | glucidos-lipidos
+Muchos monosacáridos en cadena. No son dulces ni se disuelven bien.
+| Polisacárido | Enlaces | Función |
+| Almidón | Alfa | Reserva en plantas |
+| Glucógeno | Alfa, muy ramificado | Reserva en animales: hígado y músculo |
+| Celulosa | Beta, en fibras | Pared de las células vegetales |
+| Quitina | Beta | Esqueleto de insectos y pared de hongos |
+Los animales no podemos romper los enlaces beta de la celulosa: es la fibra.
+# funcion de lipidos; para que sirve lipidos | glucidos-lipidos
+- **Reserva de energía**: las grasas dan unas 9 kcal por gramo, más del doble que los glúcidos.
+- **Estructura**: los **fosfolípidos** y el **colesterol** forman las membranas.
+- **Protección**: aíslan del frío, amortiguan golpes y las **ceras** impermeabilizan hojas y plumas.
+- **Regulación**: hormonas como las sexuales y el cortisol, y vitaminas como la A y la D.
+# estructura de lipidos; partes de lipidos | glucidos-lipidos
+No tienen una estructura común. Lo que comparten es que **no se disuelven en agua** y sí en disolventes orgánicos.
+- **Ácidos grasos**: una cadena larga de carbonos con un grupo ácido. **Saturados**, sin dobles enlaces; **insaturados**, con alguno.
+- **Grasas**: glicerina con tres ácidos grasos, unidos por enlaces **éster**.
+- **Fosfolípidos**: glicerina, dos ácidos grasos y un fosfato. La cabeza quiere agua y las colas no: son **anfipáticos**.
+- **Esteroides**: cuatro anillos, como el colesterol.
+# funcion de trigliceridos; para que sirve trigliceridos; estructura de trigliceridos; partes de trigliceridos; tipos de trigliceridos; clases de trigliceridos; funcion de grasas; para que sirve grasas; estructura de grasas; partes de grasas; tipos de grasas; clases de grasas | glucidos-lipidos
+- **Estructura**: una **glicerina** y tres **ácidos grasos**, unidos por tres enlaces **éster**. Al formarse sueltan tres moléculas de agua.
+- **Función**: reserva de energía, aislante del frío y protección contra golpes.
+- **Tipos**: con ácidos grasos **saturados**, sólidas a temperatura ambiente (sebo, manteca); con **insaturados**, líquidas (aceites).
+Con una base fuerte dan jabón: **saponificación**.
+# funcion de fosfolipidos; para que sirve fosfolipidos; estructura de fosfolipidos; partes de fosfolipidos | glucidos-lipidos membrana
+- **Estructura**: glicerina, dos ácidos grasos y un grupo **fosfato** unido a un alcohol.
+- La cabeza, con el fosfato, se lleva bien con el agua; las dos colas la evitan. Son **anfipáticos**.
+- **Función**: en agua se colocan solos en **bicapa**, con las colas hacia dentro. Así se forman las membranas.
+# funcion de esteroides; para que sirve esteroides; estructura de esteroides; partes de esteroides; tipos de esteroides; clases de esteroides; funcion de colesterol; para que sirve colesterol; estructura de colesterol; partes de colesterol; tipos de colesterol; clases de colesterol | glucidos-lipidos
+- **Estructura**: cuatro **anillos** de carbono unidos. No llevan ácidos grasos: son insaponificables.
+- **Colesterol**: da firmeza a la membrana de las células animales, y de él salen los demás.
+- **Hormonas**: testosterona, estrógenos, progesterona y cortisol.
+- **Otros**: la vitamina D y las sales biliares, que ayudan a digerir las grasas.
+# funcion de proteinas; para que sirve proteinas | proteinas
+- **Enzimática**: aceleran reacciones. Amilasa.
+- **Estructural**: colágeno en la piel y el hueso, queratina en el pelo.
+- **Transporte**: la hemoglobina lleva oxígeno.
+- **Defensa**: los anticuerpos.
+- **Hormonal**: la insulina.
+- **Movimiento**: la actina y la miosina del músculo.
+- **Reserva**: la ovoalbúmina de la clara de huevo.
+La función depende de la **forma**: si se desnaturaliza, la pierde.
+# tipos de proteinas; clases de proteinas | proteinas
+- **Holoproteínas**: solo aminoácidos. **Fibrosas**, alargadas y resistentes, como el colágeno y la queratina; **globulares**, redondeadas y solubles, como las albúminas.
+- **Heteroproteínas**: llevan además otra parte. Glucoproteínas (azúcar), lipoproteínas (lípido), nucleoproteínas (ácido nucleico) o con un grupo con metal, como la **hemoglobina**.
+# funcion de aminoacidos; para que sirve aminoacidos; estructura de aminoacidos; partes de aminoacidos; tipos de aminoacidos; clases de aminoacidos | proteinas
+- **Estructura**: un carbono unido a cuatro cosas: un grupo **amino** (−NH₂), un grupo **ácido** (−COOH), un hidrógeno y un **radical R**, que es lo que cambia.
+- **Tipos**, según el radical: apolares, polares sin carga, ácidos y básicos. En las proteínas hay **20**.
+- Los **esenciales** no los sabes fabricar: hay que comerlos.
+- **Función**: son las piezas de las proteínas. Se unen por enlace **peptídico**, soltando agua.
+Son **anfóteros**: actúan como ácido o como base según el pH.
+# funcion de acidos nucleicos; para que sirve acidos nucleicos; estructura de acidos nucleicos; partes de acidos nucleicos; tipos de acidos nucleicos; clases de acidos nucleicos | enzimas genetica-molecular
+- **Estructura**: cadenas de **nucleótidos**. Cada uno lleva un **fosfato**, un **azúcar** de cinco carbonos y una **base** nitrogenada. Se unen por enlaces **fosfodiéster**.
+- **Tipos**: **ADN**, con desoxirribosa y timina, casi siempre de dos cadenas; **ARN**, con ribosa y uracilo, casi siempre de una.
+- **Función**: el ADN **guarda** la información y la pasa a las células hijas; el ARN la **usa** para fabricar proteínas.
+# estructura de adn; partes de adn; estructura de dna; partes de dna | genetica-molecular
+- **Doble hélice**: dos cadenas enrolladas. La propusieron Watson y Crick en 1953, con los datos de Rosalind Franklin.
+- Por fuera van el azúcar (**desoxirribosa**) y el **fosfato**; por dentro, las **bases**.
+- Son **complementarias**: A con T, por dos puentes de hidrógeno; G con C, por tres.
+- Son **antiparalelas**: una va de 5′ a 3′ y la otra, de 3′ a 5′.
+- En eucariotas se enrolla sobre **histonas** (nucleosomas) y se pliega hasta formar el cromosoma. En bacterias es circular.
+# funcion de adn; para que sirve adn; funcion de dna; para que sirve dna | genetica-molecular
+- **Guarda** las instrucciones de la célula: el orden de sus bases es el mensaje.
+- **Se copia** antes de cada división (replicación), y así pasa a las células hijas.
+- **Dirige** la fabricación de proteínas: un gen se copia en ARN mensajero y el ribosoma lo traduce.
+- **Cambia** de vez en cuando (mutación), y de ahí sale la variedad con la que trabaja la evolución.
+# funcion de arn; para que sirve arn; estructura de arn; partes de arn; funcion de rna; para que sirve rna; estructura de rna; partes de rna | genetica-molecular expresion
+- **Estructura**: una sola cadena de nucleótidos con **ribosa** y las bases A, G, C y **uracilo** en vez de timina. Puede plegarse sobre sí misma, como el ARNt, en forma de trébol.
+- **ARN mensajero**: lleva la copia de un gen al ribosoma.
+- **ARN transferente**: trae cada aminoácido y lee el codón con su anticodón.
+- **ARN ribosómico**: forma el ribosoma y une los aminoácidos.
+En algunos virus es el material genético.
+# diferencia entre adn y el arn; diferencias entre adn y el arn; en que se diferencian adn y el arn; comparar adn y el arn; diferencia entre adn y arn; diferencias entre adn y arn; en que se diferencian adn y arn; comparar adn y arn; diferencia entre dna y rna; diferencias entre dna y rna; en que se diferencian dna y rna; comparar dna y rna | genetica-molecular
+| | ADN | ARN |
+| Azúcar | Desoxirribosa | Ribosa |
+| Bases | A, G, C y **timina** | A, G, C y **uracilo** |
+| Cadenas | Dos, en doble hélice | Casi siempre una |
+| Dónde | Núcleo; también mitocondrias y cloroplastos | Se hace en el núcleo y trabaja en el citoplasma |
+| Función | Guarda la información | La lleva y la usa para hacer proteínas |
+| Dura | Mucho, es estable | Poco |
+# funcion de atp; para que sirve atp; estructura de atp; partes de atp | metabolismo respiracion
+- **Estructura**: es un nucleótido: **adenina**, **ribosa** y tres **fosfatos**.
+- **Función**: es la moneda de energía de la célula. Al soltar un fosfato pasa a **ADP** y libera energía para moverse, transportar y construir.
+- **Cómo se hace**: con la energía de una reacción (**a nivel de sustrato**), en la membrana de la mitocondria (**fosforilación oxidativa**) o en los tilacoides con luz (**fotofosforilación**).
+No se guarda: se gasta y se rehace sin parar.
+# funcion de enzimas; para que sirve enzimas; estructura de enzimas; partes de enzimas; tipos de enzimas; clases de enzimas | enzimas
+- **Función**: aceleran las reacciones porque bajan su **energía de activación**. No se gastan y no cambian el resultado.
+- **Estructura**: casi todas son proteínas. El sustrato encaja en el **centro activo**. Algunas necesitan ayuda: un ion (**cofactor**) o una molécula orgánica (**coenzima**, como el NAD⁺).
+- **Encaje**: llave y cerradura, o **ajuste inducido**, donde el centro activo se adapta.
+- **Tipos**, por lo que hacen: oxidorreductasas, transferasas, hidrolasas, liasas, isomerasas y ligasas.
+# funcion de vitaminas; para que sirve vitaminas; tipos de vitaminas; clases de vitaminas | enzimas
+- **Función**: en cantidades muy pequeñas, muchas actúan como **coenzimas** o las forman. Casi todas hay que comerlas.
+- **Hidrosolubles**: las del grupo **B** y la **C**. Lo que sobra sale por la orina.
+- **Liposolubles**: **A, D, E y K**. Se guardan en la grasa, así que el exceso puede ser tóxico.
+Su falta causa enfermedades: escorbuto (C), raquitismo (D), ceguera nocturna (A).
+# funcion de membrana; para que sirve membrana; estructura de membrana; partes de membrana; funcion de membrana plasmatica; para que sirve membrana plasmatica; estructura de membrana plasmatica; partes de membrana plasmatica; funcion de membrana celular; para que sirve membrana celular; estructura de membrana celular; partes de membrana celular | membrana
+**Estructura**, el modelo de **mosaico fluido** (Singer y Nicolson, 1972):
+- Una **bicapa** de fosfolípidos, con las cabezas hacia el agua y las colas hacia dentro.
+- **Proteínas** que la atraviesan (integrales) o van pegadas (periféricas), y se mueven.
+- **Colesterol**, en las células animales, que le da firmeza.
+- **Azúcares** solo por fuera: el glucocálix.
+**Función**: separa la célula del exterior, decide qué entra y qué sale (**permeabilidad selectiva**), recibe señales y permite que las células se reconozcan.
+# estructura de mitocondria; partes de mitocondria | respiracion celula
+- **Membrana externa**, lisa.
+- **Membrana interna**, con pliegues, las **crestas**: ahí están la cadena respiratoria y la ATP sintasa.
+- **Espacio intermembrana**: donde se acumulan los protones.
+- **Matriz**: el interior. Ahí ocurre el ciclo de **Krebs**, y hay **ADN circular** y **ribosomas 70S** propios.
+Ese ADN y esos ribosomas son pruebas de que viene de una bacteria.
+# funcion de cloroplasto; para que sirve cloroplasto; estructura de cloroplasto; partes de cloroplasto | fotosintesis
+**Función**: hacer la **fotosíntesis**: azúcares y oxígeno a partir de luz, agua y CO₂.
+**Estructura**:
+- **Doble membrana**.
+- **Tilacoides**: sacos apilados en **grana**. Llevan la **clorofila**, y ahí ocurre la fase **luminosa**.
+- **Estroma**: el líquido que los rodea. Ahí ocurre el ciclo de **Calvin**, con la enzima RuBisCO.
+- **ADN circular** y ribosomas **70S** propios, como una bacteria.
+# funcion de nucleo; para que sirve nucleo; estructura de nucleo; partes de nucleo; funcion de nucleo celular; para que sirve nucleo celular; estructura de nucleo celular; partes de nucleo celular; funcion de nucleo de la celula; para que sirve nucleo de la celula; estructura de nucleo de la celula; partes de nucleo de la celula | celula
+**En la célula**:
+- **Envoltura nuclear**: doble membrana con **poros**, por donde sale el ARN y entran proteínas.
+- **Cromatina**: el ADN enrollado sobre histonas. Al dividirse la célula se convierte en cromosomas.
+- **Nucléolo**: fabrica las piezas de los ribosomas.
+- **Función**: guardar el ADN. Ahí se copia (**replicación**) y pasa a ARN (**transcripción**).
+Si preguntas por el núcleo del **átomo**: son protones y neutrones unidos por la interacción nuclear fuerte.
+# funcion de nucleolo; para que sirve nucleolo; estructura de nucleolo; partes de nucleolo | celula
+Una zona densa dentro del núcleo, **sin membrana**.
+- **Función**: fabrica el **ARN ribosómico** y monta las dos **subunidades** de los ribosomas, que salen por los poros.
+- Desaparece al dividirse la célula y vuelve a formarse al final.
+# estructura de ribosomas; partes de ribosomas; tipos de ribosomas; clases de ribosomas; estructura de ribosoma; partes de ribosoma; tipos de ribosoma; clases de ribosoma | celula expresion
+- **Estructura**: **ARN ribosómico** y proteínas, en dos **subunidades**, una grande y otra pequeña. **No tiene membrana**.
+- **Tipos**: **70S** en bacterias, mitocondrias y cloroplastos; **80S** en el citoplasma de las eucariotas.
+- **Dónde**: libres en el citosol o pegados al retículo rugoso.
+Por esa diferencia, algunos antibióticos atacan los de las bacterias y no los tuyos.
+# funcion de reticulo endoplasmatico; para que sirve reticulo endoplasmatico; estructura de reticulo endoplasmatico; partes de reticulo endoplasmatico; tipos de reticulo endoplasmatico; clases de reticulo endoplasmatico; funcion de reticulo; para que sirve reticulo; estructura de reticulo; partes de reticulo; tipos de reticulo; clases de reticulo | celula
+Una red de sacos y tubos de membrana unida a la del núcleo.
+- **Rugoso**: lleva **ribosomas**. Fabrica, pliega y mete en su interior las **proteínas** que irán a la membrana, a otros orgánulos o fuera.
+- **Liso**: sin ribosomas. Fabrica **lípidos**, elimina **tóxicos** (mucho en el hígado) y guarda calcio en el músculo.
+De ahí salen vesículas hacia el aparato de Golgi.
+# estructura de aparato de golgi; partes de aparato de golgi; estructura de golgi; partes de golgi | celula
+- Una pila de **sacos aplanados** (cisternas). La cara **cis**, de entrada, recibe vesículas del retículo; la cara **trans**, de salida, las reparte.
+- Por el camino las proteínas y los lípidos se modifican, se marcan y se empaquetan.
+- Las vesículas van a la membrana, fuera de la célula o se convierten en **lisosomas**.
+# funcion de lisosomas; para que sirve lisosomas; estructura de lisosomas; partes de lisosomas | celula
+- **Estructura**: bolsas con **enzimas digestivas** y pH **ácido** dentro. Se forman en el aparato de Golgi.
+- **Función**: digieren lo que entra en la célula (**heterofagia**) y sus propias piezas viejas (**autofagia**).
+Si se rompieran, el pH del citosol frenaría sus enzimas.
+# funcion de vacuolas; para que sirve vacuolas; estructura de vacuolas; partes de vacuolas; funcion de vacuola; para que sirve vacuola; estructura de vacuola; partes de vacuola | celula tipos-celula
+- **Estructura**: una bolsa de membrana. En la célula **vegetal** hay una muy grande que ocupa casi todo; en la animal, varias pequeñas.
+- **Función**: guarda agua, nutrientes, pigmentos y desechos, y mantiene la planta firme gracias a la **turgencia**.
+# funcion de pared celular; para que sirve pared celular; estructura de pared celular; partes de pared celular; tipos de pared celular; clases de pared celular | tipos-celula bacterias
+- **Función**: da forma, protege y evita que la célula **estalle** al entrar agua por ósmosis. Deja pasar casi todo: quien elige es la membrana.
+| Quién | Está hecha de |
+| Plantas | **Celulosa** |
+| Hongos | **Quitina** |
+| Bacterias | **Peptidoglucano** |
+| Animales | No tienen |
+# funcion de citoesqueleto; para que sirve citoesqueleto; estructura de citoesqueleto; partes de citoesqueleto; tipos de citoesqueleto; clases de citoesqueleto | celula
+Una red de hilos de proteína por todo el citoplasma. Hay tres:
+- **Microfilamentos**, de **actina**: forma, contracción y movimiento de la célula.
+- **Filamentos intermedios**, como la queratina: resistencia.
+- **Microtúbulos**, de **tubulina**: caminos para mover orgánulos; forman el **huso** al dividirse y el interior de cilios y flagelos.
+# funcion de centriolos; para que sirve centriolos; estructura de centriolos; partes de centriolos; funcion de centrosoma; para que sirve centrosoma; estructura de centrosoma; partes de centrosoma | celula
+- **Estructura**: dos cilindros en ángulo recto, cada uno con **nueve tripletes** de microtúbulos.
+- **Función**: organizan los **microtúbulos**, participan en el **huso** que reparte los cromosomas y forman la base de cilios y flagelos.
+- Los tienen las células **animales**. Las plantas con flores no, y hacen el huso igual.
+# funcion de peroxisomas; para que sirve peroxisomas; estructura de peroxisomas; partes de peroxisomas | celula
+- **Estructura**: bolsas pequeñas con enzimas de **oxidación**.
+- **Función**: rompen ácidos grasos y tóxicos. En eso se forma **agua oxigenada**, que es peligrosa, y la enzima **catalasa** la convierte en agua y oxígeno.
+# funcion de cilios y flagelos; para que sirve cilios y flagelos; estructura de cilios y flagelos; partes de cilios y flagelos; tipos de cilios y flagelos; clases de cilios y flagelos; funcion de cilios; para que sirve cilios; estructura de cilios; partes de cilios; tipos de cilios; clases de cilios; funcion de flagelos; para que sirve flagelos; estructura de flagelos; partes de flagelos; tipos de flagelos; clases de flagelos; diferencia entre cilios y flagelos | celula
+| | Cilios | Flagelos |
+| Tamaño y número | Cortos y muchos | Largos y pocos |
+| Sirven para | Mover el líquido de alrededor o la célula | Mover la célula |
+| Ejemplo | Las vías respiratorias | El espermatozoide |
+Por dentro son iguales: **nueve pares** de microtúbulos alrededor de dos centrales (**9 + 2**). El flagelo de las bacterias es distinto y está hecho de flagelina.
+# estructura de virus; partes de virus; tipos de virus; clases de virus | microbiologia
+**Estructura**: no es una célula.
+- Un **ácido nucleico**: ADN o ARN, nunca los dos a la vez como material genético.
+- Una **cápsida** de proteínas que lo protege.
+- A veces, una **envoltura** que toma de la membrana de la célula, con glucoproteínas para entrar.
+**Tipos**:
+- Por la forma: helicoidales, icosaédricos y complejos, como los **bacteriófagos**.
+- Por a quién infectan: animales, plantas o bacterias.
+- Los **retrovirus**, como el VIH, pasan su ARN a ADN con la transcriptasa inversa.
+# estructura de bacterias; partes de bacterias; tipos de bacterias; clases de bacterias; estructura de bacteria; partes de bacteria; tipos de bacteria; clases de bacteria; estructura de celula procariota; partes de celula procariota; tipos de celula procariota; clases de celula procariota | bacterias tipos-celula
+**Estructura**:
+- **Pared** de peptidoglucano y, por dentro, **membrana**.
+- Citoplasma con ribosomas **70S**, sin orgánulos de membrana.
+- **ADN circular** en una zona sin envoltura, el **nucleoide**, y a veces **plásmidos**, anillos pequeños con genes extra.
+- Algunas llevan **cápsula**, **flagelos** y pelos o **fimbrias**.
+**Tipos**:
+- Por la forma: **cocos** (redondas), **bacilos** (alargadas), **espirilos** (en espiral) y **vibrios** (en coma).
+- Por la pared: **gram positivas** y **gram negativas**.
+# funcion de bacterias; para que sirve bacterias | bacterias
+Las que causan enfermedades son pocas. La mayoría son útiles:
+- **Reciclan** la materia: descomponen restos y devuelven los minerales al suelo.
+- **Fijan el nitrógeno** del aire, como *Rhizobium* en las raíces de las legumbres.
+- **Digestión**: las del intestino fabrican vitamina K y te protegen de otras.
+- **Industria**: yogur, queso, vinagre, antibióticos e insulina.
+# funcion de anticuerpos; para que sirve anticuerpos; estructura de anticuerpos; partes de anticuerpos; funcion de inmunoglobulinas; para que sirve inmunoglobulinas; estructura de inmunoglobulinas; partes de inmunoglobulinas | anticuerpos
+**Estructura**: una proteína en forma de **Y** con cuatro cadenas, dos **pesadas** y dos **ligeras**, unidas por puentes disulfuro.
+- Las puntas son la región **variable**: encajan con un solo antígeno.
+- El pie es la región **constante**, que decide la clase.
+**Función**: los fabrican las células plasmáticas.
+- **Neutralizan** toxinas y virus.
+- **Aglutinan**: juntan varios microbios.
+- **Marcan** (opsonización) para que los fagocitos se los coman.
+- Activan el **complemento**, que perfora bacterias.
+# funcion de linfocitos; para que sirve linfocitos | inmunologia
+- **B**: reconocen un antígeno, se convierten en **células plasmáticas** y fabrican anticuerpos. Otros quedan de **memoria**.
+- **T colaboradores** (CD4): dirigen la respuesta y activan a los demás. Son los que destruye el VIH.
+- **T citotóxicos** (CD8): matan células infectadas o tumorales.
+- **T reguladores**: frenan la respuesta para no dañar lo propio.
+# funcion de cromosomas; para que sirve cromosomas; estructura de cromosomas; partes de cromosomas; tipos de cromosomas; clases de cromosomas; funcion de cromosoma; para que sirve cromosoma; estructura de cromosoma; partes de cromosoma; tipos de cromosoma; clases de cromosoma | division mutaciones-evolucion
+- **Estructura**: ADN enrollado sobre **histonas**. Antes de dividirse tiene dos **cromátidas** hermanas iguales, unidas por el **centrómero**. Los extremos son los **telómeros**.
+- **Función**: repartir el ADN entre las células hijas sin que se enrede ni se pierda.
+- **Tipos**, según dónde está el centrómero: **metacéntrico** (en el centro), **submetacéntrico**, **acrocéntrico** y **telocéntrico** (en el extremo).
+- En humanos hay 23 pares: 22 de **autosomas** y uno **sexual**.
+# funcion de antigenos; para que sirve antigenos; estructura de antigenos; partes de antigenos; tipos de antigenos; clases de antigenos | inmunologia anticuerpos
+- **Qué son**: moléculas que el sistema inmunitario reconoce como **extrañas**. Suelen ser proteínas o azúcares de la superficie de un microbio.
+- La parte exacta donde encaja el anticuerpo se llama **epítopo**.
+- Los hay **de fuera** (virus, bacterias, polen, otro grupo sanguíneo) y **propios**, que en las enfermedades autoinmunes se atacan por error.
 @ generales
 # formula de la velocidad; como se calcula la velocidad; formulas de velocidad y aceleracion; formulas del movimiento; formula de la aceleracion; formulas de cinematica; formulas mru y mrua; mru; mrua | fuerzas-energia energia-trabajo
 - **Velocidad constante**: $v=\dfrac{d}{t}$ y $x=x_0+v\,t$
@@ -1890,7 +3183,222 @@ Lo que anuncia: más jubilados y menos personas que coticen.
 # como se comenta un paisaje agrario; comentar un paisaje agrario; comentario de un paisaje agrario; como se comenta un plano urbano; comentar un plano urbano; comentario de un plano urbano | paisajes-agrarios ciudad
 **Paisaje agrario**: medio físico (relieve, clima), parcelas (tamaño, forma, cercas), cultivos, riego, y poblamiento junto o disperso.
 **Plano urbano**: situación y emplazamiento, **casco** (irregular), **ensanche** (cuadrícula), **periferia** (barrios, polígonos), calles que los unen, y cuándo y por qué creció cada parte.
+
+# factores del clima; factores del clima de espana; factores que influyen en el clima; de que depende el clima; que factores explican el clima; elementos y factores del clima | clima conceptos-clima-agua
+Hay dos tipos.
+**Los que no se mueven (geográficos):**
+- **Latitud**: España está en la zona templada, entre el aire frío del norte y el cálido del sur.
+- **Distancia al mar**: el agua suaviza. En la costa hay poca diferencia entre invierno y verano; en el interior, mucha.
+- **Altitud**: unos 0,6 °C menos cada 100 m.
+- **Relieve**: las montañas frenan el aire húmedo. Llueve a un lado y el otro queda seco.
+**Los que cambian (del aire):**
+- **Anticiclón de las Azores**: en verano sube y trae sequía; en invierno baja.
+- **Borrascas del frente polar**: entran por el oeste y traen lluvia.
+? climas de España ; por qué llueve tanto en el norte ; cómo se comenta un climograma
+
+# caracteristicas del relieve espanol; caracteristicas del relieve de espana; rasgos del relieve peninsular; caracteristicas generales del relieve; como es el relieve de espana; rasgos generales del relieve de espana | relieve formacion-relieve
+- **Forma maciza**: la Península es casi un cuadrado, con costas rectas y pocos entrantes. El mar llega poco al interior.
+- **Mucha altitud**: unos 660 m de media, sobre todo por la Meseta.
+- **Montañas en el borde**: rodean la Meseta y frenan la influencia del mar.
+- **Tres tipos de roca**: silícea al oeste, caliza en forma de Z al revés y arcillosa en las llanuras.
+? unidades del relieve ; cómo se formó el relieve ; tipos de roquedo
+
+# como se formo el relieve; formacion del relieve; formacion del relieve de espana; formacion del relieve peninsular; evolucion geologica de la peninsula; etapas de la formacion del relieve | formacion-relieve
+1. **Paleozoico**: una cordillera antigua ocupa el oeste, el macizo Hespérico. La erosión la deja casi plana.
+2. **Mesozoico**: el mar cubre el este y deja capas de caliza.
+3. **Cenozoico**: el empuje alpino pliega lo blando (Pirineos, Béticas) y rompe lo duro (Sistema Central). A los lados se hunden el Ebro y el Guadalquivir.
+4. **Cuaternario**: ríos y glaciares dan el último retoque.
+? unidades del relieve ; tipos de roquedo ; qué es un horst
+
+# diferencia entre cuenca y vertiente; diferencia entre vertiente y cuenca; cuenca y vertiente; cuenca hidrografica y vertiente | agua-vegetacion
+| | Cuenca | Vertiente |
+| Qué es | el terreno que echa su agua a un río | todas las cuencas que van al mismo mar |
+| Ejemplo | la del Duero | la atlántica |
+| Cuántas | una por cada río principal | tres: cantábrica, atlántica y mediterránea |
+? ríos de España ; qué es el régimen de un río
+
+# diferencia entre caudal y regimen; caudal y regimen; regimen fluvial y caudal; factores del regimen fluvial; de que depende el caudal de un rio; factores que influyen en los rios | agua-vegetacion
+**Caudal**: el agua que pasa por un punto en un segundo, en m³/s. **Régimen**: cómo cambia ese caudal durante el año.
+Dependen de:
+- **Clima**: cuánta lluvia cae y cuándo. Es lo que más pesa.
+- **Relieve**: si hay nieve, el río crece al deshelarse. Con mucha pendiente, el agua corre más.
+- **Roca y suelo**: la caliza se traga el agua; la arcilla la deja correr.
+- **Vegetación**: frena el agua y evita crecidas.
+- **Personas**: embalses, riego y ciudades.
+? ríos de España ; qué es el estiaje
+
+# factores de localizacion industrial; factores de la localizacion industrial; donde se instala una fabrica; localizacion industrial; por que se instala una fabrica en un sitio; factores de localizacion de la industria | areas-industriales
+**Antes** mandaban la materia prima y la energía: había que estar cerca del carbón, del hierro o de un puerto.
+**Hoy** pesan más:
+- trabajadores formados;
+- buenas autovías, puertos e internet;
+- estar cerca del mercado y de otras empresas;
+- suelo barato, por eso se va a las afueras;
+- ayudas públicas, y salarios bajos en la industria que se marcha fuera.
+? áreas industriales de España ; qué es la deslocalización ; etapas de la industria española
+
+# areas industriales de espana; zonas industriales de espana; areas industriales; mapa industrial de espana; donde esta la industria en espana; distribucion de la industria en espana | areas-industriales
+- **Desarrolladas**: Madrid y Barcelona. Las más variadas, con sedes e investigación.
+- **En crecimiento**: el eje mediterráneo y el valle del Ebro, con autopistas y puertos.
+- **En declive o recuperándose**: la cornisa cantábrica, golpeada por la reconversión de los ochenta.
+- **Con poca industria**: buena parte del interior, Extremadura y las islas.
+? factores de localización industrial ; qué fue la reconversión industrial
+
+# etapas de la industria espanola; evolucion de la industria en espana; historia de la industria en espana; etapas de la industria en espana; industrializacion de espana por etapas | industria-energia
+1. **Siglo XIX**: textil en Cataluña y siderurgia en el País Vasco. Tarde y a trozos.
+2. **1959-1975**: gran crecimiento, con coches, electrodomésticos y polos de desarrollo.
+3. **1975-1985**: crisis del petróleo y reconversión. Cierran astilleros y altos hornos.
+4. **Desde 1986**: competencia con Europa y con el mundo. Parques tecnológicos, y fábricas que se van.
+? por qué se retrasó la industrialización ; áreas industriales de España
+
+# problemas de la industria espanola; problemas de la industria en espana; problemas actuales de la industria | industria-energia areas-industriales
+- Empresas pequeñas, a las que les cuesta exportar e investigar.
+- Poca inversión en I+D+i comparada con los países más ricos de la Unión.
+- Mucha energía comprada fuera.
+- Fábricas que se van a países más baratos.
+- Muy concentrada en unas pocas zonas.
+? factores de localización industrial ; qué es la I+D+i
+
+# modelo turistico espanol; modelo turistico de espana; caracteristicas del modelo turistico espanol; modelo turistico tradicional; que es el modelo turistico espanol; turismo de sol y playa | turismo-transporte
+Turismo **de masas, de sol y playa**: mucha gente, precios medios o bajos, en verano y en la costa. Nació en los años sesenta.
+**A favor**: algo más de una décima parte de la economía, empleo y dinero de fuera.
+**En contra**: se concentra en pocos meses y pocos sitios, da empleo temporal, gasta agua y suelo y encarece la vivienda.
+**Hacia dónde va**: turismo cultural, rural, de naturaleza y de congresos, repartido por todo el año.
+? problemas del turismo ; qué es la estacionalidad
+
+# comercio exterior de espana; comercio exterior; que exporta espana; que importa espana; que exporta e importa espana; balanza comercial de espana | conceptos-economia
+- **Vende**: coches, maquinaria, medicinas, alimentos (fruta, verdura, aceite, carne de cerdo).
+- **Compra**: petróleo, gas, tecnología, productos químicos y ropa.
+- **Con quién**: sobre todo con la Unión Europea; Francia y Alemania, entre los primeros.
+- **Resultado**: la balanza comercial suele ser negativa. El turismo ayuda a compensarla.
+? qué es la balanza comercial ; qué es el PIB
+
+# funciones de las ciudades; funciones urbanas; funciones de una ciudad; que funciones tiene una ciudad; tipos de ciudades segun su funcion | red-urbana ciudad
+- **Política y administrativa**: capitales, como Madrid o Mérida.
+- **Comercial y financiera**: tiendas, bancos y sedes de empresas.
+- **Industrial**: fábricas, como en Vigo o Getafe.
+- **Cultural y universitaria**: Salamanca, Santiago.
+- **Turística**: Benidorm, Toledo.
+- **Residencial**: ciudades dormitorio.
+Las grandes las reúnen casi todas. Cuantas más funciones, más área de influencia.
+? jerarquía urbana ; partes de la ciudad
+
+# problemas de las ciudades; problemas urbanos; problemas de las ciudades espanolas; problemas de la ciudad actual; problemas de las grandes ciudades; soluciones a los problemas de las ciudades | vivir-ciudad
+| Problema | Qué se puede hacer |
+| Vivienda cara | vivienda pública, límites a los pisos turísticos |
+| Atascos y humo | transporte público, bici, menos coches en el centro |
+| Vecinos expulsados (gentrificación) | ayudas a quien ya vive allí |
+| Centros viejos | rehabilitar en lugar de derribar |
+| Calor en verano | árboles, sombra, menos asfalto |
+| Barrios desiguales | repartir colegios, centros de salud y transporte |
+? qué es la gentrificación ; qué es la ciudad de 15 minutos
+
+# desequilibrios regionales; desequilibrios territoriales; desequilibrios regionales en espana; desequilibrios territoriales de espana; desigualdades entre comunidades; causas de los desequilibrios territoriales | desequilibrios
+**Qué pasa**: la población y la riqueza están en la costa, el valle del Ebro y Madrid. El interior y el oeste se vacían.
+**Por qué**:
+- la industria del XIX se quedó en Cataluña y el País Vasco;
+- el éxodo rural de 1950 a 1975 vació los pueblos;
+- los transportes salen de Madrid;
+- sin jóvenes, cierran colegios y médicos.
+**Qué se hace**: Fondo de Compensación Interterritorial, fondos europeos (FEDER, Fondo Social) y PAC.
+? qué es la España vaciada ; qué es el éxodo rural
+
+# red de transportes de espana; red de transportes; transportes en espana; caracteristicas de la red de transportes; sistema de transportes; red de transporte en espana; problemas del transporte en espana | transporte
+- **Red radial**: carreteras y trenes salen de Madrid. Va bien para ir a la capital y mal para unir costas.
+- **Carretera**: lleva casi todas las mercancías y viajeros. Contamina mucho.
+- **Tren**: gran red de alta velocidad desde 1992 y pocas mercancías.
+- **Barco**: contenedores y petróleo. Algeciras, Valencia y Barcelona.
+- **Avión**: la mayoría de los turistas.
+**Pendiente**: el corredor mediterráneo y llevar más mercancías en tren.
+? qué es el corredor mediterráneo ; qué es un puerto seco
+
+# huso horario; que es un huso horario; que hora es en canarias; por que canarias tiene una hora menos; hora de canarias; husos horarios | conceptos-mapa-relieve
+La Tierra da una vuelta en 24 horas, así que se divide en 24 franjas de 15° cada una: los **husos horarios**. En cada franja hay una hora.
+Hacia el este se suma; hacia el oeste se resta. Por eso Canarias, más al oeste, va una hora por detrás.
+La Península debería tener la hora de Londres, por su posición. Lleva la de Berlín desde 1940.
+? qué es la longitud ; qué es el meridiano de Greenwich
+
+# que ha supuesto la union europea para espana; consecuencias de la entrada de espana en la ue; consecuencias de entrar en la union europea; ventajas de estar en la union europea; consecuencias de la entrada de espana en la union europea | union-europea espana-mundo
+España entra en **1986**, con Portugal.
+**A favor**:
+- fondos para carreteras, trenes y regiones con menos renta;
+- vender sin aduanas a más de 400 millones de personas;
+- viajar, estudiar y trabajar en otros países;
+- el euro, en los bolsillos desde 2002.
+**En contra**:
+- hubo que cerrar industrias que no podían competir;
+- límites a la leche, la pesca y otros productos;
+- parte de las decisiones se toma en Bruselas.
+? instituciones de la Unión Europea ; qué es la PAC
+
+# tipos de regimen fluvial; tipos de regimenes; regimen nival; regimen pluvial; regimen nival y pluvial | agua-vegetacion
+- **Nival**: el agua viene de la nieve. Crece a finales de la primavera, al deshelarse. Alta montaña.
+- **Pluvial**: el agua viene de la lluvia.
+El oceánico es regular todo el año; el mediterráneo, con crecidas en otoño y casi seco en verano.
+- **Mixto**: nieve y lluvia, como en muchos ríos que nacen en montaña.
+? ríos de España ; qué es el estiaje
+
+# elementos del clima; que elementos tiene el clima; cuales son los elementos del clima | clima conceptos-clima-agua
+Lo que se mide: **temperatura**, **precipitaciones**, **presión**, **viento**, **humedad**, **nubes** y **horas de sol**.
+No son lo mismo que los **factores**, que son las causas: latitud, altitud, distancia al mar y relieve.
+? factores del clima ; diferencia entre tiempo y clima
+
 @ empresa
+# tipos de mercados; tipos de mercado; clases de mercado; clasificacion de los mercados; que es un monopolio; monopolio; que es un oligopolio; oligopolio; que es la competencia perfecta; competencia perfecta; que es la competencia monopolistica; competencia monopolistica; diferencia entre monopolio y oligopolio | marketing-rrhh empresa-entorno
+Según cuántos venden y si pueden decidir el precio:
+| Mercado | Vendedores | Producto | ¿Fija el precio? |
+| Competencia perfecta | Muchísimos | Igual en todos | No: lo pone el mercado |
+| Competencia monopolística | Muchos | Parecido, pero con marca | Un poco |
+| Oligopolio | Pocos y grandes | Igual o distinto | Bastante; vigila a los otros |
+| Monopolio | Uno solo | Sin sustituto cercano | Sí |
+Ejemplos: la ropa o los bares, competencia monopolística; la telefonía o la gasolina, oligopolio; el agua de una ciudad, monopolio.
+# areas funcionales de la empresa; areas de la empresa; departamentos de la empresa; departamentos de una empresa; que departamentos tiene una empresa; areas de una empresa | empresa-entorno direccion-organizacion
+- **Producción**: transforma materiales y trabajo en productos o servicios.
+- **Comercial o marketing**: averigua qué quiere el cliente y lo vende.
+- **Financiera**: consigue el dinero y decide en qué se invierte.
+- **Recursos humanos**: busca, forma y paga a la plantilla.
+- **Administración**: lleva las cuentas y el papeleo.
+Muchas suman **I+D+i** y logística. La **dirección** coordina a todas.
+# funciones de la empresa; para que sirve una empresa; funcion de la empresa en la economia; funcion social de la empresa; que funciones tiene una empresa; elementos de la empresa; que es una empresa y para que sirve | empresa-entorno
+**Qué funciones cumple**:
+- **Crea utilidad**: convierte recursos en algo que sirve.
+- **Coordina** personas, capital y materiales.
+- **Asume riesgo**: paga antes de saber si venderá.
+- **Crea empleo y riqueza**, y paga impuestos.
+- **Innova**.
+**De qué está hecha**: personas, bienes (inmuebles, dinero, máquinas), organización y entorno.
+# ventajas de las pymes; ventajas e inconvenientes de las pymes; inconvenientes de las pymes; ventajas y desventajas de las pymes; importancia de las pymes; pymes | formas-juridicas crecer-investigar
+En España son más del **99 %** de las empresas.
+| Ventajas | Inconvenientes |
+| Se adaptan rápido a los cambios | Les cuesta conseguir financiación |
+| Trato cercano con clientes y plantilla | Pagan más caro lo que compran |
+| Pueden atender mercados pequeños | Invierten poco en tecnología |
+| Organización sencilla | Menos poder ante proveedores y grandes clientes |
+# que es una multinacional; multinacional; multinacionales; caracteristicas de las multinacionales; ventajas e inconvenientes de las multinacionales; ventajas y desventajas de las multinacionales; empresas multinacionales | crecer-investigar
+Una empresa con sede en un país y filiales en otros, dirigidas con una estrategia común.
+- **A favor**: crea empleo, trae tecnología y capital, y produce más barato por su tamaño.
+- **En contra**: puede llevarse la producción a donde pague menos (**deslocalización**), pagar pocos impuestos, presionar a gobiernos o cerrar la puerta a empresas locales.
+Buscan mercados nuevos, costes más bajos y materias primas.
+# que es la produccion; funcion de produccion; que es la funcion productiva; tipos de produccion; sistemas de produccion; tipos de procesos productivos; clasificacion de la produccion | produccion productividad
+**Producir** es transformar recursos (materiales, trabajo, capital y tecnología) en bienes o servicios que valen más.
+- **Por el destino**: por encargo o para el mercado.
+- **Por la cantidad**: individual, por lotes o en masa.
+- **Por el ritmo**: continua (sin parar, como una papelera) o intermitente.
+Se mide con la **productividad**: lo producido entre lo gastado para producirlo.
+# economias de escala; que son las economias de escala; deseconomias de escala | produccion crecer-investigar
+Cuanto más produce una empresa, menos le cuesta **cada unidad**, porque los costes fijos se reparten entre más y compra más barato. Es una razón para crecer.
+Si crece demasiado puede pasar lo contrario: coordinar cuesta tanto que el coste por unidad sube. Son las **deseconomías de escala**.
+# funciones del dinero; para que sirve el dinero; tipos de dinero | finanzas
+- **Medio de pago**: evita el trueque.
+- **Unidad de cuenta**: sirve para poner precios y comparar.
+- **Depósito de valor**: se puede guardar y gastar después. La inflación le va quitando valor.
+Hoy casi todo es dinero **bancario**: apuntes en cuentas, no billetes.
+# que es el confirming; confirming; diferencia entre factoring y confirming; factoring y confirming; diferencia entre leasing y renting; leasing y renting; diferencia entre leasing renting y factoring | finanzas
+| | Quién lo usa | Qué es |
+| Leasing | Quien necesita una máquina | Alquiler con **opción de compra** |
+| Renting | Quien necesita un vehículo o equipo | Alquiler con **mantenimiento** incluido |
+| Factoring | Quien **vende** y quiere cobrar ya | Cede sus facturas por cobrar a otra empresa |
+| Confirming | Quien **compra** y debe facturas | Un banco paga por él a los proveedores, que pueden cobrar antes |
 # tipos de empresa; clasificacion de las empresas; clases de empresas; tipos de empresas | empresa-entorno formas-juridicas
 - **Por tamaño**: micro (menos de 10 personas), pequeña (menos de 50), mediana (menos de 250) y grande.
 - **Por sector**: primario, secundario y terciario.
@@ -2799,6 +4307,211 @@ Mira **arriba** y mira las **ventanas**. Arco redondo, muro gordo y poca luz: **
 | Movimiento | Calma | El instante de más acción |
 | Busca | La belleza ideal | Emocionar y convencer |
 | Quién | Leonardo, Rafael, Miguel Ángel | Caravaggio, Bernini, Velázquez |
+# caracteristicas de fidias; etapas de fidias; estilo de fidias; rasgos de fidias; caracteristicas de la obra de fidias; obras de fidias | escultura-griega escultores-clave
+Escultor griego del **siglo V a. C.**, la época clásica de Atenas.
+- **Rasgos**: serenidad, belleza ideal y **paños mojados**, telas tan finas que dejan ver el cuerpo.
+- **Obras**: dirigió la escultura del **Partenón** (frisos, metopas y frontones). La Atenea Pártenos y el Zeus de Olimpia, de oro y marfil, se perdieron.
+# caracteristicas de policleto; etapas de policleto; estilo de policleto; rasgos de policleto; caracteristicas de la obra de policleto; obras de policleto | escultores-clave escultura-griega
+Escultor griego del **siglo V a. C.**
+- **Rasgos**: buscó las medidas perfectas del cuerpo. Su **canon** es de siete cabezas. Usa el **contrapposto**: una pierna carga el peso y la otra descansa.
+- **Obras**: *Doríforo* y *Diadumeno*. Las conocemos por copias romanas.
+# caracteristicas de miron; etapas de miron; estilo de miron; rasgos de miron; caracteristicas de la obra de miron; obras de miron | escultores-clave escultura-griega
+Escultor griego del **siglo V a. C.**
+- **Rasgos**: atrapa el **movimiento** en su punto justo, en equilibrio, con la cara todavía serena.
+- **Obra**: el *Discóbolo*, conocido por copias romanas.
+# caracteristicas de praxiteles; etapas de praxiteles; estilo de praxiteles; rasgos de praxiteles; caracteristicas de la obra de praxiteles; obras de praxiteles | escultores-clave escultura-griega
+Escultor griego del **siglo IV a. C.**
+- **Rasgos**: **curva praxiteliana**, el cuerpo en forma de S apoyado en algo; piel blanda y dioses relajados, más humanos.
+- **Obras**: *Hermes con Dioniso niño* y la *Afrodita de Cnido*, el primer gran desnudo femenino griego.
+# caracteristicas de lisipo; etapas de lisipo; estilo de lisipo; rasgos de lisipo; caracteristicas de la obra de lisipo; obras de lisipo | escultores-clave escultura-griega
+Escultor griego del **siglo IV a. C.**, retratista de Alejandro Magno.
+- **Rasgos**: figuras más altas y delgadas, con un **canon** de ocho cabezas, hechas para verse desde varios lados.
+- **Obra**: *Apoxiómeno*, el atleta que se limpia tras la prueba.
+# caracteristicas de giotto; etapas de giotto; estilo de giotto; rasgos de giotto; caracteristicas de la obra de giotto; obras de giotto | pintura-gotica
+Pintor florentino (hacia 1267-1337). Trabaja en época gótica y anuncia el Renacimiento.
+- **Rasgos**: **volumen**, figuras que pesan, un poco de **espacio** y emoción humana, frente al fondo dorado y plano.
+- **Obra**: los frescos de la **capilla de los Scrovegni**, en Padua.
+# caracteristicas de van eyck; etapas de van eyck; estilo de van eyck; rasgos de van eyck; caracteristicas de la obra de van eyck; caracteristicas de jan van eyck; etapas de jan van eyck; estilo de jan van eyck; rasgos de jan van eyck; caracteristicas de la obra de jan van eyck; obras de van eyck; obras de jan van eyck | pintura-gotica
+Pintor de **Flandes**, siglo XV.
+- **Rasgos**: **óleo** en capas finas, detalle de lupa, texturas (piel, metal, tela) y objetos con significado.
+- **Obras**: *El matrimonio Arnolfini* (1434) y, con su hermano Hubert, el *Políptico de Gante*.
+# caracteristicas de donatello; etapas de donatello; estilo de donatello; rasgos de donatello; caracteristicas de la obra de donatello; obras de donatello | escultura-renacentista
+Escultor florentino del **Quattrocento** (hacia 1386-1466).
+- **Rasgos**: vuelve al **desnudo** y a la estatua ecuestre de los clásicos, con naturalidad y emoción. Relieves con muy poco fondo que dan profundidad.
+- **Obras**: *David* de bronce, *San Jorge* y el *Gattamelata*, en Padua.
+# caracteristicas de brunelleschi; etapas de brunelleschi; estilo de brunelleschi; rasgos de brunelleschi; caracteristicas de la obra de brunelleschi; caracteristicas de filippo brunelleschi; etapas de filippo brunelleschi; estilo de filippo brunelleschi; rasgos de filippo brunelleschi; caracteristicas de la obra de filippo brunelleschi; obras de brunelleschi; obras de filippo brunelleschi | arquitectura-clave renacimiento-barroco
+Arquitecto florentino (1377-1446). Con él empieza la arquitectura del **Renacimiento**.
+- **Rasgos**: medidas claras que se repiten (**módulo**), columnas y arcos de medio punto, luz limpia. Fijó las reglas de la **perspectiva lineal**.
+- **Obras**: la **cúpula** de la catedral de Florencia (1420-1436), con dos capas; San Lorenzo, el Hospital de los Inocentes y la capilla Pazzi.
+# caracteristicas de bramante; etapas de bramante; estilo de bramante; rasgos de bramante; caracteristicas de la obra de bramante; obras de bramante | arquitectura-clave
+Arquitecto del **Cinquecento** (1444-1514).
+- **Rasgos**: orden clásico, **planta central** y monumentalidad.
+- **Obras**: el templete de **San Pietro in Montorio**, en Roma, redondo y con cúpula, y el primer proyecto de la basílica de **San Pedro**.
+# caracteristicas de palladio; etapas de palladio; estilo de palladio; rasgos de palladio; caracteristicas de la obra de palladio; caracteristicas de andrea palladio; etapas de andrea palladio; estilo de andrea palladio; rasgos de andrea palladio; caracteristicas de la obra de andrea palladio; obras de palladio; obras de andrea palladio | arquitectura-clave
+Arquitecto del norte de Italia (1508-1580).
+- **Rasgos**: simetría total y fachadas de templo clásico en casas e iglesias. Su tratado se copió durante siglos.
+- **Obra**: la **Villa Rotonda**, cerca de Vicenza: planta central, cúpula y cuatro pórticos iguales.
+# caracteristicas de leonardo; etapas de leonardo; estilo de leonardo; rasgos de leonardo; caracteristicas de la obra de leonardo; caracteristicas de leonardo da vinci; etapas de leonardo da vinci; estilo de leonardo da vinci; rasgos de leonardo da vinci; caracteristicas de la obra de leonardo da vinci | gran-pintura
+Pintor, inventor y científico (1452-1519), del **Cinquecento**.
+- **Rasgos**: ***sfumato***, contornos que se deshacen como humo; **perspectiva aérea**, lo lejano se ve azul y borroso; composición en triángulo y caras con vida interior.
+- **Obras**: *La Gioconda*, *La última cena*, *La Virgen de las rocas* y miles de dibujos.
+# caracteristicas de miguel angel; etapas de miguel angel; estilo de miguel angel; rasgos de miguel angel; caracteristicas de la obra de miguel angel | escultura-renacentista pintores-clave
+Escultor, pintor y arquitecto (1475-1564), del **Cinquecento**.
+1. **Juventud**, equilibrio clásico: *Piedad* del Vaticano (1498-1499) y *David* (1501-1504).
+2. **Madurez**, fuerza y tensión: bóveda de la **Capilla Sixtina** (1508-1512), *Moisés* y las tumbas de los Médici.
+3. **Vejez**, más dramático: *Juicio final* (1536-1541), la **cúpula de San Pedro** y la *Piedad Rondanini*, sin terminar.
+Rasgos: cuerpos poderosos, músculos en tensión y ***terribilità***, una fuerza contenida que impone.
+# caracteristicas de rafael; etapas de rafael; estilo de rafael; rasgos de rafael; caracteristicas de la obra de rafael; caracteristicas de rafael sanzio; etapas de rafael sanzio; estilo de rafael sanzio; rasgos de rafael sanzio; caracteristicas de la obra de rafael sanzio; caracteristicas de rafael de urbino; etapas de rafael de urbino; estilo de rafael de urbino; rasgos de rafael de urbino; caracteristicas de la obra de rafael de urbino | gran-pintura
+Pintor del **Cinquecento** (1483-1520).
+- **Rasgos**: **equilibrio**, claridad y dulzura. Junta el *sfumato* de Leonardo y la fuerza de Miguel Ángel. Escenas grandes, ordenadas con la perspectiva.
+- **Obras**: *La escuela de Atenas*, *Los desposorios de la Virgen* y sus *Madonnas*.
+# caracteristicas de tiziano; etapas de tiziano; estilo de tiziano; rasgos de tiziano; caracteristicas de la obra de tiziano; obras de tiziano | pintores-clave
+Pintor de la **escuela veneciana** (hacia 1490-1576), retratista de Carlos V y Felipe II.
+- **Rasgos**: el **color** manda sobre el dibujo; tonos cálidos y, al final, pinceladas muy sueltas.
+- **Obras**: *Carlos V en la batalla de Mühlberg* (1548), *La Venus de Urbino* y *La bacanal*.
+# caracteristicas de el greco; etapas de el greco; estilo de el greco; rasgos de el greco; caracteristicas de la obra de el greco; caracteristicas de greco; etapas de greco; estilo de greco; rasgos de greco; caracteristicas de la obra de greco; obras de el greco; obras de greco | pintores-clave
+Doménikos Theotokópoulos (1541-1614): de Creta, pasa por Venecia y Roma y se queda en **Toledo**. Es del **Manierismo**.
+- **Rasgos**: figuras **alargadas** como llamas, colores fríos y ácidos, luz que no es de este mundo y poco espacio.
+- **Obras**: *El entierro del señor de Orgaz*, *El expolio* y *El caballero de la mano en el pecho*.
+# caracteristicas de berruguete; etapas de berruguete; estilo de berruguete; rasgos de berruguete; caracteristicas de la obra de berruguete; caracteristicas de alonso berruguete; etapas de alonso berruguete; estilo de alonso berruguete; rasgos de alonso berruguete; caracteristicas de la obra de alonso berruguete; obras de berruguete; obras de alonso berruguete | escultura-renacentista
+Alonso Berruguete (hacia 1490-1561), escultor del **Renacimiento** español, cercano al Manierismo.
+- **Rasgos**: **madera policromada**, cuerpos delgados y retorcidos, caras angustiadas. Le importa la emoción más que la medida.
+- **Obras**: el retablo de San Benito, en Valladolid, con el *Sacrificio de Isaac* y el *San Sebastián*.
+Su padre, Pedro Berruguete, fue pintor.
+# caracteristicas de caravaggio; etapas de caravaggio; estilo de caravaggio; rasgos de caravaggio; caracteristicas de la obra de caravaggio; obras de caravaggio | pintura-barroca
+Pintor italiano (1571-1610), del **Barroco**.
+- **Rasgos**: **tenebrismo**, un foco de luz dura sobre un fondo oscuro; **naturalismo**, santos con cara de gente de la calle; el momento más dramático.
+- **Obras**: *La vocación de san Mateo*, *La muerte de la Virgen* y *David vencedor de Goliat*, en el Prado.
+# caracteristicas de rubens; etapas de rubens; estilo de rubens; rasgos de rubens; caracteristicas de la obra de rubens; obras de rubens | pintura-barroca
+Pintor de **Flandes** (1577-1640), del **Barroco**.
+- **Rasgos**: **movimiento**, diagonales, cuerpos grandes, color cálido y pincelada rápida.
+- **Obras**: *Las tres Gracias*, *La adoración de los Magos* y *El rapto de las hijas de Leucipo*.
+# caracteristicas de rembrandt; etapas de rembrandt; estilo de rembrandt; rasgos de rembrandt; caracteristicas de la obra de rembrandt; obras de rembrandt | pintura-barroca
+Pintor y grabador **holandés** (1606-1669), del **Barroco**.
+- **Rasgos**: luz dorada que sale de la sombra, pintura espesa y caras que cuentan una vida. Se retrató decenas de veces.
+- **Obras**: *La ronda de noche* (1642), *La lección de anatomía del doctor Tulp* (1632) y sus autorretratos.
+# caracteristicas de velazquez; etapas de velazquez; estilo de velazquez; rasgos de velazquez; caracteristicas de la obra de velazquez; caracteristicas de diego velazquez; etapas de diego velazquez; estilo de diego velazquez; rasgos de diego velazquez; caracteristicas de la obra de diego velazquez | velazquez siglo-oro-arte
+Diego Velázquez (1599-1660), pintor de Felipe IV:
+1. **Sevilla**, hasta 1623: tenebrismo y gente humilde. *Vieja friendo huevos*, *El aguador de Sevilla*.
+2. **Primeros años en Madrid**: *Los borrachos*. Viaja a Italia y aclara la paleta: *La fragua de Vulcano* (1630).
+3. **Madurez**: *La rendición de Breda*, retratos de la corte y bufones con dignidad.
+4. **Segundo viaje a Italia y final**: *Inocencio X* (1650), *Las meninas* (1656) y *Las hilanderas*.
+Rasgos: **perspectiva aérea**, el aire entre las figuras; pinceladas sueltas que de lejos se juntan, y mucha calma.
+# caracteristicas de zurbaran; etapas de zurbaran; estilo de zurbaran; rasgos de zurbaran; caracteristicas de la obra de zurbaran; caracteristicas de francisco de zurbaran; etapas de francisco de zurbaran; estilo de francisco de zurbaran; rasgos de francisco de zurbaran; caracteristicas de la obra de francisco de zurbaran; obras de zurbaran; obras de francisco de zurbaran | siglo-oro-arte
+Pintor del **Barroco** español (1598-1664), sobre todo en Sevilla.
+- **Rasgos**: **monjes** y santos en silencio, telas blancas que parecen talladas, tenebrismo y composiciones sencillas.
+- **Obras**: *San Hugo en el refectorio*, *Agnus Dei* y sus bodegones.
+# caracteristicas de ribera; etapas de ribera; estilo de ribera; rasgos de ribera; caracteristicas de la obra de ribera; caracteristicas de jose de ribera; etapas de jose de ribera; estilo de jose de ribera; rasgos de jose de ribera; caracteristicas de la obra de jose de ribera | siglo-oro-arte
+José de Ribera (1591-1652), «el Españoleto», valenciano que trabajó en **Nápoles**. **Barroco**.
+- **Rasgos**: tenebrismo aprendido de Caravaggio y **realismo** duro: piel arrugada, dolor de verdad. Con los años aclara el color.
+- **Obras**: *El martirio de san Felipe*, *El sueño de Jacob* y *El patizambo*.
+# caracteristicas de murillo; etapas de murillo; estilo de murillo; rasgos de murillo; caracteristicas de la obra de murillo; caracteristicas de bartolome esteban murillo; etapas de bartolome esteban murillo; estilo de bartolome esteban murillo; rasgos de bartolome esteban murillo; caracteristicas de la obra de bartolome esteban murillo; obras de murillo; obras de bartolome esteban murillo | siglo-oro-arte
+Pintor **sevillano** (1617-1682), del **Barroco**.
+- **Rasgos**: dulzura, luz suave y color cálido. Le quita dramatismo a la religión.
+- **Obras**: sus **Inmaculadas**, *Sagrada Familia del pajarito* y **niños pobres** pintados con ternura, como *Niños comiendo uvas y melón*.
+# caracteristicas de goya; etapas de goya; estilo de goya; rasgos de goya; caracteristicas de la obra de goya; caracteristicas de francisco de goya; etapas de francisco de goya; estilo de francisco de goya; rasgos de francisco de goya; caracteristicas de la obra de francisco de goya; obras de goya; obras de francisco de goya | goya
+Francisco de Goya (1746-1828) empieza en el Rococó y acaba anunciando el arte moderno:
+1. **Cartones para tapices**, desde 1775: fiestas populares y color alegre. *El quitasol* (1777).
+2. **Pintor de corte**: retratos sin adular. *La familia de Carlos IV* (1800).
+3. **Tras quedarse sordo**, en 1793: crítica y fantasía. *Los caprichos* (1799).
+4. **La guerra**: *Los desastres de la guerra*, *El 2 de mayo* y *El 3 de mayo en Madrid* (1814).
+5. **Pinturas negras** (1820-1823), en las paredes de su casa: *Saturno*, *El aquelarre*.
+6. **Burdeos**: *La lechera de Burdeos*.
+Rasgos: pincelada cada vez más suelta, mirada crítica y emoción. Anticipa el Romanticismo, el Impresionismo y el Expresionismo.
+# caracteristicas de gericault; etapas de gericault; estilo de gericault; rasgos de gericault; caracteristicas de la obra de gericault; obras de gericault | siglo-xix
+Pintor del **Romanticismo** francés (1791-1824).
+- **Rasgos**: composiciones en diagonal, contraste de luz, cuerpos al límite y noticias de su tiempo contadas a gran tamaño.
+- **Obra**: *La balsa de la Medusa* (1819), con los náufragos de un barco abandonados por sus oficiales. También pintó caballos y retratos de enfermos mentales.
+# caracteristicas de courbet; etapas de courbet; estilo de courbet; rasgos de courbet; caracteristicas de la obra de courbet; caracteristicas de gustave courbet; etapas de gustave courbet; estilo de gustave courbet; rasgos de gustave courbet; caracteristicas de la obra de gustave courbet; obras de courbet; obras de gustave courbet | realismo-manet
+Pintor del **Realismo** francés (1819-1877).
+- **Rasgos**: pinta solo lo que ve, sin adornos: gente que trabaja y personas corrientes, a **tamaño de reyes**. Eso fue el escándalo.
+- **Obras**: *Entierro en Ornans*, *Los picapedreros* y *El taller del pintor*.
+# caracteristicas de manet; etapas de manet; estilo de manet; rasgos de manet; caracteristicas de la obra de manet; caracteristicas de edouard manet; etapas de edouard manet; estilo de edouard manet; rasgos de edouard manet; caracteristicas de la obra de edouard manet; obras de manet; obras de edouard manet | realismo-manet
+Pintor francés (1832-1883), entre el Realismo y el Impresionismo.
+- **Rasgos**: **color plano**, poca sombra, contornos marcados y vida moderna. Se inspira en Velázquez y en Goya.
+- **Obras**: *Almuerzo sobre la hierba*, *Olympia* y *Un bar del Folies-Bergère*.
+# caracteristicas de monet; etapas de monet; estilo de monet; rasgos de monet; caracteristicas de la obra de monet; caracteristicas de claude monet; etapas de claude monet; estilo de claude monet; rasgos de claude monet; caracteristicas de la obra de claude monet; obras de monet; obras de claude monet | impresionismo
+Pintor francés (1840-1926), el más fiel al **Impresionismo**.
+- **Rasgos**: pinta al aire libre la **luz** de un instante, con pinceladas sueltas de color puro y sombras de color.
+- **Obras**: *Impresión, sol naciente* (1872), que da nombre al grupo, y sus **series**: la catedral de Ruan, los almiares y los nenúfares.
+# caracteristicas de degas; etapas de degas; estilo de degas; rasgos de degas; caracteristicas de la obra de degas; caracteristicas de edgar degas; etapas de edgar degas; estilo de edgar degas; rasgos de edgar degas; caracteristicas de la obra de edgar degas; obras de degas; obras de edgar degas | impresionismo
+Pintor y escultor francés (1834-1917). Expuso con los **impresionistas**, pero prefería el taller al aire libre.
+- **Rasgos**: **encuadres** que cortan la escena como una foto, puntos de vista altos, luz artificial, dibujo firme y mucho pastel.
+- **Obras**: *La clase de danza*, *El ajenjo* y la escultura *Bailarina de catorce años*.
+# caracteristicas de van gogh; etapas de van gogh; estilo de van gogh; rasgos de van gogh; caracteristicas de la obra de van gogh; caracteristicas de vincent van gogh; etapas de vincent van gogh; estilo de vincent van gogh; rasgos de vincent van gogh; caracteristicas de la obra de vincent van gogh; obras de van gogh; obras de vincent van gogh | posimpresionismo
+Vincent van Gogh (1853-1890), del **Posimpresionismo**:
+1. **Países Bajos**: tonos oscuros y campesinos. *Los comedores de patatas* (1885).
+2. **París**, desde 1886: conoce a los impresionistas y aclara el color.
+3. **Arlés**, 1888: amarillos y azules intensos. *Los girasoles*, *La habitación de Arlés*.
+4. **Saint-Rémy y Auvers**, 1889-1890: trazos que giran. *La noche estrellada*, *Trigal con cuervos*.
+Rasgos: pincelada gruesa que se ve y **color para expresar** lo que siente. Abre la puerta al Expresionismo.
+# caracteristicas de cezanne; etapas de cezanne; estilo de cezanne; rasgos de cezanne; caracteristicas de la obra de cezanne; caracteristicas de paul cezanne; etapas de paul cezanne; estilo de paul cezanne; rasgos de paul cezanne; caracteristicas de la obra de paul cezanne; obras de cezanne; obras de paul cezanne | posimpresionismo
+Pintor francés (1839-1906), del **Posimpresionismo**.
+- **Rasgos**: reduce lo que ve a **volúmenes** sencillos: cilindro, esfera y cono. Pinta desde más de un punto de vista y construye con manchas de color.
+- **Obras**: *Los jugadores de cartas*, sus vistas de la montaña Sainte-Victoire y sus manzanas.
+De aquí sale el **Cubismo**.
+# caracteristicas de sorolla; etapas de sorolla; estilo de sorolla; rasgos de sorolla; caracteristicas de la obra de sorolla; caracteristicas de joaquin sorolla; etapas de joaquin sorolla; estilo de joaquin sorolla; rasgos de joaquin sorolla; caracteristicas de la obra de joaquin sorolla; obras de sorolla; obras de joaquin sorolla | impresionismo
+Joaquín Sorolla (1863-1923), pintor valenciano. Su estilo se llama **luminismo**, cercano al Impresionismo.
+- **Rasgos**: el **sol** del Mediterráneo, blancos llenos de color, agua y telas en movimiento, pincelada larga y segura.
+- **Obras**: *¡Triste herencia!* (1899), *Paseo a orillas del mar* (1909) y *Chicos en la playa* (1909).
+# caracteristicas de matisse; etapas de matisse; estilo de matisse; rasgos de matisse; caracteristicas de la obra de matisse; caracteristicas de henri matisse; etapas de henri matisse; estilo de henri matisse; rasgos de henri matisse; caracteristicas de la obra de henri matisse; obras de matisse; obras de henri matisse | siglo-xx-arte
+Pintor francés (1869-1954), cabeza del **Fauvismo**.
+- **Rasgos**: **color** intenso y plano que no imita la realidad, líneas curvas y figuras muy simples. Busca alegría y calma.
+- **Obras**: *La raya verde* (1905), *La danza* (1910) y, al final de su vida, papeles recortados.
+# caracteristicas de picasso; etapas de picasso; estilo de picasso; rasgos de picasso; caracteristicas de la obra de picasso; caracteristicas de pablo picasso; etapas de pablo picasso; estilo de pablo picasso; rasgos de pablo picasso; caracteristicas de la obra de pablo picasso; obras de picasso; obras de pablo picasso | vanguardias-clave guernica
+Pablo Picasso (1881-1973), de Málaga, cambia de estilo toda su vida:
+1. **Etapa azul** (1901-1904): pobreza y tristeza en tonos fríos.
+2. **Etapa rosa** (1904-1906): gente del circo, tonos cálidos.
+3. ***Las señoritas de Avignon*** (1907): rompe el cuerpo en planos y abre el camino al Cubismo.
+4. **Cubismo**, con Braque: **analítico** (hasta 1912, casi sin color) y **sintético** (con *collage*).
+5. **Vuelta a lo clásico**, tras 1917, y contacto con el **Surrealismo**.
+6. ***Guernica*** (1937): el grito contra la guerra.
+7. **Últimos años**: cerámica y versiones de otros pintores, como *Las meninas* (1957).
+# caracteristicas de dali; etapas de dali; estilo de dali; rasgos de dali; caracteristicas de la obra de dali; caracteristicas de salvador dali; etapas de salvador dali; estilo de salvador dali; rasgos de salvador dali; caracteristicas de la obra de salvador dali; obras de dali; obras de salvador dali | dada-surrealismo
+Salvador Dalí (1904-1989), de Figueres, del **Surrealismo**.
+- **Rasgos**: imágenes de **sueño** pintadas con precisión casi de foto. Lo llamó **método paranoico-crítico**: ver una cosa dentro de otra.
+- **Obras**: *El gran masturbador* (1929), *La persistencia de la memoria* (1931) y, ya en una etapa religiosa y científica, *Cristo de san Juan de la Cruz* (1951).
+- También hizo cine con Buñuel: *Un perro andaluz* (1929).
+# caracteristicas de miro; etapas de miro; estilo de miro; rasgos de miro; caracteristicas de la obra de miro; caracteristicas de joan miro; etapas de joan miro; estilo de joan miro; rasgos de joan miro; caracteristicas de la obra de joan miro; obras de miro; obras de joan miro | dada-surrealismo
+Joan Miró (1893-1983), de Barcelona, del **Surrealismo**, cerca de la abstracción.
+- **Rasgos**: **signos** propios (estrellas, ojos, pájaros), colores primarios, línea negra y aire infantil.
+- **Obras**: *La masía*, *El carnaval del arlequín* (1925) y la serie de las *Constelaciones*.
+# caracteristicas de gaudi; etapas de gaudi; estilo de gaudi; rasgos de gaudi; caracteristicas de la obra de gaudi; caracteristicas de antoni gaudi; etapas de antoni gaudi; estilo de antoni gaudi; rasgos de antoni gaudi; caracteristicas de la obra de antoni gaudi; obras de gaudi; obras de antoni gaudi | gaudi
+Antoni Gaudí (1852-1926), arquitecto del **Modernismo** catalán.
+- **Rasgos**: formas de la **naturaleza**, arcos **parabólicos**, columnas inclinadas como árboles, casi nada recto y mucha artesanía: hierro, vidrio y ***trencadís***, mosaico de trozos.
+- **Obras**, en Barcelona: la **Sagrada Familia**, la **Casa Batlló**, la **Casa Milà** (La Pedrera) y el **Park Güell**.
+# caracteristicas de kandinsky; etapas de kandinsky; estilo de kandinsky; rasgos de kandinsky; caracteristicas de la obra de kandinsky; caracteristicas de vasili kandinsky; etapas de vasili kandinsky; estilo de vasili kandinsky; rasgos de vasili kandinsky; caracteristicas de la obra de vasili kandinsky; obras de kandinsky; obras de vasili kandinsky | abstraccion
+Pintor ruso (1866-1944), uno de los padres de la **abstracción**.
+- **Rasgos**: color y forma sin representar nada, como la **música**. Primero, manchas libres; en la Bauhaus, geometría.
+- **Obras**: sus *Improvisaciones* y *Composiciones*, como la *VII* (1913), y el libro *De lo espiritual en el arte*.
+# caracteristicas de mondrian; etapas de mondrian; estilo de mondrian; rasgos de mondrian; caracteristicas de la obra de mondrian; caracteristicas de piet mondrian; etapas de piet mondrian; estilo de piet mondrian; rasgos de piet mondrian; caracteristicas de la obra de piet mondrian; obras de mondrian; obras de piet mondrian | abstraccion
+Pintor neerlandés (1872-1944), del grupo **De Stijl** (neoplasticismo).
+- **Rasgos**: solo líneas negras **rectas**, horizontales y verticales, colores **primarios**, blanco y gris. Busca un orden universal.
+- **Obras**: *Composición en rojo, amarillo y azul* y *Broadway Boogie-Woogie*.
+# caracteristicas de duchamp; etapas de duchamp; estilo de duchamp; rasgos de duchamp; caracteristicas de la obra de duchamp; caracteristicas de marcel duchamp; etapas de marcel duchamp; estilo de marcel duchamp; rasgos de marcel duchamp; caracteristicas de la obra de marcel duchamp; obras de duchamp; obras de marcel duchamp | dada-surrealismo
+Artista francés (1887-1968), del **Dadaísmo**.
+- **Rasgos**: el ***ready-made***: elige un objeto corriente y lo presenta como arte. Importa la **idea**, no la habilidad. De aquí sale el arte conceptual.
+- **Obras**: *Rueda de bicicleta* (1913), *Fuente* (1917), un urinario, y antes *Desnudo bajando una escalera*.
+# caracteristicas de pollock; etapas de pollock; estilo de pollock; rasgos de pollock; caracteristicas de la obra de pollock; caracteristicas de jackson pollock; etapas de jackson pollock; estilo de jackson pollock; rasgos de jackson pollock; caracteristicas de la obra de jackson pollock; obras de pollock; obras de jackson pollock | arte-actual
+Pintor estadounidense (1912-1956), del **Expresionismo abstracto**.
+- **Rasgos**: ***dripping***: gotea pintura sobre un lienzo en el suelo. Se ve el gesto y no hay centro. Se llama **pintura de acción**.
+- **Obras**: *Número 1* y *Ritmo de otoño* (1950).
+# caracteristicas de warhol; etapas de warhol; estilo de warhol; rasgos de warhol; caracteristicas de la obra de warhol; caracteristicas de andy warhol; etapas de andy warhol; estilo de andy warhol; rasgos de andy warhol; caracteristicas de la obra de andy warhol; obras de warhol; obras de andy warhol | arte-actual
+Artista estadounidense (1928-1987), el más conocido del **pop art**.
+- **Rasgos**: anuncios, famosos y productos de supermercado, repetidos en **serie** con serigrafía y colores planos.
+- **Obras**: *Latas de sopa Campbell* (1962) y los retratos de *Marilyn*.
+# caracteristicas de le corbusier; etapas de le corbusier; estilo de le corbusier; rasgos de le corbusier; caracteristicas de la obra de le corbusier; obras de le corbusier | arquitectura-xx
+Arquitecto suizo-francés (1887-1965), del **Movimiento Moderno**.
+- **Rasgos**: la casa como «máquina de habitar». Sus **cinco puntos**: pilotes, planta libre, fachada libre, ventana alargada y terraza jardín.
+- **Obras**: la **Villa Savoye** (1928-1931), la Unidad de Habitación de Marsella y la capilla de Ronchamp, ya con formas curvas.
+# caracteristicas de mies van der rohe; etapas de mies van der rohe; estilo de mies van der rohe; rasgos de mies van der rohe; caracteristicas de la obra de mies van der rohe; caracteristicas de mies; etapas de mies; estilo de mies; rasgos de mies; caracteristicas de la obra de mies; obras de mies van der rohe; obras de mies | arquitectura-xx
+Arquitecto alemán (1886-1969), último director de la **Bauhaus**.
+- **Rasgos**: «**menos es más**». Acero y vidrio, planta abierta y materiales nobles sin adornos.
+- **Obras**: el **Pabellón de Alemania** en Barcelona (1929) y el rascacielos **Seagram**, en Nueva York (1958).
+# caracteristicas de wright; etapas de wright; estilo de wright; rasgos de wright; caracteristicas de la obra de wright; caracteristicas de frank lloyd wright; etapas de frank lloyd wright; estilo de frank lloyd wright; rasgos de frank lloyd wright; caracteristicas de la obra de frank lloyd wright; obras de wright; obras de frank lloyd wright | arquitectura-xx
+Arquitecto estadounidense (1867-1959), de la **arquitectura orgánica**: el edificio nace de su sitio.
+- **Rasgos**: líneas horizontales, terrazas voladas, materiales del lugar y espacios que se comunican.
+- **Obras**: la **Casa de la Cascada** (1935-1939), la casa Robie y el museo **Guggenheim** de Nueva York, una rampa en espiral.
 @ musica
 # etapas de la historia de la musica; periodos de la musica; historia de la musica en orden; epocas de la musica; estilos musicales en orden | historia-musica
 | Época | Años, más o menos | Se reconoce por | Nombres |
@@ -2870,6 +4583,58 @@ Siglos XV y XVI.
 | De dónde es | Italia, hacia 1600 | España, desde el siglo XVII |
 | Lengua | Muchas: italiano, alemán, francés… | Español |
 | Ejemplo | *La traviata*, de Verdi | *El barberillo de Lavapiés*, de Barbieri |
+# caracteristicas de monteverdi; etapas de monteverdi; estilo de monteverdi; rasgos de monteverdi; musica de monteverdi; caracteristicas de claudio monteverdi; etapas de claudio monteverdi; estilo de claudio monteverdi; rasgos de claudio monteverdi; musica de claudio monteverdi; obras de monteverdi; obras de claudio monteverdi | opera-ballet
+Compositor italiano (1567-1643), entre el Renacimiento y el **Barroco**.
+- **Rasgos**: la música obedece al **texto** y a la emoción; melodía con **bajo continuo**.
+- **Obras**: *L'Orfeo* (1607), la primera gran ópera, sus madrigales y las *Vísperas*.
+# caracteristicas de bach; etapas de bach; estilo de bach; rasgos de bach; musica de bach; caracteristicas de johann sebastian bach; etapas de johann sebastian bach; estilo de johann sebastian bach; rasgos de johann sebastian bach; musica de johann sebastian bach; obras de bach; obras de johann sebastian bach | barroco-clasicismo
+Compositor alemán (1685-1750), la cumbre del **Barroco**.
+- **Rasgos**: **contrapunto**, varias voces independientes que encajan. Maestro de la **fuga**.
+- **Obras**: *El clave bien temperado*, los *Conciertos de Brandeburgo*, la *Pasión según san Mateo* y *El arte de la fuga*.
+# caracteristicas de vivaldi; etapas de vivaldi; estilo de vivaldi; rasgos de vivaldi; musica de vivaldi; caracteristicas de antonio vivaldi; etapas de antonio vivaldi; estilo de antonio vivaldi; rasgos de antonio vivaldi; musica de antonio vivaldi; obras de vivaldi; obras de antonio vivaldi | barroco-clasicismo
+Compositor y violinista veneciano (1678-1741), del **Barroco**.
+- **Rasgos**: fija el **concierto** con solista en tres movimientos (rápido, lento, rápido) y usa el **ritornello**, un tema de la orquesta que vuelve.
+- **Obra**: *Las cuatro estaciones*, que además describe lo que cuenta: es música **descriptiva**.
+# caracteristicas de haydn; etapas de haydn; estilo de haydn; rasgos de haydn; musica de haydn; caracteristicas de joseph haydn; etapas de joseph haydn; estilo de joseph haydn; rasgos de joseph haydn; musica de joseph haydn; obras de haydn; obras de joseph haydn | clasicismo-musical
+Compositor austriaco (1732-1809), del **Clasicismo**. Trabajó casi toda su vida para la familia Esterházy.
+- **Rasgos**: frases claras, equilibrio, humor y sorpresas. Da forma a la **sinfonía** y al **cuarteto de cuerda**.
+- **Obras**: más de cien sinfonías, los cuartetos y el oratorio *La creación*.
+# caracteristicas de mozart; etapas de mozart; estilo de mozart; rasgos de mozart; musica de mozart; caracteristicas de wolfgang amadeus mozart; etapas de wolfgang amadeus mozart; estilo de wolfgang amadeus mozart; rasgos de wolfgang amadeus mozart; musica de wolfgang amadeus mozart; obras de mozart; obras de wolfgang amadeus mozart | clasicismo-musical
+Compositor austriaco (1756-1791), del **Clasicismo**.
+- **Rasgos**: melodías que parecen cantar solas, equilibrio y claridad. En la **ópera**, cada personaje tiene su propia música.
+- **Obras**: *Las bodas de Fígaro*, *Don Giovanni*, *La flauta mágica*, la *Sinfonía n.º 40* y el *Réquiem*, que dejó sin acabar.
+# caracteristicas de beethoven; etapas de beethoven; estilo de beethoven; rasgos de beethoven; musica de beethoven; caracteristicas de ludwig van beethoven; etapas de ludwig van beethoven; estilo de ludwig van beethoven; rasgos de ludwig van beethoven; musica de ludwig van beethoven; obras de beethoven; obras de ludwig van beethoven | romanticismo-musical
+Ludwig van Beethoven (1770-1827), entre el **Clasicismo** y el **Romanticismo**:
+1. **Primera etapa**, hasta 1802: cerca de Haydn y Mozart.
+2. **Etapa central**, o heroica: más larga, más fuerte, más contraste. *Tercera sinfonía*, «Heroica»; *Quinta*; *Sexta*, «Pastoral».
+3. **Etapa final**, ya sordo: música muy libre. La *Novena* (1824), con coro, y los últimos cuartetos.
+Rasgos: motivos cortos que lo construyen todo, contrastes bruscos de intensidad y emoción personal.
+# caracteristicas de schubert; etapas de schubert; estilo de schubert; rasgos de schubert; musica de schubert; caracteristicas de franz schubert; etapas de franz schubert; estilo de franz schubert; rasgos de franz schubert; musica de franz schubert; obras de schubert; obras de franz schubert | romanticismo-musical
+Compositor austriaco (1797-1828), del primer **Romanticismo**.
+- **Rasgos**: maestro del ***lied***, un poema para voz y piano donde el piano también cuenta la historia.
+- **Obras**: más de seiscientos *lieder*, como *El rey de los elfos*; el ciclo *Viaje de invierno* y la *Sinfonía inacabada*.
+# caracteristicas de chopin; etapas de chopin; estilo de chopin; rasgos de chopin; musica de chopin; caracteristicas de frederic chopin; etapas de frederic chopin; estilo de frederic chopin; rasgos de frederic chopin; musica de frederic chopin; obras de chopin; obras de frederic chopin | romanticismo-musical
+Compositor y pianista polaco (1810-1849), del **Romanticismo**.
+- **Rasgos**: casi todo para **piano**: melodías que cantan, adornos y ***rubato***, un tempo que se estira y se encoge.
+- **Obras**: nocturnos, valses, preludios y estudios. Con mazurcas y polonesas lleva la música polaca al salón.
+# caracteristicas de verdi; etapas de verdi; estilo de verdi; rasgos de verdi; musica de verdi; caracteristicas de giuseppe verdi; etapas de giuseppe verdi; estilo de giuseppe verdi; rasgos de giuseppe verdi; musica de giuseppe verdi | opera-nacionalismos
+Compositor italiano (1813-1901), del **Romanticismo**, el gran nombre de la **ópera** italiana.
+- **Rasgos**: manda la **voz**; melodías directas, coros y personajes con pasiones fuertes.
+- **Obras**: *Nabucco*, *Rigoletto*, *La traviata*, *Aida* y *Otello*.
+# caracteristicas de wagner; etapas de wagner; estilo de wagner; rasgos de wagner; musica de wagner; caracteristicas de richard wagner; etapas de richard wagner; estilo de richard wagner; rasgos de richard wagner; musica de richard wagner; obras de wagner; obras de richard wagner | opera-nacionalismos
+Compositor alemán (1813-1883), del **Romanticismo**.
+- **Rasgos**: el **drama musical**, sin pausas entre números; el ***leitmotiv***, un motivo para cada personaje o idea, y una armonía llena de tensión. Buscaba la **obra de arte total**: poesía, escena y música.
+- **Obras**: *El anillo del nibelungo*, *Tristán e Isolda* y *Parsifal*.
+# caracteristicas de stravinsky; etapas de stravinsky; estilo de stravinsky; rasgos de stravinsky; musica de stravinsky; caracteristicas de stravinski; etapas de stravinski; estilo de stravinski; rasgos de stravinski; musica de stravinski; caracteristicas de igor stravinsky; etapas de igor stravinsky; estilo de igor stravinsky; rasgos de igor stravinsky; musica de igor stravinsky; obras de stravinsky; obras de stravinski; obras de igor stravinsky | siglo-xx-musica
+Compositor ruso (1882-1971), que cambia de estilo tres veces:
+1. **Etapa rusa**: *El pájaro de fuego*, *Petrushka* y *La consagración de la primavera* (1913), de ritmo salvaje. El estreno acabó en bronca.
+2. **Neoclasicismo**, desde 1920: formas antiguas con sonido moderno. *Pulcinella*.
+3. **Etapa serial**, desde los años cincuenta.
+# etapas de manuel de falla; caracteristicas de manuel de falla; estilo de manuel de falla; musica de falla; obras de falla; obras de manuel de falla; estilo de falla; quien fue manuel de falla; caracteristicas de la musica de falla | jazz-flamenco opera-nacionalismos
+Manuel de Falla (1876-1946), de Cádiz, el compositor español más conocido del siglo XX:
+1. **Nacionalismo**: el folclore y el flamenco, llevados a la orquesta. *La vida breve*, *El amor brujo* (1915) y *El sombrero de tres picos* (1919).
+2. **Neoclasicismo**: más desnudo, mira al Siglo de Oro. *El retablo de maese Pedro* (1923) y el *Concierto para clave*.
+Murió en Argentina, con la cantata *Atlántida* sin acabar.
 @ coro
 # como respiro para cantar; respiracion para cantar; como se respira al cantar; respiracion costodiafragmatica; respiracion diafragmatica | voz cuidar-la-voz
 - El aire entra abajo: se ensanchan el **abdomen** y las costillas. Los hombros no suben.

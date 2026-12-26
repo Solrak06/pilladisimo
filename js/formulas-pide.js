@@ -119,7 +119,7 @@
     if (/\d/.test(q) && !/^\s*(?:que paso|quien|cuando)/.test(n)) { const r = conDatos(q, n, m); if (r) return r; }
     if (/formulas\b|formulario|ecuaciones de/.test(n)) { const r = varias(n, m, ctx, A); if (r) return r; }
     if (/^formula /.test(n) && !/formula (?:de|del|para|quimica|molecular|empirica)/.test(n)) { const f = encuentra(n.slice(8), m, .85); if (f) return ficha(f); }
-    if (/\bformula\b|\becuacion\b|\bexpresion\b|estructura (?:de|del)|como se (?:forma|construye)/.test(n) && !/formula (?:quimica|molecular|empirica|estructural|semidesarrollada|1|uno) de|ecuacion quimica|^formula /.test(n) || /^(?:la )?formula (?:de|del|para)/.test(n)) { const t = n.replace(/^.*?\b(?:formula|ecuacion|expresion|estructura|se forma|se construye)\b/, '') || n, f = encuentra(t.trim() ? t : n, m, .62); if (f) return ficha(f); }
+    if (/\bformula\b|\becuacion\b|\bexpresion\b|estructura (?:de|del)|como se (?:forma|construye)/.test(n) && !/formula (?:quimica|molecular|empirica|estructural|semidesarrollada|1|uno) de|ecuacion quimica|^formula /.test(n) || /^(?:la )?formula (?:de|del|para)/.test(n)) { const t = n.replace(/^.*?\b(?:formula|ecuacion|expresion|estructura|se forma|se construye)\b/, '') || n, f = encuentra(t.trim() ? t : n, m, .62), es = /estructura (?:de|del)/.test(n) && !/\bformula\b|\becuacion\b|\bexpresion\b/.test(n); if (f && !(es && /^(?:mat|cs|mates|biologia|dibujo|empresa|fisica|generales|geografia|geologia|quimica|tecnologia)$/.test(f.m))) return ficha(f); }   // «estructura de» solo es una fórmula en los idiomas
     return null;
   }
   // «cómo se calcula el umbral de rentabilidad»: a lo que diga el temario se le añade la fórmula
