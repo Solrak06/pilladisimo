@@ -1001,7 +1001,7 @@ En la práctica: si $f\ge0$ es $\int_a^bf$; si $f\le0$ es $-\int_a^b f=\left|\in
 <h3>Área entre dos curvas</h3>
 <div class="box def"><b>Fórmula</b>
 Si $f(x)\ge g(x)$ en $[a,b]$, el área entre las gráficas es
-$$A=\int_a^b\big(f(x)-g(x)\big)\,dx\qquad(\text{«la de arriba menos la de abajo»}).$$
+$$A=\int_a^b\big(f(x)-g(x)\big)\,dx.$$ La de arriba menos la de abajo.
 No importa que estén por encima o por debajo del eje $OX$: solo cuenta cuál está encima. Si se cruzan dentro del intervalo, se parte por los puntos de corte.</div>
 <div class="box tip"><b>Receta</b>
 <ol><li>Puntos de corte: resuelve $f(x)=g(x)$.</li>

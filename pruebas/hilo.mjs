@@ -45,6 +45,9 @@ charla('cuándo reinó felipe ii', ['y felipe iii', /1598 a 1621/], ['y carlos i
 charla('quién reinaba en 1800', ['y en 1850', /Isabel II/], ['y en 1935', /Alcalá-Zamora/]);
 charla('de qué siglo es kant', ['y hume', /siglo XVIII/], ['diferencias', /Todo sale de la experiencia/]);
 charla('cuándo fue el cubismo', ['y el surrealismo', /1924/], ['y el barroco', /1600-1750/]);
+charla('de qué va la casa de bernarda alba', ['símbolos', /Bastón/], ['personajes', /Angustias/], ['estructura', /Tres actos/], ['quién la escribió', /Lorca/]);
+charla('de qué va el quijote', ['quién lo escribió', /Cervantes/], ['temas', /Sancho/]);
+charla('de qué va el lazarillo', ['quién lo escribió', /desconocido/i]);
 // una pregunta que sola no dice nada no se contesta con lo primero que se parezca
 charla(['cuándo se usa', /Me falta saber/]); charla(['quién lo pintó', /Me falta saber/]); charla(['y en negativo', /Me falta saber/]); charla(['cuánto vale', /Me falta saber/]);
 // lo que no es una pregunta corta se queda como estaba

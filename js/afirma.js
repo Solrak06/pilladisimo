@@ -106,7 +106,7 @@ este_ / oeste`.split('\n')) { const [a, b] = l.split(' / ').map(x => x.trim().sp
     new RegExp(`^(?:di(?:me|ga)?|razon[ea]|justifi(?:ca|que)|indi(?:ca|que)|explica|explique|se[ñn]al[ae]|argument[ea]|discut[ae])\\s+(?:razonadamente |brevemente )?(?:si )?(?:es |son )?(?:la |las |esta |estas |cada )?(?:una de )?(?:las )?(?:siguientes? )?(?:afirmaci[oó]n(?:es)?|frases?|enunciados?)(?: siguientes?)?(?: (?:es|son|sea|sean))?(?: ${VF})?(?: (?:o|y) (?:no|${VF}))?\\s*[:.,-]+\\s*[¿«"“]?(.+)$`, 'i')],
     COLA = new RegExp(`(?:[\\s]*[,.;:¿(«"”»-][\\s,.;:¿(«"”»-]*(?:(?:es |son )?(?:esto )?${VF}(?:\\s*(?:o|y|/)\\s*(?:no|${VF}))?|no|a que s[ií]|es as[ií]|v ?[/o]? ?f|justif[ií]ca(?:lo|la)?(?: tu respuesta| la respuesta)?|justifique(?: su| la)? respuesta|razona(?:lo)?(?: tu| la)? ?respuesta|razone(?: su| la)? respuesta|por qu[eé])|\\s+(?:es|son) ${VF}\\s*(?:o|y|/)\\s*(?:no|${VF}))[\\s?).»"”]*$`, 'i');
   function frase(q) {
-    let s = String(q).replace(/\s+/g, ' ').trim().replace(/^[¿¡\s]+/, '').replace(/^\(?[a-h\d]{1,2}[).]\s+/, ''), hay = 0; if (s.length > 700) return null;
+    let s = String(q).replace(/\s+/g, ' ').trim().replace(/^[¿¡\s]+/, '').replace(/^\(?[a-h\d]{1,2}[).]\s+/, ''), hay = 0; if (s.length > 700 || /^(?:los |unos )?fals[oa]s (?:amig|positiv|negativ|techo|cuñad)/i.test(s)) return null;
     for (const r of CABE) { const x = s.match(r); if (x && (x[1].split(' ').length > 1 || /=/.test(x[1]))) { s = x[1]; hay = 1; break; } }
     for (let i = 0; i < 3; i++) { const z = s.replace(COLA, ''); if (z === s || (z.split(' ').length < 3 && !/=/.test(z))) break; const c = s.slice(z.length); if (new RegExp(`(?:^|[^a-z])${VF}|v ?[/o]? ?f`, 'i').test(c)) hay = 1; s = z; }
     return hay ? s.replace(/^[\s:.,«"“¿-]+|[\s.?»"”]+$/g, '').trim() : null;

@@ -343,7 +343,138 @@ carrera = degree (de universidad); race (deporte); career (profesión) = She has
     return { h: `<p>La redacción la escribes tú. Este es el armazón para «${esc(tema)}»${N ? `, con unas ${N} palabras` : ''}:</p><ol><li><b>Introduction</b>: presenta el tema y di tu postura. <i>Nowadays, … In my opinion, …</i></li><li><b>Primer argumento</b>, con un ejemplo. <i>First of all, … For instance, …</i></li><li><b>Segundo argumento, o la otra cara</b>. <i>On the other hand, … However, …</i></li><li><b>Conclusion</b>: tu idea con otras palabras. <i>To sum up, …</i></li></ol>${t ? `<p>Palabras para ${t[1]}:</p><ul>${t[2].split('; ').map(x => { const i = x.indexOf(', '); return `<li><b>${x.slice(0, i)}</b>: ${x.slice(i + 2)}</li>`; }).join('')}</ul>` : ''}<p>Cuando la tengas, pégala aquí con «corrige:» delante y te digo los fallos que vea.</p>`, fuentes: F_W, sigue: ['Conectores en inglés', 'Cómo se escribe un for and against essay'] };
   }
 
+  // cómo se pronuncia: palabras corrientes que no suenan como se escriben, en inglés británico: palabra | símbolos | en qué fijarse
+  const SUENA = String.raw`though|ðəʊ|Rima con *go*. La *gh* no suena.
+although|ɔːlˈðəʊ|Acaba como *go*. La *gh* no suena.
+through|θruː|Suena igual que *threw*. La *gh* no suena.
+thorough|ˈθʌrə|No es *through*: tiene dos sílabas.
+thought|θɔːt|La *gh* no suena. Rima con *bought* y con *caught*.
+bought|bɔːt|La *gh* no suena. Rima con *thought*.
+brought|brɔːt|La *gh* no suena. Es el pasado de *bring*.
+caught|kɔːt|Suena igual que *court* en inglés británico.
+taught|tɔːt|La *gh* no suena. Es el pasado de *teach*.
+tough|tʌf|La *gh* suena como una *f*.
+rough|rʌf|La *gh* suena como una *f*.
+enough|ɪˈnʌf|La *gh* suena como una *f*. El golpe va al final.
+cough|kɒf|La *gh* suena como una *f*. Rima con *off*.
+laugh|lɑːf|La *gh* suena como una *f*.
+daughter|ˈdɔːtə|La *gh* no suena.
+height|haɪt|Rima con *night*, no con *eight*.
+weight|weɪt|Suena igual que *wait*.
+eight|eɪt|Suena igual que *ate* para muchos hablantes.
+neighbour|ˈneɪbə|La *gh* no suena.
+island|ˈaɪlənd|La *s* no suena.
+knife|naɪf|La *k* no suena.
+know|nəʊ|La *k* no suena: igual que *no*.
+knowledge|ˈnɒlɪdʒ|La *k* no suena, y la *ow* es una *o* corta.
+knee|niː|La *k* no suena.
+write|raɪt|La *w* no suena: igual que *right*.
+wrong|rɒŋ|La *w* no suena.
+answer|ˈɑːnsə|La *w* no suena.
+sword|sɔːd|La *w* no suena.
+would|wʊd|La *l* no suena: igual que *wood*.
+could|kʊd|La *l* no suena. Rima con *good*.
+should|ʃʊd|La *l* no suena. Rima con *good*.
+walk|wɔːk|La *l* no suena.
+talk|tɔːk|La *l* no suena.
+half|hɑːf|La *l* no suena.
+calm|kɑːm|La *l* no suena.
+listen|ˈlɪsn|La *t* no suena.
+castle|ˈkɑːsl|La *t* no suena.
+often|ˈɒfn|La *t* casi nunca suena.
+Wednesday|ˈwenzdeɪ|La primera *d* no suena: dos sílabas.
+psychology|saɪˈkɒlədʒi|La *p* no suena.
+debt|det|La *b* no suena.
+doubt|daʊt|La *b* no suena.
+climb|klaɪm|La *b* no suena.
+comb|kəʊm|La *b* no suena.
+thumb|θʌm|La *b* no suena.
+honest|ˈɒnɪst|La *h* no suena: por eso se dice *an honest man*.
+hour|ˈaʊə|La *h* no suena: por eso se dice *an hour*. Igual que *our*.
+heir|eə|La *h* no suena: igual que *air*.
+receipt|rɪˈsiːt|La *p* no suena.
+sign|saɪn|La *g* no suena.
+foreign|ˈfɒrən|La *g* no suena.
+design|dɪˈzaɪn|La *g* no suena.
+muscle|ˈmʌsl|La *c* no suena: igual que *mussel*.
+scissors|ˈsɪzəz|Las eses del centro suenan como un zumbido.
+science|ˈsaɪəns|Dos sílabas.
+autumn|ˈɔːtəm|La *n* no suena.
+iron|ˈaɪən|En inglés británico la *r* no suena.
+busy|ˈbɪzi|La *u* suena como una *i* corta.
+business|ˈbɪznəs|Dos sílabas.
+build|bɪld|La *u* no suena.
+fruit|fruːt|La *i* no suena.
+suit|suːt|La *i* no suena.
+blood|blʌd|La *oo* suena como la *u* de *cup*.
+flood|flʌd|Rima con *blood*.
+food|fuːd|La *oo* es larga.
+foot|fʊt|La *oo* es corta, como en *good*.
+women|ˈwɪmɪn|El plural cambia la primera vocal: suena con *i*.
+woman|ˈwʊmən|La primera vocal es una *u* corta.
+comfortable|ˈkʌmftəbl|Tres sílabas, no cuatro.
+vegetable|ˈvedʒtəbl|Tres sílabas.
+chocolate|ˈtʃɒklət|Dos sílabas.
+interesting|ˈɪntrəstɪŋ|Tres sílabas, con el golpe al principio.
+clothes|kləʊðz|Una sola sílaba.
+heard|hɜːd|Rima con *bird*, no con *beard*.
+beard|bɪəd|Rima con *weird*.
+bear|beə|Suena igual que *bare*.
+early|ˈɜːli|Empieza como *earth*.
+world|wɜːld|La *o* suena como la vocal de *bird*.
+work|wɜːk|La *o* suena como la vocal de *bird*.
+word|wɜːd|Rima con *bird*.
+heart|hɑːt|Rima con *art*.
+health|helθ|La *ea* es una *e* corta.
+said|sed|Rima con *bed*.
+says|sez|No rima con *days*.
+does|dʌz|No rima con *goes*.
+done|dʌn|Rima con *sun*.
+gone|ɡɒn|Rima con *on*.
+one|wʌn|Suena igual que *won*.
+once|wʌns|Empieza como *one*.
+people|ˈpiːpl|La *o* no suena.
+lose|luːz|La *s* zumba. No es *loose*.
+loose|luːs|La *s* es sorda. No es *lose*.
+advice|ədˈvaɪs|Es el nombre: acaba con *s* sorda.
+advise|ədˈvaɪz|Es el verbo: acaba con *s* que zumba.
+live|lɪv|Así el verbo. El adjetivo, *live music*, se dice /laɪv/.
+read|riːd|Así en presente. El pasado se escribe igual y se dice /red/.
+ship|ʃɪp|Con *i* corta. *Sheep* la tiene larga: /ʃiːp/.
+sheep|ʃiːp|Con *i* larga. *Ship* la tiene corta: /ʃɪp/.
+leave|liːv|Con *i* larga. *Live* la tiene corta: /lɪv/.
+environment|ɪnˈvaɪrənmənt|El golpe va en *vi*.
+society|səˈsaɪəti|El golpe va en la segunda sílaba.
+image|ˈɪmɪdʒ|El golpe va al principio.
+village|ˈvɪlɪdʒ|Acaba como *bridge*.
+language|ˈlæŋɡwɪdʒ|Acaba como *bridge*.
+average|ˈævərɪdʒ|Acaba como *bridge*.
+determine|dɪˈtɜːmɪn|Acaba en *in*, no en *ain*.
+examine|ɪɡˈzæmɪn|Acaba en *in*, no en *ain*.
+variety|vəˈraɪəti|El golpe va en la segunda sílaba.
+recipe|ˈresəpi|Tres sílabas.
+queue|kjuː|Suena como la letra *q*.
+choir|ˈkwaɪə|Rima con *fire*.
+stomach|ˈstʌmək|La *ch* suena como una *k*.
+chaos|ˈkeɪɒs|La *ch* suena como una *k*.
+character|ˈkærəktə|La *ch* suena como una *k*.
+machine|məˈʃiːn|La *ch* suena como la de *shoe*.
+sugar|ˈʃʊɡə|La *s* suena como la de *shoe*.
+ocean|ˈəʊʃn|La *ce* suena como la de *shoe*.
+country|ˈkʌntri|La *ou* suena como la *u* de *cup*.
+young|jʌŋ|La *ou* suena como la *u* de *cup*.
+cousin|ˈkʌzn|La *ou* suena como la *u* de *cup*.
+trouble|ˈtrʌbl|La *ou* suena como la *u* de *cup*.
+mountain|ˈmaʊntɪn|Acaba en *in*, no en *ein*.
+certain|ˈsɜːtn|Acaba casi sin vocal.`;
+  let SU = null; function suena(q, n) {
+    const m = n.replace(/[«»"“”¿?¡!.,;:]/g, ' ').replace(/\s+/g, ' ').trim().match(/^(?:y )?(?:(?:como|de que manera) (?:se )?(?:pronuncia|pronuncian|pronuncio|suena|lee)|(?:la )?pronunciacion (?:de|en ingles de)|how (?:do you|to) (?:pronounce|say))(?: en ingles)?(?: la palabra)? ([a-z']{2,20})(?: en ingles)?$/); if (!m || /^(?:la|el|las|los|en|the|una?|ed|esto|eso)$/.test(m[1])) return null;
+    if (!SU) SU = new Map(SUENA.split('\n').map(l => l.split('|')).map(x => [x[0].toLowerCase(), x])); const x = SU.get(m[1]), it = s => s.replace(/\*([^*]+)\*/g, '<i>$1</i>');
+    if (x) return { h: `<p><i>${x[0]}</i>: <b>/${x[1]}/</b>. ${it(x[2])}</p>`, fuentes: [], sigue: ['Cómo se pronuncia la -ed', 'Palabras que se confunden en inglés'] };
+    return /ingles|pronounce|say/.test(n) || /pronunci/.test(n) ? { h: `<p>No tengo cómo se pronuncia «${m[1]}». Búscala en un diccionario que la diga en voz alta, como el de Cambridge: los dos altavoces son el inglés británico y el de Estados Unidos.</p>`, fuentes: [], nose: 1 } : null;
+  }
   function responde(q0, n, H) {
+    if (q0.length < 90) { const u = suena(q0, n); if (u) return u; }
     if (q0.length < 300 && !/frances|aleman|italiano|portugues|catalan|valenciano|gallego|euskera|latin\b/.test(n)) { const w = palabra(q0, n) || redaccion(q0, n, /ingles|english|essay|writing|\babout\b/.test(n) || !!(H && H.mias && H.mias[0] === 'ingles')); if (w) return w; }
     let q = q0.replace(/\s+/g, ' ').trim().replace(/^[a-h][).]\s+/, '').replace(/^\(?\d(?:[.,]\d+)? (?:puntos?|points?|marks?)\)?:?\s*/i, ''); if (q.length < 4000 && /\b(?:corrige|corrigeme|corregir|correct|correg\w+|es correct[oa]|esta bien|mistakes?|errores|fallos?)\b/.test(n)) { const c = q.replace(/^[\s¿¡]*(?:(?:me )?(?:puedes|podr[ií]as)(?: me)? )?(?:corr[ií]ge(?:me|la|lo)?|corregir(?:me|la|lo)?|correct|es correct[oa]|est[aá] bien (?:dicho|escrito|escrita|dicha)?|(?:busca|find|encuentra|dime|qu[eé]) (?:los |the |hay )?(?:errores|fallos|mistakes))\b\s*(?:(?:en|in|de|the|mi|my|esta|este|la|el|this|si|decir|escribir) )*(?:(?:frase|texto|oraci[oó]n|redacci[oó]n|essay|writing|text|sentence)(?: (?:en |de |in )?(?:ingl[eé]s|english))?|ingl[eé]s|english)?\s*[:,.\-–—]?\s*/i, '').replace(/[,\s]*(?:¿?\s*(?:es correct[oa]|est[aá] bien(?: dicho| escrito)?|corr[ií]ge(?:lo|la|me)?|tiene (?:errores|fallos)|is (?:it|this) correct))\s*\?*\s*$/i, '').replace(/^["“«](.+)["”»]\s*\??$/, '$1').trim(); if (c !== q && ing2(c)) return corrige(c); } if (q.length > 420 || !/[a-z]/i.test(q)) return null; const ing_ = s => (s.match(EN) || []).length + s.toLowerCase().split(/[^a-záéíóúüñ']+/).filter(x => x.length > 3 && FORM.has(x)).length >= Math.max(1, Math.min(3, s.split(' ').length / 5)) && !/\b(?:el|la|los|las|una|unos|que|cual|como|por|para|con|pero|muy|esta|son|del|al|de|en|es|lo|si|se|le|y)\b/i.test(s.replace(/"[^"]*"/g, '')) && s.split(' ').length >= 3;
     const ar = q.match(/^(.+?)\s*(?:[—–→>]|\s-|\/)\s*([A-Z][^—–"“«]*?)\s*(?:…|\.{3,}|_{2,}|\.\.)\s*$/); if (ar && !/\([a-z ]+\)/i.test(q)) { const f = ar[1].replace(/^\s*(?:rewrite|rephrase|reescribe|transforma|completa|cambia)\s*[:,-]?\s*/i, '').trim(), p = limpia(ar[2]), z = p.toLowerCase(); if (ing_(f)) { const v = /["“«]/.test(f) && z.match(/^(.+?) (told|asked|suggested|offered|said|ordered|wanted to know)(?: (.+))?$/); if (v) { const di_ = f.match(/["“«][^"“”«»]+["”»]/)[0], fu = f.replace(di_, ' ').replace(/\s+/g, ' ').match(/ to (?:the \w+|my \w+|his \w+|her \w+|me|him|us|them|[A-Z]\w+)\b/); return indirecto(`${di_} ${p.split(' ').slice(0, v[1].split(' ').length).join(' ')} ${v[2]} ${v[3] || (fu ? fu[0].slice(4) : '')}`); } const K = /\bsuch\b/.test(z) ? 'such' : /^i wish/.test(z) ? 'wish' : /^unless\b/.test(z) ? 'unless' : /^if\b/.test(z) || /\b(?:would|could|might)\b/.test(z) ? 'if' : /^in spite of/.test(z) ? 'in spite of' : /^(?:although|despite|even though)/.test(z) ? z.match(/^(?:although|despite|even though)/)[0] : /\btoo \w+ (?:for .+ )?to\b/.test(limpia(f)) ? 'enough' : /\benough to\b/.test(limpia(f)) ? 'too' : / than /.test(f) ? 'not as' : /\bused to\b/.test(z) ? 'used to' : /\bdo not\b|\bneed not\b/.test(z) ? "don't have to" : /\b(?:have|has) not\b/.test(z) ? "haven't" : /\b(?:have|has)\b/.test(z) ? 'has' : ''; const x = K ? reescribe(f, K) : null; if (x) return x; const y = aPasiva(f); if (y && z.split(' ')[0] === (y.h.match(/<b>(?:The |A |An )?/) && y.h.replace(/^<p><b>/, '').split(' ')[0].toLowerCase())) return y; } }

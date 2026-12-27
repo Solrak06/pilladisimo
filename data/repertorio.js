@@ -3,6 +3,155 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# titulo viii; que es el titulo viii; titulo viii de la constitucion; titulo octavo; que dice el titulo viii; organizacion territorial del estado; estado de las autonomias; que es el estado de las autonomias; como se crearon las autonomias; cafe para todos | constitucion-1978 nacionalismos-memoria
+La parte de la Constitución que organiza el **territorio**: municipios, provincias y comunidades autónomas.
+- Abre dos caminos hacia la autonomía: uno **rápido**, el del artículo 151, y otro **lento**, el del 143.
+- Reparte tareas: el 148 dice qué pueden asumir las comunidades y el 149, qué se queda el Estado (defensa, relaciones exteriores, moneda).
+- El 155 permite al Gobierno, con permiso del Senado, obligar a una comunidad que incumple. Se usó en Cataluña en 2017.
+Entre **1979 y 1983** se aprueban los estatutos de las diecisiete comunidades. **Ceuta y Melilla** son ciudades autónomas desde 1995.
+? Qué es el consenso de 1978 ; Partes de la Constitución de 1978
+# consenso de 1978; que es el consenso de 1978; el consenso; el consenso constitucional; consenso en la transicion; padres de la constitucion; quienes son los padres de la constitucion; ponentes de la constitucion | constitucion-1978 transicion
+Que casi todos los partidos escribieran juntos la Constitución, cediendo cada uno en algo, en vez de imponerla quien había ganado.
+- **La izquierda** acepta la monarquía y la bandera.
+- **La derecha** acepta las autonomías y los derechos sociales.
+- Lo que no se pudo acordar se deja escrito de forma **ambigua**, como «nacionalidades y regiones».
+La redactaron siete ponentes, los **padres de la Constitución**: Cisneros, Fraga, Herrero de Miñón, Peces-Barba, Pérez-Llorca, Roca y Solé Tura.
+El **PNV** pidió la abstención en el referéndum del 6 de diciembre de 1978, que la aprobó con cerca del 88 % de los votos.
+? Qué es el Título VIII ; Etapas de la Transición
+# cuando entro espana en la cee; entrada de espana en la cee; entrada de espana en la union europea; entrada de espana en europa; cuando entro espana en la union europea; adhesion a la cee; espana en la cee; consecuencias de la entrada en la cee | espana-europa-mundo democracia
+El **1 de enero de 1986**, con Portugal. El tratado se firmó en junio de 1985, con Felipe González de presidente.
+Franco lo había pedido en 1962 sin éxito: hacía falta ser una democracia. En 1970 solo consiguió un acuerdo comercial.
+- **A favor**: fondos para carreteras, trenes y regiones pobres; más inversión extranjera; estabilidad política.
+- **En contra**: cierre de astilleros, minas y siderurgia que no podían competir (**reconversión industrial**) y límites a la leche, el vino y la pesca.
+En 1999 entra en el **euro**, que llega a los bolsillos en 2002.
+? Gobiernos de la democracia ; Qué es la OTAN
+# crac del 29; que es el crac del 29; causas del crac del 29; crisis del 29; crack del 29; crisis de 1929; gran depresion; que fue la gran depresion; consecuencias del crac del 29; que fue el new deal; new deal | primo-de-rivera segunda-republica
+En octubre de 1929 se hunde la bolsa de Nueva York y arrastra al mundo entero.
+**Causas**
+- Se fabrica más de lo que se puede vender.
+- Se compran acciones con dinero prestado, porque «siempre suben».
+- El campo ya estaba en crisis desde el fin de la guerra.
+**Consecuencias**: quiebran bancos y empresas, y en Estados Unidos llega a estar en paro una de cada cuatro personas. Los préstamos se retiran de Europa, sobre todo de Alemania.
+**La salida**: el **New Deal** de Roosevelt, desde 1933. El Estado gasta en obras públicas, controla los bancos y crea ayudas.
+**En España** pega menos, porque la economía estaba poco abierta, pero caen las exportaciones y vuelven emigrantes. La Segunda República nace con ese viento en contra.
+? Cómo llegó la Segunda República ; Cómo llegó Hitler al poder
+# diferencia entre fascismo y nazismo; que es el nazismo; nazismo; el nazismo; caracteristicas del fascismo; fascismo y nazismo; totalitarismo; que es el totalitarismo; regimenes totalitarios | bienio-frente-popular guerra-civil
+Los dos son **totalitarios**: un jefe, un partido, nada fuera del Estado, violencia y propaganda.
+| | Fascismo italiano | Nazismo alemán |
+| Jefe | Mussolini, *Duce* | Hitler, *Führer* |
+| En el poder | 1922-1943 | 1933-1945 |
+| El centro de todo | el Estado y la nación | la **raza** |
+| Judíos | leyes raciales desde 1938 | persecución desde el principio y exterminio |
+**En España**: Falange, fundada en 1933, copia mucho del fascismo italiano. Franco recibe ayuda de los dos en la guerra. Si el franquismo fue fascista se discute: muchos lo llaman **dictadura autoritaria**, con rasgos fascistas sobre todo hasta 1945.
+? Cómo llegó Hitler al poder ; Qué es el franquismo
+# como llego hitler al poder; quien fue hitler; hitler; ascenso de hitler; ascenso del nazismo; causas del nazismo; noche de los cristales rotos; que fue la noche de los cristales rotos | guerra-civil
+1. **Humillación**: el Tratado de Versalles deja a Alemania con pérdidas y una deuda enorme.
+2. **Crisis**: tras 1929 hay seis millones de parados.
+3. **Votos**: el partido nazi pasa del 2,6 % en 1928 al 37 % en julio de 1932. Nunca tuvo mayoría absoluta en unas elecciones libres.
+4. **Pacto**: la derecha cree que podrá controlarlo y el presidente Hindenburg lo nombra canciller el **30 de enero de 1933**.
+5. **Dictadura**: tras el incendio del Reichstag suspende libertades, y en marzo la Ley Habilitante le deja gobernar sin parlamento.
+La **Noche de los Cristales Rotos**, 9 de noviembre de 1938: ataques organizados contra judíos, sus tiendas y sus sinagogas en toda Alemania.
+? Diferencia entre fascismo y nazismo ; Causas de la Segunda Guerra Mundial
+# que fue el holocausto; holocausto; el holocausto; shoah; campos de concentracion; campos de exterminio; espanoles en mauthausen; espanoles en campos de concentracion | guerra-civil franquismo
+El asesinato organizado de unos **seis millones de judíos** por la Alemania nazi, entre 1941 y 1945. También mataron a gitanos, personas con discapacidad, presos soviéticos, homosexuales y opositores.
+Empezó con leyes que quitaban derechos (Núremberg, 1935), siguió con guetos y fusilamientos en masa, y acabó con **campos de exterminio** como Auschwitz.
+**En España**: más de nueve mil republicanos exiliados en Francia fueron deportados a campos nazis, casi todos a **Mauthausen**. Más de cinco mil murieron. Franco no los reconoció como españoles.
+? El exilio republicano ; Diferencia entre fascismo y nazismo
+# guerra fria; que es la guerra fria; que fue la guerra fria; causas de la guerra fria; telon de acero; que es el telon de acero; pacto de varsovia; que fue el pacto de varsovia; crisis de los misiles; que fue la crisis de los misiles; bloques de la guerra fria | franquismo espana-europa-mundo
+El enfrentamiento entre **Estados Unidos** y la **Unión Soviética**, de 1947 a 1991. No llegan a combatir uno contra otro: se miden en guerras ajenas, en armas y en propaganda.
+| | Bloque occidental | Bloque oriental |
+| Manda | Estados Unidos | Unión Soviética |
+| Economía | capitalista | del Estado |
+| Alianza militar | **OTAN**, 1949 | **Pacto de Varsovia**, 1955 |
+- **Telón de acero**: la frontera que partía Europa. La expresión la hizo famosa Churchill en 1946.
+- **Crisis de los misiles**, octubre de 1962: la URSS instala misiles en Cuba. Trece días al borde de la guerra nuclear.
+- **Fin**: cae el muro de Berlín en 1989 y se disuelve la URSS en 1991.
+**En España** es lo que salva a Franco: por anticomunista, firma los **Pactos de Madrid** con Estados Unidos en 1953 y entra en la ONU en 1955.
+? Por qué cayó el muro de Berlín ; Etapas del franquismo
+# por que cayo el muro de berlin; muro de berlin; caida del muro de berlin; caida del muro; que fue el muro de berlin; perestroika; que es la perestroika; glasnost; gorbachov; quien fue gorbachov; fin de la urss; caida de la urss | espana-europa-mundo
+El muro se levanta en **1961** para que la gente no huyera de Alemania del Este. Cae el **9 de noviembre de 1989**.
+1. La economía soviética llevaba años parada.
+2. **Gorbachov**, desde 1985, reforma: **perestroika**, cambios en la economía, y **glasnost**, más libertad para hablar. Y deja claro que no mandará tanques a otros países.
+3. En 1989 se abren Polonia y Hungría, y hay manifestaciones enormes en Alemania del Este.
+4. Un portavoz anuncia por error que se puede cruzar «de inmediato». La gente va al muro y los guardias abren.
+Alemania se reunifica en 1990 y la URSS desaparece en diciembre de **1991**.
+? Qué es la guerra fría ; Cuándo entró España en la CEE
+# descolonizacion; que es la descolonizacion; causas de la descolonizacion; descolonizacion de africa; quien fue gandhi; gandhi; mahatma gandhi; independencia de la india; descolonizacion espanola; independencia de marruecos; independencia de guinea | franquismo nacionalismos-98
+Tras la Segunda Guerra Mundial, las colonias de Asia y África se hacen independientes. Europa sale arruinada de la guerra, crecen los movimientos nacionales y la ONU los apoya.
+- **India**, 1947: la encabeza **Gandhi** con la **no violencia**: huelgas, boicots, desobediencia. Lo asesinan en 1948.
+- **África**: 1960 es el año clave, con diecisiete países nuevos.
+- **Argelia** y **Vietnam**, con guerras largas contra Francia.
+**España** pierde Marruecos en 1956, Guinea Ecuatorial en 1968 e Ifni en 1969. Del **Sáhara** se marcha en 1975-76, tras la Marcha Verde, sin que votara su población. Sigue sin resolverse.
+? Qué fue la Marcha Verde ; Qué es la guerra fría
+# apartheid; que es el apartheid; quien fue mandela; nelson mandela; mandela | espana-europa-mundo
+**Apartheid**: el sistema de leyes que separaba a las personas por su raza en Sudáfrica, de 1948 a principios de los noventa. La minoría blanca tenía el poder; la mayoría negra no podía votar, ni vivir ni estudiar donde quisiera.
+**Nelson Mandela** (1918-2013) luchó contra él, pasó 27 años preso y salió en 1990. Compartió el Nobel de la Paz de 1993 con el presidente De Klerk y ganó las primeras elecciones en las que votó todo el mundo, en 1994.
+? Qué es la descolonización ; Qué son los derechos humanos
+# revolucion rusa; que fue la revolucion rusa; causas de la revolucion rusa; consecuencias de la revolucion rusa; quien fue lenin; lenin; leninismo; que es el leninismo; bolcheviques; quienes eran los bolcheviques; quien fue stalin; stalin | alfonso-xiii
+Son dos revoluciones en **1917**.
+- **Febrero**: hambre, derrotas en la Primera Guerra Mundial y un zar que no cede. Nicolás II abdica.
+- **Octubre**: los **bolcheviques** de **Lenin** toman el poder con el lema «paz, pan y tierra». Salen de la guerra y ganan una guerra civil. En 1922 nace la **URSS**.
+**Leninismo**: la revolución la dirige un partido pequeño y muy disciplinado, sin esperar a que el capitalismo madure. A Lenin, muerto en 1924, lo sigue **Stalin**: industrializa a la fuerza y gobierna con terror.
+**En España**: anima el **Trienio Bolchevique** (1918-1920), huelgas y ocupaciones en el campo andaluz. En 1921 se funda el Partido Comunista. En la Guerra Civil, la URSS vende armas a la República.
+? Qué fue el Trienio Bolchevique ; La crisis de 1917
+# congreso de viena; que fue el congreso de viena; restauracion absolutista; santa alianza; que es la santa alianza; cien mil hijos de san luis | fernando-vii
+Reunión de las potencias que vencen a Napoleón, en 1814 y 1815. Quieren que todo vuelva a ser como antes de 1789.
+- Los reyes vuelven a sus tronos (**legitimidad**).
+- Se rehacen las fronteras para que nadie sea demasiado fuerte (**equilibrio**).
+- Las monarquías se ayudan contra las revoluciones (**intervención**): Rusia, Austria y Prusia firman la **Santa Alianza**.
+**En España**: Fernando VII anula la Constitución de Cádiz en 1814. En 1823, Francia manda un ejército, los **Cien Mil Hijos de San Luis**, y acaba con el Trienio Liberal.
+? Etapas del reinado de Fernando VII ; Qué es el absolutismo
+# unificacion de italia; unificacion de alemania; unificaciones de italia y alemania; unificacion italiana; unificacion alemana; quien fue bismarck; bismarck; garibaldi; cavour | sexenio nacionalismos-98
+En 1850, ni Italia ni Alemania existen como país: son muchos estados separados.
+| | Italia | Alemania |
+| Estado que manda | Piamonte-Cerdeña | Prusia |
+| Quién la dirige | **Cavour**, y **Garibaldi** por el sur | **Bismarck** |
+| Rival | Austria | Austria y después Francia |
+| Termina | reino en 1861; Roma, en 1870 | imperio en 1871 |
+**En España**: buscando rey tras echar a Isabel II, las Cortes eligen en 1870 a **Amadeo de Saboya**, hijo del primer rey de Italia. Antes se pensó en un príncipe alemán, y esa candidatura sirvió de excusa para la guerra entre Francia y Prusia.
+? El reinado de Amadeo I ; Qué es el nacionalismo
+# imperialismo; que es el imperialismo; causas del imperialismo; conferencia de berlin; que fue la conferencia de berlin; reparto de africa; colonialismo; que es el colonialismo; diferencia entre imperialismo y colonialismo | alfonso-xiii nacionalismos-98
+Entre 1870 y 1914, unos pocos países se reparten casi toda África y buena parte de Asia.
+- **Economía**: materias primas baratas y sitios donde vender.
+- **Política**: prestigio y puertos para la marina.
+- **Ideas**: la creencia racista de que «civilizaban» a otros.
+La **Conferencia de Berlín** (1884-85) fija las reglas del reparto de África. No se invitó a ningún africano.
+**En España** pasa al revés: en 1898 pierde Cuba, Puerto Rico y Filipinas. Busca consuelo en África: el **protectorado de Marruecos**, de 1912 a 1956, que le cuesta la derrota de **Annual** en 1921.
+? Qué fue el desastre de Annual ; Desastre del 98
+# tratado de versalles; que fue el tratado de versalles; paz de versalles; sociedad de naciones; que es la sociedad de naciones; que fue la sociedad de naciones | alfonso-xiii
+La paz que Alemania firma en **1919**, tras la Primera Guerra Mundial.
+- Se le hace responsable de la guerra y paga **reparaciones**.
+- Pierde sus colonias, Alsacia y Lorena, y tierras que pasan a Polonia.
+- Su ejército se queda en 100.000 hombres.
+Los alemanes lo vivieron como una humillación, y los nazis lo explotaron.
+También nace la **Sociedad de Naciones**, para evitar otra guerra. Sin Estados Unidos y sin ejército propio, no pudo. Es el antecedente de la **ONU**, de 1945.
+**En España**, neutral en la guerra, se vende mucho a los dos bandos: suben los beneficios y los precios, y con ellos la protesta de 1917.
+? La crisis de 1917 ; Cómo llegó Hitler al poder
+# que es la onu; onu; naciones unidas; organizacion de las naciones unidas; para que sirve la onu; consejo de seguridad; cuando se creo la onu | espana-europa-mundo franquismo
+La **Organización de las Naciones Unidas**: casi todos los países del mundo, 193, reunidos para mantener la paz y cooperar. Nace en **1945**.
+- **Asamblea General**: un país, un voto. Recomienda.
+- **Consejo de Seguridad**: quince países. Cinco son permanentes y tienen **veto**: Estados Unidos, Rusia, China, Francia y Reino Unido. Puede obligar.
+- **Agencias**: UNICEF, UNESCO, OMS.
+En 1948 aprueba la **Declaración Universal de los Derechos Humanos**.
+**España** queda fuera: en 1946 la ONU recomienda retirar los embajadores. Con la Guerra Fría se olvida, y entra en **1955**.
+? Etapas del franquismo ; Qué es la guerra fría
+# mayo del 68; que fue mayo del 68; primavera de praga; que fue la primavera de praga; que paso en 1968; protestas de 1968 | oposicion-franquismo
+**1968**, un año de protestas de estudiantes en medio mundo.
+- **París, mayo**: ocupan la universidad y se les une una huelga de millones de trabajadores. No tumban el gobierno, pero cambian las costumbres.
+- **Praga, primavera**: Checoslovaquia prueba un comunismo con libertades. En agosto entran los tanques del Pacto de Varsovia.
+- **México, octubre**: el ejército dispara a los estudiantes en Tlatelolco.
+**En España**, la universidad ya llevaba años protestando contra Franco. En enero de 1969 se declara el estado de excepción en todo el país.
+? Oposición al franquismo ; Qué es la guerra fría
+# 11s; que paso el 11s; atentados del 11 de septiembre; 11 de septiembre de 2001; guerra de irak; espana en la guerra de irak; atentados del 11m | democracia espana-europa-mundo
+**11-S**, 11 de septiembre de 2001: Al Qaeda secuestra cuatro aviones en Estados Unidos. Dos derriban las Torres Gemelas y uno cae sobre el Pentágono. Mueren casi tres mil personas. Estados Unidos invade Afganistán, y en 2003, **Irak**.
+El gobierno de **Aznar** apoya la guerra de Irak, con manifestaciones enormes en contra.
+**11-M**, 11 de marzo de 2004: un grupo yihadista hace estallar bombas en trenes de cercanías de **Madrid**. Mueren más de 190 personas. Tres días después gana las elecciones el PSOE de **Rodríguez Zapatero**, que retira las tropas de Irak.
+? Gobiernos de la democracia ; Qué es la OTAN
+# primavera arabe; que fue la primavera arabe | espana-europa-mundo
+Protestas contra dictaduras en el norte de África y Oriente Próximo. Empiezan en **Túnez** a finales de 2010 y en 2011 pasan a Egipto, Libia, Siria, Yemen y otros.
+Pedían trabajo, libertad y el fin de la corrupción, y se organizaron mucho por las redes sociales. Cayeron varios gobiernos, pero casi ninguno acabó en democracia. En **Siria** y **Libia** derivaron en guerras largas, de las que huyeron millones de personas.
+En mayo de 2011, el movimiento **15-M** llena las plazas españolas, con sus propias causas: la crisis y el paro.
+? Qué fue el 15-M ; Qué es la globalización
 # quien gobernaba en la restauracion; quien gobernaba la restauracion; quien mandaba en la restauracion; reyes de la restauracion; presidentes de la restauracion; turno de partidos quienes | restauracion alfonso-xiii
 **Reyes**
 - **Alfonso XII**, de 1875 a 1885.
@@ -67,7 +216,7 @@ Una protesta que empezó el **15 de mayo de 2011** con manifestaciones en muchas
 - **Por qué**: la crisis de 2008, el paro (cerca de la mitad de los jóvenes que buscaban trabajo), los desahucios, los recortes y la corrupción.
 - **Qué decían**: «Democracia real ya», «No nos representan». No lo dirigía ningún partido ni sindicato.
 - **Qué dejó**: asambleas de barrio, plataformas contra los desahucios y nuevos partidos. Desde 2015 el Congreso ya no se reparte casi solo entre PP y PSOE.
-? Consecuencias de la crisis de 2008 ; Presidentes desde 1977
+? Consecuencias de la crisis de 2008 ; Gobiernos de la democracia
 # por que hay guerra en ucrania; guerra de ucrania; causas de la guerra de ucrania; por que rusia invadio ucrania; cuando empezo la guerra de ucrania; conflicto de rusia y ucrania; que pasa en ucrania | espana-europa-mundo retos-actuales
 **Rusia invadió Ucrania el 24 de febrero de 2022.** El conflicto venía de antes.
 - **1991**: se deshace la URSS y Ucrania se hace independiente.
@@ -796,6 +945,155 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# estructura de luces de bohemia; como esta organizada luces de bohemia; cuantas escenas tiene luces de bohemia; escenas de luces de bohemia; partes de luces de bohemia; espacio y tiempo en luces de bohemia | machado-valle
+**Quince escenas**, sin actos: cambia de sitio como una película.
+1. **Escenas I a XII**: la noche de Max. De su buhardilla a la librería de Zaratustra, la taberna, el calabozo, el ministerio, el paseo y, al amanecer, su puerta, donde muere. En la XII explica el esperpento.
+2. **Escenas XIII a XV**: después. El velatorio, el cementerio y la taberna, donde don Latino gasta la lotería que le quitó.
+**Circular**: en la primera, Max propone que la familia muera junta; en la última llega la noticia de la muerte de su mujer y de su hija.
+**Tiempo**: unas veinticuatro horas, contando el final. **Espacio**: un Madrid «absurdo, brillante y hambriento».
+Las escenas **II, VI y XI**, las más políticas, se añadieron en 1924.
+? Personajes de Luces de bohemia ; Qué es el esperpento
+# estructura de la casa de bernarda alba; cuantos actos tiene la casa de bernarda alba; como esta organizada la casa de bernarda alba; espacio y tiempo en la casa de bernarda alba; partes de la casa de bernarda alba; actos de la casa de bernarda alba | lit-teatro-xx
+**Tres actos**, y los tres suben igual: calma, tensión y estallido.
+| Acto | Momento | Lugar | Acaba con |
+| I | mediodía, tras el entierro | habitación «blanquísima» | María Josefa quiere salir y casarse |
+| II | la tarde, con calor | habitación interior | el pueblo persigue a una mujer; Bernarda pide que la maten |
+| III | la noche | patio interior | la muerte de Adela y «¡Silencio!» |
+- **Espacio**: cada vez más dentro. Lo que pasa fuera se oye, no se ve: los segadores, las campanas, el pueblo.
+- **Tiempo**: parece un solo día, de la mañana a la noche, aunque entre actos pasan semanas.
+- **Circular**: empieza y acaba con una muerte y con Bernarda mandando callar.
+? Símbolos de La casa de Bernarda Alba ; Personajes de La casa de Bernarda Alba
+# estructura de la regenta; cuantos capitulos tiene la regenta; partes de la regenta; como esta organizada la regenta; espacio y tiempo en la regenta | la-regenta
+**Treinta capítulos** en dos mitades iguales, y muy distintas:
+| | Capítulos I a XV | Capítulos XVI a XXX |
+| Tiempo | **tres días** de octubre | **tres años** |
+| Qué hace | presenta Vetusta y a su gente, y vuelve atrás para contar la vida de Ana | los hechos: Ana duda entre el Magistral y Mesía, y cae |
+| Ritmo | lentísimo | cada vez más rápido |
+**Circular**: empieza y acaba en la **catedral**, en octubre. Al principio, el Magistral mira la ciudad desde la torre; al final, Ana se desmaya en el suelo y la besa Celedonio.
+? Argumento de La Regenta ; Personajes de La Regenta
+# estructura del arbol de la ciencia; partes del arbol de la ciencia; cuantas partes tiene el arbol de la ciencia; como esta organizado el arbol de la ciencia | lit-98-27
+**Siete partes**, en forma de espejo:
+1. **I a III**: Andrés aprende. La universidad, los hospitales, los barrios pobres y la muerte de su hermano Luisito.
+2. **IV**, en el centro: la conversación con su tío **Iturrioz** sobre la ciencia y la vida. Casi no pasa nada: es la idea del libro.
+3. **V a VII**: Andrés prueba a vivir. Médico en Alcolea, médico en Madrid, el matrimonio con Lulú y el final.
+Capítulos muy cortos, muchos personajes que aparecen y se van, y un protagonista casi siempre en escena. Es típico de **Baroja**: la novela como la vida, sin orden aparente.
+? Argumento de El árbol de la ciencia ; Quién fue Pío Baroja
+# argumento de don quijote de la mancha; argumento de don quijote; de que va don quijote; don quijote de la mancha; el quijote; don quijote; argumento del quijote; de que va el quijote; resumen del quijote; temas del quijote; personajes del quijote; por que es importante el quijote | lit-realismo
+Un hidalgo pobre lee tantos libros de caballerías que se cree caballero. Sale al mundo con un caballo viejo, Rocinante, y con un vecino de escudero, **Sancho Panza**. Donde hay molinos ve gigantes; donde hay una labradora, su dama, **Dulcinea**.
+- **Primera parte**, 1605: dos salidas, aventuras y palos.
+- **Segunda parte**, 1615: todos han leído ya la primera y se burlan de él. Vuelve a casa, recobra el juicio y muere.
+**Temas**: lo que es y lo que uno quiere ver, la libertad, la justicia, la amistad. Don Quijote y Sancho se van pareciendo.
+**Por qué importa**: se tiene por la primera novela **moderna**. Los personajes cambian, hay varios narradores y el libro habla de sí mismo. De ahí aprenden Galdós y casi todos.
+Se estudia en 1.º de Bachillerato. Es de **Miguel de Cervantes**.
+? Qué es el Realismo ; Quién fue Galdós
+# argumento del lazarillo de tormes; argumento del lazarillo; de que va el lazarillo; el lazarillo; lazarillo de tormes; resumen del lazarillo; temas del lazarillo; el lazarillo de tormes; quien escribio el lazarillo | lit-realismo
+Lázaro, ya adulto, escribe una carta para explicar su «caso». Cuenta que nació pobre y sirvió a varios amos: un ciego, un clérigo avaro, un escudero que finge ser rico, un fraile… De todos aprende a engañar. Acaba de pregonero en Toledo, casado con la criada de un arcipreste, y prefiere no enterarse de lo que se dice de ella.
+**Autor desconocido**, 1554. Abre la novela **picaresca**: primera persona, un protagonista sin honor, muchos amos y crítica a la Iglesia y a las apariencias. Se estudia en 1.º de Bachillerato.
+? Qué es la novela picaresca ; Qué es el Realismo
+# novela de los anos 40; novela de los 40; caracteristicas de la novela de los 40; novela de los cuarenta; novela existencial; que es la novela existencial; novela existencial de posguerra | lit-posguerra
+La primera novela de la posguerra: **existencial**. Personajes solos, sin salida, en un país con hambre y miedo.
+- Un protagonista perdido, a menudo violento o a la deriva.
+- Espacios cerrados y pobres.
+- Casi siempre en primera persona, con técnica realista.
+- La censura obliga a que la crítica quede entre líneas.
+**Cela**, *La familia de Pascual Duarte* (1942), abre el **tremendismo**: lo más duro contado sin adornos. **Carmen Laforet**, *Nada* (1945), primer premio Nadal. **Delibes**, *La sombra del ciprés es alargada* (1948).
+Fuera, en el exilio, escriben Sender, Max Aub y Francisco Ayala.
+? Novela de los años 50 ; Qué es el tremendismo
+# novela de los anos 50; novela de los 50; novela de los cincuenta; caracteristicas de la novela de los 50; novela social; que es la novela social; realismo social; que es el realismo social; caracteristicas de la novela social | lit-posguerra
+La novela **social**: ya no cuenta un alma perdida, sino una situación injusta.
+- **Personaje colectivo**: un grupo, un pueblo, una ciudad.
+- Mucho **diálogo** y poca explicación: el narrador parece una cámara (**objetivismo**).
+- Tiempo corto y seguido, pocos días.
+- Lengua sencilla, para llegar a todos.
+**Cela**, *La colmena* (1951). **Sánchez Ferlosio**, *El Jarama* (1956). **Ignacio Aldecoa**, *El fulgor y la sangre* (1954). **Carmen Martín Gaite**, *Entre visillos* (1958). **Jesús Fernández Santos**, *Los bravos* (1954).
+? Novela de los años 40 ; Novela de los sesenta
+# funcion del relativo; que funcion hace el relativo; que funcion tiene el relativo; funcion del pronombre relativo; como saber la funcion del relativo; funcion sintactica del relativo; que funcion tiene que en una relativa | relativas
+Cambia el relativo por su antecedente y analiza la frase que queda.
+1. Localiza la oración de relativo: «El libro **que compré ayer** es caro».
+2. Quita el relativo y pon el nombre: «Compré **el libro** ayer».
+3. ¿Qué es «el libro» ahí? **CD**. Esa es la función de *que*.
+| Ejemplo | Queda | Función |
+| La chica **que** vino | La chica vino | sujeto |
+| La chica **a quien** escribí | Escribí a la chica | CI |
+| La casa **donde** vivo | Vivo en la casa | CC de lugar |
+| El tema **del que** hablamos | Hablamos del tema | complemento de régimen |
+| El autor **cuyo** libro leí | Leí el libro del autor | determinante de *libro* |
+? Qué es una subordinada de relativo ; Cómo diferencio el que relativo del que conjunción
+# diferencia entre complemento circunstancial y complemento de regimen; como se si es cc o cr; como distinguir cc y creg; diferencia entre cc y cr; diferencia entre cc y creg; como distinguir el complemento de regimen; como se si es complemento de regimen; complemento de regimen o circunstancial | complementos
+Los dos pueden llevar preposición. Mira quién la elige.
+| | Complemento de régimen | Circunstancial |
+| ¿Quién elige la preposición? | El verbo: *confiar en*, *depender de* | El significado: *en casa, con mi casa, por la casa* |
+| ¿Puedes quitarlo? | No: «Confío» queda cojo o cambia | Sí: «Estudio (en casa)» |
+| Se cambia por | preposición + *él, ella, eso*: «Confío **en ella**» | un adverbio: «Estudio **allí**» |
+**Prueba rápida**: si responde con *dónde, cuándo* o *cómo*, es circunstancial. Si la pregunta lleva la misma preposición (*¿en qué confías?, ¿de qué depende?*), es de régimen.
+**Ojo**: «Vive **en Cádiz**» se puede discutir, porque el verbo lo exige y a la vez es lugar. Casi todos los libros lo dan como circunstancial de lugar.
+? Tipos de complementos ; Diferencia entre CD y sujeto
+# pasiva refleja; que es la pasiva refleja; oracion pasiva refleja; que es una oracion pasiva refleja; diferencia entre pasiva refleja e impersonal refleja; diferencia entre pasiva refleja e impersonal; impersonal refleja; oracion impersonal refleja; se venden pisos; se busca a los culpables | gramaticalidad
+Las dos llevan *se* y no dicen quién hace la acción. La diferencia es si hay **sujeto**.
+| | Pasiva refleja | Impersonal refleja |
+| Ejemplo | Se vend**en** pisos | Se busca **a** los culpables |
+| Sujeto | *pisos* | no hay |
+| Verbo | concuerda: *se vende un piso* | siempre en singular |
+| Se puede decir | «Pisos son vendidos» | no: «los culpables» es el CD |
+**Prueba**: pon el nombre en singular o en plural. Si el verbo cambia con él, es pasiva refleja. Si no cambia, es impersonal. Una persona concreta con *a* casi siempre es CD: impersonal.
+? Valores del se ; Cómo se busca el sujeto
+# que es una subordinada de relativo; oracion subordinada de relativo; oracion de relativo; subordinadas de relativo; que es una oracion de relativo; subordinada adjetiva; que es una subordinada adjetiva; subordinadas adjetivas; diferencia entre especificativa y explicativa; especificativa o explicativa | relativas
+Una oración que complementa a un nombre, como haría un adjetivo: «El libro **que leí**».
+- La une un **relativo**: *que, quien, el cual, cuyo, donde, cuando, como*. Ese relativo, además de unir, **tiene función** dentro de su oración.
+- El nombre del que habla es el **antecedente**: *libro*.
+| | Especificativa | Explicativa |
+| Comas | no | sí |
+| Qué hace | dice cuál o cuáles | añade un dato |
+| Ejemplo | Los alumnos **que estudiaron** aprobaron: solo esos | Los alumnos, **que estudiaron**, aprobaron: todos |
+Sin antecedente es una relativa **libre**: «**Quien estudia** aprueba». Hace de sujeto.
+? Cómo diferencio el que relativo del que conjunción ; Qué función hace el relativo
+# metrica de un soneto; que metrica tiene un soneto; que es un soneto; estructura del soneto; estructura de un soneto; como es un soneto; rima de un soneto; esquema de un soneto | generacion-27
+**Catorce endecasílabos** (versos de once sílabas) con rima consonante:
+- Dos **cuartetos**: ABBA ABBA.
+- Dos **tercetos**: CDC DCD, o CDE CDE, entre otras.
+Casi siempre los cuartetos plantean el tema y los tercetos lo resuelven. El último verso suele guardar el golpe.
+Viene de Italia: lo asientan en castellano **Boscán y Garcilaso** en el XVI. Los del 27 lo recuperan: *Sonetos del amor oscuro*, de Lorca. Los modernistas prueban con versos de catorce.
+En letras: mayúscula para los versos de más de ocho sílabas (*A*), minúscula para los cortos (*a*).
+? Cómo mido un verso ; Tipos de estrofas
+# simbolos de la casa de bernarda alba; que significa el luto en bernarda alba; simbolos en bernarda alba; que simboliza el luto; simbolismo de la casa de bernarda alba; que simboliza el baston de bernarda; que simboliza el caballo en bernarda alba; que simboliza el vestido verde; simbologia de la casa de bernarda alba | lit-teatro-xx
+- **Luto y negro**: ocho años de encierro. La norma y la muerte.
+- **Blanco** de las paredes: la casa tiene que parecer limpia, aunque no lo esté. Se va apagando de un acto a otro.
+- **Verde**, el vestido de Adela: rebeldía y deseo. En Lorca anuncia también la muerte.
+- **Bastón** de Bernarda: su poder. Adela lo parte en dos, y manda por un momento.
+- **Calor y sed**: el deseo que no se puede decir.
+- **Agua**: el pueblo es «de pozos», de agua quieta, sin salida. El río o el mar serían la libertad.
+- **Caballo** que da coces en el corral: la fuerza sexual, la de Pepe el Romano.
+- **Silencio**: primera y última palabra de Bernarda en la obra. Lo que importa es que no se sepa.
+? Personajes de La casa de Bernarda Alba ; Símbolos de Lorca
+# origen del castellano; de donde viene el castellano; de donde viene el espanol; origen del espanol; historia del castellano; como nacio el castellano; etapas del castellano; historia de la lengua espanola; formacion del castellano | origen-palabras variedades
+1. **Lenguas prerromanas**: ibero, celta, vasco. Dejan pocas palabras, como *barro* o *izquierda*.
+2. **Latín**, desde el 218 a. C. El que se habla en la calle, el latín **vulgar**, se va separando en cada zona.
+3. **Visigodos**, siglo V: unas pocas palabras germánicas, *guerra, ropa*.
+4. **Árabe**, desde el 711: cerca de cuatro mil palabras, *aceite, almohada, alcalde*.
+5. **Primeros textos**: las *Glosas Emilianenses* y las *Silenses*, siglos X y XI, notas en romance al margen de textos en latín. El castellano nace al norte de Burgos y baja con la conquista.
+6. **Alfonso X**, siglo XIII: lo hace lengua de la ciencia y de las leyes.
+7. **1492**: *Gramática* de **Nebrija**, y llega a América.
+8. **1713**: se funda la Real Academia Española.
+? Rasgos del andaluz ; Lenguas de España
+# lenguas cooficiales de espana; lenguas cooficiales; lenguas de espana; que lenguas se hablan en espana; cuales son las lenguas cooficiales; cuantas lenguas hay en espana; lenguas oficiales de espana; articulo 3 de la constitucion lenguas | variedades
+El castellano es oficial en todo el país. Son **cooficiales** en su territorio:
+- **Catalán**, en Cataluña y Baleares. En la Comunidad Valenciana, con el nombre oficial de **valenciano**.
+- **Gallego**, en Galicia.
+- **Euskera**, en el País Vasco y en parte de Navarra. No viene del latín.
+- **Aranés**, una variedad del occitano, en Cataluña.
+Con protección, pero sin ser oficiales: el **asturleonés** y el **aragonés**. El artículo 3 de la Constitución dice que todas son un patrimonio que hay que respetar.
+**No confundas** lengua y dialecto: el andaluz, el canario, el extremeño y el murciano son variedades del castellano.
+? Diferencia entre bilingüismo y diglosia ; Rasgos del andaluz
+# rasgos del andaluz; caracteristicas del andaluz; que es el andaluz; como es el andaluz; hablas andaluzas; seseo y ceceo; diferencia entre seseo y ceceo | variedades acentos
+Una variedad del castellano, con diferencias grandes entre el este y el oeste. No es «hablar mal».
+- **Seseo**: *z* y *c* suenan como *s* (*sapato*). **Ceceo**: la *s* suena como *z* (*zopa*). En parte de Andalucía se distinguen las dos.
+- **Aspiración** o pérdida de la *-s* final: *loh niñoh*. En el este se abre la vocal para marcar el plural.
+- Se pierde la *-d-* entre vocales: *cansao*.
+- La *j* suena suave, como una *h* aspirada.
+- *-l* y *-r* se confunden al final de sílaba: *arma* por *alma*.
+- **Ustedes** por *vosotros* en el oeste: *ustedes sabéis*.
+Muchos de esos rasgos los comparten Canarias y América, porque de los puertos andaluces salían los barcos.
+? Lenguas de España ; El español de América
 # a que generacion pertenece antonio machado; generacion de antonio machado; machado modernismo o generacion del 98; antonio machado es de la generacion del 98 | machado-valle lit-98-27
 A la **Generación del 98**, con un comienzo **modernista**.
 - *Soledades* (1903) es modernismo intimista: sueños, tardes, fuentes.
@@ -813,7 +1111,7 @@ Al acabar la guerra, en 1939, se marcha buena parte de quienes escribían.
 | Teatro | Alejandro Casona | *La dama del alba* |
 | Pensamiento | María Zambrano | *Filosofía y poesía* |
 **Temas**: la guerra, la España perdida, la memoria y la extrañeza de vivir lejos.
-# deber y deber de; diferencia entre deber y deber de; diferencia entre perifrasis de obligacion y probabilidad; perifrasis de obligacion y de probabilidad; diferencia entre perifrasis de obligacion y de probabilidad; tipos de perifrasis verbales; clases de perifrasis verbales; perifrasis verbales; perifrasis modales y aspectuales; diferencia entre perifrasis modales y aspectuales | sintaxis errores-frecuentes
+# deber y deber de; diferencia entre deber y deber de; diferencia entre perifrasis de obligacion y probabilidad; perifrasis de obligacion y de probabilidad; diferencia entre perifrasis de obligacion y de probabilidad; tipos de perifrasis verbales; clases de perifrasis verbales; perifrasis verbales; perifrasis modales y aspectuales; diferencia entre perifrasis modales y aspectuales; que es una perifrasis de obligacion; perifrasis de obligacion; que es una perifrasis de probabilidad; perifrasis de probabilidad | sintaxis errores-frecuentes
 **Modales**, dicen la actitud de quien habla:
 - **Obligación**: «debe estudiar», «tiene que venir», «hay que salir».
 - **Probabilidad**: «debe de tener veinte años», «puede llover», «viene a costar cien euros».
@@ -858,7 +1156,7 @@ Di qué defiende y con qué se nota:
 - **Marcas de opinión**: «creo que», adjetivos valorativos, primera persona, preguntas retóricas.
 Frase para empezar: «Es un texto argumentativo porque el autor defiende que… y lo apoya con…».
 ? tipos de argumentos ; estructura de un texto argumentativo
-# simbolos de lorca; simbolos en lorca; simbologia de lorca; simbolos en la poesia de lorca; que significa la luna en lorca; que significa el caballo en lorca; simbolos del romancero gitano | generacion-27 lit-teatro-xx
+# simbolos de lorca; simbolos en lorca; simbologia de lorca; simbolos en la poesia de lorca; que significa la luna en lorca; que significa el caballo en lorca; simbolos del romancero gitano; el simbolismo de lorca; que es el simbolismo de lorca; simbolismo en lorca; que simboliza la luna en lorca | generacion-27 lit-teatro-xx
 - **La luna**: la muerte, y a veces también la belleza y la fecundidad.
 - **El caballo**: la pasión sin freno, que suele acabar mal.
 - **El agua**: si corre, vida y deseo; si está quieta, en un pozo o un aljibe, muerte.
@@ -950,7 +1248,7 @@ En «Me gusta el chocolate» el **sujeto** es *el chocolate*: si lo pones en plu
 - **Predicado**: *me gusta*. *Me* es el **complemento indirecto**: «a ella *le* gusta».
 - No hay complemento directo.
 Pasa igual con *encantar, doler, interesar, faltar* y *sobrar*.
-# valores de se; valores del se; funcion del se; funciones del se; que funcion tiene el se; tipos de se; como distingo los valores de se; clases de se; usos de se | gramaticalidad
+# valores de se; valores del se; funcion del se; funciones del se; que funcion tiene el se; tipos de se; como distingo los valores de se; clases de se; usos de se; como distingo el se; como distinguir el se; que valores tiene el se; como se que se es | gramaticalidad
 - **Reflexivo**: a sí mismo. *Ana se peina.*
 - **Recíproco**: el uno al otro. *Ana y Luis se escriben.*
 - **Vale por «le»**: cuando detrás va *lo, la, los, las*. *Se lo di a Ana.*
@@ -963,7 +1261,7 @@ Para distinguirlos, prueba en este orden: ¿vale por «le»?, ¿puedo añadir «
 | Tema | De qué trata | Media línea que empieza por un nombre: «La crítica al turismo masivo» |
 | Tesis | Qué defiende quien escribe | Una frase con verbo: «El turismo masivo vacía los barrios» |
 | Resumen | Lo que dice, en pequeño | De tres a cinco líneas, con tus palabras, sin opinar ni copiar |
-# como empezar un comentario critico; como empiezo un comentario critico; frases para un comentario critico; comentario critico ejemplo; como empezar un texto argumentativo; como empiezo un texto argumentativo | texto-argumentativo comentario-texto
+# como empezar un comentario critico; como empiezo un comentario critico; frases para un comentario critico; comentario critico ejemplo; como empezar un texto argumentativo; como empiezo un texto argumentativo; como se hace un comentario critico; como hago un comentario critico; como hacer un comentario critico; comentario critico | texto-argumentativo comentario-texto
 Empieza por tu postura, no por «En este texto…». Una entrada que funciona tiene dos frases: la situación y lo que tú defiendes.
 1. **Situación**: «Cada verano, medio país se queja del turismo y el otro medio vive de él».
 2. **Tesis**: «Creo que el problema no es que venga gente, sino que nadie ponga límites».
@@ -1152,7 +1450,7 @@ En España las divulga Ramón Gómez de la Serna, con sus greguerías.
 2. **Años cincuenta, social**: «la poesía es un arma cargada de futuro». Celaya y Blas de Otero.
 3. **Grupo del 50**: vuelve lo íntimo, con ironía. Gil de Biedma, Ángel González, Gloria Fuertes y José Ángel Valente.
 4. **Desde 1970, los novísimos**: cine, cultura y juego. Gimferrer, Ana María Moix.
-# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro posterior a 1936; teatro despues de 1936; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra | teatro-posguerra
+# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro posterior a 1936; teatro despues de 1936; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra; el teatro despues de la guerra; teatro despues de la guerra civil; el teatro de posguerra; teatro tras la guerra | teatro-posguerra
 - **Comedia burguesa**: matrimonios, enredos y buen final. Benavente y sus seguidores.
 - **Humor**: Jardiel Poncela y Mihura, con *Tres sombreros de copa*, escrita en 1932 y estrenada en 1952.
 - **Realista y social**: Buero Vallejo con *Historia de una escalera* (1949) y Alfonso Sastre con *Escuadra hacia la muerte* (1953).
@@ -1203,8 +1501,6 @@ Augusto Pérez, rico y perdido, se enamora de Eugenia, que lo deja. Decide matar
 Andrea llega a Barcelona después de la guerra para estudiar y vive en casa de su abuela, en la calle de Aribau, entre hambre, gritos y secretos. Al final se marcha a Madrid sin haber encontrado lo que esperaba. Carmen Laforet ganó con ella el primer premio Nadal, el de 1944.
 # argumento de la familia de pascual duarte; de que va la familia de pascual duarte; resumen de la familia de pascual duarte | lit-posguerra
 Pascual, campesino extremeño condenado a muerte, cuenta su vida desde la cárcel: pobreza, golpes y una cadena de muertes que acaba con la de su madre. Con ella Cela inició en 1942 el **tremendismo**: lo más duro, contado sin adornos.
-# argumento de don quijote; de que va don quijote; don quijote de la mancha; el quijote; don quijote
-Alonso Quijano lee tantos libros de caballerías que sale a los caminos a ser caballero, con Sancho Panza de escudero. Donde él ve gigantes hay molinos. Miguel de Cervantes lo publicó en dos partes, en 1605 y en 1615, y con él empieza la novela moderna. Se estudia en 1.º de Bachillerato: en 2.º sale como modelo de los novelistas posteriores.
 # argumento de la celestina; de que va la celestina; la celestina
 Calisto se enamora de Melibea y paga a Celestina, una vieja alcahueta, para que los junte. La codicia y la prisa acaban con casi todos. Fernando de Rojas, hacia 1499. Está escrita en diálogo y mezcla lo culto con lo popular. Se estudia en 1.º de Bachillerato.
 # argumento de la colmena; de que va la colmena; temas de la colmena; resumen de la colmena | lit-posguerra
@@ -1289,7 +1585,7 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
-# obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua | lit-posguerra lit-98-27 lit-teatro-xx
+# obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua; que obras tengo que leer; que libros tengo que leer; que obras hay que leer; que lecturas entran | lit-posguerra lit-98-27 lit-teatro-xx
 Depende de tu comunidad. Algunas dan una **lista cerrada** de lecturas y otras no: mírala en las orientaciones de Lengua, en la página de la PAU de tu universidad, o pregúntalo en tu instituto.
 En Madrid, el modelo de 2027 no da lista: una pregunta es sobre **una obra que hayas leído**.
 Con lista o sin ella, de cada obra que lleves prepara cinco cosas:
@@ -2452,6 +2748,67 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# por que se transporta la electricidad a alto voltaje; transporte de la electricidad; transporte de energia electrica; por que se usa la corriente alterna; por que la electricidad se transporta a alta tension | alternador
+Para perder menos por el camino.
+La potencia que se lleva es $P=V\cdot I$. Si subes $V$, hace falta menos $I$. Y el calor que se pierde en el cable depende del **cuadrado** de la corriente:
+$$P_{\text{perdida}}=I^2R$$
+Con diez veces más tensión, la corriente es diez veces menor y la pérdida, **cien** veces menor.
+**El camino**: la central produce a unos 20 kV, un transformador sube a 220 o 400 kV, y al llegar otros la bajan hasta los **230 V** de casa.
+Por eso se usa corriente **alterna**: un transformador solo funciona si el flujo cambia.
+? Cómo funciona un transformador ; Qué es la inducción electromagnética
+# que hace un campo magnetico a una carga; que le hace un campo magnetico a una carga; carga en un campo magnetico; movimiento de una carga en un campo magnetico; que trayectoria sigue una carga en un campo magnetico; por que gira una carga en un campo magnetico; carga que entra en un campo magnetico | campo-magnetico
+La empuja de lado, siempre perpendicular a su velocidad y al campo:
+$$\vec F=q\,(\vec v\times\vec B)\qquad F=|q|\,v\,B\,\operatorname{sen}\theta$$
+| La carga entra… | Trayectoria |
+| en reposo | no le pasa nada |
+| paralela a $\vec B$ | sigue recta |
+| perpendicular a $\vec B$ | **circunferencia**, con $R=\dfrac{mv}{|q|B}$ |
+| inclinada | **hélice**, como un muelle |
+**No cambia la rapidez**: una fuerza perpendicular no hace trabajo, solo gira la velocidad. Una carga negativa gira al revés que una positiva.
+? Regla de la mano derecha ; Qué es el selector de velocidades
+# que son los decibelios; decibelios; que es un decibelio; como se calculan los decibelios; escala de decibelios; dos fuentes iguales decibelios; suma de decibelios | sonido
+La escala de lo fuerte que suena algo. No es una escala normal: **cada 10 dB, la intensidad es diez veces mayor**.
+$$\beta=10\log\frac{I}{I_0}\qquad I_0=10^{-12}\ \mathrm{W/m^2}$$
+| Sonido | dB |
+| Umbral de audición | 0 |
+| Biblioteca | 40 |
+| Conversación | 60 |
+| Discoteca | 110 |
+| Umbral de dolor | 120 |
+**Los decibelios no se suman**: se suman las intensidades. Dos altavoces iguales de 60 dB dan $60+10\log2\approx63$ dB, no 120.
+? Qué es la intensidad de una onda ; Qué es el efecto Doppler
+# e=mc2; que significa e=mc2; que significa e = mc2; que es e=mc2; ecuacion de einstein; formula de einstein; equivalencia entre masa y energia; equivalencia masa energia; e igual a mc al cuadrado | masa-energia fisica-nuclear
+Que la masa **es** una forma de energía. La que tiene un cuerpo parado es:
+$$E_0=mc^2$$
+Como $c^2$ es enorme, $9\cdot10^{16}$, un poco de masa da muchísima energía. Un gramo son $9\cdot10^{13}$ J, lo que gastan unos siete mil hogares en un año.
+**Dónde se ve**: en un núcleo. Pesa menos que sus piezas sueltas: esa diferencia, el **defecto de masa**, es la energía que lo mantiene unido y la que se saca en la fisión y la fusión.
+Si el cuerpo se mueve, la energía total es $E=\gamma mc^2$.
+? Qué es el defecto de masa ; Diferencia entre fisión y fusión
+# que es una carga puntual; carga puntual en fisica; carga electrica puntual; que es la carga electrica; carga electrica | campo-electrico
+**Carga eléctrica**: la propiedad que hace que dos cuerpos se atraigan o se repelan eléctricamente. Hay positiva y negativa; iguales, se repelen; distintas, se atraen. Se mide en **culombios** (C) y siempre es múltiplo de la del electrón, $1{,}6\cdot10^{-19}$ C.
+**Puntual**: tan pequeña, comparada con las distancias del problema, que la tratamos como si estuviera entera en un punto. Entonces valen
+$$F=K\frac{|q_1q_2|}{r^2}\qquad E=K\frac{|q|}{r^2}\qquad V=K\frac{q}{r}$$
+Una esfera cargada, vista **desde fuera**, se comporta igual que una carga puntual en su centro.
+En Tecnología, «carga puntual» es otra cosa: una fuerza que actúa en un punto de una viga.
+? Qué es el campo eléctrico ; Diferencia entre campo y potencial
+# que es un ano luz; ano luz; cuanto es un ano luz; cuantos kilometros es un ano luz; un ano luz es tiempo o distancia; unidad astronomica; que es una unidad astronomica; distancias en astronomia | universo cosmologia
+Es una **distancia**, no un tiempo: lo que recorre la luz en un año.
+$$1\ \text{año luz}=3\cdot10^8\cdot3{,}156\cdot10^7\approx9{,}5\cdot10^{15}\ \text{m}$$
+| Unidad | Vale | Para |
+| Unidad astronómica (UA) | $1{,}5\cdot10^{11}$ m, de la Tierra al Sol | planetas |
+| Año luz | $9{,}46\cdot10^{15}$ m | estrellas |
+| Pársec | $3{,}09\cdot10^{16}$ m, 3,26 años luz | estrellas y galaxias |
+La estrella más cercana después del Sol, Próxima Centauri, está a 4,2 años luz: la vemos como era hace 4,2 años.
+? Qué es la paralaje ; Ley de Hubble
+# como funciona un microondas; por que calienta un microondas; por que se calienta la comida en el microondas; horno microondas; microondas como calienta | optica-fisica movimiento-ondulatorio
+Con ondas electromagnéticas de unos **2,45 GHz**: una longitud de onda de unos 12 cm.
+- La molécula de **agua** tiene un lado positivo y otro negativo. El campo eléctrico de la onda cambia de sentido miles de millones de veces por segundo y la hace girar.
+- Al girar, choca con las de al lado. Ese desorden es **calor**.
+- Un plato seco apenas se calienta: no tiene agua.
+- Dentro se forman ondas estacionarias, con zonas que calientan más que otras. Por eso el plato da vueltas.
+- La rejilla de la puerta deja pasar la luz, pero no las microondas: sus agujeros son mucho más pequeños que 12 cm.
+No es radiactivo: a cada fotón le falta muchísima energía para romper una molécula.
+? Qué es una onda estacionaria ; Orden del espectro electromagnético
 # cuando se usa la ley de coulomb; cuando se aplica la ley de coulomb; condiciones de la ley de coulomb; para que sirve la ley de coulomb | campo-electrico
 Para la fuerza entre **dos cargas puntuales y quietas**, o entre dos esferas cargadas de manera uniforme, midiendo de centro a centro.
 - Con **más de dos cargas**: la fuerza de cada una por separado y se suman como vectores.
@@ -2750,6 +3107,27 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# tipos de pilas; clases de pilas; diferencia entre pila y bateria; pila recargable; pila de combustible; pila daniell; que es la pila daniell; como funciona una pila de combustible; bateria de litio; tipos de baterias | pilas
+| | Primaria | Secundaria | De combustible |
+| Se recarga | no | sí, con una electrólisis | no hace falta: se le echa más combustible |
+| Ejemplo | alcalina, de botón | batería de plomo, de litio | hidrógeno y oxígeno |
+**Pila Daniell**, la de los problemas: ánodo de cinc, cátodo de cobre y puente salino.
+$$\mathrm{Zn(s)\,|\,Zn^{2+}\,\|\,Cu^{2+}\,|\,Cu(s)}\qquad E^\circ=0{,}34-(-0{,}76)=1{,}10\ \text{V}$$
+En la de **combustible**, el hidrógeno se oxida, el oxígeno se reduce y solo sale agua: $\mathrm{2H_2+O_2\rightarrow2H_2O}$.
+**Batería** es, en rigor, varias pilas unidas en serie.
+? Cómo saber si una redox es espontánea ; Diferencia entre pila y electrólisis
+# que se hace en una valoracion acido base; como se hace una valoracion; como se hace una valoracion acido base; pasos de una valoracion; procedimiento de una valoracion; valoracion acido base; valoracion en el laboratorio; material de una valoracion | valoraciones
+Sirve para averiguar la concentración de un ácido con una base conocida, o al revés.
+1. Mide con **pipeta** un volumen exacto del ácido y échalo en un **matraz Erlenmeyer**.
+2. Añade unas gotas de **indicador**.
+3. Llena la **bureta** con la base de concentración conocida y enrasa.
+4. Deja caer la base poco a poco, moviendo el matraz.
+5. Para cuando el color **cambia y se queda**. Lee el volumen gastado.
+6. En ese punto, los moles de $\mathrm{H^+}$ y de $\mathrm{OH^-}$ son iguales:
+$$n_a\cdot M_a\cdot V_a=n_b\cdot M_b\cdot V_b$$
+donde $n_a$ y $n_b$ son los $\mathrm{H^+}$ y los $\mathrm{OH^-}$ que da cada molécula.
+**El indicador** tiene que cambiar de color dentro del salto de pH. Ácido fuerte con base fuerte, equivalencia a pH 7. Ácido débil con base fuerte, por encima de 7: fenolftaleína. Ácido fuerte con base débil, por debajo.
+? Qué indicador se usa ; Qué es el punto de equivalencia
 # por que el jabon limpia; como limpia el jabon; que es un tensioactivo; tensioactivo; tensioactivos; como funciona el jabon; que es una micela; micela; micelas; que es la saponificacion; saponificacion | intermoleculares oxidacion-esteres
 El jabón es un **tensioactivo**: su molécula tiene **dos partes que se llevan mal**.
 - una **cabeza con carga**, que se junta con el agua (hidrófila);
@@ -3059,6 +3437,53 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# que pasa si meto una celula en agua salada; celula en agua salada; que le pasa a una celula en agua salada; celula en agua destilada; que pasa si meto una celula en agua destilada; que le pasa a una celula en agua dulce; globulo rojo en agua; medio hipertonico; medio hipotonico; medio isotonico; hipotonico e hipertonico; diferencia entre hipotonico e hipertonico; plasmolisis; que es la plasmolisis; que es la turgencia | biomoleculas membrana
+Por **ósmosis**, el agua pasa la membrana hacia donde hay más soluto.
+| Medio | Hacia dónde va el agua | Célula animal | Célula vegetal |
+| **Hipertónico**: agua salada | sale | se arruga | **plasmólisis**: la membrana se separa de la pared |
+| **Isotónico**: suero fisiológico | entra tanta como sale | igual | igual, algo floja |
+| **Hipotónico**: agua destilada | entra | se hincha y puede reventar (hemólisis, si es un glóbulo rojo) | **turgencia**: se hincha, pero la pared la sujeta |
+Por eso el suero de un hospital es isotónico, la sal conserva el jamón (deja sin agua a las bacterias) y beber agua de mar da más sed.
+? Qué es la ósmosis ; Qué es el transporte activo
+# cuantos atp produce la glucosa; cuantos atp da una glucosa; cuantos atp se obtienen de una glucosa; balance energetico de la respiracion; cuantos atp da la respiracion celular | respiracion metabolismo
+Con oxígeno, unos **30-32 ATP** por glucosa. Los libros antiguos dicen **36-38**: usa la cifra del tuyo y di de dónde sale.
+| Etapa | Dónde | Da |
+| Glucólisis | citosol | 2 ATP y 2 NADH |
+| Piruvato a acetil-CoA | matriz mitocondrial | 2 NADH |
+| Ciclo de Krebs, dos vueltas | matriz mitocondrial | 2 ATP (o GTP), 6 NADH y 2 FADH₂ |
+| Cadena respiratoria | membrana interna | todo lo demás: unos 26-28 ATP |
+Cada NADH da unos 2,5 ATP y cada FADH₂, 1,5. Antes se contaban 3 y 2: de ahí la diferencia.
+**Sin oxígeno**, la fermentación se queda en 2 ATP.
+? Qué es la fermentación ; Diferencia entre respiración y fermentación
+# que probabilidad hay de tener un hijo daltonico; probabilidad de un hijo daltonico; problema de daltonismo; problemas de daltonismo; como se hereda el daltonismo; hijo hemofilico probabilidad; como se hereda la hemofilia; problema de hemofilia | ligada-sexo
+Depende de la madre: el hijo varón recibe de ella su único X. Los dos genes, daltonismo y hemofilia, son recesivos y van en el **X**.
+| Madre | Padre | Hijos | Hijas |
+| portadora, $X^DX^d$ | sano, $X^DY$ | la mitad, daltónicos | ninguna; la mitad, portadoras |
+| portadora, $X^DX^d$ | daltónico, $X^dY$ | la mitad, daltónicos | la mitad, daltónicas |
+| sana, $X^DX^D$ | daltónico, $X^dY$ | ninguno | ninguna; todas, portadoras |
+| daltónica, $X^dX^d$ | sano, $X^DY$ | todos | ninguna; todas, portadoras |
+**Lee bien la pregunta**. Con madre portadora y padre sano:
+- «Que **un hijo varón** sea daltónico»: 1/2.
+- «Que tengan **un varón daltónico**»: 1/4, porque también tiene que salir varón.
+? Qué es la herencia ligada al sexo ; Cómo hago un problema de genética
+# por que el agua es importante para la vida; importancia del agua para la vida; propiedades del agua; funciones del agua; por que es importante el agua; propiedades biologicas del agua; funciones biologicas del agua | biomoleculas
+Todo sale de su molécula: es **polar** y forma **puentes de hidrógeno**.
+| Propiedad | Para qué sirve en un ser vivo |
+| Gran disolvente | transporta sustancias y en ella ocurren las reacciones |
+| Calor específico alto | la temperatura del cuerpo cambia despacio |
+| Calor de vaporización alto | sudar enfría |
+| Cohesión y adhesión | la savia sube por los vasos de la planta |
+| Tensión superficial alta | hay insectos que andan sobre el agua |
+| El hielo flota | el lago se hiela por arriba y debajo sigue la vida |
+| Reacciona | hidrólisis y fotosíntesis |
+? Qué es un puente de hidrógeno ; Qué es la ósmosis
+# que comen las plantas; de que se alimentan las plantas; como se alimentan las plantas; como comen las plantas; las plantas comen tierra; de donde sacan la comida las plantas | fotosintesis
+No comen: **fabrican** su comida. Son **autótrofas**.
+- Del **aire** toman $\mathrm{CO_2}$ y de la **tierra**, agua y sales minerales.
+- Con la energía de la **luz** montan glucosa, en los cloroplastos: es la **fotosíntesis**.
+- Con esa glucosa construyen todo lo demás: celulosa, almidón, proteínas.
+Casi toda la masa de un árbol sale del aire y del agua, no de la tierra. Y también **respiran**, de día y de noche, para sacar energía de esa glucosa.
+? Productos de la fotosíntesis ; Diferencia entre autótrofo y heterótrofo
 # productos de la fotosintesis; que productos tiene la fotosintesis; que produce la fotosintesis; que se obtiene en la fotosintesis; reactivos de la fotosintesis; reactivos y productos de la fotosintesis; que necesita la fotosintesis; ecuacion de la fotosintesis; ecuacion global de la fotosintesis | fotosintesis
 **Entra**: agua, $\mathrm{CO_2}$ y luz. **Sale**: glucosa (materia orgánica) y oxígeno.
 $$6\,\mathrm{CO_2}+6\,\mathrm{H_2O}\longrightarrow\mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2}$$
@@ -3705,6 +4130,14 @@ La hace la **ARN polimerasa**. No necesita cebador.
 ? transcripción y traducción ; código genético
 
 @ generales
+# variable independiente; que es una variable independiente; que es una variable dependiente; variable dependiente; diferencia entre variable dependiente e independiente; variables dependiente e independiente; variable independiente y dependiente; variable controlada; que es una variable controlada; tipos de variables en un experimento | metodo-cientifico
+| Variable | Qué es | Ejemplo: ¿crece más una planta con más luz? |
+| **Independiente** | la que cambias tú | las horas de luz |
+| **Dependiente** | la que mides, a ver si responde | la altura |
+| **Controladas** | las que dejas iguales para que no engañen | agua, tierra, temperatura, especie |
+Truco: «¿Cómo influye **(independiente)** en **(dependiente)**?».
+En la gráfica, la independiente va en el eje horizontal y la dependiente, en el vertical.
+? Qué es un grupo de control ; Etapas del método científico
 # por que sudamos; para que sirve el sudor; por que se suda; como se regula la temperatura del cuerpo; regulacion de la temperatura corporal | evolucion-salud calor
 Para **enfriarnos**. El cuerpo necesita estar a unos **37 °C**. Si sube, saca agua a la piel, y esa agua, al **evaporarse**, se lleva calor.
 Un gramo de sudor que se evapora se lleva unos **2 400 julios**. Por eso con humedad se pasa peor: el aire ya va cargado de vapor y el sudor no se evapora.
@@ -4280,6 +4713,48 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# ventajas e inconvenientes del pay-back; ventajas e inconvenientes del payback; ventajas del payback; inconvenientes del payback; criticas al payback; que defectos tiene el payback; diferencia entre payback y van; van o payback | inversion
+**A favor**: se entiende al momento, se calcula en un minuto y premia recuperar pronto el dinero. Sirve si tienes poca liquidez o el negocio es arriesgado.
+**En contra**
+- No mira lo que se gana **después** de recuperar la inversión.
+- Trata igual un euro de hoy que uno de dentro de cuatro años. (Hay una versión, el payback **descontado**, que sí lo corrige.)
+- No dice cuánto se gana.
+| | Payback | VAN |
+| Da | tiempo | euros |
+| Tiene en cuenta el paso del tiempo | no | sí |
+| Mira todos los años | no | sí |
+| Se elige | el más corto | el más alto, si es positivo |
+Si los dos se contradicen, manda el **VAN**.
+? Cómo se calcula el payback ; Cómo se interpreta la TIR
+# como afecta la inflacion al van; inflacion y van; van con inflacion; como afecta el tipo de interes al van; que pasa con el van si sube el tipo de interes; que pasa con el van si sube la tasa de descuento; relacion entre van y tasa de descuento | inversion
+La **tasa de descuento** va en el denominador:
+$$\text{VAN}=-A+\frac{F_1}{1+k}+\frac{F_2}{(1+k)^2}+\cdots$$
+- Si $k$ **sube**, cada euro futuro vale menos hoy y el VAN **baja**. Cuando $k$ iguala a la TIR, el VAN es 0.
+- La **inflación** empuja en los dos sentidos: sube la tasa que se exige, y también puede subir los cobros. Si los cobros no suben al mismo ritmo, el VAN empeora.
+Con inflación $g$, la tasa se corrige así: $k'=k+g+k\cdot g$.
+Lo que cobras más tarde es lo que más se resiente: por eso los proyectos largos sufren más.
+? Cómo se interpreta la TIR ; Ventajas e inconvenientes del pay-back
+# como calculo el pmc; que es el pmc; pmc; periodo medio de cobro; como se calcula el periodo medio de cobro; dias que tarda en cobrar | maduracion almacen-maduracion
+Los días que tardas en **cobrar** a tus clientes.
+$$\text{PMC}=\frac{365}{n_c}\qquad n_c=\frac{\text{ventas a crédito}}{\text{saldo medio de clientes}}$$
+$n_c$ son las veces que se renueva la deuda de los clientes en un año.
+**Ejemplo**: vendes a crédito 240.000 € al año y te deben, de media, 40.000 €. Renuevas 6 veces y tardas $365/6\approx61$ días en cobrar.
+Con 360 días también vale, si el enunciado lo dice.
+? Periodo medio de pago ; Periodo medio de maduración
+# como calculo el pmp; periodo medio de pago; como se calcula el periodo medio de pago; dias que tarda en pagar; pmpa | maduracion almacen-maduracion
+Los días que tardas en **pagar** a tus proveedores.
+$$\text{PMP}=\frac{365}{n_p}\qquad n_p=\frac{\text{compras a crédito}}{\text{saldo medio de proveedores}}$$
+Se resta al periodo medio de maduración económico para sacar el **financiero**: los proveedores te dejan dinero durante esos días.
+? Cómo calculo el PMC ; Periodo medio de maduración
+# segmentacion de mercado; que es la segmentacion de mercado; segmentar el mercado; criterios de segmentacion; segmentacion de mercados; que es segmentar el mercado; publico objetivo | cuatro-p marketing-rrhh
+Dividir el mercado en **grupos de clientes parecidos** para dirigirse a cada uno de una manera.
+- **Demográfico**: edad, sexo, familia.
+- **Geográfico**: país, ciudad o pueblo, clima.
+- **Socioeconómico**: renta, estudios, profesión.
+- **Psicográfico**: forma de vida, valores, gustos.
+- **De comportamiento**: cuánto compra, cuándo y por qué.
+El grupo elegido es el **público objetivo**. Según a cuántos te dirijas, la estrategia es indiferenciada (a todos igual), diferenciada (un plan por grupo) o concentrada (uno solo).
+? Qué es el marketing mix ; Investigación de mercados
 # que es la inflacion y por que sube todo; por que suben los precios; por que sube todo; que es la inflacion; causas de la inflacion; tipos de inflacion; ipc; que es el ipc; que es la deflacion; consecuencias de la inflacion | empresa-entorno
 La **inflación** es la subida general y continuada de los precios. Con los mismos euros compras menos.
 Se mide con el **IPC**: el precio de una cesta de cosas que gasta una familia media, comparado con el de un año antes.
@@ -4935,6 +5410,30 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# los doce trabajos de heracles; doce trabajos de heracles; trabajos de heracles; los doce trabajos de hercules; doce trabajos de hercules; trabajos de hercules; cuales son los trabajos de hercules; cuales son los doce trabajos | mitos-griegos
+Se los manda el rey **Euristeo**. Son su castigo por haber matado a sus hijos en un ataque de locura enviado por Hera.
+1. Matar al **león de Nemea**. Su piel no se podía herir: la lleva puesta desde entonces.
+2. Matar a la **hidra de Lerna**, a la que le crecían las cabezas cortadas.
+3. Atrapar a la **cierva de Cerinia**.
+4. Capturar vivo al **jabalí de Erimanto**.
+5. Limpiar en un día los **establos de Augías**: desvía dos ríos.
+6. Acabar con las **aves del Estínfalo**.
+7. Traer al **toro de Creta**.
+8. Robar las **yeguas de Diomedes**, que comían carne humana.
+9. Conseguir el **cinturón de Hipólita**, reina de las amazonas.
+10. Traer los **bueyes de Gerión**, desde el fin del mundo.
+11. Coger las **manzanas de las Hespérides**.
+12. Sacar del Hades a **Cerbero**, el perro de tres cabezas.
+El orden cambia un poco según el autor. En latín, Heracles es **Hércules**.
+? Quién es Heracles ; Héroes griegos
+# partes de una tragedia griega; estructura de la tragedia griega; estructura de una tragedia; partes de la tragedia; prologo parodo episodios; que es el parodo; que es un estasimo; que es el exodo en la tragedia | teatro-griego tragicos
+1. **Prólogo**: antes de que entre el coro. Se plantea el problema.
+2. **Párodo**: el canto con el que entra el coro.
+3. **Episodios**: las escenas habladas de los actores.
+4. **Estásimos**: los cantos del coro entre episodio y episodio.
+5. **Éxodo**: el final, con la salida del coro.
+Los episodios y los estásimos se van turnando: hablan los actores, canta el coro.
+? Qué papel tiene el coro ; Qué es la hamartía
 # los juegos olimpicos en grecia; juegos olimpicos en grecia; juegos olimpicos antiguos; olimpiadas en la antigua grecia; juegos olimpicos en la antiguedad; olimpia; que son los juegos panhelenicos; juegos panhelenicos | grecia
 Se celebran en **Olimpia**, en honor de **Zeus**, cada cuatro años desde el **776 a. C.**
 - **Tregua sagrada**: durante los juegos no se atacaba a quien viajaba a ellos.
@@ -5214,6 +5713,30 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# cuando se pone -es en tercera persona; cuando se pone es en tercera persona; tercera persona del singular en ingles; tercera persona en ingles; reglas de la tercera persona; s o es en tercera persona; third person singular; plural de los nombres en ingles; reglas del plural en ingles | tenses
+| Acaba en | Añade | Ejemplos |
+| casi todo | -s | *work, works* |
+| *-s, -sh, -ch, -x, -z, -o* | -es | *watch, watches; go, goes* |
+| consonante + *y* | -ies | *study, studies* |
+| vocal + *y* | -s | *play, plays* |
+Dos raros: *have, **has*** y *be, **is***.
+En negativa y en pregunta la -s se la lleva el auxiliar: *She do**es**n't work*, *Does she work?* Nunca *doesn't works*.
+Los **plurales** siguen casi las mismas reglas: *box, boxes; city, cities*.
+? Cómo se pronuncia la s de tercera persona ; Cómo se forma el present simple
+# como se pronuncia la ed; pronunciacion de ed; pronunciacion de los verbos regulares; como se pronuncia ed; terminacion ed; como se pronuncian los verbos en ed; pronunciacion del pasado; ed pronunciation | tenses past-stories
+Depende de cómo **suena** el final del verbo:
+| Final del verbo | -ed suena | Ejemplos |
+| *t* o *d* | /ɪd/, una sílaba más | wan**ted**, nee**ded** |
+| sonido sordo: *p, k, f, s, sh, ch* | /t/ | wor**ked**, sto**pped**, wa**tched** |
+| lo demás: vocales, *b, g, l, m, n, r, v, z* | /d/ | pla**yed**, li**ved**, ca**lled** |
+Solo se añade una sílaba con *t* y *d*: *worked* se dice de un golpe.
+? Verbos irregulares en inglés ; Cómo se forma el past simple
+# como se pronuncia la s; pronunciacion de la s; como se pronuncia la s de tercera persona; pronunciacion de los plurales; como se pronuncian los plurales; s pronunciation | tenses
+| Final de la palabra | -s suena | Ejemplos |
+| *s, z, sh, ch, x, ge* | /ɪz/, una sílaba más | wat**ches**, bus**es** |
+| sonido sordo: *p, t, k, f, th* | /s/ | work**s**, cat**s** |
+| lo demás | /z/, con zumbido | play**s**, dog**s** |
+? Cuándo se pone -es en tercera persona ; Cómo se pronuncia la -ed
 # defining and non-defining relative clauses; defining and non-defining; defining relative clauses; non-defining relative clauses; relative clauses defining non-defining; especificativas y explicativas en ingles; diferencia entre defining y non-defining; cuando se puede quitar that; omitir el relativo en ingles | relative-modals
 | | Defining | Non-defining |
 | Qué hace | dice **cuál** | añade un dato de más |
@@ -5560,7 +6083,7 @@ Láminas **finísimas de oro** que se pegan sobre una tabla o una talla preparad
 - **En los retablos barrocos**: cubre la madera para que brille con las velas.
 - **Estofado**: se dora la ropa de la escultura, se pinta encima y se rasca el color para que asome el oro. Lo hacen Berruguete y los imagineros.
 - **En 1908**: Klimt lo recupera en *El beso*.
-? Qué es el temple ; Qué es un retablo
+? Qué es la pintura al temple ; Qué es un retablo
 # como se comenta un cuadro; como comentar un cuadro; tengo que comentar un cuadro que no conozco; comentar un cuadro que no conozco; no conozco el cuadro del examen; me ponen un cuadro que no conozco; comentario de un cuadro; comentar una pintura; como se comenta una pintura; pasos para comentar un cuadro; como se comenta un cuadro en el examen | comentar-obra vocabulario-imagen
 1. **Qué es**: título, autor, fecha, estilo y técnica, si es óleo, fresco o temple.
 2. **Qué se ve**: figuras, lugar y qué está pasando. Sin interpretar todavía.
@@ -6161,6 +6684,28 @@ Manuel de Falla (1876-1946), de Cádiz, el compositor español más conocido del
 2. **Neoclasicismo**: más desnudo, mira al Siglo de Oro. *El retablo de maese Pedro* (1923) y el *Concierto para clave*.
 Murió en Argentina, con la cantata *Atlántida* sin acabar.
 @ coro
+# tipos de voces en un coro; que voces hay en un coro; satb; que significa satb; voces de aguda a grave; cuerdas de un coro | registros cantar-juntos
+De aguda a grave:
+| Voz | Quién suele cantarla |
+| **Soprano** | mujeres, voz aguda |
+| **Mezzosoprano** | mujeres, voz media |
+| **Contralto** | mujeres, voz grave |
+| **Tenor** | hombres, voz aguda |
+| **Barítono** | hombres, voz media |
+| **Bajo** | hombres, voz grave |
+El coro mixto normal usa cuatro: soprano, contralto, tenor y bajo, **SATB** en las partituras. Cada grupo se llama **cuerda**. Las voces infantiles se llaman **voces blancas**.
+Lo que decide tu cuerda es la **tesitura**, dónde cantas cómodo, no la nota más aguda que alcanzas un día.
+? Qué es la tesitura ; Qué es el empaste de un coro
+# como se calienta la voz; como calentar la voz; calentar la voz; calentamiento vocal; ejercicios para calentar la voz; calentamiento de un coro; ejercicios vocales | registros cantar-juntos
+De menos a más, unos diez minutos:
+1. **Cuerpo**: suelta cuello, hombros y mandíbula. De pie, con los pies apoyados.
+2. **Aire**: inspira bajo, sin subir los hombros, y suéltalo en una *s* larga y pareja.
+3. **Labios o lengua**: haz vibrar los labios (*brrr*) subiendo y bajando suave.
+4. **Boca cerrada**: canta *mmm* en notas cómodas y busca la vibración en la cara.
+5. **Vocalizos**: cinco notas seguidas con *a, e, i, o, u*, y sube medio tono cada vez.
+6. **Extremos** al final: lo agudo y lo grave, sin forzar.
+Si duele o raspa, para. Bebe agua antes y no grites ni susurres: las dos cosas cansan la voz.
+? Qué papel tiene el diafragma al cantar ; Tipos de voces en un coro
 # como respiro para cantar; respiracion para cantar; como se respira al cantar; respiracion costodiafragmatica; respiracion diafragmatica | voz cuidar-la-voz
 - El aire entra abajo: se ensanchan el **abdomen** y las costillas. Los hombros no suben.
 - Es la respiración **costodiafragmática**: el diafragma baja y deja sitio a los pulmones.
@@ -6185,6 +6730,15 @@ Un coro mixto suele ir a cuatro: soprano, contralto, tenor y bajo.
 - Ojo con el **tabaco**, el humo y el aire seco.
 - Si te **duele**, para. Si la ronquera dura más de dos semanas, al médico.
 @ musical
+# como se el compas de una partitura; como saber el compas; como identificar el compas de oido; como reconocer el compas; como distinguir binario y ternario; como se si es binario o ternario; diferencia entre binario y ternario; como saber si es 6 8 o 3 4 | ritmo
+**Si tienes la partitura**: mira los dos números del principio. El de abajo dice qué figura es la unidad (4, negra; 8, corchea) y el de arriba, cuántas caben.
+**De oído**:
+1. Marca el pulso con el pie.
+2. Busca el golpe que pesa más: es el primero del compás.
+3. Cuenta hasta el siguiente. Cada 2, **binario** (marcha). Cada 3, **ternario** (vals). Cada 4, **cuaternario** (casi todo el pop).
+4. Divide el pulso: si se parte en dos, es **simple**; si se parte en tres, **compuesto**.
+**3/4 o 6/8**: los dos tienen seis corcheas. En 3/4 se agrupan en tres pares (**1** 2 **3** 4 **5** 6); en 6/8, en dos tríos (**1** 2 3 **4** 5 6).
+? Tipos de compases ; Qué es una síncopa en música
 # que es una tonalidad menor; tonalidad menor; diferencia entre tono mayor y menor; diferencia entre tonalidad mayor y menor; modo mayor y modo menor; mayor y menor en musica; tonalidad relativa; relativo menor | escalas-acordes cadencias
 | | Mayor | Menor |
 | **Tercera** | 4 semitonos: do-mi | 3 semitonos: do-mi bemol |
@@ -6256,6 +6810,76 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# como se resuelve 0/0; 0/0; cero partido por cero; cero entre cero; que es 0/0; cuanto es 0/0; indeterminacion 0/0; indeterminacion cero partido por cero; como quitar una indeterminacion 0/0; limite indeterminado; como se calcula un limite indeterminado; limites indeterminados | limites
+No vale 0 ni 1: es una **indeterminación**. El límite puede ser cualquier número y hay que trabajarlo.
+1. **Factoriza** si son polinomios: $\dfrac{x^2-4}{x-2}=\dfrac{(x-2)(x+2)}{x-2}=x+2$. En $x=2$ sale **4**.
+2. **Conjugado** si hay raíces: $\dfrac{\sqrt{x+1}-1}{x}\cdot\dfrac{\sqrt{x+1}+1}{\sqrt{x+1}+1}=\dfrac{1}{\sqrt{x+1}+1}$. En $x=0$ sale $\frac12$.
+3. **L'Hôpital** para todo lo demás: deriva arriba y abajo, por separado. $\displaystyle\lim_{x\to0}\frac{\operatorname{sen}x}{x}=\lim_{x\to0}\frac{\cos x}{1}=1$.
+**Cuidado**: L'Hôpital solo vale con $\frac00$ y $\frac\infty\infty$. Y $\frac{5}{0}$ no es indeterminado: se va a infinito; mira el signo por cada lado.
+? Tipos de indeterminaciones ; Regla de L'Hôpital
+# infinito menos infinito; que es infinito menos infinito; cuanto es infinito menos infinito; indeterminacion infinito menos infinito; como se resuelve infinito menos infinito; infinito partido por infinito; que es infinito partido por infinito; infinito entre infinito; como se resuelve infinito partido por infinito | limites
+**No es 0**: depende de cuál crece más.
+- **Con fracciones**, haz común denominador.
+- **Con raíces**, multiplica y divide por el conjugado:
+$$\lim_{x\to\infty}\left(\sqrt{x^2+4x}-x\right)=\lim_{x\to\infty}\frac{4x}{\sqrt{x^2+4x}+x}=\frac{4}{1+1}=2$$
+- **Con polinomios** no hay duda: manda el de mayor grado. $x^3-x^2\to\infty$.
+**Infinito partido por infinito** tampoco es 1. Compara grados: si gana el de arriba, $\pm\infty$; si gana el de abajo, 0; si empatan, el cociente de los coeficientes que mandan. $\dfrac{3x^2+1}{5x^2-x}\to\dfrac35$.
+? Tipos de indeterminaciones ; Cómo se resuelve 0/0
+# que pasa si la derivada segunda es 0; derivada segunda igual a cero; derivada segunda cero; que pasa si f''=0; si la segunda derivada es cero; si la derivada segunda es cero; que significa que la derivada segunda sea cero; punto de silla; que es un punto de silla; punto de inflexion con tangente horizontal | curvatura monotonia
+Que $f''(a)=0$ **no dice nada por sí solo**. Mira qué hace el signo a cada lado.
+**Si buscas inflexión**: hay si $f''$ **cambia de signo** en $a$. En $x^3$ cambia: inflexión. En $x^4$, no: es un mínimo.
+**Si buscas máximo o mínimo** y además $f'(a)=0$, el criterio de la segunda derivada no decide. Usa el signo de $f'$:
+| $f'$ antes | $f'$ después | Hay |
+| $+$ | $-$ | máximo |
+| $-$ | $+$ | mínimo |
+| igual | igual | inflexión con tangente horizontal, que algunos libros llaman **punto de silla** |
+También puedes mirar la primera derivada que no se anula: si es de orden **par**, máximo o mínimo; si es **impar**, inflexión.
+? Puntos de inflexión ; Cómo hallo máximos y mínimos
+# como se lee la tabla normal; como se usa la tabla normal; como se lee la tabla de la normal; como usar la tabla de la normal; tabla de la normal; como se busca en la tabla normal; tabla n(0,1); como se mira la tabla normal | normal
+La tabla da $P(Z\le z)$, con $z$ positivo: el área a la izquierda.
+1. **Tipifica**: $z=\dfrac{x-\mu}{\sigma}$.
+2. **Fila**: la unidad y el primer decimal. **Columna**: el segundo. Para 1,37, fila 1,3 y columna 0,07: **0,9147**.
+| Te piden | Haz |
+| $P(Z\le a)$ | la tabla |
+| $P(Z\ge a)$ | $1-$ tabla |
+| $P(Z\le-a)$ | $1-P(Z\le a)$ |
+| $P(Z\ge-a)$ | $P(Z\le a)$ |
+| $P(a\le Z\le b)$ | $P(Z\le b)-P(Z\le a)$ |
+**Al revés**: si te dan la probabilidad, búscala **dentro** de la tabla y lee fuera el $z$. Para 0,975, $z=1{,}96$.
+? Cómo se tipifica ; P(X<70) con N(65,5)
+# que es la esperanza; esperanza; esperanza de una variable aleatoria; como se calcula la esperanza; media de una variable aleatoria; que es la esperanza matematica; juego justo; cuando es justo un juego | binomial
+Lo que sale **de media** si repites el experimento muchísimas veces. Cada valor por su probabilidad, y se suma:
+$$E(X)=\sum x_i\,p_i$$
+**Ejemplo**: pagas 2 € por tirar un dado y te dan 6 € si sale un 6. Ganas 4 € con probabilidad $\frac16$ y pierdes 2 € con $\frac56$:
+$$E=4\cdot\tfrac16-2\cdot\tfrac56=-1\ \text{€}$$
+Pierdes un euro por tirada, de media. Un juego es **justo** si $E=0$.
+En una **binomial**, $E=np$. En una **normal**, es $\mu$.
+? Qué es la distribución binomial ; Cómo se tipifica
+# como se dibuja una funcion a trozos; como dibujo una funcion a trozos; representar una funcion a trozos; dibujar una funcion a trozos; grafica de una funcion a trozos | representacion continuidad
+1. Marca en el eje X los puntos donde **cambia** la fórmula.
+2. En cada zona, dibuja solo ese trozo. Si es una recta, dos puntos; si es una parábola, vértice y extremos.
+3. En cada punto de cambio, calcula cuánto vale por la izquierda y por la derecha.
+4. Punto **lleno** donde la función vale eso (≤, ≥) y **hueco** donde no llega (<, >).
+5. Si los dos lados llegan al mismo sitio, es continua: se dibuja sin levantar el lápiz.
+**Ejemplo**: $f(x)=x^2$ si $x\lt1$, y $2x-1$ si $x\ge1$. Por la izquierda llega a 1 y por la derecha empieza en 1: enlaza. Además las dos derivadas valen 2: enlaza sin pico.
+? Continuidad de una función a trozos ; Cómo se estudia una función
+# la calculadora me da error; que hago si la calculadora me da error; math error; syntax error calculadora; la calculadora no va; calculadora en radianes o grados; por que me sale mal el seno; la calculadora esta en radianes; modo grados o radianes | estrategia-ana
+- **Syntax error**: falta un paréntesis o hay dos signos juntos. Para un negativo usa la tecla (−), no la de restar.
+- **Math error**: le pides algo que no existe. Dividir entre 0, la raíz de un negativo o el logaritmo de 0 o de un negativo. Mira el dominio.
+- **Resultado raro con seno o coseno**: está en el modo que no es. En derivadas, integrales y límites, **radianes** (R). En ángulos de geometría o de física, normalmente **grados** (D). Prueba con sen 30: en grados da 0,5.
+- **Fracciones**: mete arriba y abajo entre paréntesis.
+Si aun así no sale, deja escrito el planteamiento: eso puntúa.
+? Se puede usar calculadora en matemáticas ; Cómo comprobar resultados
+# falsos positivos y falsos negativos; falso positivo; que es un falso positivo; falso negativo; que es un falso negativo; problema de un test medico; problema del test de una enfermedad; sensibilidad y especificidad; que es la sensibilidad de un test; por que un positivo puede no estar enfermo | bayes
+Un test puede fallar de dos maneras:
+| | Está enfermo | Está sano |
+| Da positivo | acierto (**sensibilidad**) | **falso positivo** |
+| Da negativo | **falso negativo** | acierto (**especificidad**) |
+Lo que pide el problema es otra cosa: si ha dado positivo, ¿cuál es la probabilidad de estar enfermo? Es **Bayes**.
+**Ejemplo**: enferma el 1 %. El test acierta el 95 % de los enfermos y da positivo por error en el 4 % de los sanos.
+$$P(E|+)=\frac{0{,}01\cdot0{,}95}{0{,}01\cdot0{,}95+0{,}99\cdot0{,}04}=\frac{0{,}0095}{0{,}0491}\approx0{,}19$$
+Solo un 19 %. No es un error de cuentas: como hay muchos más sanos, el 4 % de los sanos son más personas que el 95 % de los enfermos.
+? Teorema de Bayes ; Probabilidad total
 # cuando se usa la regla de cramer; cuando se puede usar la regla de cramer; cuando se puede aplicar la regla de cramer; condiciones de la regla de cramer; condiciones para usar cramer; cuando se usa cramer | sistemas
 Cuando el sistema es **compatible determinado**:
 - Tantas ecuaciones como incógnitas (o te quedas con las independientes).
@@ -6767,6 +7391,24 @@ Dos cosas distintas:
 | Regiduría | Da las señales durante la función: entradas, luces, telón |
 | Producción | Dinero, permisos, calendario |
 @ dramatica
+# argumento de fuenteovejuna; de que va fuenteovejuna; resumen de fuenteovejuna; temas de fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
+El comendador Fernán Gómez abusa de las mujeres del pueblo y maltrata a los vecinos. Cuando se lleva a **Laurencia** el día de su boda, ella avergüenza a los hombres por no defenderla y el pueblo entero lo mata.
+El juez tortura para saber quién fue, y todos responden lo mismo: «**Fuenteovejuna, señor**». Los Reyes Católicos los perdonan.
+**Temas**: el honor también es de los campesinos, la unión frente al abuso y el rey como última justicia. Es de **Lope de Vega**, publicada en 1619, y parte de un hecho real de 1476.
+? Comedia nueva ; Quién fue Lope de Vega
+# argumento de la vida es sueno; de que va la vida es sueno; resumen de la vida es sueno; temas de la vida es sueno | teatro-espanol siglo-de-oro-romanticismo
+Al nacer **Segismundo**, los astros anuncian que será un tirano. Su padre, el rey **Basilio**, lo encierra en una torre. Años después lo prueba: lo duerme y lo despierta en palacio. Segismundo, criado como una fiera, se porta como una fiera, y lo devuelven a la torre diciéndole que lo ha soñado.
+Cuando el pueblo lo libera, ya no sabe si sueña, y decide **obrar bien** por si acaso. Vence a su padre y lo perdona.
+**Temas**: libertad contra destino, qué es real y cómo se educa a quien va a mandar. Es de **Calderón**, 1635: teatro barroco con fondo de filosofía.
+? Comedia nueva ; Quién fue Calderón de la Barca
+# argumento de hamlet; de que va hamlet; resumen de hamlet; temas de hamlet; ser o no ser | generos-dramaticos teatro-dentro
+El fantasma del rey de Dinamarca cuenta a su hijo **Hamlet** que lo ha envenenado su propio hermano, **Claudio**, que ahora reina y se ha casado con la viuda. Hamlet se finge loco, duda, y hace que unos actores representen el crimen para ver la cara del asesino. La venganza llega tarde y mueren casi todos.
+**Temas**: la duda y la acción, la venganza, lo que se finge. «Ser o no ser» es su pregunta: si vale la pena vivir. Es de **Shakespeare**, hacia 1600.
+? Qué es la tragedia ; Qué es el teatro dentro del teatro
+# argumento de romeo y julieta; de que va romeo y julieta; resumen de romeo y julieta; temas de romeo y julieta | generos-dramaticos
+En Verona, los **Montesco** y los **Capuleto** se odian. Romeo y Julieta, uno de cada familia, se enamoran y se casan en secreto. Romeo mata en una pelea al primo de ella y lo destierran. Para no casarse con otro, Julieta toma algo que la hace parecer muerta. El aviso no llega a Romeo, que se envenena a su lado; ella despierta y se mata. Las familias hacen las paces ante los cuerpos.
+Es de **Shakespeare**, hacia 1595.
+? Qué es la tragedia ; Qué es la hamartía
 # acotacion; que es una acotacion teatral; que es una acotacion; didascalia; acotaciones teatrales | del-texto-a-escena escribir-escena
 Lo que el autor escribe para montar la obra y nadie dice en voz alta: dónde ocurre, qué luz hay, qué gesto hace un personaje. Va en cursiva o entre paréntesis.
 Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Buero** dan pistas de luz, color y sonido con mucho sentido.
@@ -6801,6 +7443,14 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# que es el albedo; albedo; por que el hielo refleja la luz; albedo del hielo | capas-fluidas
+La parte de la luz del Sol que una superficie **devuelve** sin calentarse. Va de 0 a 1, o de 0 a 100 %.
+- **Nieve reciente**: devuelve más del 80 %.
+- **Desierto**: alrededor del 40 %.
+- **Mar**: menos del 10 %. Casi todo lo absorbe.
+La Tierra entera devuelve cerca del **30 %**.
+Importa en el cambio climático: si se funde el hielo aparece mar oscuro, que absorbe más y calienta más. Es una **realimentación positiva**.
+? Fórmula del albedo ; Qué es el efecto invernadero
 # partes de un volcan; partes de los volcanes; partes de un volcán; como es un volcan por dentro; estructura de un volcan | terremotos-volcanes
 De abajo arriba:
 - **Cámara magmática**: el depósito de roca fundida, a unos kilómetros de profundidad.
@@ -6972,6 +7622,23 @@ El volcán no se puede apagar; lo que se puede bajar es la exposición y la vuln
 - **Leyes y acuerdos**: límites de emisión, y el que contamina paga. El Protocolo de Montreal frenó los CFC.
 ? causas de la contaminación ; consecuencias de la contaminación
 @ dibujoartistico
+# colores analogos; que son los colores analogos; que es un color analogo; armonia de analogos; gama de analogos | color-ojo luz-color
+Los que están **al lado** en el círculo cromático: amarillo, amarillo verdoso y verde.
+Comparten un color, así que juntos nunca chocan: dan calma y unidad. El riesgo es que todo quede plano. Se arregla con más diferencia de claro a oscuro, o con un toque pequeño del **complementario**.
+? Colores complementarios ; Qué son los colores cálidos y fríos
+# como se hace el marron; como se mezcla el marron; como hacer marron; como conseguir marron; mezclar marron; que colores hacen el marron; con que se hace el marron | luz-color color-ojo
+El marrón es un **naranja oscuro y apagado**. Tres maneras de llegar:
+1. Naranja y un poco de **azul**, su complementario.
+2. Los tres primarios juntos, con más rojo y amarillo que azul.
+3. Rojo y verde, también complementarios.
+Más amarillo, ocre. Más rojo, tierra rojiza. Más azul, casi negro. Se aclara con blanco, que lo enfría, o con agua si es acuarela. Prueba en un papel aparte antes de ir al dibujo.
+? Colores complementarios ; Cómo se hace el gris
+# como se hace el gris; como se mezcla el gris; como hacer un gris de color; que es un gris optico; grises de color; como apagar un color | luz-color color-ojo
+Mezcla dos **complementarios**: se apagan el uno al otro.
+- Azul y naranja, rojo y verde, amarillo y violeta.
+- El que ponga más manda: un gris azulado, un gris cálido.
+Quedan más vivos que el de blanco con negro. Para **apagar** un color sin ensuciarlo, añade una punta de su complementario, no negro.
+? Cómo se mezcla el marrón ; Colores complementarios
 # como se dibuja una cara; canon de la cara | retrato-escorzo figura-espacio
 De frente, y como guía, porque cada cara se sale un poco:
 1. Un **óvalo** y una línea vertical por el centro.
@@ -7087,7 +7754,7 @@ Son proporciones medias: lo que hace que se parezca es en qué se aparta esa car
 | **Por conglomerados** | se sortean grupos enteros y se pregunta a todo el grupo | tres clases completas |
 En el estratificado, el reparto suele ser **proporcional**: $n_i=n\cdot\dfrac{N_i}{N}$.
 No son al azar el de conveniencia, a quien tienes a mano, ni el de voluntarios: no permiten hacer intervalos de confianza.
-? Qué es el sesgo ; Qué es una muestra representativa
+? Qué es una muestra sesgada ; Fórmula del tamaño de la muestra
 # como se hace un problema de programacion lineal; pasos de programacion lineal; resolver un problema de programacion lineal; programacion lineal paso a paso; region factible | pl
 1. **Llama** $x$ e $y$ a lo que hay que decidir, con sus unidades.
 2. Escribe las **condiciones** como inecuaciones. No olvides $x\ge0$, $y\ge0$.
@@ -7105,6 +7772,31 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# ventajas e inconvenientes de la neumatica; ventajas de la neumatica; inconvenientes de la neumatica; ventajas del aire comprimido; diferencia entre neumatica e hidraulica; neumatica o hidraulica; ventajas e inconvenientes de la hidraulica | neumatica hidraulica
+| | Neumática: aire | Hidráulica: aceite |
+| Se comprime | sí | casi nada |
+| Fuerza | media, 6-10 bar | muy grande, cientos de bar |
+| Movimiento | rápido, difícil de parar a medio camino | lento y preciso |
+| Fugas | el aire se escapa sin ensuciar | mancha y contamina |
+| Vuelta | se suelta al aire | hay que devolverlo al depósito |
+| Riesgo de incendio | no arde | el aceite puede arder |
+| Ejemplo | puertas de autobús, cadenas de montaje | excavadoras, prensas |
+**A favor del aire**: es gratis y está en todas partes, no hay chispas y aguanta sobrecargas sin romperse. **En contra**: hay que secarlo y filtrarlo, hace ruido, y comprimirlo gasta mucha energía.
+? Elementos de un circuito neumático ; Principio de Pascal
+# como funciona una pantalla tactil; pantalla tactil; por que funciona la pantalla del movil con el dedo; pantalla capacitiva; por que no funciona el movil con guantes | electricidad
+La del móvil es **capacitiva**: funciona como un condensador.
+- Debajo del cristal hay una **rejilla transparente** que conduce, con un pequeño campo eléctrico.
+- Tu dedo también conduce. Al acercarlo se lleva algo de carga y cambia la **capacidad** en ese punto.
+- Un chip mira toda la rejilla muchas veces por segundo y calcula dónde ha cambiado.
+Con guantes normales no funciona porque la tela aísla. Las pantallas de presión, como las de algunos cajeros, son **resistivas**: dos láminas que se tocan al apretar.
+? Qué es un condensador ; Qué es la capacidad
+# que es la inteligencia artificial; inteligencia artificial que es; como funciona la inteligencia artificial; que es la ia; como aprende una inteligencia artificial; tipos de inteligencia artificial | informatica-emergente datos-sesgos
+Programas que hacen tareas que parecían pedir inteligencia: reconocer una cara, traducir, escribir.
+- **Aprendizaje automático**: nadie escribe las reglas. Se le dan muchos ejemplos y el programa las busca.
+- **Red neuronal**: capas de operaciones sencillas unidas por **pesos**. Aprender es ajustar esos pesos hasta que falla poco.
+- **IA generativa**: aprende cómo son los textos o las imágenes y hace otros parecidos. Un modelo de lenguaje calcula qué palabra encaja después.
+Tres problemas que caen en el examen: copia los **sesgos** de los datos con los que aprende, puede inventarse cosas que suenan bien y gasta mucha energía.
+? Qué es un sesgo en los datos ; Qué es una red neuronal
 # por que se usa aire comprimido en los frenos de los camiones; por que el aire comprimido se usa en los frenos de camiones; frenos de aire comprimido; como funcionan los frenos de un camion; frenos neumaticos | neumatica
 - **Fuerza de sobra**: el motor mueve un compresor que llena unos depósitos. El pie solo abre la válvula; empuja el aire.
 - **El remolque se engancha rápido**: basta unir unas mangueras. Con aceite habría que llenar y vaciar el circuito.
@@ -7259,6 +7951,34 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# como hallo la mediatriz; como se dibuja la mediatriz; como hacer una mediatriz; mediatriz de un segmento; trazar la mediatriz; mediatriz con compas; que es la mediatriz | tangencias
+La mediatriz de $AB$ es la perpendicular por su punto medio. Todos sus puntos están a la misma distancia de $A$ que de $B$.
+1. Abre el compás **más de la mitad** de $AB$.
+2. Pincha en $A$ y traza un arco a cada lado del segmento.
+3. Con la **misma abertura**, pincha en $B$ y corta los dos arcos.
+4. Une los dos cortes: esa recta es la mediatriz.
+Con dos mediatrices de un triángulo sale el **circuncentro**, el centro de la circunferencia que pasa por los tres vértices.
+? Cómo hallo la bisectriz ; Qué es el arco capaz
+# como hallo la bisectriz; como se dibuja la bisectriz; como hacer una bisectriz; trazar la bisectriz; bisectriz de un angulo; bisectriz con compas; que es la bisectriz | tangencias
+Parte un ángulo en dos iguales. Todos sus puntos están a la misma distancia de los dos lados.
+1. Pincha en el **vértice** y traza un arco que corte los dos lados.
+2. Pincha en cada corte, con la misma abertura, y traza dos arcos que se crucen.
+3. Une el cruce con el vértice.
+Con dos bisectrices de un triángulo sale el **incentro**, el centro de la circunferencia que toca los tres lados. Si los lados se cortan fuera del papel, traza dos paralelas a ellos a la misma distancia, hacia dentro, y haz la bisectriz de esas.
+? Cómo hallo la mediatriz ; Tangencias entre recta y circunferencia
+# como se dibuja una perspectiva caballera; perspectiva caballera; que es la perspectiva caballera; como hacer una perspectiva caballera; dibujar en caballera; pasos perspectiva caballera; diferencia entre isometrica y caballera; caballera o isometrica; diferencia entre perspectiva isometrica y caballera | axonometrico
+Proyección **oblicua**: la cara de delante se ve de verdad, sin deformar.
+1. Ejes X y Z a 90°, y el eje **Y inclinado**, casi siempre a 135° de los dos.
+2. Dibuja la cara frontal con sus medidas reales.
+3. Desde cada vértice, paralelas al eje Y.
+4. Lleva las profundidades **reducidas** con el coeficiente del enunciado, a menudo 1/2 o 2/3.
+5. Cierra por detrás y repasa: lo visto, continuo; lo oculto, a trazos.
+| | Isométrica | Caballera |
+| Proyección | perpendicular | oblicua |
+| Ángulos entre ejes | 120°, 120°, 120° | 90°, 135°, 135° |
+| Reducción | igual en los tres ejes | solo en Y |
+| Circunferencias | elipses en las tres caras | sin deformar en la frontal |
+? Cómo se hace una perspectiva isométrica ; Sistemas de representación
 # arco capaz; como se hace un arco capaz; como se dibuja un arco capaz; que es el arco capaz; construir el arco capaz; arco capaz de un segmento | tangencias
 Los puntos desde los que un segmento se ve **siempre con el mismo ángulo**. Es un arco de circunferencia que acaba en los extremos del segmento.
 1. Dibuja el segmento $AB$ y su **mediatriz**.
@@ -7330,7 +8050,7 @@ Sus **puntos notables**:
 - **Incentro**: cortan las bisectrices. Centro de la que toca los tres lados.
 - **Baricentro**: cortan las medianas. Es el centro de gravedad.
 - **Ortocentro**: cortan las alturas.
-? cómo se dibuja una elipse ; qué es la potencia
+? cómo se dibuja una elipse ; qué es la potencia de un punto
 # como hacer una perspectiva isometrica; como se hace una isometrica; como dibujar en isometrica; como dibujar una pieza en isometrica; pasos para dibujar una isometrica; como se dibuja una perspectiva isometrica | pieza-isometrica axonometrico
 1. Dibuja los tres ejes a 120°: uno vertical y los otros dos a 30° de la horizontal.
 2. Dibuja la caja que envuelve la pieza, midiendo largo, ancho y alto sobre los ejes.
@@ -7351,7 +8071,7 @@ Los casos difíciles, con **potencia** o **inversión**.
 | Hipérbola | Diferencia de distancias $=2a$ | 2 focos, 2 asíntotas, $c^2=a^2+b^2$ |
 | Parábola | Igual distancia al foco y a la directriz | 1 foco, 1 directriz |
 **Tangente**: es la bisectriz de los radios que van a los focos.
-# sistemas de representacion; tipos de perspectiva; tipos de sistemas de representacion; diferencia entre isometrica y caballera | conica-perspectiva axonometrico
+# sistemas de representacion; tipos de perspectiva; tipos de sistemas de representacion | conica-perspectiva axonometrico
 | Sistema | Proyección | Para qué |
 | Diédrico | Perpendicular, sobre dos o tres planos | Medir y fabricar |
 | Planos acotados | Perpendicular, con alturas escritas | Terrenos y cubiertas |
@@ -7485,6 +8205,15 @@ La de máxima pendiente da el ángulo del plano con el horizontal; la de máxima
 Acaba con la visibilidad: a un lado del punto, la recta se ve; al otro, queda detrás del plano.
 
 @ movimientos
+# montaje paralelo; que es el montaje paralelo; montaje alterno; diferencia entre montaje paralelo y alterno; montaje cruzado; tipos de montaje; tipos de montaje en el cine | dada-montaje
+Dos o más acciones contadas a trozos, saltando de una a otra.
+| | Alterno | Paralelo |
+| ¿Pasan a la vez? | Sí, y suelen acabar juntándose | No hace falta |
+| Para qué | tensión: el rescate que llega o no llega | comparar dos ideas |
+| Ejemplo | los rescates de **Griffith** | *Intolerancia*, 1916: cuatro épocas distintas |
+Muchos libros llaman «paralelo» a los dos.
+**Otros montajes**: de **atracciones**, el de Eisenstein, dos planos que chocan y dan una idea nueva; **continuo**, que esconde los cortes; con **elipsis**, que salta el tiempo.
+? Qué es el efecto Kuleshov ; Qué es la elipsis en el cine
 # que es el raccord; raccord; continuidad en cine; tipos de raccord; eje de camara; salto de eje | dada-montaje nuevos-lenguajes
 La **continuidad entre dos planos** seguidos, para que el corte no se note.
 - **De mirada**: si alguien mira a la derecha, el plano siguiente enseña lo que hay ahí.
@@ -7522,6 +8251,20 @@ Kuleshov lo había probado antes: la misma cara dice cosas distintas según el p
 - **Happening**: el público participa; no se sabe cómo acaba.
 - **Instalación**: un espacio preparado por el que se anda; no hace falta que el artista esté.
 @ fundamentos
+# movimientos de camara; tipos de movimientos de camara; que es un travelling; travelling; que es una panoramica; diferencia entre travelling y zoom; que es un plano secuencia; plano secuencia; que es un zoom | pop-luz-pantalla
+| Movimiento | Qué hace la cámara | Efecto |
+| **Panorámica** | gira sobre su eje, sin moverse del sitio | recorre un paisaje, sigue a alguien |
+| **Travelling** | se desplaza entera | acompaña o descubre |
+| **Grúa o dron** | sube y baja | muestra el conjunto |
+| **Cámara en mano** | tiembla con quien la lleva | nervios, documental |
+**Zoom**: no se mueve la cámara, cambia la lente. Agranda la imagen, pero la perspectiva no cambia; en el travelling, sí.
+**Plano secuencia**: una escena entera sin cortar. *La soga* (1948), de Hitchcock, se hizo pareciendo casi uno solo.
+? Tipos de planos en el cine ; Qué es el montaje en el cine
+# que es un storyboard; storyboard; guion grafico; para que sirve un storyboard; como se hace un storyboard | pop-luz-pantalla
+Una película **dibujada plano a plano** antes de rodarla, como un cómic. En español, **guion gráfico**.
+En cada viñeta: el encuadre, quién sale, hacia dónde se mueve la cámara (con flechas) y, debajo, el diálogo o el sonido.
+Sirve para ver si la escena se entiende antes de gastar dinero en rodarla, y para que todo el equipo vea lo mismo. No hace falta dibujar bien: que se entienda el plano.
+? Tipos de planos en el cine ; Qué es el montaje en el cine
 # como se comenta una obra; como comento una obra de arte; pasos para comentar una obra de arte; comentario de una obra; esquema de comentario de una obra | comentario-obra
 1. **Ficha**: título, autoría, fecha, técnica, lugar.
 2. **Qué se ve**: describir sin opinar.
@@ -8023,4 +8766,18 @@ Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | ar
 La danza | Henri Matisse | 1909-1910 | pintura | arte/vanguardias-clave
 Villa Savoye; La Villa Savoye | Le Corbusier | 1928-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx
 Park Güell; Parque Güell | Antoni Gaudí | 1900-1914 | parque; está en Barcelona | arte/gaudi
+La Celestina; Celestina | Fernando de Rojas | hacia 1499 | tragicomedia, escrita en diálogo | dramatica/teatro-espanol
+Don Quijote de la Mancha; El Quijote; Don Quijote; Quijote | Miguel de Cervantes | 1605 y 1615 | novela en dos partes | lengua/lit-realismo
+Lazarillo de Tormes; El Lazarillo; Lazarillo; La vida de Lazarillo de Tormes | autor desconocido | 1554 | novela picaresca | lengua/lit-realismo
+El Buscón; La vida del Buscón; Historia de la vida del Buscón | Francisco de Quevedo | 1626 | novela picaresca | lengua/lit-realismo
+Cantar de mio Cid; Poema de mio Cid; Mio Cid; Cantar del Mio Cid | autor desconocido | hacia 1200 | poema épico | 
+Coplas a la muerte de su padre; Coplas por la muerte de su padre; Coplas de Manrique | Jorge Manrique | hacia 1476 | poema | 
+El conde Lucanor | don Juan Manuel | 1335 | cuentos | 
+Libro de buen amor | Juan Ruiz, arcipreste de Hita | 1330, y ampliado en 1343 | poema narrativo | 
+Rimas; Rimas y leyendas; Rimas de Bécquer | Gustavo Adolfo Bécquer | publicadas en 1871 | poesía | 
+El burlador de Sevilla | atribuido a Tirso de Molina | publicado hacia 1630 | teatro | dramatica/teatro-espanol
+El sí de las niñas | Leandro Fernández de Moratín | estrenada en 1806 | comedia | 
+Hamlet | William Shakespeare | hacia 1600 | tragedia | dramatica/generos-dramaticos
+Romeo y Julieta | William Shakespeare | hacia 1595 | tragedia | dramatica/generos-dramaticos
+Macbeth | William Shakespeare | hacia 1606 | tragedia | dramatica/generos-dramaticos
 `;

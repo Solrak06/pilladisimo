@@ -477,8 +477,8 @@ $$\hat p\approx N\!\left(p,\ \sqrt{\frac{p(1-p)}{n}}\right).$$</div>
 
 <h3>Intervalo de confianza para p</h3>
 <div class="box def"><b>Intervalo de confianza para la proporción</b>
-$$IC_{1-\alpha}(p)=\left(\hat p-z_{\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}{n}}\ ,\ \hat p+z_{\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}{n}}\right)$$
-Error máximo: $E=z_{\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$. Los valores críticos $z_{\alpha/2}$ son los mismos que para la media (1,645; 1,96; 2,575…).</div>
+$$IC_{1-\alpha}(p)=(\hat p-E\ ,\ \hat p+E)\qquad E=z_{\alpha/2}\sqrt{\frac{\hat p(1-\hat p)}{n}}$$
+$E$ es el error máximo. Los valores críticos $z_{\alpha/2}$ son los mismos que para la media (1,645; 1,96; 2,575…).</div>
 <div class="tw"><table class="t">
 <tr><th></th><th>Media</th><th>Proporción</th></tr>
 <tr><td>Estimador</td><td>$\bar x$</td><td>$\hat p=x/n$</td></tr>

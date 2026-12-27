@@ -1022,6 +1022,7 @@ window.AFIRMA_TXT = String.raw`
 # dia-estaciones
 - En verano la Tierra está más cerca del Sol ; Las estaciones se deben a la distancia al Sol => Se deben a la inclinación del eje. A comienzos de julio es cuando estamos más lejos.
 # luna
+- La cara oculta de la Luna siempre está a oscuras ; La cara oculta de la Luna está siempre oscura => Recibe tanta luz del Sol como la otra. La llamamos oculta porque desde la Tierra no se ve: la Luna tarda lo mismo en girar sobre sí misma que alrededor de la Tierra.
 - Las fases de la Luna las causa la sombra de la Tierra => Es la parte iluminada que vemos desde aquí. La sombra de la Tierra causa los eclipses.
 - La Luna tiene luz propia => Refleja la del Sol.
 # gen-insulina
@@ -1033,4 +1034,27 @@ window.AFIRMA_TXT = String.raw`
 - Una manta da calor => Impide que se escape el tuyo: es un aislante.
 # materia-reacciones
 - En una reacción química se pierde masa ; La masa de los productos es menor que la de los reactivos => La masa se conserva: es la ley de Lavoisier. Si falta, se ha ido en forma de gas.
+# universo-tierra
+-! La Tierra es plana => Es casi una esfera, algo achatada por los polos. Se nota en los eclipses de Luna: su sombra siempre es redonda.
+- El Sol gira alrededor de la Tierra => Es la Tierra la que gira alrededor del Sol, una vuelta al año. El día y la noche se deben a que además gira sobre sí misma.
+- Un año luz es un tiempo ; El año luz mide tiempo ; Un año luz es una medida de tiempo => Es una distancia: la que recorre la luz en un año, unos 9,46 billones de kilómetros.
+- La Gran Muralla china se ve desde la Luna => Desde la Luna no se distingue ninguna construcción. La muralla es larga, pero muy estrecha.
+- En el espacio se oyen las explosiones ; En el espacio hay sonido => El sonido necesita un medio que vibre. En el vacío no hay nada que lo lleve.
+# evolucion-salud
+- El ser humano viene del mono ; El hombre viene del mono ; Venimos del mono => No de los monos de hoy. Chimpancés y humanos compartimos un antepasado que vivió hace unos seis o siete millones de años.
+- Las vacunas causan autismo ; Las vacunas producen autismo => Se ha estudiado en más de un millón de niños y no hay relación. El trabajo que lo decía, de 1998, tenía datos falseados y se retiró.
+- La homeopatía cura ; La homeopatía funciona ; La homeopatía está demostrada => Los estudios serios no encuentran más efecto que el de un placebo. Suele estar tan diluida que no queda ni una molécula de la sustancia.
+# biologia-general
+- Solo usamos el 10 % del cerebro ; Usamos solo el 10 % del cerebro ; Usamos el 10 % del cerebro => Se usa entero, aunque no todo a la vez. Se ve en las imágenes del cerebro, y cualquier zona dañada deja secuelas.
+- La sangre de las venas es azul ; La sangre es azul en las venas => Siempre es roja: más oscura cuando lleva poco oxígeno. Las venas se ven azuladas por cómo atraviesa la luz la piel.
+# clima-riesgos
+- Si hace frío, no hay cambio climático ; Un invierno frío demuestra que no hay cambio climático => El tiempo es lo que pasa unos días; el clima, la media de treinta años. Un invierno frío no cambia la tendencia.
+- El efecto invernadero es malo ; El efecto invernadero siempre es malo => El natural hace habitable la Tierra: sin él la media sería de unos −18 °C, en vez de 15 °C. El problema es que lo estamos aumentando.
+# fuerzas-energia
+- Los cuerpos pesados caen más rápido ; Un objeto pesado cae más rápido que uno ligero ; Lo que más pesa cae antes => Sin aire caen a la vez: más peso, pero también más masa que mover. Una pluma tarda más por el rozamiento con el aire.
+- Para que algo se mueva hace falta una fuerza constante ; Todo lo que se mueve necesita una fuerza => Sin fuerzas, sigue igual, en línea recta y a la misma velocidad: es la primera ley de Newton. En la calle se para por el rozamiento.
+# geosfera-general
+- El interior de la Tierra es todo líquido ; La Tierra está rellena de lava ; Debajo de la corteza todo es lava => El manto es sólido, aunque fluye muy despacio. Solo es líquido el núcleo externo.
+# mol
+- Lo natural no tiene química ; Los productos naturales no llevan química => Todo es química: el agua, el aire y una manzana. Que algo sea natural no lo hace bueno: también lo es el veneno de una seta.
 `;
