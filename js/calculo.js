@@ -5,7 +5,8 @@
   /* ---------- fracciones ---------- */
   const mcd = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a || 1; };
   const q = (n, d = 1) => { if (d < 0) { n = -n; d = -d; } if (!Number.isInteger(n) || !Number.isInteger(d)) return dec(n / d); const g = mcd(n, d); return { n: n / g, d: d / g }; };
-  const dec = v => { if (Number.isInteger(v)) return { n: v, d: 1 }; let d = 1; while (d < 1e6 && Math.abs(v * d - Math.round(v * d)) > 1e-9) d *= 10; const n = Math.round(v * d), g = mcd(n, d); return { n: n / g, d: d / g }; };
+  // un número con decimales, como fracción: antes la sencilla (0,333333333 es 1/3), por fracciones continuas; si no la hay, con una potencia de diez
+  const dec = v => { if (Number.isInteger(v)) return { n: v, d: 1 }; { let x = Math.abs(v), h0 = 0, h = 1, k0 = 1, k = 0; for (let i = 0; i < 12; i++) { const a = Math.floor(x); [h0, h] = [h, a * h + h0]; [k0, k] = [k, a * k + k0]; if (k > 2000 || h > 1e9) break; if (Math.abs(Math.abs(v) - h / k) < 6e-10 * Math.max(1, Math.abs(v))) return { n: v < 0 ? -h : h, d: k }; if (x - a < 1e-10) break; x = 1 / (x - a); } } let d = 1; while (d < 1e6 && Math.abs(v * d - Math.round(v * d)) > 1e-9) d *= 10; const n = Math.round(v * d), g = mcd(n, d); return { n: n / g, d: d / g }; };
   const qs = (a, b) => q(a.n * b.d + b.n * a.d, a.d * b.d), qm = (a, b) => q(a.n * b.n, a.d * b.d), qi = a => q(a.d, a.n), qv = a => a.n / a.d;
   const qTex = a => a.d === 1 ? `${a.n}` : `${a.n < 0 ? '-' : ''}\\frac{${Math.abs(a.n)}}{${a.d}}`;
 
