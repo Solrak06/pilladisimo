@@ -10,6 +10,7 @@
        vf: Título                                        verdadero o falso; le siguen
        + frase verdadera => por qué
        - frase falsa => por qué
+       dib: Título de un apartado                        su dibujo acompaña a la solución (si no, el del apartado que más se parezca); con « ^2» detrás, parado en su paso 2
        gen: nombre                                       un problema con números nuevos cada vez (js/ejercicios/gen.js)
      `);
 
@@ -26,6 +27,7 @@
       if ((x = l.match(/^r(?: (num|hueco))?: (.+)$/))) { if (u.P) throw new Error(`Ejercicios de ${m}: dos preguntas en el mismo caso: «${l.slice(0, 80)}»`); u.P = TIPO[x[1] || ''](x[2]); return; }
       if ((x = l.match(/^s: (.+)$/))) { u.s.push(x[1]); return; }
       if ((x = l.match(/^clave: (.+)$/))) { u.clave = x[1]; return; }
+      if ((x = l.match(/^dib: (.+?)(?: \^(\d+))?$/))) { u.dib = x[1]; if (x[2]) u.paso = +x[2]; return; }
       if ((x = l.match(/^caza: (.+?) \| (.+)$/))) { T.push(u = { k: 'caza', n: x[1], t: trozos(x[2]) }); return; }
       if ((x = l.match(/^vf: (.+)$/))) { T.push(u = { k: 'vf', n: x[1], f: [] }); return; }
       if ((x = l.match(/^([+-]) (.+?) => (.+)$/))) { u.f.push({ v: x[1] === '+', t: x[2], p: x[3] }); return; }
@@ -60,6 +62,9 @@
   const DE_CUENTAS = new Set('mat cs fisica quimica biologia geologia tecnologia empresa dibujo generales geografia'.split(' ')), cantidades = s => (String(s).replace(/\{,\}/g, ',').replace(/(\d)[ \u00a0\u202f](?=\d{3}\b)/g, '$1').match(/\d+(?:[.,]\d+)?/g) || []).filter(x => x.length > 1).map(x => x.replace('.', ','));
   const otrosDatos = (m, a, b) => { const A = new Set(cantidades(a)), B = [...new Set(cantidades(b))]; return DE_CUENTAS.has(m) && A.size > 1 && B.length > 1 && B.filter(x => !A.has(x)).length > B.length / 2; };
   const otrasCuentas = (C, d) => { if (C.m_ !== 'mat' && C.m_ !== 'cs') return false; const F = [...new Set([...d.querySelectorAll('.katex-html')].map(e => e.textContent).filter(t => t.length > 3 && /\d/.test(t)))], G = [...C.m.querySelectorAll('.katex-html')].filter(e => !d.contains(e)).map(e => e.textContent).join(' '); return F.length > 1 && F.filter(f => G.includes(f)).length < F.length / 2; };
+  // un dibujo con una matriz de números: si el ejercicio trae la suya y no es esa, también se dice
+  const otraMatriz = (V, a) => { const m = V.match(/^(?:gauss|det|producto|matriz(?: \w =)?) ((?:-?[\d.]+(?: |$))+(?:; (?:-?[\d.]+(?: |$))+)*)/); if (!m || !/pmatrix|vmatrix|cases|\(-?\d+,/.test(a)) return false; return !a.replace(/[\s{}]/g, '').includes(m[1].trim().split(' ; ').map(f => f.trim().replace(/ /g, '&')).join('\\\\')); };
+  EJER.otraMatriz = otraMatriz;
   // un dibujo que va enseñando casos (evitable, salto finito, salto infinito) se para en el del ejercicio, no en el último
   const rasa = s => ' ' + N.norm(String(s).replace(/\$[^$]*\$/g, ' ').replace(/\*/g, '')).replace(/[^a-z0-9ñ]+/g, ' ').trim() + ' ';
   function casoDe(V, E) {
@@ -72,13 +77,15 @@
   }
   EJER.casoDe = casoDe;
   EJER.apartado = apartado;
+  // su apartado: el que se pide con «dib:», el que se llama igual o el que más se le parece
+  const suyo = EJER.suyo = (X, E) => { const S = X.secciones || [], de = t => t ? S.findIndex(s => s.titulo && N.norm(s.titulo) === N.norm(t) && SESION.escenaDe(s).e) : -1, j = de(E.dib), k = j < 0 ? de(E.n) : j; return k >= 0 ? k : apartado(X, texto(E)); };
   const texto = E => E.k === 'caso' ? [E.e, E.P.q, ...E.s, E.clave].join(' ') : E.k === 'caza' ? E.t.map(x => typeof x === 'string' ? x : x.ok || x.b + ' ' + x.p).join(' ') : E.f.map(f => f.t + ' ' + f.p).join(' ');
 
   /* ---------- la solución: los pasos en una hoja y, al lado, el dibujo. Si has acertado sale entera; si no, se destapa de paso en paso y el dibujo avanza con ella ---------- */
   function solucion(C, X, E, titulo, pasos, clave, entera = true) {
-    const { $, montar } = N, { pieza, gesto, QUIETO } = PIEZAS, i = apartado(X, texto(E)), V = i >= 0 ? SESION.escenaDe(X.secciones[i]).e : ''; const d = document.createElement('section'); d.className = 'sol' + (V ? ' con' : ''); if (pasos.length < 3) entera = true; if (!entera) d.classList.add('pasea'); d.setAttribute('aria-label', titulo);
+    const { $, montar } = N, { pieza, gesto, QUIETO } = PIEZAS, i = suyo(X, E), V = i >= 0 ? SESION.escenaDe(X.secciones[i]).e : ''; const d = document.createElement('section'); d.className = 'sol' + (V ? ' con' : ''); if (pasos.length < 3) entera = true; if (!entera) d.classList.add('pasea'); d.setAttribute('aria-label', titulo);
     d.innerHTML = `<div class="sol-t"><h3 tabindex="-1">${titulo}</h3><ol class="${pasos[0] && pasos[0].c ? 'lista' : ''}">${pasos.map((p, k) => `<li style="--i:${entera ? k : 0}"${p.c ? ` class="${p.c}"` : ''}${entera || !k ? '' : ' hidden'}><div>${p.x ? `<s>${L(p.x)}</s> ` : ''}${L(p.t || p)}${p.p ? `<p>${L(p.p)}</p>` : ''}</div></li>`).join('')}</ol>${entera ? '' : `<div class="guia-s">${pieza(C.id, 'fija')}<button class="btn hueco" data-paso>Siguiente paso</button><button class="enlace" data-todo>Verla entera</button></div>`}${clave ? `<p class="clave" style="--i:${entera ? pasos.length : 0}"${entera ? '' : ' hidden'}>${pieza(C.id, 'fija')}<span>${L(clave)}</span></p>` : ''}</div>${V ? `<div class="sol-d"><div class="esc-d" aria-hidden="true"></div><p><a href="${N.ruta(C.m_, C.t)}/apuntes/${i + 1}">Repasar «${L(X.secciones[i].titulo || X.titulo)}»</a></p></div>` : ''}`;
-    C.m.appendChild(d); if (/\$/.test(d.textContent)) montar(d); let S = null, tope = 0; if (V) { S = ESC.monta($('.esc-d', d), V, C.m_); tope = casoDe(V, E); tope = tope < 0 ? S.K - 1 : Math.max(0, tope - V.split(' | ').length + S.K); if (entera) S.empieza(tope); else S.empieza(0); const antes = C.fin; C.fin = () => { if (antes) antes(); S.quita(); }; if (otrosDatos(C.m_, texto(E), $('.esc-d', d).textContent) || /^(resuelve|arbol) /.test(V) && otrasCuentas(C, $('.esc-d', d))) $('.sol-d p', d).insertAdjacentHTML('beforebegin', '<p class="muted">El dibujo es de la lección, con otros datos.</p>'); }
+    C.m.appendChild(d); if (/\$/.test(d.textContent)) montar(d); let S = null, tope = 0; if (V) { S = ESC.monta($('.esc-d', d), V, C.m_); tope = casoDe(V, E); tope = E.paso !== undefined ? Math.min(E.paso, S.K - 1) : tope < 0 ? S.K - 1 : Math.max(0, tope - V.split(' | ').length + S.K); if (entera) S.empieza(tope); else S.empieza(0); const antes = C.fin; C.fin = () => { if (antes) antes(); S.quita(); }; if (otrosDatos(C.m_, texto(E), $('.esc-d', d).textContent) || otraMatriz(V, texto(E)) || /^(resuelve|arbol) /.test(V) && otrasCuentas(C, $('.esc-d', d))) $('.sol-d p', d).insertAdjacentHTML('beforebegin', '<p class="muted">El dibujo es de la lección, con otros datos.</p>'); }
     if (!entera) {
       const li = N.$$('ol>li', d), n = li.length, g = $('.guia-s', d), z = $('.pz', g), cl = $('.clave', d); let k = 1; $('ol', d).setAttribute('aria-live', 'polite'); gesto(z, 'ensena');
       const saca = hasta => { for (; k < hasta; k++) { li[k].style.setProperty('--i', hasta - k > 1 || hasta === n && k < n - 1 ? k % 4 : 0); li[k].hidden = false; } if (S) S.ir(Math.max(S.k, Math.round((k - 1) / (n - 1) * tope))); if (k < n) { gesto(z, 'asiente'); PIEZAS.pose(z, 'ensena', 900); return; }
@@ -96,7 +103,7 @@
   function caso(C, X, E, o) {
     const { $, montar } = N; const q = SESION.pregunta(C, { ...E.P }, {
       semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, pie: `<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: enunciado(E),
-      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave, !!ok); },
+      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g, dib: E.dib, paso: E.paso }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave, !!ok); },
       sigue: o.sigue,
     }); $('[data-rinde]', C.p).onclick = () => q.rinde(); montar(C.p);
   }
@@ -121,7 +128,7 @@
     B.forEach(b => { b.onclick = () => juzga(!!+b.dataset.v); }); ot.onclick = saca; saca(); scrollTo(0, 0);
   }
 
-  function pon(C, X, E, o) { if (C.fin) { C.fin(); C.fin = null; } if (E.k === 'gen') E = genera(E.g, Math.floor(Math.random() * 1e9)); ({ caso, caza, vf })[E.k](C, X, E, o); }
+  function pon(C, X, E, o) { if (C.fin) { C.fin(); C.fin = null; } if (E.k === 'gen') E = { ...genera(E.g, Math.floor(Math.random() * 1e9)), dib: E.dib, paso: E.paso }; ({ caso, caza, vf })[E.k](C, X, E, o); }
   EJER.pon = pon;
 
   /* ---------- en los apuntes: el enunciado y, plegada, su solución. Impresos salen abiertos ---------- */

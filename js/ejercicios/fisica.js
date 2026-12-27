@@ -2,6 +2,7 @@
 EJER('fisica', String.raw`
 # campo-gravitatorio
 gen: gravedad-planeta
+dib: El campo: la fuerza que notaría 1 kg
 caza: La manzana y la Tierra | La Tierra tira de una manzana y la manzana tira de la Tierra con [[una fuerza mucho menor => la misma fuerza => Es acción y reacción: las dos fuerzas valen lo mismo. Lo que cambia es el efecto, porque la Tierra tiene muchísima más masa.]]. Esa fuerza ((siempre es de atracción)) y va ((de centro a centro)). Si la distancia entre los centros se hace el triple, la fuerza queda [[tres veces menor => nueve veces menor => La distancia va al cuadrado: 3² = 9.]]. El campo gravitatorio se mide en [[newtons => N/kg => El campo es la fuerza que notaría cada kilo: newtons por kilogramo, que equivale a m/s².]].
 vf: El campo de la Tierra
 - A 400 km de altura, donde está la Estación Espacial, casi no hay gravedad => A esa altura la gravedad es cerca del 90 % de la del suelo. Los astronautas flotan porque caen a la vez que la estación.
@@ -97,6 +98,7 @@ s: Con la regla de la mano derecha, el campo de uno entra en el papel y el del o
 s: Son iguales y contrarios: se anulan, $B=0$.
 s: Si las corrientes fueran de sentidos contrarios, se sumarían y darían 40 μT.
 clave: Dibuja el sentido de cada campo antes de sumar. El cálculo de uno solo es la parte fácil.
+dib: Dos cables se notan ^0
 
 # induccion
 gen: fem-bobina
@@ -183,6 +185,7 @@ s: Mídela en ondas: $\dfrac{1{,}2}{0{,}8}=1{,}5$ longitudes de onda.
 s: Una onda y media de diferencia: cuando llega la cresta de una, llega el valle de la otra.
 s: La interferencia es destructiva. Si te mueves un poco, el sonido vuelve.
 clave: Diferencia entera de ondas, se suman. Entera y media, se anulan.
+dib: Dos ondas se encuentran ^1
 vf: Doppler y difracción
 + Una ambulancia que se acerca suena más aguda => Cada onda sale desde más cerca que la anterior y llegan más juntas.
 - La ambulancia cambia el sonido que emite al pasar a tu lado => Ella emite siempre lo mismo. Quien va dentro no nota nada.
@@ -224,6 +227,7 @@ s: El objeto está en el infinito, $\dfrac{1}{s}=0$. La imagen es virtual, del m
 s: $P=\dfrac{1}{f'}=\dfrac{1}{s'}-\dfrac{1}{s}=\dfrac{1}{-0{,}50}-0=-2$ D.
 s: El signo menos indica una lente divergente, como toca en la miopía.
 clave: Trabaja en metros: las dioptrías son la inversa de una distancia en metros.
+dib: Tu ojo es una lente ^2
 caza: Defectos de la vista | El ojo forma la imagen en ((la retina)). En la miopía la imagen se forma [[detrás => delante => El ojo es demasiado largo o converge de más.]] de la retina, y se corrige con una lente ((divergente)). En la hipermetropía cuesta ver [[de lejos => de cerca => La imagen caería detrás: el ojo converge poco.]]. La presbicia llega con la edad porque el cristalino ((pierde elasticidad)).
 
 # fisica-moderna
@@ -274,6 +278,7 @@ caza: Dentro del núcleo | Un núcleo pesa ((menos)) que sus protones y neutrone
 
 # desintegracion
 gen: desintegracion
+dib: Cada cierto tiempo, la mitad
 caso: En un hueso queda la cuarta parte del carbono-14 que tiene un ser vivo. Su periodo de semidesintegración es de 5730 años.
 r num: ¿Cuántos años tiene el hueso? | 11460 | años
 s: Al morir, el ser vivo deja de reponer carbono-14, y el que tenía va desapareciendo.
@@ -281,6 +286,7 @@ s: Tras un periodo queda la mitad. Tras dos, la cuarta parte.
 s: Han pasado dos periodos: $2\cdot5730=11\,460$ años.
 s: Si la fracción no fuera tan redonda, se usa $t=\dfrac{T}{\ln2}\ln\dfrac{N_0}{N}$.
 clave: Mira primero si la fracción es una potencia de un medio: te ahorras los logaritmos.
+dib: Cada cierto tiempo, la mitad
 vf: Centrales y reactores
 + Las barras de control absorben neutrones => Con menos neutrones, menos fisiones: así se regula o se para la reacción.
 - En una central nuclear se produce una fusión => Se parten núcleos de uranio: es fisión.

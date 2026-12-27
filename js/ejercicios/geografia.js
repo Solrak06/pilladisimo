@@ -149,6 +149,7 @@ s: Se saca más de lo que la lluvia repone. El nivel baja.
 s: Cuando queda por debajo del fondo de la laguna, esta se seca.
 s: Es lo ocurrido en las Tablas de Daimiel. Doñana corre el mismo riesgo.
 clave: El agua de debajo y la de encima son la misma agua.
+dib: Agua escondida ^2
 caza: Mover y guardar | El trasvase más conocido lleva agua del Tajo ((al Segura)). Va de una cuenca con agua a otra ((con escasez)). El agua que corre por la superficie es la [[infiltración => escorrentía => La que se cuela es la infiltración.]]. El convenio que protege los humedales es el de [[Kioto => Ramsar => Kioto trata de los gases de efecto invernadero.]]. Si se saca demasiada agua junto al mar, el acuífero ((se saliniza)). La mayor parte del agua en España la gasta [[la industria => el regadío => En torno a dos tercios o más.]].
 
 # vegetacion

@@ -57,6 +57,7 @@ s: Ese bloque ha bajado respecto al otro.
 s: Para que baje tiene que haber hueco: el terreno se ha estirado.
 s: Es una falla normal. Aparece donde las placas se separan.
 clave: Baja el de encima, normal y estiramiento. Sube, inversa y compresión.
+dib: Rocas que se rompen: fallas
 caza: Doblar o romper | Una roca se dobla si está ((caliente y a mucha presión)). Cerca de la superficie es más fácil que [[se doble => se rompa => Fría y con poca presión se comporta de forma frágil.]]. Un pliegue con forma de arco, abierto hacia abajo, es [[un sinclinal => un anticlinal => El sinclinal tiene forma de cuenco.]]. Una grieta en la que los bloques no se han movido es ((una diaclasa)). La falla de San Andrés es [[inversa => de desgarre => Los dos lados se deslizan en horizontal.]].
 
 # minerales-rocas
@@ -77,6 +78,7 @@ s: Son grandes: tuvieron tiempo. El magma se enfrió despacio, así que estaba b
 s: Es clara y lleva cuarzo: el magma era ácido, con mucha sílice.
 s: Es un granito. El mismo magma, enfriado deprisa en la superficie, daría riolita.
 clave: El tamaño del cristal cuenta dónde se enfrió; el color, de qué magma venía.
+dib: Rocas ígneas: del magma a la roca ^1
 vf: Magmas
 + Un magma con mucha sílice es más viscoso => Le cuesta fluir, atrapa los gases y da erupciones explosivas.
 - El basalto es la versión plutónica del gabro => Es al revés: el basalto es volcánico y el gabro, plutónico.

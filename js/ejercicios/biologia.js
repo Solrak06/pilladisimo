@@ -73,6 +73,7 @@ s: Compara: fuera hay más. Lo que ocurriría solo es que el sodio entrase.
 s: La célula lo mueve en contra, de donde hay menos a donde hay más. Eso nunca sale gratis.
 s: Es transporte activo: la bomba de sodio y potasio saca tres iones de sodio y mete dos de potasio por cada ATP.
 clave: A favor, pasivo. En contra, activo y con ATP.
+dib: Pasar gastando energía ^0
 caza: Quién pasa | La membrana es una ((doble capa de fosfolípidos)) con proteínas que [[están fijas => se mueven por ella => Por eso se llama mosaico fluido.]]. El oxígeno la cruza por [[transporte activo => difusión simple => Es pequeño y apolar: se cuela entre los fosfolípidos sin gastar energía.]]. La glucosa entra por ((una proteína transportadora)). Cuando un glóbulo blanco engulle una bacteria hace una [[exocitosis => endocitosis => Exo es sacar; endo, meter.]].
 
 # division
@@ -150,6 +151,7 @@ s: Transcribe: frente a cada letra del ADN, la suya de ARN. T con A, A con U, C 
 s: Parte el ARN en grupos de tres: AUG, CCG, UAA.
 s: Lee cada codón: metionina, prolina y fin.
 clave: Primero transcribir y después leer de tres en tres, sin saltarte ninguna letra.
+dib: Traducir: del ARN a la proteína
 caza: Del gen a la proteína | Copiar un gen a ARN se llama ((transcripción)) y la hace [[la ADN polimerasa => la ARN polimerasa => La ADN polimerasa copia ADN.]]. En las células con núcleo hay que quitar [[los exones => los intrones => Los exones son los que se quedan.]] del ARN. La traducción ocurre en ((los ribosomas)). Cada codón tiene [[dos => tres => Con dos solo habría 16 combinaciones, y hay 20 aminoácidos.]] nucleótidos, y encaja con el anticodón ((del ARN transferente)).
 
 # codigo-genetico

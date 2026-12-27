@@ -70,6 +70,7 @@ s: $y=3-2t$.
 s: $x=2-y+z=2-(3-2t)+t=3t-1$.
 s: Comprueba con $t=0$: $(-1,3,0)$ cumple las dos.
 clave: Con $0=5$ no hay solución. Con $0=0$ sobra una ecuación: si quedan menos ecuaciones que incógnitas, hay infinitas.
+dib: Cuando hay infinitas
 caza: Rouché-Frobenius | Con rangos iguales y 3 incógnitas: si son 3, hay ((una sola solución)). Si son 2, hay [[dos soluciones => infinitas soluciones => Con un parámetro.]]. Si los rangos no coinciden, el sistema es [[indeterminado => incompatible => No hay ningún punto común.]]. Un sistema homogéneo ((siempre tiene solución)): la $(0,0,0)$.
 
 # discusion
@@ -412,6 +413,7 @@ s: $\begin{vmatrix}1&1&0\\1&-1&0\\0&0&2\end{vmatrix}=-4\neq0$.
 s: No están en un mismo plano: se cruzan.
 clave: Direcciones distintas: determinante cero, se cortan; distinto de cero, se cruzan.
 caza: Recta y plano | Si $\vec d\cdot\vec n\neq0$, la recta y el plano ((se cortan)). Si es 0, la recta es [[perpendicular => paralela o está contenida => Mira si un punto suyo está en el plano.]]. Tres planos con rangos 2 y 3 [[se cortan en una recta => no tienen puntos comunes => Los rangos no coinciden.]]. Tres planos con rango 3 se cortan ((en un punto)).
+dib: Recta y plano
 
 # angulos
 gen: m-angulo

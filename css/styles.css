@@ -388,7 +388,7 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;m
 .vf .cuenta{margin-bottom:10px;font-weight:500}
 .vf-b{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin-bottom:18px}
 .vf-b .fic{font-size:21px;text-align:center;padding:18px}
-.vf .dice{min-height:3em;margin-bottom:16px}.sol s{color:var(--ink-2);font-weight:400;margin-right:4px}
+.vf .dice{min-height:3em;margin-bottom:16px}.sol s{color:var(--ink-2);font-weight:400;margin-right:4px}:is(.sol s,.tro.mal) .katex-html>.base{background:linear-gradient(currentColor,currentColor) 0 56%/100% 1.5px no-repeat}
 /* la línea del suelo se llena con lo que llevas */
 :is(.caza,.vf) .pj::after{background:linear-gradient(var(--k) 0 0) 0/calc(var(--p)*100%) 100% no-repeat,color-mix(in srgb,var(--k) 26%,var(--mesa));transition:background-size .4s var(--c)}
 /* la solución: una hoja con los pasos y el dibujo de su apartado */

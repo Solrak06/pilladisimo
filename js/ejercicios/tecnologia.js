@@ -45,6 +45,7 @@ s: El cortante vale 6 kN hasta el centro y −6 kN después. Cambia de signo jus
 s: Ahí el momento es máximo: $M=6\cdot3=18$ kN·m.
 s: El diagrama de momentos es un triángulo. Con carga repartida sería una parábola.
 clave: El momento es máximo donde el cortante cambia de signo.
+dib: Lo que sufre por dentro
 
 # termicas
 gen: cilindrada

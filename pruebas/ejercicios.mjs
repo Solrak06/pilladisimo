@@ -18,6 +18,7 @@ for (const m of M) {
   for (const id of ids) {
     const k = `${m}/${id}`, L = D[id] || []; F.lecciones++; if (L.length < 2) no(k, `solo ${L.length} ejercicios`);
     for (const E of L) {
+      if (E.dib) { const t = m === 'mates' ? null : w.TEMAS[m].find(t => t.id === id), tx = t ? t.secciones.map(s => s.titulo) : ['algebra', 'analisis', 'estadistica', 'geometria', 'probabilidad'].flatMap(b => fs.existsSync(path.join(raiz, `js/temario/sesiones-${b}.js`)) ? [...lee(`js/temario/sesiones-${b}.js`).split(new RegExp(`^# ${id} \\|`, 'm')).slice(1).join('').split(/^# /m)[0].matchAll(/^## (.+?)\r?$/gm)].map(x => x[1]) : []); if (!tx.includes(E.dib)) no(k, `«dib:» de un apartado que no existe: ${E.dib}`); }
       if (E.k === 'caso') { F.casos++; caso(k, E); }
       if (E.k === 'caza') { F.cazas++; const x = E.t.filter(t => t.m), ok = E.t.filter(t => t.ok); if (x.length < 2 || x.length > 5) no(k, `caza con ${x.length} errores`); if (ok.length < 2) no(k, 'caza con menos de dos trozos buenos'); x.forEach(t => { if (!t.b || !t.p) no(k, `error sin corrección o sin porqué: ${t.m}`); [t.m, t.b, t.p].forEach(s => pinta(k, s)); }); E.t.filter(t => typeof t === 'string').forEach(s => { pinta(k, s); if (/\[\[|\]\]|\(\(|\)\)/.test(s)) no(k, `trozo mal cerrado: ${s.slice(0, 60)}`); }); }
       if (E.k === 'vf') { F.vf++; if (E.f.length < 3) no(k, 'verdadero o falso con menos de tres frases'); if (new Set(E.f.map(f => f.v)).size < 2) no(k, 'todas las frases dicen lo mismo'); E.f.forEach(f => { pinta(k, f.t); pinta(k, f.p); }); }
