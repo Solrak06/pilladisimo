@@ -1355,6 +1355,28 @@ Los demás no tienen nombre porque representan a cualquiera.
 - **Encarna**: la secretaria de Vicente, a quien quiere Mario.
 - **Él y Ella**: investigadores de un siglo futuro que reconstruyen la historia.
 ? Argumento de el tragaluz
+
+# como se busca el sujeto; como se encuentra el sujeto; como saber cual es el sujeto; sujeto de me gusta; sujeto de me gustan; me gustan los helados sujeto; me gusta el chocolate sujeto; encontrar el sujeto de una oracion; como localizar el sujeto | sintaxis complementos
+Cambia el número del verbo. Lo que tenga que cambiar con él es el **sujeto**.
+- «Me gust**an** los helados». En singular, «Me gust**a** el helado». Ha cambiado «los helados»: es el sujeto.
+- «Me» es complemento indirecto: a mí.
+No preguntes «¿quién?» al verbo: con «gustar», «doler», «faltar» o «sobrar» falla casi siempre.
+Un sujeto no lleva preposición. Si no hay nada que cambie con el verbo, puede estar omitido («Vienen mañana») o no existir («Hay sitio»).
+? tipos de sujeto ; diferencia entre cd y ci
+
+# tipos de sujeto; sujeto omitido; sujeto eliptico; sujeto tacito; sujeto paciente; sujeto agente y paciente; clases de sujeto | sintaxis
+- **Expreso**: aparece. «*Ana* canta».
+- **Omitido**: no se dice, pero se sabe por el verbo. «Cantamos bien»: nosotros.
+- **Agente**: hace la acción. «*El perro* mordió la pelota».
+- **Paciente**: la recibe, en las pasivas. «*La pelota* fue mordida»; «Se venden *pisos*».
+Una oración **impersonal** no tiene sujeto: «Llueve», «Hay gente», «Se vive bien».
+? cómo se busca el sujeto ; tipos de se
+
+# sinonimos de*; antonimos de*; sinonimo de*; antonimo de* | lexico
+No tengo un diccionario de sinónimos. El de la RAE, en dle.rae.es, los da debajo de cada significado, y también los antónimos.
+En el examen, para cambiar una palabra por otra: prueba la nueva **dentro de la frase**. «Alegre» puede ser «contento», pero un color alegre es «vivo».
+? relaciones semánticas ; polisemia y homonimia
+
 @ filosofia
 # diferencia entre inductivo y deductivo; diferencia entre deductivo e inductivo; diferencia entre metodo inductivo y deductivo; diferencia entre induccion y deduccion; diferencia entre deduccion e induccion; metodo inductivo y deductivo; induccion y deduccion | revolucion-cientifica hume
 | | Inductivo | Deductivo |
@@ -2195,6 +2217,15 @@ $E_p=\dfrac12 k\,x^2$, con $k$ en N/m y $x$ lo que se ha estirado o encogido, en
 4. **Despeja antes** de poner números.
 5. Número **con unidad**, y con dirección si es un vector.
 6. ¿Tiene sentido? Un satélite no va a 3 m/s.
+
+# vida de una estrella; como nace una estrella; como muere una estrella; evolucion de una estrella; evolucion estelar; que es una estrella; etapas de una estrella; estrella de neutrones; supernova; enana blanca; gigante roja | cosmologia
+Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio.
+1. **Nace** de una nube de gas y polvo: la gravedad la comprime y, al calentarse, empieza la fusión.
+2. **Vive** en equilibrio: la gravedad aprieta y la presión de dentro empuja. El Sol lleva así unos 4600 millones de años.
+3. **Se hincha** cuando se acaba el hidrógeno del centro: es una gigante roja.
+4. **Muere** según su masa. Como el Sol: suelta sus capas y queda una **enana blanca**. Muy masiva: estalla en **supernova** y deja una **estrella de neutrones** o un **agujero negro**.
+? qué es un agujero negro ; zona habitable de una estrella
+
 @ quimica
 # propiedades de los compuestos ionicos; caracteristicas de los compuestos ionicos; propiedades del enlace ionico; propiedades de los solidos ionicos; caracteristicas del enlace ionico; propiedades de las sustancias ionicas | enlace fuerzas-solidos
 - **Funden a temperatura alta**: hay que separar iones que se atraen mucho.
@@ -3693,6 +3724,50 @@ El griego se apoya en una colina y su orquesta es un círculo. El romano se leva
 6. Mira los **participios**: ¿concuerdan con algo o van sueltos en ablativo?
 7. Traduce al pie de la letra y, al final, en un español que se entienda.
 Al diccionario, con el enunciado: *duces* está en *dux, ducis*.
+
+# usos del dativo en latin; usos del dativo; dativo latino; dativo en latin; usos del dativo latino; dativo posesivo; dativo agente | declinaciones sintaxis-latin
+- **Complemento indirecto**: *Puellae rosam do*, «Doy una rosa a la niña».
+- **Posesivo**, con *sum*: *Mihi liber est*, «Tengo un libro»; literalmente, «para mí hay un libro».
+- **Con adjetivos**: *utilis omnibus*, «útil para todos».
+- **Agente**, con *-ndus*: *Mihi legendum est*, «Tengo que leer».
+? usos del ablativo en latín ; casos latinos
+
+# usos del ablativo en latin; ablativo latino; ablativo en latin; usos del ablativo; usos del ablativo latino; ablativo instrumental; ablativo agente | declinaciones sintaxis-latin
+- **Instrumento**: *gladio pugnat*, «lucha con la espada».
+- **Lugar donde**, con *in*: *in horto*, «en el jardín».
+- **De dónde**, con *a, e, de*: *ex urbe*, «desde la ciudad».
+- **Compañía**, con *cum*: *cum amico*, «con un amigo».
+- **Tiempo**: *hieme*, «en invierno».
+- **Agente** de una pasiva, con *a* o *ab* si es persona: *a Caesare victus*, «vencido por César».
+- **Segundo término de una comparación**: *melle dulcior*, «más dulce que la miel».
+- **Absoluto**: *urbe capta*, «tomada la ciudad».
+? ablativo absoluto ; usos del acusativo en latín
+
+# usos del acusativo en latin; acusativo latino; acusativo en latin; usos del acusativo | declinaciones sintaxis-latin
+- **Complemento directo**: *Marcus rosam videt*, «Marco ve la rosa».
+- **Hacia dónde**, con *ad* o *in*: *in urbem*, «a la ciudad».
+- **Cuánto tiempo**: *tres annos*, «durante tres años».
+- **Sujeto de un infinitivo**: *Dico te venire*, «Digo que tú vienes».
+- **Doble acusativo**: *Ciceronem consulem creant*, «Nombran cónsul a Cicerón».
+? oración de infinitivo en latín ; casos latinos
+
+# usos del genitivo en latin; genitivo latino; genitivo en latin; usos del genitivo; genitivo subjetivo y objetivo; genitivo partitivo | declinaciones sintaxis-latin
+- **Posesión**: *liber pueri*, «el libro del niño».
+- **Subjetivo y objetivo**: *amor matris* puede ser el amor que da la madre o el que se le tiene.
+- **Partitivo**, el todo del que se toma una parte: *multi militum*, «muchos de los soldados».
+- **De cualidad**: *vir magni ingenii*, «un hombre de gran talento».
+? casos latinos ; usos del dativo en latín
+
+# diferencia entre plauto y terencio; plauto y terencio; plauto y terencio diferencias; comparar plauto y terencio | comedia-latina
+| | Plauto | Terencio |
+| Cuándo | hacia 254-184 a. C. | hacia 185-159 a. C. |
+| Humor | Chistes, enredo y juegos de palabras | Fino, casi sin carcajada |
+| Personajes | Tipos exagerados: el esclavo astuto, el soldado fanfarrón | Más humanos, con dudas |
+| Público | El de la calle | El más culto |
+| Obras | *Aulularia*, *Miles gloriosus*, *Anfitrión* | *Adelphoe*, *Andria*, *Eunuco* |
+Los dos adaptan comedias griegas, sobre todo de Menandro.
+? argumento de Miles gloriosus ; la comedia latina
+
 @ griego
 # articulo griego; declinacion del articulo griego; tabla del articulo griego | articulo-griego
 | | Masc. | Fem. | Neutro | Masc. pl. | Fem. pl. | Neutro pl. |
@@ -4088,6 +4163,16 @@ Al acabar, repasa tres cosas: concordancias, acentos y tiempos.
 - ***Y***: un lugar o «a algo». *Tu vas à Paris? J'**y** vais. Je pense à l'examen: j'**y** pense.*
 - ***En***: una cantidad o «de algo». *Tu veux du pain? J'**en** veux. Il parle de son travail: il **en** parle.*
 Van delante del verbo. En imperativo afirmativo, detrás: *Vas-y! Prends-en!*
+
+# comment ecrire une lettre; ecrire une lettre; carta en frances; como se escribe una carta en frances; lettre formelle; ecrire un mail; correo en frances; formules de politesse; carta formal en frances | relecture
+| | À un ami | Formelle |
+| Début | *Salut Léa,* / *Chère Léa,* | *Madame, Monsieur,* |
+| Motif | *Je t'écris pour te raconter…* | *Je vous écris afin de…* |
+| Demander | *Tu peux m'envoyer… ?* | *Pourriez-vous m'envoyer… ?* |
+| Fin | *Réponds-moi vite. Bisous,* | *Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.* |
+Choisis **tu** ou **vous** à la première ligne et n'en change plus.
+? connecteurs logiques ; texte d'opinion
+
 @ aleman
 # casos del aleman; articulos en aleman; tabla de articulos en aleman; articulos alemanes; der die das; declinacion en aleman | kasus
 | | Masc. | Fem. | Neutro | Plural |
@@ -4936,6 +5021,109 @@ Compara el rango de la matriz de coeficientes, $A$, con el de la ampliada, $A^*$
 4. ¿**Cociente de polinomios**? Si arriba el grado es igual o mayor, divide; después, fracciones simples.
 5. ¿**Raíces**? El cambio que las quite.
 Deriva el resultado: tiene que salir lo de dentro.
+
+# recta perpendicular a un plano; ecuacion de la recta perpendicular a un plano; recta perpendicular a un plano que pasa por un punto; como hallar la recta perpendicular a un plano | rectas planos
+El vector normal del plano es el director de la recta.
+1. Del plano $Ax+By+Cz+D=0$ saca $\vec n=(A,B,C)$.
+2. Escribe la recta con el punto que te dan: $(x,y,z)=(p_1,p_2,p_3)+\lambda(A,B,C)$.
+Ejemplo: plano $2x-y+3z=5$ y punto $(1,0,4)$. La recta es $x=1+2\lambda$, $y=-\lambda$, $z=4+3\lambda$.
+? plano perpendicular a una recta ; punto simétrico respecto a un plano
+
+# plano perpendicular a una recta; plano perpendicular a una recta que pasa por un punto; ecuacion del plano perpendicular a una recta | planos
+El vector director de la recta es el normal del plano.
+1. De la recta saca $\vec v=(a,b,c)$.
+2. El plano es $ax+by+cz+D=0$.
+3. Mete el punto que te dan y despeja $D$.
+? recta perpendicular a un plano ; distancia de un punto a un plano
+
+# pasos de un problema de optimizacion; problemas de optimizacion pasos; como se resuelve un problema de optimizacion; como hacer un problema de optimizacion; pasos para optimizar; optimizacion | optimizacion
+1. Escribe lo que hay que hacer máximo o mínimo. Suele tener dos letras.
+2. Con el dato del enunciado, despeja una letra y ponla en función de la otra.
+3. Mete eso en la función: ya tiene una sola letra.
+4. Deriva e iguala a 0.
+5. Comprueba con la segunda derivada: negativa, máximo; positiva, mínimo.
+6. Mira si la solución tiene sentido (una longitud no es negativa) y contesta con unidades.
+? máximos y mínimos ; tabla de derivadas
+
+# diferencia entre sucesos independientes e incompatibles; diferencia entre independientes e incompatibles; diferencia entre incompatibles e independientes; sucesos independientes e incompatibles; independientes o incompatibles | sucesos condicionada
+| | Independientes | Incompatibles |
+| Qué pasa | que ocurra uno no cambia la probabilidad del otro | no pueden ocurrir a la vez |
+| Se comprueba con | $P(A\cap B)=P(A)\cdot P(B)$ | $P(A\cap B)=0$ |
+| Ejemplo | sacar cara y que llueva | sacar un 2 y un 5 en un dado |
+Si los dos tienen probabilidad mayor que 0 y son incompatibles, no son independientes: si pasa uno, el otro ya no puede.
+? probabilidad condicionada ; probabilidad de la unión
+
+# cuando dos vectores son perpendiculares; vectores perpendiculares; como saber si dos vectores son perpendiculares; vectores ortogonales; condicion de perpendicularidad de vectores | productos
+Cuando su **producto escalar** es 0: $\vec u\cdot\vec v=u_1v_1+u_2v_2+u_3v_3=0$.
+Ejemplo: $(1,2,-1)$ y $(3,-1,1)$. Sale $3-2-1=0$: son perpendiculares.
+Para fabricar uno perpendicular a dos a la vez, haz su producto vectorial.
+? ángulo entre dos vectores ; producto vectorial
+
+# matriz ortogonal; que es una matriz ortogonal | matrices inversa
+La que tiene por inversa su traspuesta: $A\cdot A^t=I$, así que $A^{-1}=A^t$. Su determinante vale $1$ o $-1$.
+Para comprobarlo, multiplica $A$ por $A^t$ y mira si sale la identidad.
+? tipos de matrices ; cómo se calcula la inversa
+
+# formula de la desviacion tipica; formula de la varianza; como se calcula la desviacion tipica; como se calcula la varianza; desviacion tipica y varianza; varianza y desviacion tipica | binomial normal
+**De unos datos**: $\sigma^2=\dfrac{\sum x_i^2\,f_i}{N}-\bar x^2$, la media de los cuadrados menos el cuadrado de la media. La desviación típica es su raíz.
+**De una binomial**: $\sigma=\sqrt{n\,p\,(1-p)}$.
+**De la media de una muestra**: $\dfrac{\sigma}{\sqrt n}$.
+Dice cuánto se alejan los datos de la media. Tiene las mismas unidades que ellos.
+Escríbeme los números («desviación típica de 3, 5, 8, 10») y la calculo.
+? coeficiente de variación ; distribución normal
+
+# coeficiente de variacion; que es el coeficiente de variacion; formula del coeficiente de variacion; dispersion relativa; para que sirve el coeficiente de variacion | normal
+$CV=\dfrac{\sigma}{\bar x}$: la desviación típica entre la media.
+Sirve para comparar grupos distintos: 5 cm de desviación es poco en la altura de una persona y mucho en el largo de un lápiz. Cuanto más pequeño, más parecidos son los datos y mejor los representa la media.
+? fórmula de la desviación típica ; qué es la media
+
+# como representar una funcion; pasos para representar una funcion; como se dibuja una funcion; representar una funcion pasos; estudio completo de una funcion; como estudiar una funcion | representacion monotonia
+1. **Dominio**: dónde existe.
+2. **Cortes con los ejes**: $x=0$ da el corte con el vertical; $f(x)=0$, los del horizontal.
+3. **Simetría**: par si $f(-x)=f(x)$; impar si $f(-x)=-f(x)$.
+4. **Asíntotas**: verticales, horizontales y oblicuas.
+5. **Crecimiento y extremos**: con $f'$.
+6. **Curvatura e inflexión**: con $f''$.
+7. Junta todo en el dibujo.
+Escribe «estudia» y la función, por ejemplo «estudia x^2/(x-1)», y te hago los pasos.
+? tipos de asíntotas ; máximos y mínimos
+
+# funcion par e impar; simetria de una funcion; funcion par; funcion impar; como saber si una funcion es par o impar; simetrias de una funcion | funciones representacion
+**Par**: $f(-x)=f(x)$. Es igual a los dos lados del eje vertical, como $x^2$ o $\cos x$.
+**Impar**: $f(-x)=-f(x)$. Gira media vuelta alrededor del origen, como $x^3$ o $\operatorname{sen} x$.
+Se comprueba cambiando $x$ por $-x$. Si no sale ninguna de las dos, no hay simetría.
+? cómo representar una función ; dominio de una función
+
+# teoremas de continuidad y derivabilidad; diferencia entre bolzano y rolle; bolzano, rolle y valor medio; teoremas de analisis; condiciones de los teoremas; hipotesis de bolzano y rolle | teoremas
+| Teorema | Qué pide | Qué dice |
+| **Bolzano** | continua en $[a,b]$ y signos distintos en los extremos | hay un punto donde $f(c)=0$ |
+| **Rolle** | continua en $[a,b]$, derivable dentro y $f(a)=f(b)$ | hay un punto donde $f'(c)=0$ |
+| **Valor medio** | continua en $[a,b]$ y derivable dentro | $f'(c)=\dfrac{f(b)-f(a)}{b-a}$ |
+| **Weierstrass** | continua en $[a,b]$ | tiene máximo y mínimo en el intervalo |
+Truco: con Bolzano demuestras que hay solución; con Rolle, que no hay más de una.
+? cómo saber si una función es continua ; cuándo es derivable una función
+
+# como demostrar que una ecuacion tiene una sola solucion; demostrar que una ecuacion tiene una unica solucion; demostrar que tiene solucion unica; ecuacion con una unica solucion real | teoremas
+1. Pasa todo a un lado y llama $f(x)$ a lo que queda.
+2. **Que existe**: busca dos números donde $f$ cambie de signo. Si es continua, Bolzano asegura una solución entre ellos.
+3. **Que no hay más**: mira $f'$. Si no se anula nunca, $f$ siempre crece o siempre baja y solo corta una vez. También vale Rolle: con dos soluciones, $f'$ se anularía en medio.
+? bolzano, rolle y valor medio
+
+# diferencia entre maximo relativo y absoluto; maximo absoluto; maximo relativo y absoluto; extremos absolutos; maximos y minimos absolutos en un intervalo | monotonia
+**Relativo**: gana a los puntos de su alrededor. **Absoluto**: gana a todos.
+En un intervalo cerrado $[a,b]$, para hallar el absoluto:
+1. Busca los puntos de dentro con $f'=0$ o sin derivada.
+2. Calcula $f$ en ellos y en los dos extremos, $a$ y $b$.
+3. El mayor valor es el máximo absoluto; el menor, el mínimo.
+? máximos y mínimos ; teorema de Weierstrass
+
+# area de un triangulo con vectores; area de un paralelogramo; area del paralelogramo; area de un triangulo en el espacio; area del triangulo de vertices | areas-volumenes
+Con los vértices $A$, $B$ y $C$:
+1. Forma $\overrightarrow{AB}$ y $\overrightarrow{AC}$.
+2. Haz su producto vectorial.
+3. El módulo es el área del **paralelogramo**; la mitad, la del **triángulo**.
+? volumen de un tetraedro ; producto vectorial
+
 @ diseno
 # reticula; que es una reticula; para que sirve una reticula; reticula en diseno | funcionalismo diseno-grafico
 Las líneas invisibles que ordenan una página: márgenes, columnas y el espacio entre ellas.
@@ -5298,6 +5486,74 @@ La señal que vuelve es la **realimentación**.
 # fases de un proyecto tecnico; metodologias agiles; scrum; tipos de prototipos; ciclo de vida de un producto tecnologico | ciclo-vida
 **Fases**: necesidad, ideas, diseño, prototipo, prueba, fabricación, uso y reciclaje.
 **Ágiles**, como **Scrum**: trabajo en ciclos cortos, los *sprints*, con algo que enseñar al final de cada uno, y reunión breve a diario.
+
+# diagrama hierro carbono; diagrama de fases hierro carbono; diagrama de hierro y carbono; diagrama fe c; fases del acero; ferrita, austenita y cementita; eutectoide; eutectico | aceros-fases
+Dice qué fases hay en un acero según su carbono y su temperatura.
+| Fase | Qué es | Cómo es |
+| **Ferrita** | hierro casi puro | blanda y dúctil |
+| **Austenita** | hierro con carbono disuelto, a alta temperatura | se trabaja bien en caliente |
+| **Cementita** | carburo de hierro, Fe₃C, con un 6,67 % de carbono | muy dura y frágil |
+| **Perlita** | láminas de ferrita y cementita | intermedia |
+Tres puntos que hay que saber:
+- **Eutectoide**: 0,77 % de carbono y 727 °C. La austenita se convierte en perlita.
+- **2,1 %**: frontera entre acero y fundición.
+- **Eutéctico**: 4,3 % y 1148 °C. Es la fundición que antes se funde.
+? tratamientos térmicos ; regla de la palanca
+
+# tipos de aceros; clases de aceros; acero y fundicion; diferencia entre acero y fundicion; aceros segun el carbono; acero hipoeutectoide; hipereutectoide | aceros-fases
+Según el carbono:
+| Tipo | Carbono | Cómo es |
+| Hipoeutectoide | menos de 0,77 % | ferrita y perlita: más dúctil |
+| Eutectoide | 0,77 % | todo perlita |
+| Hipereutectoide | de 0,77 a 2,1 % | perlita y cementita: más duro |
+| **Fundición** | más de 2,1 % | dura y frágil; se moldea bien |
+Los aceros **aleados** llevan otros metales. El **inoxidable** tiene al menos un 10,5 % de cromo, que forma una capa que lo protege.
+? diagrama hierro-carbono ; tratamientos térmicos
+
+# circuito rlc; circuito rlc en serie; rlc serie; como se resuelve un circuito rlc; circuito de corriente alterna; resonancia de un circuito rlc; resonancia en corriente alterna | impedancia-potencia electricidad
+1. Reactancias: $X_L=2\pi f L$ y $X_C=\dfrac{1}{2\pi f C}$.
+2. Impedancia: $Z=\sqrt{R^2+(X_L-X_C)^2}$.
+3. Corriente: $I=\dfrac{V}{Z}$.
+4. Desfase: $\operatorname{tg}\varphi=\dfrac{X_L-X_C}{R}$. Si sale positivo, manda la bobina y la corriente va retrasada.
+5. Potencias: activa $P=VI\cos\varphi$, reactiva $Q=VI\operatorname{sen}\varphi$ y aparente $S=VI$.
+**Resonancia**: cuando $X_L=X_C$. Entonces $Z=R$, la corriente es la mayor posible y $f_0=\dfrac{1}{2\pi\sqrt{LC}}$.
+? factor de potencia ; qué es la impedancia
+
+# como se simplifica por karnaugh; mapa de karnaugh; karnaugh; simplificar una funcion logica con karnaugh; simplificar por karnaugh; pasos para hacer un karnaugh | karnaugh
+1. Haz la tabla de verdad y marca las filas que valen 1.
+2. Pasa los unos al mapa. Las filas y columnas van en orden 00, 01, 11, 10.
+3. Agrupa unos vecinos de 1, 2, 4, 8 o 16. Los grupos, cuanto más grandes, mejor.
+4. Los bordes se tocan: el derecho con el izquierdo, el de arriba con el de abajo.
+5. En cada grupo desaparece la variable que cambia. Lo que queda es un producto.
+6. Suma los productos: esa es la función.
+Un uno puede estar en dos grupos, pero no puede quedar ninguno suelto.
+? leyes de De Morgan ; puertas lógicas
+
+# caudal de un cilindro; consumo de aire de un cilindro; fuerza de un cilindro neumatico; como se calcula un cilindro neumatico; problema de cilindros | neumatica
+**Fuerza de avance**: $F=p\cdot\dfrac{\pi D^2}{4}\cdot\eta$, con $D$ el diámetro del émbolo.
+**Fuerza de retroceso**: la superficie es menor, $\dfrac{\pi(D^2-d^2)}{4}$, porque el vástago, de diámetro $d$, quita sitio.
+**Consumo de aire**: volumen de un ciclo por ciclos por minuto, pasado a presión atmosférica: $C=\dfrac{p_{abs}}{p_{atm}}\cdot V\cdot n$.
+La presión absoluta es la del manómetro más 1 bar.
+? válvulas neumáticas ; elementos de un circuito neumático
+
+# amplificador operacional; que es un amplificador operacional | electricidad
+Un chip que amplifica muchísimo la diferencia entre sus dos entradas, la + y la −. Con dos resistencias se le fija la ganancia. Montado como **inversor**, $V_o=-\dfrac{R_2}{R_1}V_i$; como **no inversor**, $V_o=\left(1+\dfrac{R_2}{R_1}\right)V_i$.
+No es de lo que más sale en la PAU: mira si tu profesora o tu profesor lo da.
+
+# arduino; que es un arduino; que es arduino; microcontrolador; que es un microcontrolador; placa arduino | automaticos
+Una placa con un **microcontrolador**: un ordenador pequeño en un solo chip. Lee sensores por sus entradas, sigue el programa que le has cargado y mueve motores o enciende luces por sus salidas.
+Es el controlador de un lazo cerrado hecho en casa.
+? lazo abierto y lazo cerrado ; qué es un sensor
+
+# tipos de corrosion; corrosion de un metal; que es la corrosion; como se evita la corrosion; proteccion contra la corrosion; oxidacion y corrosion | materiales
+**Oxidación**: el metal pierde electrones con el oxígeno. **Corrosión**: con humedad, avanza y se lo va comiendo.
+- **Uniforme**: por toda la superficie.
+- **Galvánica**: dos metales distintos en contacto; se gasta el de menor potencial.
+- **Por picadura**: agujeros pequeños y profundos.
+- **Bajo tensión**: grietas en una pieza que además trabaja.
+Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidable o con un **ánodo de sacrificio**: un trozo de magnesio o cinc que se corroe en su lugar.
+? tipos de aceros ; tipos de pilas
+
 @ dibujo
 # tipos de tangencias; casos de tangencias; circunferencias tangentes; problemas de tangencias; como se resuelve una tangencia | tangencias potencia
 Dos reglas lo resuelven casi todo:
@@ -5442,6 +5698,14 @@ En un **resumen**: tercera persona, presente, tus palabras y sin opinión.
 # ci y ne; ne en italiano; ci en italiano; cuando se usa ci y ne; diferencia entre ci y ne | ci-ne-cui
 - ***Ci***: un lugar, o «a, en, con algo». *Vai a Roma? Sì, **ci** vado. Penso all'esame: **ci** penso.*
 - ***Ne***: una parte, o «de algo». *Quanti ne vuoi? **Ne** voglio due. Parla del film: **ne** parla.*
+
+# condizionale; condizionale presente; condizionale passato; condicional en italiano; come si forma il condizionale; el condicional italiano | tempo-condizione
+La raíz del futuro más **-ei, -esti, -ebbe, -emmo, -este, -ebbero**: *parlerei, parleresti, parlerebbe, parleremmo, parlereste, parlerebbero*.
+**Irregulares**, los mismos que en futuro: *sarei* (essere), *avrei* (avere), *andrei* (andare), *vorrei* (volere), *potrei* (potere), *verrei* (venire).
+**Para qué**: pedir con educación, *vorrei un caffè*; aconsejar, *dovresti studiare*; dar una noticia sin asegurarla, *il ministro sarebbe a Parigi*; y con un *se* irreal, *se avessi tempo, verrei*.
+**Passato**: *avrei* o *sarei* más participio, *avrei voluto*. También es el futuro contado desde el pasado: *disse che sarebbe venuto*.
+? congiuntivo ; discorso indiretto
+
 @ portugues
 # falsos amigos en portugues; falsos amigos do portugues; lista de falsos amigos del portugues | palavras-que-viram lexico
 | Parece… | …pero es |
@@ -5481,6 +5745,14 @@ Se usa cuando el infinitivo tiene su propio sujeto.
 2. **Primera idea**: *Em primeiro lugar… Por exemplo…*
 3. **Segunda idea o la contraria**: *Além disso… / Por outro lado…*
 4. **Opinión y cierre**: *Na minha opinião… Em conclusão…*
+
+# ser y estar en portugues; ser e estar; diferencia entre ser y estar en portugues; ser, estar e ficar; verbo ficar; ser estar ficar; quando se usa ficar | tempos
+- **ser**: lo que define, y también la hora y el sitio de algo que no se mueve: *a escola é ali*, *são três horas*.
+- **estar**: cómo está ahora algo o dónde está una persona: *estou cansada*, *ele está em casa*.
+- **ficar**: quedar, quedarse o ponerse: *Lisboa fica longe*, *fiquei em casa*, *ficou contente*.
+La trampa es *ficar*: en español no hay un solo verbo para eso.
+? pretérito perfeito ; falsos amigos en portugués
+
 @ catalan
 # dialectes del catala; dialectos del catalan; varietats del catala; diferencia entre catala oriental i occidental; diferencia entre catalan oriental y occidental | dialectes-societat
 | | Oriental | Occidental |
@@ -5513,6 +5785,15 @@ Cap és millor que un altre: són la mateixa llengua.
 | desde | des de |
 | en quant a | quant a |
 | *lo* bo del cas | el bo del cas |
+
+# accentuacio; accentuacio catalana; regles d'accentuacio; accent obert i tancat; accents oberts i tancats; acentuacion en catalan; reglas de acentuacion en catalan; on va l'accent; quan s'accentua una paraula | ortografia-cat
+**Agudes**: s'accentuen si acaben en vocal, vocal + *s*, *-en* o *-in*. *Cafè, anglès, entén, Berlín*.
+**Planes**: s'accentuen si **no** acaben així. *Telèfon, fàcil, exàmens*. En canvi, *examen* no en porta: acaba en *-en*.
+**Esdrúixoles**: totes. *Música, línia, història*.
+**Obert o tancat**: la *a* sempre és oberta, *à*; la *i* i la *u*, sempre tancades, *í, ú*. La *e* i la *o* depenen de com sonen: *cafè* i *això*, obertes; *més* i *cançó*, tancades.
+Compte: *ia, io, ua* al final compten com a dues síl·labes. Per això *història* és esdrúixola.
+? dièresi ; accents diacrítics
+
 @ valenciano
 # modalitzacio; marques de modalitzacio; que es la modalitzacio; modalizacion en valenciano; com es comenta un text en valencia; comentari de text en valencia | comentari-val marques-registre
 Com es nota qui parla dins d'un text.

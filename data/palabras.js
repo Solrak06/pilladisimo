@@ -1,6 +1,7 @@
 /* De dónde vienen las palabras, para «Preguntar»: «etimología de democracia», «qué significa filo- en griego», «palabras con la raíz bio», «qué quiere decir casus belli». Lo lee js/cerebro.js.
    ETIMOS: formas, separadas por comas (con guion delante, solo al final; con guion detrás, solo al principio) | g o l (griego o latín) | la palabra original | qué significa | ejemplos
-   LATINISMOS: expresión; otra forma | qué significa | un ejemplo */
+   LATINISMOS: expresión; otra forma | qué significa | un ejemplo
+   EVOLUCION: palabra latina; otra forma | en castellano | cada paso: qué ha pasado, separados por « > » */
 window.PALABRAS = { ETIMOS: String.raw`
 a-, an- | g | ἀ-, ἀν- | sin, falta de | afónico, analfabeto, anónimo, anemia, ateo, apatía, anarquía, amorfo
 ana- | g | ἀνά | hacia arriba, de nuevo | anagrama, análisis, anatomía
@@ -347,4 +348,157 @@ veto | prohíbo |
 via crucis; viacrucis | camino de la cruz: sufrimiento largo |
 vice versa; viceversa | al revés |
 vox populi | la voz del pueblo: lo que todo el mundo sabe | Es *vox populi* que se van.
+`, EVOLUCION: String.raw`
+lupum | lobo | lupu: cae la *-m* final > lupo: la *-u* final pasa a *-o* > lopo: la *u* breve tónica pasa a *o* > lobo: la *-p-* entre vocales se hace *b*
+rotam | rueda | rota: cae la *-m* final > roda: la *-t-* entre vocales se hace *d* > rueda: la *o* breve tónica se abre en *ue*
+vitam | vida | vita: cae la *-m* final > vida: la *-t-* entre vocales se hace *d*
+amicum | amigo | amicu: cae la *-m* final > amico: la *-u* final pasa a *-o* > amigo: la *-c-* entre vocales se hace *g*
+aurum | oro | auru: cae la *-m* final > auro: la *-u* final pasa a *-o* > oro: *au* se cierra en *o*
+taurum | toro | tauru: cae la *-m* final > tauro: la *-u* final pasa a *-o* > toro: *au* se cierra en *o*
+maurum | moro | mauru: cae la *-m* final > mauro: la *-u* final pasa a *-o* > moro: *au* se cierra en *o*
+causam | cosa | causa: cae la *-m* final > cosa: *au* se cierra en *o*
+paucum | poco | paucu: cae la *-m* final > pauco: la *-u* final pasa a *-o* > poco: *au* se cierra en *o*. La *-c-* no se hace *g* porque iba detrás de *au*
+pauperem | pobre | paupere: cae la *-m* final > paupre: cae la vocal que va tras la tónica > paubre: la *p* se hace *b* ante *r* > pobre: *au* se cierra en *o*
+portam | puerta | porta: cae la *-m* final > puerta: la *o* breve tónica se abre en *ue*
+terram | tierra | terra: cae la *-m* final > tierra: la *e* breve tónica se abre en *ie*
+petram | piedra | petra: cae la *-m* final > pedra: la *-t-* se hace *d* ante *r* > piedra: la *e* breve tónica se abre en *ie*
+bonum | bueno | bonu: cae la *-m* final > bono: la *-u* final pasa a *-o* > bueno: la *o* breve tónica se abre en *ue*
+novum | nuevo | novu: cae la *-m* final > novo: la *-u* final pasa a *-o* > nuevo: la *o* breve tónica se abre en *ue*
+focum | fuego | focu: cae la *-m* final > foco: la *-u* final pasa a *-o* > fogo: la *-c-* entre vocales se hace *g* > fuego: la *o* breve tónica se abre en *ue*. La *f-* se queda porque va ante *ue*
+corvum | cuervo | corvu: cae la *-m* final > corvo: la *-u* final pasa a *-o* > cuervo: la *o* breve tónica se abre en *ue*
+pontem | puente | ponte: cae la *-m* final > puente: la *o* breve tónica se abre en *ue*
+fontem | fuente | fonte: cae la *-m* final > fuente: la *o* breve tónica se abre en *ue*. La *f-* se queda porque va ante *ue*
+mortem | muerte | morte: cae la *-m* final > muerte: la *o* breve tónica se abre en *ue*
+ventum | viento | ventu: cae la *-m* final > vento: la *-u* final pasa a *-o* > viento: la *e* breve tónica se abre en *ie*
+ferrum | hierro | ferru: cae la *-m* final > ferro: la *-u* final pasa a *-o* > fierro: la *e* breve tónica se abre en *ie* > hierro: la *f-* inicial pasa a *h-*
+septem | siete | septe: cae la *-m* final > sete: el grupo *-pt-* se queda en *t* > siete: la *e* breve tónica se abre en *ie*
+novem | nueve | nove: cae la *-m* final > nueve: la *o* breve tónica se abre en *ue*
+decem | diez | dece: cae la *-m* final > dec: cae la *-e* final > diec: la *e* breve tónica se abre en *ie* > diez: la *-c* que queda al final se escribe *z*
+pedem | pie | pede: cae la *-m* final > piede: la *e* breve tónica se abre en *ie* > piee: la *-d-* entre vocales se pierde > pie: las dos vocales iguales se juntan
+equam | yegua | equa: cae la *-m* final > egua: la *-qu-* entre vocales se hace *gu* > yegua: la *e* breve tónica se abre en *ie*, que al principio de palabra se escribe *ye*
+leporem | liebre | lepore: cae la *-m* final > lepre: cae la vocal que va tras la tónica > lebre: la *p* se hace *b* ante *r* > liebre: la *e* breve tónica se abre en *ie*
+populum | pueblo | populu: cae la *-m* final > populo: la *-u* final pasa a *-o* > poplo: cae la vocal que va tras la tónica > poblo: la *p* se hace *b* ante *l* > pueblo: la *o* breve tónica se abre en *ue*
+hominem | hombre | homine: cae la *-m* final > homne: cae la vocal que va tras la tónica > homre: el grupo *-mn-* se cambia en *-mr-* > hombre: entre *m* y *r* aparece una *b*
+nomen; nominem | nombre | nomine: el latín hablado alargó la palabra > nomne: cae la vocal que va tras la tónica > nomre: el grupo *-mn-* se cambia en *-mr-* > nombre: entre *m* y *r* aparece una *b*
+feminam | hembra | femina: cae la *-m* final > femna: cae la vocal que va tras la tónica > femra: el grupo *-mn-* se cambia en *-mr-* > fembra: entre *m* y *r* aparece una *b* > hembra: la *f-* inicial pasa a *h-*
+plenum | lleno | plenu: cae la *-m* final > pleno: la *-u* final pasa a *-o* > lleno: *pl-* inicial da *ll-*
+planum | llano | planu: cae la *-m* final > plano: la *-u* final pasa a *-o* > llano: *pl-* inicial da *ll-*
+plagam | llaga | plaga: cae la *-m* final > llaga: *pl-* inicial da *ll-*
+pluviam | lluvia | pluvia: cae la *-m* final > lluvia: *pl-* inicial da *ll-*
+plorare | llorar | plorar: cae la *-e* final tras *r* > llorar: *pl-* inicial da *ll-*
+clamare | llamar | clamar: cae la *-e* final tras *r* > llamar: *cl-* inicial da *ll-*
+clavem | llave | clave: cae la *-m* final > llave: *cl-* inicial da *ll-*
+flammam | llama | flamma: cae la *-m* final > flama: la *-mm-* doble se queda en una > llama: *fl-* inicial da *ll-*
+noctem | noche | nocte: cae la *-m* final > noche: *-ct-* da *-ch-*
+lactem | leche | lacte: cae la *-m* final > lecte: la *a* se cierra en *e* por influencia de *-ct-* > leche: *-ct-* da *-ch-*
+lectum | lecho | lectu: cae la *-m* final > lecto: la *-u* final pasa a *-o* > lecho: *-ct-* da *-ch-*
+tectum | techo | tectu: cae la *-m* final > tecto: la *-u* final pasa a *-o* > techo: *-ct-* da *-ch-*
+factum | hecho | factu: cae la *-m* final > facto: la *-u* final pasa a *-o* > fecto: la *a* se cierra en *e* por influencia de *-ct-* > fecho: *-ct-* da *-ch-* > hecho: la *f-* inicial pasa a *h-*
+octo | ocho | ocho: *-ct-* da *-ch-*
+pectus | pecho | pectu: la *-s* final se toma por un plural y cae > pecto: la *-u* final pasa a *-o* > pecho: *-ct-* da *-ch-*
+strictum | estrecho | strictu: cae la *-m* final > stricto: la *-u* final pasa a *-o* > estricto: ante *s-* seguida de consonante aparece una *e-* > estrecto: la *i* breve tónica pasa a *e* > estrecho: *-ct-* da *-ch-*
+directum | derecho | directu: cae la *-m* final > directo: la *-u* final pasa a *-o* > derecto: la *i* átona pasa a *e* > derecho: *-ct-* da *-ch-*
+multum | mucho | multu: cae la *-m* final > multo: la *-u* final pasa a *-o* > mucho: *-ult-* da *-uch-*
+cultellum | cuchillo | cultellu: cae la *-m* final > cultello: la *-u* final pasa a *-o* > cuchello: *-ult-* da *-uch-* > cuchiello: la *e* breve tónica se abre en *ie* > cuchillo: *-iello* se reduce a *-illo*
+castellum | castillo | castellu: cae la *-m* final > castello: la *-u* final pasa a *-o* > castiello: la *e* breve tónica se abre en *ie* > castillo: *-iello* se reduce a *-illo*
+sellam | silla | sella: cae la *-m* final > siella: la *e* breve tónica se abre en *ie* > silla: *-iella* se reduce a *-illa*
+caballum | caballo | caballu: cae la *-m* final > caballo: la *-u* final pasa a *-o*, y la *-ll-* pasa a sonar como la nuestra
+capillum | cabello | capillu: cae la *-m* final > capillo: la *-u* final pasa a *-o* > cabillo: la *-p-* entre vocales se hace *b* > cabello: la *i* breve tónica pasa a *e*
+filium | hijo | filiu: cae la *-m* final > filio: la *-u* final pasa a *-o* > fijo: *-li-* ante vocal da *j* > hijo: la *f-* inicial pasa a *h-*
+folia | hoja | foja: *-li-* ante vocal da *j* > hoja: la *f-* inicial pasa a *h-*
+mulierem | mujer | muliere: cae la *-m* final > mulier: cae la *-e* final tras *r* > mujer: *-li-* ante vocal da *j*
+alium | ajo | aliu: cae la *-m* final > alio: la *-u* final pasa a *-o* > ajo: *-li-* ante vocal da *j*
+paleam | paja | palea: cae la *-m* final > palia: la *e* ante vocal pasa a sonar *i* > paja: *-li-* ante vocal da *j*
+consilium | consejo | consiliu: cae la *-m* final > consilio: la *-u* final pasa a *-o* > conselio: la *i* breve tónica pasa a *e* > consejo: *-li-* ante vocal da *j*
+meliorem | mejor | meliore: cae la *-m* final > melior: cae la *-e* final tras *r* > mejor: *-li-* ante vocal da *j*
+oculum | ojo | oculu: cae la *-m* final > oculo: la *-u* final pasa a *-o* > oclo: cae la vocal que va tras la tónica > ojo: *-c'l-* da *j*
+auriculam | oreja | auricula: cae la *-m* final > oricula: *au* se cierra en *o* > oricla: cae la vocal que va tras la tónica > orecla: la *i* breve tónica pasa a *e* > oreja: *-c'l-* da *j*
+speculum | espejo | speculu: cae la *-m* final > speculo: la *-u* final pasa a *-o* > especulo: ante *s-* seguida de consonante aparece una *e-* > especlo: cae la vocal que va tras la tónica > espejo: *-c'l-* da *j*
+apiculam | abeja | apicula: cae la *-m* final > apicla: cae la vocal que va tras la tónica > abicla: la *-p-* entre vocales se hace *b* > abecla: la *i* breve tónica pasa a *e* > abeja: *-c'l-* da *j*
+oviculam | oveja | ovicula: cae la *-m* final > ovicla: cae la vocal que va tras la tónica > ovecla: la *i* breve tónica pasa a *e* > oveja: *-c'l-* da *j*
+vetulum | viejo | vetulu: cae la *-m* final > vetulo: la *-u* final pasa a *-o* > vetlo: cae la vocal que va tras la tónica > veclo: *-t'l-* se confunde con *-c'l-* > vejo: *-c'l-* da *j* > viejo: la *e* breve tónica se abre en *ie*
+tegulam | teja | tegula: cae la *-m* final > tegla: cae la vocal que va tras la tónica > teja: *-g'l-* da *j*
+tabulam | tabla | tabula: cae la *-m* final > tabla: cae la vocal que va tras la tónica
+insulam | isla | insula: cae la *-m* final > isula: *-ns-* se queda en *s* > isla: cae la vocal que va tras la tónica
+mensam | mesa | mensa: cae la *-m* final > mesa: *-ns-* se queda en *s*
+sponsum | esposo | sponsu: cae la *-m* final > sponso: la *-u* final pasa a *-o* > esponso: ante *s-* seguida de consonante aparece una *e-* > esposo: *-ns-* se queda en *s*
+ursum | oso | ursu: cae la *-m* final > urso: la *-u* final pasa a *-o* > orso: la *u* breve tónica pasa a *o* > oso: *-rs-* se queda en *s*
+vineam | viña | vinea: cae la *-m* final > vinia: la *e* ante vocal pasa a sonar *i* > viña: *-ni-* ante vocal da *ñ*
+seniorem | señor | seniore: cae la *-m* final > senior: cae la *-e* final tras *r* > señor: *-ni-* ante vocal da *ñ*
+hispaniam | España | hispania: cae la *-m* final > ispania: la *h-* ya no sonaba > espania: la *i-* inicial pasa a *e-* > españa: *-ni-* ante vocal da *ñ*
+araneam | araña | aranea: cae la *-m* final > arania: la *e* ante vocal pasa a sonar *i* > araña: *-ni-* ante vocal da *ñ*
+annum | año | annu: cae la *-m* final > anno: la *-u* final pasa a *-o* > año: *-nn-* da *ñ*
+damnum | daño | damnu: cae la *-m* final > damno: la *-u* final pasa a *-o* > daño: *-mn-* da *ñ*
+somnum | sueño | somnu: cae la *-m* final > somno: la *-u* final pasa a *-o* > soño: *-mn-* da *ñ* > sueño: la *o* breve tónica se abre en *ue*
+autumnum | otoño | autumnu: cae la *-m* final > autumno: la *-u* final pasa a *-o* > otumno: *au* se cierra en *o* > otomno: la *u* breve tónica pasa a *o* > otoño: *-mn-* da *ñ*
+lignum | leño | lignu: cae la *-m* final > ligno: la *-u* final pasa a *-o* > legno: la *i* breve tónica pasa a *e* > leño: *-gn-* da *ñ*
+pugnum | puño | pugnu: cae la *-m* final > pugno: la *-u* final pasa a *-o* > puño: *-gn-* da *ñ*
+stellam | estrella | stella: cae la *-m* final > estella: ante *s-* seguida de consonante aparece una *e-* > estrella: se añade una *r*, quizá por parecido con *astrum*
+scholam | escuela | schola: cae la *-m* final > escola: ante *s-* seguida de consonante aparece una *e-*, y la *h* no sonaba > escuela: la *o* breve tónica se abre en *ue*
+spatham | espada | spatha: cae la *-m* final > espata: ante *s-* seguida de consonante aparece una *e-*, y la *h* no sonaba > espada: la *-t-* entre vocales se hace *d*
+scutum | escudo | scutu: cae la *-m* final > scuto: la *-u* final pasa a *-o* > escuto: ante *s-* seguida de consonante aparece una *e-* > escudo: la *-t-* entre vocales se hace *d*
+stare | estar | star: cae la *-e* final tras *r* > estar: ante *s-* seguida de consonante aparece una *e-*
+fabulare | hablar | fabular: cae la *-e* final tras *r* > fablar: cae la *u*, que no lleva el acento > hablar: la *f-* inicial pasa a *h-*
+facere | hacer | facer: cae la *-e* final tras *r* > hacer: la *f-* inicial pasa a *h-*
+farinam | harina | farina: cae la *-m* final > harina: la *f-* inicial pasa a *h-*
+formicam | hormiga | formica: cae la *-m* final > formiga: la *-c-* entre vocales se hace *g* > hormiga: la *f-* inicial pasa a *h-*
+fumum | humo | fumu: cae la *-m* final > fumo: la *-u* final pasa a *-o* > humo: la *f-* inicial pasa a *h-*
+furnum | horno | furnu: cae la *-m* final > furno: la *-u* final pasa a *-o* > forno: la *u* breve tónica pasa a *o* > horno: la *f-* inicial pasa a *h-*
+filum | hilo | filu: cae la *-m* final > filo: la *-u* final pasa a *-o* > hilo: la *f-* inicial pasa a *h-*
+ficum | higo | ficu: cae la *-m* final > fico: la *-u* final pasa a *-o* > figo: la *-c-* entre vocales se hace *g* > higo: la *f-* inicial pasa a *h-*
+fungum | hongo | fungu: cae la *-m* final > fungo: la *-u* final pasa a *-o* > fongo: la *u* breve tónica pasa a *o* > hongo: la *f-* inicial pasa a *h-*
+totum | todo | totu: cae la *-m* final > toto: la *-u* final pasa a *-o* > todo: la *-t-* entre vocales se hace *d*
+latus | lado | latu: la *-s* final se toma por un plural y cae > lato: la *-u* final pasa a *-o* > lado: la *-t-* entre vocales se hace *d*
+lacum | lago | lacu: cae la *-m* final > laco: la *-u* final pasa a *-o* > lago: la *-c-* entre vocales se hace *g*
+securum | seguro | securu: cae la *-m* final > securo: la *-u* final pasa a *-o* > seguro: la *-c-* entre vocales se hace *g*
+aquam | agua | aqua: cae la *-m* final > agua: la *-qu-* entre vocales se hace *gu*
+catenam | cadena | catena: cae la *-m* final > cadena: la *-t-* entre vocales se hace *d*
+monetam | moneda | moneta: cae la *-m* final > moneda: la *-t-* entre vocales se hace *d*
+mutare | mudar | mutar: cae la *-e* final tras *r* > mudar: la *-t-* entre vocales se hace *d*
+sapere | saber | saper: cae la *-e* final tras *r* > saber: la *-p-* entre vocales se hace *b*
+patrem | padre | patre: cae la *-m* final > padre: la *-t-* se hace *d* ante *r*
+matrem | madre | matre: cae la *-m* final > madre: la *-t-* se hace *d* ante *r*
+capram | cabra | capra: cae la *-m* final > cabra: la *-p-* se hace *b* ante *r*
+nigrum | negro | nigru: cae la *-m* final > nigro: la *-u* final pasa a *-o* > negro: la *i* breve tónica pasa a *e*
+videre | ver | vedere: la *i* breve pasa a *e* > veder: cae la *-e* final tras *r* > veer: la *-d-* entre vocales se pierde > ver: las dos vocales iguales se juntan
+credere | creer | creder: cae la *-e* final tras *r* > creer: la *-d-* entre vocales se pierde
+cadere | caer | cader: cae la *-e* final tras *r* > caer: la *-d-* entre vocales se pierde
+regalem | real | regale: cae la *-m* final > regal: cae la *-e* final tras *l* > real: la *-g-* entre vocales se pierde
+regem | rey | rege: cae la *-m* final > ree: la *-g-* entre vocales se pierde > rey: la segunda *e* pasa a sonar *i*, y se escribe *y*
+legem | ley | lege: cae la *-m* final > lee: la *-g-* entre vocales se pierde > ley: la segunda *e* pasa a sonar *i*, y se escribe *y*
+rivum | río | rivu: cae la *-m* final > rivo: la *-u* final pasa a *-o* > río: la *-v-* entre vocales se pierde
+vocem | voz | voce: cae la *-m* final > voz: cae la *-e* final, y la *c* que queda al final se escribe *z*
+lucem | luz | luce: cae la *-m* final > luz: cae la *-e* final, y la *c* que queda al final se escribe *z*
+pacem | paz | pace: cae la *-m* final > paz: cae la *-e* final, y la *c* que queda al final se escribe *z*
+vicem | vez | vice: cae la *-m* final > vece: la *i* breve tónica pasa a *e* > vez: cae la *-e* final, y la *c* que queda al final se escribe *z*
+radicem | raíz | radice: cae la *-m* final > raíce: la *-d-* entre vocales se pierde > raíz: cae la *-e* final, y la *c* que queda al final se escribe *z*
+civitatem | ciudad | civitate: cae la *-m* final > civtate: cae la *i*, que no lleva el acento > ciudate: la *v* ante consonante pasa a sonar *u*, y la *t* que la sigue se hace *d* > ciudade: la *-t-* entre vocales se hace *d* > ciudad: cae la *-e* final
+veritatem | verdad | veritate: cae la *-m* final > veridade: las dos *t* entre vocales se hacen *d* > verdade: cae la *i*, que no lleva el acento > verdad: cae la *-e* final
+bonitatem | bondad | bonitate: cae la *-m* final > bonidade: las dos *t* entre vocales se hacen *d* > bondade: cae la *i*, que no lleva el acento > bondad: cae la *-e* final
+rationem | razón | ratione: cae la *-m* final > ration: cae la *-e* final tras *n* > razón: *-ti-* ante vocal da *z*
+puteum | pozo | puteu: cae la *-m* final > puteo: la *-u* final pasa a *-o* > poteo: la *u* breve tónica pasa a *o* > pozo: *-te-* ante vocal da *z*
+fortiam | fuerza | fortia: cae la *-m* final > forza: *-ti-* ante vocal da *z* > fuerza: la *o* breve tónica se abre en *ue*
+brachium | brazo | brachiu: cae la *-m* final > brachio: la *-u* final pasa a *-o* > brazo: *-ci-* ante vocal da *z*, y la *h* no sonaba
+lanceam | lanza | lancea: cae la *-m* final > lanza: *-ce-* ante vocal da *z*
+radium | rayo | radiu: cae la *-m* final > radio: la *-u* final pasa a *-o* > rayo: *-di-* ante vocal da *y*
+hodie | hoy | odie: la *h-* ya no sonaba > oye: *-di-* ante vocal da *y* > hoy: cae la *-e* final. La *h* se escribe por el latín
+iocum | juego | iocu: cae la *-m* final > ioco: la *-u* final pasa a *-o* > iogo: la *-c-* entre vocales se hace *g* > jogo: la *i-* ante vocal da *j* > juego: la *o* breve tónica se abre en *ue*
+iuvenem | joven | iuvene: cae la *-m* final > iuven: cae la *-e* final tras *n* > juven: la *i-* ante vocal da *j* > joven: la *u* breve tónica pasa a *o*
+iustum | justo | iustu: cae la *-m* final > iusto: la *-u* final pasa a *-o* > justo: la *i-* ante vocal da *j*
+germanum | hermano | germanu: cae la *-m* final > germano: la *-u* final pasa a *-o* > hermano: la *g-* ante *e* átona se pierde. La *h* es solo de escritura
+axem | eje | axe: cae la *-m* final > exe: la *a* se cierra en *e* por influencia de la *x* > eje: la *x*, que sonaba *ks*, da *j*
+tempus | tiempo | tempu: la *-s* final se toma por un plural y cae > tempo: la *-u* final pasa a *-o* > tiempo: la *e* breve tónica se abre en *ie*
+corpus | cuerpo | corpu: la *-s* final se toma por un plural y cae > corpo: la *-u* final pasa a *-o* > cuerpo: la *o* breve tónica se abre en *ue*
+asinum | asno | asinu: cae la *-m* final > asino: la *-u* final pasa a *-o* > asno: cae la vocal que va tras la tónica
+alterum | otro | alteru: cae la *-m* final > altero: la *-u* final pasa a *-o* > altro: cae la vocal que va tras la tónica > autro: la *l* ante consonante pasa a sonar *u* > otro: *au* se cierra en *o*
+linguam | lengua | lingua: cae la *-m* final > lengua: la *i* breve tónica pasa a *e*
+siccum | seco | siccu: cae la *-m* final > sicco: la *-u* final pasa a *-o* > secco: la *i* breve tónica pasa a *e* > seco: la *-cc-* doble se queda en una
+buccam | boca | bucca: cae la *-m* final > bocca: la *u* breve tónica pasa a *o* > boca: la *-cc-* doble se queda en una
+guttam | gota | gutta: cae la *-m* final > gotta: la *u* breve tónica pasa a *o* > gota: la *-tt-* doble se queda en una
+vaccam | vaca | vacca: cae la *-m* final > vaca: la *-cc-* doble se queda en una
+pilum | pelo | pilu: cae la *-m* final > pilo: la *-u* final pasa a *-o* > pelo: la *i* breve tónica pasa a *e*
+caelum | cielo | caelu: cae la *-m* final > caelo: la *-u* final pasa a *-o* > celo: *ae* suena como una *e* breve > cielo: la *e* breve tónica se abre en *ie*
+graecum | griego | graecu: cae la *-m* final > graeco: la *-u* final pasa a *-o* > greco: *ae* suena como una *e* breve > grego: la *-c-* entre vocales se hace *g* > griego: la *e* breve tónica se abre en *ie*
+poenam | pena | poena: cae la *-m* final > pena: *oe* pasa a *e*
+computare | contar | computar: cae la *-e* final tras *r* > comptar: cae la *u*, que no lleva el acento > contar: el grupo *-mpt-* se queda en *-nt-*
 ` };

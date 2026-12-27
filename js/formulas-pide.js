@@ -110,7 +110,7 @@
 
   const PIDE = /\b(?:formula|ecuacion|expresion matematica|expresion|ley|principio|estructura|se forma|se construye)\b/, CALCULA = /^(?:y )?(?:como|con que(?: formula)?|de que manera) (?:se )?(?:calcul\w+|hall\w+|sac\w+|obtien\w+|obteng\w+|mid\w+|averigu\w+|determin\w+)/;
   const SAL = /\bph de (una|las?) sal(es)?\b/;   // depende de qué ácido y qué base la forman: no es una fórmula, lo cuenta el repertorio
-  function responde(q, n, ctx = {}, A) { if (SAL.test(n)) return null;
+  function responde(q, n, ctx = {}, A) { if (SAL.test(n) || (/desviacion tipica|varianza/.test(n) && !/\d|binomial|muestr|normal|proporcion|media/.test(n))) return null;
     if (!FO() || !Object.keys(FO().datos).length) return null; const m = pref(n, ctx, A);
     if (/despej/.test(n)) { const r = despeja(q, n, m); if (r) return r; }
     if (/unidad|se mide|se expresa/.test(n)) { const r = unidades(q, n, m); if (r) return r; }
