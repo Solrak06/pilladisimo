@@ -3103,6 +3103,12 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# densidad de poblacion de espana; densidad media de espana; cual es la densidad de poblacion espanola; provincias mas densas de espana; provincias menos densas de espana; donde vive mas gente en espana | desequilibrios conceptos-poblacion-ciudad
+La **media** ronda los 97 habitantes por km², pero casi ningún sitio se parece a la media.
+- **Por encima**: Madrid, que pasa de 800, y las costas, sobre todo Barcelona, el País Vasco, la costa mediterránea y las islas.
+- **Por debajo**: el interior. Soria y Teruel rondan los 9: menos de 10 se considera un **desierto demográfico**.
+**Causas**: el éxodo rural de los años sesenta, la industria y los servicios en Madrid y la costa, el turismo y el envejecimiento del campo.
+? ¿Cómo se calcula la densidad de población? ; ¿Qué es la España vaciada?
 # clima oceanico caracteristicas; clima oceanico; caracteristicas del clima oceanico; clima atlantico; como es el clima oceanico | climas-peninsula clima
 - **Lluvia**: más de 800 mm al año, repartidos, y ningún mes seco.
 - **Temperatura**: suave, con poca amplitud, porque el mar la templa.
@@ -3113,7 +3119,7 @@ En el climograma, las barras no quedan nunca por debajo de la línea.
 - **Lluvia**: más de 1000 mm al año, y una parte cae en forma de nieve.
 - **Temperatura**: inviernos fríos y veranos frescos. Baja unos 0,6 °C por cada 100 metros que subes.
 - **Dónde**: Pirineos, cordillera Cantábrica, Sistema Central, Sistema Ibérico, Sierra Nevada y las cumbres de Canarias.
-# evolucion de la poblacion española; evolucion de la poblacion de españa; como ha cambiado la poblacion española; crecimiento de la poblacion española; cuanta gente vive en españa; cuantos habitantes tiene españa | poblacion envejecimiento migraciones
+# evolucion de la poblacion española; evolucion de la poblacion de españa; como ha cambiado la poblacion española; crecimiento de la poblacion española; cuanta gente vive en españa; cuantos habitantes tiene españa ahora; cuantos habitantes tiene españa hoy; poblacion actual de españa; que poblacion tiene españa; cuantos somos en españa; cuantos habitantes tiene españa | poblacion envejecimiento migraciones
 1. **Hasta 1900, despacio**: nacen muchos y mueren muchos. De 10,5 millones en 1797 a 18,6 en 1900.
 2. **Siglo XX, deprisa**: la mortalidad cae antes que la natalidad. El *baby boom* llega entre finales de los cincuenta y mediados de los setenta.
 3. **Desde finales de los setenta**: cada vez nacen menos y la población envejece.
@@ -5421,6 +5427,20 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# porosidad y permeabilidad; diferencia entre porosidad y permeabilidad; diferencia entre poroso y permeable; una roca porosa es permeable; que es la permeabilidad de una roca | acuiferos
+**Porosidad**: cuántos huecos tiene la roca, en tanto por ciento de su volumen. **Permeabilidad**: si el agua puede pasar de un hueco a otro.
+| Roca | Porosa | Permeable |
+| Grava, arena | Sí | Sí: buen acuífero |
+| Arcilla | Mucho | No: huecos diminutos y sin salida |
+| Granito sin grietas | No | No |
+| Caliza con grietas | Poco | Sí: el agua va por las grietas |
+Un acuífero necesita las dos cosas, y debajo una capa impermeable.
+? ¿Cómo se calcula la porosidad? ; ¿Qué es un acuífero?
+# velocidad de las ondas p y s; velocidad de las ondas sismicas; a que velocidad van las ondas p; a que velocidad van las ondas s; que ondas sismicas son mas rapidas; por que llega antes la onda p | terremotos-volcanes tectonica
+Las **P** son las más rápidas: unos 6 km/s en la corteza y casi 14 km/s al fondo del manto. Las **S** van a algo más de la mitad, unos 3,5 km/s en la corteza, y no pasan por los líquidos. Las **superficiales** son las más lentas y las que más daño hacen.
+- Van más deprisa cuanto más **rígida** es la roca. Por eso cambian de golpe en las discontinuidades, y así se conoce el interior de la Tierra.
+- El **retraso** entre P y S da la distancia al terremoto: cuanto mayor, más lejos está.
+? distancia al epicentro si la S llega 30 s después que la P ; ¿Cómo se sabe que el núcleo externo es líquido?
 # tipos de fallas; clases de fallas; falla normal e inversa; diferencia entre falla normal e inversa; que es una falla | pliegues-fallas
 | | Esfuerzo | Qué hace el bloque de encima |
 | Normal | Se estira | Baja |
@@ -5612,6 +5632,11 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# dilatacion termica; dilatacion lineal; alargamiento termico; formula de la dilatacion; coeficiente de dilatacion | materiales
+Al calentarse, un material se estira: $\Delta L=\alpha\,L_0\,\Delta T$.
+- $\alpha$ es el coeficiente de dilatación lineal, en 1/°C. El del acero es de unos $12\cdot10^{-6}$; el del aluminio, casi el doble.
+- $L_0$ es la longitud del principio y $\Delta T$, los grados que sube la temperatura.
+Una vía de acero de 100 m que se calienta 40 °C se alarga $12\cdot10^{-6}\cdot100\cdot40=0{,}048$ m, casi 5 cm. Por eso los puentes llevan **juntas de dilatación**.
 # tipos de motores termicos; motor de cuatro tiempos; ciclo otto; ciclo diesel; diferencia entre motor otto y diesel; tiempos de un motor | termicas
 **Cuatro tiempos**: admisión, compresión, explosión (el único que da trabajo) y escape.
 | | Otto | Diésel |
