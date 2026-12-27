@@ -3,6 +3,18 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# quien fue el ultimo de los austrias; ultimo austria; ultimo rey de los austrias; ultimo rey de la casa de austria; ultimo rey austria | austrias-menores borbones
+**Carlos II**, rey de 1665 a 1700. Murió sin hijos y dejó el trono a Felipe de Anjou, nieto de Luis XIV. Media Europa no lo aceptó, y empezó la Guerra de Sucesión.
+? ¿Quién fue el primer Borbón? ; ¿Qué fue la Guerra de Sucesión?
+# quien fue el primer borbon; primer rey borbon; primer borbon de espana; quien fue el primer rey borbon | borbones
+**Felipe V**, desde 1700. Era nieto de Luis XIV de Francia y ganó la Guerra de Sucesión al archiduque Carlos. Reinó hasta 1746, con un corte de unos meses en 1724, cuando dejó el trono a su hijo Luis I, que murió enseguida.
+? ¿Quién fue el último de los Austrias? ; ¿Qué son los Decretos de Nueva Planta?
+# por que expulsaron a los judios; por que se expulso a los judios; causas de la expulsion de los judios; motivos de la expulsion de los judios; expulsion de los judios | monarquia-hispanica tres-culturas-navarra
+Los Reyes Católicos firman el decreto en Granada el **31 de marzo de 1492**: bautismo o exilio, en cuatro meses.
+- **El motivo que da el decreto**: que el trato con los judíos hacía volver a su religión a los **conversos**, los que se habían bautizado.
+- **Lo que hay detrás**: la idea de un reino con una sola religión, y un odio que venía de lejos, con los asaltos a las juderías de **1391**.
+- **Consecuencias**: se fueron decenas de miles; los cálculos no se ponen de acuerdo. Sus descendientes son los **sefardíes**. Quienes se quedaron fueron vigilados por la Inquisición.
+? ¿Qué fue la Inquisición? ; Diferencia entre la expulsión de judíos y moriscos
 # introduccion de historia; como hago una introduccion de historia; como se hace una introduccion de historia; como empezar un tema de historia; como empiezo un tema de historia; introduccion de un tema de historia | contexto-consecuencias
 Tres frases, sin contar todavía el tema:
 1. **Cuándo y dónde**: las fechas de principio y fin.
@@ -69,7 +81,7 @@ De 1874 a 1923: calma por arriba y trampas por debajo.
 4. **1898**: se pierden Cuba, Puerto Rico y Filipinas. Coge fuerza el **regeneracionismo**.
 5. **Alfonso XIII**, desde 1902: Semana Trágica, crisis de 1917 y Annual. En 1923, el golpe de **Primo de Rivera** cierra las Cortes.
 ? Causas del desastre del 98 ; Constitución de 1876
-# resumen de la dictadura de primo de rivera; resumen de primo de rivera; primo de rivera resumen; resume la dictadura de primo de rivera | primo-de-rivera
+# resumen de la dictadura de primo de rivera; que hizo primo de rivera; que hizo miguel primo de rivera; resumen de primo de rivera; primo de rivera resumen; resume la dictadura de primo de rivera | primo-de-rivera
 Siete años, de septiembre de 1923 a enero de 1930, con permiso de Alfonso XIII.
 1. **Por qué**: Annual y sus responsables, huelgas, atentados y miedo de la burguesía.
 2. **Directorio militar**, 1923-1925: cierra las Cortes, censura la prensa y disuelve la Mancomunitat. El desembarco de **Alhucemas**, en 1925, encarrila la guerra de Marruecos.
@@ -867,7 +879,7 @@ No se unieron, y por eso el régimen resistió.
 - Un sistema de partidos agotado, con gobiernos que duraban meses.
 - El miedo de la burguesía a una revolución y el ejemplo de Mussolini.
 El rey aceptó el golpe de septiembre de 1923, y esa decisión lo arrastró en 1931.
-# causas de la caida de alfonso xiii; causas de la caida de la monarquia; por que llego la segunda republica; causas de la segunda republica | primo-de-rivera segunda-republica
+# causas de la caida de alfonso xiii; por que cayo alfonso xiii; por que se fue alfonso xiii; por que se exilio alfonso xiii; por que gano la izquierda en 1931; por que ganaron los republicanos en 1931; causas de la caida de la monarquia; por que llego la segunda republica; causas de la segunda republica | primo-de-rivera segunda-republica
 - El rey se había unido a la dictadura, y cayó con ella.
 - Los gobiernos de Berenguer y Aznar no supieron volver a la normalidad.
 - El Pacto de San Sebastián (agosto de 1930) juntó a republicanos, socialistas y catalanistas.
@@ -1079,6 +1091,12 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# que es la literatura de posguerra; literatura de posguerra; la literatura de la posguerra; literatura espanola de posguerra | lit-posguerra poesia-posguerra teatro-posguerra
+La que se escribe en España tras la guerra, con censura y con muchos autores en el exilio.
+- **Años cuarenta, existencial**: la angustia de vivir. *La familia de Pascual Duarte*, de Cela; *Nada*, de Laforet; *Hijos de la ira*, de Dámaso Alonso; *Historia de una escalera*, de Buero Vallejo.
+- **Años cincuenta, social**: denunciar la injusticia. *La colmena*, de Cela; *El Jarama*, de Sánchez Ferlosio; la poesía de Blas de Otero y Gabriel Celaya.
+- **Años sesenta, experimental**: se renueva la forma. *Tiempo de silencio*, de Martín-Santos; *Cinco horas con Mario*, de Delibes.
+? Etapas de la novela de posguerra ; Etapas de la poesía de posguerra
 # entrevista; que es una entrevista; entrevista periodistica; caracteristicas de la entrevista; partes de una entrevista; tipos de entrevista | medios
 Un texto periodístico en forma de **diálogo**: alguien pregunta y otra persona contesta.
 1. **Entradilla**: quién es y por qué interesa ahora.
@@ -3226,6 +3244,28 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# como cambia la gravedad con la altura; como varia la gravedad con la altura; como cambia g con la altura; que pasa con la gravedad al subir; por que baja la gravedad con la altura | campo-gravitatorio
+Baja con el **cuadrado de la distancia al centro** del planeta, no con la altura a secas: $g=\dfrac{G\,M}{(R+h)^2}$.
+- A la altura de un avión, 10 km, casi no se nota: baja un 0,3 %.
+- A 400 km, donde está la Estación Espacial, queda cerca del 90 %.
+- A una altura igual al radio, $h=R$, la distancia se dobla y $g$ es **la cuarta parte**.
+? ¿Qué pasa con la gravedad dentro de la Tierra?
+# que pasa con la gravedad dentro de la tierra; gravedad dentro de la tierra; gravedad en el interior de la tierra; gravedad en el centro de la tierra; cuanto vale la gravedad en el centro de la tierra | campo-gravitatorio
+En el centro es **cero**: la masa que te rodea tira igual hacia todos los lados.
+Si la Tierra tuviera la misma densidad en todas partes, bajaría en línea recta con la distancia al centro: $g=g_0\,\dfrac{r}{R}$. Solo tira la masa que queda **más adentro** que tú.
+La Tierra real tiene un núcleo muy denso, así que en el manto $g$ casi no baja.
+? ¿Cómo cambia la gravedad con la altura?
+# como calculo el campo electrico de dos cargas; campo electrico de dos cargas; campo de varias cargas; campo creado por dos cargas; como se suman los campos electricos; campo electrico de varias cargas | campo-electrico
+1. Dibuja las cargas y el punto. Desde cada carga, la **flecha** de su campo: se aleja de las positivas y va hacia las negativas.
+2. Calcula el módulo de cada uno: $E=K\,\dfrac{|Q|}{r^2}$, con **su** distancia al punto.
+3. Descompón cada flecha en $x$ e $y$, con el signo que marque el dibujo.
+4. Suma las $x$ por un lado y las $y$ por otro. El módulo final es $\sqrt{E_x^2+E_y^2}$.
+El **potencial** es más fácil: es un número y se suma con el signo de cada carga.
+? Ley de Coulomb ; ¿Dónde se anula el campo de dos cargas?
+# donde se forma la imagen en un espejo plano; imagen en un espejo plano; como es la imagen de un espejo plano; imagen de un espejo plano | ojo-espejos
+**Detrás** del espejo, a la misma distancia que el objeto está delante. Es **virtual**, derecha y del mismo tamaño, con la izquierda y la derecha cambiadas.
+Es virtual porque los rayos no pasan por allí: solo lo parece, al alargarlos hacia atrás.
+? Tipos de espejos
 # diferencia entre velocidad y rapidez; que diferencia hay entre velocidad y rapidez; velocidad y rapidez; rapidez; que es la rapidez | campo-magnetico
 La **velocidad** es un **vector**: dice cuánto y **hacia dónde**. La **rapidez** es solo el cuánto, su módulo.
 Un coche que toma una curva marcando siempre 50 km/h mantiene la rapidez y cambia la velocidad: hay aceleración, la **centrípeta**. Pasa igual con un satélite o con una carga que gira en un campo magnético.
@@ -3573,7 +3613,7 @@ En las dos sobra energía porque falta masa: $E=\Delta m\,c^2$.
 **Henri Becquerel**, en 1896, con sales de uranio que velaban una placa fotográfica guardada en un cajón. **Marie y Pierre Curie** descubrieron después el polonio y el radio, en 1898. Los rayos X son de **Röntgen**, 1895.
 # por que flotan los astronautas; por que los astronautas flotan; por que no hay gravedad en el espacio; ingravidez; hay gravedad en la estacion espacial | orbitas energia-orbital
 No es que falte la gravedad: a 400 km de altura es casi el 90 % de la del suelo. Flotan porque **caen a la vez que la nave**. Están en caída libre alrededor de la Tierra, y sin suelo que empuje no se nota el peso.
-# por que no se cae la luna; por que la luna no se cae; por que no se caen los satelites; por que los satelites no caen | orbitas
+# por que no se cae la luna; por que orbitan los satelites; por que los satelites dan vueltas; por que un satelite se mantiene en orbita; por que la luna no se cae; por que no se caen los satelites; por que los satelites no caen | orbitas
 Sí cae, todo el rato. Pero lleva tanta velocidad de lado que, mientras cae, la Tierra se curva debajo. La gravedad no la tira al suelo: le **dobla el camino** y hace de fuerza centrípeta.
 # por que se ve antes el relampago que se oye el trueno; por que se oye despues el trueno; por que el trueno llega despues | sonido
 La luz va a 300 000 km/s y el sonido, a unos 340 m/s. Cuenta los segundos entre uno y otro y divide entre 3: salen los kilómetros a los que ha caído el rayo.
@@ -4828,6 +4868,13 @@ La hace la **ARN polimerasa**. No necesita cebador.
 ? transcripción y traducción ; código genético
 
 @ generales
+# que fuerzas actuan sobre un libro en una mesa; fuerzas de un libro sobre una mesa; un libro sobre una mesa que fuerzas tiene; fuerzas de un objeto en una mesa; fuerzas de una caja en una mesa; dibuja las fuerzas de una caja en una mesa; fuerzas sobre un cuerpo apoyado; diagrama de fuerzas de un cuerpo en reposo | fuerzas-energia
+Dos, si está quieto y nadie lo empuja:
+- El **peso**, hacia abajo: es la Tierra la que tira de él. $P=mg$.
+- La **normal**, hacia arriba: es la mesa la que lo sostiene.
+Valen lo mismo y se anulan, y por eso no se mueve. Si lo empujas de lado aparece una tercera, el **rozamiento**, en contra del movimiento.
+No son acción y reacción: esa pareja actúa siempre sobre dos cuerpos distintos.
+? ¿Qué es la fuerza normal?
 # cuantos planetas hay en el sistema solar; cuantos planetas hay; planetas en orden; orden de los planetas; que planetas hay en el sistema solar; planetas rocosos y gaseosos | universo-tierra
 **Ocho**. Del Sol hacia fuera:
 1. Mercurio
@@ -6691,6 +6738,12 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# verbos reflexivos en ingles; que son los verbos reflexivos en ingles; pronombres reflexivos en ingles; reflexive pronouns; que son los reflexive pronouns | confusing-words
+Se hacen con un pronombre detrás del verbo: *myself, yourself, himself, herself, itself, ourselves, yourselves, themselves*.
+- «Me corté»: *I cut **myself***. «Se divirtieron»: *They enjoyed **themselves***.
+- Muchos que en español llevan «se» en inglés no lo llevan: *get up*, *get dressed*, *wash*, *feel*, *relax*.
+- «El uno al otro» no es *themselves*, sino ***each other***: *They love each other*.
+? ¿Qué es un phrasal verb?
 # como se escribe un articulo en ingles; escribir un articulo en ingles; how to write an article; article en ingles; writing article; como se hace un article | writing emails-letters
 Como el de una revista: lo lee alguien que puede pasar de página.
 1. **Título** que llame: *Is Your Phone Stealing Your Sleep?*
@@ -7921,6 +7974,25 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# cuando se puede usar l'hopital; cuando puedo usar l'hopital; cuando se usa l'hopital; cuando se aplica l'hopital; condiciones de l'hopital; cuando no se puede usar l'hopital | limites
+Solo si al sustituir sale $\dfrac00$ o $\dfrac{\infty}{\infty}$. Deriva arriba y abajo **por separado**, y vuelve a sustituir. Se puede repetir.
+- Con $0\cdot\infty$: pasa uno de los dos abajo y ya tienes un cociente.
+- Con $\infty-\infty$: haz una sola fracción.
+- Con $1^\infty$, $0^0$ o $\infty^0$: toma logaritmos.
+Si sale un número, como $\frac{3}{5}$, o un número entre cero, **no se puede**: daría mal.
+? Ponme un ejercicio de límites ; Infinito menos infinito
+# como se halla el dominio; como hallar el dominio; como se calcula el dominio; como saco el dominio; como calculo el dominio de una funcion; como se halla el dominio de una funcion; pasos para hallar el dominio | funciones continuidad
+Pregúntate **qué $x$ dan problemas** y quítalas:
+- **Fracción**: el denominador no puede ser cero.
+- **Raíz cuadrada**: lo de dentro tiene que ser mayor o igual que cero.
+- **Logaritmo**: lo de dentro, mayor que cero.
+- **Polinomio, exponencial, seno y coseno**: todos los números valen.
+Si hay varias cosas a la vez, tienen que cumplirse todas. Por ejemplo, en $\dfrac{\ln x}{x-2}$, $x>0$ y $x\neq2$.
+? ¿Qué es el recorrido? ; Ponme un ejercicio de funciones
+# multiplicadores de lagrange; que son los multiplicadores de lagrange; metodo de lagrange | optimizacion
+Un método para buscar máximos y mínimos de funciones de **varias variables** con una condición. Es de la universidad y **no entra en la PAU**.
+Aquí se hace de otra manera: con la condición despejas una variable, la metes en la función, y te queda una sola para derivar.
+? Ponme un ejercicio de optimización
 # para que sirve la derivada; para que sirven las derivadas; para que sirve derivar; para que se usan las derivadas; utilidad de la derivada | derivadas monotonia optimizacion
 Dice **a qué ritmo cambia** algo. Con ella se sabe:
 - **Si sube o baja**: positiva, crece; negativa, decrece.
@@ -8047,7 +8119,7 @@ No vale 0 ni 1: es una **indeterminación**. El límite puede ser cualquier núm
 3. **L'Hôpital** para todo lo demás: deriva arriba y abajo, por separado. $\displaystyle\lim_{x\to0}\frac{\operatorname{sen}x}{x}=\lim_{x\to0}\frac{\cos x}{1}=1$.
 **Cuidado**: L'Hôpital solo vale con $\frac00$ y $\frac\infty\infty$. Y $\frac{5}{0}$ no es indeterminado: se va a infinito; mira el signo por cada lado.
 ? Tipos de indeterminaciones ; Regla de L'Hôpital
-# infinito menos infinito; que es infinito menos infinito; cuanto es infinito menos infinito; indeterminacion infinito menos infinito; como se resuelve infinito menos infinito; infinito partido por infinito; que es infinito partido por infinito; infinito entre infinito; como se resuelve infinito partido por infinito | limites
+# infinito menos infinito; que es infinito menos infinito; cuanto es infinito menos infinito; indeterminacion infinito menos infinito; como se resuelve infinito menos infinito; infinito partido por infinito; que es infinito partido por infinito; infinito entre infinito; limites con infinito menos infinito; no entiendo los limites con infinito menos infinito; como se resuelve infinito partido por infinito | limites
 **No es 0**: depende de cuál crece más.
 - **Con fracciones**, haz común denominador.
 - **Con raíces**, multiplica y divide por el conjugado:
@@ -8145,7 +8217,7 @@ Si $x\to\infty$, el límite es **0**: el seno no pasa de 1 y lo de abajo crece s
 - **Orden 4**: haz ceros en una fila o una columna y desarrolla por ella, con el signo que le toca a cada hueco.
 Si dos filas son iguales o proporcionales, vale cero sin hacer cuentas.
 ? determinante de 1 2 3 ; 0 1 4 ; 5 6 0
-# como saber si es maximo o minimo; como se calculan los maximos y minimos; como hallar maximos y minimos; maximos y minimos; como calcular los extremos relativos; extremos relativos | monotonia curvatura
+# como saber si es maximo o minimo; como se si una funcion tiene maximo; como saber si una funcion tiene un maximo; como se si es maximo o minimo; como se calculan los maximos y minimos; como hallar maximos y minimos; maximos y minimos; como calcular los extremos relativos; extremos relativos | monotonia curvatura
 1. Calcula $f'(x)$ e iguálala a cero: salen los candidatos.
 2. Mira el signo de $f'$ a cada lado: de **+ a −**, máximo; de **− a +**, mínimo; si no cambia, ninguno.
 3. O usa la segunda derivada: si $f''(a)<0$, máximo; si $f''(a)>0$, mínimo.

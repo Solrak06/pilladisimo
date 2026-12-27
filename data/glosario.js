@@ -3,6 +3,9 @@
    y que ningún término sale dos veces en la misma materia. */
 window.GLOSARIO = String.raw`
 @ lengua
+se reflexivo; reflexivo | gramaticalidad | El de una acción que vuelve sobre quien la hace: «Ana se peina». Prueba: admite «a sí misma». Hace de complemento directo («se peina») o, si ya hay uno, indirecto («se peina el pelo»).
+literatura medieval | generos-discursivos | La de la Edad Media, hasta el siglo XV: el *Cantar de mio Cid*, Gonzalo de Berceo, el *Libro de buen amor*, *El conde Lucanor*, las *Coplas* de Jorge Manrique y, ya en 1499, *La Celestina*. Se estudia antes de 2.º de Bachillerato.
+literatura en democracia; literatura de la democracia; literatura actual | novela-hoy | La que se escribe desde 1975, sin censura. Hay de todo a la vez: vuelve el gusto por **contar una historia**, con novela policiaca, histórica y de la memoria, y cada autor va por su lado.
 fonología; fonema; fonemas; fonética | acentos | **Fonema**: cada sonido que distingue palabras, como /p/ y /b/ en «pata» y «bata». La **fonología** estudia los fonemas; la **fonética**, cómo se pronuncian de verdad según el sitio y la persona.
 alófono | acentos | Cada manera de pronunciar un mismo fonema sin que cambie el significado. La *d* de «dedo» suena distinta la primera vez que la segunda, y sigue siendo /d/.
 prosa | generos-discursivos | La forma normal de escribir: renglones seguidos, sin medida ni rima. Una novela, una noticia y esta respuesta están en prosa.
@@ -132,7 +135,7 @@ poesía pura | generacion-27 | La que quita lo anecdótico y lo sentimental para
 Generación del 27 | generacion-27 | Poetas que unen tradición y vanguardia: Lorca, Alberti, Cernuda, Salinas, Guillén, Aleixandre. Se llaman así por el homenaje a Góngora de 1927.
 Sinsombrero | generacion-27 | Las artistas y escritoras de la época del 27, como María Teresa León, Concha Méndez, Ernestina de Champourcin o Maruja Mallo.
 tremendismo | lit-posguerra | Novela de los años cuarenta que muestra lo más duro y violento. Su modelo es *La familia de Pascual Duarte*, de Cela.
-realismo social | lit-posguerra | La literatura de los años cincuenta que denuncia la desigualdad con un personaje colectivo y un narrador que casi no opina.
+realismo social; literatura social | lit-posguerra | La literatura de los años cincuenta que denuncia la desigualdad con un personaje colectivo y un narrador que casi no opina.
 poesía desarraigada | poesia-posguerra | La de quienes ven un mundo roto y lo dicen con angustia, como Dámaso Alonso en *Hijos de la ira*.
 poesía arraigada | poesia-posguerra | La de los poetas de posguerra que ven un mundo en orden, con fe y formas clásicas, como Luis Rosales.
 posibilismo | teatro-posguerra | La postura de Buero Vallejo: escribir de modo que la censura lo deje pasar y aun así diga algo.
@@ -225,7 +228,7 @@ Luis Martín-Santos; Martín-Santos; Tiempo de silencio | novela-experimental | 
 Juan Goytisolo; Señas de identidad | novela-experimental | Novelista barcelonés (1931-2017). En *Señas de identidad* (1966), un hombre que vive fuera de España busca quién es: varias voces, saltos de tiempo y cambios de persona.
 Últimas tardes con Teresa | novela-experimental | Novela de Juan Marsé (1966). El Pijoaparte, un ladrón de motos de un barrio pobre de Barcelona, y Teresa, una universitaria rica que lo toma por un obrero revolucionario.
 Juan Marsé | novela-experimental | Novelista de Barcelona (1933-2020). *Últimas tardes con Teresa* (1966) enfrenta a un ladrón de motos de barrio con una universitaria rica.
-novela experimental | novela-experimental | La de los años sesenta y setenta que cambia la forma: varios narradores, saltos en el tiempo, monólogo interior. Empieza con *Tiempo de silencio* (1962).
+novela experimental; renovación experimental | novela-experimental | La de los años sesenta y setenta que cambia la forma: varios narradores, saltos en el tiempo, monólogo interior. Empieza con *Tiempo de silencio* (1962).
 Eduardo Mendoza; La verdad sobre el caso Savolta; Antonio Muñoz Molina; Muñoz Molina; Javier Marías; Almudena Grandes; Rosa Montero | novela-hoy | **Mendoza**: *La verdad sobre el caso Savolta* (1975) devuelve el gusto por contar. **Muñoz Molina**: *El jinete polaco*. **Marías**: *Corazón tan blanco* (1992), frases largas que dudan. **Almudena Grandes**: la posguerra, en los *Episodios de una guerra interminable*.
 Corazón tan blanco | novela-hoy | Novela de **Javier Marías**, de 1992. Un hombre recién casado va descubriendo, casi sin querer, el secreto de su padre. Frases largas que dudan y vuelven.
 novela actual | novela-hoy | La que se escribe desde 1975. Vuelve a contar historias, con géneros muy distintos: policiaca, histórica, de memoria o íntima.
@@ -338,6 +341,13 @@ género literario; géneros literarios | lit-realismo | Cada gran familia de obr
 valor | comentario-texto | Depende de dónde lo leas. En un **texto**, algo que se considera bueno, como la libertad. En **sintaxis**, lo que hace una palabra en esa frase: los valores del «se». En **Matemáticas**, el número que toma una letra.
 clase; clases | morfologia | Un grupo de cosas parecidas. En Lengua hay nueve **clases de palabras**: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.
 @ historia
+Década Moderada | isabel-ii | De 1844 a 1854: gobiernan los moderados, con el general **Narváez**. Guardia Civil (1844), Constitución de 1845, una reforma de los impuestos ese mismo año y el Concordato con la Iglesia, de 1851. Voto solo para los más ricos.
+Pacto de El Pardo; Pacto del Pardo | restauracion | El acuerdo de noviembre de 1885, al morir Alfonso XII: Cánovas deja el Gobierno a Sagasta y los dos partidos sostienen la regencia de **María Cristina de Habsburgo**. Asegura el turno.
+Austrias; los Austrias; Casa de Austria; Habsburgo | austrias-mayores | La dinastía que reina en España de 1516 a 1700. **Mayores**: Carlos I y Felipe II, el momento de más poder. **Menores**: Felipe III, Felipe IV y Carlos II, con validos y crisis. Carlos II muere sin hijos y llega la guerra.
+Borbones; los Borbones; los primeros Borbones; Casa de Borbón | borbones | La dinastía que reina en España desde 1700, con cortes. En el siglo XVIII, **Felipe V, Luis I, Fernando VI, Carlos III** y **Carlos IV**: un solo modelo de Estado, a la francesa, y reformas ilustradas.
+Gobierno provisional; Gobierno provisional de 1868; Gobierno provisional de 1931 | sexenio | El que manda mientras se hace una Constitución. En España, sobre todo dos: el de **1868**, con Serrano, tras echar a Isabel II; y el de **1931**, con Alcalá-Zamora, al llegar la Segunda República.
+sindicalismo | movimiento-obrero | El movimiento de quienes trabajan y se unen para mejorar sueldo, horario y derechos. En España crecen dos grandes: la **UGT**, socialista, de 1888, y la **CNT**, anarquista, de 1910.
+Camino de Santiago; Ruta Jacobea | reinos-cristianos | La ruta de peregrinos que cruza el norte hasta la tumba del apóstol, según la tradición, en Compostela. Desde el siglo XI trajo gente, comercio y ciudades nuevas, y con ella entró el arte románico.
 crisis del petróleo; crisis de 1973; crisis económica de 1973 | economia-franquismo | En 1973 los países exportadores multiplican el precio del petróleo. España, que lo importaba casi todo, pasa del desarrollismo a la inflación y el paro, y muchos emigrantes vuelven. Coincide con el final de la dictadura.
 revolución | cadiz-1812 | Un cambio profundo y rápido en quién manda o en cómo vive una sociedad. La liberal acaba con el Antiguo Régimen; la obrera quiere acabar con el capitalismo.
 golpe de estado | guerra-civil | La toma del poder por la fuerza y contra la ley, casi siempre por militares. En España: Primo de Rivera en 1923, julio de 1936 y el fallido 23-F de 1981. En el XIX se llama pronunciamiento, y suele hacerse para cambiar el gobierno.
@@ -804,7 +814,7 @@ apolíneo y dionisíaco; apolíneo; dionisíaco | nietzsche | Los dos impulsos d
 moral de esclavos; moral de señores | nietzsche | Según Nietzsche, la moral de señores afirma la vida y crea valores; la de esclavos nace del resentimiento y llama bueno a lo débil.
 muerte de Dios | nietzsche | La frase de Nietzsche para decir que los valores absolutos ya no sostienen nuestra cultura.
 nihilismo | superhombre | La sensación de que nada tiene valor. Nietzsche lo ve como un peligro y también como el paso previo a crear valores nuevos.
-superhombre | superhombre | El que, según Nietzsche, crea sus propios valores y dice sí a la vida, como un niño que juega.
+superhombre; Übermensch | superhombre | El que, según Nietzsche, crea sus propios valores y dice sí a la vida, como un niño que juega.
 eterno retorno | superhombre | La prueba de Nietzsche: ¿querrías que tu vida se repitiera igual, infinitas veces?
 voluntad de poder | superhombre | En Nietzsche, el impulso de toda vida por crecer y superarse. No es mandar sobre otros.
 perspectivismo | siglo-xx | La idea de que solo se conoce desde un punto de vista. Cada uno ve una parte verdadera. La defienden Nietzsche, a su manera, y Ortega.
@@ -1211,6 +1221,8 @@ Christian Doppler | interferencias | Físico austriaco (1803-1853). En 1842 expl
 Heinrich Lenz | induccion | Físico nacido en Tartu (1804-1865), entonces del Imperio ruso. Vio que la corriente inducida se opone siempre al cambio que la produce.
 Augustin-Jean Fresnel | optica-fisica | Ingeniero y físico francés (1788-1827). Sus cálculos hicieron que se aceptara que la luz es una onda. Ideó para los faros una lente en escalones que hoy llevan también los focos de teatro.
 @ quimica
+modelo de orbitales; modelo mecanocuántico; modelo atómico actual; modelo de Schrödinger | estructura-atomica | El de hoy: el electrón no va por una órbita, sino que está en un **orbital**, una zona donde es muy probable encontrarlo. Sale de tratar al electrón como una onda (De Broglie, Schrödinger) y del principio de incertidumbre (Heisenberg).
+sal; sales; sal iónica | iones | Un compuesto de iones: un catión que no es H⁺ y un anión que no es OH⁻ ni O²⁻, como NaCl o CaCO₃. Se forma, por ejemplo, al juntar un ácido y una base.
 ion; catión; anión; iones | iones | Un átomo o un grupo de átomos con carga. Si ha perdido electrones es positivo, un **catión** (Na⁺); si los ha ganado es negativo, un **anión** (Cl⁻).
 ácido; ácidos | acido-base | Una sustancia que cede protones, H⁺. En agua, su pH es menor que 7: el vinagre, el limón.
 base; base química; sustancia básica; hidróxido | acido-base | Una sustancia que acepta protones. En agua, su pH es mayor que 7: la lejía, la sosa.
@@ -1258,6 +1270,7 @@ efecto del ion común; ion común | precipitacion | Una sal se disuelve menos si
 ácido y base de Brønsted; ácido de Brønsted; Brønsted-Lowry; Bronsted; teoría de Bronsted | acido-base | Ácido es quien cede un protón; base, quien lo acepta.
 ácido y base de Arrhenius; teoría de Arrhenius | acido-base | Ácido es lo que da H⁺ en agua; base, lo que da OH⁻.
 par conjugado; base conjugada; ácido conjugado | acido-base | El ácido y la base que se diferencian en un protón, como NH₄⁺ y NH₃. Cuanto más fuerte es uno, más débil es el otro.
+pH ácido; pH básico; pH neutro | acido-base | A 25 °C: **ácido**, menor que 7; **neutro**, 7; **básico**, mayor que 7. Cada unidad menos es diez veces más ácido.
 pH | acido-base | $\text{pH}=-\log[\mathrm{H_3O^+}]$. A 25 °C, 7 es neutro, menos es ácido y más es básico.
 anfótero | acido-base | Que puede actuar como ácido y como base, según con quién esté. Como el agua o el HCO₃⁻.
 hidrólisis; hidrólisis de sales | acidos-debiles | La reacción con el agua del ion que viene de un ácido o una base débiles. Por ella, algunas sales dan pH ácido o básico.
@@ -1332,7 +1345,7 @@ teflón | polimeros | El de las sartenes. Polímero de **adición** del tetraflu
 PVC | polimeros | Policloruro de vinilo, el plástico de tuberías y ventanas. Polímero de **adición** del cloroeteno, $\mathrm{CH_2{=}CHCl}$.
 polietileno | polimeros | El plástico de las bolsas y las botellas. Se forma por **adición**: muchas moléculas de eteno abren su doble enlace y se unen en cadena.
 polimerización | polimeros | Unir muchas moléculas pequeñas, los monómeros, en una cadena muy larga, el polímero.
-gas ideal; ecuación de los gases ideales; presión parcial; ley de Dalton; condiciones normales | equilibrio | $pV=nRT$, con $R=0{,}082$ atm·L/(mol·K). **Presión parcial**: la que haría cada gas solo, $p_i=x_i\,p_T$. En condiciones normales (0 °C y 1 atm), un mol ocupa 22,4 L.
+gas ideal; ecuación de los gases ideales; ley de los gases; leyes de los gases; presión parcial; ley de Dalton; condiciones normales | equilibrio | $pV=nRT$, con $R=0{,}082$ atm·L/(mol·K). **Presión parcial**: la que haría cada gas solo, $p_i=x_i\,p_T$. En condiciones normales (0 °C y 1 atm), un mol ocupa 22,4 L.
 grafito | fuerzas-solidos | Carbono puro en láminas que resbalan unas sobre otras. Es blando y conduce la electricidad.
 diamante | fuerzas-solidos | Carbono puro con cada átomo unido a otros cuatro en una red de tres dimensiones. Durísimo y aislante.
 alótropo | fuerzas-solidos | Cada una de las formas en que se presenta un mismo elemento, según cómo se unan sus átomos. Del carbono: diamante, grafito, grafeno y fullerenos.
@@ -1366,6 +1379,12 @@ Vladímir Markóvnikov | reacciones-organicas | Químico ruso (1838-1904). Su re
 Friedrich Wöhler | organica | Químico alemán (1800-1882). En 1828 obtuvo urea sin ningún ser vivo, y se vio que los compuestos orgánicos también se pueden fabricar.
 Alessandro Volta | pilas | Físico italiano (1745-1827). En 1800 presentó la primera pila, con discos de dos metales separados por un paño mojado en agua salada. El voltio lleva su nombre.
 @ biologia
+profase | division | Primera fase de la mitosis: los cromosomas se condensan y se ven, la envoltura del núcleo se deshace y se forma el huso.
+metafase | division | Segunda fase de la mitosis: los cromosomas se ponen en fila en el centro de la célula. Es cuando mejor se ven, y por eso se usa para hacer el cariotipo.
+anafase | division | Tercera fase de la mitosis: las dos cromátidas de cada cromosoma se separan y van a polos opuestos, tiradas por el huso.
+telofase | division | Última fase de la mitosis: llegan a los polos, se rodean de una envoltura nueva y se descondensan. Quedan dos núcleos iguales.
+fase G1; fase S; fase G2; fase M | division | Las del ciclo celular. **G1**: la célula crece. **S**: copia su ADN. **G2**: comprueba y se prepara. **M**: se divide, con mitosis y citocinesis. Las tres primeras son la interfase.
+teoría celular | celula | Todos los seres vivos están hechos de una o más células; la célula es la parte más pequeña que está viva; y toda célula viene de otra. La levantaron Schleiden y Schwann, y la completó Virchow. Ramón y Cajal mostró que también vale para el sistema nervioso.
 vacuna de ARN; vacunas de ARN; vacuna de ARN mensajero; vacunas de ARN mensajero; vacuna de ARNm; vacunas de ARNm | vacunas | No lleva el microbio, sino un ARN mensajero con la receta de una de sus proteínas. Tus células la fabrican, las defensas la reconocen y guardan **memoria**. El ARN se destruye en poco tiempo y no entra en el núcleo.
 neurona; partes de una neurona; dendritas; axón | evolucion | La célula del sistema nervioso. Recibe las señales por las **dendritas**, las junta en el **cuerpo**, donde está el núcleo, y las manda por el **axón** hasta la siguiente. El punto donde se pasan la señal es la **sinapsis**.
 célula | celula | La parte más pequeña de un ser vivo que ya está viva. Todas tienen membrana, citoplasma y ADN; si el ADN está dentro de un núcleo, es eucariota, y si no, procariota.
@@ -1663,6 +1682,8 @@ Theodor Schwann | celula | Biólogo alemán (1810-1882). En 1839 extendió a los
 Rudolf Virchow | celula | Médico alemán (1821-1902). Completó la teoría celular: toda célula viene de otra célula.
 Karl Landsteiner | herencia-especial | Médico austriaco (1868-1943), Nobel de 1930. Descubrió los grupos sanguíneos A, B y 0.
 @ geologia
+Paleógeno | eras | Primer período del Cenozoico, de hace 66 a 23 millones de años. Los mamíferos ocupan el sitio de los dinosaurios, se levantan los Pirineos y empiezan los Alpes.
+Neógeno | eras | Segundo período del Cenozoico, de hace 23 a 2,6 millones de años. Se acaban de levantar los Alpes y las Béticas, el Mediterráneo casi se seca hace unos 6 millones de años y aparecen en África los primeros antepasados del ser humano que andaban de pie.
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.
 roca; tipos de rocas | minerales-rocas | Un sólido natural hecho de uno o varios minerales. Según cómo se forme, es ígnea, sedimentaria o metamórfica.
@@ -1807,6 +1828,9 @@ Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). E
 Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
 Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
+páramo; mesa | paisajes-roca | Superficie alta y llana, protegida por una capa dura de caliza que tapa la arcilla de debajo. La cortan los valles de los ríos, como en la Alcarria.
+cerro testigo; cerros testigo | paisajes-roca | Cerro de cima plana que queda suelto delante de un páramo. Es lo que resiste cuando los ríos se llevan lo de alrededor: enseña hasta dónde llegaba.
+eurorregión; cooperación transfronteriza | union-europea | Regiones vecinas de países distintos que se unen para hacer cosas juntas, como carreteras, turismo o sanidad: Galicia y el norte de Portugal, por ejemplo. No es un gobierno por encima de ellas.
 horst; graben; fosa tectónica | formacion-relieve | ***Horst***: el bloque que queda levantado entre dos fallas, como la sierra de Guadarrama. ***Graben*** o **fosa tectónica**: el que queda hundido.
 población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
 natalidad | conceptos-poblacion-ciudad | Los nacimientos de un año por cada mil habitantes.
@@ -2003,6 +2027,7 @@ río | agua-guardada | Una corriente de agua que va por un cauce hasta el mar, u
 isla | conceptos-mapa-relieve | Tierra rodeada de agua por todas partes. Un conjunto de islas es un **archipiélago**, como Canarias o Baleares.
 país | espana-mundo | Un territorio con su gente y, casi siempre, con su propio Estado y sus fronteras.
 @ empresa
+préstamo bancario | finanzas | Dinero que un banco entrega entero y de una vez. Se devuelve en cuotas, con **intereses**, en los plazos que diga el contrato. En un **crédito**, en cambio, solo pagas por lo que usas.
 marketing; mercadotecnia | cuatro-p | Todo lo que hace una empresa para conocer a sus clientes, ofrecerles lo que quieren y que lo compren. Se resume en las cuatro P: producto, precio, distribución y comunicación.
 empresa | empresa-entorno | Una organización que junta trabajo, dinero y materiales para ofrecer un producto o un servicio, casi siempre para ganar dinero.
 factura | maduracion | El documento que prueba una venta: qué se ha vendido, a quién, por cuánto y con qué impuestos.
@@ -2184,6 +2209,7 @@ Igor Ansoff | ansoff | Matemático y experto en empresa (1918-2002), nacido en R
 Alexander Osterwalder | modelo-negocio | Consultor suizo nacido en 1974. Con Yves Pigneur creó el lienzo de modelo de negocio, el Canvas.
 William Edwards Deming | productividad | Estadístico estadounidense (1900-1993). Enseñó control de calidad en Japón y difundió el ciclo de planificar, hacer, comprobar y actuar.
 @ arte
+Prerrománico; arte prerrománico; arte asturiano | medieval | El arte cristiano anterior al Románico, de los siglos V al X. En España, el **visigodo**, con arco de herradura; el **asturiano**, como Santa María del Naranco; y el **mozárabe**, como San Miguel de Escalada.
 arte paleolítico; arte prehistórico; pintura rupestre; pinturas de Altamira; arte neolítico | primeras-civilizaciones | **Paleolítico**: animales grandes en el fondo de las cuevas, en rojo, ocre y negro, que aprovechan los bultos de la roca, como en **Altamira**. **Arte levantino**, posterior: figuras pequeñas de un solo color, con personas que cazan y bailan, en abrigos al aire libre.
 arte levantino | primeras-civilizaciones | Pinturas al aire libre en abrigos del este de España, posteriores a las de Altamira: figuras pequeñas de un solo color, con personas que cazan, bailan o recogen miel.
 basílica; basílica romana; basílica paleocristiana | medieval | En **Roma**, una sala grande con naves separadas por columnas, para juicios y negocios. Los **cristianos** toman esa forma para sus iglesias: nave central más alta, laterales y ábside al fondo.
@@ -2843,6 +2869,8 @@ Nerón | roma | Emperador de 54 a 68 y alumno de Séneca, al que obligó a matar
 Adriano; muro de Adriano | roma | Emperador de 117 a 138, de familia de Itálica. Dejó de ampliar el Imperio y lo defendió: suyo es el muro del norte de Britania.
 Plinio el Viejo; Plinio | prosa-latina | Militar y sabio del siglo I. Reunió en su *Historia natural* lo que se sabía del mundo. Murió en el año 79, al acercarse a ver la erupción del Vesubio.
 @ griego
+época arcaica; Grecia arcaica | grecia | De hacia 800 a 480 a. C.: nacen las polis, se adopta el alfabeto, se fundan colonias por todo el Mediterráneo y se ponen por escrito los poemas de Homero.
+época clásica; Grecia clásica | grecia | De las guerras contra Persia, hacia 480 a. C., a la muerte de Alejandro, en 323 a. C. Es la Atenas de **Pericles**: democracia, tragedia, Partenón, Sócrates y Platón. También, la guerra con Esparta.
 polis; ciudad-estado | grecia | Una ciudad con su territorio que se gobierna sola: sus leyes, sus dioses, su ejército. Atenas y Esparta son las más conocidas.
 aoristo | perfecto-aoristos | El tiempo del pasado que cuenta la acción entera, como «dije». Se reconoce por el aumento y, a menudo, por *-σα-*.
 genitivo absoluto | participios-griegos | Participio y nombre en genitivo, sueltos de la oración. Equivale al ablativo absoluto latino.
@@ -3002,6 +3030,7 @@ jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En �
 Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
 Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
+teoría cinética; teoría cinética de la materia; teoría cinética de los gases; teoría cinético-molecular | calor | La materia está hecha de partículas que no paran de moverse. Cuanto más deprisa van, mayor es la **temperatura**. En un sólido vibran en su sitio; en un líquido resbalan unas sobre otras; en un gas van sueltas, y sus choques con las paredes son la **presión**.
 potencia | energia-trabajo | La energía que se da o se gasta en cada segundo: $P=\dfrac{W}{t}$. Se mide en vatios. Una bombilla de 10 W gasta 10 julios cada segundo.
 materia | materia-reacciones | Todo lo que tiene masa y ocupa un sitio. Está hecha de átomos, y puede ser sólida, líquida o gas.
 molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que forman la parte más pequeña de una sustancia: dos de hidrógeno y uno de oxígeno, una de agua.
@@ -3125,7 +3154,7 @@ número real; números reales; número irracional; número racional | funciones 
 derivada | derivadas | La pendiente de la recta tangente en un punto. Dice a qué ritmo cambia la función.
 regla de la cadena | derivadas | Para derivar una función dentro de otra: la de fuera, sin tocar lo de dentro, por la derivada de dentro.
 regla de L'Hôpital; L'Hôpital; L'Hopital | limites | Si un límite da 0/0 o ∞/∞, se pueden derivar por separado numerador y denominador.
-teorema de Bolzano | teoremas | Si una función continua cambia de signo en un intervalo, en algún punto de dentro vale cero.
+teorema de Bolzano; Bolzano | teoremas | Si una función continua cambia de signo en un intervalo, en algún punto de dentro vale cero.
 teorema de Rolle | teoremas | Si es continua y derivable y vale lo mismo en los dos extremos, en algún punto de dentro la derivada es cero.
 teorema del valor medio | teoremas | En algún punto de dentro, la tangente es paralela a la recta que une los extremos.
 punto de inflexión | curvatura | Donde la curva cambia de cóncava a convexa o al revés. Allí la segunda derivada cambia de signo.
