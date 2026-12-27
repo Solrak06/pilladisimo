@@ -6675,6 +6675,44 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# como se escribe un articulo en ingles; escribir un articulo en ingles; how to write an article; article en ingles; writing article; como se hace un article | writing emails-letters
+Como el de una revista: lo lee alguien que puede pasar de página.
+1. **Título** que llame: *Is Your Phone Stealing Your Sleep?*
+2. **Primer párrafo**: una pregunta al lector o un dato. *Have you ever wondered why…?*
+3. **Dos párrafos**, cada uno con una idea y un ejemplo.
+4. **Final**: una frase que se recuerde o un consejo. *So next time you pick up your phone, think twice.*
+Háblale de *you*. Puedes usar contracciones, al revés que en un *essay*.
+? Cómo se escribe un essay ; Conectores en inglés
+# como se escribe una review en ingles; escribir una review; how to write a review; review en ingles; resena en ingles; como se hace una review; como se escribe una resena en ingles; film review; book review | writing
+De un libro, una película, un sitio o un restaurante:
+1. **Qué es**: título, autoría, tipo y de qué va, sin contar el final. *Directed by…, it tells the story of…*
+2. **Lo mejor**: *What I liked most was…*
+3. **Lo peor**: *However, the ending is a bit disappointing.*
+4. **¿Lo recomiendas?**: *I would recommend it to anyone who enjoys…*
+La trama va en **present simple**: *A girl moves to London and meets…*
+Adjetivos que suben nota: *gripping, moving, predictable, outstanding, dull*.
+? Cómo se escribe un essay ; Conectores en inglés
+# como se escribe una historia en ingles; escribir una historia en ingles; how to write a story; story en ingles; narracion en ingles; como se escribe una story en ingles; redaccion narrativa en ingles | writing tenses
+1. **Principio**: quién, dónde y cuándo. *It was raining when Sam got off the bus.*
+2. **Problema**: algo se tuerce. *Suddenly…, All of a sudden…*
+3. **Final**: cómo acaba y qué se sintió. *In the end…*
+Los tiempos hacen el trabajo:
+- **Past continuous**, el fondo: *it was raining*.
+- **Past simple**, lo que pasa: *he saw a light*.
+- **Past perfect**, lo de antes: *he had lost his keys*.
+Pon un poco de diálogo y conectores de tiempo: *then, after that, meanwhile, finally*.
+? Past simple o past continuous ; Conectores en inglés
+# tipos de writing; que tipos de writing hay; tipos de redaccion en ingles; que redaccion cae en ingles; que writing cae en la pau | writing
+Depende de tu comunidad. Los más corrientes:
+| Tipo | Tono | Se nota en |
+| **Opinion essay** | Formal | *In my view*, dos razones y una conclusión |
+| **For and against** | Formal | *On the one hand… On the other hand…* |
+| **Email o carta** | Según a quién | *Dear Ms Hill* o *Hi Tom* |
+| **Article** | Cercano | Título y preguntas al lector |
+| **Review** | Cercano | Presente y recomendación |
+| **Story** | Libre | Pasados y conectores de tiempo |
+Lee dos veces el enunciado y mira **qué** pide, **a quién** y **cuántas palabras**.
+? Cómo se escribe un essay ; Cómo es el examen de Inglés
 # inversion en ingles; inversion after never; inversion con never; inversion with negative adverbs; inversion after negative adverbs; never have i; hardly had; not only but also inversion; inversion con adverbios negativos; que es la inversion en ingles | rephrasing
 Si una palabra **negativa** abre la frase, el auxiliar pasa **delante del sujeto**, como en una pregunta. Suena formal.
 | Normal | Con inversión |
@@ -6938,6 +6976,21 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
+# avoir o etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances | verbes
+En el *passé composé*, casi todos con **avoir**: *j'ai mangé*. Con **être**, solo estos:
+1. **Ir, venir y cambiar de estado**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir…*
+2. **Los pronominales**: *je me suis levé*.
+Con *être*, el participio **concuerda** con el sujeto: *elle est partie*, *ils sont arrivés*. Con *avoir*, no: *elle a mangé*; salvo si el complemento directo va delante: *les fleurs que j'ai achet**ées***.
+Cuidado: si llevan complemento directo, *monter, descendre, sortir, rentrer, retourner* y *passer* cambian a *avoir*: *j'ai monté les valises*.
+? Participios irregulares en francés ; Passé composé o imparfait
+# carta formal en frances; como se escribe una carta en frances; carta en frances; correo en frances; como se escribe una carta formal en frances; escribir una carta en frances; como se escribe un correo formal en frances; email formal en frances; formulas de despedida en frances; como se despide una carta en frances; como empezar una carta en frances | rediger
+1. **Saludo**: *Madame, Monsieur,* si no sabes a quién escribes. Nunca *Cher Monsieur* a un desconocido.
+2. **Para qué escribes**: *Je vous écris pour…*, *Je me permets de vous contacter au sujet de…*
+3. **Lo que pides**, con condicional: *Je voudrais savoir…*, *Pourriez-vous m'envoyer…?*
+4. **Cierre**: *Je vous remercie d'avance*, *Dans l'attente de votre réponse*.
+5. **Despedida**: *Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées*. En un correo basta *Cordialement*.
+Siempre de **vous**. A un amigo: *Salut, Cher Paul* y, al final, *À bientôt, Bises*.
+? Conectores en francés ; Cómo es el examen de Francés
 # plural en frances; plurales en frances; como se forma el plural en frances; plural de los sustantivos en frances; pluriel; pluriel des noms; le pluriel | accords
 Se añade una **-s** que no se pronuncia: *le livre, les livres*. Se oye en el artículo.
 | Termina en | Plural | Ejemplo |
@@ -6971,9 +7024,6 @@ Verbos con *à* que en español engañan: *téléphoner **à***, *répondre **à
 - **Indicativo**: lo que doy por cierto. *Je pense qu’il vient.*
 - **Subjonctif**: lo que quiero, temo, dudo o me hace falta. *Je veux qu’il vienne.*
 - Detrás de *pour que*, *bien que*, *avant que* y *il faut que* va siempre en subjonctif.
-# passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose | verbes
-Van con *être*: aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner y devenir, y **todos los reflexivos**: *je me suis levé*.
-Con *être*, el participio concuerda con el sujeto: *elle est parti**e***. Con *avoir*, no; salvo si el complemento directo va delante: *les fleurs que j'ai achet**ées***.
 # condicionales en frances; si en frances; hypothese; oraciones condicionales en frances | futur-condition
 | Si… | …entonces |
 | Si + presente | Futuro: *Si tu viens, on ira au cinéma* |
@@ -7028,7 +7078,7 @@ Al acabar, repasa tres cosas: concordancias, acentos y tiempos.
 - ***En***: una cantidad o «de algo». *Tu veux du pain? J'**en** veux. Il parle de son travail: il **en** parle.*
 Van delante del verbo. En imperativo afirmativo, detrás: *Vas-y! Prends-en!*
 
-# comment ecrire une lettre; ecrire une lettre; carta en frances; como se escribe una carta en frances; lettre formelle; ecrire un mail; correo en frances; formules de politesse; carta formal en frances | relecture
+# comment ecrire une lettre; ecrire une lettre; lettre formelle; ecrire un mail; formules de politesse | relecture
 | | À un ami | Formelle |
 | Début | *Salut Léa,* / *Chère Léa,* | *Madame, Monsieur,* |
 | Motif | *Je t'écris pour te raconter…* | *Je vous écris afin de…* |
