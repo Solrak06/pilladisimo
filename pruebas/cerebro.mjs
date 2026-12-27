@@ -165,6 +165,13 @@ t('lista de preposiciones', /mediante.*según/s);
 t('capital de extremadura', /Mérida/);
 t('resumen de la evolución', /biologia|evoluci/i);
 t('resumen de la inversión', /VAN|inversi/);
+// lo que un alumno pregunta tal cual: Historia, Filosofía, Lengua, Arte y cuentas
+t('presidentes de la Segunda República', /Alcalá-Zamora[\s\S]*Negrín/); t('la educación en la Segunda República', /laica/); t('la economía de la Segunda República', /1929/); t('la mujer en el franquismo', /Licencia marital/); t('la cultura durante el franquismo', /NO-DO/); t('economía de la Restauración', /arancel/); t('esquema del siglo XX', /Primo de Rivera[\s\S]*Transición/); t('presidentes de la República española', /Azaña/);
+t('literatura del Renacimiento', /Garcilaso/); t('literatura de la Ilustración', /Feijoo/); t('literatura de la Edad Media', /Mio Cid|mio Cid/); t('qué escribió Rosalía de Castro', /Follas novas/); t('la mujer según los filósofos', /Wollstonecraft/); t('la libertad según los filósofos', /autonomía/); t('el alma en Descartes', /dualista/); t('en quién influyó Descartes', /De quién toma|influ/i); t('pintura romántica', /Friedrich/); t('la escultura del Romanticismo', /Rude/);
+t('por qué se mueven las placas', /Convección/); t('qué es la hidrosfera', /97/); t('qué es la biomasa', /seres vivos/); t('volumen de una esfera', /4\\pi r\^3/); t('perímetro de un círculo', /2\\pi r/); t('qué es un triángulo', /180/); t('cómo se cuentan los intervalos', /quinta/); t('diferencia entre Atenas y Esparta', /ilotas/); t('qué pasa en la metafase', /fila/);
+t('calcula el van con 1000 de inversión y flujos de 600 y 600 al 10%', /41,32/); t('van de una inversión de 1000 con flujos de 600 y 600 al 10%', /41,32/); t('calcula la tir con 1000 de inversión y flujos de 600 y 600', /13,07/);
+t('qué fue el turnismo', /conservadores y liberales/); t('qué es un cacique', /vot/); t('la Gloriosa', /1868/); t('la batalla de Villalar', /1521/); t('revolución de Asturias de 1934', /mineros|octubre/i); t('la peste negra', /1348|población/); t('temas de Lengua', /lecciones/);
+
 t('formulas del campo electrico', /q/);
 t('plural de child en inglés', /children/);
 t('question tag de she is your sister', /isn.t she/);

@@ -4,6 +4,74 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# siglo xx en españa; siglo xx en espana; el siglo xx en españa; esquema del siglo xx; esquema del siglo xx en españa; resumen del siglo xx; resumen del siglo xx en españa; el siglo xx español; etapas del siglo xx en españa; que paso en el siglo xx en españa; historia de españa del siglo xx | alfonso-xiii segunda-republica guerra-civil franquismo transicion
+| Cuándo | Qué | Lo que hay que recordar |
+| 1902-1923 | Alfonso XIII, constitucional | Regeneracionismo, guerra de Marruecos, Semana Trágica de 1909, crisis de 1917, Annual en 1921 |
+| 1923-1930 | Dictadura de Primo de Rivera | Directorio militar y civil, desembarco de Alhucemas, obras públicas |
+| 1931-1936 | Segunda República | Constitución de 1931, voto de las mujeres, reformas, octubre de 1934, Frente Popular |
+| 1936-1939 | Guerra Civil | Golpe de julio, dos bandos, ayuda extranjera, victoria de Franco |
+| 1939-1975 | Franquismo | Autarquía, apertura al exterior, Plan de Estabilización de 1959, desarrollismo, oposición |
+| 1975-1982 | Transición | Juan Carlos I, Suárez, elecciones de 1977, Constitución de 1978, 23-F |
+| 1982-2000 | Democracia asentada | Gobiernos del PSOE y, desde 1996, del PP; entrada en la CEE en 1986 |
+**El hilo**: de una monarquía que se hunde a una democracia, con dos dictaduras y una guerra en medio.
+? Esquema del siglo XIX en España ; Causas de la Guerra Civil
+# presidentes de la segunda republica; quien presidio la segunda republica; presidentes de la republica española; quien gobernaba en la segunda republica; jefes de gobierno de la segunda republica; gobiernos de la segunda republica; quien fue presidente de la segunda republica | segunda-republica retaguardias
+**Presidentes de la República**, los jefes del Estado: **Niceto Alcalá-Zamora**, de 1931 a 1936, y **Manuel Azaña**, desde mayo de 1936.
+**Quién dirigía el Gobierno**
+| Cuándo | Quién |
+| 1931, provisional | Alcalá-Zamora |
+| 1931-1933 | Azaña, con republicanos y socialistas |
+| 1933-1935 | sobre todo Alejandro Lerroux, con apoyo de la CEDA |
+| 1936, Frente Popular | Azaña y Santiago Casares Quiroga |
+| En la guerra | José Giral, **Francisco Largo Caballero** y, desde mayo de 1937, **Juan Negrín** |
+? Etapas de la Segunda República ; ¿Quién fue Manuel Azaña?
+# educacion en la segunda republica; reformas educativas de la segunda republica; reforma educativa de la segunda republica; la escuela en la segunda republica; cultura en la segunda republica; que hizo la republica por la educacion; politica educativa de la segunda republica | reformas-republica segunda-republica
+La República quiso cambiar el país **desde la escuela**.
+- Enseñanza primaria **obligatoria, gratuita y laica**, con niños y niñas en la misma clase.
+- Se construyen miles de escuelas y se sube el sueldo a los maestros.
+- **Misiones Pedagógicas**, desde 1931: libros, cine, teatro y copias del Prado para los pueblos. **La Barraca**, con Lorca, lleva teatro clásico.
+- La ley de 1933 prohíbe enseñar a las órdenes religiosas: la Iglesia y la derecha se ponen en contra.
+Viene de lejos: muchas ideas son de la **Institución Libre de Enseñanza**.
+? Reformas de la Segunda República ; ¿Qué fueron las Misiones Pedagógicas?
+# economia en la segunda republica; economia de la segunda republica; la economia durante la segunda republica; problemas economicos de la segunda republica; situacion economica de la segunda republica | segunda-republica reformas-republica
+La República llega en plena **crisis de 1929**.
+- Se vende menos fuera: naranjas, vino, aceite, mineral.
+- Crece el **paro**, sobre todo en el campo del sur, y ya no se puede emigrar: muchos vuelven.
+- Suben los salarios y se crean los **jurados mixtos**, que median entre patronos y obreros.
+- Los empresarios desconfían e **invierten menos**.
+- La **reforma agraria** de 1932 va lenta y con poco dinero.
+? Reformas de la Segunda República ; La reforma agraria de 1932
+# mujer en el franquismo; mujeres en el franquismo; la mujer durante el franquismo; situacion de la mujer en el franquismo; papel de la mujer en el franquismo; derechos de la mujer en el franquismo; que es la seccion femenina; seccion femenina; que es la licencia marital; licencia marital | oposicion-franquismo mujeres-dictadura-democracia
+La dictadura borra los derechos de la República y manda a la mujer **a casa**.
+- Se anulan el **divorcio** y el matrimonio civil de los católicos.
+- **Licencia marital**: la casada necesita permiso del marido para trabajar, abrir una cuenta o firmar un contrato. Dura hasta **1975**.
+- La **Sección Femenina** de Falange, con Pilar Primo de Rivera, las educa para ser esposas y madres, con un servicio social obligatorio para sacarse títulos o el pasaporte.
+- Escuelas separadas y con asignaturas «del hogar».
+- Una ley de **1961** les abre muchos trabajos, y en los sesenta y setenta crecen las que estudian, trabajan y protestan.
+? La mujer en la Segunda República ; Olas del feminismo
+# cultura en el franquismo; educacion en el franquismo; la escuela en el franquismo; la cultura durante el franquismo; la educacion durante el franquismo; censura en el franquismo; la censura franquista; propaganda del franquismo; que es el no-do; no-do | franquismo oposicion-franquismo
+- **Depuración**: miles de maestros pierden su plaza, y buena parte de los intelectuales se exilia.
+- **Nacionalcatolicismo**: la Iglesia vigila la escuela y la moral. Religión obligatoria, y niños y niñas separados.
+- **Censura** previa de prensa, libros, cine y teatro. La **ley Fraga**, de 1966, la afloja.
+- **Propaganda**: el **NO-DO**, un noticiario obligatorio en los cines desde 1943.
+- El catalán, el gallego y el euskera quedan fuera de la escuela y de lo oficial.
+- **1970**: la Ley General de Educación hace obligatoria la escuela hasta los 14 años.
+? Etapas del franquismo ; La mujer en el franquismo
+# economia de la restauracion; economia en la restauracion; la economia durante la restauracion; economia de españa a finales del siglo xix | industria economia-sociedad-xix
+- **Proteccionismo**: el arancel de 1891 encarece lo de fuera, como pedían los trigueros castellanos, los textiles catalanes y el hierro vasco.
+- **Industria en dos focos**: Cataluña, textil; Vizcaya, siderurgia, que crece vendiendo mineral a Gran Bretaña.
+- **Minas** en manos de compañías extranjeras, como Riotinto.
+- **Campo** atrasado: llega trigo más barato de fuera y la **filoxera** arruina las viñas.
+- **1898**: se pierden los mercados de Cuba, pero vuelven capitales que fundan bancos y empresas.
+? La Restauración ; Consecuencias del desastre del 98
+# españa en la guerra fria; la guerra fria en españa; españa durante la guerra fria; que paso en españa durante la guerra fria; papel de españa en la guerra fria; como afecto la guerra fria a españa; pactos con estados unidos; pactos de madrid; que pactos firmo franco con estados unidos | espana-europa-mundo franquismo
+Franco pasa de estar aislado a ser útil: es **anticomunista** y tiene un país bien situado.
+- **1946**: la ONU condena el régimen y casi todos los embajadores se van. No hay Plan Marshall para España.
+- **1950**: la ONU retira esa condena.
+- **1953**: **Pactos de Madrid** con Estados Unidos, bases militares a cambio de ayuda económica y armas. Y **Concordato** con la Santa Sede.
+- **1955**: España entra en la **ONU**.
+- **1982**: ya en democracia, entra en la **OTAN**; un referéndum lo confirma en 1986.
+? ¿Qué fue la Guerra Fría? ; Etapas del franquismo ; El aislamiento de España
 # que paso en asturias en 1934; octubre de 1934; que paso en octubre de 1934; revolucion de octubre de 1934; causas de la revolucion de asturias; consecuencias de la revolucion de asturias; causas y consecuencias de la revolucion de asturias; revolucion de asturias causas y consecuencias; que paso en cataluna en 1934 | bienio-frente-popular
 - **Causa**: en octubre de 1934 entran tres ministros de la CEDA en el Gobierno. La izquierda teme que acabe con la República, como acababa de pasar en Alemania y Austria.
 - **Qué pasa**: huelga general. En **Cataluña**, Companys proclama el Estado catalán dentro de una República federal; dura unas horas. En **Asturias**, los mineros se levantan, llegan a Oviedo y resisten unas dos semanas.
@@ -116,7 +184,7 @@ De mayo de 1808 a 1814, contra Napoleón.
 4. **Victoria**, 1812-1814: Wellington vence en **Arapiles** y **Vitoria**, con Napoleón gastado en Rusia.
 5. **Mientras tanto**, las Cortes de **Cádiz** aprueban la Constitución de 1812.
 ? Constitución de 1812 ; Quiénes eran los afrancesados
-# resumen de la revolucion industrial en espana; revolucion industrial en espana; la revolucion industrial en espana; industrializacion en espana; la industrializacion en espana; retraso de la industrializacion en espana | industria economia-sociedad-xix
+# resumen de la revolucion industrial en espana; revolucion industrial en espana; donde se desarrollo la revolucion industrial en espana; donde empezo la industrializacion en espana; la revolucion industrial en espana; industrializacion en espana; la industrializacion en espana; retraso de la industrializacion en espana | industria economia-sociedad-xix
 Llegó **tarde** y a **pocas zonas**.
 - **Textil**: Cataluña, con algodón y máquinas de vapor.
 - **Hierro**: primero Málaga, luego Asturias y, desde finales de siglo, **Vizcaya**, que vende mineral a Gran Bretaña y vuelve con carbón.
@@ -1104,6 +1172,29 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# obras de rosalia de castro; que escribio rosalia de castro; en que lengua escribio rosalia de castro; en que idioma escribio rosalia de castro; libros de rosalia de castro; poesia de rosalia de castro; caracteristicas de rosalia de castro | lit-realismo
+Escribió **en gallego y en castellano**.
+- ***Cantares gallegos*** (1863), en gallego: parte de coplas populares y defiende a su gente.
+- ***Follas novas*** (1880), en gallego: más íntima y triste, con la emigración y las mujeres que se quedan solas.
+- ***En las orillas del Sar*** (1884), en castellano: soledad, dolor y paso del tiempo, con versos muy libres para su época.
+Con Bécquer, abre la **poesía moderna**: tono íntimo y palabras sencillas.
+? Características de Bécquer ; Qué es el posromanticismo
+# literatura del renacimiento; literatura renacentista; caracteristicas de la literatura del renacimiento; renacimiento en la literatura; autores del renacimiento español; poesia del renacimiento; poesia renacentista | comentario-texto
+Siglo **XVI**: el ser humano en el centro, con Grecia, Roma e Italia de modelo.
+- **Temas**: el amor que idealiza a la dama, la naturaleza tranquila (*locus amoenus*), la mitología y el *carpe diem*.
+- **Métrica italiana**: el endecasílabo, el soneto y la lira.
+- **Estilo**: natural y claro.
+| Poesía | Prosa |
+| **Garcilaso de la Vega**, sonetos y églogas | ***Lazarillo de Tormes*** (1554), la primera novela picaresca |
+| **Fray Luis de León**, la vida retirada | **Santa Teresa**, que cuenta su experiencia religiosa |
+| **San Juan de la Cruz**, la unión con Dios contada como amor | |
+? Características de la literatura del Barroco ; Tópicos literarios
+# literatura de la ilustracion; literatura del neoclasicismo; literatura neoclasica; literatura del siglo xviii; caracteristicas de la literatura del siglo xviii; literatura ilustrada; ilustracion en la literatura | comentario-texto
+Siglo **XVIII**: la razón manda y se escribe para **enseñar**.
+- **Ensayo**, el género de la época: **Feijoo** contra las supersticiones; **Jovellanos** y sus reformas; **Cadalso**, *Cartas marruecas*.
+- **Teatro**: una acción, un lugar y un día. *El sí de las niñas* (1806), de **Leandro Fernández de Moratín**, critica las bodas por interés.
+- **Fábulas** con moraleja: Iriarte y Samaniego.
+? Etapas de la literatura ; Características del Romanticismo en literatura
 # recursos de machado; que recursos usa machado; recursos literarios de machado; recursos estilisticos de machado; recursos de campos de castilla; que recursos usa machado en campos de castilla; recursos literarios de campos de castilla | machado-valle
 - **Símbolos**: el camino es la vida; la tarde, la tristeza y el final; el río, el tiempo que pasa; la fuente, la monotonía o la ilusión.
 - **Personificación y apóstrofe**: habla con el paisaje y con las cosas. «¡Oh, sí! Conmigo vais, campos de Soria».
@@ -2335,6 +2426,91 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# la mujer segun los filosofos; mujer en la filosofia; mujeres en la filosofia; mujer en platon; mujeres en platon; mujer en aristoteles; mujeres en aristoteles; mujer en rousseau; mujer en kant; mujeres en kant; mujeres en rousseau; que pensaban los filosofos de las mujeres; machismo en la filosofia; que pensaba aristoteles de las mujeres; que pensaba platon de las mujeres; que pensaba rousseau de las mujeres | primer-feminismo alma-ciudad
+| Autor | Qué dice |
+| **Platón** | En su ciudad las mujeres pueden ser guardianas y gobernar, con la misma educación. Aun así, las cree más débiles |
+| **Aristóteles** | Las cree inferiores por naturaleza: les toca obedecer y no participan en la política |
+| **Rousseau** | Educa a Emilio para ser libre y a Sofía para agradarle |
+| **Kant** | Pide pensar por uno mismo, pero no les da voto |
+Le contestan **Poulain de la Barre** («la mente no tiene sexo»), **Olympe de Gouges**, **Mary Wollstonecraft** y, en el siglo XX, **Simone de Beauvoir**.
+? ¿Quién fue Mary Wollstonecraft? ; Olas del feminismo
+# la libertad segun los filosofos; libertad en la filosofia; libertad en agustin; libertad en san agustin; libertad en tomas de aquino; libertad en descartes; libertad en hobbes; libertad en locke; libertad en kant; libertad en marx; libertad en nietzsche; libertad en sartre; que es la libertad para kant; que es la libertad para sartre; que es la libertad para los filosofos; libre albedrio; que es el libre albedrio | libertad-beauvoir etica-kant
+| Autor | Qué es ser libre |
+| **Agustín** | Tener **libre albedrío**: poder elegir, también el mal. Por eso el mal no viene de Dios |
+| **Descartes** | El cuerpo es una máquina; el alma, no: su voluntad elige sin límites |
+| **Hobbes** | Que nada te impida moverte. Se cede casi toda a cambio de seguridad |
+| **Locke** | Un derecho que tienes antes de que haya Estado, y que el Estado protege |
+| **Rousseau** | Obedecer la ley que nos hemos dado entre todos |
+| **Kant** | Darte tú la ley moral: **autonomía**. No se demuestra, pero sin ella no habría deber |
+| **Marx** | No basta con la ley: quien no tiene más que su trabajo no es libre de verdad |
+| **Nietzsche** | Crear tus propios valores |
+| **Sartre** | No se puede dejar de serlo: estamos «condenados a ser libres» |
+? ¿Qué es la autonomía en Kant? ; ¿Qué es la mala fe? ; Libertad en Rousseau
+# influencias de platon; influencia de platon; quien influyo en platon; que influencias tuvo platon; en quien influyo platon; a quien influyo platon; criticas a platon; quien critico a platon; que se le critica a platon; repercusion de platon | platon alma-ciudad
+- **De quién toma**: **Sócrates**: buscar qué es cada virtud. Los **pitagóricos**: las matemáticas y el alma inmortal. **Parménides**: lo real no cambia. **Heráclito**: lo que vemos cambia siempre.
+- **En quién influye**: **Aristóteles**, su alumno. **Agustín de Hipona**, que pone las Ideas en la mente de Dios. Los racionalistas, como **Descartes**.
+- **Qué se le ha criticado**: **Aristóteles**: separar las Ideas de las cosas las duplica y no explica nada. **Nietzsche**: inventa otro mundo para despreciar este. **Popper**: su ciudad perfecta es una sociedad cerrada, sin libertad.
+? Diferencia entre Platón y Aristóteles ; Qué diría Nietzsche de Platón
+# influencias de aristoteles; influencia de aristoteles; quien influyo en aristoteles; que influencias tuvo aristoteles; en quien influyo aristoteles; a quien influyo aristoteles; criticas a aristoteles; quien critico a aristoteles; que se le critica a aristoteles; repercusion de aristoteles | aristoteles tomas-aquino
+- **De quién toma**: **Platón**, su maestro, al que corrige. Los **presocráticos**, que buscaban de qué está hecho todo.
+- **En quién influye**: **Averroes** y **Tomás de Aquino**. La ciencia europea hasta el siglo XVII. Hoy, la ética de las virtudes.
+- **Qué se le ha criticado**: **Galileo** y la ciencia moderna tiran su física y su cosmos con la Tierra en el centro. También se le reprocha que justificara la **esclavitud** y que las mujeres no mandaran.
+? Diferencia entre Platón y Aristóteles ; Resumen de Aristóteles
+# influencias de agustin; influencia de agustin; quien influyo en agustin; que influencias tuvo agustin; en quien influyo agustin; a quien influyo agustin; criticas a agustin; quien critico a agustin; que se le critica a agustin; repercusion de agustin; influencias de san agustin; influencia de san agustin; quien influyo en san agustin; que influencias tuvo san agustin; en quien influyo san agustin; a quien influyo san agustin; criticas a san agustin; quien critico a san agustin; que se le critica a san agustin; repercusion de san agustin; influencias de agustin de hipona; influencia de agustin de hipona; quien influyo en agustin de hipona; que influencias tuvo agustin de hipona; en quien influyo agustin de hipona; a quien influyo agustin de hipona; criticas a agustin de hipona; quien critico a agustin de hipona; que se le critica a agustin de hipona; repercusion de agustin de hipona | medieval
+- **De quién toma**: **Platón**, a través de los neoplatónicos como **Plotino**. La **Biblia**. De joven, el maniqueísmo.
+- **En quién influye**: Toda la filosofía cristiana de la Edad Media. **Lutero**. Y **Descartes**: Agustín ya decía «si me engaño, existo».
+- **Qué se le ha criticado**: **Tomás de Aquino** cree que el conocimiento empieza en los sentidos y no necesita una iluminación de Dios. Los ilustrados le reprochan poner la razón al servicio de la fe.
+? Diferencia entre Agustín y Tomás de Aquino ; ¿Quién fue Agustín de Hipona?
+# influencias de tomas de aquino; influencia de tomas de aquino; quien influyo en tomas de aquino; que influencias tuvo tomas de aquino; en quien influyo tomas de aquino; a quien influyo tomas de aquino; criticas a tomas de aquino; quien critico a tomas de aquino; que se le critica a tomas de aquino; repercusion de tomas de aquino; influencias de santo tomas; influencia de santo tomas; quien influyo en santo tomas; que influencias tuvo santo tomas; en quien influyo santo tomas; a quien influyo santo tomas; criticas a santo tomas; quien critico a santo tomas; que se le critica a santo tomas; repercusion de santo tomas | tomas-aquino ley-navaja
+- **De quién toma**: **Aristóteles**: materia y forma, acto y potencia, causas. De **Agustín** y de Platón, la participación. **Averroes** y **Avicena**, que le explican a Aristóteles.
+- **En quién influye**: El pensamiento católico hasta hoy, y la idea de **derecho natural**.
+- **Qué se le ha criticado**: **Ockham**: la razón no puede demostrar lo que es de fe. **Hume** y **Kant**: las pruebas de Dios no prueban nada, porque usan la causa más allá de la experiencia.
+? Las cinco vías ; Resumen de Tomás de Aquino
+# influencias de descartes; influencia de descartes; quien influyo en descartes; que influencias tuvo descartes; en quien influyo descartes; a quien influyo descartes; criticas a descartes; quien critico a descartes; que se le critica a descartes; repercusion de descartes | descartes mente-cuerpo
+- **De quién toma**: Las **matemáticas**, su modelo de certeza. La ciencia de **Galileo**. **Agustín** y su «si me engaño, existo». **Anselmo** y su argumento ontológico.
+- **En quién influye**: Los racionalistas **Spinoza** y **Leibniz**. Los empiristas, que le contestan. **Kant**, que también empieza por el sujeto.
+- **Qué se le ha criticado**: **Isabel de Bohemia**: ¿cómo mueve un alma sin materia a un cuerpo? **Hume**: ni hay ideas innatas ni encuentro ese «yo». **Kant**: de «pienso» no sale que sea una sustancia. **Ortega**: el yo no está solo, está con su circunstancia.
+? Diferencia entre Descartes y Hume ; Resumen de Descartes
+# influencias de hume; influencia de hume; quien influyo en hume; que influencias tuvo hume; en quien influyo hume; a quien influyo hume; criticas a hume; quien critico a hume; que se le critica a hume; repercusion de hume | hume kant
+- **De quién toma**: **Locke** y **Berkeley**: todo lo que sabemos viene de la experiencia. **Newton**: quiere hacer con la mente lo que él hizo con la naturaleza.
+- **En quién influye**: **Kant**, al que «despertó del sueño dogmático». Los **utilitaristas** y, en el siglo XX, el positivismo lógico.
+- **Qué se le ha criticado**: **Kant**: si la causa es solo costumbre, la ciencia de Newton no sería segura, y lo es. Su filosofía lleva al **escepticismo**.
+? Diferencia entre Hume y Kant ; Resumen de Hume
+# influencias de rousseau; influencia de rousseau; quien influyo en rousseau; que influencias tuvo rousseau; en quien influyo rousseau; a quien influyo rousseau; criticas a rousseau; quien critico a rousseau; que se le critica a rousseau; repercusion de rousseau | politica-moderna poderes
+- **De quién toma**: **Hobbes** y **Locke**, de los que toma el contrato y a los que da la vuelta. Los **ilustrados**, con los que acabó peleado.
+- **En quién influye**: La **Revolución francesa**. **Kant**: ser libre es obedecer la ley que uno se da. **Marx**: la propiedad está en el origen de la desigualdad.
+- **Qué se le ha criticado**: **Mary Wollstonecraft**: pide libertad, pero educa a la mujer para agradar al hombre. Los liberales: en nombre de la **voluntad general** se puede aplastar a quien piensa distinto.
+? Diferencia entre Hobbes, Locke y Rousseau ; Resumen de Rousseau
+# influencias de kant; influencia de kant; quien influyo en kant; que influencias tuvo kant; en quien influyo kant; a quien influyo kant; criticas a kant; quien critico a kant; que se le critica a kant; repercusion de kant | kant etica-kant
+- **De quién toma**: **Hume** y los empiristas. **Leibniz** y los racionalistas. **Newton**: su física es el modelo de ciencia. **Rousseau**: la libertad como ley propia.
+- **En quién influye**: **Hegel** y el idealismo alemán. La idea de **dignidad** de los derechos humanos. **Habermas** y la ética del diálogo.
+- **Qué se le ha criticado**: **Hegel**: su ética es una forma vacía, no dice qué hacer. **Nietzsche**: la cosa en sí es otro «mundo verdadero». **Ortega**: una razón sin vida ni historia.
+? Diferencia entre Hume y Kant ; Resumen de Kant
+# influencias de marx; influencia de marx; quien influyo en marx; que influencias tuvo marx; en quien influyo marx; a quien influyo marx; criticas a marx; quien critico a marx; que se le critica a marx; repercusion de marx | marx ideologia
+- **De quién toma**: **Hegel**: la dialéctica. **Feuerbach**: la religión la hacen los hombres. Los economistas ingleses, **Smith** y **Ricardo**. Los **socialistas utópicos**.
+- **En quién influye**: El **movimiento obrero** y las revoluciones del siglo XX. La **Escuela de Frankfurt**. **Simone de Beauvoir**.
+- **Qué se le ha criticado**: **Popper**: no es ciencia, porque nada podría desmentirla. **Weber**: también las ideas y la religión mueven la historia. Y que las revoluciones hechas en su nombre acabaran en dictaduras.
+? Diferencia entre Marx y Nietzsche ; Resumen de Marx
+# influencias de nietzsche; influencia de nietzsche; quien influyo en nietzsche; que influencias tuvo nietzsche; en quien influyo nietzsche; a quien influyo nietzsche; criticas a nietzsche; quien critico a nietzsche; que se le critica a nietzsche; repercusion de nietzsche | nietzsche superhombre
+- **De quién toma**: **Schopenhauer**: la voluntad mueve el mundo. **Heráclito**: todo cambia. La **tragedia griega** y la música de **Wagner**, con el que rompió.
+- **En quién influye**: **Ortega**. El **existencialismo**. **Foucault** y la filosofía posmoderna.
+- **Qué se le ha criticado**: Si todo es interpretación, la suya es **una más**. Su elogio del fuerte deja sin defensa al débil. Los nazis usaron sus textos, retocados por su hermana, aunque él despreciaba el antisemitismo.
+? Qué diría Nietzsche de Platón ; Resumen de Nietzsche
+# influencias de ortega; influencia de ortega; quien influyo en ortega; que influencias tuvo ortega; en quien influyo ortega; a quien influyo ortega; criticas a ortega; quien critico a ortega; que se le critica a ortega; repercusion de ortega; influencias de ortega y gasset; influencia de ortega y gasset; quien influyo en ortega y gasset; que influencias tuvo ortega y gasset; en quien influyo ortega y gasset; a quien influyo ortega y gasset; criticas a ortega y gasset; quien critico a ortega y gasset; que se le critica a ortega y gasset; repercusion de ortega y gasset | siglo-xx ortega-zambrano
+- **De quién toma**: **Kant**, al que estudió en Alemania. **Nietzsche**: la vida en el centro. **Husserl** y **Dilthey**: partir de lo que se vive y de la historia.
+- **En quién influye**: La Escuela de Madrid: **María Zambrano**, Xavier Zubiri, José Gaos y Julián Marías.
+- **Qué se le ha criticado**: Su idea de una **minoría** que guía a la masa suena elitista. **Zambrano** cree que su razón se deja fuera la poesía y el sentimiento.
+? Resumen de Ortega ; ¿Qué es la razón poética?
+# influencias de hannah arendt; influencia de hannah arendt; quien influyo en hannah arendt; que influencias tuvo hannah arendt; en quien influyo hannah arendt; a quien influyo hannah arendt; criticas a hannah arendt; quien critico a hannah arendt; que se le critica a hannah arendt; repercusion de hannah arendt; influencias de arendt; influencia de arendt; quien influyo en arendt; que influencias tuvo arendt; en quien influyo arendt; a quien influyo arendt; criticas a arendt; quien critico a arendt; que se le critica a arendt; repercusion de arendt | arendt frankfurt-arendt
+- **De quién toma**: **Heidegger** y **Jaspers**, sus maestros. **Aristóteles**: la acción en común. **Kant**: pensar por uno mismo y poniéndose en el lugar del otro.
+- **En quién influye**: El estudio del **totalitarismo** y de los derechos humanos: el «derecho a tener derechos».
+- **Qué se le ha criticado**: La **banalidad del mal** levantó una gran polémica: muchos creyeron que quitaba culpa a Eichmann. Ella decía que no pensar no disculpa.
+? ¿Quién fue Hannah Arendt? ; ¿Qué es la banalidad del mal?
+# influencias de simone de beauvoir; influencia de simone de beauvoir; quien influyo en simone de beauvoir; que influencias tuvo simone de beauvoir; en quien influyo simone de beauvoir; a quien influyo simone de beauvoir; criticas a simone de beauvoir; quien critico a simone de beauvoir; que se le critica a simone de beauvoir; repercusion de simone de beauvoir; influencias de beauvoir; influencia de beauvoir; quien influyo en beauvoir; que influencias tuvo beauvoir; en quien influyo beauvoir; a quien influyo beauvoir; criticas a beauvoir; quien critico a beauvoir; que se le critica a beauvoir; repercusion de beauvoir | libertad-beauvoir existencialismo
+- **De quién toma**: El **existencialismo** de **Sartre**. **Hegel**: uno se define frente a «el otro». **Marx**: sin trabajo propio no hay libertad.
+- **En quién influye**: El **feminismo** desde los años sesenta y la idea de género.
+- **Qué se le ha criticado**: El feminismo de la diferencia le reprocha que tome al **hombre como modelo** y vea la maternidad casi como una carga.
+? ¿Quién fue Simone de Beauvoir? ; Olas del feminismo
 # resumen de platon; platon resumen; filosofia de platon; pensamiento de platon; resumen de la filosofia de platon; que decia platon; que pensaba platon; ideas principales de platon | platon alma-ciudad
 Platón (h. 427-347 a. C.), discípulo de Sócrates, contesta a los sofistas: sí hay verdades iguales para todos.
 1. **Realidad**: hay dos mundos. El **sensible**, que cambia, copia al de las **Ideas**, perfectas y eternas. Arriba del todo, la Idea de **Bien**.
@@ -2838,14 +3014,14 @@ En Madrid caen dos preguntas de «exponga el problema de… en un autor»: una d
 | Dios | Agustín, Tomás de Aquino | Descartes, Hume, Kant | Nietzsche, Marx |
 Un reparto que funciona: Platón, Aristóteles, Tomás de Aquino, Kant, Marx y Nietzsche. Pídeme cualquiera, por ejemplo «Dios en Descartes».
 ? La ética de Kant ; El conocimiento en Platón ; ¿Cómo se redacta una pregunta de Filosofía?
-# conocimiento en platon; realidad en platon; realidad y conocimiento en platon; problema del conocimiento en platon; problema de la realidad en platon; problema de la realidad y el conocimiento en platon; teoria del conocimiento de platon; epistemologia de platon; ontologia de platon; metafisica de platon | platon
+# conocimiento en platon; realidad en platon; realidad y conocimiento en platon; problema del conocimiento en platon; problema de la realidad en platon; problema de la realidad y el conocimiento en platon; teoria del conocimiento de platon; epistemologia de platon; ontologia de platon; metafisica de platon; verdad en platon; razon en platon; ciencia en platon | platon
 - **Dos mundos.** El sensible es el que vemos, y cambia. El inteligible es el de las **Ideas**: eternas, perfectas y reales de verdad. Las cosas las imitan o participan de ellas, y arriba está la Idea de Bien.
 - **Conocer es recordar.** El alma vio las Ideas antes de unirse al cuerpo. Los sentidos solo la despiertan: es la **reminiscencia**.
 - **Dos niveles.** De lo sensible hay **opinión**; de las Ideas, **ciencia**. Se sube con las matemáticas y la dialéctica.
 - La **caverna** lo cuenta en una imagen: de las sombras a la luz.
 Para comparar: Aristóteles pone la forma en las cosas y empieza por los sentidos.
 ? Mito de la caverna ; Diferencia entre Platón y Aristóteles
-# ser humano en platon; problema del ser humano en platon; antropologia de platon; concepcion del ser humano en platon; hombre en platon; alma y cuerpo en platon | alma-ciudad
+# ser humano en platon; problema del ser humano en platon; antropologia de platon; concepcion del ser humano en platon; hombre en platon; alma y cuerpo en platon; alma en platon; cuerpo en platon; alma y el cuerpo en platon; mente y cuerpo en platon | alma-ciudad
 - Somos **alma y cuerpo**, dos cosas distintas. El alma es inmortal y está en el cuerpo de paso.
 - El alma tiene tres partes: **racional**, **irascible** (el coraje) y **concupiscible** (los deseos). Es el mito del carro alado: un auriga y dos caballos.
 - Nuestra tarea es que la razón lleve las riendas y conozca las Ideas.
@@ -2872,14 +3048,14 @@ Para comparar: Aristóteles prefiere un gobierno con mucha clase media.
 - Lo más alto de la realidad es la Idea de **Bien**, que no es una persona.
 Agustín de Hipona pondrá después esas Ideas en la mente de Dios. Para el problema de Dios en la época antigua o medieval dan más juego Agustín y Tomás de Aquino.
 ? Dios en Tomás de Aquino ; Dios en San Agustín
-# conocimiento en aristoteles; realidad en aristoteles; realidad y conocimiento en aristoteles; problema del conocimiento en aristoteles; problema de la realidad en aristoteles; problema de la realidad y el conocimiento en aristoteles; teoria del conocimiento de aristoteles; epistemologia de aristoteles; ontologia de aristoteles; metafisica de aristoteles | aristoteles
+# conocimiento en aristoteles; realidad en aristoteles; realidad y conocimiento en aristoteles; problema del conocimiento en aristoteles; problema de la realidad en aristoteles; problema de la realidad y el conocimiento en aristoteles; teoria del conocimiento de aristoteles; epistemologia de aristoteles; ontologia de aristoteles; metafisica de aristoteles; verdad en aristoteles; razon en aristoteles; ciencia en aristoteles | aristoteles
 - Lo real son las cosas concretas, las **sustancias**. Las que vemos unen **materia** (de qué está hecha) y **forma** (lo que es): hilemorfismo.
 - Cambiar es pasar de la **potencia** al **acto**. Así responde a Parménides.
 - Algo se explica del todo con sus **cuatro causas**: material, formal, eficiente y final.
 - Conocer empieza en los **sentidos**. El entendimiento **abstrae** lo común y forma el concepto.
 Para comparar: contra Platón, la forma no está en otro mundo; separarla solo lo duplica.
 ? Cuatro causas de Aristóteles ; Diferencia entre Platón y Aristóteles
-# ser humano en aristoteles; problema del ser humano en aristoteles; antropologia de aristoteles; concepcion del ser humano en aristoteles; hombre en aristoteles; alma y cuerpo en aristoteles | etica-aristoteles
+# ser humano en aristoteles; problema del ser humano en aristoteles; antropologia de aristoteles; concepcion del ser humano en aristoteles; hombre en aristoteles; alma y cuerpo en aristoteles; alma en aristoteles; cuerpo en aristoteles; alma y el cuerpo en aristoteles; mente y cuerpo en aristoteles | etica-aristoteles
 - El alma es la **forma del cuerpo**: juntos son una sola sustancia. No viaja de un cuerpo a otro.
 - Hay tres clases de alma: **vegetativa** (plantas), **sensitiva** (animales) y **racional** (nosotros, que tenemos las tres funciones).
 - Lo propio del ser humano es la **razón**, y vivir según ella es la felicidad.
@@ -2907,14 +3083,14 @@ Para comparar: Platón quiere que gobiernen los sabios; Hobbes dirá que el Esta
 - No crea el mundo, que es eterno, ni se ocupa de él. Solo se piensa a sí mismo.
 Tomás de Aquino usa este argumento en su primera vía, pero para llegar a un Dios creador.
 ? Dios en Tomás de Aquino ; Cinco vías
-# conocimiento en agustin; realidad en agustin; realidad y conocimiento en agustin; problema del conocimiento en agustin; problema de la realidad en agustin; problema de la realidad y el conocimiento en agustin; teoria del conocimiento de agustin; epistemologia de agustin; ontologia de agustin; metafisica de agustin; conocimiento en san agustin; realidad en san agustin; realidad y conocimiento en san agustin; problema del conocimiento en san agustin; problema de la realidad en san agustin; problema de la realidad y el conocimiento en san agustin; teoria del conocimiento de san agustin; epistemologia de san agustin; ontologia de san agustin; metafisica de san agustin; conocimiento en agustin de hipona; realidad en agustin de hipona; realidad y conocimiento en agustin de hipona; problema del conocimiento en agustin de hipona; problema de la realidad en agustin de hipona; problema de la realidad y el conocimiento en agustin de hipona; teoria del conocimiento de agustin de hipona; epistemologia de agustin de hipona; ontologia de agustin de hipona; metafisica de agustin de hipona | medieval
+# conocimiento en agustin; realidad en agustin; realidad y conocimiento en agustin; problema del conocimiento en agustin; problema de la realidad en agustin; problema de la realidad y el conocimiento en agustin; teoria del conocimiento de agustin; epistemologia de agustin; ontologia de agustin; metafisica de agustin; conocimiento en san agustin; realidad en san agustin; realidad y conocimiento en san agustin; problema del conocimiento en san agustin; problema de la realidad en san agustin; problema de la realidad y el conocimiento en san agustin; teoria del conocimiento de san agustin; epistemologia de san agustin; ontologia de san agustin; metafisica de san agustin; conocimiento en agustin de hipona; realidad en agustin de hipona; realidad y conocimiento en agustin de hipona; problema del conocimiento en agustin de hipona; problema de la realidad en agustin de hipona; problema de la realidad y el conocimiento en agustin de hipona; teoria del conocimiento de agustin de hipona; epistemologia de agustin de hipona; ontologia de agustin de hipona; metafisica de agustin de hipona; verdad en agustin; razon en agustin; ciencia en agustin; verdad en san agustin; razon en san agustin; ciencia en san agustin; verdad en agustin de hipona; razon en agustin de hipona; ciencia en agustin de hipona | medieval
 - Las **Ideas** de Platón están en la **mente de Dios**: son los modelos con los que creó las cosas.
 - Las verdades que no cambian, como 7 + 3 = 10, no vienen de los sentidos. Se buscan **en el interior**.
 - Las vemos porque Dios **ilumina** el alma: teoría de la iluminación.
 - Fe y razón colaboran: «cree para entender y entiende para creer».
 Para comparar: Tomás de Aquino, con Aristóteles, empieza por los sentidos.
 ? Diferencia entre San Agustín y Santo Tomás ; Dios en San Agustín
-# ser humano en agustin; problema del ser humano en agustin; antropologia de agustin; concepcion del ser humano en agustin; hombre en agustin; alma y cuerpo en agustin; ser humano en san agustin; problema del ser humano en san agustin; antropologia de san agustin; concepcion del ser humano en san agustin; hombre en san agustin; alma y cuerpo en san agustin; ser humano en agustin de hipona; problema del ser humano en agustin de hipona; antropologia de agustin de hipona; concepcion del ser humano en agustin de hipona; hombre en agustin de hipona; alma y cuerpo en agustin de hipona | medieval
+# ser humano en agustin; problema del ser humano en agustin; antropologia de agustin; concepcion del ser humano en agustin; hombre en agustin; alma y cuerpo en agustin; ser humano en san agustin; problema del ser humano en san agustin; antropologia de san agustin; concepcion del ser humano en san agustin; hombre en san agustin; alma y cuerpo en san agustin; ser humano en agustin de hipona; problema del ser humano en agustin de hipona; antropologia de agustin de hipona; concepcion del ser humano en agustin de hipona; hombre en agustin de hipona; alma y cuerpo en agustin de hipona; alma en agustin; cuerpo en agustin; alma y el cuerpo en agustin; mente y cuerpo en agustin; alma en san agustin; cuerpo en san agustin; alma y el cuerpo en san agustin; mente y cuerpo en san agustin; alma en agustin de hipona; cuerpo en agustin de hipona; alma y el cuerpo en agustin de hipona; mente y cuerpo en agustin de hipona | medieval
 - Somos cuerpo y **alma**. El alma es inmortal y vale más, como en Platón.
 - Dios nos ha dado **libre albedrío**. Usado mal, lleva al pecado.
 - Tras el pecado original hace falta la **gracia** de Dios para obrar bien.
@@ -2941,14 +3117,14 @@ Para comparar: en Aristóteles la ciudad basta para vivir bien.
 - Es bueno, así que no es autor del **mal**, que es falta de bien.
 Para comparar: Tomás de Aquino llega a Dios desde el mundo, con las cinco vías.
 ? Dios en Tomás de Aquino ; La ética de San Agustín
-# conocimiento en tomas de aquino; realidad en tomas de aquino; realidad y conocimiento en tomas de aquino; problema del conocimiento en tomas de aquino; problema de la realidad en tomas de aquino; problema de la realidad y el conocimiento en tomas de aquino; teoria del conocimiento de tomas de aquino; epistemologia de tomas de aquino; ontologia de tomas de aquino; metafisica de tomas de aquino; conocimiento en santo tomas; realidad en santo tomas; realidad y conocimiento en santo tomas; problema del conocimiento en santo tomas; problema de la realidad en santo tomas; problema de la realidad y el conocimiento en santo tomas; teoria del conocimiento de santo tomas; epistemologia de santo tomas; ontologia de santo tomas; metafisica de santo tomas; conocimiento en santo tomas de aquino; realidad en santo tomas de aquino; realidad y conocimiento en santo tomas de aquino; problema del conocimiento en santo tomas de aquino; problema de la realidad en santo tomas de aquino; problema de la realidad y el conocimiento en santo tomas de aquino; teoria del conocimiento de santo tomas de aquino; epistemologia de santo tomas de aquino; ontologia de santo tomas de aquino; metafisica de santo tomas de aquino | tomas-aquino ley-navaja
+# conocimiento en tomas de aquino; realidad en tomas de aquino; realidad y conocimiento en tomas de aquino; problema del conocimiento en tomas de aquino; problema de la realidad en tomas de aquino; problema de la realidad y el conocimiento en tomas de aquino; teoria del conocimiento de tomas de aquino; epistemologia de tomas de aquino; ontologia de tomas de aquino; metafisica de tomas de aquino; conocimiento en santo tomas; realidad en santo tomas; realidad y conocimiento en santo tomas; problema del conocimiento en santo tomas; problema de la realidad en santo tomas; problema de la realidad y el conocimiento en santo tomas; teoria del conocimiento de santo tomas; epistemologia de santo tomas; ontologia de santo tomas; metafisica de santo tomas; conocimiento en santo tomas de aquino; realidad en santo tomas de aquino; realidad y conocimiento en santo tomas de aquino; problema del conocimiento en santo tomas de aquino; problema de la realidad en santo tomas de aquino; problema de la realidad y el conocimiento en santo tomas de aquino; teoria del conocimiento de santo tomas de aquino; epistemologia de santo tomas de aquino; ontologia de santo tomas de aquino; metafisica de santo tomas de aquino; verdad en tomas de aquino; razon en tomas de aquino; ciencia en tomas de aquino; verdad en santo tomas; razon en santo tomas; ciencia en santo tomas; verdad en santo tomas de aquino; razon en santo tomas de aquino; ciencia en santo tomas de aquino | tomas-aquino ley-navaja
 - De Aristóteles toma que lo real son sustancias, con **materia y forma**.
 - Hace central una idea que ya estaba en Avicena: en las criaturas, **esencia** (qué es) y **existencia** (que sea) son distintas. Solo en Dios son lo mismo.
 - Conocer empieza en los **sentidos**, y el entendimiento abstrae.
 - **Fe y razón** son caminos distintos que no pueden contradecirse. Hay verdades comunes, los **preámbulos de la fe**, como que Dios existe.
 Para comparar: en Agustín, las verdades eternas se conocen porque Dios ilumina la mente; los sentidos no bastan.
 ? Dios en Tomás de Aquino ; Diferencia entre San Agustín y Santo Tomás
-# ser humano en tomas de aquino; problema del ser humano en tomas de aquino; antropologia de tomas de aquino; concepcion del ser humano en tomas de aquino; hombre en tomas de aquino; alma y cuerpo en tomas de aquino; ser humano en santo tomas; problema del ser humano en santo tomas; antropologia de santo tomas; concepcion del ser humano en santo tomas; hombre en santo tomas; alma y cuerpo en santo tomas; ser humano en santo tomas de aquino; problema del ser humano en santo tomas de aquino; antropologia de santo tomas de aquino; concepcion del ser humano en santo tomas de aquino; hombre en santo tomas de aquino; alma y cuerpo en santo tomas de aquino | tomas-aquino etica-aristoteles
+# ser humano en tomas de aquino; problema del ser humano en tomas de aquino; antropologia de tomas de aquino; concepcion del ser humano en tomas de aquino; hombre en tomas de aquino; alma y cuerpo en tomas de aquino; ser humano en santo tomas; problema del ser humano en santo tomas; antropologia de santo tomas; concepcion del ser humano en santo tomas; hombre en santo tomas; alma y cuerpo en santo tomas; ser humano en santo tomas de aquino; problema del ser humano en santo tomas de aquino; antropologia de santo tomas de aquino; concepcion del ser humano en santo tomas de aquino; hombre en santo tomas de aquino; alma y cuerpo en santo tomas de aquino; alma en tomas de aquino; cuerpo en tomas de aquino; alma y el cuerpo en tomas de aquino; mente y cuerpo en tomas de aquino; alma en santo tomas; cuerpo en santo tomas; alma y el cuerpo en santo tomas; mente y cuerpo en santo tomas; alma en santo tomas de aquino; cuerpo en santo tomas de aquino; alma y el cuerpo en santo tomas de aquino; mente y cuerpo en santo tomas de aquino | tomas-aquino etica-aristoteles
 - Alma y cuerpo forman **una sola sustancia**: el alma es la forma del cuerpo, como en Aristóteles.
 - Pero el alma humana es **inmortal**, y ahí se separa de él.
 - Tiene razón y voluntad **libre**.
@@ -2976,14 +3152,14 @@ Para comparar: Hobbes no acepta ese límite; lo justo lo fija el soberano.
 - En Dios, **esencia y existencia** son lo mismo: no puede no existir.
 Para comparar: Hume y Kant dirán que la causa no sirve para saltar fuera de la experiencia.
 ? Cinco vías ; Dios en Hume
-# conocimiento en descartes; realidad en descartes; realidad y conocimiento en descartes; problema del conocimiento en descartes; problema de la realidad en descartes; problema de la realidad y el conocimiento en descartes; teoria del conocimiento de descartes; epistemologia de descartes; ontologia de descartes; metafisica de descartes | descartes mente-cuerpo
+# conocimiento en descartes; realidad en descartes; realidad y conocimiento en descartes; problema del conocimiento en descartes; problema de la realidad en descartes; problema de la realidad y el conocimiento en descartes; teoria del conocimiento de descartes; epistemologia de descartes; ontologia de descartes; metafisica de descartes; verdad en descartes; razon en descartes; ciencia en descartes | descartes mente-cuerpo
 - Busca una certeza y para eso duda de todo: de los **sentidos**, de estar despierto y hasta de las matemáticas, con el **genio maligno**. Es la duda **metódica**.
 - Algo resiste: **pienso, luego existo**. Se ve con claridad y distinción, y ese será el **criterio** de verdad.
 - Las ideas que importan son **innatas**: están en la razón, no vienen de fuera.
 - Hay tres sustancias, y las encuentra en este orden: el **yo** que piensa, **Dios** y el **mundo**, que ocupa espacio.
 Para comparar: para Hume, toda idea viene de una impresión.
 ? Dios en Descartes ; Diferencia entre racionalismo y empirismo
-# ser humano en descartes; problema del ser humano en descartes; antropologia de descartes; concepcion del ser humano en descartes; hombre en descartes; alma y cuerpo en descartes | mente-cuerpo descartes
+# ser humano en descartes; problema del ser humano en descartes; antropologia de descartes; concepcion del ser humano en descartes; hombre en descartes; alma y cuerpo en descartes; alma en descartes; cuerpo en descartes; alma y el cuerpo en descartes; mente y cuerpo en descartes | mente-cuerpo descartes
 - Es **dualista**: somos dos sustancias. La **mente** piensa y no ocupa sitio; el **cuerpo** ocupa sitio y no piensa.
 - El cuerpo es una máquina, sujeta a las leyes de la física. La mente es **libre**.
 - El problema: si no tienen nada en común, ¿cómo mueve la mente el brazo? Descartes habló de la **glándula pineal**, y convenció a pocos.
@@ -3006,7 +3182,7 @@ Descartes no tiene una teoría política: en su moral provisional solo pide obed
 - La crítica más conocida es el **círculo**: usa la claridad para probar a Dios, y a Dios para asegurar la claridad.
 Para comparar: Tomás parte del mundo; Descartes, de una idea.
 ? Dios en Tomás de Aquino ; Dios en Kant
-# conocimiento en hume; realidad en hume; realidad y conocimiento en hume; problema del conocimiento en hume; problema de la realidad en hume; problema de la realidad y el conocimiento en hume; teoria del conocimiento de hume; epistemologia de hume; ontologia de hume; metafisica de hume; conocimiento en david hume; realidad en david hume; realidad y conocimiento en david hume; problema del conocimiento en david hume; problema de la realidad en david hume; problema de la realidad y el conocimiento en david hume; teoria del conocimiento de david hume; epistemologia de david hume; ontologia de david hume; metafisica de david hume | hume causa-yo-moral
+# conocimiento en hume; realidad en hume; realidad y conocimiento en hume; problema del conocimiento en hume; problema de la realidad en hume; problema de la realidad y el conocimiento en hume; teoria del conocimiento de hume; epistemologia de hume; ontologia de hume; metafisica de hume; conocimiento en david hume; realidad en david hume; realidad y conocimiento en david hume; problema del conocimiento en david hume; problema de la realidad en david hume; problema de la realidad y el conocimiento en david hume; teoria del conocimiento de david hume; epistemologia de david hume; ontologia de david hume; metafisica de david hume; verdad en hume; razon en hume; ciencia en hume; verdad en david hume; razon en david hume; ciencia en david hume | hume causa-yo-moral
 - Todo lo que hay en la mente son **percepciones**: **impresiones**, vivas, e **ideas**, sus copias. Si una idea no viene de ninguna impresión, está vacía.
 - Hay dos saberes: **relaciones de ideas**, seguras, como las matemáticas, y **cuestiones de hecho**, solo probables.
 - De la **causa** vemos que una cosa sigue a otra, no que la obligue. La necesidad la pone la **costumbre**.
@@ -3014,7 +3190,7 @@ Para comparar: Tomás parte del mundo; Descartes, de una idea.
 - Es un **escepticismo moderado**: del futuro hay creencia, y basta para vivir.
 Para comparar: Kant dirá que la causa la pone el entendimiento, igual para todos.
 ? Diferencia entre Hume y Kant ; La ética de Hume
-# ser humano en hume; problema del ser humano en hume; antropologia de hume; concepcion del ser humano en hume; hombre en hume; alma y cuerpo en hume; ser humano en david hume; problema del ser humano en david hume; antropologia de david hume; concepcion del ser humano en david hume; hombre en david hume; alma y cuerpo en david hume | causa-yo-moral
+# ser humano en hume; problema del ser humano en hume; antropologia de hume; concepcion del ser humano en hume; hombre en hume; alma y cuerpo en hume; ser humano en david hume; problema del ser humano en david hume; antropologia de david hume; concepcion del ser humano en david hume; hombre en david hume; alma y cuerpo en david hume; alma en hume; cuerpo en hume; alma y el cuerpo en hume; mente y cuerpo en hume; alma en david hume; cuerpo en david hume; alma y el cuerpo en david hume; mente y cuerpo en david hume | causa-yo-moral
 - Busca tu yo: encuentras frío, hambre, un sonido. Nunca una impresión fija del yo. Eres un **haz de percepciones**.
 - La **memoria** las une y nos hace creer que somos siempre lo mismo.
 - Tampoco hay impresión del **alma**: no se puede demostrar que sea una sustancia.
@@ -3040,7 +3216,7 @@ Para la política en la época moderna, Hobbes, Locke y Rousseau dan más juego.
 - No dice que no exista: dice que no se puede saber. Es **agnosticismo**. La religión nace, para él, del miedo y la esperanza.
 Para comparar: justo lo contrario de las vías de Tomás de Aquino.
 ? Dios en Tomás de Aquino ; Dios en Kant
-# conocimiento en kant; realidad en kant; realidad y conocimiento en kant; problema del conocimiento en kant; problema de la realidad en kant; problema de la realidad y el conocimiento en kant; teoria del conocimiento de kant; epistemologia de kant; ontologia de kant; metafisica de kant | kant
+# conocimiento en kant; realidad en kant; realidad y conocimiento en kant; problema del conocimiento en kant; problema de la realidad en kant; problema de la realidad y el conocimiento en kant; teoria del conocimiento de kant; epistemologia de kant; ontologia de kant; metafisica de kant; verdad en kant; razon en kant; ciencia en kant | kant
 - Conocer junta dos cosas: la **experiencia** pone la materia y el sujeto pone la **forma**.
 - La sensibilidad pone **espacio y tiempo**; el entendimiento, las **categorías**, como la causa. Son *a priori*.
 - Es el **giro copernicano**: los objetos se ajustan a nuestra manera de conocer.
@@ -3048,7 +3224,7 @@ Para comparar: justo lo contrario de las vías de Tomás de Aquino.
 - La ciencia usa **juicios sintéticos a priori**. La **metafísica** no puede ser ciencia: del alma, el mundo y Dios no hay experiencia.
 Para comparar: une el racionalismo de Descartes y el empirismo de Hume.
 ? Diferencia entre Hume y Kant ; La ética de Kant
-# ser humano en kant; problema del ser humano en kant; antropologia de kant; concepcion del ser humano en kant; hombre en kant; alma y cuerpo en kant | etica-kant ilustracion-feminismo
+# ser humano en kant; problema del ser humano en kant; antropologia de kant; concepcion del ser humano en kant; hombre en kant; alma y cuerpo en kant; alma en kant; cuerpo en kant; alma y el cuerpo en kant; mente y cuerpo en kant | etica-kant ilustracion-feminismo
 - Tenemos dos caras. Como parte de la naturaleza seguimos sus leyes. Como seres racionales somos **libres**.
 - La persona es un **fin en sí misma**: no tiene precio, tiene **dignidad**. Nunca es solo un medio.
 - Es **autónoma**: la ley moral se la da ella con su razón.
@@ -3077,7 +3253,7 @@ Para comparar: en Rousseau decide la voluntad general.
 - La moral no depende de la religión. Es al revés: la fe se apoya en la moral.
 Para comparar: Descartes y Tomás creen que se puede demostrar.
 ? Dios en Descartes ; La ética de Kant
-# conocimiento en marx; realidad en marx; realidad y conocimiento en marx; problema del conocimiento en marx; problema de la realidad en marx; problema de la realidad y el conocimiento en marx; teoria del conocimiento de marx; epistemologia de marx; ontologia de marx; metafisica de marx; conocimiento en karl marx; realidad en karl marx; realidad y conocimiento en karl marx; problema del conocimiento en karl marx; problema de la realidad en karl marx; problema de la realidad y el conocimiento en karl marx; teoria del conocimiento de karl marx; epistemologia de karl marx; ontologia de karl marx; metafisica de karl marx | marx ideologia
+# conocimiento en marx; realidad en marx; realidad y conocimiento en marx; problema del conocimiento en marx; problema de la realidad en marx; problema de la realidad y el conocimiento en marx; teoria del conocimiento de marx; epistemologia de marx; ontologia de marx; metafisica de marx; conocimiento en karl marx; realidad en karl marx; realidad y conocimiento en karl marx; problema del conocimiento en karl marx; problema de la realidad en karl marx; problema de la realidad y el conocimiento en karl marx; teoria del conocimiento de karl marx; epistemologia de karl marx; ontologia de karl marx; metafisica de karl marx; verdad en marx; razon en marx; ciencia en marx; verdad en karl marx; razon en karl marx; ciencia en karl marx | marx ideologia
 - Es **materialista**: no es la conciencia la que determina la vida, sino la vida la que determina la conciencia.
 - La **infraestructura**, la economía, sostiene la **superestructura**: leyes, Estado, religión e ideas.
 - Toma de Hegel la dialéctica y le da la vuelta: lo que avanza por conflictos es la realidad material, no las ideas.
@@ -3085,7 +3261,7 @@ Para comparar: Descartes y Tomás creen que se puede demostrar.
 - Conocer no basta: la filosofía tiene que **transformar** el mundo. Es la **praxis**.
 Para comparar: Hegel explicaba la historia por las ideas.
 ? La política de Marx ; Dios en Marx
-# ser humano en marx; problema del ser humano en marx; antropologia de marx; concepcion del ser humano en marx; hombre en marx; alma y cuerpo en marx; ser humano en karl marx; problema del ser humano en karl marx; antropologia de karl marx; concepcion del ser humano en karl marx; hombre en karl marx; alma y cuerpo en karl marx | marx
+# ser humano en marx; problema del ser humano en marx; antropologia de marx; concepcion del ser humano en marx; hombre en marx; alma y cuerpo en marx; ser humano en karl marx; problema del ser humano en karl marx; antropologia de karl marx; concepcion del ser humano en karl marx; hombre en karl marx; alma y cuerpo en karl marx; alma en marx; cuerpo en marx; alma y el cuerpo en marx; mente y cuerpo en marx; alma en karl marx; cuerpo en karl marx; alma y el cuerpo en karl marx; mente y cuerpo en karl marx | marx
 - El ser humano se hace **trabajando** y en sociedad: transforma la naturaleza y se transforma a sí mismo.
 - En el capitalismo está **alienado**: se le escapan lo que fabrica, su actividad, los demás y aquello que lo hace humano.
 - No hay una esencia fija: depende de las relaciones sociales de cada época.
@@ -3113,14 +3289,14 @@ Para comparar: para Locke la propiedad es un derecho natural; para Marx, la de l
 - Criticarla no basta: desaparecerá cuando desaparezca la miseria que la hace necesaria.
 Para comparar: para Nietzsche la religión desprecia la vida; para Marx, tapa la injusticia.
 ? Dios en Nietzsche ; La política de Marx
-# conocimiento en nietzsche; realidad en nietzsche; realidad y conocimiento en nietzsche; problema del conocimiento en nietzsche; problema de la realidad en nietzsche; problema de la realidad y el conocimiento en nietzsche; teoria del conocimiento de nietzsche; epistemologia de nietzsche; ontologia de nietzsche; metafisica de nietzsche | nietzsche superhombre
+# conocimiento en nietzsche; realidad en nietzsche; realidad y conocimiento en nietzsche; problema del conocimiento en nietzsche; problema de la realidad en nietzsche; problema de la realidad y el conocimiento en nietzsche; teoria del conocimiento de nietzsche; epistemologia de nietzsche; ontologia de nietzsche; metafisica de nietzsche; verdad en nietzsche; razon en nietzsche; ciencia en nietzsche | nietzsche superhombre
 - No hay más mundo que **este**, que cambia siempre. El «mundo verdadero» de Platón es un invento para despreciarlo.
 - Los conceptos empezaron como **metáforas**. De tanto usarlos olvidamos que lo eran: «las verdades son ilusiones».
 - No hay hechos puros, solo **interpretaciones**: es el **perspectivismo**.
 - La realidad es vida que quiere crecer: **voluntad de poder**.
 Para comparar: Ortega también habla de perspectivas, pero las suma para llegar a una verdad.
 ? El conocimiento en Ortega ; Dios en Nietzsche
-# ser humano en nietzsche; problema del ser humano en nietzsche; antropologia de nietzsche; concepcion del ser humano en nietzsche; hombre en nietzsche; alma y cuerpo en nietzsche | superhombre
+# ser humano en nietzsche; problema del ser humano en nietzsche; antropologia de nietzsche; concepcion del ser humano en nietzsche; hombre en nietzsche; alma y cuerpo en nietzsche; alma en nietzsche; cuerpo en nietzsche; alma y el cuerpo en nietzsche; mente y cuerpo en nietzsche | superhombre
 - Somos **cuerpo** e instinto, no un alma presa. En nosotros conviven lo **apolíneo**, la medida, y lo **dionisíaco**, la fuerza que desborda.
 - El espíritu pasa por tres fases: el **camello** obedece, el **león** rompe las órdenes y el **niño** crea valores.
 - El **superhombre** es quien pone sus propios valores y dice sí a esta vida. No es una raza ni alguien más fuerte.
@@ -3147,7 +3323,7 @@ Para la sociedad y la política en la época contemporánea dan más juego **Mar
 - La salida es crear valores nuevos: la tarea del **superhombre**.
 Para comparar: para Marx la religión es el opio del pueblo; para Kant, Dios es un postulado de la moral.
 ? Dios en Marx ; Qué es el nihilismo
-# conocimiento en ortega; realidad en ortega; realidad y conocimiento en ortega; problema del conocimiento en ortega; problema de la realidad en ortega; problema de la realidad y el conocimiento en ortega; teoria del conocimiento de ortega; epistemologia de ortega; ontologia de ortega; metafisica de ortega; conocimiento en ortega y gasset; realidad en ortega y gasset; realidad y conocimiento en ortega y gasset; problema del conocimiento en ortega y gasset; problema de la realidad en ortega y gasset; problema de la realidad y el conocimiento en ortega y gasset; teoria del conocimiento de ortega y gasset; epistemologia de ortega y gasset; ontologia de ortega y gasset; metafisica de ortega y gasset | siglo-xx ortega-zambrano
+# conocimiento en ortega; realidad en ortega; realidad y conocimiento en ortega; problema del conocimiento en ortega; problema de la realidad en ortega; problema de la realidad y el conocimiento en ortega; teoria del conocimiento de ortega; epistemologia de ortega; ontologia de ortega; metafisica de ortega; conocimiento en ortega y gasset; realidad en ortega y gasset; realidad y conocimiento en ortega y gasset; problema del conocimiento en ortega y gasset; problema de la realidad en ortega y gasset; problema de la realidad y el conocimiento en ortega y gasset; teoria del conocimiento de ortega y gasset; epistemologia de ortega y gasset; ontologia de ortega y gasset; metafisica de ortega y gasset; verdad en ortega; razon en ortega; ciencia en ortega; verdad en ortega y gasset; razon en ortega y gasset; ciencia en ortega y gasset | siglo-xx ortega-zambrano
 - La realidad primera es **mi vida**: yo y mi circunstancia, a la vez.
 - La razón es una función de la vida: **raciovitalismo**. Y como la vida cambia, la razón es **histórica**.
 - Cada persona ve una parte real: es el **perspectivismo**. La verdad completa se logra sumando puntos de vista.
@@ -3155,7 +3331,7 @@ Para comparar: para Marx la religión es el opio del pueblo; para Kant, Dios es 
 - Las **ideas** se tienen; en las **creencias** se está.
 Para comparar: para Nietzsche no hay hechos puros; para Ortega las perspectivas se completan.
 ? El conocimiento en Nietzsche ; El ser humano en Ortega
-# ser humano en ortega; problema del ser humano en ortega; antropologia de ortega; concepcion del ser humano en ortega; hombre en ortega; alma y cuerpo en ortega; ser humano en ortega y gasset; problema del ser humano en ortega y gasset; antropologia de ortega y gasset; concepcion del ser humano en ortega y gasset; hombre en ortega y gasset; alma y cuerpo en ortega y gasset | siglo-xx
+# ser humano en ortega; problema del ser humano en ortega; antropologia de ortega; concepcion del ser humano en ortega; hombre en ortega; alma y cuerpo en ortega; ser humano en ortega y gasset; problema del ser humano en ortega y gasset; antropologia de ortega y gasset; concepcion del ser humano en ortega y gasset; hombre en ortega y gasset; alma y cuerpo en ortega y gasset; alma en ortega; cuerpo en ortega; alma y el cuerpo en ortega; mente y cuerpo en ortega; alma en ortega y gasset; cuerpo en ortega y gasset; alma y el cuerpo en ortega y gasset; mente y cuerpo en ortega y gasset | siglo-xx
 - «Yo soy yo y mi **circunstancia**, y si no la salvo a ella no me salvo yo.» La circunstancia es todo lo que me rodea: cuerpo, familia, idioma, época.
 - La vida no viene hecha: hay que **decidir** en cada momento. Es un quehacer.
 - Más que una naturaleza fija, tenemos **historia**.
@@ -3179,10 +3355,10 @@ Para comparar: Marx explica la sociedad por clases; Ortega, por masas y minoría
 # dios en ortega; problema de dios en ortega; existencia de dios en ortega; religion en ortega; dios en ortega y gasset; problema de dios en ortega y gasset; existencia de dios en ortega y gasset; religion en ortega y gasset | nietzsche
 Dios no es un tema central en Ortega. Para el problema de Dios en la época contemporánea elige a **Nietzsche** o a **Marx**.
 ? Dios en Nietzsche ; Dios en Marx
-# conocimiento en arendt; realidad en arendt; realidad y conocimiento en arendt; problema del conocimiento en arendt; problema de la realidad en arendt; problema de la realidad y el conocimiento en arendt; teoria del conocimiento de arendt; epistemologia de arendt; ontologia de arendt; metafisica de arendt; conocimiento en hannah arendt; realidad en hannah arendt; realidad y conocimiento en hannah arendt; problema del conocimiento en hannah arendt; problema de la realidad en hannah arendt; problema de la realidad y el conocimiento en hannah arendt; teoria del conocimiento de hannah arendt; epistemologia de hannah arendt; ontologia de hannah arendt; metafisica de hannah arendt | arendt
+# conocimiento en arendt; realidad en arendt; realidad y conocimiento en arendt; problema del conocimiento en arendt; problema de la realidad en arendt; problema de la realidad y el conocimiento en arendt; teoria del conocimiento de arendt; epistemologia de arendt; ontologia de arendt; metafisica de arendt; conocimiento en hannah arendt; realidad en hannah arendt; realidad y conocimiento en hannah arendt; problema del conocimiento en hannah arendt; problema de la realidad en hannah arendt; problema de la realidad y el conocimiento en hannah arendt; teoria del conocimiento de hannah arendt; epistemologia de hannah arendt; ontologia de hannah arendt; metafisica de hannah arendt; verdad en arendt; razon en arendt; ciencia en arendt; verdad en hannah arendt; razon en hannah arendt; ciencia en hannah arendt | arendt
 El conocimiento no es su tema principal. Lo más cercano es una distinción: **conocer** busca la verdad; **pensar** busca el sentido de lo que hacemos (*La vida del espíritu*). No pensar es lo que vio en Eichmann. Para este problema dan más juego Nietzsche, Ortega o Wittgenstein.
 ? La ética de Arendt ; El conocimiento en Ortega
-# ser humano en arendt; problema del ser humano en arendt; antropologia de arendt; concepcion del ser humano en arendt; hombre en arendt; alma y cuerpo en arendt; ser humano en hannah arendt; problema del ser humano en hannah arendt; antropologia de hannah arendt; concepcion del ser humano en hannah arendt; hombre en hannah arendt; alma y cuerpo en hannah arendt | arendt
+# ser humano en arendt; problema del ser humano en arendt; antropologia de arendt; concepcion del ser humano en arendt; hombre en arendt; alma y cuerpo en arendt; ser humano en hannah arendt; problema del ser humano en hannah arendt; antropologia de hannah arendt; concepcion del ser humano en hannah arendt; hombre en hannah arendt; alma y cuerpo en hannah arendt; alma en arendt; cuerpo en arendt; alma y el cuerpo en arendt; mente y cuerpo en arendt; alma en hannah arendt; cuerpo en hannah arendt; alma y el cuerpo en hannah arendt; mente y cuerpo en hannah arendt | arendt
 - En ***La condición humana*** (1958) distingue tres actividades: **labor**, lo que se consume, como hacer pan; **trabajo**, lo que dura, como una mesa; y **acción**, actuar y hablar con los demás.
 - En la acción aparece **quién** es cada cual, y ahí nace la libertad.
 - Somos iguales y a la vez distintos: es la **pluralidad**.
@@ -3202,7 +3378,7 @@ Cuidado: banal es quien lo hace, no el daño. Para comparar: Kant también pide 
 - La política de verdad es la **acción**: hablar y actuar entre iguales. Ahí nace la **libertad**.
 Para comparar: Marx explica el poder por la economía; Arendt, por la acción y la palabra.
 ? La ética de Arendt ; La política de Marx
-# ser humano en hobbes; problema del ser humano en hobbes; antropologia de hobbes; concepcion del ser humano en hobbes; hombre en hobbes; alma y cuerpo en hobbes | politica-moderna
+# ser humano en hobbes; problema del ser humano en hobbes; antropologia de hobbes; concepcion del ser humano en hobbes; hombre en hobbes; alma y cuerpo en hobbes; alma en hobbes; cuerpo en hobbes; alma y el cuerpo en hobbes; mente y cuerpo en hobbes | politica-moderna
 - Somos cuerpos que se mueven por el deseo de vivir y el miedo a morir.
 - Todos queremos lo mismo y nadie es tan fuerte como para estar seguro. De ahí, la **guerra de todos contra todos**: «el hombre es un lobo para el hombre».
 - La razón nos dice que salgamos de ahí con un **pacto**.
@@ -3214,7 +3390,7 @@ Para comparar: para Rousseau nacemos buenos; para Aristóteles, sociables.
 - El soberano es **absoluto**: dividir el poder devolvería la guerra. *Leviatán*, 1651.
 Para comparar: Locke limita al gobierno y permite rebelarse; en Rousseau el soberano es el pueblo.
 ? Diferencia entre Hobbes, Locke y Rousseau ; La política de Locke
-# conocimiento en locke; realidad en locke; realidad y conocimiento en locke; problema del conocimiento en locke; problema de la realidad en locke; problema de la realidad y el conocimiento en locke; teoria del conocimiento de locke; epistemologia de locke; ontologia de locke; metafisica de locke | mente-cuerpo hume
+# conocimiento en locke; realidad en locke; realidad y conocimiento en locke; problema del conocimiento en locke; problema de la realidad en locke; problema de la realidad y el conocimiento en locke; teoria del conocimiento de locke; epistemologia de locke; ontologia de locke; metafisica de locke; verdad en locke; razon en locke; ciencia en locke | mente-cuerpo hume
 - Es **empirista**: la mente nace como un **papel en blanco**. No hay ideas innatas.
 - Todo viene de la experiencia, por dos caminos: la **sensación**, de fuera, y la **reflexión**, de dentro.
 - Con ideas **simples** formamos las **complejas**.
@@ -3227,7 +3403,7 @@ Para comparar: Descartes defiende ideas innatas; Hume llevará el empirismo más
 - De aquí salen el **liberalismo** y la separación de poderes.
 Para comparar: Hobbes entrega casi todo el poder; Marx ve en la propiedad el origen del conflicto.
 ? Diferencia entre Hobbes, Locke y Rousseau ; La política de Rousseau
-# ser humano en rousseau; problema del ser humano en rousseau; antropologia de rousseau; concepcion del ser humano en rousseau; hombre en rousseau; alma y cuerpo en rousseau | politica-moderna primer-feminismo
+# ser humano en rousseau; problema del ser humano en rousseau; antropologia de rousseau; concepcion del ser humano en rousseau; hombre en rousseau; alma y cuerpo en rousseau; alma en rousseau; cuerpo en rousseau; alma y el cuerpo en rousseau; mente y cuerpo en rousseau | politica-moderna primer-feminismo
 - En el estado de naturaleza el ser humano es **bueno**: no quiere hacer daño ni manda sobre nadie.
 - La **propiedad** trae la envidia y la desigualdad: la sociedad lo estropea.
 - No propone volver atrás, sino un nuevo **contrato** y una nueva **educación**, en el *Emilio*.
@@ -3240,7 +3416,7 @@ Wollstonecraft le reprochó que en esa educación dejara a las mujeres en segund
 - La **soberanía** es del pueblo. De aquí salen ideas de la democracia moderna.
 Para comparar: Hobbes da el poder a un soberano absoluto; Locke, a un gobierno limitado.
 ? Diferencia entre Hobbes, Locke y Rousseau ; Voluntad general
-# ser humano en sartre; problema del ser humano en sartre; antropologia de sartre; concepcion del ser humano en sartre; hombre en sartre; alma y cuerpo en sartre | existencialismo libertad-beauvoir
+# ser humano en sartre; problema del ser humano en sartre; antropologia de sartre; concepcion del ser humano en sartre; hombre en sartre; alma y cuerpo en sartre; alma en sartre; cuerpo en sartre; alma y el cuerpo en sartre; mente y cuerpo en sartre | existencialismo libertad-beauvoir
 - **La existencia precede a la esencia**: primero existes y después te haces, con lo que eliges. Un cortapapeles es al revés.
 - Estamos **condenados a ser libres**: no elegir también es elegir.
 - Esa responsabilidad da **angustia**. Fingir que no hay elección es **mala fe**.
@@ -3257,7 +3433,7 @@ Para comparar: Kant también une libertad y ley, pero cree que el deber es igual
 - Por eso la existencia va antes que la esencia, y cada cual es **responsable** de lo que hace consigo.
 Para comparar: Nietzsche también saca consecuencias de la muerte de Dios. Marx ve en la religión un consuelo.
 ? Dios en Nietzsche ; El ser humano en Sartre
-# ser humano en beauvoir; problema del ser humano en beauvoir; antropologia de beauvoir; concepcion del ser humano en beauvoir; hombre en beauvoir; alma y cuerpo en beauvoir; ser humano en simone de beauvoir; problema del ser humano en simone de beauvoir; antropologia de simone de beauvoir; concepcion del ser humano en simone de beauvoir; hombre en simone de beauvoir; alma y cuerpo en simone de beauvoir | libertad-beauvoir
+# ser humano en beauvoir; problema del ser humano en beauvoir; antropologia de beauvoir; concepcion del ser humano en beauvoir; hombre en beauvoir; alma y cuerpo en beauvoir; ser humano en simone de beauvoir; problema del ser humano en simone de beauvoir; antropologia de simone de beauvoir; concepcion del ser humano en simone de beauvoir; hombre en simone de beauvoir; alma y cuerpo en simone de beauvoir; alma en beauvoir; cuerpo en beauvoir; alma y el cuerpo en beauvoir; mente y cuerpo en beauvoir; alma en simone de beauvoir; cuerpo en simone de beauvoir; alma y el cuerpo en simone de beauvoir; mente y cuerpo en simone de beauvoir | libertad-beauvoir
 - «**No se nace mujer: se llega a serlo**.» Lo que se espera de una mujer lo enseña la sociedad, no la biología. *El segundo sexo*, 1949.
 - El varón se ha tomado como lo normal, y la mujer como **lo Otro**.
 - Es existencialista: somos libres, pero esa libertad necesita condiciones, como educación y trabajo.
@@ -3321,6 +3497,16 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# en que se parecen la ley de coulomb y la ley de gravitacion; diferencia entre la ley de coulomb y la ley de gravitacion; diferencia entre ley de coulomb y la de gravitacion; semejanzas entre la ley de coulomb y la de gravitacion; comparacion entre la fuerza electrica y la gravitatoria; diferencia entre la fuerza electrica y la gravitatoria; diferencias entre campo electrico y gravitatorio; diferencia entre campo electrico y campo gravitatorio; diferencia entre campo gravitatorio y campo electrico; semejanzas entre campo electrico y gravitatorio | campo-electrico campo-gravitatorio
+**Se parecen**: las dos fuerzas van con el **inverso del cuadrado** de la distancia, son **centrales** y **conservativas**, así que tienen energía potencial y potencial.
+| | Gravitatoria | Eléctrica |
+| Fórmula | $F=G\dfrac{Mm}{r^2}$ | $F=K\dfrac{\lvert Qq\rvert}{r^2}$ |
+| La crea | la masa | la carga |
+| Signo | siempre atrae | atrae o repele |
+| Constante | $G$, la misma en todas partes | $K$, depende del medio |
+| Tamaño | muy débil: hace falta un planeta | enorme entre partículas |
+Entre un protón y un electrón, la eléctrica es unas $10^{39}$ veces mayor.
+? Ley de Coulomb ; Ley de la gravitación universal
 # como cambia la gravedad con la altura; como varia la gravedad con la altura; como cambia g con la altura; que pasa con la gravedad al subir; por que baja la gravedad con la altura | campo-gravitatorio
 Baja con el **cuadrado de la distancia al centro** del planeta, no con la altura a secas: $g=\dfrac{G\,M}{(R+h)^2}$.
 - A la altura de un avión, 10 km, casi no se nota: baja un 0,3 %.
@@ -3740,6 +3926,32 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# entropia negativa; que pasa si la entropia es negativa; si es negativa la entropia; que significa que la entropia sea negativa; variacion de entropia negativa; que significa que la variacion de entropia sea negativa; entropia positiva y negativa | espontaneidad
+Lo que sale negativo es la **variación**, $\Delta S$: el sistema acaba **más ordenado** que al principio.
+- Pasa cuando hay **menos moles de gas** al final: $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$, de cuatro a dos.
+- También al congelar o al condensar.
+No impide que ocurra. Se mira $\Delta G=\Delta H-T\Delta S$: con $\Delta S\lt0$, la reacción solo es espontánea si es **exotérmica** y la temperatura es **baja**.
+La entropía de una sustancia, $S$, nunca es negativa: vale cero, como mínimo, en un cristal perfecto a 0 K.
+? Entropía ; Energía libre de Gibbs ; ¿Cuándo es espontánea una reacción?
+# relacion entre entropia y espontaneidad; entropia y espontaneidad; que tiene que ver la entropia con la espontaneidad | espontaneidad
+Una reacción es **espontánea** si $\Delta G\lt0$, y la entropía entra en la cuenta: $\Delta G=\Delta H-T\Delta S$.
+| | $\Delta S\gt0$, más desorden | $\Delta S\lt0$, más orden |
+| $\Delta H\lt0$, exotérmica | siempre | solo a temperatura baja |
+| $\Delta H\gt0$, endotérmica | solo a temperatura alta | nunca |
+Cuanto más alta es la temperatura, más pesa la entropía.
+? Entropía negativa ; Energía libre de Gibbs
+# ph de una base debil; como se calcula el ph de una base debil; ph base debil; calcular el ph de una base debil; ph del amoniaco; ejercicio de base debil | acidos-debiles
+Igual que con un ácido débil, pero lo que sale primero es el **pOH**.
+1. Escribe el equilibrio: $\mathrm{NH_3+H_2O\rightleftharpoons NH_4^++OH^-}$.
+2. Tabla: al principio $c$, 0 y 0; en el equilibrio, $c-x$, $x$ y $x$.
+3. $K_b=\dfrac{x^2}{c-x}$. Si $K_b$ es muy pequeña, $x\approx\sqrt{K_b\,c}$.
+4. $\mathrm{pOH}=-\log x$ y, a 25 °C, $\mathrm{pH}=14-\mathrm{pOH}$.
+**Ejemplo**: amoniaco 0,1 M con $K_b=1{,}8\cdot10^{-5}$. $x=1{,}34\cdot10^{-3}$, $\mathrm{pOH}=2{,}87$ y $\mathrm{pH}=11{,}13$.
+? pH de un ácido débil ; Diferencia entre un ácido fuerte y uno débil
+# que pasa si añado agua a un acido debil; diluir un acido debil; si le añado agua a un acido debil; que pasa al diluir un acido; diluir un acido | acidos-debiles
+La concentración baja, así que el **pH sube** y se acerca a 7, sin pasar de él.
+Si el ácido es **débil**, además se **disocia más**: el grado de disociación, $\alpha$, crece al diluir. La constante $K_a$ **no cambia**, porque solo depende de la temperatura.
+? pH de un ácido débil ; Grado de disociación
 # gases nobles; que son los gases nobles; propiedades de los gases nobles; por que los gases nobles no reaccionan; cuales son los gases nobles; por que son estables los gases nobles | tabla-periodica
 Los del **grupo 18**: helio, neón, argón, kriptón, xenón y radón. Son gases de átomos sueltos, sin color ni olor.
 - **Por qué apenas reaccionan**: tienen la última capa completa, $ns^2np^6$; el helio, $1s^2$. Ni les compensa ganar electrones ni soltarlos.
@@ -4169,6 +4381,25 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# enzimas de la transcripcion; que enzimas participan en la transcripcion; que enzimas intervienen en la transcripcion; que enzima hace la transcripcion | expresion genetica-molecular
+La **ARN polimerasa**: abre las dos hebras, lee una de 3' a 5' y va poniendo el ARN de 5' a 3'. No necesita cebador, al revés que la ADN polimerasa.
+En los eucariotas hay tres: la I hace casi todo el ARN ribosómico, la **II**, el **mensajero**, y la III, el transferente.
+Después, otras enzimas **maduran** el mensajero: le ponen la caperuza y la cola de poli-A y quitan los intrones.
+? Enzimas de la replicación ; ¿Dónde ocurre la transcripción?
+# donde ocurre la transcripcion; donde ocurre la traduccion; donde ocurre la replicacion; donde ocurre la replicacion del adn; donde se produce la transcripcion; donde se produce la traduccion; donde se produce la replicacion; en que parte de la celula ocurre la transcripcion; en que parte de la celula ocurre la traduccion | expresion genetica-molecular
+| | En eucariotas | En bacterias |
+| Replicación | núcleo, en la fase S | citoplasma |
+| Transcripción | núcleo | citoplasma |
+| Traducción | ribosomas, en el citosol o pegados al retículo rugoso | ribosomas, en el citoplasma |
+Mitocondrias y cloroplastos tienen su propio ADN y sus ribosomas: hacen las tres cosas dentro.
+En bacterias no hay núcleo que separe: se traduce un ARN que todavía se está copiando.
+? ¿Qué es la transcripción? ; ¿Qué es la traducción?
+# cuanto atp gasta el ciclo de calvin; cuanto atp gasta la fase oscura; cuanto atp gasta la fotosintesis; balance del ciclo de calvin; cuantos atp y nadph gasta el ciclo de calvin; atp y nadph del ciclo de calvin; cuantas vueltas da el ciclo de calvin para hacer una glucosa | fotosintesis
+| | Por cada $\mathrm{CO_2}$ | Por una glucosa, 6 $\mathrm{CO_2}$ |
+| ATP | 3 | 18 |
+| NADPH | 2 | 12 |
+Los pone la **fase luminosa**, en los tilacoides. Por eso, sin luz, el ciclo se para enseguida.
+? Fases de la fotosíntesis ; Ciclo de Calvin
 # como actua una enzima; como funciona una enzima; como actuan las enzimas; como funcionan las enzimas; mecanismo de accion enzimatica; mecanismo de accion de las enzimas; como trabaja una enzima; modelo llave cerradura; modelo de llave y cerradura; llave y cerradura; ajuste inducido | enzimas
 1. El **sustrato** encaja en el **centro activo**, el hueco de la enzima. Juntos forman el complejo enzima-sustrato.
 2. Ahí la reacción necesita menos energía para arrancar: la enzima baja la **energía de activación**.
@@ -4612,7 +4843,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 - **PCR**: hace millones de copias de un trozo, con ciclos de calor.
 - **Electroforesis**: separa trozos por tamaño.
 - **CRISPR**: una guía de ARN lleva la enzima hasta el punto que se quiere editar.
-# enzimas de la replicacion; que enzimas intervienen en la replicacion; enzimas que intervienen en la replicacion del adn; enzimas de la replicacion del adn | genetica-molecular
+# enzimas de la replicacion; que enzimas intervienen en la replicacion; que enzimas participan en la replicacion; que enzimas participan en la replicacion del adn; que enzimas participan en el adn; enzimas que intervienen en la replicacion del adn; enzimas de la replicacion del adn | genetica-molecular
 | Enzima | Qué hace |
 | Topoisomerasa | Quita la tensión que se crea al abrir la hélice |
 | Helicasa | Separa las dos hebras |
@@ -5100,6 +5331,17 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# como distinguir los climas en un climograma; como reconocer un clima en un climograma; como se que clima es en un climograma; climograma de cada clima; climogramas de españa; tipos de climograma; reconocer climogramas; que clima es este climograma; climograma oceanico; climograma del clima oceanico; como es el climograma del clima oceanico; climograma mediterraneo; climograma del clima mediterraneo; como es el climograma del clima mediterraneo; climograma mediterraneo de costa; climograma del clima mediterraneo de costa; como es el climograma del clima mediterraneo de costa; climograma mediterraneo de interior; climograma del clima mediterraneo de interior; como es el climograma del clima mediterraneo de interior; climograma de montaña; climograma del clima de montaña; como es el climograma del clima de montaña; climograma subtropical; climograma del clima subtropical; como es el climograma del clima subtropical; climograma canario; climograma del clima canario; como es el climograma del clima canario; climograma estepario; climograma del clima estepario; como es el climograma del clima estepario; climograma arido; climograma del clima arido; como es el climograma del clima arido | clima climas-peninsula climas-extremos
+Mira por este orden: **el mes más frío**, **la lluvia del año** y **los meses secos**, los que tienen menos milímetros que el doble de los grados.
+| Clima | Lluvia | Temperatura | Ejemplo |
+| Oceánico | más de 800 mm; ningún mes seco, o uno o dos | suave todo el año | Santander: 1127 mm y 10,6 °C de amplitud |
+| Mediterráneo de costa | de 300 a 800 mm; verano seco y mucha en otoño | invierno suave, de más de 10 °C | Valencia: 475 mm y 14,3 °C |
+| Mediterráneo de interior | de 300 a 800 mm; verano seco | invierno frío, amplitud de más de 16 °C | Madrid: 421 mm y 19,3 °C |
+| Árido o estepario | menos de 300 mm; seco casi todo el año | cálido en la costa | Almería: 200 mm |
+| De montaña | más de 1000 mm | media de menos de 10 °C; algún mes, cerca de 0 | Navacerrada: 1223 mm y −0,4 °C en enero |
+| Subtropical, Canarias | poca en la costa | ningún mes baja de 17 °C; amplitud de menos de 8 °C | Santa Cruz de Tenerife: 7,3 °C |
+Datos de AEMET, 1981-2010.
+? ¿Cómo se comenta un climograma? ; Climas de España
 # industria punta; que es la industria punta; que es la industria de punta; industria de punta; industrias de alta tecnologia; que son los parques tecnologicos; parques tecnologicos; que es un parque tecnologico; sectores punta | areas-industriales industria-energia
 La que fabrica con **alta tecnología**: informática, telecomunicaciones, biotecnología, aeronáutica o robots.
 - Necesita **investigación** y personal muy preparado, y poco espacio. Contamina menos.
@@ -5740,6 +5982,21 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# como se mide la inflacion; como se calcula la inflacion; como se mide el ipc; como se calcula el ipc | empresa-entorno
+Con el **IPC**, el Índice de Precios de Consumo, que publica cada mes el INE.
+1. Se elige una **cesta** con lo que compra una familia media: comida, alquiler, luz, transporte…
+2. A cada cosa se le da un **peso**, según lo que se gasta en ella.
+3. Se mira cuánto cuesta la cesta y se compara con antes:
+$$\text{Inflación}=\dfrac{\text{IPC}_1-\text{IPC}_0}{\text{IPC}_0}\cdot100$$
+**Ejemplo**: si el índice pasa de 110 a 113,3, la inflación es del 3 %.
+? ¿Qué es la inflación? ; ¿Qué es la deflación?
+# diferencia entre inflacion y deflacion; inflacion y deflacion; es peor la inflacion o la deflacion; que es peor la inflacion o la deflacion; por que es mala la deflacion; cual es mejor inflacion o la deflacion | empresa-entorno
+| | Inflación | Deflación |
+| Precios | suben | bajan |
+| Quién pierde | quien ahorra o cobra lo mismo siempre | quien debe dinero y quien vende |
+| Peligro | el dinero vale cada vez menos | la gente espera a que baje más, no compra, y las empresas despiden |
+Una inflación **pequeña** se ve como normal: el Banco Central Europeo busca un 2 %. Una deflación larga se teme más, porque frena el consumo y es difícil salir de ella.
+? ¿Cómo se mide la inflación?
 # fallos del mercado; fallo del mercado; que son los fallos del mercado; fallos de mercado; por que interviene el estado en la economia; intervencion del estado en la economia | empresa-entorno
 Los casos en los que el mercado, por su cuenta, no reparte bien. El Estado interviene para corregirlos.
 | Fallo | Ejemplo | Qué hace el Estado |
@@ -5846,7 +6103,7 @@ Dividir el mercado en **grupos de clientes parecidos** para dirigirse a cada uno
 - **De comportamiento**: cuánto compra, cuándo y por qué.
 El grupo elegido es el **público objetivo**. Según a cuántos te dirijas, la estrategia es indiferenciada (a todos igual), diferenciada (un plan por grupo) o concentrada (uno solo).
 ? Qué es el marketing mix ; Investigación de mercados
-# que es la inflacion y por que sube todo; por que suben los precios; por que sube todo; que es la inflacion; causas de la inflacion; tipos de inflacion; ipc; que es el ipc; que es la deflacion; consecuencias de la inflacion | empresa-entorno
+# que es la inflacion y por que sube todo; por que suben los precios; por que sube todo; que es la inflacion; por que sube la inflacion; causas de la inflacion; tipos de inflacion; ipc; que es el ipc; consecuencias de la inflacion | empresa-entorno
 La **inflación** es la subida general y continuada de los precios. Con los mismos euros compras menos.
 Se mide con el **IPC**, que sigue el precio de una cesta de cosas que gasta una familia media. La inflación es lo que ha subido en un año.
 **Por qué suben**
@@ -6103,7 +6360,7 @@ En el examen usa los nombres en español.
 - **BPA**, beneficio por acción: beneficio neto entre número de acciones.
 - **PER**: precio de la acción entre BPA. Dice cuántos años de beneficio pagas por ella.
 Un PER de 15 quiere decir que la acción cuesta quince veces lo que gana al año.
-# umbral de rentabilidad; punto muerto; break even; break even point; formula del punto muerto; formula del umbral de rentabilidad | produccion
+# umbral de rentabilidad; punto muerto; punto de equilibrio; como se calcula el punto de equilibrio; break even; break even point; formula del punto muerto; formula del umbral de rentabilidad | produccion
 $Q=\dfrac{CF}{P-CV_u}$: costes fijos entre lo que deja cada unidad (precio menos coste variable).
 Por debajo se pierde; por encima se gana. Si preguntan cuántas unidades enteras hacen falta, redondea **hacia arriba**.
 # ratios financieros; ratios de liquidez; formulas de ratios; ratio de solvencia; ratio de endeudamiento; ratios | liquidez rentabilidad
@@ -6565,6 +6822,17 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# diferencia entre atenas y esparta; diferencias entre atenas y esparta; atenas y esparta; comparar atenas y esparta; comparacion entre atenas y esparta; atenas frente a esparta; esparta y atenas | grecia guerras-griegas
+Comparten lengua y dioses. En lo demás, casi todo es distinto.
+| | Atenas | Esparta |
+| **Gobierno** | Democracia: la Asamblea de ciudadanos vota | Dos reyes, un consejo de ancianos y cinco éforos que vigilan |
+| **De qué vive** | Comercio, artesanía y minas de plata | La tierra, trabajada por los **ilotas**, sometidos |
+| **Fuerza** | La flota | La infantería |
+| **Educación** | En casa y con maestros: letras, música y gimnasia | Del Estado desde los siete años, para la guerra |
+| **Mujeres** | Encerradas en casa, sin derechos | Sin voto, pero con ejercicio al aire libre y tierras propias |
+| **Extranjeros** | **Metecos**: viven y pagan, sin votar | Casi no se admiten |
+Se enfrentan en la **guerra del Peloponeso** (431-404 a. C.), y gana Esparta.
+? Causas de la guerra del Peloponeso ; Qué era un meteco
 # condicion de la mujer en grecia; la mujer en grecia; la mujer en atenas; la mujer griega; papel de la mujer en grecia; la mujer en la grecia antigua; la mujer en esparta; que es el gineceo | grecia
 **En Atenas** no era ciudadana: no votaba, no hablaba en los juicios y dependía siempre de un hombre, el ***kýrios***: su padre, su marido o su hijo.
 - La casaban hacia los 15 años, con un marido que elegía el padre.
@@ -7073,7 +7341,7 @@ Solo se añade una sílaba con *t* y *d*: *worked* se dice de un golpe.
 | sonido sordo: *p, t, k, f, th* | /s/ | work**s**, cat**s** |
 | lo demás | /z/, con zumbido | play**s**, dog**s** |
 ? Cuándo se pone -es en tercera persona ; Cómo se pronuncia la -ed
-# defining and non-defining relative clauses; defining and non-defining; defining relative clauses; non-defining relative clauses; relative clauses defining non-defining; especificativas y explicativas en ingles; diferencia entre defining y non-defining; cuando se puede quitar that; omitir el relativo en ingles | relative-modals
+# defining and non-defining relative clauses; defining and non-defining; defining relative clauses; non-defining relative clauses; relative clauses defining non-defining; especificativas y explicativas en ingles; diferencia entre defining y non-defining; cuando se puede quitar that; omitir el relativo en ingles; cuando se omite el pronombre relativo en ingles; cuando se omite el relativo en ingles; cuando se puede omitir el relativo en ingles; se puede quitar el relativo en ingles | relative-modals
 | | Defining | Non-defining |
 | Qué hace | dice **cuál** | añade un dato de más |
 | Comas | no | **sí** |
@@ -7476,6 +7744,90 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# pintura romantica; pintura del romanticismo; pintura en el romanticismo; caracteristicas de la pintura romantica; pintores romanticos; pintores del romanticismo; artistas del romanticismo; representantes del romanticismo en pintura; romanticismo en la pintura | siglo-xix
+Primera mitad del **XIX**: el sentimiento por delante de la norma.
+- **Color y pincelada suelta** por encima del dibujo.
+- **Composición en diagonal**, con movimiento.
+- **Temas**: la naturaleza que supera al ser humano, la libertad, los naufragios, lo exótico y lo medieval.
+| Pintor | Obra |
+| **Théodore Géricault** | *La balsa de la Medusa* |
+| **Eugène Delacroix** | *La Libertad guiando al pueblo* (1830) |
+| **Caspar David Friedrich** | *El caminante sobre el mar de nubes* |
+| **William Turner** | *Lluvia, vapor y velocidad* |
+| **John Constable** | *El carro de heno* |
+**Goya** se adelanta: *El 3 de mayo en Madrid* y las Pinturas negras ya ponen la emoción por delante.
+? Diferencia entre Neoclasicismo y Romanticismo ; Comenta La Libertad guiando al pueblo
+# escultura romantica; escultura del romanticismo; escultura en el romanticismo; escultura neoclasica y romantica; escultores del romanticismo; romanticismo en la escultura | escultura-xix siglo-xix
+El Romanticismo es sobre todo **pintura**: en escultura dejó menos.
+- **Movimiento y gesto** frente a la calma neoclásica de Canova.
+- **François Rude**, *La Marsellesa*, en el Arco de Triunfo de París: la Patria grita y empuja a los voluntarios.
+- **Jean-Baptiste Carpeaux**, *La danza*, en la Ópera de París, ya en la segunda mitad del siglo.
+Después, **Rodin** rompe con lo acabado y pulido.
+? Quién fue Rodin ; Pintura romántica
+# romanico en españa; el romanico en españa; arte romanico en españa; romanico español; arquitectura romanica en españa; romanico en el camino de santiago; ejemplos del romanico en españa | romanico imagen-medieval
+| Zona | Obras |
+| Cataluña, siglos XI y XII | Sant Vicenç de **Cardona**; las iglesias del valle de **Boí**, como San Clemente de Tahull |
+| Camino de Santiago | catedral de **Jaca**, San Martín de **Frómista**, San Isidoro de **León**, catedral de **Santiago** |
+| Castilla | catedral vieja de Salamanca, catedral de Zamora, iglesias con pórtico de Segovia |
+- **Escultura**: el claustro de **Silos** y el **Pórtico de la Gloria** (1188), del maestro Mateo, que ya anuncia el Gótico.
+- **Pintura**: el Pantocrátor de **Tahull** y el Panteón de los Reyes de San Isidoro de León.
+? Características del arte románico ; Partes de una iglesia románica ; El gótico en España
+# gotico en españa; el gotico en españa; arte gotico en españa; gotico español; arquitectura gotica en españa; catedrales goticas de españa; catedrales goticas españolas; que catedrales goticas hay en españa; ejemplos del gotico en españa; etapas del gotico en españa | gotico imagen-medieval
+| Etapa | Cómo es | Obras |
+| Siglo XIII, Castilla | mira a Francia: altura, arbotantes y vidrieras | catedrales de **Burgos**, **Toledo** y **León** |
+| Siglo XIV, Corona de Aragón | naves anchas, casi de la misma altura; muro liso y pocos arbotantes | **Santa María del Mar**, en Barcelona; catedrales de Palma y de Gerona |
+| Siglo XV y principios del XVI | mucha decoración; en Castilla se llama isabelino | **San Juan de los Reyes**, en Toledo; catedral de Sevilla |
+También hay Gótico civil: la **Lonja de Valencia**.
+- **Escultura**: la puerta del Sarmental, en Burgos; la Virgen Blanca, en León; el **Doncel de Sigüenza**.
+? Características del arte gótico ; La escultura gótica ; El renacimiento en España
+# escultura gotica; la escultura gotica; caracteristicas de la escultura gotica; escultura del gotico; rasgos de la escultura gotica | imagen-medieval gotico
+La figura se separa del muro y se vuelve **humana**: gira, sonríe y mira a la de al lado.
+- **Volumen y pliegues** que dejan notar el cuerpo.
+- **Sentimiento**: la Virgen juega con el Niño; Cristo sufre en la cruz, con tres clavos en vez de cuatro.
+- **Dónde**: portadas, sepulcros, sillerías de coro y retablos.
+- **Obras**: las portadas de Chartres, Reims y Amiens; la Virgen Blanca de León; el Doncel de Sigüenza.
+En el Románico, en cambio, la figura es rígida, de frente y pegada al marco.
+? La escultura románica ; El gótico en España
+# pintura gotica; la pintura gotica; caracteristicas de la pintura gotica; etapas de la pintura gotica; estilos de la pintura gotica; pintura del gotico | pintura-gotica
+El muro se llena de vidrieras, así que la pintura pasa a la **tabla**: retablos, trípticos y polípticos.
+| Etapa | Cómo es | Quién |
+| Lineal o francogótica, siglo XIII | dibujo marcado y color plano | vidrieras y miniaturas |
+| Italogótica, siglo XIV | volumen y emoción; dorados en Siena | **Giotto**, Duccio, Simone Martini |
+| Internacional, hacia 1400 | elegante, curvas y detalle | Gentile da Fabriano |
+| Flamenca, siglo XV | óleo, luz y un detalle finísimo | **Van Eyck**, Van der Weyden, El Bosco |
+? ¿Qué aporta Giotto? ; ¿Quién fue Jan van Eyck? ; La escultura gótica
+# renacimiento en españa; el renacimiento en españa; arte del renacimiento en españa; renacimiento español; arquitectura del renacimiento en españa; que es el plateresco; plateresco; etapas del renacimiento en españa; estilo herreriano; que es el estilo herreriano; purismo renacentista | arquitectura-clave
+| Etapa | Cómo es | Obra |
+| **Plateresco**, primer tercio del XVI | adorno menudo, como de platero, sobre edificios aún góticos | fachada de la Universidad de Salamanca |
+| **Purismo**, hacia mediados | menos adorno y más proporción | **Palacio de Carlos V**, en Granada, de Pedro Machuca |
+| **Herreriano**, desde 1563 | muros desnudos, pizarra y geometría | **El Escorial**, de Juan Bautista de Toledo y Juan de Herrera |
+- **Escultura**: madera policromada y mucha emoción. **Alonso Berruguete** y **Juan de Juni**.
+- **Pintura**: **El Greco**, en Toledo; Pedro Berruguete, Juan de Juanes y Luis de Morales.
+? El Escorial ; ¿Quién fue El Greco? ; El barroco en España
+# escultura renacentista; la escultura renacentista; caracteristicas de la escultura renacentista; escultura del renacimiento; rasgos de la escultura renacentista | escultura-renacentista
+Vuelve al **cuerpo humano** y a la Antigüedad.
+- **Desnudo** y anatomía estudiada; ***contrapposto***, con el peso en una pierna.
+- **Bulto redondo**, para rodearla. Mármol y bronce.
+- **Relieve con perspectiva**: las Puertas del Paraíso, de Ghiberti.
+- **Temas**: religión, mitología, retrato y estatua a caballo.
+- **Siglo XV**: Ghiberti y **Donatello**. **Siglo XVI**: **Miguel Ángel**; con el Manierismo, Cellini y Giambologna.
+? Características de Donatello ; Características de Miguel Ángel ; Escultura barroca
+# barroco en españa; el barroco en españa; arte barroco en españa; barroco español; arquitectura barroca en españa; arquitectura barroca española; que es el churrigueresco; churrigueresco; imagineria barroca; imagineria española; que es la imagineria | siglo-oro-arte arquitectura-barroca
+**Arquitectura**
+- Siglo XVII, sobria: la **Plaza Mayor de Madrid**, de Juan Gómez de Mora.
+- Desde finales del XVII, muy decorada, el **churrigueresco**: el retablo de San Esteban de Salamanca, de José de Churriguera; la fachada del **Obradoiro**, en Santiago, de Fernando de Casas Novoa.
+- Los Borbones traen el gusto italiano y francés: el **Palacio Real de Madrid**.
+**Escultura**: la **imaginería**, madera policromada para altares y procesiones. **Gregorio Fernández** en Castilla; **Martínez Montañés**, **Alonso Cano** y **Pedro de Mena** en Andalucía; **Salzillo** en Murcia, ya en el XVIII.
+**Pintura**: **Ribera**, **Zurbarán**, **Velázquez** y **Murillo**.
+? Características del Barroco ; Escultura barroca ; ¿Quién fue Velázquez?
+# neoclasicismo en españa; el neoclasicismo en españa; arte neoclasico en españa; arquitectura neoclasica en españa; neoclasicismo español | rococo-neoclasicismo
+Lo impulsa **Carlos III** y lo enseña la Real Academia de Bellas Artes de San Fernando, de 1752.
+- **Arquitectura**: el edificio del **Museo del Prado**, de Juan de Villanueva; la **Puerta de Alcalá**, de Sabatini. **Ventura Rodríguez** diseña la Cibeles y Neptuno.
+- **Pintura**: Mengs, pintor de la corte. Goya empieza ahí y se va por su propio camino.
+? Características del Neoclasicismo ; ¿Quién fue Goya?
+# quien hizo la catedral de leon; arquitecto de la catedral de leon; autor de la catedral de leon; quien construyo la catedral de leon | gotico
+No hay un autor seguro: una catedral pasa por varios maestros. En la de León se suele citar al **maestro Enrique**, que trabajó también en la de Burgos. Se levanta casi entera en la segunda mitad del **siglo XIII**, mirando a las francesas, y destaca por sus **vidrieras**.
+? El gótico en España ; Características del arte gótico
 # diferencia entre el partenon y el erecteion; diferencias entre el partenon y el erecteion; el partenon y el erecteion; comparar el partenon y el erecteion | antigua
 | | Partenón | Erecteion |
 | Cuándo | 447-432 a. C. | 421-406 a. C. |
@@ -8037,7 +8389,7 @@ Hay excepciones: la *Sexta* de Beethoven tiene cinco, y la *Inacabada* de Schube
 - **Tema con variaciones**: A, A', A''.
 - **Forma sonata**: exposición (dos temas en tonalidades distintas), desarrollo (viajan y se rompen) y reexposición (los dos en la tonalidad principal).
 - **Fuga**: un tema que pasa de voz en voz.
-# caracteristicas de la musica barroca; musica barroca; barroco musical; rasgos del barroco musical | barroco-clasicismo opera-ballet
+# caracteristicas de la musica barroca; musica barroca; musica del barroco; barroco musical; barroco en la musica; rasgos del barroco musical | barroco-clasicismo opera-ballet
 De 1600 a 1750, más o menos, hasta la muerte de Bach.
 - **Bajo continuo**: un bajo y un clave u órgano que sostienen.
 - **Contraste**: fuerte y suave, solo y todos.
@@ -8181,6 +8533,19 @@ Un coro mixto suele ir a cuatro: soprano, contralto, tenor y bajo.
 - Ojo con el **tabaco**, el humo y el aire seco.
 - Si te **duele**, para. Si la ronquera dura más de dos semanas, al médico.
 @ musical
+# como se cuentan los intervalos; como se cuenta un intervalo; contar intervalos; como se mide un intervalo; como se calcula un intervalo | parametros
+1. **El número**: se cuentan las notas, con la primera y la última. De do a sol: do, re, mi, fa, sol. Es una **quinta**.
+2. **La clase**: se cuentan los semitonos. De do a sol hay 7: quinta **justa**.
+| Intervalo | Semitonos |
+| Segunda menor / mayor | 1 / 2 |
+| Tercera menor / mayor | 3 / 4 |
+| Cuarta justa | 5 |
+| Quinta justa | 7 |
+| Sexta menor / mayor | 8 / 9 |
+| Séptima menor / mayor | 10 / 11 |
+| Octava justa | 12 |
+De mi a fa y de si a do hay **un semitono**; entre las demás notas seguidas, un tono.
+? Qué intervalo hay de re a la ; Qué es un tritono
 # cuanto dura una negra con puntillo; cuanto dura cada nota; cuanto dura una redonda; cuanto dura una blanca; cuanto dura una negra; cuanto dura una corchea; cuanto vale una negra con puntillo; cuanto vale cada nota; cuanto vale una redonda; cuanto vale una corchea; valor de las notas; valores de las notas musicales; para que sirve el puntillo | ritmo
 | Figura | Tiempos de negra | Con puntillo |
 | Redonda | 4 | 6 |
@@ -8275,6 +8640,27 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# area de figuras planas; areas de figuras planas; formulas de geometria; area y perimetro de figuras; tabla de areas; perimetro de un circulo; perimetro del circulo; perimetro de un triangulo; perimetro de un cuadrado; area de un cuadrado; area de un rectangulo; area de un trapecio; area de un rombo | optimizacion
+| Figura | Área | Perímetro |
+| Cuadrado de lado $a$ | $a^2$ | $4a$ |
+| Rectángulo | $b\cdot h$ | $2b+2h$ |
+| Triángulo | $\dfrac{b\cdot h}{2}$ | la suma de los lados |
+| Paralelogramo | $b\cdot h$ | la suma de los lados |
+| Rombo | $\dfrac{D\cdot d}{2}$ | $4\cdot$ lado |
+| Trapecio | $\dfrac{(B+b)\cdot h}{2}$ | la suma de los lados |
+| Círculo | $\pi r^2$ | $2\pi r$ |
+La altura $h$ va siempre **perpendicular** a la base.
+? Volumen de una esfera ; Ponme un problema de optimización
+# volumen de una esfera; volumen de la esfera; area de una esfera; superficie de una esfera; volumen de un cono; volumen de una piramide; volumen de un cilindro; volumen de un cubo; volumenes de cuerpos; tabla de volumenes | optimizacion
+| Cuerpo | Volumen | Superficie |
+| Cubo de lado $a$ | $a^3$ | $6a^2$ |
+| Prisma | base $\cdot\,h$ | caras laterales más dos bases |
+| Cilindro | $\pi r^2h$ | $2\pi rh+2\pi r^2$ |
+| Pirámide | $\dfrac{\text{base}\cdot h}{3}$ | caras laterales más la base |
+| Cono | $\dfrac{\pi r^2h}{3}$ | $\pi rg+\pi r^2$, con $g$ la generatriz |
+| Esfera | $\dfrac{4\pi r^3}{3}$ | $4\pi r^2$ |
+Lo que acaba en **punta** ocupa un tercio de lo que no acaba en punta.
+? Área de figuras planas ; Ponme un problema de optimización
 # cuando se puede usar l'hopital; cuando puedo usar l'hopital; cuando se usa l'hopital; cuando se aplica l'hopital; condiciones de l'hopital; cuando no se puede usar l'hopital | limites
 Solo si al sustituir sale $\dfrac00$ o $\dfrac{\infty}{\infty}$. Deriva arriba y abajo **por separado**, y vuelve a sustituir. Se puede repetir.
 - Con $0\cdot\infty$: pasa uno de los dos abajo y ya tienes un cociente.
@@ -9044,6 +9430,21 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# por que se mueven las placas; por que se mueven las placas tectonicas; que mueve las placas; que mueve las placas tectonicas; motor de la tectonica de placas; causas del movimiento de las placas; a que se debe el movimiento de las placas | tectonica
+Por el **calor interno** de la Tierra, que mueve el manto, y por el **peso** de las propias placas.
+- **Convección**: el material caliente del manto sube, se enfría y baja, muy despacio.
+- **Tirón de la placa**: la litosfera oceánica vieja es fría y densa. Al hundirse en una zona de subducción, tira del resto. Hoy se cree que es lo que más influye.
+- **Empuje de la dorsal**: la dorsal está más alta, y la placa resbala hacia los lados.
+Van a unos **centímetros al año**, como crecen las uñas.
+? Tipos de bordes de placa ; Qué es la subducción
+# fallas en españa; fallas de españa; que fallas hay en españa; donde hay fallas en españa; ejemplos de fallas en españa; fallas activas en españa | pliegues-fallas terremotos-volcanes
+Las más activas están en el **sureste**, porque África empuja hacia el norte.
+- **Alhama de Murcia**: provocó el terremoto de Lorca, en 2011.
+- **Carboneras**, en Almería.
+- **Norpirenaica**, a lo largo de los Pirineos.
+- **Alentejo-Plasencia**: cruza el oeste de la península; por ella subió magma, que quedó como un muro de roca oscura.
+También hay valles hundidos entre fallas, como el del Vallès y el Penedès, en Cataluña.
+? Tipos de fallas ; Volcanes de España
 # escala del tiempo geologico; tabla del tiempo geologico; tabla cronoestratigrafica; escala geologica; tabla de los tiempos geologicos; divisiones del tiempo geologico | eras tiempo-geologico
 | Era | Empieza hace | Qué pasa |
 | **Precámbrico** | 4550 millones de años | Se forma la Tierra. Casi todo es vida microscópica |
@@ -9443,6 +9844,15 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# rendimiento de un motor electrico; que rendimiento tiene un motor electrico; como se calcula el rendimiento de un motor electrico; perdidas de un motor electrico; perdidas en un motor electrico; rendimiento de una maquina electrica | electricidad
+La potencia **útil**, la que sale por el eje, entre la **absorbida**, la que toma de la red:
+$$\eta=\dfrac{P_{útil}}{P_{abs}}=\dfrac{M\,\omega}{U\,I}$$
+$U\,I$ vale para corriente continua. Lo que falta son **pérdidas**:
+- En el **cobre**: los hilos se calientan, $R\,I^2$.
+- En el **hierro**: el campo que cambia calienta el núcleo.
+- **Mecánicas**: rozamiento y ventilación.
+Suele estar por encima del 80 %, mucho más que un motor de gasolina: aquí no hay límite de Carnot.
+? ¿Qué es un motor eléctrico? ; ¿Qué es el rendimiento de Carnot?
 # como se hace el ensayo brinell; ensayo brinell paso a paso; en que consiste el ensayo brinell; que es el ensayo brinell; formula de la dureza brinell; como se calcula la dureza brinell; dureza brinell | dureza-choque-fatiga
 1. Se apoya una **bola** dura, de diámetro $D$, sobre la pieza.
 2. Se aprieta con una fuerza $F$ durante unos segundos.
