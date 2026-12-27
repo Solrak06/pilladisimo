@@ -106,6 +106,22 @@ Marta se puso el abrigo|reflexivo.*indirecto
 Se está muy bien aquí|impersonal
 Se avisó a la policía|impersonal
 Juan se afeita|reflexivo`.split('\n')) { const [f, r] = l.split('|'); for (const q of [`qué tipo de se hay en «${f}»`, `que valor tiene el se en ${f}`, `en ${f} que tipo de se es`]) { n++; const a = L.responde(q, norm(q), {}), h = a ? llano(a.h) : 'nada'; if (!new RegExp(r, 's').test(h)) di(q, '→', h.slice(0, 160)); } }
+// sílabas de una palabra, medida de un verso (con sinalefas y la cuenta del final) y por qué lleva tilde
+for (const l of 'mur-cié-la-go a-é-re-o cons-truc-ción a-ho-ra prohi-bir gue-rra que-so trans-por-te po-e-ta ciu-dad hoy rey ver-güen-za pa-ís dí-a co-o-pe-rar a-ve-ri-guáis obs-tá-cu-lo ma-yor llu-via buey pe-rro cho-co-la-te ex-haus-to le-er bú-ho á-gui-la a-gua'.split(' ')) { n++; const r = L.silabas(l.replace(/-/g, '')); if (!r || r.S.join('-') !== l) di('sílabas', l, r && r.S.join('-')); }
+for (const l of `11 En tanto que de rosa y azucena|11 Cerrar podrá mis ojos la postrera|11 Volverán las oscuras golondrinas|8 Caminante, no hay camino|14 Mi infancia son recuerdos de un patio de Sevilla|11 en tu balcón sus nidos a colgar|11 Érase un hombre a una nariz pegado|8 Verde que te quiero verde|14 La princesa está triste, ¿qué tendrá la princesa?|11 El dulce lamentar de dos pastores|8 Con diez cañones por banda|11 Miré los muros de la patria mía|8 Recuerde el alma dormida|11 polvo serán, mas polvo enamorado|14 Puedo escribir los versos más tristes esta noche|7 Qué descansada vida|8 viento en popa a toda vela|11 Un soneto me manda hacer Violante|8 se hace camino al andar`.split('|')) { const v = l.replace(/^\d+ /, ''); for (const q of [`mide el verso «${v}»`, `cuántas sílabas tiene el verso ${v}`]) { n++; const a = L.responde(q, norm(q), {}); if (!a || !new RegExp(`= <b>${parseInt(l)}</b>`).test(a.h)) di(q, '→', a ? llano(a.h).slice(0, 120) : 'nada'); } }
+for (const l of `por qué lleva tilde murciélago|esdrújulas la llevan siempre
+por que lleva tilde cancion|agudas la llevan
+por qué lleva tilde país|marca el hiato
+por qué lleva tilde búho|marca el hiato
+por qué lleva tilde árbol|acaba en l
+por qué lleva tilde tú|diacrítica
+por qué lleva tilde fácilmente|del adjetivo
+es aguda o llana la palabra reloj|es aguda
+hay hiato en poeta|hiato en po-e
+ciudad tiene diptongo o hiato|diptongo en ciu
+hay diptongo en queso|ni diptongo ni hiato
+cuántas sílabas tiene un alejandrino|14 sílabas`.split('\n')) { n++; const [q, r] = l.split('|'), a = L.responde(q, norm(q), {}), h = a ? llano(a.h).toLowerCase() : 'nada'; if (!new RegExp(r, 'i').test(h)) di(q, '→', h.slice(0, 160)); }
+for (const q of ['cuántas sílabas tiene un soneto', 'cómo se mide un verso', 'qué es un hiato', 'mide la temperatura', 'por qué lleva tilde la palabra', 'cómo se mide la inflación']) { n++; const a = L.responde(q, norm(q), {}); if (a) di('no le toca', q, llano(a.h).slice(0, 100)); }
 // cada palabra de la lista: las piezas juntas dan la palabra, una parasintética trae su prueba y ninguna sale rota
 const CAT = new Set(['n', 'a', 'v', 'd']), vistas = new Set(); for (const w of L.PAL) {
   n++; const p = L.junta(w.p); if (vistas.has(p)) di('repetida', p); vistas.add(p); if (!CAT.has(w.k) || !/^[DPCQSRAF]$/.test(w.pr) || !w.d) di('mal escrita', p); if (/[PQ]/.test(w.pr) && !w.x) di('sin su prueba', p); if (w.pr === 'P' && !w.p.some(z => z[1] === '<')) di('parasintética sin prefijo', p); if (w.pr === 'D' && !/ > /.test(w.d)) di('derivada sin su origen', p); if (w.pr === 'D' && norm(w.d.split(' > ').pop()).replace(/\*/g, '') !== norm(p)) di('el origen no acaba en la palabra', p, w.d); const a = L.analiza(p), h = llano(a.h); if (/undefined|null|NaN|\*|\s[.,;]|\. \./.test(h)) di('texto roto', p, h);

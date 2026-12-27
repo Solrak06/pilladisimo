@@ -1172,6 +1172,85 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# hay ahi o ay; hay o ahi; ahi o hay; diferencia entre hay ahi y ay; cuando se escribe hay; cuando se escribe ahi; hay ahi ay | errores-frecuentes
+- **hay**: del verbo haber. «Hay tres opciones». Se puede cambiar por *existe*.
+- **ahí**: un lugar. «Está ahí». Se puede cambiar por *en ese sitio*.
+- **ay**: una queja. «¡Ay, qué daño!».
+En una frase: «Ahí hay un hombre que dice ay».
+? Haber o a ver ; Haya, halla o allá
+
+# haber o a ver; a ver o haber; diferencia entre haber y a ver; cuando se escribe a ver; cuando se escribe haber | errores-frecuentes
+- **haber**: el verbo. «Va a haber examen», «tiene que haber una razón», «haber estudiado».
+- **a ver**: *a* más *ver*. «Vamos a ver», «a ver si llega», «voy a ver la película».
+La prueba: si puedes poner *mirar* o *veamos*, es **a ver**.
+? Hay, ahí o ay ; Haya, halla o allá
+
+# haya halla o alla; diferencia entre haya y halla; haya o halla; haya o aya; halla o haya; cuando se escribe haya | errores-frecuentes
+- **haya**: de *haber*, «espero que haya sitio»; y también el árbol.
+- **halla**: de *hallar*, encontrar. «No halla la solución».
+- **allá**: un lugar, lejos. «Está allá arriba».
+- **aya**: la mujer que cuidaba niños en una casa.
+La prueba: si puedes poner *encuentra*, es **halla**.
+? Haber o a ver ; Hay, ahí o ay
+
+# cuando se usa por que separado; por que separado y sin tilde; cuando se escribe por que separado; cuando va por que separado | errores-frecuentes
+**Por que**, separado y sin tilde, sale en dos casos:
+- *Por* más el relativo *que*: «la razón **por que** vino». Se cambia por *por la cual*, *por el que*…
+- Un verbo que pide *por*: «optó **por que** lo hiciera otro», «se preocupa **por que** todo salga bien». Ahí también se admite *porque*, si hay idea de finalidad.
+Con tilde y separado, **por qué**, es para preguntar: «¿por qué?», «no sé por qué».
+? Porque, por qué o porqué
+
+# reglas de la b y la v; cuando se escribe b; cuando se escribe v; cuando se escribe con b; cuando se escribe con v; b o v; reglas de ortografia de la b y la v | errores-frecuentes
+**Con b**:
+- Los verbos en *-bir* y *-buir*: escribir, contribuir. Menos *hervir, servir, vivir* y sus derivados.
+- El pretérito imperfecto en *-aba*: cantaba, y el de *ir*: iba.
+- Delante de otra consonante: *blanco, brazo, obtener*.
+- *Haber, deber, beber, caber, saber*.
+**Con v**:
+- Detrás de *b, d* y *n*: obvio, adversario, enviar.
+- Los adjetivos en *-ava, -ave, -avo, -eva, -eve, -evo, -iva, -ivo*: suave, nuevo, activo. Menos *mancebo*.
+- Las formas de *andar, estar, tener* con ese sonido: anduve, estuve, tuve. Y las de *ir* en presente: voy, vaya.
+? Reglas de la g y la j ; Reglas de la h
+
+# reglas de la g y la j; cuando se escribe g; cuando se escribe j; cuando se escribe con g; cuando se escribe con j; g o j; reglas de ortografia de la g y la j | errores-frecuentes
+Solo hay duda delante de *e* y de *i*.
+**Con g**:
+- Los verbos en *-ger, -gir* y *-igerar*: coger, dirigir, aligerar. Menos *tejer* y *crujir*.
+- Las que empiezan por *geo-* y las que acaban en *-logía* o *-gen*: geografía, biología, origen.
+**Con j**:
+- Las que acaban en *-aje, -eje* y *-jería*: viaje, eje, conserjería.
+- Las formas de verbos que no llevan ni *g* ni *j* en el infinitivo: dije, traje, conduje.
+Un verbo con *g* pasa a *j* delante de *a* y de *o*: coger, cojo, coja.
+? Reglas de la b y la v ; Reglas de la h
+
+# reglas de la h; cuando se escribe h; cuando se escribe con h; con h o sin h; reglas de ortografia de la h | errores-frecuentes
+- Todas las formas de *haber, hacer, hablar, hallar* y *habitar*.
+- Las que empiezan por *hie-, hue-* y *hui-*: hielo, hueso, huida.
+- Los prefijos griegos *hiper-, hipo-, hidro-, hemi-, homo-, hetero-* y *hepta-*.
+- Los parientes de una palabra con h la guardan: hijo, ahijado. Pero *hueso, hueco, huevo* y *huérfano* la pierden si no hay *hue*: óseo, oquedad, oval, orfandad.
+? Reglas de la b y la v ; Reglas de la g y la j
+
+# conectores para una redaccion; conectores para un texto; conectores para un comentario; conectores en lengua; que conectores puedo usar | conectores
+| Para | Conectores |
+| **Añadir** | además, asimismo, también, por otra parte |
+| **Oponer** | sin embargo, no obstante, en cambio, aunque |
+| **Dar la causa** | porque, ya que, puesto que, dado que |
+| **Sacar la consecuencia** | por tanto, por consiguiente, así pues, de ahí que |
+| **Ordenar** | en primer lugar, a continuación, por último |
+| **Aclarar** | es decir, o sea, en otras palabras |
+| **Poner un ejemplo** | por ejemplo, en concreto, así |
+| **Cerrar** | en definitiva, en conclusión, en resumen |
+Con dos o tres por párrafo sobra. No repitas el mismo.
+? Cómo empiezo un comentario de texto
+# como se mide un verso; como medir un verso; como se cuentan las silabas de un verso; como contar las silabas de un verso; que es la metrica; metrica de un poema; como se hace la metrica de un poema; analisis metrico; como se hace un analisis metrico; pasos para medir un verso; medir versos; computo silabico; reglas de metrica | generacion-27
+1. **Separa** el verso en sílabas, palabra a palabra.
+2. **Une** la vocal final de una palabra con la inicial de la siguiente: es la **sinalefa**. La *h* no cuenta: «no hay» es una sola sílaba.
+3. **Mira la última palabra**: aguda, suma una; llana, igual; esdrújula, resta una.
+4. **Apunta el número** al lado del verso. Hasta ocho es arte menor, en números; nueve o más, arte mayor.
+5. **La rima**: desde la última vocal acentuada. Si coinciden todas las letras, es **consonante**; si solo las vocales, **asonante**. Letra mayúscula en arte mayor (ABBA), minúscula en arte menor (abba) y guion si queda suelto.
+6. **Ponle nombre** a la estrofa: soneto, romance, lira, silva…
+Ejemplo: «Volverán las oscuras golondrinas» tiene once sílabas y acaba en llana: 11, endecasílabo.
+? Mide el verso «En tanto que de rosa y azucena» ; Cómo es un soneto ; Rima consonante y asonante
 # obras de rosalia de castro; que escribio rosalia de castro; en que lengua escribio rosalia de castro; en que idioma escribio rosalia de castro; libros de rosalia de castro; poesia de rosalia de castro; caracteristicas de rosalia de castro | lit-realismo
 Escribió **en gallego y en castellano**.
 - ***Cantares gallegos*** (1863), en gallego: parte de coplas populares y defiende a su gente.
@@ -2312,7 +2391,7 @@ No tengo un diccionario de sinónimos. El de la RAE, en dle.rae.es, los da debaj
 En el examen, para cambiar una palabra por otra: prueba la nueva **dentro de la frase**. «Alegre» puede ser «contento», pero un color alegre es «vivo».
 ? relaciones semánticas ; polisemia y homonimia
 
-# diferencia entre complemento directo y sujeto; diferencia entre sujeto y complemento directo; diferencia entre sujeto y cd; sujeto o complemento directo; como distinguir el sujeto del complemento directo | sintaxis
+# diferencia entre complemento directo y sujeto; diferencia entre sujeto y complemento directo; como se si es cd o sujeto; como se si es sujeto o cd; cd o sujeto; diferencia entre sujeto y cd; sujeto o complemento directo; como distinguir el sujeto del complemento directo | sintaxis
 | | Sujeto | Complemento directo |
 | ¿Cambia con el verbo? | Sí: si uno va en plural, el otro también | No |
 | Se cambia por | *él, ella, ellos* o *eso* | *lo, la, los, las* |
@@ -5982,6 +6061,27 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# que pasa si suben los tipos de interes; que pasa si bajan los tipos de interes; que pasa cuando suben los tipos de interes; que pasa cuando bajan los tipos de interes; por que suben los tipos de interes; para que se suben los tipos de interes; efectos de subir los tipos de interes; subida de los tipos de interes; bajada de los tipos de interes; politica monetaria | entorno-innovacion
+Los fija el banco central: en la zona euro, el BCE. Los bancos los trasladan a sus préstamos.
+| | Si **suben** | Si **bajan** |
+| Pedir un préstamo | Más caro | Más barato |
+| Ahorrar | Compensa más | Compensa menos |
+| Consumo e inversión | Se frenan | Se animan |
+| Precios | La inflación tiende a bajar | Puede subir |
+| Empresas con deudas | Pagan más intereses, si el tipo es variable | Pagan menos |
+| El VAN de un proyecto | Baja | Sube |
+Se suben para frenar la inflación y se bajan para dar impulso a la economía. El riesgo de subirlos mucho es que haya menos actividad y más paro.
+? Causas de la inflación ; Qué pasa con el VAN si sube el tipo de interés
+
+# que pasa si sube el ipc; que pasa si sube la inflacion; que pasa cuando suben los precios; a quien perjudica la inflacion; efectos de la inflacion; que pasa si sube el ipc y no el sueldo | empresa-entorno
+Que el IPC sube significa que la cesta de la compra cuesta más.
+- **Si tu sueldo no sube igual**, pierdes poder de compra: con el mismo dinero compras menos.
+- **Los ahorros quietos** valen menos cada año.
+- **Quien debe dinero a interés fijo** sale ganando: devuelve euros que valen menos.
+- **Las empresas** pagan más por materiales y salarios. Si lo pasan al precio, los precios vuelven a subir.
+- **El banco central** suele subir los tipos de interés para frenarlo.
+Ejemplo: si el sueldo sube un 2 % y los precios un 5 %, en la práctica has perdido casi un 3 %.
+? Qué pasa si suben los tipos de interés ; Causas de la inflación
 # como se mide la inflacion; como se calcula la inflacion; como se mide el ipc; como se calcula el ipc | empresa-entorno
 Con el **IPC**, el Índice de Precios de Consumo, que publica cada mes el INE.
 1. Se elige una **cesta** con lo que compra una familia media: comida, alquiler, luz, transporte…
@@ -8640,6 +8740,12 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# puntos de corte con los ejes; corte con los ejes; como se calculan los puntos de corte con los ejes; como hallar los puntos de corte con los ejes; que es el corte con los ejes; cortes con los ejes de una funcion; puntos de corte de una funcion | representacion
+- **Con el eje X**: donde la función vale cero. Iguala $f(x)=0$ y resuelve. Puede haber varios o ninguno: $(x_1,0)$, $(x_2,0)$…
+- **Con el eje Y**: donde $x=0$. Calcula $f(0)$. Hay uno como mucho: $(0,f(0))$. Si 0 no está en el dominio, ninguno.
+**Entre dos curvas**: iguala las dos, $f(x)=g(x)$. La segunda coordenada sale al poner esa x en cualquiera.
+Ejemplo: $x^2-5x+6$ corta al eje X en $(2,0)$ y $(3,0)$, y al eje Y en $(0,6)$.
+? Puntos de corte de x^3-4x ; Estudia x^3-4x
 # area de figuras planas; areas de figuras planas; formulas de geometria; area y perimetro de figuras; tabla de areas; perimetro de un circulo; perimetro del circulo; perimetro de un triangulo; perimetro de un cuadrado; area de un cuadrado; area de un rectangulo; area de un trapecio; area de un rombo | optimizacion
 | Figura | Área | Perímetro |
 | Cuadrado de lado $a$ | $a^2$ | $4a$ |
