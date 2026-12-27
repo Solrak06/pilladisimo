@@ -307,6 +307,14 @@ Javier Cercas | novela-hoy | Novelista (1962), autor de *Soldados de Salamina* (
 Arturo Pérez-Reverte; Pérez-Reverte | novela-hoy | Novelista de Cartagena (1951) y antes reportero de guerra. *El capitán Alatriste*, *La tabla de Flandes*: aventura, historia e intriga.
 Alfonsina Storni | lit-actual-hispanoamerica | Poeta argentina (1892-1938). Escribe del deseo y de lo que se espera de las mujeres, con ironía: «Tú me quieres blanca».
 Mario Benedetti; Benedetti | boom | Escritor uruguayo (1920-2009) de lenguaje sencillo: *La tregua*, novela de oficina y amor, y poemas como «Táctica y estrategia».
+concepto | comentario-texto | Una idea general que se dice con una palabra: «justicia», «triángulo», «novela». Definirlo es decir de qué clase es y qué lo distingue de los demás de su clase.
+texto | comentario-texto | Un mensaje completo, hablado o escrito, con una intención. Para serlo tiene que ser **adecuado** a la situación, **coherente** en sus ideas y estar bien **unido** (cohesión).
+frase; enunciado | sintaxis | Un mensaje con sentido completo entre dos pausas. Si lleva verbo conjugado es una **oración**; si no, una **frase**: «Buenos días», «Qué calor».
+poesía; poema | generacion-27 | La literatura que trabaja sobre todo el sonido, el ritmo y la imagen. Suele ir en verso, pero también hay poemas en prosa.
+verso | generacion-27 | Cada línea de un poema. Se mide en sílabas: ocho, el **octosílabo**; once, el **endecasílabo**; catorce, el **alejandrino**. Un grupo de versos es una **estrofa**.
+género literario; géneros literarios | lit-realismo | Cada gran familia de obras: **lírica** (expresa), **narrativa** (cuenta) y **dramática** (se representa). El **ensayo**, que razona, se suele poner como cuarto.
+valor | comentario-texto | Depende de dónde lo leas. En un **texto**, algo que se considera bueno, como la libertad. En **sintaxis**, lo que hace una palabra en esa frase: los valores del «se». En **Matemáticas**, el número que toma una letra.
+clase; clases | morfologia | Un grupo de cosas parecidas. En Lengua hay nueve **clases de palabras**: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.
 @ historia
 crisis del petróleo; crisis de 1973; crisis económica de 1973 | economia-franquismo | En 1973 los países exportadores multiplican el precio del petróleo. España, que lo importaba casi todo, pasa del desarrollismo a la inflación y el paro, y muchos emigrantes vuelven. Coincide con el final de la dictadura.
 revolución | cadiz-1812 | Un cambio profundo y rápido en quién manda o en cómo vive una sociedad. La liberal acaba con el Antiguo Régimen; la obrera quiere acabar con el capitalismo.
@@ -651,6 +659,11 @@ Daoiz y Velarde; Daoiz; Velarde; parque de Monteleón | crisis-antiguo-regimen |
 marqués de Esquilache; Esquilache | reformismo-ilustrado | El ministro italiano de Carlos III que quiso acortar las capas y cambiar los sombreros. Con el pan caro, Madrid se amotinó en marzo de 1766, y el rey tuvo que quitarlo.
 Felipe VI; rey de España; rey actual de España | constitucion-1978 | Rey desde junio de 2014, cuando su padre, Juan Carlos I, dejó el trono. Es el jefe del Estado: según la Constitución reina, pero no gobierna.
 primer presidente de la República; primera persona que presidió la República | segunda-republica | De la **Primera** República (1873), Estanislao Figueras. De la **Segunda** (1931-1939), Niceto Alcalá-Zamora, y después Manuel Azaña.
+fuente histórica; fuentes históricas | comentario-historia | Lo que ha quedado del pasado y sirve para conocerlo: textos, imágenes, objetos, edificios. **Primaria**, si es de la época; **secundaria**, si la escribió alguien después.
+gobierno | constitucion-1978 | Quien dirige la política y hace cumplir las leyes: hoy, la presidencia y los ministerios. Es el poder ejecutivo.
+dictador | franquismo | Quien manda sin elecciones libres y sin nadie que lo controle. En España, **Primo de Rivera** (1923-1930) y **Franco** (1939-1975).
+partido político; partido | restauracion | Un grupo organizado que se presenta a las elecciones para gobernar con sus ideas. En la Restauración mandaban dos por turno; hoy se presentan muchos.
+voto; sufragio | segunda-republica | La manera de elegir a quien gobierna. **Censitario**: solo vota quien tiene dinero. **Universal masculino**: todos los hombres; en España, en 1868 y otra vez desde 1890. **Universal**: también las mujeres, desde 1931, y por primera vez en unas generales en 1933.
 @ filosofia
 libertad en Sartre; condenados a ser libres; la libertad según Sartre | libertad-beauvoir | No venimos con un guion hecho: siempre elegimos, y no elegir también es elegir. Por eso Sartre dice que estamos «condenados a ser libres». Echarle la culpa a otro es **mala fe**.
 filosofía | presocraticos | Pensar con razones, y no por costumbre, sobre las preguntas más generales: qué hay, qué podemos saber, cómo hay que vivir. La palabra es griega y quiere decir «amor a la sabiduría».
@@ -893,6 +906,15 @@ Marco Aurelio | estoicos | Emperador romano del siglo II y filósofo estoico. Es
 Schopenhauer | nietzsche | Filósofo alemán (1788-1860), pesimista. Debajo de todo hay una **voluntad** ciega que nunca se sacia; el arte y la compasión alivian. Nietzsche empezó leyéndolo.
 Feuerbach | ideologia | Filósofo alemán (1804-1872): el ser humano ha inventado a Dios con lo mejor de sí mismo. Marx partió de él, pero le reprochó quedarse en interpretar el mundo.
 Erasmo; Erasmo de Róterdam | renacimiento-ciencia | Humanista holandés (hacia 1466-1536). En *Elogio de la locura* se burla de los clérigos y los poderosos. Pedía una fe más sencilla y sin guerras.
+felicidad | etica-aristoteles | Para **Aristóteles**, vivir bien usando la razón y con buenos hábitos: la *eudaimonía*. Para **Epicuro**, el placer tranquilo. Para los **estoicos**, no depender de lo que no está en tu mano. **Kant** no la pone como guía: lo que cuenta es el deber.
+verdad | wittgenstein | Lo más usado: que lo dicho coincida con lo que pasa. Para **Descartes**, lo claro y distinto. Para **Hume**, lo que se apoya en una impresión. Para **Nietzsche**, metáforas gastadas que olvidamos que lo eran.
+alma | alma-ciudad | Lo que da vida a un cuerpo. Para **Platón** es inmortal y tiene tres partes: razón, ánimo y deseo. Para **Aristóteles** es la forma del cuerpo y no puede ir sin él.
+mente | mente-cuerpo | Lo que piensa, siente y decide. Para **Descartes** es algo distinto del cuerpo; otros piensan que es lo que hace el cerebro.
+razón | kant | La capacidad de pensar con argumentos y sacar conclusiones. **Kant** separa la **teórica**, que conoce, de la **práctica**, que dice qué se debe hacer.
+Dios | tomas-aquino | En la filosofía cristiana, el ser perfecto que crea el mundo. **Tomás de Aquino** da cinco vías para demostrar que existe; **Kant** dice que la razón no puede probarlo ni negarlo, y **Nietzsche** anuncia que ha muerto.
+sociedad | politica-moderna | Personas que viven juntas con unas reglas. Para **Aristóteles** es natural; para **Hobbes**, **Locke** y **Rousseau** nace de un pacto.
+Estado | politica-moderna | La organización que manda en un territorio: hace leyes, juzga y es la única que puede usar la fuerza de forma legal. El **Gobierno** es solo quien lo dirige durante un tiempo.
+derecho; derechos | politica-moderna | Lo que puedes hacer o exigir porque una norma lo protege. En Filosofía, los **naturales** se tienen por ser persona; los **positivos**, porque lo dice una ley.
 @ ingles
 present perfect | tenses | *have* + participio. Une pasado y ahora: algo que empezó y sigue («I have lived here for years») o cuyo momento no se dice.
 past simple | tenses | Acción terminada en un momento que se sabe: «I saw her yesterday».
@@ -1091,6 +1113,10 @@ Marie Curie | fisica-nuclear | Científica polaca (1867-1934) que trabajó en Pa
 Henri Becquerel | desintegracion | Físico francés (1852-1908). En 1896 vio que el uranio velaba una placa fotográfica sin luz: había descubierto la **radiactividad**. Compartió el Nobel de 1903 con los Curie.
 Nikola Tesla | alternador | Ingeniero nacido en la actual Croacia (1856-1943), emigrado a Estados Unidos. Impulsó la **corriente alterna** y el motor de inducción. La unidad de campo magnético lleva su nombre.
 Carl Friedrich Gauss | gauss | Matemático alemán (1777-1855). En Física, su teorema relaciona el flujo del campo con la carga encerrada; en Matemáticas, llevan su nombre el método para resolver sistemas y la campana de la normal.
+foco | optica-geometrica | El punto donde se juntan los rayos que llegan paralelos al eje de una lente o de un espejo. En una lente divergente se juntan solo sus prolongaciones.
+probabilidad; función de onda | dualidad | En física cuántica no se sabe dónde está una partícula, sino dónde es más **probable** encontrarla.
+alfa | fisica-nuclear | Un núcleo de helio, dos protones y dos neutrones, que sale despedido de un núcleo pesado. La para una hoja de papel.
+acelerador de partículas; acelerador | interacciones | Máquina que lanza partículas casi a la velocidad de la luz y las hace chocar para ver qué sale. El LHC del CERN mide 27 km.
 @ quimica
 ion; catión; anión; iones | iones | Un átomo o un grupo de átomos con carga. Si ha perdido electrones es positivo, un **catión** (Na⁺); si los ha ganado es negativo, un **anión** (Cl⁻).
 ácido; ácidos | acido-base | Una sustancia que cede protones, H⁺. En agua, su pH es menor que 7: el vinagre, el limón.
@@ -1433,6 +1459,11 @@ Lynn Margulis | celula | Bióloga estadounidense (1938-2011) que defendió la **
 Severo Ochoa | codigo-genetico | Bioquímico asturiano (1905-1993), Nobel de 1959 por fabricar ARN en el laboratorio. Sus trabajos ayudaron a descifrar el código genético.
 Santiago Ramón y Cajal; Ramón y Cajal; Cajal | celula | Médico navarro (1852-1934), Nobel de 1906. Demostró que el sistema nervioso está hecho de células separadas, las **neuronas**, y las dibujó él mismo.
 Robert Hooke | celula | Científico inglés del siglo XVII. En 1665 miró corcho al microscopio, vio huecos y los llamó «células». La ley de los muelles, $F=kx$, también es suya.
+independencia de los caracteres | herencia-especial | Que un gen se herede sin fijarse en otro. Pasa si están en cromosomas distintos; si van juntos en el mismo, suelen heredarse a la vez.
+planta; plantas; vegetal | fotosintesis | Ser vivo de muchas células que fabrica su comida con luz, agua y dióxido de carbono: la fotosíntesis. Sus células tienen pared de celulosa y cloroplastos.
+animal; animales | tipos-celula | Ser vivo de muchas células que se alimenta de otros. Sus células no tienen pared ni cloroplastos, y sí centriolos.
+sangre | inmunologia | El líquido que reparte oxígeno, alimento y defensas. **Glóbulos rojos**: llevan oxígeno. **Blancos**: defienden. **Plaquetas**: tapan las heridas. Todo flota en el **plasma**.
+vida; ser vivo; seres vivos | celula | Un ser vivo está hecho de una o más células, se alimenta, responde a lo que lo rodea y se reproduce.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.
@@ -1552,6 +1583,11 @@ volcán en escudo; hawaiano | terremotos-volcanes | Ancho y de pendiente suave, 
 inundación; llanura de inundación; periodo de retorno | inundaciones | El riesgo que más daños hace en España. **Llanura de inundación**: el terreno que el río ocupa en las crecidas. **Periodo de retorno**: cada cuántos años, de media, se espera una así; no quiere decir que no pueda repetirse antes.
 gota fría; DANA | inundaciones | Aire muy frío en altura que se queda aislado. Si debajo hay aire cálido y húmedo del Mediterráneo, llueve muchísimo en pocas horas. Pasa sobre todo en otoño.
 Beno Gutenberg | capas-fluidas | Sismólogo alemán (1889-1960). Halló la profundidad del núcleo, unos 2900 km, donde está la discontinuidad que lleva su nombre. Con Richter estudió la fuerza de los terremotos.
+foco sísmico; foco | terremotos-volcanes | El punto bajo tierra donde se rompe la roca y empieza el terremoto. El **epicentro** es el punto de la superficie que queda justo encima.
+placas; placas litosféricas | bordes | Cada uno de los trozos en que está partida la litosfera. Se mueven unos centímetros al año, y en sus bordes hay casi todos los terremotos y volcanes.
+recurso; recurso natural | recursos-suelo | Todo lo que hay en la naturaleza y se puede aprovechar. La **reserva** es solo la parte conocida que hoy sale a cuenta extraer.
+reserva; reservas | recursos-suelo | La parte de un recurso que se conoce y que hoy se puede extraer ganando dinero. Cambia con el precio y con la técnica.
+riesgos internos; riesgo interno | riesgos-ambiente | Los que vienen de la energía del interior de la Tierra: terremotos y volcanes. Los externos vienen del clima: inundaciones, aludes, sequías.
 @ geografia
 horst; graben; fosa tectónica | formacion-relieve | ***Horst***: el bloque que queda levantado entre dos fallas, como la sierra de Guadarrama. ***Graben*** o **fosa tectónica**: el que queda hundido.
 población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
@@ -1736,6 +1772,11 @@ Köppen; Wladimir Köppen; clasificación de Köppen | clima | Científico ruso-
 Malthus; Thomas Malthus; malthusianismo | poblacion | Economista inglés (1766-1834). La población crece más deprisa que la comida, así que habrá hambre si no se frena. La mejora del campo y de la industria lo desmintió en Europa.
 Ildefonso Cerdá; Cerdá; Ildefons Cerdà | ciudad | Ingeniero (1815-1876) que proyectó el **ensanche de Barcelona** en 1859: calles en cuadrícula, manzanas con las esquinas cortadas y jardines dentro.
 Arturo Soria; Ciudad Lineal | ciudad | Urbanista madrileño (1844-1920). Su **Ciudad Lineal** era un barrio largo a los lados de una avenida con tranvía, con casas y huertos.
+valle | conceptos-mapa-relieve | Tierra baja entre montañas, casi siempre abierta por un río. En **V**, si la ha hecho el río; en **U**, si la hizo un glaciar.
+montaña | conceptos-mapa-relieve | Terreno mucho más alto que lo que lo rodea. Varias en fila forman una **sierra**, y varias sierras, una **cordillera**.
+río | agua-guardada | Una corriente de agua que va por un cauce hasta el mar, un lago u otro río. Lo que lleva es el **caudal**, y cómo cambia a lo largo del año, el **régimen**.
+isla | conceptos-mapa-relieve | Tierra rodeada de agua por todas partes. Un conjunto de islas es un **archipiélago**, como Canarias o Baleares.
+país | espana-mundo | Un territorio con su gente y, casi siempre, con su propio Estado y sus fronteras.
 @ empresa
 marketing; mercadotecnia | cuatro-p | Todo lo que hace una empresa para conocer a sus clientes, ofrecerles lo que quieren y que lo compren. Se resume en las cuatro P: producto, precio, distribución y comunicación.
 empresa | empresa-entorno | Una organización que junta trabajo, dinero y materiales para ofrecer un producto o un servicio, casi siempre para ganar dinero.
@@ -1781,7 +1822,7 @@ patente; marca registrada | validar | La patente protege un invento durante vein
 marketing mix; cuatro P; 4P | cuatro-p | Las cuatro decisiones de venta: producto, precio, distribución y comunicación.
 segmentación; segmentación de mercado; público objetivo | marketing-rrhh | Dividir el mercado en grupos de gente parecida para dirigirse mejor a cada uno.
 ciclo de vida del producto | vida-cuota | Introducción, crecimiento, madurez y declive. En cada etapa cambian las ventas y lo que conviene hacer.
-cuota de mercado | vida-cuota | La parte de las ventas de un sector que se lleva una empresa, en porcentaje.
+cuota de mercado; cuota | vida-cuota | La parte de las ventas de un sector que se lleva una empresa, en porcentaje.
 organigrama | organigrama | El dibujo de quién depende de quién en una empresa.
 planificación estratégica; objetivos SMART | direccion-organizacion | Fijar a dónde se quiere llegar y cómo. Los objetivos, concretos, medibles, alcanzables, relevantes y con fecha.
 pirámide de Maslow; Maslow | motivacion | Cinco niveles de necesidades: fisiológicas, de seguridad, sociales, de estima y de autorrealización.
@@ -1900,6 +1941,12 @@ Keynes; John Maynard Keynes | empresa-entorno | Economista inglés (1883-1946). 
 David Ricardo; ventaja comparativa | empresa-entorno | Economista inglés (1772-1823). A cada país le conviene hacer lo que le cuesta menos en comparación y comprar fuera lo demás: la **ventaja comparativa**.
 Henri Fayol; Fayol | direccion-organizacion | Ingeniero francés (1841-1925). Dividió la tarea de dirigir en planificar, organizar, mandar, coordinar y controlar, y dio catorce principios.
 Elton Mayo; experimento de Hawthorne; relaciones humanas | motivacion | Psicólogo australiano (1880-1949). En la fábrica de Hawthorne vio que la plantilla rendía más cuando se sentía atendida y en grupo: la escuela de las **relaciones humanas**.
+organizar; organización | direccion-organizacion | Repartir las tareas, decidir quién manda en cada cosa y cómo se coordina la gente.
+entrevista de trabajo; entrevista | marketing-rrhh | La conversación con la que una empresa conoce a quien quiere contratar. Es una parte de la **selección**, junto con el currículum y las pruebas.
+mercado | cuatro-p | Donde se encuentran quienes venden un producto y quienes lo compran. Puede ser un sitio o una web, y de ahí sale el **precio**.
+dinero | finanzas | Lo que todo el mundo acepta para pagar. Sirve también para comparar precios y para guardar.
+sueldo; salario | contratar | Lo que cobra quien trabaja. **Bruto**: antes de quitar impuestos y cotizaciones. **Neto**: lo que llega a la cuenta. La **nómina** es el papel que lo detalla.
+consumidor; consumidores | marketing-rrhh | Quien usa el producto. El **cliente** es quien lo compra, y no siempre coinciden: los juguetes los paga otra persona.
 
 @ arte
 arte paleolítico; arte prehistórico; pintura rupestre; pinturas de Altamira; arte neolítico | primeras-civilizaciones | **Paleolítico**: animales grandes en el fondo de las cuevas, en rojo, ocre y negro, que aprovechan los bultos de la roca, como en **Altamira**. **Arte levantino**, posterior: figuras pequeñas de un solo color, con personas que cazan y bailan, en abrigos al aire libre.
@@ -2146,6 +2193,11 @@ Gropius | arquitectura-xx | Arquitecto alemán (1883-1969). Fundó la **Bauhaus*
 Alvar Aalto | arquitectura-xx | Arquitecto finlandés (1898-1976): racionalismo cálido, con madera, ladrillo y curvas. También diseñó muebles.
 Guernica; el Guernica | guernica | Mural de **Picasso**, de 1937, para el pabellón de la República en París. Denuncia el bombardeo de Gernika con figuras rotas y solo blanco, negro y gris. Está en el Museo Reina Sofía.
 Alonso Berruguete | escultura-renacentista | Escultor castellano (hacia 1490-1561), hijo del pintor Pedro. Figuras de madera alargadas y agitadas, como en el retablo de San Benito de Valladolid: *El sacrificio de Isaac*.
+belleza | palabras-mirar | Lo que gusta al mirarlo. Para los **griegos** estaba en la proporción; el **Romanticismo** la buscó también en lo terrible, y el siglo XX dejó de pedírsela al arte.
+arquitectura | palabras-mirar | El arte de crear espacios donde se vive, se reza o se trabaja. Se mira la **planta**, los **materiales**, lo que **sostiene** y lo que **cubre**, la luz y para qué servía.
+pintura | vocabulario-imagen | El arte de poner color en una superficie. Se mira la **técnica**, la **línea** y el **color**, la **luz**, el **espacio** y la **composición**.
+artista | palabras-mirar | Quien crea obras de arte. Hasta el **Renacimiento** se le trataba como a un artesano, y casi nunca firmaba.
+cine | cine | El arte de contar con imágenes en movimiento. Se mira el **plano**, el **ángulo**, el movimiento de la **cámara**, el **montaje** y el sonido. Los **Lumière** lo enseñaron en París en 1895.
 @ tecnologia
 algoritmo | informatica-emergente | Una lista de pasos claros y ordenados que resuelve un problema, como una receta o la manera de dividir a mano. Un programa es un algoritmo escrito para un ordenador.
 transistor | control-digital | Un componente con tres patillas: con una corriente o una tensión pequeña en una se controla otra mayor entre las otras dos. Sirve de interruptor y de amplificador.
@@ -2264,6 +2316,14 @@ Lord Kelvin | carnot | William Thomson (1824-1907), físico británico que propu
 Thomas Edison; Edison | electricidad | Inventor estadounidense (1847-1931). Hizo práctica la bombilla y abrió en Nueva York una de las primeras centrales, de corriente continua. Compitió con la alterna de Tesla y Westinghouse.
 Alan Turing; Turing; test de Turing | informatica-emergente | Matemático inglés (1912-1954). Ideó en papel la máquina que está debajo de todo ordenador, ayudó a descifrar la Enigma nazi y propuso una prueba para preguntarse si una máquina piensa.
 Ada Lovelace | informatica-emergente | Matemática inglesa (1815-1852). Escribió para la máquina de Babbage, que no llegó a construirse, lo que se considera el primer programa.
+momento; momento de una fuerza | estructuras | Lo que hace girar una fuerza: la fuerza por la distancia al punto, $M=F\,d$. Cuanto más lejos empujas una puerta de la bisagra, menos cuesta.
+esfuerzo; tensión mecánica | materiales | La fuerza que aguanta una pieza repartida en su sección, $\sigma=F/S$. Se mide en pascales; 1 MPa es 1 N/mm².
+volumen de datos; las v del big data; veracidad | datos-sesgos | Las «uves» del *big data*: **volumen**, cuántos datos; **velocidad**, lo deprisa que llegan; **variedad**, de cuántos tipos; **veracidad**, si son de fiar, y **valor**, si sirven para algo.
+máquina | termicas | Un aparato que usa energía para hacer un trabajo o cambiarla de forma. Su **rendimiento** dice cuánta aprovecha.
+motor | termicas | Una máquina que convierte una energía en movimiento. **Térmico**: quema combustible. **Eléctrico**: usa corriente y pierde mucho menos.
+circuito; circuito eléctrico | electricidad | Un camino cerrado por el que pasa la corriente, con al menos una fuente, cables y algo que la gaste. En **serie**, uno detrás de otro; en **paralelo**, cada uno por su rama.
+robot | bloques-pid | Una máquina que hace tareas sola: nota lo que pasa con sus **sensores**, decide con un programa y actúa con sus **motores**.
+programa; programa informático; software | informatica-emergente | Las instrucciones que sigue un ordenador, paso a paso. El **hardware** es lo que se puede tocar.
 @ dibujo
 polígono; polígono regular | solidos | Una figura plana y cerrada, de lados rectos. Es regular si todos sus lados y sus ángulos son iguales.
 ángulo | tangencias | La abertura entre dos rectas que se cortan. Recto, 90°; agudo, menos; obtuso, más.
@@ -2330,6 +2390,12 @@ CAD | cad | Dibujo asistido por ordenador. En 2D se dibuja con coordenadas y cap
 croquis; boceto | del-boceto | **Boceto**: la primera idea, rápida y libre. **Croquis**: a mano alzada pero ya con vistas, proporciones y cotas, para poder pasarlo a limpio.
 
 cicloide | tangentes-conicas | La curva que dibuja un punto de una rueda que gira sin resbalar sobre una recta: la huella del reflector de una bici. Si rueda por fuera de otra circunferencia, **epicicloide**; por dentro, **hipocicloide**.
+foco; focos | conicas | Punto fijo que define una cónica. En la elipse, las distancias de cualquier punto a los dos focos suman siempre lo mismo; en la hipérbola, se restan; la parábola tiene uno y una recta, la directriz.
+asíntotas; asíntota | hiperbola-parabola | Las dos rectas que pasan por el centro de la hipérbola y a las que sus ramas se acercan sin tocarlas.
+perpendicular; perpendicularidad | tangencias | Que forma un ángulo recto. En una tangencia, el radio que va al punto de contacto es perpendicular a la recta tangente.
+isométrica | axonometrico | La axonometría con los tres ejes a 120°: las tres caras de un cubo se ven igual y las tres direcciones se reducen lo mismo.
+cajetín; cuadro de rotulación | acotar | El recuadro de una esquina del plano con el título, la escala, la fecha y quién lo ha dibujado.
+rotura; línea de rotura | cortes | Quitar en el dibujo un trozo de una pieza larga e igual, para que quepa, o romper solo una esquina para ver dentro.
 
 @ latin
 declinación; declinaciones | declinaciones | Las terminaciones que toma un nombre según su caso y su número. En latín hay cinco, y se distinguen por el genitivo: -ae, -i, -is, -us, -ei.
@@ -2683,7 +2749,7 @@ virus | evolucion-salud | Un trozo de material genético dentro de una cubierta 
 método científico; hipótesis | metodo-cientifico | Observar, preguntar, proponer una hipótesis, probarla y sacar conclusiones que otros puedan repetir.
 ecosistema; biocenosis; biotopo | ecosistemas | Un lugar (biotopo), los seres vivos que hay en él (biocenosis) y sus relaciones.
 hábitat | relaciones-nicho | Hábitat: dónde vive una especie. Nicho: qué papel tiene, qué come y cuándo.
-nicho ecológico | relaciones-nicho | El papel de una especie en su ecosistema: qué come, cuándo está activa, quién se la come.
+nicho ecológico; nicho | relaciones-nicho | El papel de una especie en su ecosistema: qué come, cuándo está activa, quién se la come.
 mol | mol | Una cantidad: 6,022·10²³ partículas. La masa de un mol, en gramos, es la masa atómica o molecular.
 estaciones; solsticio | dia-estaciones | Hay estaciones porque el eje de la Tierra está inclinado, no por estar más cerca del Sol. Solsticio: el día más largo o el más corto. Equinoccio: día y noche iguales.
 equinoccio | dia-estaciones | Los dos días del año en que el día y la noche duran igual, en marzo y en septiembre.
@@ -2750,6 +2816,9 @@ homeostasis | evolucion-salud | Mantener estable el interior del cuerpo aunque f
 mezcla | materia-reacciones | Varias sustancias juntas que no han reaccionado y se pueden separar. **Homogénea**, o disolución: no se distinguen, como el agua con sal. **Heterogénea**: se ven, como en una ensalada.
 mezcla heterogénea | materia-reacciones | Aquella en la que se distinguen las sustancias, a simple vista o al microscopio: ensalada, granito, agua con aceite.
 mezcla homogénea | materia-reacciones | Aquella en la que no se distinguen las sustancias, ni al microscopio: agua con sal, aire, una aleación. También se llama **disolución**.
+placa; placa tectónica | bordes-placa | Un trozo de la capa rígida de la Tierra. Todas se mueven despacio, y donde se tocan hay terremotos y volcanes.
+ciencia | metodo-cientifico | Una manera de saber cómo es el mundo: se hacen preguntas, se proponen **hipótesis**, se ponen a prueba y otros repiten el resultado. Si aparecen pruebas mejores, cambia.
+aire | clima-riesgos | La mezcla de gases que nos rodea: un 78 % de nitrógeno, un 21 % de oxígeno y, en lo que queda, argón, dióxido de carbono y vapor de agua.
 @ mat
 integral; integrar | integrales | Integrar es lo contrario de derivar. La **indefinida** son todas las funciones cuya derivada es la que te dan, por eso lleva $+C$: $\int 2x\,dx=x^2+C$. La **definida** es un número: si la función es positiva, el área que hay debajo.
 función | funciones | Una regla que da a cada número de entrada uno solo de salida: $f(x)=x^2$ convierte 3 en 9.
@@ -2940,6 +3009,8 @@ los Beatles; the Beatles; Beatles | ruido-repeticion | El grupo de Liverpool que
 Camarón; Camarón de la Isla | jazz-flamenco | Cantaor gaditano (1950-1992), pareja de Paco de Lucía. En *La leyenda del tiempo* (1979) mezcló el flamenco con el *rock* y con poemas de Lorca.
 Paco de Lucía | jazz-flamenco | Guitarrista de Algeciras (1947-2014). Llevó el flamenco hacia el *jazz* e introdujo el **cajón**, que conoció en Perú. *Entre dos aguas* es su pieza más famosa.
 Astor Piazzolla; Piazzolla; tango nuevo | jazz-flamenco | Bandoneonista argentino (1921-1992). Mezcló el tango con el *jazz* y la música clásica: *Libertango*, *Adiós Nonino*.
+música | contestar-musica | El arte de ordenar sonidos y silencios en el tiempo. Se mira la **melodía**, la **armonía**, el **ritmo**, la **textura**, el **timbre** y la **forma**.
+danza; baile; coreografía | danza-historia | El arte de moverse con intención en un espacio y un tiempo, casi siempre con música. La **coreografía** es el orden de los pasos y quien la hace.
 @ movimientos
 performance | arte-efimero | Acción de un artista ante el público. En el *happening*, el público también participa y casi todo se improvisa.
 happening | arte-efimero | Acción artística en la que **el público también participa** y casi todo se improvisa. Kaprow hizo el primero en 1959. En la *performance*, en cambio, actúa el artista.
@@ -3252,6 +3323,8 @@ colores primarios | color | Los que no salen de mezclar otros. Con pintura o tin
 teoría del color | color | El estudio de cómo se mezclan los colores, cómo se relacionan y qué efecto hacen juntos.
 tono; luminosidad; matiz; valor del color | color | **Tono** o matiz: qué color es. **Saturación**: lo vivo o apagado. **Luminosidad** o valor: lo claro u oscuro.
 saturación | color | Lo vivo o lo apagado que es un color.
+volumen | lenguaje-visual | La sensación de bulto en algo plano. Se consigue con luces y sombras que pasan poco a poco de unas a otras.
+abstracción geométrica; geométrica | abstraccion | La de formas exactas y colores planos, como la de **Mondrian** o **Malévich**. La otra, la lírica o expresiva, sale del gesto y la emoción, como en **Kandinsky**.
 @ dibujoartistico
 encajar; encaje; encajado | dibujar-examen | Meter lo que ves en formas sencillas (cajas, óvalos, líneas) antes de los detalles, para que las proporciones y el sitio en el papel salgan bien.
 tipos de línea; línea de contorno | linea-composicion | **De contorno**: marca el borde. **Sensible** o modulada: cambia de grosor y da peso y luz. **De trama**: se repite y crea sombra. **Implícita**: no está dibujada, pero el ojo la completa.
@@ -3291,6 +3364,7 @@ estudio | boceto-final | Dibujo de una parte trabajada a fondo, una mano o una t
 figuración; niveles de iconicidad; iconicidad | dibujo-abstracto | **Iconicidad**: cuánto se parece la imagen a lo real. Una foto tiene mucha; un pictograma, poca; una mancha abstracta, ninguna.
 abstracción | dibujo-abstracto | Quitar lo que se parece a las cosas y quedarse con formas, colores y líneas. Puede ser poca, simplificar una figura, o total.
 figura y fondo | linea-composicion | Lo que se ve delante y lo que queda detrás. El hueco entre las cosas también es una forma: dibujarlo ayuda a acertar con las proporciones.
+color | color-ojo | Lo que el ojo nota según la luz que le llega de una cosa. Tiene tres rasgos: **tono** (rojo, azul), **luminosidad** (claro u oscuro) y **saturación** (vivo o apagado).
 @ diseno
 diseño; qué es el diseño; diferencia entre arte y diseño | proceso-diseno | **Diseñar** es resolver un problema de alguien con una forma, contando con el uso, el coste y cómo se fabrica. El arte puede no servir para nada concreto; el diseño, no.
 metodología proyectual; Bruno Munari; fases del proceso de diseño; proceso de diseño | proceso-diseno | Los pasos para no diseñar a ciegas: definir el problema, buscar información, proponer ideas, elegir, probar con un prototipo, corregir y entregar. **Bruno Munari** los contó con una receta de arroz verde.
@@ -3358,6 +3432,8 @@ Paul Rand | quien-hizo-que | Diseñador gráfico estadounidense (1914-1996). Mar
 Saul Bass | quien-hizo-que | Diseñador estadounidense (1920-1996). Convirtió los títulos de crédito en parte de la película: *Vértigo*, *El hombre del brazo de oro*, *Psicosis*. También hizo carteles y marcas.
 Milton Glaser; I love NY | quien-hizo-que | Diseñador neoyorquino (1929-2020), autor del «I ♥ NY» (1977) y del cartel de Bob Dylan con el pelo de colores.
 Charles y Ray Eames; Eames; Charles Eames; Ray Eames | quien-hizo-que | Matrimonio de diseñadores estadounidenses. Doblaron madera y moldearon plástico para hacer sillas cómodas en serie, como la *Lounge Chair* de 1956.
+función | factores-encargo | Para qué sirve un objeto y cómo se usa. En diseño se mira junto con la forma, los materiales, el precio y a quién va dirigido.
+simetría; composición simétrica | ritmo-peso-color | Repartir lo mismo a los dos lados de un eje. Transmite orden y calma. La asimétrica equilibra pesos distintos y tiene más tensión.
 
 @ expresion
 pigmento; aglutinante; disolvente; componentes de la pintura | tecnicas | **Pigmento**: el polvo que da color. **Aglutinante**: lo que lo pega (aceite, huevo, goma arábiga). **Disolvente**: lo que lo aclara y se evapora (agua, trementina). Cada técnica se define sobre todo por su aglutinante.
@@ -3398,6 +3474,9 @@ derechos de autor; propiedad intelectual; Creative Commons | memoria-derechos | 
 dominio público | memoria-derechos | Una obra que ya puede usar cualquiera, porque han pasado los años de protección: en España, 70 desde la muerte del autor, u 80 si murió antes de diciembre de 1987. Hay que seguir diciendo de quién es.
 conservación de una obra | taller | **Conservar**: evitar el daño controlando luz, humedad y temperatura. **Restaurar**: reparar lo dañado, sin inventar y de forma que se pueda deshacer.
 restauración | taller | **Intervenir** en una obra dañada para que vuelva a leerse. Lo que se añade tiene que poder quitarse y distinguirse de cerca.
+reserva; reservar | elegir-tecnica | Dejar sin pintar una zona para que se vea el blanco del papel. En acuarela es la manera de hacer las luces; se puede tapar con goma de enmascarar.
+estampación en hueco; hueco | hueco | La tinta se queda en los surcos de la plancha y el papel húmedo la saca con la presión del **tórculo**: buril, punta seca, aguafuerte y aguatinta.
+técnicas indirectas | hueco | Las que abren la plancha con **ácido** en vez de a mano. En el aguafuerte se dibuja sobre un barniz y el ácido muerde solo donde lo has quitado.
 @ dibujoaplicado
 tangencia; enlace; punto de tangencia; recta tangente a una circunferencia | aplicado | Dos líneas son **tangentes** si se tocan en un punto sin cortarse. El radio que llega a ese punto es perpendicular a la recta. Si son dos circunferencias, los centros y el punto están en línea.
 óvalo; ovoide; espiral; voluta | ovalo-espiral | **Óvalo**: curva cerrada con dos ejes, hecha con arcos tangentes. **Ovoide**: con forma de huevo, un solo eje. **Espiral**: da vueltas alejándose del centro. **Voluta**: espiral hecha con arcos de varios centros.
@@ -3414,6 +3493,9 @@ coeficiente de reducción | espacio-luces | El número por el que se multiplican
 perspectiva cónica; perspectiva frontal; perspectiva oblicua | conica-sombra | La que se parece a lo que ve el ojo. **Frontal**: una cara paralela al cuadro y un punto de fuga. **Oblicua**: el objeto girado y dos puntos de fuga.
 poliedros regulares; cúpula geodésica; Buckminster Fuller | poliedros-sombras | Los cinco **poliedros regulares** son tetraedro, cubo, octaedro, dodecaedro e icosaedro. Una **cúpula geodésica** sale de partir en triángulos las caras de un icosaedro; la hizo famosa **Buckminster Fuller**.
 corte; sección; rayado de corte; diferencia entre corte y sección | proyecto-aplicado | **Sección**: solo la superficie que toca el plano que corta. **Corte**: esa superficie y lo que se ve detrás. Lo cortado se raya a 45° con línea fina.
+imagen vectorial; vectorial | escala-formatos | La que se guarda como líneas y curvas con sus medidas. Se amplía lo que quieras sin perder nitidez: es la buena para marcas y planos.
+mapa de bits; píxeles | escala-formatos | Una imagen hecha de cuadraditos de color. Es buena para fotos, pero al ampliarla mucho se ven los cuadros.
+vista; vistas; alzado; planta; perfil | ovalo-espiral | Cada dibujo de una pieza mirada de frente a una cara: **alzado**, de frente; **planta**, desde arriba; **perfil**, de lado.
 @ dramatica
 texto principal; texto secundario; acotación; didascalia; réplica | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario** o **acotaciones**: lo que explica el autor (lugar, gestos, luz), casi siempre en cursiva y entre paréntesis. **Réplica**: cada intervención en un diálogo.
 parlamento | del-texto-a-escena | Un texto largo que dice un personaje sin que lo corten.
@@ -3454,6 +3536,7 @@ Molière | generos-dramaticos | Actor y autor francés (1622-1673). Comedias que
 Racine; Jean Racine; Corneille | generos-dramaticos | Los dos grandes de la tragedia francesa del XVII, con las tres unidades. **Racine**: *Fedra*, la pasión que destruye. **Corneille**: *El Cid*, el honor contra el amor.
 Oscar Wilde; Wilde | comedia-drama | Escritor irlandés (1854-1900) de diálogo ingenioso. *La importancia de llamarse Ernesto* se burla de la buena sociedad. Fue a la cárcel por ser homosexual.
 Peter Brook; Brook; el espacio vacío | teatro-moderno | Director inglés (1925-2022). En *El espacio vacío* dice que basta con que alguien cruce un sitio vacío mientras otro lo mira. Montó un *Mahabharata* de nueve horas.
+teatro | del-texto-a-escena | Unas personas representan una historia delante de otras, en vivo. Tiene un **texto**, lo que está escrito, y una **representación**, lo que pasa en escena.
 @ musical
 forma binaria; forma ternaria; rondó; estrofa y estribillo; AB; ABA | analisis | El plano de una pieza. **Binaria**: AB. **Ternaria**: ABA, vuelve el principio. **Rondó**: ABACA, un estribillo entre partes nuevas. Las canciones suelen alternar **estrofa** y **estribillo**, con un puente.
 análisis musical | analisis | Escuchar o leer una pieza y explicar su ritmo, melodía, armonía, textura, timbre, forma y época.
@@ -3517,6 +3600,7 @@ música absoluta | generos-musicales | La que no cuenta nada de fuera: vale por 
 banda sonora | generos-musicales | Todo lo que suena en una película: diálogos, ruidos y música. A menudo se llama así solo a la música.
 derechos de autor en la música; sampling; sampleo; plagio | derechos-musica | Una canción tiene derechos de quien la escribe, de quien la canta y de quien la graba. **Samplear**: usar un trozo de otra grabación; hay que pedir permiso. Aquí los gestiona, entre otras, la **SGAE**.
 SGAE | derechos-musica | Sociedad General de Autores y Editores: cobra por el uso de la música y el teatro de sus socios y se lo reparte. En España hay más entidades como ella.
+bombo; bombo a negras | urbana-jazz | El tambor más grave de la batería, que se toca con el pie. En el *house* y el *techno* suena en todos los tiempos.
 @ coro
 aparato fonador; cómo se produce la voz | voz | Tres partes: el **fuelle** (pulmones y **diafragma**) empuja el aire; los **pliegues vocales**, en la laringe, vibran; los **resonadores** (garganta, boca, nariz) agrandan el sonido, y lengua y labios lo articulan.
 cuerdas vocales; pliegues vocales | voz | Dos pliegues de músculo y mucosa que hay en la laringe. Al hablar se juntan y vibran con el aire: cuanto más estirados, más agudo.
@@ -3556,6 +3640,7 @@ motete; misa; réquiem; espiritual negro; coral | generos-corales | **Motete**: 
 madrigal | generos-corales | Canción **profana** del Renacimiento, a varias voces y casi siempre de amor. La música pinta lo que dice el texto. Monteverdi escribió nueve libros.
 cantata | generos-corales | Obra para voces e instrumentos en varias partes, sin escena. Las de Bach se cantaban en la iglesia cada domingo.
 gospel | generos-corales | Canto religioso de las iglesias negras de Estados Unidos, del siglo XX: solista, coro que responde, palmas e instrumentos.
+dinámica; intensidad | definir-comentar | Lo fuerte o suave que suena la música: de *pianissimo* a *fortissimo*, con *crescendo* y *diminuendo* para pasar poco a poco.
 @ frances
 passé composé; pasado compuesto en francés; diferencia entre passé composé e imparfait; imparfait | verbes | **Passé composé**: lo que pasó y acabó (*j'ai mangé*, *je suis allé*). **Imparfait**: cómo era o lo que se repetía (*il pleuvait*, *j'allais*). En un relato, el primero hace avanzar la historia y el segundo pinta el fondo.
 être o avoir; être ou avoir; verbos con être; accord du participe passé; concordancia del participio | verbes | Casi todos con **avoir**. Con **être**, los de ir y venir (*aller, venir, partir, entrer, sortir, naître, mourir…*) y los pronominales. Con *être*, el participio concuerda con el sujeto: *elle est parti**e***. Con *avoir*, solo si el complemento directo va delante.
