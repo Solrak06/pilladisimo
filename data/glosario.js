@@ -1478,7 +1478,9 @@ cáncer; oncogén; gen supresor de tumores | division | Células que se dividen 
 metástasis | division | Células de un tumor que viajan por la sangre o la linfa y forman tumores en otro sitio.
 tumor | division | Un bulto de células que se dividen sin control. Es **benigno** si se queda en su sitio y **maligno**, un cáncer, si invade otros.
 beta-oxidación; catabolismo de los lípidos; hélice de Lynen | respiracion | En la mitocondria, los ácidos grasos se cortan de dos en dos carbonos y dan acetil-CoA, NADH y FADH₂. Por eso la grasa da más del doble de energía que el azúcar.
-fotosistema; RuBisCO | fotosintesis | **Fotosistema**: clorofila y proteínas que cazan la luz. **Fotólisis**: se rompe el agua y sale oxígeno. **RuBisCO**: la enzima que fija el CO₂; si coge oxígeno, hay **fotorrespiración** y se pierde rendimiento.
+fotosistema; fotosistemas | fotosintesis | Conjunto de clorofila y proteínas de la membrana del tilacoide que caza la luz y suelta electrones muy energéticos. Hay dos y trabajan en serie: primero el **II** y después el **I**.
+RuBisCO | fotosintesis | **RuBisCO**: la enzima que fija el CO₂ en el ciclo de Calvin. Si coge oxígeno en vez de CO₂, hay **fotorrespiración** y se pierde rendimiento.
+biomolécula; biomoléculas; principios inmediatos | biomoleculas | Las moléculas que forman a los seres vivos. **Inorgánicas**: agua y sales minerales. **Orgánicas**, con cadenas de carbono: glúcidos, lípidos, proteínas y ácidos nucleicos.
 fotorrespiración | fotosintesis | Cuando hace calor, la RuBisCO coge oxígeno en vez de CO₂. Se gasta energía y se pierde carbono. Las plantas C4 y CAM casi lo evitan.
 fotólisis del agua | fotosintesis | En la fase luminosa, la luz ayuda a romper el agua: sus electrones reponen los que pierde la clorofila, los protones quedan en el tilacoide y sale el **oxígeno**.
 fotofosforilación | fotosintesis | Fabricar ATP con la energía de la luz, en los tilacoides. Los electrones bombean protones, y al volver mueven la ATP sintasa.
@@ -1957,6 +1959,8 @@ precio medio ponderado | almacen-maduracion | Dos maneras de valorar el almacén
 PMP | almacen-maduracion | Precio medio ponderado. Todo lo del almacén se valora al precio medio, contando cuántas unidades se compraron a cada uno.
 FIFO | almacen-maduracion | Manera de valorar el almacén: sale **primero lo que entró primero**. Lo que queda va al precio de las últimas compras.
 sociedad limitada; SL | formas-juridicas | Empresa cuyos socios solo arriesgan lo que pusieron. El capital se divide en participaciones, que no se venden libremente.
+know-how; saber hacer | formas-juridicas | El **saber hacer** de una empresa: métodos y trucos que ha aprendido trabajando y que no están a la vista. En una franquicia es parte de lo que se paga.
+pagaré; letra de cambio | finanzas | **Pagaré**: papel en el que alguien promete pagar una cantidad en una fecha. **Letra de cambio**: la hace quien va a cobrar, y quien debe la acepta con su firma. Las dos se pueden llevar al banco para cobrar antes, el **descuento**.
 sociedad anónima; SA | formas-juridicas | Empresa con el capital en acciones y un mínimo de 60 000 €. Los socios solo arriesgan lo aportado.
 cooperativa | formas-juridicas | Empresa de sus socios, que deciden con un voto cada uno, pongan lo que pongan.
 empresario individual; autónomo | formas-juridicas | Persona que trabaja por su cuenta y responde de las deudas con todo lo suyo.

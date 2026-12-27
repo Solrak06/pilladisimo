@@ -2825,6 +2825,20 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# onda armonica; que es una onda armonica; ondas armonicas; ecuacion de una onda armonica; que es una onda armonica simple | movimiento-ondulatorio
+La onda más sencilla: cada punto del medio vibra con un **movimiento armónico simple**, así que su dibujo es un seno.
+$$y(x,t)=A\,\text{sen}(\omega t-kx+\varphi_0)$$
+- $A$: la **amplitud**, lo máximo que se aparta.
+- $\omega=\frac{2\pi}{T}$: lo rápido que vibra cada punto.
+- $k=\frac{2\pi}{\lambda}$: el **número de onda**.
+- El signo de $kx$: con menos, va hacia las $x$ positivas; con más, hacia las negativas.
+La onda avanza a $v=\lambda f$, pero el medio no viaja con ella: solo vibra.
+? Qué es el número de onda ; Diferencia entre onda transversal y longitudinal
+# intensidad de una onda; que es la intensidad de una onda; que es la intensidad del sonido; intensidad sonora; como cambia la intensidad con la distancia; por que se oye menos de lejos | sonido
+La **energía que llega cada segundo a cada metro cuadrado**: $I=\frac PS$, en W/m².
+Si la fuente emite igual hacia todos los lados, esa energía se reparte en una esfera: $I=\frac{P}{4\pi r^2}$. Al **doble de distancia**, la **cuarta parte** de intensidad.
+Depende también del cuadrado de la amplitud. El oído la mide a saltos, y por eso se usan los decibelios: $\beta=10\log\frac{I}{I_0}$, con $I_0=10^{-12}$ W/m².
+? Qué es un decibelio ; intensidad a 10 m de una fuente de 5 W
 # como se forma una estrella; como nacen las estrellas; formacion de una estrella; por que brillan las estrellas | cosmologia universo
 1. Una nube de **gas y polvo**, casi todo hidrógeno, se encoge por su propia gravedad.
 2. Al encogerse se calienta.
@@ -3203,7 +3217,7 @@ Va hacia donde hay **menos moles de gas**, para ocupar menos.
 Solo cuentan los gases: los sólidos y los líquidos, no. $K$ no cambia: solo cambia con la temperatura.
 Reducir el volumen es lo mismo que subir la presión.
 ? Qué pasa con el equilibrio si subo la temperatura ; Qué pasa con el equilibrio si añado un catalizador
-# que pasa con el equilibrio si anado un catalizador; un catalizador desplaza el equilibrio; efecto del catalizador en el equilibrio; un catalizador cambia la constante de equilibrio; que le hace un catalizador al equilibrio | le-chatelier cinetica
+# que pasa con el equilibrio si anado un catalizador; un catalizador desplaza el equilibrio; efecto del catalizador en el equilibrio; un catalizador cambia la constante de equilibrio; que le hace un catalizador al equilibrio; que pasa si meto un catalizador en el equilibrio; que pasa si pongo un catalizador en el equilibrio; que pasa si anado un catalizador; anadir un catalizador al equilibrio; un catalizador en el equilibrio | le-chatelier cinetica
 **Nada**: no lo desplaza ni cambia $K$. Acelera igual la reacción directa y la inversa.
 Lo que cambia es el **tiempo**: se llega antes al mismo equilibrio.
 Tampoco cambia $\Delta H$ ni $\Delta G$. Solo baja la energía de activación.
@@ -3573,6 +3587,30 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# por que la meiosis da variabilidad; por que la meiosis produce variabilidad; meiosis y variabilidad; de donde sale la variabilidad genetica; fuentes de variabilidad genetica; causas de la variabilidad genetica; variabilidad genetica; importancia de la meiosis | meiosis mutaciones-evolucion
+Porque ningún gameto sale igual a otro. Hay tres momentos de mezcla:
+1. **Sobrecruzamiento**, en la profase I: los homólogos se cambian trozos.
+2. **Reparto al azar**, en la metafase I: cada pareja se coloca mirando a un lado o al otro. Con 23 parejas son $2^{23}$, más de ocho millones de combinaciones.
+3. **Fecundación**: se juntan dos gametos cualesquiera.
+La meiosis baraja lo que ya hay. Los alelos **nuevos** solo los crea la **mutación**.
+? Qué pasa en la profase I ; Diferencia entre mitosis y meiosis
+# diferencia entre fotosistema i y ii; fotosistema i y ii; fotosistema 1 y 2; diferencia entre fotosistema 1 y 2; diferencia entre el fotosistema i y el ii; que hace el fotosistema ii; que hace el fotosistema i; fotosistema i; fotosistema ii; fotosistema 1; fotosistema 2 | fotosintesis
+Trabajan en serie, y el **II va antes** que el I: los números son por el orden en que se descubrieron.
+| | Fotosistema II | Fotosistema I |
+| Clorofila del centro | P680 | P700 |
+| Repone sus electrones con | El agua, que se rompe y suelta O₂ | Los que llegan del II |
+| Los electrones van | A una cadena que bombea protones, y de ahí sale ATP | Al NADP⁺, que pasa a NADPH |
+En la **fase cíclica** trabaja solo el I: hay ATP, pero ni NADPH ni oxígeno.
+? Qué es el ciclo de Calvin ; Qué es la fotólisis del agua
+# que pasa en la profase i; profase i; profase i de la meiosis; etapas de la profase i; fases de la profase i; leptoteno cigoteno paquiteno diploteno diacinesis; leptoteno; cigoteno; paquiteno; diploteno; diacinesis | meiosis
+Es la fase más larga de la meiosis, y en ella los homólogos **se juntan e intercambian trozos**. Tiene cinco etapas:
+1. **Leptoteno**: los cromosomas se condensan y se ven como hilos.
+2. **Cigoteno**: los homólogos se emparejan. Es la **sinapsis**.
+3. **Paquiteno**: se cruzan e intercambian trozos. Es el **sobrecruzamiento**.
+4. **Diploteno**: empiezan a separarse y quedan unidos por los **quiasmas**, los sitios donde se cruzaron.
+5. **Diacinesis**: se condensan del todo y desaparece la envoltura del núcleo.
+Por ese intercambio, cada gameto lleva una mezcla distinta.
+? Diferencia entre mitosis y meiosis ; Por qué la meiosis da variabilidad
 # que pasa si meto una celula en agua salada; celula en agua salada; que le pasa a una celula en agua salada; celula en agua destilada; que pasa si meto una celula en agua destilada; que le pasa a una celula en agua dulce; globulo rojo en agua; medio hipertonico; medio hipotonico; medio isotonico; hipotonico e hipertonico; diferencia entre hipotonico e hipertonico; plasmolisis; que es la plasmolisis; que es la turgencia | biomoleculas membrana
 Por **ósmosis**, el agua pasa la membrana hacia donde hay más soluto.
 | Medio | Hacia dónde va el agua | Célula animal | Célula vegetal |
@@ -4958,6 +4996,13 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# capital minimo de una sociedad limitada; capital minimo de una sl; capital minimo sociedad limitada; cuanto capital hace falta para una sociedad limitada; capital social minimo; capital minimo; cuanto capital hace falta para crear una empresa | formas-juridicas
+| Sociedad | Capital mínimo |
+| Limitada | **1 €**, desde 2022 |
+| Anónima | **60 000 €**, y al menos el 25 % puesto al empezar |
+Antes la limitada pedía 3000 €, y muchos libros aún lo dicen. Mientras el capital no llegue a esa cifra, tiene que guardar como reserva al menos el 20 % del beneficio.
+Un autónomo no necesita ninguno, pero responde con todo lo suyo.
+? Diferencia entre sociedad limitada y anónima ; Qué es una cooperativa
 # que es amortizar; que es la amortizacion; amortizacion; amortizacion de una maquina; como se calcula la amortizacion; amortizar | contabilidad resultados
 Repartir lo que cuesta una máquina entre los años que va a durar.
 **Ejemplo**: una furgoneta de 20 000 €, con 5 años de vida y sin valor al final. $\dfrac{20000}{5}=4000$ € al año.
@@ -7161,6 +7206,19 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# como se si una funcion es creciente; como se si una funcion crece o decrece; como saber si una funcion es creciente; como saber si una funcion crece; intervalos de crecimiento; como se estudia el crecimiento; como estudiar el crecimiento; crecimiento y decrecimiento; cuando es creciente una funcion; cuando crece una funcion; como se estudia la monotonia | monotonia
+Mirando el **signo de la derivada**: donde $f'$ es positiva, crece; donde es negativa, decrece.
+1. Deriva y resuelve $f'(x)=0$.
+2. Pon en la recta esos puntos y los que no están en el dominio.
+3. En cada trozo, prueba un número cualquiera en $f'$ y apunta el signo.
+Por ejemplo, $f(x)=x^2-4x$: $f'(x)=2x-4$ vale cero en 2. En 0 da $-4$ y en 3 da 2. Decrece hasta 2 y crece desde ahí.
+Se escriben **intervalos de $x$**, no valores de $f$. Y si $f'$ solo se anula en un punto suelto, como en $x^3$, la función sigue creciendo.
+? máximos y mínimos de x^3-3x ; Qué es un punto de inflexión
+# regla de tres; como se hace una regla de tres; que es una regla de tres; regla de tres simple; regla de tres inversa; regla de tres directa; como hago una regla de tres; proporcionalidad directa e inversa | planteamiento
+**Directa**: si una cosa se dobla, la otra también. Tres kilos cuestan 12 €; ¿cuánto cuestan 5? $x=\frac{5\cdot12}{3}=20$ €.
+**Inversa**: si una se dobla, la otra queda en la mitad. Tres personas tardan 12 días; ¿cuánto tardan 6? $x=\frac{3\cdot12}{6}=6$ días.
+Antes de hacer la cuenta, pregúntate si la respuesta tiene que salir **mayor o menor**. Así se ve cuál de las dos es.
+No sirve si la relación no es proporcional: el área de un cuadrado de lado doble es cuatro veces mayor.
 # como se si una integral es por partes o por cambio; como se si es por partes o por cambio de variable; que metodo uso para integrar; como elegir el metodo de integracion; por partes o cambio de variable; diferencia entre integral por partes y por cambio; cuando se usa cambio de variable; cuando se usa la integral por partes; que metodo de integracion uso | tecnicas-integracion integrales
 Mira en este orden:
 1. **¿Es inmediata**, o lo es si la preparas? Potencias, $e^x$, $\frac1x$, senos.
