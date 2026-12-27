@@ -231,6 +231,8 @@ s: Se numera desde el extremo del OH, para que lleve el número más bajo: el OH
 s: En el carbono 3 cuelga un metilo: 3-metilbutan-1-ol.
 clave: Primero el grupo que manda, después la cadena y al final los números.
 caza: Familias | El carbono forma siempre ((cuatro enlaces)). Un hidrocarburo con un enlace doble acaba en [[-ano => -eno => -ano es para los que solo tienen enlaces simples.]] y con uno triple, en ((-ino)). El grupo –COOH es de [[un aldehído => un ácido carboxílico => El aldehído es –CHO, con un solo oxígeno.]]. El grupo –O– entre dos carbonos es de [[un éster => un éter => El éster es –COO–, con dos oxígenos.]]. Si hay un ácido y un alcohol, en el nombre manda ((el ácido)).
+gen: org-nombre
+gen: org-formula
 
 # isomeria
 caso: Cuatro moléculas: but-1-eno, but-2-eno, butan-2-ol y propan-2-ol.
@@ -244,6 +246,8 @@ vf: Mismas piezas
 + El etanol y el dimetil éter son isómeros => Los dos son $\mathrm{C_2H_6O}$. Cambia el grupo funcional: isomería de función.
 - El but-1-eno tiene formas cis y trans => Uno de los carbonos del doble enlace lleva dos hidrógenos iguales.
 - El butano y el metilpropano son isómeros de posición => Son de cadena: cambia el esqueleto, no el lugar de un grupo.
+gen: org-isomero
+gen: org-asimetrico
 
 # reacciones-organicas
 caso: Se añade $\mathrm{HBr}$ al propeno, $\mathrm{CH_3-CH=CH_2}$.
@@ -253,6 +257,7 @@ s: Regla de Markovnikov: el hidrógeno va al carbono que ya tiene más hidrógen
 s: El bromo va al otro, el del centro: $\mathrm{CH_3-CHBr-CH_3}$, 2-bromopropano.
 clave: En la adición, el hidrógeno va al carbono que más tiene. En la eliminación (Saytzeff), sale del que menos tiene.
 caza: Tres reacciones | En una adición ((desaparece el enlace doble)). En una eliminación [[se abre un enlace doble => aparece un enlace doble => Salen dos trozos de carbonos vecinos y entre ellos se forma el doble.]]. Al calentar un alcohol con ácido sulfúrico sale ((agua)) y queda [[un alcano => un alqueno => Es una deshidratación: se forma un enlace doble.]]. Cambiar un H del benceno por un $\mathrm{NO_2}$ es [[una adición => una sustitución => Entra uno y sale otro. El anillo conserva sus enlaces.]].
+gen: org-reaccion
 
 # oxidacion-esteres
 caso: Se calientan ácido etanoico y etanol con unas gotas de ácido sulfúrico. El frasco huele a pegamento.
@@ -266,6 +271,7 @@ vf: Oxidar un alcohol
 + Un alcohol primario puede acabar en ácido carboxílico => Pasa antes por aldehído. Con un oxidante fuerte no se detiene ahí.
 - Al oxidar el propan-2-ol se obtiene propanal => Es un alcohol secundario: da una cetona, la propanona.
 + Un alcohol terciario no se oxida con facilidad => Su carbono no tiene ningún hidrógeno que perder. Habría que romper la cadena.
+gen: org-oxidar
 
 # polimeros
 caso: Una cadena de polietileno tiene una masa molar de 56 000 g/mol. El eteno, $\mathrm{C_2H_4}$, tiene 28 g/mol.

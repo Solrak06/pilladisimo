@@ -21,7 +21,7 @@
   const apartados = () => { const X = (TEMAS[m] || []).find(x => x.id === t), H = window.TOPICS && TOPICS[t]; return [...new Set((X ? X.secciones.map(s => s.titulo || '') : H ? [...H.html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(x => x[1]) : []).map(s => s.replace(/<[^>]+>/g, '').trim()))].filter(s => s.length > 5 && s.length < 46 && !/[$&*]|^Autoeval/.test(s)); };
   function saluda() {
     cabeza(); const T = t && tema(m, t), ap = T ? apartados().slice(0, 3) : [], L = !window.CEREBRO && !ap.length ? [] : ap.length ? [...ap, `Errores típicos: ${T.titulo}`] : CEREBRO.ejemplos(m).slice(0, 4);
-    log.innerHTML = `<div class="hola"><p class="di">${T ? `¿Qué no te cuadra de «${esc(T.titulo)}»?` : m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o busca un examen.'}</p>${L.length ? sugiere(L) : ''}<p class="aut">${aj.ia.tipo === 'no' ? 'Contesta un programa automático, con lo que hay escrito en la web.' : 'Contesta la IA que has conectado, y puede equivocarse. No le des datos personales.'}</p><div class="pj" aria-hidden="true">${PIEZAS.pieza(m || 'lengua')}</div></div>`; if (L.length) PIEZAS.gesto($('.hola .pz', log), 'saluda', 'abierta');
+    log.innerHTML = `<div class="hola"><p class="di">${T ? `¿Qué no te cuadra de «${esc(T.titulo)}»?` : m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o pega el enunciado de un examen.'}</p>${L.length ? sugiere(L) : ''}<p class="aut">${aj.ia.tipo === 'no' ? 'Contesta un programa automático, con lo que hay escrito en la web.' : 'Contesta la IA que has conectado, y puede equivocarse. No le des datos personales.'}</p><div class="pj" aria-hidden="true">${PIEZAS.pieza(m || 'lengua')}</div></div>`; if (L.length) PIEZAS.gesto($('.hola .pz', log), 'saluda', 'abierta');
   }
   log.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) pregunta(b.dataset.q); });
   const baja = el => { const r = el.offsetTop - log.offsetTop - 12; log.scrollTo({ top: Math.min(r, log.scrollHeight), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
@@ -32,11 +32,13 @@
 
   /* ---------- una pregunta ---------- */
   async function pregunta(txt) {
-    txt = String(txt).slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length && !$('.yo', log)) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
+    const todo = String(txt).slice(0, 6000); txt = todo.slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length && !$('.yo', log)) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
     const c0 = ult || {}; let r; try {
       await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), N.conExamen.includes(mq) ? MATES.datos(mq) : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
-      const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, o: c.o, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
+      // un enunciado de examen pegado: si es uno de los resueltos, se dice cuál
+      if (txt.length > 50) try { await cargar('huellas'); const z = await ENUNCIADOS.busca(todo, cargar); if (z) r = ENUNCIADOS.respuesta(z); } catch (e) { console.error(e); }
+      const c = ult || { m, t }; r = r || CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, o: c.o, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
     // un apartado se contesta también con su explicación a fondo y su ejemplo
     // «ponme un ejemplo»: el del apartado del que se habla; a la siguiente, el de otro
@@ -53,7 +55,12 @@
   const pieDe = r => (r.fuentes && r.fuentes.length ? `<p class="fuentes">${r.fuentes.map(f => `<a href="${esc(f.u)}"${/^https:/.test(f.u) ? ' target="_blank" rel="noopener"' : ''}>${esc(f.t)}</a>`).join('')}</p>` : '');
   function pinta(el, r) {
     el.innerHTML = `${r.h.replace(/<(\/?)h4\b/g, '<$1h3')}${r.graf ? '<div class="graf" style="height:220px"><canvas role="img" aria-label="Gráfica de la función"></canvas></div>' : ''}${pieDe(r)}${r.aviso ? `<p class="small muted">${esc(r.aviso)} Te respondo con el temario.</p>` : ''}`;
-    $$('[id]', el).forEach(x => x.removeAttribute('id')); $$('[data-w]', el).forEach(x => x.remove()); formulas(el); if (r.formu) manda(el, r.formu); if (r.sigue && r.sigue.length) el.insertAdjacentHTML('afterend', sugiere(r.sigue.slice(0, 2))); if (r.graf) grafica($('.graf', el), r.graf).catch(e => { console.error(e); $('.graf', el).remove(); });
+    $$('[id]', el).forEach(x => x.removeAttribute('id')); $$('[data-w]', el).forEach(x => x.remove()); formulas(el); if (r.formu) manda(el, r.formu); if (r.esc) dibuja(el, r.esc); if (r.sigue && r.sigue.length) el.insertAdjacentHTML('afterend', sugiere(r.sigue.slice(0, 2))); if (r.graf) grafica($('.graf', el), r.graf).catch(e => { console.error(e); $('.graf', el).remove(); });
+  }
+  // el dibujo de lo que se ha preguntado, debajo de la primera línea: { e: escena, m, t: la lección que trae sus archivos, h: alto }
+  async function dibuja(el, d) {
+    const c = document.createElement('div'); c.className = 'asis-d'; c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<div class="esc-d"></div>'; c.style.setProperty('--k', PIEZAS.color(d.m)); c.firstChild.style.height = d.h + 'px'; $('p', el).after(c);
+    try { await cargar(`lec:${d.m}:${d.t}`); if (!c.isConnected) return; const S = ESC.monta(c.firstChild, d.e, d.m); S.empieza(S.K - 1); } catch (e) { console.error(e); c.remove(); }
   }
   // la fórmula de la respuesta se puede tocar: despejar otra letra y cambiar los datos
   function manda(el, z) {
