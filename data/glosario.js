@@ -288,6 +288,25 @@ in medias res | novela-experimental | Empezar el relato por la mitad de la histo
 prolepsis | novela-experimental | Un salto adelante en el tiempo: se cuenta algo que todavía no ha pasado. Lo contrario es la analepsis o *flashback*.
 corriente de conciencia | novela-experimental | Monólogo interior sin orden ni puntuación, tal como pasan las ideas por la cabeza.
 contrapunto narrativo | novela-experimental | Contar a la vez varias historias que se cortan y se cruzan, como en *La colmena*.
+narrador objetivo; objetivismo; narrador cámara | novela-experimental | Cuenta solo lo que se ve y se oye, como una cámara: no entra en lo que piensan los personajes. Es el de *El Jarama*, de Sánchez Ferlosio.
+Garcilaso; Garcilaso de la Vega | comentario-texto | Poeta y soldado de Toledo, del siglo XVI. Trajo a España el verso y el soneto italianos: amor, naturaleza y melancolía. No entra en el temario de 2.º, pero sus tópicos salen en los comentarios.
+fray Luis de León | comentario-texto | Poeta y profesor de Salamanca (1527-1591). En sus odas busca la paz lejos del ruido: «¡Qué descansada vida!». Pasó casi cinco años preso de la Inquisición por traducir la Biblia.
+san Juan de la Cruz; santa Teresa de Jesús; santa Teresa; mística | comentario-texto | Los dos grandes nombres de la **mística** del siglo XVI: la unión del alma con Dios, contada como un amor. *Cántico espiritual*, de san Juan; *Libro de la vida*, de santa Teresa.
+Miguel de Cervantes; Cervantes; el Quijote; Don Quijote de la Mancha | lit-realismo | Novelista (1547-1616), autor de *Don Quijote de la Mancha* (1605 y 1615), que se considera la primera novela moderna. No entra en el temario de 2.º, pero Galdós y muchos otros parten de él.
+Quevedo; Francisco de Quevedo; conceptismo | comentario-texto | Escritor del Barroco (1580-1645): poesía de amor y de muerte, sátira feroz y *El Buscón*. Maestro del **conceptismo**, que dice mucho con pocas palabras.
+Góngora; Luis de Góngora; culteranismo | generacion-27 | Poeta cordobés del Barroco (1561-1627). Las *Soledades* y el *Polifemo*, de lenguaje difícil y brillante: el **culteranismo**. El homenaje por los trescientos años de su muerte dio nombre a la generación del 27.
+Larra; Mariano José de Larra | lit-realismo | Periodista madrileño del Romanticismo (1809-1837). Sus artículos, como «Vuelva usted mañana», se ríen de los males del país. Los del 98 lo tomaron como maestro.
+Espronceda; José de Espronceda | lit-realismo | Poeta romántico (1808-1842): rebeldía y libertad. «La canción del pirata» y *El estudiante de Salamanca*.
+Pereda; José María de Pereda | lit-realismo | Novelista cántabro del Realismo (1833-1906), conservador. *Peñas arriba* defiende la vida de la montaña frente a la ciudad.
+Blasco Ibáñez; Vicente Blasco Ibáñez | lit-realismo | Novelista valenciano (1867-1928), cercano al Naturalismo: *La barraca*, *Cañas y barro*, *Arroz y tartana*. Se hizo famoso en el mundo con *Los cuatro jinetes del Apocalipsis*.
+Manuel Machado | machado-valle | Poeta sevillano (1874-1947), hermano mayor de Antonio y modernista: *Alma*. Escribió teatro con su hermano, como *La Lola se va a los puertos*.
+Gómez de la Serna | vanguardias | Escritor madrileño (1888-1963) que trajo las vanguardias a España. Inventó la **greguería**, una metáfora con humor en una línea.
+Carlos Arniches; Arniches | lit-teatro-xx | Dramaturgo alicantino (1866-1943). Hizo **sainetes** de Madrid y la «tragedia grotesca», risa y pena juntas, como *La señorita de Trevélez*.
+hermanos Álvarez Quintero; Álvarez Quintero; los hermanos Quintero | lit-teatro-xx | Serafín y Joaquín, sevillanos, autores de comedias amables sobre una Andalucía sin conflictos. Tuvieron mucho éxito a comienzos del XX.
+Javier Cercas | novela-hoy | Novelista (1962), autor de *Soldados de Salamina* (2001), donde un periodista investiga un fusilamiento de la guerra. Mezcla hechos reales y ficción.
+Arturo Pérez-Reverte; Pérez-Reverte | novela-hoy | Novelista de Cartagena (1951) y antes reportero de guerra. *El capitán Alatriste*, *La tabla de Flandes*: aventura, historia e intriga.
+Alfonsina Storni | lit-actual-hispanoamerica | Poeta argentina (1892-1938). Escribe del deseo y de lo que se espera de las mujeres, con ironía: «Tú me quieres blanca».
+Mario Benedetti; Benedetti | boom | Escritor uruguayo (1920-2009) de lenguaje sencillo: *La tregua*, novela de oficina y amor, y poemas como «Táctica y estrategia».
 @ historia
 crisis del petróleo; crisis de 1973; crisis económica de 1973 | economia-franquismo | En 1973 los países exportadores multiplican el precio del petróleo. España, que lo importaba casi todo, pasa del desarrollismo a la inflación y el paro, y muchos emigrantes vuelven. Coincide con el final de la dictadura.
 revolución | cadiz-1812 | Un cambio profundo y rápido en quién manda o en cómo vive una sociedad. La liberal acaba con el Antiguo Régimen; la obrera quiere acabar con el capitalismo.
@@ -442,7 +461,8 @@ cartagineses | raices | De Cartago, en el actual Túnez. Fundaron **Cartago Nova
 griegos en la península | raices | Llegaron a comerciar a la costa de Cataluña y fundaron **Emporion**, hoy Ampurias.
 fenicios | raices | Comerciantes del actual Líbano. Llegaron al sur de la península a por metales y fundaron **Gadir**, hoy Cádiz.
 Al-Ándalus; etapas de Al-Ándalus | al-andalus | El territorio de la Península bajo poder musulmán, de 711 a 1492. Etapas: emirato dependiente, emirato independiente (756), **califato de Córdoba** (929-1031), taifas, almorávides, almohades y **reino nazarí** de Granada.
-Abderramán III; Abderramán I | al-andalus | **Abderramán I** fundó en 756 un emirato que ya no obedecía al califa. **Abderramán III** se proclamó califa en 929: es el momento de más poder de Córdoba. Mandó construir Medina Azahara.
+Abderramán III; Abd al-Rahman III | al-andalus | Se proclamó califa en 929: es el momento de más poder de Córdoba. Mandó construir Medina Azahara.
+Abderramán I; Abd al-Rahman I | al-andalus | Príncipe omeya que escapó de la matanza de su familia en Oriente. En 756 fundó en Córdoba un emirato que ya no obedecía al califa.
 Almanzor | al-andalus | El militar que mandó de verdad en el califato a finales del siglo X. Lanzó decenas de campañas contra los cristianos y saqueó Santiago en 997. Murió en 1002; poco después el califato se rompió en taifas.
 almorávides; almohades; Navas de Tolosa; batalla de las Navas de Tolosa | al-andalus | Dos imperios del norte de África que volvieron a unir Al-Ándalus: los **almorávides**, llamados en 1086 tras la caída de Toledo, y los **almohades**, desde mediados del XII. A estos los derrotó una alianza cristiana en las **Navas de Tolosa** (1212).
 reino nazarí; reino de Granada; nazaríes; conquista de Granada; toma de Granada | al-andalus | El último estado musulmán de la Península (1238-1492). Duró pagando tributos a Castilla. De él queda la Alhambra. Boabdil entregó la ciudad a los Reyes Católicos el 2 de enero de 1492.
@@ -459,7 +479,9 @@ validos | austrias-menores | El hombre de confianza en quien el rey deja el gobi
 Paz de Westfalia; Paz de los Pirineos; guerra de los Treinta Años | austrias-menores | **Westfalia** (1648) cierra la guerra de los Treinta Años: España reconoce la independencia de Holanda. **Pirineos** (1659): cede a Francia el Rosellón. Es el final de su hegemonía en Europa.
 Felipe V | borbones | El primer Borbón (1700-1746). Ganó la Guerra de Sucesión y, con los **Decretos de Nueva Planta**, quitó sus leyes propias a los reinos de la Corona de Aragón.
 Carlos III; Carlos III de España | reformismo-ilustrado | Rey de 1759 a 1788, el modelo del **despotismo ilustrado**: reformas desde arriba. Superó el motín de Esquilache (1766), expulsó a los jesuitas (1767), hizo carreteras, colonias en Sierra Morena y libre comercio con América.
-Jovellanos; Campomanes; ilustrados españoles; Sociedades Económicas de Amigos del País | reformismo-ilustrado | Los que querían reformar España con la razón y la educación. **Jovellanos** escribió el *Informe sobre la Ley Agraria* (1795), que ya propone poner en venta tierras de la Iglesia y los pueblos. Las **Sociedades Económicas** difundían las novedades.
+ilustrados españoles; Sociedades Económicas de Amigos del País | reformismo-ilustrado | Los que querían reformar España con la razón y la educación. **Jovellanos** escribió el *Informe sobre la Ley Agraria* (1795), que ya propone poner en venta tierras de la Iglesia y los pueblos. Las **Sociedades Económicas** difundían las novedades.
+Campomanes | reformismo-ilustrado | Ilustrado y hombre fuerte de Carlos III. Defendió el comercio libre del grano, recortó el poder de la Iglesia y animó a crear las Sociedades Económicas de Amigos del País.
+Jovellanos | reformismo-ilustrado | Ilustrado asturiano (1744-1811), ministro de Carlos IV. En el *Informe sobre la Ley Agraria* (1795) propone poner en venta tierras de la Iglesia y de los pueblos. Goya lo retrató.
 Godoy; Manuel Godoy; Carlos IV | crisis-antiguo-regimen | El favorito de **Carlos IV**. Se alió con Napoleón: derrota de **Trafalgar** (1805) y **Tratado de Fontainebleau** (1807), que dejó entrar a las tropas francesas camino de Portugal.
 Tratado de Fontainebleau | crisis-antiguo-regimen | Acuerdo de octubre de 1807 entre Godoy y Napoleón para repartirse Portugal. Dejó entrar a las tropas francesas en España, y ya no se fueron.
 motín de Aranjuez | crisis-antiguo-regimen | La revuelta de marzo de 1808 que tumbó a Godoy y obligó a Carlos IV a dejar la corona a su hijo, Fernando VII. La animaron nobles y clero contrarios a Godoy.
@@ -473,17 +495,25 @@ primera guerra carlista | isabel-ii | Guerras entre quienes querían de rey a do
 Cabrera | isabel-ii | Ramón Cabrera, el general carlista del Maestrazgo. No aceptó el Convenio de Vergara y resistió hasta 1840.
 Zumalacárregui | isabel-ii | El general que organizó el ejército carlista del norte en la primera guerra. Murió en 1835, herido en el sitio de Bilbao.
 regencia de María Cristina; María Cristina de Borbón; regencias; regencia de Espartero | isabel-ii | Mientras Isabel II era menor: su madre, **María Cristina** (1833-1840), que se apoyó en los liberales contra el carlismo, y el general **Espartero** (1840-1843), que cayó tras bombardear Barcelona.
-Mendizábal; Juan Álvarez Mendizábal; Madoz; Pascual Madoz | constituciones-desamortizacion | Los dos ministros de las grandes desamortizaciones. **Mendizábal** (1836) vendió bienes del clero para pagar la guerra carlista. **Madoz** (1855), también los de los ayuntamientos; fue la mayor.
-Espartero; Narváez; Baldomero Espartero; Ramón María Narváez; espadones | isabel-ii | Los generales que mandaban en política, los **espadones**. **Espartero**, progresista, regente de 1840 a 1843. **Narváez**, moderado, el hombre fuerte de la Década Moderada (1844-1854).
+Madoz; Pascual Madoz | constituciones-desamortizacion | Los dos ministros de las grandes desamortizaciones. **Mendizábal** (1836) vendió bienes del clero para pagar la guerra carlista. **Madoz** (1855), también los de los ayuntamientos; fue la mayor.
+Mendizábal; Juan Álvarez Mendizábal | constituciones-desamortizacion | Político progresista, ministro de Hacienda de Isabel II. En 1836 puso en venta los bienes del clero regular, para pagar la guerra carlista y ganar apoyos.
+Narváez; Ramón María Narváez; espadones | isabel-ii | Los generales que mandaban en política, los **espadones**. **Espartero**, progresista, regente de 1840 a 1843. **Narváez**, moderado, el hombre fuerte de la Década Moderada (1844-1854).
+Espartero; Baldomero Espartero | isabel-ii | General progresista (1793-1879). Firmó el Convenio de Vergara, fue regente de 1840 a 1843 y volvió al Gobierno en el Bienio Progresista (1854-1856).
 Constitución de 1837; Constitución de 1845; diferencia entre la Constitución de 1837 y la de 1845 | constituciones-desamortizacion | **1837**, progresista: soberanía nacional, más derechos y dos cámaras. **1845**, moderada: soberanía compartida del rey y las Cortes, religión católica como única, y voto para muy pocos.
 Bienio Progresista; Vicalvarada; Manifiesto de Manzanares | isabel-ii | De 1854 a 1856, tras la **Vicalvarada**, el golpe de O'Donnell, y el **Manifiesto de Manzanares**. Gobierna Espartero. Dos leyes de 1855: la desamortización de Madoz y la de ferrocarriles.
-Unión Liberal; O'Donnell; Leopoldo O'Donnell | isabel-ii | El partido de centro del general **O'Donnell**, entre moderados y progresistas. Gobernó de 1858 a 1863, con calma, ferrocarriles y guerras fuera, como la de Marruecos.
+Unión Liberal | isabel-ii | El partido de centro del general **O'Donnell**, entre moderados y progresistas. Gobernó de 1858 a 1863, con calma, ferrocarriles y guerras fuera, como la de Marruecos.
+O'Donnell; Leopoldo O'Donnell | isabel-ii | General (1809-1867) que se sublevó en Vicálvaro en 1854 y fundó la **Unión Liberal**, entre moderados y progresistas. Gobernó cinco años seguidos, de 1858 a 1863.
 Prim; Juan Prim; general Prim; Constitución de 1869 | sexenio | **Prim**, general progresista, dirigió la Gloriosa y buscó un rey demócrata. Lo mataron en diciembre de 1870, cuando llegaba Amadeo. La **Constitución de 1869**: soberanía nacional, sufragio universal masculino y muchos derechos.
 Amadeo de Saboya; Amadeo I | sexenio | El rey italiano elegido por las Cortes (1871-1873). Sin Prim, con carlistas, republicanos y una guerra en Cuba en contra, renunció en febrero de 1873.
-Pi i Margall; Castelar; Salmerón; Figueras; presidentes de la Primera República; Emilio Castelar | sexenio | Los cuatro presidentes de 1873. **Figueras**; **Pi i Margall**, federal, al que le estalló el cantonalismo; **Salmerón**, que dimitió por no firmar penas de muerte, y **Castelar**, que gobernó con mano dura. El general Pavía disolvió las Cortes en enero de 1874.
+Pi i Margall; presidentes de la Primera República | sexenio | Los cuatro presidentes de 1873. **Figueras**; **Pi i Margall**, federal, al que le estalló el cantonalismo; **Salmerón**, que dimitió por no firmar penas de muerte, y **Castelar**, que gobernó con mano dura. El general Pavía disolvió las Cortes en enero de 1874.
+Castelar; Emilio Castelar | sexenio | Cuarto y último presidente de la República de 1873, gran orador. Gobernó con mano dura y sin las Cortes. Al perder una votación, el general Pavía las disolvió, en enero de 1874.
+Salmerón | sexenio | Nicolás Salmerón, tercer presidente de la Primera República, en el verano de 1873. Dimitió por no firmar penas de muerte.
+Figueras | sexenio | Estanislao Figueras, primer presidente de la Primera República, de febrero a junio de 1873. Se marchó a París sin avisar.
 Alfonso XII; Martínez Campos; pronunciamiento de Sagunto; Manifiesto de Sandhurst | restauracion | Hijo de Isabel II, rey de 1875 a 1885. Lo trajo el **pronunciamiento de Sagunto** de Martínez Campos, en diciembre de 1874. Con él se cierran la guerra carlista y la primera de Cuba.
 Práxedes Mateo Sagasta | restauracion | El jefe del Partido Liberal en el turno con Cánovas. Con él llegaron la libertad de asociación (1887) y el sufragio universal masculino (1890).
-regionalismo; Lliga Regionalista; Cambó; Francesc Cambó; Prat de la Riba; Mancomunitat | nacionalismos-98 | **Regionalismo**: defender la lengua, la cultura y algo de autogobierno de una región. En Cataluña, las **Bases de Manresa** (1892), la **Lliga** (1901) de **Prat de la Riba** y **Cambó**, y la **Mancomunitat** (1914), que unió las cuatro diputaciones.
+regionalismo; Lliga Regionalista; Mancomunitat | nacionalismos-98 | **Regionalismo**: defender la lengua, la cultura y algo de autogobierno de una región. En Cataluña, las **Bases de Manresa** (1892), la **Lliga** (1901) de **Prat de la Riba** y **Cambó**, y la **Mancomunitat** (1914), que unió las cuatro diputaciones.
+Cambó; Francesc Cambó | nacionalismos-98 | Dirigente de la **Lliga Regionalista** (1876-1947), el catalanismo conservador. En 1917 convocó la Asamblea de Parlamentarios, y fue ministro con Alfonso XIII.
+Prat de la Riba | nacionalismos-98 | Político catalanista (1870-1917), autor de *La nacionalitat catalana*. Fue el primer presidente de la **Mancomunitat**, en 1914.
 Pablo Iglesias; UGT | movimiento-obrero | **Pablo Iglesias** (1850-1925), tipógrafo, fundó el **PSOE** en 1879 y su sindicato, la **UGT**, en 1888. Fue el primer diputado socialista, en 1910.
 anarquismo en España; anarcosindicalismo; FAI | movimiento-obrero | El sindicato anarquista, fundado en Barcelona en 1910. Rechaza la política y confía en la huelga general. Fuerte en Cataluña y Andalucía. La **FAI** (1927) es su ala más dura.
 Joaquín Costa; escuela y despensa | nacionalismos-98 | El gran nombre del **regeneracionismo**. En *Oligarquía y caciquismo* (1901) denuncia el sistema de la Restauración. Su lema: «escuela y despensa».
@@ -497,14 +527,20 @@ Juntas de Defensa; juntas militares; Asamblea de Parlamentarios; huelga general 
 Expediente Picasso | alfonso-xiii | El informe del general Picasso sobre el desastre de Annual (1921). Iba a discutirse en las Cortes y salpicaba a militares y al rey; el golpe de Primo de Rivera llegó antes.
 Somatén; Directorio Civil | primo-de-rivera | Piezas de la dictadura de Primo de Rivera. **Unión Patriótica**: el partido único de hecho. **Somatén**: milicia de civiles armados, extendida a toda España. **Directorio Civil**: el gobierno con ministros civiles, desde 1925.
 Unión Patriótica | primo-de-rivera | El partido que creó Primo de Rivera para apoyar su dictadura. Fue, de hecho, el partido único.
-Manuel Azaña; Azaña; Niceto Alcalá-Zamora; Alcalá-Zamora | segunda-republica | **Azaña** (1880-1940), escritor y político de Acción Republicana: presidente del Gobierno en el bienio reformista y de la República desde mayo de 1936; murió en el exilio. **Alcalá-Zamora**, católico y moderado, fue el primer presidente de la República, hasta 1936.
+Manuel Azaña; Azaña | segunda-republica | **Azaña** (1880-1940), escritor y político de Acción Republicana: presidente del Gobierno en el bienio reformista y de la República desde mayo de 1936; murió en el exilio. **Alcalá-Zamora**, católico y moderado, fue el primer presidente de la República, hasta 1936.
+Niceto Alcalá-Zamora; Alcalá-Zamora | segunda-republica | Republicano católico y moderado (1877-1949), antes monárquico. Presidió la República de diciembre de 1931 a abril de 1936, cuando las Cortes lo destituyeron. Lo sustituyó Azaña.
 Margarita Nelken; voto femenino | reformas-republica | **Clara Campoamor**, del Partido Radical, ganó el debate del 1 de octubre de 1931: las mujeres votan. **Victoria Kent**, también diputada, pedía aplazarlo por miedo a que votaran a la derecha. Se votó por primera vez en 1933.
 Victoria Kent | reformas-republica | Abogada y diputada en 1931, primera directora general de Prisiones. Pidió aplazar el voto femenino por miedo a que favoreciera a la derecha; **Clara Campoamor** defendió lo contrario y ganó.
-Gil Robles; Lerroux; Alejandro Lerroux; bienio radical-cedista; bienio conservador; bienio negro | bienio-frente-popular | De finales de 1933 a febrero de 1936. **Lerroux**, del Partido Radical, gobierna con el apoyo de la CEDA de **Gil Robles**, y se frenan las reformas. Revolución de octubre de 1934 y escándalo del estraperlo.
+bienio radical-cedista; bienio conservador; bienio negro | bienio-frente-popular | De finales de 1933 a febrero de 1936. **Lerroux**, del Partido Radical, gobierna con el apoyo de la CEDA de **Gil Robles**, y se frenan las reformas. Revolución de octubre de 1934 y escándalo del estraperlo.
+Lerroux; Alejandro Lerroux | bienio-frente-popular | Jefe del Partido Radical. Presidió varios gobiernos entre 1933 y 1935 con el apoyo de la CEDA. Lo hundió el escándalo del estraperlo.
+Gil Robles | bienio-frente-popular | Dirigente de la **CEDA**, el partido católico que ganó más escaños en noviembre de 1933. Fue ministro de la Guerra en 1935.
 José Antonio Primo de Rivera; Falange; Falange Española | bienio-frente-popular | Hijo del dictador, fundó en 1933 **Falange**, un partido fascista pequeño. Lo fusilaron en Alicante en noviembre de 1936. Franco usó su figura y su partido.
-Calvo Sotelo; José Calvo Sotelo; Mola; general Mola; golpe de Estado de 1936; alzamiento; golpe del 18 de julio | guerra-civil | **Mola**, «el Director», preparó el golpe. El asesinato del dirigente monárquico **Calvo Sotelo**, el 13 de julio, tras el del teniente Castillo, lo aceleró. Empezó el **17 de julio de 1936** en Melilla. Triunfó en medio país, y de ahí la guerra.
-Largo Caballero; Negrín; Juan Negrín; Francisco Largo Caballero | retaguardias | Los dos jefes de gobierno de la República en guerra, socialistas. **Largo Caballero**, de septiembre de 1936 a mayo de 1937. **Negrín**, hasta el final: «resistir es vencer», con apoyo soviético.
-POUM; hechos de mayo de 1937; Andreu Nin; sucesos de mayo de 1937 | retaguardias | **POUM**: partido marxista contrario a Stalin. En mayo de 1937, en Barcelona, anarquistas y POUM lucharon contra el gobierno y los comunistas. Perdieron; a su líder, **Nin**, lo asesinaron.
+Mola; general Mola; golpe de Estado de 1936; alzamiento; golpe del 18 de julio | guerra-civil | **Mola**, «el Director», preparó el golpe. El asesinato del dirigente monárquico **Calvo Sotelo**, el 13 de julio, tras el del teniente Castillo, lo aceleró. Empezó el **17 de julio de 1936** en Melilla. Triunfó en medio país, y de ahí la guerra.
+Calvo Sotelo; José Calvo Sotelo | guerra-civil | Ministro de Hacienda con Primo de Rivera y dirigente monárquico en las Cortes de la República. Lo asesinaron unos guardias el 13 de julio de 1936, tras la muerte del teniente Castillo. El golpe ya estaba preparado, pero su muerte lo aceleró.
+Negrín; Juan Negrín | retaguardias | Médico y socialista (1892-1956), presidente del Gobierno desde mayo de 1937 hasta el final de la guerra. Su lema era «resistir es vencer», con apoyo soviético.
+Largo Caballero; Francisco Largo Caballero | retaguardias | Dirigente de la UGT y del ala izquierda del PSOE (1869-1946). Ministro de Trabajo de 1931 a 1933 y presidente del Gobierno en guerra, de septiembre de 1936 a mayo de 1937.
+POUM; hechos de mayo de 1937; sucesos de mayo de 1937 | retaguardias | **POUM**: partido marxista contrario a Stalin. En mayo de 1937, en Barcelona, anarquistas y POUM lucharon contra el gobierno y los comunistas. Perdieron; a su líder, **Nin**, lo asesinaron.
+Andreu Nin | retaguardias | Dirigente del **POUM**, un partido marxista contrario a Stalin. Tras los hechos de mayo de 1937 en Barcelona lo detuvieron, y unos agentes soviéticos lo mataron.
 Decreto de Unificación; Fuero del Trabajo | retaguardias | **Decreto de Unificación** (abril de 1937): Franco junta a falangistas y carlistas en un partido único. **Fuero del Trabajo** (1938): prohíbe huelgas y sindicatos libres.
 batalla de Madrid; batalla de Teruel; batalla del Jarama; batalla de Guadalajara | fases-guerra | **Madrid** resiste (invierno de 1936), con el **Jarama** y **Guadalajara** alrededor. **Teruel** (invierno de 1937-38), ida y vuelta. El **Ebro**, de julio a noviembre de 1938, la más larga: la República queda sin fuerzas.
 Ley de Responsabilidades Políticas; represión franquista; Causa General; Valle de los Caídos | franquismo | La ley de febrero de 1939 que castigaba haber apoyado a la República desde 1934. Con otras, como la de represión de la masonería y el comunismo, dio base a fusilamientos, cárcel, multas y despidos.
@@ -516,8 +552,15 @@ cartilla de racionamiento; racionamiento; años del hambre | economia-franquismo
 mercado negro | economia-franquismo | La compra y venta a escondidas en la posguerra, el **estraperlo**: la ración de la cartilla no llegaba y quien podía pagaba mucho más por comer.
 Proceso de Burgos; Comisiones Obreras; oposición al franquismo | oposicion-franquismo | **Contubernio de Múnich** (1962): opositores de dentro y de fuera piden democracia. **Comisiones Obreras**: el sindicato que creció dentro del oficial. **Proceso de Burgos** (1970): juicio a miembros de ETA. **Proceso 1001** (1973): a dirigentes de Comisiones.
 Marcha Verde; Sahara Occidental; Acuerdos de Madrid | transicion | En noviembre de 1975, con Franco muriéndose, Marruecos hizo entrar en el **Sahara español** a unos 350 000 civiles. España lo entregó a Marruecos y Mauritania en los **Acuerdos de Madrid**.
-Juan Carlos I; UCD; Santiago Carrillo; Partido Comunista; legalización del PCE; Torcuato Fernández-Miranda | transicion | **Juan Carlos I**, rey de 1975 a 2014. **UCD**, el partido de centro de Suárez, ganó en 1977 y 1979. **Santiago Carrillo** dirigía el PCE, legalizado el 9 de abril de 1977. **Fernández-Miranda** ideó la Ley para la Reforma Política.
-Felipe González; José María Aznar; Aznar; Zapatero; José Luis Rodríguez Zapatero; Rajoy; Mariano Rajoy; presidentes de la democracia; presidentes del Gobierno | democracia | Presidentes desde 1977: **Suárez**, **Calvo-Sotelo** (1981), **Felipe González** (PSOE, 1982-1996), **Aznar** (PP, 1996-2004), **Zapatero** (PSOE, 2004-2011), **Rajoy** (PP, 2011-2018) y **Pedro Sánchez** (PSOE, desde 2018).
+UCD; Partido Comunista; legalización del PCE | transicion | **Juan Carlos I**, rey de 1975 a 2014. **UCD**, el partido de centro de Suárez, ganó en 1977 y 1979. **Santiago Carrillo** dirigía el PCE, legalizado el 9 de abril de 1977. **Fernández-Miranda** ideó la Ley para la Reforma Política.
+Juan Carlos I | transicion | Rey de 1975 a 2014. Franco lo nombró sucesor en 1969, pero impulsó la democracia. El 23-F defendió la Constitución por televisión. Dejó el trono a su hijo, Felipe VI.
+Santiago Carrillo | transicion | Secretario general del PCE de 1960 a 1982. Su partido fue legal desde el 9 de abril de 1977, aceptó la monarquía y apoyó los Pactos de la Moncloa y la Constitución.
+Torcuato Fernández-Miranda | transicion | Jurista y profesor del rey Juan Carlos. Como presidente de las Cortes ideó la **Ley para la Reforma Política**, que pasó «de la ley a la ley».
+presidentes de la democracia; presidentes del Gobierno | democracia | Presidentes desde 1977: **Suárez**, **Calvo-Sotelo** (1981), **Felipe González** (PSOE, 1982-1996), **Aznar** (PP, 1996-2004), **Zapatero** (PSOE, 2004-2011), **Rajoy** (PP, 2011-2018) y **Pedro Sánchez** (PSOE, desde 2018).
+Rajoy; Mariano Rajoy | democracia | Presidente del Gobierno de 2011 a 2018, con el Partido Popular. Recortes por la crisis y conflicto en Cataluña, con el 155 en 2017. Lo sacó una moción de censura.
+Zapatero; José Luis Rodríguez Zapatero | democracia | Presidente del Gobierno de 2004 a 2011, con el PSOE. Matrimonio entre personas del mismo sexo, Ley de Igualdad, Ley de Memoria Histórica, y la crisis de 2008.
+Aznar; José María Aznar | democracia | Presidente del Gobierno de 1996 a 2004, con el Partido Popular. Con él llegó el euro. Apoyó la guerra de Irak y acabó tras los atentados del 11-M.
+Felipe González | democracia | Presidente del Gobierno de 1982 a 1996, con el PSOE. Con él España entró en la Comunidad Europea (1986), se hizo la reconversión industrial y creció el estado de bienestar.
 11-M; atentados del 11-M; atentado del 11 de marzo; 15-M | democracia | **11-M**: el atentado yihadista en los trenes de Madrid, el 11 de marzo de 2004, con más de 190 muertos. **15-M**: las protestas y acampadas de mayo de 2011 contra la crisis y los partidos.
 movimiento 15-M; indignados | democracia | Las protestas que empezaron el 15 de mayo de 2011 con la acampada en la Puerta del Sol, contra la crisis, los recortes y los dos grandes partidos. De ahí salieron partidos nuevos.
 Ley de Memoria Histórica; fosas comunes | memoria | **Memoria Histórica** (2007): reconoce a las víctimas de la guerra y la dictadura. **Memoria Democrática** (2022): va más lejos; el Estado busca las fosas y se declaran nulas las condenas.
@@ -534,26 +577,80 @@ librecambismo; arancel Figuerola; arancel de 1891 | economia-sociedad-xix | **Li
 Ley de Ferrocarriles; Ley General de Ferrocarriles; ferrocarril en España | industria | La ley de 1855 que lanzó la red, en forma de estrella desde Madrid, con capital francés y un ancho de vía distinto al europeo. La primera línea peninsular, Barcelona-Mataró, es de 1848.
 tartesos; tartesios; Argantonio | raices | **Tartesos**: el Guadalquivir bajo, rico en metales, con el rey Argantonio. **Iberos**: sur y levante, ciudades y escritura, la Dama de Elche. **Celtas**: norte y oeste, castros. **Celtíberos**: en la Meseta, Numancia.
 Dama de Elche | raices | Busto ibero de piedra, de los siglos V o IV a. C., con grandes rodetes a los lados de la cara. Hallado en 1897 y hoy en el Museo Arqueológico Nacional.
-Leovigildo; Recaredo; Recesvinto; III Concilio de Toledo; Liber Iudiciorum; reyes visigodos; Guadalete | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** se hace católico en 589, III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
+Recaredo; Recesvinto; III Concilio de Toledo; Liber Iudiciorum; reyes visigodos; Guadalete | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** se hace católico en 589, III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
+Leovigildo | roma-visigodos | Rey visigodo de 568 a 586. Unió casi toda la península desde Toledo.
 don Rodrigo | roma-visigodos | El último rey visigodo. Perdió la batalla de **Guadalete**, en 711, y los musulmanes ocuparon casi toda la península.
-Abd al-Rahman III; Abd al-Rahman I; emirato independiente; emirato dependiente; Medina Azahara; fitna | al-andalus | **Emirato dependiente** de Damasco, 711-756. **Independiente**, con Abderramán I, 756-929. **Califato**, con Abderramán III, que levanta **Medina Azahara**. **Almanzor** gobierna de hecho y arrasa Santiago en 997; tras él, guerra civil y taifas.
+emirato independiente; emirato dependiente; Medina Azahara; fitna | al-andalus | **Emirato dependiente** de Damasco, 711-756. **Independiente**, con Abderramán I, 756-929. **Califato**, con Abderramán III, que levanta **Medina Azahara**. **Almanzor** gobierna de hecho y arrasa Santiago en 997; tras él, guerra civil y taifas.
 remensas; payeses de remensa; malos usos; irmandiños | reinos-cristianos | **Remensas**: campesinos catalanes atados a la tierra, que se levantan en el siglo XV; la **Sentencia de Guadalupe** (1486) les quita los malos usos a cambio de dinero. **Irmandiños**: revuelta gallega contra los nobles (1467-1469).
 Biga y Busca | reinos-cristianos | Los dos grupos que luchaban por el gobierno de Barcelona en el siglo XV: la Biga, de las familias ricas; la Busca, de mercaderes y artesanos.
 Sentencia Arbitral de Guadalupe | reinos-cristianos | La decisión de Fernando el Católico, en 1486, que libera a los payeses de remensa a cambio de un pago.
-Cristóbal Colón; Colón; Capitulaciones de Santa Fe; descubrimiento de América; viajes de Colón; Leyes de Indias; Bartolomé de las Casas | monarquia-hispanica | Las **Capitulaciones de Santa Fe** (1492) nombran a **Colón** almirante y virrey. Llega el 12 de octubre de 1492. **Encomienda**: indígenas entregados a un colono. **Las Casas** denuncia los abusos; las Leyes Nuevas son de 1542.
-marqués de la Ensenada; Ensenada; catastro de Ensenada; Floridablanca | reformismo-ilustrado | **Ensenada**: ministro de Fernando VI, el **catastro** para cobrar según la riqueza, y la Armada. Con Carlos III, **Campomanes** y **Floridablanca**. **Jovellanos**: *Informe sobre la Ley Agraria*. **Olavide**: colonias en Sierra Morena.
+Capitulaciones de Santa Fe; descubrimiento de América; viajes de Colón; Leyes de Indias | monarquia-hispanica | Las **Capitulaciones de Santa Fe** (1492) nombran a **Colón** almirante y virrey. Llega el 12 de octubre de 1492. **Encomienda**: indígenas entregados a un colono. **Las Casas** denuncia los abusos; las Leyes Nuevas son de 1542.
+Colón; Cristóbal Colón | monarquia-hispanica | El navegante que llegó a América el 12 de octubre de 1492 buscando Asia por el oeste. Los Reyes Católicos lo habían nombrado almirante y virrey en las Capitulaciones de Santa Fe. Hizo cuatro viajes.
+Bartolomé de las Casas | monarquia-hispanica | Dominico que denunció los abusos contra los indígenas y empujó las **Leyes Nuevas** de 1542. En 1552 publicó la *Brevísima relación de la destrucción de las Indias*.
+marqués de la Ensenada; Ensenada; catastro de Ensenada | reformismo-ilustrado | **Ensenada**: ministro de Fernando VI, el **catastro** para cobrar según la riqueza, y la Armada. Con Carlos III, **Campomanes** y **Floridablanca**. **Jovellanos**: *Informe sobre la Ley Agraria*. **Olavide**: colonias en Sierra Morena.
+Floridablanca | reformismo-ilustrado | José Moñino, conde de Floridablanca, secretario de Estado con Carlos III y al principio de Carlos IV. Al estallar la Revolución francesa cerró la frontera a sus ideas.
 Olavide | reformismo-ilustrado | Ilustrado del reinado de Carlos III. Dirigió las colonias de **Sierra Morena**, y la Inquisición lo condenó.
-Fernando VII; reinado de Fernando VII | fernando-vii | Reina de 1814 a 1833. **1814-1820**: vuelve el absolutismo. **1820-1823**: Trienio, tras Riego. **1823-1833**: Década Ominosa. Se pierde casi toda América. La **Pragmática Sanción** deja reinar a su hija Isabel, y Carlos no lo acepta.
+Fernando VII; reinado de Fernando VII | fernando-vii | Rey de 1814 a 1833. **1814-1820**: vuelve el absolutismo. **1820-1823**: Trienio, tras Riego. **1823-1833**: Década Ominosa. Se pierde casi toda América. La **Pragmática Sanción** deja reinar a su hija Isabel, y Carlos no lo acepta.
 María Cristina | isabel-ii | **María Cristina de Borbón**, regente de Isabel II de 1833 a 1840: se apoya en los liberales contra los carlistas. Después, **Espartero** hasta 1843. Otra: **María Cristina de Habsburgo**, regente de Alfonso XIII, 1885-1902.
 María Cristina de Habsburgo | isabel-ii | Viuda de Alfonso XII y regente de 1885 a 1902, hasta la mayoría de edad de su hijo Alfonso XIII. Con ella se pierde Cuba. No es María Cristina de Borbón, la madre de Isabel II.
 Cuba; Filipinas; José Rizal; Grito de Baire; Weyler; Paz de Zanjón | nacionalismos-98 | **Martí** levanta Cuba en 1895, el Grito de Baire; **Rizal** es fusilado en Filipinas en 1896. Explota el ***Maine*** y Estados Unidos entra en 1898: Cavite y Santiago. **Tratado de París**: se pierden Cuba, Puerto Rico, Filipinas y Guam.
 Tratado de París | nacionalismos-98 | El que cierra la guerra con Estados Unidos en diciembre de 1898: España renuncia a **Cuba** y entrega **Puerto Rico, Guam y Filipinas**.
-Estatuto de Cataluña de 1932; Estatuto de Núria; Generalitat; Macià; Companys; Estatuto vasco; estatutos de autonomía de la República | reformas-republica | **Macià** proclama la república catalana el 14 de abril de 1931 y la cambia por la Generalitat. El Estatuto se aprueba en septiembre de 1932. El vasco, ya en guerra, en octubre de 1936. El gallego se votó en junio de 1936 y no llegó a aplicarse.
+Estatuto de Cataluña de 1932; Estatuto de Núria; Generalitat; Estatuto vasco; estatutos de autonomía de la República | reformas-republica | **Macià** proclama la república catalana el 14 de abril de 1931 y la cambia por la Generalitat. El Estatuto se aprueba en septiembre de 1932. El vasco, ya en guerra, en octubre de 1936. El gallego se votó en junio de 1936 y no llegó a aplicarse.
+Macià | reformas-republica | Fundador de Esquerra Republicana. Proclamó la República catalana el 14 de abril de 1931, la cambió por la Generalitat y la presidió hasta que murió, en diciembre de 1933.
+Companys | reformas-republica | Presidente de la Generalitat desde enero de 1934. En octubre de ese año proclamó el Estado catalán dentro de una República federal, y fue a la cárcel. Franco lo mandó fusilar en 1940.
 Sanjurjada; golpe de Sanjurjo; Gil-Robles | bienio-frente-popular | **Sanjurjada**: golpe fallido de agosto de 1932. **Casas Viejas**, enero de 1933: la matanza de campesinos anarquistas que hunde a Azaña. Ganan **Lerroux** y **Gil-Robles**. **Estraperlo**, 1935: ruletas trucadas que acaban con Lerroux.
 escándalo del estraperlo | bienio-frente-popular | En 1935 se supo que gente cercana a **Lerroux** había cobrado por permitir una ruleta trucada, la *Straperlo*. Hundió a su partido, el Radical.
 no intervención; ayuda extranjera en la guerra civil; CTV; oro de Moscú | fases-guerra | Francia y el Reino Unido acuerdan no meterse; Alemania (**Legión Cóndor**) e Italia (**CTV**) ayudan a Franco igualmente. La URSS vende armas a la República, pagadas con el oro del Banco de España. **Brigadas Internacionales**: unos 35 000 voluntarios.
 Tribunal de Orden Público; TOP | oposicion-franquismo | **Responsabilidades Políticas** (1939): castiga haber apoyado a la República desde 1934. **TOP** (1963-1977): juzga delitos políticos. **Proceso de Burgos** (1970), contra ETA. **Proceso 1001** (1973), contra Comisiones Obreras.
 Suárez; Arias Navarro; Carrillo | transicion | **Suárez**, presidente de 1976 a 1981. Con **Fernández-Miranda** saca adelante la Ley para la Reforma Política; legaliza el PCE de **Carrillo** el 9 de abril de 1977 y gana las primeras elecciones, el 15 de junio, con la **UCD**.
+Indalecio Prieto; Prieto | segunda-republica | Dirigente moderado del PSOE (1883-1962). Ministro con la República y durante la guerra, en la que llevó Defensa hasta abril de 1938. Era el rival de Largo Caballero dentro del partido.
+Dolores Ibárruri; la Pasionaria; Pasionaria; no pasarán | guerra-civil | Dirigente comunista (1895-1989), diputada en 1936. Suyo es el «No pasarán» de la guerra. Vivió exiliada en la URSS, presidió el PCE y volvió como diputada en 1977.
+Federica Montseny | retaguardias | Anarquista de la CNT y la FAI (1905-1994). Ministra de Sanidad desde noviembre de 1936 hasta mayo de 1937: la primera ministra de España.
+Buenaventura Durruti; Durruti; columna Durruti | retaguardias | Anarquista de la CNT y la FAI (1896-1936). Mandó una columna de milicianos en Aragón y murió en la defensa de Madrid, en noviembre de 1936.
+Emilio Mola | guerra-civil | El general que preparó el golpe de julio de 1936 desde Pamplona; firmaba como «el Director». Mandó el ejército del norte y murió en un accidente de avión en junio de 1937.
+Queipo de Llano; Gonzalo Queipo de Llano | guerra-civil | El general que se hizo con Sevilla en julio de 1936. En sus charlas por la radio amenazaba y animaba a la represión.
+José Sanjurjo; Sanjurjo; general Sanjurjo | reformas-republica | El general que fracasó con su golpe de agosto de 1932, la **Sanjurjada**. Iba a encabezar el de 1936, pero murió en un accidente de avión el 20 de julio, al salir de Portugal.
+José Millán-Astray; Millán-Astray | guerra-civil | El militar que fundó la Legión en 1920. En 1936 llevaba la propaganda de Franco y se enfrentó con Unamuno en Salamanca, el 12 de octubre.
+Manuel Fraga; Fraga; ley Fraga | transicion | Ministro de Franco: su ley de Prensa es de 1966. Después fundó Alianza Popular, hoy PP, participó en la redacción de la Constitución de 1978 y presidió Galicia de 1990 a 2005.
+Leopoldo Calvo-Sotelo | democracia | Presidente del Gobierno de febrero de 1981 a diciembre de 1982, con la UCD. El 23-F interrumpió la votación que lo elegía. Con él entró España en la OTAN. Era sobrino de José Calvo Sotelo.
+Antonio Tejero; Tejero | democracia | El teniente coronel de la Guardia Civil que asaltó el Congreso el 23 de febrero de 1981. Lo condenaron a treinta años.
+Francisco Serrano; general Serrano; Serrano | sexenio | El general (1810-1885) que ganó la batalla de Alcolea en 1868 y con ella echó a Isabel II. Fue regente hasta que llegó Amadeo, y en 1874, tras el golpe de Pavía, presidió el Gobierno.
+Francisco Pi y Margall; Pi y Margall | sexenio | Republicano federal (1824-1901) y segundo presidente de la Primera República, en junio y julio de 1873. Dimitió al estallar el cantonalismo.
+Eduardo Dato; Dato | alfonso-xiii | Político conservador, tres veces presidente con Alfonso XIII. Mantuvo a España neutral en la Primera Guerra Mundial. Lo mataron unos anarquistas en Madrid, en marzo de 1921.
+conde de Romanones; Romanones | alfonso-xiii | Político liberal, varias veces presidente con Alfonso XIII. En abril de 1931 le aconsejó que se marchara de España.
+Francisco Giner de los Ríos; Giner de los Ríos; Institución Libre de Enseñanza; ILE | restauracion | **Giner de los Ríos** (1839-1915), pedagogo, fundó en 1876 la **Institución Libre de Enseñanza** con otros profesores apartados de la universidad: una escuela sin dogmas, con excursiones y sin aprender de memoria.
+Carlos María Isidro; don Carlos | isabel-ii | El hermano de Fernando VII (1788-1855). No aceptó que reinara Isabel II y pidió el trono para él: de ahí los **carlistas**. Se exilió en 1839, tras el Convenio de Vergara.
+Felipe III | austrias-menores | Rey de 1598 a 1621. Dejó el gobierno en manos de su valido, el duque de Lerma. Firmó una tregua de doce años con Holanda y expulsó a los moriscos.
+Felipe IV | austrias-menores | Rey de 1621 a 1665, con Olivares como valido y Velázquez como pintor. En 1640 se rebelaron Cataluña y Portugal, y en 1648 reconoció la independencia de Holanda.
+duque de Lerma; Lerma | austrias-menores | El valido de Felipe III, el primero de los grandes validos. Se llevó la corte a Valladolid de 1601 a 1606 y se enriqueció repartiendo cargos.
+cardenal Cisneros; Cisneros | monarquia-hispanica | Franciscano (1436-1517), confesor de Isabel la Católica y arzobispo de Toledo. Fundó la Universidad de Alcalá y gobernó Castilla como regente hasta que llegó Carlos I.
+Tomás de Torquemada; Torquemada | monarquia-hispanica | Dominico y primer inquisidor general de Castilla y de Aragón, desde 1483. Fue de los que más empujaron la expulsión de los judíos de 1492.
+don Pelayo; Pelayo; Covadonga; batalla de Covadonga | reinos-cristianos | El noble que se hizo fuerte en Asturias. La tradición pone en **Covadonga**, hacia 722, su victoria sobre los musulmanes y el origen del reino de Asturias.
+Alfonso X; Alfonso X el Sabio | tres-culturas-navarra | Rey de Castilla y León de 1252 a 1284. Reunió a sabios cristianos, judíos y musulmanes para traducir y escribir en castellano. De su corte salen las *Partidas*, la *Estoria de España* y las *Cantigas*, estas en gallego.
+Jaime I; Jaime I el Conquistador; Jaume I | reinos-cristianos | Rey de Aragón de 1213 a 1276. Conquistó Mallorca en 1229 y Valencia en 1238.
+Boabdil | al-andalus | El último rey nazarí de Granada. Entregó la ciudad a los Reyes Católicos el 2 de enero de 1492.
+Tariq; Tariq ibn Ziyad; Muza; batalla de Guadalete | al-andalus | **Tariq** mandaba las tropas que cruzaron el Estrecho en 711 y vencieron a don Rodrigo en **Guadalete**. De su nombre viene Gibraltar, «la montaña de Tariq». **Muza**, su superior, llegó al año siguiente.
+Trajano; emperador Trajano | roma-visigodos | Emperador de Roma de 98 a 117, nacido en Itálica, cerca de Sevilla: el primero que venía de una provincia. Con él el Imperio llegó a su mayor tamaño.
+el Cid; Rodrigo Díaz de Vivar; Cid Campeador | reinos-cristianos | Noble castellano (hacia 1048-1099). Desterrado por Alfonso VI, sirvió al rey musulmán de Zaragoza y conquistó Valencia en 1094. El *Cantar de mio Cid* lo convirtió en leyenda.
+Enrique IV; Enrique IV de Castilla; Juana la Beltraneja | monarquia-hispanica | **Enrique IV** reinó en Castilla de 1454 a 1474. Al morir, su hermana Isabel y su hija **Juana**, a la que llamaban la Beltraneja, se disputaron el trono. Ganó Isabel, en 1479.
+Álvaro de Luna | reinos-cristianos | El hombre de confianza de Juan II de Castilla. Gobernó en su nombre contra los nobles, hasta que el propio rey mandó ejecutarlo en 1453.
+Hernán Cortés; conquista de México | austrias-mayores | Conquistó el Imperio azteca entre 1519 y 1521, con ayuda de pueblos enemigos de los aztecas, como los tlaxcaltecas.
+Francisco Pizarro; Pizarro; Atahualpa; conquista del Perú | austrias-mayores | **Pizarro** conquistó el Imperio inca desde 1532: apresó en Cajamarca a su jefe, **Atahualpa**, y lo mandó matar. Fundó Lima en 1535.
+Juan de Padilla; Padilla; Juan Bravo; Francisco Maldonado; María Pacheco | austrias-mayores | **Padilla, Bravo y Maldonado** dirigían a los comuneros. Perdieron en Villalar y los ejecutaron al día siguiente, en abril de 1521. **María Pacheco**, viuda de Padilla, resistió unos meses más en Toledo.
+Miguel Primo de Rivera; general Primo de Rivera | primo-de-rivera | El general que dio un golpe en septiembre de 1923, con el visto bueno de Alfonso XIII, y gobernó como dictador hasta enero de 1930. Murió en París dos meses después. Era el padre de José Antonio.
+Dámaso Berenguer; general Berenguer; Berenguer; dictablanda | primo-de-rivera | El general que gobernó de enero de 1930 a febrero de 1931, entre la dictadura y la República. Prometió volver a la normalidad tan despacio que a su gobierno lo llamaron la **dictablanda**.
+Joaquín Ruiz-Giménez; Ruiz-Giménez; Cuadernos para el Diálogo | oposicion-franquismo | Ministro de Educación de Franco hasta 1956, cuando las protestas de los estudiantes le costaron el cargo. Después pasó a la oposición, fundó la revista *Cuadernos para el Diálogo* y fue el primer Defensor del Pueblo.
+José Luis López Aranguren; Aranguren | oposicion-franquismo | Filósofo y catedrático de Ética en Madrid. En 1965 perdió la cátedra por apoyar a los estudiantes contra la dictadura.
+Marcelino Camacho | oposicion-franquismo | Sindicalista (1918-2010), uno de los fundadores de Comisiones Obreras. Lo condenaron en el Proceso 1001, y con la democracia fue el primer secretario general del sindicato y diputado del PCE.
+José María Torrijos; Torrijos; general Torrijos; fusilamiento de Torrijos | fernando-vii | El general liberal que quiso levantar el país contra Fernando VII. Lo engañaron, y lo fusilaron con sus compañeros en Málaga en diciembre de 1831. Antonio Gisbert lo pintó.
+Mariana Pineda | fernando-vii | Liberal granadina, ejecutada en 1831 por tener una bandera bordada contra el absolutismo. No delató a nadie. Lorca le dedicó una obra de teatro.
+Agustina de Aragón | crisis-antiguo-regimen | La mujer que disparó un cañón contra los franceses en la defensa de Zaragoza, en 1808. Quedó como símbolo de los sitios.
+Wellington; duque de Wellington; batalla de Arapiles; batalla de Vitoria | crisis-antiguo-regimen | El general británico que mandó a los aliados en la Guerra de la Independencia. Venció en Arapiles (1812) y en Vitoria (1813), y a Napoleón en Waterloo (1815).
+Murat; Joachim Murat; Joaquín Murat | crisis-antiguo-regimen | Mariscal y cuñado de Napoleón. Mandaba a los franceses de Madrid el 2 de mayo de 1808 y ordenó la represión.
+Daoiz y Velarde; Daoiz; Velarde; parque de Monteleón | crisis-antiguo-regimen | Dos capitanes de artillería que se unieron al pueblo el 2 de mayo de 1808, en el parque de Monteleón, en Madrid. Los dos murieron ese día.
+marqués de Esquilache; Esquilache | reformismo-ilustrado | El ministro italiano de Carlos III que quiso acortar las capas y cambiar los sombreros. Con el pan caro, Madrid se amotinó en marzo de 1766, y el rey tuvo que quitarlo.
+Felipe VI; rey de España; rey actual de España | constitucion-1978 | Rey desde junio de 2014, cuando su padre, Juan Carlos I, dejó el trono. Es el jefe del Estado: según la Constitución reina, pero no gobierna.
+primer presidente de la República; primera persona que presidió la República | segunda-republica | De la **Primera** República (1873), Estanislao Figueras. De la **Segunda** (1931-1939), Niceto Alcalá-Zamora, y después Manuel Azaña.
 @ filosofia
 libertad en Sartre; condenados a ser libres; la libertad según Sartre | libertad-beauvoir | No venimos con un guion hecho: siempre elegimos, y no elegir también es elegir. Por eso Sartre dice que estamos «condenados a ser libres». Echarle la culpa a otro es **mala fe**.
 filosofía | presocraticos | Pensar con razones, y no por costumbre, sobre las preguntas más generales: qué hay, qué podemos saber, cómo hay que vivir. La palabra es griega y quiere decir «amor a la sabiduría».
@@ -575,7 +672,7 @@ doxa | platon | La opinión, el conocimiento de lo que se ve y cambia. Se opone 
 dualismo | alma-ciudad | Pensar que hay dos realidades distintas: mundo sensible e inteligible, o cuerpo y alma.
 tripartición del alma; alma tripartita | alma-ciudad | Las tres partes del alma en Platón: razón, ánimo y deseo. La justicia es que cada una haga lo suyo.
 filósofo rey; gobierno de los filósofos | alma-ciudad | La propuesta de Platón: que mande quien conoce el Bien, después de una larga educación.
-hilemorfismo; materia y forma | aristoteles | La teoría de Aristóteles: todo lo físico es materia (de qué está hecho) y forma (qué lo hace ser lo que es).
+hilemorfismo; teoría hilemórfica; materia y forma | aristoteles | La teoría de Aristóteles: todo lo físico es materia (de qué está hecho) y forma (qué lo hace ser lo que es).
 acto y potencia; potencia | aristoteles | Acto es lo que algo ya es; potencia, lo que puede llegar a ser. Cambiar es pasar de la potencia al acto.
 cuatro causas; causa final | aristoteles | Las cuatro respuestas a «¿por qué existe esto?»: de qué está hecho, qué forma tiene, quién lo hizo y para qué.
 sustancia | aristoteles | Lo que existe por sí mismo y sostiene los cambios. Para Aristóteles, este caballo o esta mesa; para Descartes, lo que no necesita de otra cosa para existir.
@@ -786,6 +883,16 @@ premisa | aristoteles | Cada una de las frases de las que parte un razonamiento 
 lógica proposicional | aristoteles | La que une frases con «no», «y», «o», «si… entonces» y comprueba si el razonamiento es válido.
 Academia; Academia de Platón | alma-ciudad | La escuela que Platón fundó en Atenas hacia el 387 a. C., en un jardín dedicado al héroe Academo. Enseñaba filosofía y matemáticas, y Aristóteles estudió allí veinte años. De ella viene la palabra «academia».
 Liceo; Liceo de Aristóteles | etica-aristoteles | La escuela de Aristóteles en Atenas, abierta en el 335 a. C. A sus alumnos los llamaban **peripatéticos**, porque hablaban paseando.
+mundo de la vida; Lebenswelt | frankfurt-arendt | El mundo de cada día, el que vivimos antes de que la ciencia lo mida. **Husserl** dice que la ciencia sale de él y no debe olvidarlo; **Habermas** lo usa para lo que compartimos al hablar.
+Epicuro; epicúreos | helenismo | Filósofo griego (341-270 a. C.) que enseñaba en su casa de Atenas, el Jardín. La felicidad es placer tranquilo: sin dolor en el cuerpo ni miedo en el alma, con pocos deseos y buenos amigos.
+Zenón; Zenón de Citio; Zenón de Elea | estoicos | Hay dos. **Zenón de Citio** (siglos IV y III a. C.) fundó el estoicismo en un pórtico de Atenas, la Stoa. **Zenón de Elea** (siglo V a. C.), discípulo de Parménides, es el de Aquiles y la tortuga.
+Plotino; neoplatonismo | medieval | Filósofo del siglo III. Todo sale de lo **Uno**, como la luz del Sol, y el alma quiere volver a él. Es el neoplatonismo, que influyó mucho en Agustín de Hipona.
+Averroes | tomas-aquino | Filósofo, juez y médico de Córdoba (1126-1198). Comentó a Aristóteles tan a fondo que en Europa lo llamaban «el Comentador». Defendía que la razón y la religión no se contradicen.
+Maimónides | tomas-aquino | Filósofo y médico judío nacido en Córdoba en el siglo XII. Su *Guía de perplejos* une la fe judía y Aristóteles.
+Marco Aurelio | estoicos | Emperador romano del siglo II y filósofo estoico. Escribió para sí mismo las *Meditaciones*: haz lo que te toca y no sufras por lo que no depende de ti.
+Schopenhauer | nietzsche | Filósofo alemán (1788-1860), pesimista. Debajo de todo hay una **voluntad** ciega que nunca se sacia; el arte y la compasión alivian. Nietzsche empezó leyéndolo.
+Feuerbach | ideologia | Filósofo alemán (1804-1872): el ser humano ha inventado a Dios con lo mejor de sí mismo. Marx partió de él, pero le reprochó quedarse en interpretar el mundo.
+Erasmo; Erasmo de Róterdam | renacimiento-ciencia | Humanista holandés (hacia 1466-1536). En *Elogio de la locura* se burla de los clérigos y los poderosos. Pedía una fe más sencilla y sin guerras.
 @ ingles
 present perfect | tenses | *have* + participio. Une pasado y ahora: algo que empezó y sigue («I have lived here for years») o cuyo momento no se dice.
 past simple | tenses | Acción terminada en un momento que se sabe: «I saw her yesterday».
@@ -969,6 +1076,21 @@ sonido | sonido | Una onda de presión que viaja por un medio, como el aire. Es 
 primera ley de Kepler; ley de las órbitas | orbitas | Cada planeta da vueltas al Sol en una elipse, y el Sol no está en el centro: está en un foco.
 segunda ley de Kepler; ley de las áreas; velocidad areolar | orbitas | La línea del Sol al planeta barre áreas iguales en tiempos iguales. Por eso va más deprisa cerca del Sol (perihelio) y más despacio lejos (afelio). Es la conservación del momento angular.
 tercera ley de Kepler; ley de los periodos | orbitas | El cuadrado del periodo es proporcional al cubo del radio medio: $\dfrac{T^2}{r^3}=\dfrac{4\pi^2}{GM}$, igual para todos los que giran alrededor del mismo cuerpo.
+Isaac Newton; Newton | campo-gravitatorio | Científico inglés (1643-1727). En los *Principia* (1687) están las tres leyes del movimiento y la gravitación: la misma fuerza tira de la manzana y de la Luna. También estudió la luz y los colores.
+Coulomb; Charles Coulomb | campo-electrico | Ingeniero francés (1736-1806) que midió con una balanza la fuerza entre dos cargas. De él vienen la **ley de Coulomb** y la unidad de carga, el culombio.
+Ørsted; Oersted | campo-magnetico | Físico danés (1777-1851). En 1820 vio que un cable con corriente movía una brújula: la electricidad crea magnetismo.
+Ampère; André-Marie Ampère | corrientes | Físico francés (1775-1836) que estudió las fuerzas entre corrientes. De él vienen la **ley de Ampère** y el amperio.
+Michael Faraday; Faraday | induccion | Científico inglés (1791-1867), sin apenas estudios. Descubrió la **inducción**, la base de alternadores y transformadores, y las leyes de la electrólisis.
+Maxwell; James Clerk Maxwell | movimiento-ondulatorio | Físico escocés (1831-1879). Reunió la electricidad y el magnetismo en unas pocas ecuaciones, y de ellas salió que la **luz** es una onda electromagnética.
+Hertz; Heinrich Hertz | optica-fisica | Físico alemán (1857-1894). Produjo en el laboratorio las ondas electromagnéticas que Maxwell había previsto. De él viene el hercio.
+Huygens; Christiaan Huygens | optica-fisica | Científico holandés (1629-1695). Defendió que la luz es una **onda**: cada punto del frente es foco de ondas nuevas. También descubrió Titán, la luna de Saturno.
+Snell | optica-fisica | Matemático holandés (1580-1626) que halló la ley de la refracción: $n_1\,\text{sen}\,i=n_2\,\text{sen}\,r$.
+Thomas Young | interferencias | Científico inglés (1773-1829). Con dos rendijas obtuvo franjas claras y oscuras: la luz se comporta como una **onda**.
+Max Planck; Planck | fisica-moderna | Físico alemán (1858-1947). En 1900 supuso que la energía se intercambia en paquetes, los **cuantos**, $E=hf$. Así empieza la física cuántica.
+Marie Curie | fisica-nuclear | Científica polaca (1867-1934) que trabajó en París. Descubrió el polonio y el radio, y es la única persona con el Nobel de Física (1903) y el de Química (1911).
+Henri Becquerel | desintegracion | Físico francés (1852-1908). En 1896 vio que el uranio velaba una placa fotográfica sin luz: había descubierto la **radiactividad**. Compartió el Nobel de 1903 con los Curie.
+Nikola Tesla | alternador | Ingeniero nacido en la actual Croacia (1856-1943), emigrado a Estados Unidos. Impulsó la **corriente alterna** y el motor de inducción. La unidad de campo magnético lleva su nombre.
+Carl Friedrich Gauss | gauss | Matemático alemán (1777-1855). En Física, su teorema relaciona el flujo del campo con la carga encerrada; en Matemáticas, llevan su nombre el método para resolver sistemas y la campana de la normal.
 @ quimica
 ion; catión; anión; iones | iones | Un átomo o un grupo de átomos con carga. Si ha perdido electrones es positivo, un **catión** (Na⁺); si los ha ganado es negativo, un **anión** (Cl⁻).
 ácido; ácidos | acido-base | Una sustancia que cede protones, H⁺. En agua, su pH es menor que 7: el vinagre, el limón.
@@ -1099,6 +1221,17 @@ sólido molecular | fuerzas-solidos | Moléculas unidas entre sí por fuerzas d�
 sólido covalente | fuerzas-solidos | Una red de átomos unidos todos por enlaces covalentes: diamante, cuarzo. Muy duro, funde a temperaturas altísimas y no se disuelve; no conduce, salvo el grafito.
 tipos de sólidos | fuerzas-solidos | Iónicos (sal), de red covalente (diamante), metálicos (cobre) y moleculares (hielo). Cambia lo que une sus piezas.
 grafeno | fuerzas-solidos | Una sola capa de grafito, de un átomo de grosor. Muy fuerte, ligera y buena conductora.
+Thomson; J. J. Thomson; modelo de Thomson | estructura-atomica | Físico inglés (1856-1940) que descubrió el **electrón** en 1897. Imaginó el átomo como una masa positiva con los electrones dentro, como pasas en un bizcocho.
+John Dalton; Dalton; modelo de Dalton | estructura-atomica | Químico inglés (1766-1844). Propuso que la materia está hecha de **átomos** indivisibles, iguales en cada elemento y distintos de un elemento a otro.
+Rutherford; Ernest Rutherford; modelo de Rutherford | estructura-atomica | Físico neozelandés (1871-1937). Al lanzar partículas alfa contra una lámina de oro, algunas rebotaron: el átomo tiene un **núcleo** diminuto y positivo, y casi todo lo demás está vacío.
+Niels Bohr; Bohr | estructura-atomica | Físico danés (1885-1962). En 1913 propuso que el electrón solo puede estar en ciertos niveles de energía, y que emite o absorbe luz al saltar de uno a otro.
+Schrödinger; Erwin Schrödinger; ecuación de Schrödinger | estructura-atomica | Físico austriaco (1887-1961). Su ecuación describe el electrón como una onda y da los **orbitales**: zonas donde es probable encontrarlo.
+Lavoisier; Antoine Lavoisier | estructura-atomica | Químico francés (1743-1794). Midiendo con la balanza vio que en una reacción la **masa no cambia**, y explicó la combustión por el oxígeno. Lo guillotinaron en la Revolución.
+Mendeléiev; Dmitri Mendeléiev; Mendeleev | tabla-periodica | Químico ruso (1834-1907). En 1869 ordenó los elementos por su masa y sus propiedades y dejó huecos para los que faltaban. Hoy se ordenan por número atómico.
+Linus Pauling; Pauling | enlace | Químico estadounidense (1901-1994). De él son la escala de **electronegatividad** y la idea de hibridación. Tiene el Nobel de Química y el de la Paz.
+Avogadro; Amedeo Avogadro | estructura-atomica | Científico italiano (1776-1856): volúmenes iguales de gases, a la misma presión y temperatura, tienen el mismo número de moléculas. Su número son las partículas de un mol, $6{,}022\cdot10^{23}$.
+Svante Arrhenius | cinetica | Químico sueco (1859-1927). Relacionó la velocidad de una reacción con la temperatura, y definió los ácidos como lo que da $\mathrm{H^+}$ en agua.
+Fritz Haber; proceso Haber; proceso de Haber-Bosch | le-chatelier | Químico alemán (1868-1934). Fabricó **amoniaco** con nitrógeno e hidrógeno a mucha presión y con catalizador: de ahí salen los abonos. También dirigió la guerra química alemana en 1915.
 @ biologia
 vacuna de ARN; vacunas de ARN; vacuna de ARN mensajero; vacunas de ARN mensajero | vacunas | No lleva el microbio, sino un ARN mensajero con la receta de una de sus proteínas. Tus células la fabrican, las defensas la reconocen y guardan **memoria**. El ARN se destruye en poco tiempo y no entra en el núcleo.
 neurona; partes de una neurona; dendritas; axón | evolucion | La célula del sistema nervioso. Recibe las señales por las **dendritas**, las junta en el **cuerpo**, donde está el núcleo, y las manda por el **axón** hasta la siguiente. El punto donde se pasan la señal es la **sinapsis**.
@@ -1290,6 +1423,16 @@ rechazo | anticuerpos | Las defensas de quien recibe un trasplante atacan el ór
 hipersensibilidad | anticuerpos | Una respuesta inmunitaria exagerada ante algo inofensivo. La más conocida es la alergia.
 genética | herencia | La parte de la Biología que estudia cómo se heredan los caracteres: qué son los genes, cómo se copian y cómo pasan de padres a hijos.
 enzima alostérica; enzimas alostéricas | enzimas | La que cambia de forma cuando una molécula se une a un sitio distinto del centro activo. Así se enciende o se apaga según lo que la célula necesita: muchas veces la frena el producto final de su propia ruta.
+Charles Darwin; Darwin | evolucion | Naturalista inglés (1809-1882). Tras viajar en el *Beagle*, explicó la evolución por **selección natural** en *El origen de las especies* (1859). Alfred Russel Wallace llegó a la misma idea.
+Gregor Mendel; Mendel | herencia | Monje agustino (1822-1884) que cruzó miles de plantas de guisante en Brno y halló las leyes de la herencia. Las publicó en 1866, y casi nadie les hizo caso hasta 1900.
+Watson y Crick; James Watson; Francis Crick | biomoleculas | En 1953 propusieron la **doble hélice** del ADN, apoyados en las imágenes de rayos X de Rosalind Franklin. Recibieron el Nobel en 1962, con Maurice Wilkins.
+Rosalind Franklin | biomoleculas | Química inglesa (1920-1958). Sus imágenes del ADN con rayos X, como la «Fotografía 51», fueron clave para hallar la doble hélice. Murió antes del Nobel de 1962.
+Louis Pasteur; Pasteur | microbiologia | Químico francés (1822-1895). Demostró que los microbios no salen de la nada, creó la **pasteurización** y la vacuna de la rabia.
+Alexander Fleming; Fleming; penicilina | bacterias | **Fleming** descubrió la **penicilina** en 1928, al ver que un hongo mataba las bacterias de una placa. Es el primer antibiótico de uso común.
+Lynn Margulis | celula | Bióloga estadounidense (1938-2011) que defendió la **endosimbiosis**: mitocondrias y cloroplastos fueron bacterias que se quedaron a vivir dentro de otra célula.
+Severo Ochoa | codigo-genetico | Bioquímico asturiano (1905-1993), Nobel de 1959 por fabricar ARN en el laboratorio. Sus trabajos ayudaron a descifrar el código genético.
+Santiago Ramón y Cajal; Ramón y Cajal; Cajal | celula | Médico navarro (1852-1934), Nobel de 1906. Demostró que el sistema nervioso está hecho de células separadas, las **neuronas**, y las dibujó él mismo.
+Robert Hooke | celula | Científico inglés del siglo XVII. En 1665 miró corcho al microscopio, vio huecos y los llamó «células». La ley de los muelles, $F=kx$, también es suya.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.
@@ -1408,6 +1551,7 @@ estratovolcán | terremotos-volcanes | El de forma de cono, con capas de lava y 
 volcán en escudo; hawaiano | terremotos-volcanes | Ancho y de pendiente suave, porque la lava es **fluida** y corre lejos. Erupciones tranquilas, como en Hawái.
 inundación; llanura de inundación; periodo de retorno | inundaciones | El riesgo que más daños hace en España. **Llanura de inundación**: el terreno que el río ocupa en las crecidas. **Periodo de retorno**: cada cuántos años, de media, se espera una así; no quiere decir que no pueda repetirse antes.
 gota fría; DANA | inundaciones | Aire muy frío en altura que se queda aislado. Si debajo hay aire cálido y húmedo del Mediterráneo, llueve muchísimo en pocas horas. Pasa sobre todo en otoño.
+Beno Gutenberg | capas-fluidas | Sismólogo alemán (1889-1960). Halló la profundidad del núcleo, unos 2900 km, donde está la discontinuidad que lleva su nombre. Con Richter estudió la fuerza de los terremotos.
 @ geografia
 horst; graben; fosa tectónica | formacion-relieve | ***Horst***: el bloque que queda levantado entre dos fallas, como la sierra de Guadarrama. ***Graben*** o **fosa tectónica**: el que queda hundido.
 población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
@@ -1541,7 +1685,8 @@ plano lineal | ciudad | La ciudad crece a los lados de una calle o de un camino.
 plano radiocéntrico | ciudad | Calles que salen de un centro y otras que lo rodean, como el casco de Vitoria.
 plano irregular | ciudad | Calles estrechas y torcidas, sin orden. Es el de los cascos medievales y musulmanes, como el de Toledo.
 plano en cuadrícula | ciudad | Calles rectas que se cortan en ángulo recto. Es fácil de repartir y de recorrer. El Ensanche de Barcelona es el ejemplo.
-ciudad; casco histórico; periferia; área periurbana; partes de una ciudad | ciudad | **Casco**: lo más viejo, calles estrechas. **Ensanche**: cuadrícula del XIX, como el de Cerdà. **Periferia**: polígonos de bloques, barrios obreros e industria. **Periurbana**: donde se mezclan ciudad y campo.
+casco histórico; periferia; área periurbana; partes de una ciudad | ciudad | **Casco**: lo más viejo, calles estrechas. **Ensanche**: cuadrícula del XIX, como el de Cerdà. **Periferia**: polígonos de bloques, barrios obreros e industria. **Periurbana**: donde se mezclan ciudad y campo.
+ciudad | ciudad | Un lugar con muchos habitantes, edificios juntos y gente que trabaja sobre todo en servicios e industria. En España se cuenta como urbano el municipio de más de 10 000 habitantes. Por partes: casco, ensanche, periferia y área periurbana.
 barrio obrero | ciudad | El que se hizo cerca de las fábricas para los trabajadores que llegaban del campo: casas pequeñas y calles con pocos servicios.
 megalópolis | red-urbana | Varias áreas metropolitanas tan juntas que forman una franja urbana enorme, como la de Boston a Washington.
 metrópoli | red-urbana | La ciudad más importante de un territorio, por población, servicios e influencia: Madrid y Barcelona en España.
@@ -1586,6 +1731,11 @@ FEDER; fondos de cohesión; fondos estructurales; Schengen; Brexit; Maastricht |
 Parlamento Europeo | union-europea | Lo eligen los ciudadanos cada cinco años. Aprueba las leyes y el presupuesto junto al Consejo.
 Comisión Europea | union-europea | El órgano de la Unión que propone las leyes y vigila que se cumplan. Está en Bruselas.
 rosa de los vientos | conceptos-clima-agua | El dibujo con los puntos cardinales: norte, sur, este y oeste, y entre ellos noreste, sureste, suroeste y noroeste. Un viento se llama por el sitio del que **viene**: el levante, del este; el poniente, del oeste; la tramontana, del norte.
+pueblo; núcleo rural; municipio rural; núcleo urbano; municipio urbano | vivir-ciudad | Un núcleo pequeño, ligado de siempre al campo. Para contar, el INE llama **rural** al municipio de hasta 2000 habitantes, **semiurbano** hasta 10 000, y **urbano** al que pasa de ahí.
+Köppen; Wladimir Köppen; clasificación de Köppen | clima | Científico ruso-alemán (1846-1940) que ordenó los climas del mundo por temperatura y lluvia, con letras: *Csa* es el mediterráneo de verano caluroso.
+Malthus; Thomas Malthus; malthusianismo | poblacion | Economista inglés (1766-1834). La población crece más deprisa que la comida, así que habrá hambre si no se frena. La mejora del campo y de la industria lo desmintió en Europa.
+Ildefonso Cerdá; Cerdá; Ildefons Cerdà | ciudad | Ingeniero (1815-1876) que proyectó el **ensanche de Barcelona** en 1859: calles en cuadrícula, manzanas con las esquinas cortadas y jardines dentro.
+Arturo Soria; Ciudad Lineal | ciudad | Urbanista madrileño (1844-1920). Su **Ciudad Lineal** era un barrio largo a los lados de una avenida con tranvía, con casas y huertos.
 @ empresa
 marketing; mercadotecnia | cuatro-p | Todo lo que hace una empresa para conocer a sus clientes, ofrecerles lo que quieren y que lo compren. Se resume en las cuatro P: producto, precio, distribución y comunicación.
 empresa | empresa-entorno | Una organización que junta trabajo, dinero y materiales para ofrecer un producto o un servicio, casi siempre para ganar dinero.
@@ -1745,6 +1895,11 @@ economía colaborativa | validar | La que pone en contacto a particulares para c
 
 BEP; break even; punto de equilibrio | produccion | El punto muerto o umbral de rentabilidad: las unidades que hay que vender para no ganar ni perder. Costes fijos entre precio menos coste variable de cada una: $Q=\frac{CF}{P-CV_u}$.
 teletrabajo | contratar | Trabajar fuera de la empresa, casi siempre en casa, con ordenador y conexión. Ahorra viajes y da flexibilidad; a cambio, cuesta más coordinarse y desconectar. En España lo regula la Ley 10/2021.
+Adam Smith; mano invisible | empresa-entorno | Filósofo y economista escocés (1723-1790), autor de *La riqueza de las naciones* (1776). Si cada uno busca su interés, el mercado reparte bien, como llevado por una «mano invisible».
+Keynes; John Maynard Keynes | empresa-entorno | Economista inglés (1883-1946). En una crisis, si nadie gasta, tiene que gastar el Estado para que vuelva el empleo.
+David Ricardo; ventaja comparativa | empresa-entorno | Economista inglés (1772-1823). A cada país le conviene hacer lo que le cuesta menos en comparación y comprar fuera lo demás: la **ventaja comparativa**.
+Henri Fayol; Fayol | direccion-organizacion | Ingeniero francés (1841-1925). Dividió la tarea de dirigir en planificar, organizar, mandar, coordinar y controlar, y dio catorce principios.
+Elton Mayo; experimento de Hawthorne; relaciones humanas | motivacion | Psicólogo australiano (1880-1949). En la fábrica de Hawthorne vio que la plantilla rendía más cuando se sentía atendida y en grupo: la escuela de las **relaciones humanas**.
 
 @ arte
 arte paleolítico; arte prehistórico; pintura rupestre; pinturas de Altamira; arte neolítico | primeras-civilizaciones | **Paleolítico**: animales grandes en el fondo de las cuevas, en rojo, ocre y negro, que aprovechan los bultos de la roca, como en **Altamira**. **Arte levantino**, posterior: figuras pequeñas de un solo color, con personas que cazan y bailan, en abrigos al aire libre.
@@ -1812,7 +1967,9 @@ pop art; arte pop | arte-actual | Arte de los sesenta que usa anuncios, cómic y
 minimalismo; arte conceptual; land art | arte-actual | Minimalismo: formas simples y repetidas. Conceptual: importa la idea. *Land art*: obras hechas en el paisaje.
 hieratismo; ley de la frontalidad | egipto | Figuras rígidas y de frente, sin emoción. En Egipto: cara y piernas de perfil, ojo y hombros de frente.
 kuros; koré | escultura-griega | Estatuas griegas arcaicas de un joven desnudo (kuros) y de una joven vestida (koré), rígidas y con media sonrisa.
-fresco; témpera; óleo | vocabulario-imagen | Fresco: sobre cal húmeda. Témpera: pigmento con huevo. Óleo: con aceite, que seca despacio y permite veladuras.
+óleo | vocabulario-imagen | Fresco: sobre cal húmeda. Témpera: pigmento con huevo. Óleo: con aceite, que seca despacio y permite veladuras.
+témpera | vocabulario-imagen | Pintura de pigmento con huevo. Seca enseguida, queda mate y no deja mezclar mucho. Es la de las tablas medievales.
+fresco | vocabulario-imagen | Pintar con pigmento y agua sobre cal húmeda. Al secar, el color queda dentro del muro. Hay que ir deprisa, por trozos: así está pintada la Capilla Sixtina.
 veladura | vocabulario-imagen | Veladura: capa fina y transparente. Empaste: capa gruesa que se nota.
 empaste | vocabulario-imagen | Capa gruesa de pintura en la que se nota la pincelada, como en Van Gogh.
 mozárabe; mudéjar; arte mudéjar | al-andalus-arte | Mozárabe: de cristianos con influencia andalusí. Mudéjar: ladrillo, yeso y cerámica de tradición islámica en edificios de los reinos cristianos.
@@ -1988,6 +2145,7 @@ Le Corbusier; Villa Saboya; Mies van der Rohe; Pabellón de Barcelona; Frank Llo
 Gropius | arquitectura-xx | Arquitecto alemán (1883-1969). Fundó la **Bauhaus** y diseñó su edificio de Dessau, de hormigón, acero y vidrio.
 Alvar Aalto | arquitectura-xx | Arquitecto finlandés (1898-1976): racionalismo cálido, con madera, ladrillo y curvas. También diseñó muebles.
 Guernica; el Guernica | guernica | Mural de **Picasso**, de 1937, para el pabellón de la República en París. Denuncia el bombardeo de Gernika con figuras rotas y solo blanco, negro y gris. Está en el Museo Reina Sofía.
+Alonso Berruguete | escultura-renacentista | Escultor castellano (hacia 1490-1561), hijo del pintor Pedro. Figuras de madera alargadas y agitadas, como en el retablo de San Benito de Valladolid: *El sacrificio de Isaac*.
 @ tecnologia
 algoritmo | informatica-emergente | Una lista de pasos claros y ordenados que resuelve un problema, como una receta o la manera de dividir a mano. Un programa es un algoritmo escrito para un ordenador.
 transistor | control-digital | Un componente con tres patillas: con una corriente o una tensión pequeña en una se controla otra mayor entre las otras dos. Sirve de interruptor y de amplificador.
@@ -2100,6 +2258,12 @@ cortadura | estructuras | Esfuerzo que hace deslizar una sección sobre la de al
 torsión | estructuras | El esfuerzo que **retuerce** una pieza: el eje de un motor o la llave al girar.
 flexión | estructuras | El esfuerzo que **dobla** una pieza: una viga o una estantería con peso. Por un lado se estira y por el otro se comprime.
 compresión | estructuras | El esfuerzo que **aplasta** y acorta una pieza: el de un pilar.
+Sadi Carnot; Carnot | carnot | Ingeniero francés (1796-1832). En 1824 dijo cuánto puede rendir, como mucho, una máquina térmica: solo depende de la temperatura de los dos focos.
+James Prescott Joule | termicas | Físico inglés (1818-1889). Midió cuánto trabajo equivale a un calor, y con ello que la energía se conserva. De él vienen el julio y el efecto Joule.
+Lord Kelvin | carnot | William Thomson (1824-1907), físico británico que propuso la escala absoluta de temperatura. Su cero son −273,15 °C.
+Thomas Edison; Edison | electricidad | Inventor estadounidense (1847-1931). Hizo práctica la bombilla y abrió en Nueva York una de las primeras centrales, de corriente continua. Compitió con la alterna de Tesla y Westinghouse.
+Alan Turing; Turing; test de Turing | informatica-emergente | Matemático inglés (1912-1954). Ideó en papel la máquina que está debajo de todo ordenador, ayudó a descifrar la Enigma nazi y propuso una prueba para preguntarse si una máquina piensa.
+Ada Lovelace | informatica-emergente | Matemática inglesa (1815-1852). Escribió para la máquina de Babbage, que no llegó a construirse, lo que se considera el primer programa.
 @ dibujo
 polígono; polígono regular | solidos | Una figura plana y cerrada, de lados rectos. Es regular si todos sus lados y sus ángulos son iguales.
 ángulo | tangencias | La abertura entre dos rectas que se cortan. Recto, 90°; agudo, menos; obtuso, más.
@@ -2330,6 +2494,15 @@ educación romana | sociedad-romana | Hasta los 11 años, leer, escribir y conta
 sacerdote romano; vestal; vestales; pontífice máximo; pontífice | sociedad-romana | **Pontífice máximo**: el jefe de la religión. **Vestales**: seis mujeres que cuidan el fuego de Vesta. **Augures**: leen el vuelo de las aves. **Arúspices**: las entrañas de los animales.
 arúspice | sociedad-romana | Adivino de origen etrusco que leía el futuro en las **entrañas** de los animales.
 augur | sociedad-romana | Sacerdote romano que leía la voluntad de los dioses en el **vuelo de las aves**.
+Numa; Numa Pompilio | roma | El segundo rey de Roma, según la leyenda. Se le atribuyen los sacerdotes, el calendario y muchos ritos.
+Mario; Cayo Mario; Sila; Lucio Cornelio Sila | roma | Dos generales enfrentados a comienzos del siglo I a. C. **Mario** abrió el ejército a quienes no tenían tierras. **Sila** marchó con sus tropas sobre Roma, la primera vez que alguien lo hacía, y fue dictador.
+Craso; Pompeyo; primer triunvirato | roma | Con César formaron el **primer triunvirato**, en 60 a. C. **Craso**, muy rico, murió luchando contra los partos. **Pompeyo**, gran general, perdió contra César en Farsalia, en 48 a. C.
+Marco Antonio; Cleopatra; segundo triunvirato; batalla de Accio | roma | **Marco Antonio** gobernó con Octavio y Lépido tras la muerte de César: el segundo triunvirato. Se unió a **Cleopatra**, reina de Egipto. Octavio los venció en **Accio**, en 31 a. C.
+Espartaco | sociedad-romana | Gladiador tracio que encabezó una rebelión de esclavos entre 73 y 71 a. C. Lo venció Craso, que mandó crucificar a miles en la vía Apia.
+los Gracos; Tiberio Graco; Cayo Graco; Gracos | sociedad-romana | Dos hermanos, tribunos de la plebe en el siglo II a. C., que quisieron repartir tierras públicas entre los pobres. Los mataron a los dos.
+Nerón | roma | Emperador de 54 a 68 y alumno de Séneca, al que obligó a matarse. Roma ardió en el año 64, y culpó a los cristianos.
+Adriano; muro de Adriano | roma | Emperador de 117 a 138, de familia de Itálica. Dejó de ampliar el Imperio y lo defendió: suyo es el muro del norte de Britania.
+Plinio el Viejo; Plinio | prosa-latina | Militar y sabio del siglo I. Reunió en su *Historia natural* lo que se sabía del mundo. Murió en el año 79, al acercarse a ver la erupción del Vesubio.
 @ griego
 polis; ciudad-estado | grecia | Una ciudad con su territorio que se gobierna sola: sus leyes, sus dioses, su ejército. Atenas y Esparta son las más conocidas.
 aoristo | perfecto-aoristos | El tiempo del pasado que cuenta la acción entera, como «dije». Se reconoce por el aumento y, a menudo, por *-σα-*.
@@ -2484,6 +2657,8 @@ koiné | alfabeto-declinaciones | El griego común que se habló tras Alejandro 
 eolio | alfabeto-declinaciones | Dialecto griego de Lesbos y su zona. El de los poemas de **Safo**.
 dorio | alfabeto-declinaciones | Dialecto griego de Esparta y del Peloponeso. Lo usan los coros de la tragedia.
 jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En él escribió Heródoto, y es la base del de Homero.
+Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
+Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
 molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que forman la parte más pequeña de una sustancia: dos de hidrógeno y uno de oxígeno, una de agua.
 átomo | materia-reacciones | La parte más pequeña de un elemento. Tiene un núcleo con protones y neutrones, y electrones alrededor. Está casi vacío: si el núcleo fuera una canica, los electrones estarían a cientos de metros.
@@ -2654,6 +2829,13 @@ factorial; combinatoria; número combinatorio | binomial | **Factorial**: $n!=n\
 permutaciones | binomial | Las maneras de ordenar $n$ cosas distintas: $n!$.
 combinaciones | binomial | De cuántas formas se eligen $k$ cosas de $n$ cuando el **orden da igual**: $\dbinom nk=\dfrac{n!}{k!\,(n-k)!}$. Un equipo de 3 entre 8 personas: 56.
 variaciones | binomial | De cuántas formas se eligen $k$ cosas de $n$ cuando el **orden importa**: $\dfrac{n!}{(n-k)!}$. Un podio de 3 entre 8 corredores: 336.
+Leonhard Euler; Euler | derivadas | Matemático suizo (1707-1783), de los que más han escrito. De él vienen el número $e$ y signos que usas a diario, como $f(x)$, $\Sigma$ o $i$.
+Pierre de Fermat; Fermat; último teorema de Fermat | derivadas | Jurista y matemático francés del siglo XVII. Buscaba máximos y mínimos antes de que hubiera derivadas. Su «último teorema», que $x^n+y^n=z^n$ no tiene soluciones enteras positivas si $n>2$, no se demostró hasta los años noventa.
+Bernhard Riemann | definida | Matemático alemán (1826-1866). Definió la integral como el límite de sumas de rectángulos, y estudió espacios curvos que después usó Einstein.
+Thomas Bayes | bayes | Clérigo y matemático inglés del siglo XVIII. Su teorema va hacia atrás: sabiendo lo que ha pasado, qué probabilidad tiene cada causa.
+Bernard Bolzano | teoremas | Matemático y sacerdote de Praga (1781-1848). Su teorema: una función continua que cambia de signo pasa por el cero.
+Michel Rolle | teoremas | Matemático francés (1652-1719). Su teorema: si empiezas y acabas a la misma altura, en algún punto la tangente es horizontal.
+Pierre-Simon Laplace | sucesos | Matemático y astrónomo francés (1749-1827). De él es la regla de casos favorables entre casos posibles.
 @ cs
 media; mediana; media, mediana y moda | muestreo | **Media**: la suma de los datos entre cuántos son. **Mediana**: el que queda en el centro al ordenarlos. **Moda**: el que más se repite. En 1, 2, 2, 3, 7: media 3, mediana 2 y moda 2.
 moda | muestreo | El valor que más se repite.
@@ -2740,7 +2922,7 @@ Francesca Caccini | opera-ballet | Cantante y compositora florentina (1587-hacia
 concerto grosso; suite | barroco-clasicismo | **Suite**: danzas seguidas en el mismo tono. **Concerto grosso**: un grupo pequeño dialoga con la orquesta. **Concierto solista**: un instrumento contra todos, en tres movimientos, rápido, lento y rápido.
 trío sonata | barroco-clasicismo | Pieza barroca para dos instrumentos agudos y bajo continuo. Se llama trío por las tres líneas, aunque toquen cuatro.
 El lago de los cisnes; ballet romántico; Ballets Rusos; Diáguilev; Isadora Duncan; Martha Graham | danza-historia | **Ballet romántico**: puntas y tutú, *Giselle*. **Clásico**: **Petipa** y **Chaikovski**, *El lago de los cisnes*. **Ballets Rusos** de **Diáguilev**: Stravinski, Picasso, Falla. **Danza moderna**: Isadora Duncan, descalza; Martha Graham, contracción y relajación.
-Chaikovski | danza-historia | Compositor ruso (1840-1893) de los tres grandes ballets: *El lago de los cisnes*, *La bella durmiente* y *El cascanueces*.
+Chaikovski; Tchaikovsky; Tchaikovski; Piotr Chaikovski | danza-historia | Compositor ruso (1840-1893) de los tres grandes ballets: *El lago de los cisnes*, *La bella durmiente* y *El cascanueces*.
 danza contemporánea | danza-historia | La que sale de la danza moderna desde mediados del siglo XX: mezcla estilos, usa el suelo y no obliga a contar una historia. Pina Bausch.
 Marius Petipa | danza-historia | Coreógrafo francés (1818-1910) que creó el ballet clásico en San Petersburgo. *La bella durmiente* y, con Ivanov, *El lago de los cisnes*.
 jazz; Louis Armstrong; Miles Davis; improvisación | jazz-flamenco | Nace en Nueva Orleans hacia 1900. **Dixieland**, todos improvisan; **swing**, grandes bandas para bailar (Duke Ellington); **bebop**, rápido y para escuchar (Charlie Parker); **cool**, más tranquilo (Miles Davis).
@@ -2749,6 +2931,15 @@ swing | jazz-flamenco | Jazz de los años treinta para bailar, con grandes banda
 dixieland | jazz-flamenco | El primer jazz, el de Nueva Orleans: grupo pequeño en el que todos improvisan a la vez.
 Duke Ellington | jazz-flamenco | Pianista y director de una de las grandes bandas del *swing* (1899-1974). *Mood Indigo*, *It Don't Mean a Thing*.
 canon; canon musical; imitación; ronda | barroco-clasicismo | Una voz canta la melodía y las demás la repiten igual, entrando una detrás de otra, como en *Frère Jacques*. La **fuga** también imita, pero el tema entra en otros tonos y entre medias hay partes libres.
+Haendel; Georg Friedrich Händel | barroco-clasicismo | Compositor alemán que triunfó en Londres (1685-1759). Óperas y oratorios, como *El Mesías*, el del «Aleluya», y la *Música acuática*.
+Joaquín Turina; Turina | opera-nacionalismos | Compositor sevillano (1882-1949), del nacionalismo español: *La procesión del Rocío*, *Danzas fantásticas*.
+Fanny Mendelssohn | romanticismo-musical | Compositora y pianista alemana (1805-1847), hermana de Felix. Escribió más de 400 obras, sobre todo canciones y piezas para piano; algunas salieron con el nombre de él.
+Guido de Arezzo | edad-media-renacimiento | Monje italiano del siglo XI. Dio nombre a las notas, con las primeras sílabas de un himno (*ut, re, mi…*), y escribió con líneas para leer la altura.
+Elvis Presley; Elvis | ruido-repeticion | Cantante estadounidense (1935-1977) que llevó el *rock and roll* a todo el mundo en los cincuenta, mezclando *blues*, góspel y *country*.
+los Beatles; the Beatles; Beatles | ruido-repeticion | El grupo de Liverpool que cambió el pop en los sesenta: John Lennon, Paul McCartney, George Harrison y Ringo Starr. *Sgt. Pepper's*, *Abbey Road*.
+Camarón; Camarón de la Isla | jazz-flamenco | Cantaor gaditano (1950-1992), pareja de Paco de Lucía. En *La leyenda del tiempo* (1979) mezcló el flamenco con el *rock* y con poemas de Lorca.
+Paco de Lucía | jazz-flamenco | Guitarrista de Algeciras (1947-2014). Llevó el flamenco hacia el *jazz* e introdujo el **cajón**, que conoció en Perú. *Entre dos aguas* es su pieza más famosa.
+Astor Piazzolla; Piazzolla; tango nuevo | jazz-flamenco | Bandoneonista argentino (1921-1992). Mezcló el tango con el *jazz* y la música clásica: *Libertango*, *Adiós Nonino*.
 @ movimientos
 performance | arte-efimero | Acción de un artista ante el público. En el *happening*, el público también participa y casi todo se improvisa.
 happening | arte-efimero | Acción artística en la que **el público también participa** y casi todo se improvisa. Kaprow hizo el primero en 1959. En la *performance*, en cambio, actúa el artista.
@@ -2793,6 +2984,7 @@ coleccionismo | museos-ferias | Reunir obras por gusto, prestigio o inversión. 
 patrimonio; restauración | instituciones-arte | **Patrimonio**: lo que una sociedad decide guardar para los que vienen. **Restaurar**: arreglar sin engañar, de modo que se note y se pueda deshacer. **Expolio**: llevarse obras por la fuerza.
 expolio | instituciones-arte | Llevarse por la fuerza obras de arte de un país o de una persona.
 Nouvelle Vague; neorrealismo; cine de autor | nuevos-lenguajes | **Neorrealismo**: Italia, tras la guerra, calles de verdad y gente sin fama (*Ladrón de bicicletas*). **Nouvelle Vague**: Francia, hacia 1960, cámara al hombro y saltos de montaje; Truffaut, Godard y Agnès Varda.
+orientalismo | del-romanticismo | El gusto del arte europeo del XIX por un Oriente medio imaginado: harenes, mercados y desiertos. *La Grande Odalisque*, de Ingres, y *Mujeres de Argel*, de Delacroix. Edward Said lo criticó en 1978: decía más de Europa que de Oriente.
 @ escenicas
 cuarta pared | corrientes-siglo-xx | La pared imaginaria entre el escenario y el público. Romperla es hablar directamente al que mira.
 distanciamiento; efecto V; teatro épico | corrientes-siglo-xx | La técnica de Brecht: recordar al público que está viendo teatro para que piense en vez de dejarse llevar.
@@ -3018,7 +3210,11 @@ Juan Gris | abstraccion | Pintor madrileño (1887-1927), del Cubismo sintético:
 abstracción; arte abstracto; Mondrian; neoplasticismo; De Stijl | abstraccion | Arte sin cosas reconocibles. **Kandinsky**, color y música. **Malévich**, formas puras. **Mondrian** y **De Stijl**, líneas rectas y colores primarios.
 Kandinsky | abstraccion | Pintor ruso (1866-1944), de los primeros en dejar las cosas y quedarse con color y forma. Lo comparaba con la música.
 Malévich | abstraccion | Pintor nacido en Kiev (1879-1935), de la vanguardia rusa, creador del **suprematismo**: solo formas puras. *Cuadrado negro*, de 1915.
-surrealismo; Magritte; Frida Kahlo; Remedios Varo; Buñuel | surrealismo | Desde 1924, con el manifiesto de **Breton**: el sueño y el inconsciente. **Dalí**, **Magritte**, **Remedios Varo**; en cine, **Buñuel**. **Frida Kahlo** pintó su vida y su dolor, y decía que ella no pintaba sueños.
+surrealismo | surrealismo | Desde 1924, con el manifiesto de **Breton**: el sueño y el inconsciente. **Dalí**, **Magritte**, **Remedios Varo**; en cine, **Buñuel**. **Frida Kahlo** pintó su vida y su dolor, y decía que ella no pintaba sueños.
+Buñuel | surrealismo | Director de cine aragonés (1900-1983). Con Dalí hizo *Un perro andaluz* (1929), y después *Los olvidados*, *Viridiana* y *El discreto encanto de la burguesía*, que ganó el Óscar.
+Remedios Varo | surrealismo | Pintora surrealista nacida en Gerona (1908-1963), exiliada en México. Personajes que viajan en máquinas mágicas: *Creación de las aves*.
+Magritte | surrealismo | Pintor surrealista belga (1898-1967). Cosas normales en sitios imposibles, pintadas con mucha calma: *La traición de las imágenes*, «Esto no es una pipa».
+Frida Kahlo | surrealismo | Pintora mexicana (1907-1954). Pintó su vida, su dolor tras un accidente y México, muchas veces en autorretratos. Decía que no pintaba sueños, sino su propia realidad: *Las dos Fridas*.
 Dalí | surrealismo | Pintor surrealista catalán (1904-1989). Sueños pintados con todo detalle: *La persistencia de la memoria*.
 Bauhaus; Gropius; Marianne Brandt; Anni Albers | bauhaus | Escuela alemana de arte y diseño (1919-1933), fundada por **Gropius** en Weimar. Unir arte, artesanía e industria: objetos sencillos, útiles y en serie. **Marianne Brandt** en metal, **Anni Albers** en tejido. La cerraron los nazis.
 modernismo; Gaudí; Sagrada Familia; art nouveau | diseno-arquitectura | Hacia 1900: curvas, plantas y artesanía en edificios, muebles y carteles. En Barcelona, **Gaudí**: Sagrada Familia, Casa Batlló, Park Güell, con cerámica rota, el *trencadís*.
@@ -3158,6 +3354,10 @@ embalaje | envase | Lo que protege un producto durante el transporte: la caja de
 tetrabrik | envase | Envase de cartón, plástico y aluminio que conserva la leche meses sin frío. Lo ideó la empresa sueca Tetra Pak.
 
 semiótica | diseno-grafico | El estudio de los signos. Un **icono** se parece a lo que nombra; un **índice** lo señala, como el humo al fuego; un **símbolo** vale por acuerdo, como una cruz verde de farmacia.
+Paul Rand | quien-hizo-que | Diseñador gráfico estadounidense (1914-1996). Marcas sencillas que aún se usan, como las de IBM y ABC.
+Saul Bass | quien-hizo-que | Diseñador estadounidense (1920-1996). Convirtió los títulos de crédito en parte de la película: *Vértigo*, *El hombre del brazo de oro*, *Psicosis*. También hizo carteles y marcas.
+Milton Glaser; I love NY | quien-hizo-que | Diseñador neoyorquino (1929-2020), autor del «I ♥ NY» (1977) y del cartel de Bob Dylan con el pelo de colores.
+Charles y Ray Eames; Eames; Charles Eames; Ray Eames | quien-hizo-que | Matrimonio de diseñadores estadounidenses. Doblaron madera y moldearon plástico para hacer sillas cómodas en serie, como la *Lounge Chair* de 1956.
 
 @ expresion
 pigmento; aglutinante; disolvente; componentes de la pintura | tecnicas | **Pigmento**: el polvo que da color. **Aglutinante**: lo que lo pega (aceite, huevo, goma arábiga). **Disolvente**: lo que lo aclara y se evapora (agua, trementina). Cada técnica se define sobre todo por su aglutinante.
@@ -3235,7 +3435,10 @@ entremés | tipos-personajes | Pieza cómica corta que se hacía entre acto y ac
 Ramón de la Cruz | tipos-personajes | El autor de sainetes del siglo XVIII (1731-1794): piezas cortas y cómicas con la gente de Madrid. *Manolo*, *El Rastro por la mañana*.
 personaje tipo; personaje plano; personaje redondo; arquetipo | tipos-personajes | **Tipo**: representa un oficio o un vicio (el avaro). **Plano**: un solo rasgo y no cambia. **Redondo**: complejo, cambia. **Arquetipo**: el modelo de siempre, como el héroe.
 Lope de Vega; Arte nuevo de hacer comedias; comedia nueva; comedia nacional; Fuenteovejuna | teatro-espanol | **Lope** (1562-1635) cambia el teatro: tres actos, verso, risa y pena juntas, sin las tres unidades y con la honra de tema. Lo explica en el *Arte nuevo de hacer comedias* (1609). *Fuenteovejuna*, *El caballero de Olmedo*.
-Calderón de la Barca; La vida es sueño; Tirso de Molina; Don Juan Tenorio; José Zorrilla | siglo-de-oro-romanticismo | **Calderón** (1600-1681): *La vida es sueño*, *El alcalde de Zalamea*. A **Tirso de Molina** se atribuye *El burlador de Sevilla*, el primer don Juan; **Zorrilla** lo salva por amor en *Don Juan Tenorio* (1844).
+La vida es sueño; Don Juan Tenorio | siglo-de-oro-romanticismo | **Calderón** (1600-1681): *La vida es sueño*, *El alcalde de Zalamea*. A **Tirso de Molina** se atribuye *El burlador de Sevilla*, el primer don Juan; **Zorrilla** lo salva por amor en *Don Juan Tenorio* (1844).
+Tirso de Molina | siglo-de-oro-romanticismo | Fraile y dramaturgo del Barroco (1579-1648), discípulo de Lope. Se le atribuye *El burlador de Sevilla*, el primer don Juan.
+José Zorrilla | siglo-de-oro-romanticismo | Poeta y dramaturgo romántico de Valladolid (1817-1893). *Don Juan Tenorio* (1844) se sigue representando cada noviembre.
+Calderón de la Barca | siglo-de-oro-romanticismo | Dramaturgo del Barroco (1600-1681). *La vida es sueño*, sobre la libertad y el destino, y *El alcalde de Zalamea*, sobre el honor de un labrador.
 Valle-Inclán; esperpento; Luces de bohemia; Lorca; La casa de Bernarda Alba; Bodas de sangre | teatro-siglo-xx | **Valle-Inclán** (1866-1936) inventa el **esperpento**: deformar para que se vea la verdad, en *Luces de bohemia*. **Lorca** (1898-1936), deseo contra norma: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba*.
 Buero Vallejo; Historia de una escalera; Angélica Liddell; Juan Mayorga; teatro actual | teatro-siglo-xx | **Buero Vallejo**: *Historia de una escalera* (1949), tres generaciones que no salen de la escalera. **Mayorga**: *El chico de la última fila*. **Angélica Liddell**: textos y cuerpo al límite.
 Alfonso Sastre | teatro-siglo-xx | Dramaturgo madrileño (1926-2021), del teatro social y comprometido. *Escuadra hacia la muerte*, prohibida en 1953.
@@ -3247,6 +3450,10 @@ bunraku; kabuki | absurdo-bunraku | Japón. **Bunraku**: grandes muñecos, tres 
 teatro nō | absurdo-bunraku | Teatro japonés del siglo XIV: máscara, movimientos lentísimos, coro y música. Casi todo se sugiere.
 teatro oriental | absurdo-bunraku | El de Asia, muy codificado: nō, kabuki y bunraku en Japón, kathakali en India y ópera de Pekín en China. Gesto, máscara o maquillaje dicen más que el decorado.
 dramaturgia; dramaturgo; adaptación | escribir-escena | **Dramaturgia**: el arte de escribir teatro y también el trabajo de preparar un texto para la escena. **Adaptar**: pasar al teatro una novela, o acortar y acercar un clásico.
+Molière | generos-dramaticos | Actor y autor francés (1622-1673). Comedias que se ríen de un defecto: *Tartufo*, el hipócrita; *El avaro*; *El enfermo imaginario*, en cuya cuarta función se puso malo y murió esa noche.
+Racine; Jean Racine; Corneille | generos-dramaticos | Los dos grandes de la tragedia francesa del XVII, con las tres unidades. **Racine**: *Fedra*, la pasión que destruye. **Corneille**: *El Cid*, el honor contra el amor.
+Oscar Wilde; Wilde | comedia-drama | Escritor irlandés (1854-1900) de diálogo ingenioso. *La importancia de llamarse Ernesto* se burla de la buena sociedad. Fue a la cárcel por ser homosexual.
+Peter Brook; Brook; el espacio vacío | teatro-moderno | Director inglés (1925-2022). En *El espacio vacío* dice que basta con que alguien cruce un sitio vacío mientras otro lo mira. Montó un *Mahabharata* de nueve horas.
 @ musical
 forma binaria; forma ternaria; rondó; estrofa y estribillo; AB; ABA | analisis | El plano de una pieza. **Binaria**: AB. **Ternaria**: ABA, vuelve el principio. **Rondó**: ABACA, un estribillo entre partes nuevas. Las canciones suelen alternar **estrofa** y **estribillo**, con un puente.
 análisis musical | analisis | Escuchar o leer una pieza y explicar su ritmo, melodía, armonía, textura, timbre, forma y época.

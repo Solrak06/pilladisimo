@@ -4015,7 +4015,7 @@ Pídeme los de un verbo: «phrasal verbs con get».
 # phrasal verbs break; phrasal verb con break | phrasal-verbs
 - **break down**: averiarse; echarse a llorar. **break up**: romper una relación. **break into**: entrar a robar.
 - **break out**: estallar una guerra o un fuego. **break in**: entrar por la fuerza.
-# linkers; linkers en ingles; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; connectors; connectors para el writing; conectores para el writing | writing
+# linkers; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; connectors; connectors para el writing; conectores para el writing | writing
 | Para | Linkers | Detrás |
 | Añadir | moreover, in addition, besides | Coma |
 | Oponer | however, nevertheless, on the other hand | Coma |
@@ -4195,7 +4195,7 @@ Al acabar, repasa tres cosas: concordancias, acentos y tiempos.
 - **Estar de acuerdo**: *Je suis d'accord avec, il est vrai que.*
 - **No estarlo**: *Je ne suis pas d'accord, au contraire.*
 - **Matizar**: *D'une part… d'autre part, il est possible que* + subjonctif.
-# y y en en frances; pronombre y; pronombre en en frances; cuando se usa y y en; pronoms y et en | pronoms-ecrit
+# y y en en frances; pronombre y; pronombre en en frances; cuando se usa y y en; pronoms y et en; pronoms y en; les pronoms y et en | pronoms-ecrit
 - ***Y***: un lugar o «a algo». *Tu vas à Paris? J'**y** vais. Je pense à l'examen: j'**y** pense.*
 - ***En***: una cantidad o «de algo». *Tu veux du pain? J'**en** veux. Il parle de son travail: il **en** parle.*
 Van delante del verbo. En imperativo afirmativo, detrás: *Vas-y! Prends-en!*
@@ -4217,7 +4217,7 @@ Choisis **tu** ou **vous** à la première ligne et n'en change plus.
 | Dativ | dem, einem | der, einer | dem, einem | den … -n |
 | Genitiv | des … -s, eines | der, einer | des … -s, eines | der |
 Nominativ es el sujeto; Akkusativ, el complemento directo; Dativ, el indirecto; Genitiv, «de».
-# cuando se usa dativo en aleman; preposiciones con dativo; preposiciones en aleman; preposiciones con acusativo; dativo en aleman; preposiciones alemanas | praepositionen kasus
+# cuando se usa dativo en aleman; dativ prapositionen; prapositionen mit dativ; prapositionen; preposiciones con dativo; preposiciones en aleman; preposiciones con acusativo; dativo en aleman; preposiciones alemanas | praepositionen kasus
 - **Siempre dativo**: aus, bei, mit, nach, seit, von, zu.
 - **Siempre acusativo**: durch, für, gegen, ohne, um.
 - **Las dos**: an, auf, hinter, in, neben, über, unter, vor, zwischen. Dativo si está quieto (*wo?*), acusativo si va hacia un sitio (*wohin?*).
@@ -5901,7 +5901,7 @@ La raíz del futuro más **-ei, -esti, -ebbe, -emmo, -este, -ebbero**: *parlerei
 | Causa | porque, visto que, já que |
 | Consecuencia | por isso, portanto, logo |
 | Cerrar | por fim, em conclusão, em suma |
-# cuando se usa el conjuntivo; conjuntivo; subjuntivo en portugues; conjuntivo presente | conjuntivo futuro-conjuntivo
+# cuando se usa el conjuntivo; conjuntivo; conjuntivo portugues; subjuntivo en portugues; conjuntivo presente | conjuntivo futuro-conjuntivo
 - Deseo y duda: *Quero que **venhas**. Duvido que **seja** verdade.*
 - *Talvez* delante del verbo: *Talvez **chova**.*
 - Conectores: *embora, para que, antes que, a não ser que.*
