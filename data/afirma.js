@@ -70,7 +70,7 @@ window.AFIRMA_TXT = String.raw`
 # meiosis
 - La meiosis produce cuatro células iguales ; Las células de la meiosis son idénticas => Son cuatro, pero distintas: hay sobrecruzamiento y los homólogos se reparten al azar.
 + La meiosis produce cuatro células haploides => Con la mitad de cromosomas que la célula madre y todas distintas.
-+ La meiosis aumenta la variabilidad genética => Por el sobrecruzamiento de la profase I y por el reparto al azar de los homólogos en la metafase I.
++ La meiosis aumenta la variabilidad genética => Por el sobrecruzamiento de la profase I y porque los homólogos se colocan al azar en la metafase I y así se reparten después.
 - El sobrecruzamiento ocurre en la profase II ; El sobrecruzamiento ocurre en la mitosis => Ocurre en la profase I de la meiosis, entre cromosomas homólogos.
 - Entre la meiosis I y la meiosis II se duplica el ADN => No hay otra copia: por eso acaban con la mitad.
 - La meiosis ocurre en todas las células del cuerpo => Solo en las que dan gametos o esporas.
@@ -209,7 +209,7 @@ window.AFIRMA_TXT = String.raw`
 + La energía de red es mayor cuanto mayor es la carga de los iones => Y cuanto más pequeños son. Por eso el MgO funde mucho más alto que el NaCl.
 - Todas las sustancias covalentes tienen puntos de fusión bajos => Las moleculares, sí. El diamante o el cuarzo son redes covalentes y funden muy alto.
 - El diamante conduce la electricidad => Todos sus electrones están en enlaces fijos. El grafito sí conduce.
-+ El grafito conduce la electricidad => Cada carbono deja un electrón libre entre las capas.
++ El grafito conduce la electricidad => Cada carbono deja un electrón libre, que se mueve a lo largo de las capas.
 + Los sólidos iónicos son frágiles => Un golpe desplaza la red, quedan cargas iguales enfrentadas y se rompe.
 - Los sólidos iónicos se disuelven bien en gasolina ; Los compuestos iónicos son solubles en disolventes apolares => Necesitan un disolvente polar, como el agua, que rodee los iones.
 # geometria
@@ -229,7 +229,7 @@ window.AFIRMA_TXT = String.raw`
 + Las fuerzas de London están en todas las moléculas ; Las fuerzas de dispersión están en todas las moléculas => También en las polares. Crecen con el tamaño.
 # termoquimica
 -! Una reacción exotérmica tiene entalpía positiva => Negativa: el sistema pierde calor. Positiva es la endotérmica.
-+ La entalpía de formación de un elemento en su estado estándar es cero => Por convenio: formarlo de sí mismo no cuesta nada.
++ La entalpía de formación de un elemento en su estado estándar es cero => Por convenio, si es su forma más estable: formarlo de sí mismo no cuesta nada. El oxígeno, por ejemplo, como $\mathrm{O_2}$.
 - Las reacciones exotérmicas son siempre rápidas => La entalpía no dice nada de la velocidad. Eso depende de la energía de activación.
 + La combustión es siempre exotérmica ; Las combustiones son exotérmicas => Suelta calor: los enlaces del CO₂ y el H₂O son muy fuertes.
 # hess
@@ -247,7 +247,7 @@ window.AFIRMA_TXT = String.raw`
 + Al aumentar la temperatura aumenta la velocidad de reacción ; La velocidad de reacción aumenta con la temperatura => Más choques llegan a la energía de activación. Pasa también en las exotérmicas.
 - Un catalizador se consume en la reacción => Se recupera al final.
 # ecuacion-velocidad
-- Los órdenes de reacción son siempre los coeficientes estequiométricos ; El orden de reacción se saca de los coeficientes => Se sacan de los experimentos. Solo coinciden en una reacción elemental.
+- Los órdenes de reacción son siempre los coeficientes estequiométricos ; El orden de reacción se saca de los coeficientes => Se sacan de los experimentos. Solo se saben de antemano en una reacción elemental; en las demás, si coinciden, es casualidad.
 - La constante de velocidad depende de las concentraciones => Depende de la temperatura y del catalizador. La que cambia con las concentraciones es la velocidad.
 - Las unidades de la constante de velocidad son siempre las mismas => Dependen del orden: s⁻¹ en orden 1, L·mol⁻¹·s⁻¹ en orden 2.
 # equilibrio
@@ -269,7 +269,7 @@ window.AFIRMA_TXT = String.raw`
 - El producto de solubilidad cambia al añadir un ion común => Baja la solubilidad, no el producto, que solo depende de la temperatura.
 + Hay precipitado cuando el producto iónico supera al producto de solubilidad ; Si Q es mayor que Kps precipita => Sobran iones: caen al fondo hasta que Q vuelve a valer Kps.
 # acido-base
-+ Un ácido fuerte está totalmente disociado en agua => No queda casi nada sin disociar: por eso $[\mathrm{H_3O^+}]$ es la del ácido.
++ Un ácido fuerte está totalmente disociado en agua => No queda casi nada sin disociar: por eso, si cede un solo protón, $[\mathrm{H_3O^+}]$ es la del ácido.
 - Un ácido concentrado es lo mismo que un ácido fuerte ; Un ácido fuerte es un ácido concentrado => Fuerte dice cuánto se disocia. Concentrado, cuánto hay.
 - El pH no puede ser negativo => Sí puede: HCl 10 M daría un pH cercano a −1. En clase casi siempre queda entre 0 y 14.
 + La base conjugada de un ácido fuerte es muy débil => El Cl⁻ no le quita protones al agua: por eso el NaCl es neutro.
@@ -316,7 +316,7 @@ window.AFIRMA_TXT = String.raw`
 - El benceno tiene tres dobles enlaces fijos => Los electrones se reparten por todo el anillo: los seis enlaces son iguales.
 # isomeria
 - Todos los alquenos tienen isomería geométrica ; Todos los alquenos presentan isomería cis-trans => Hace falta que cada carbono del doble enlace tenga dos grupos distintos. El propeno no la tiene.
-+ Un carbono quiral está unido a cuatro grupos distintos ; Un carbono asimétrico tiene cuatro sustituyentes distintos => Por eso la molécula y su imagen en el espejo no se pueden superponer.
++ Un carbono quiral está unido a cuatro grupos distintos ; Un carbono asimétrico tiene cuatro sustituyentes distintos => Si la molécula tiene solo uno, ella y su imagen en el espejo no se pueden superponer.
 - Los isómeros tienen distinta fórmula molecular => Tienen la misma. Cambia cómo se unen o se colocan los átomos.
 # reacciones-organicas
 + La regla de Markovnikov dice que el hidrógeno va al carbono con más hidrógenos => Y la otra parte, al carbono más sustituido.
@@ -361,7 +361,7 @@ window.AFIRMA_TXT = String.raw`
 - El potencial eléctrico es una magnitud vectorial ; El potencial eléctrico es un vector => Es un número, con su signo. El vector es el campo.
 - Las líneas de campo eléctrico pueden cortarse ; Las líneas de campo se cruzan => En el cruce habría dos campos a la vez, y en cada punto solo hay uno.
 + Las líneas de campo eléctrico salen de las cargas positivas => Y entran en las negativas.
--! Una carga negativa se mueve en el sentido del campo eléctrico => Se mueve al contrario: hacia potenciales mayores.
+-! Una carga negativa se mueve en el sentido del campo eléctrico => La fuerza va al contrario: si parte parada, se mueve hacia potenciales mayores.
 - Si el campo eléctrico es cero el potencial también es cero ; Donde el campo es nulo el potencial es nulo => En medio de dos cargas iguales el campo es cero y el potencial no.
 - Si el potencial es cero el campo eléctrico es cero ; Donde el potencial es nulo el campo es nulo => En medio de dos cargas opuestas el potencial es cero y el campo no.
 + Las superficies equipotenciales son perpendiculares a las líneas de campo => Moverse por ellas no cuesta trabajo.
@@ -384,7 +384,7 @@ window.AFIRMA_TXT = String.raw`
 # induccion
 - Un campo magnético constante induce siempre una corriente ; Basta un campo magnético para inducir corriente => Tiene que cambiar el flujo: el campo, la superficie o el ángulo.
 + La corriente inducida se opone al cambio que la produce ; La corriente inducida se opone a la variación de flujo => Es la ley de Lenz, y es el signo menos de la de Faraday.
-- La corriente inducida se opone siempre al campo magnético => Se opone al cambio. Si el flujo baja, la corriente va a favor del campo para sostenerlo.
+- La corriente inducida se opone siempre al campo magnético => Se opone al cambio. Si el flujo baja, la corriente crea un campo en el mismo sentido, para sostenerlo.
 # alternador
 - Un transformador funciona con corriente continua => Necesita un flujo que cambie: solo funciona con alterna.
 + La electricidad se transporta a alta tensión para perder menos ; Se transporta en alta tensión para reducir las pérdidas => Con la misma potencia pasa menos corriente, y el calor va con el cuadrado de la intensidad.
@@ -418,7 +418,7 @@ window.AFIRMA_TXT = String.raw`
 -! Al pasar del aire al agua la luz se aleja de la normal => Se acerca: va más despacio en el agua.
 -! La luz roja se desvía más que la violeta en un prisma ; El rojo se desvía más que el violeta => El violeta: su índice es mayor.
 + La frecuencia de la luz no cambia al pasar de un medio a otro => Cambian la velocidad y la longitud de onda, a la vez.
-- El índice de refracción puede ser menor que 1 => Sería ir más rápido que la luz en el vacío. En los materiales de clase es siempre mayor que 1.
+- El índice de refracción del vidrio es menor que 1 ; El índice de refracción del agua es menor que 1 => La luz va más despacio en un material que en el vacío: con $n=\frac cv$, sale mayor que 1.
 # reflexion-total
 - La reflexión total puede darse al pasar del aire al agua => Solo al ir de un medio de mayor índice a otro de menor.
 + La fibra óptica se basa en la reflexión total => La luz rebota dentro porque el núcleo tiene mayor índice que lo que lo rodea.
@@ -445,7 +445,7 @@ window.AFIRMA_TXT = String.raw`
 - Un objeto en movimiento se alarga => Se contrae, y solo en la dirección en que se mueve.
 - Un cuerpo con masa puede alcanzar la velocidad de la luz => Haría falta una energía infinita.
 # masa-energia
-- La masa de un núcleo es la suma de las masas de sus protones y neutrones => Pesa menos. Lo que falta es el defecto de masa: la energía que los une.
+- La masa de un núcleo es la suma de las masas de sus protones y neutrones => Pesa menos. Lo que falta es el defecto de masa, y equivale a la energía que los une: $E=\Delta m\,c^2$.
 # fisica-nuclear
 + La fusión nuclear libera más energía por kilo que la fisión ; La fusión da más energía por kilogramo que la fisión => Y es lo que hace brillar al Sol.
 - Cuanta más energía de enlace total tiene un núcleo más estable es => Cuenta la energía por nucleón. La mayor, cerca del hierro.
@@ -490,7 +490,7 @@ window.AFIRMA_TXT = String.raw`
 - Una función puede tener tres asíntotas horizontales => Como mucho dos: una por cada lado.
 # integrales
 - La integral de un producto es el producto de las integrales => Para un producto se usa partes o un cambio de variable.
-+ Una función tiene infinitas primitivas => Todas se diferencian en una constante: por eso se escribe $+C$.
++ Una función continua tiene infinitas primitivas ; Una función tiene infinitas primitivas => Todas se diferencian en una constante: por eso se escribe $+C$.
 # definida
 - La integral definida es siempre un área ; La integral definida da el área => Lo que queda bajo el eje resta. Para el área hay que partir por los cortes y tomar valores absolutos.
 - Si la integral definida es cero la función es cero => Pueden compensarse lo de arriba y lo de abajo: $\int_{-1}^{1}x\,dx=0$.
@@ -607,7 +607,7 @@ window.AFIRMA_TXT = String.raw`
 # crecer-investigar
 - La fusión y la absorción son lo mismo => En la fusión nace una empresa nueva. En la absorción, una se queda con la otra.
 # entorno-innovacion
-- El PIB incluye el trabajo doméstico no pagado ; El PIB incluye el trabajo doméstico => No lo cuenta: solo mide lo que se compra y se vende o tiene un precio.
+- El PIB incluye el trabajo doméstico no pagado ; El PIB incluye el trabajo doméstico => No lo cuenta: mide lo que se compra y se vende, y también los servicios públicos, por lo que cuestan.
 -! La depreciación del euro abarata las importaciones ; Si el euro se deprecia importar es más barato => Las encarece: hacen falta más euros para lo mismo. Lo que ayuda es a exportar.
 -! Si suben los tipos de interés aumenta la inversión ; Al subir los tipos de interés las empresas invierten más => Pedir prestado es más caro: se invierte y se consume menos.
 - Si baja la inflación bajan los precios => Los precios siguen subiendo, más despacio. Que bajen es deflación.
@@ -637,7 +637,7 @@ window.AFIRMA_TXT = String.raw`
 + Los validos gobernaban en nombre del rey => Como Lerma con Felipe III y Olivares con Felipe IV.
 - Los moriscos fueron expulsados por los Reyes Católicos => Los expulsó Felipe III, de 1609 a 1614. Los Reyes Católicos expulsaron a los judíos.
 # borbones
-+ Los Decretos de Nueva Planta acabaron con los fueros de la Corona de Aragón => Los da Felipe V tras la guerra de Sucesión. Navarra y las provincias vascas conservan los suyos.
++ Los Decretos de Nueva Planta acabaron con los fueros de la Corona de Aragón => Los da Felipe V entre 1707 y 1716, durante la guerra de Sucesión y al acabarla. Navarra y las provincias vascas conservan los suyos.
 - La guerra de Sucesión la ganó el archiduque Carlos => Reinó Felipe V, el Borbón, reconocido en Utrecht en 1713.
 # cadiz-1812
 + La Constitución de 1812 reconoce la soberanía nacional ; La Constitución de Cádiz proclama la soberanía nacional => El poder es de la nación, no del rey.
@@ -654,8 +654,8 @@ window.AFIRMA_TXT = String.raw`
 - La desamortización repartió la tierra entre los campesinos ; La desamortización de Mendizábal dio tierras a los campesinos pobres => Se vendió en subasta: la compraron burgueses y nobles con dinero.
 + La desamortización de Madoz afectó también a los bienes de los municipios ; La desamortización de Madoz vendió los bienes comunales => La de Mendizábal, en 1836, fue sobre todo de la Iglesia. La de Madoz es de 1855.
 # sexenio
-+ La Constitución de 1869 establece el sufragio universal masculino => Fue la primera en España. También trajo la libertad de cultos.
-- La Primera República duró muchos años => Once meses como república parlamentaria, en 1873, con cuatro presidentes.
++ La Constitución de 1869 establece el sufragio universal masculino => Fue el primero directo en España: el de 1812 era indirecto. También trajo la libertad de cultos.
+- La Primera República duró muchos años => Once meses como república parlamentaria, de febrero de 1873 a enero de 1874, con cuatro presidentes.
 - Amadeo de Saboya era un Borbón => Era italiano, hijo del rey Víctor Manuel II. Abdicó en 1873.
 # restauracion
 - La Constitución de 1876 establece el sufragio universal ; La Constitución de 1876 reconoce el sufragio universal => Lo deja para una ley. El universal masculino llega en 1890, con Sagasta.
@@ -680,7 +680,7 @@ window.AFIRMA_TXT = String.raw`
 # guerra-civil
 - La guerra civil empezó con las elecciones de febrero de 1936 => Empezó con el golpe militar del 17 y 18 de julio, que fracasó en parte del país.
 + Alemania e Italia ayudaron a Franco => Con aviones, soldados y material. A la República, la URSS y las Brigadas Internacionales.
-- Francia y el Reino Unido ayudaron a la República con armas => Impulsaron el Comité de No Intervención y no vendieron armas.
+- Francia y el Reino Unido ayudaron a la República con armas => Impulsaron el Comité de No Intervención. Francia dejó pasar algunas armas y aviones, pero oficialmente tampoco ayudaba.
 # franquismo
 - El franquismo fue igual de principio a fin => Pasó de la autarquía y el hambre al desarrollo de los sesenta. Lo que no cambió es que no había libertades.
 - España luchó en la Segunda Guerra Mundial ; España participó en la Segunda Guerra Mundial => Fue neutral y luego no beligerante. Mandó la División Azul, de voluntarios, contra la URSS.
@@ -742,7 +742,7 @@ window.AFIRMA_TXT = String.raw`
 - Para Aristóteles el conocimiento empieza por la razón sola => Empieza por los sentidos. El entendimiento saca después lo común.
 # etica-aristoteles
 -! Para Aristóteles la virtud es innata => Se adquiere: es un hábito. Uno se hace justo haciendo cosas justas.
-+ Para Aristóteles la virtud es un término medio => Entre dos excesos, según decida la razón. El valor está entre la cobardía y la temeridad.
++ Para Aristóteles la virtud es un término medio => Entre dos extremos, uno por exceso y otro por defecto, según decida la razón. El valor está entre la cobardía y la temeridad.
 # helenismo
 - Epicuro propone buscar todos los placeres ; El epicureísmo busca todos los placeres => Escoge los que dejan calma. La mejor vida es no tener dolor ni miedo.
 # tomas-aquino
@@ -797,7 +797,7 @@ window.AFIRMA_TXT = String.raw`
 # complementos
 - El sujeto es siempre quien hace la acción => En «Me gustan las manzanas» o en una pasiva no la hace. Se busca por la concordancia.
 - El complemento directo nunca lleva preposición => Lleva «a» si es una persona: «Vi a tu hermana».
-- El atributo aparece con cualquier verbo => Solo con los copulativos: ser, estar y parecer. Con los demás es predicativo.
+- El atributo aparece con cualquier verbo => Solo con los copulativos, *ser, estar* y *parecer*, y con los que hacen su papel, como *quedarse* en «se quedó triste». Con los demás es predicativo.
 + El sujeto y el verbo concuerdan en número y persona => Es la prueba más segura para encontrarlo.
 - El complemento indirecto se sustituye por lo, la, los, las => Se sustituye por le, les. Lo, la, los, las es la prueba del directo.
 - Las oraciones con «haber» tienen sujeto => «Hay tres libros» es impersonal: «tres libros» es el complemento directo.
@@ -839,7 +839,7 @@ window.AFIRMA_TXT = String.raw`
 # compuesta
 - Dos oraciones coordinadas dependen una de otra => Están al mismo nivel. Depender es cosa de las subordinadas.
 # lit-realismo
-+ Fortunata y Jacinta es de Galdós ; Galdós escribió Fortunata y Jacinta => De 1886 y 1887.
++ Fortunata y Jacinta es de Galdós ; Galdós escribió Fortunata y Jacinta => Se publicó en 1887, en cuatro partes.
 # poesia-posguerra
 + Blas de Otero es un poeta social => Primero existencial, con Ángel fieramente humano, y después social, con Pido la paz y la palabra.
 # teatro-posguerra
@@ -1045,7 +1045,7 @@ window.AFIRMA_TXT = String.raw`
 - Las vacunas causan autismo ; Las vacunas producen autismo => Se ha estudiado en más de un millón de niños y no hay relación. El trabajo que lo decía, de 1998, tenía datos falseados y se retiró.
 - La homeopatía cura ; La homeopatía funciona ; La homeopatía está demostrada => Los estudios serios no encuentran más efecto que el de un placebo. Suele estar tan diluida que no queda ni una molécula de la sustancia.
 # biologia-general
-- Solo usamos el 10 % del cerebro ; Usamos solo el 10 % del cerebro ; Usamos el 10 % del cerebro => Se usa entero, aunque no todo a la vez. Se ve en las imágenes del cerebro, y cualquier zona dañada deja secuelas.
+- Solo usamos el 10 % del cerebro ; Usamos solo el 10 % del cerebro ; Usamos el 10 % del cerebro => Se usa entero, aunque no todo a la vez. Se ve en las imágenes del cerebro, y una lesión puede dejar secuelas en casi cualquier zona.
 - La sangre de las venas es azul ; La sangre es azul en las venas => Siempre es roja: más oscura cuando lleva poco oxígeno. Las venas se ven azuladas por cómo atraviesa la luz la piel.
 # clima-riesgos
 - Si hace frío, no hay cambio climático ; Un invierno frío demuestra que no hay cambio climático => El tiempo es lo que pasa unos días; el clima, la media de treinta años. Un invierno frío no cambia la tendencia.

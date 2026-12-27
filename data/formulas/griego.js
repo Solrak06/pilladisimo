@@ -89,7 +89,7 @@ FORMULAS('griego', String.raw`
 || ac. pl. | οὕς | ἅς | ἅ
 || gen. pl. | ὧν | ὧν | ὧν
 || dat. pl. | οἷς | αἷς | οἷς
-> Es el artículo sin la τ y con espíritu áspero.
+> Se parece al artículo sin la τ, con espíritu áspero y acento. El nominativo masculino es ὅς.
 # demostrativos | Demostrativos griegos; οὗτος; ὅδε; ἐκεῖνος; demostrativos en griego | articulo-griego
 | οὗτος, αὕτη, τοῦτο: este, ese · ὅδε, ἥδε, τόδε: este de aquí · ἐκεῖνος, ἐκείνη, ἐκεῖνο: aquel
 > Van fuera del artículo: οὗτος ὁ ἀνήρ, este hombre.

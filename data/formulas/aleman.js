@@ -57,7 +57,7 @@ FORMULAS('aleman', String.raw`
 > *Sein* con movimiento o cambio (*gehen, fahren, kommen, werden, sterben*) y con *sein* y *bleiben*.
 # partizip | Partizip II; participio en aleman; participio pasado en aleman | verben
 | regular: ***ge-*** + raíz + ***-t*** · *ge**mach**t* · irregular: ***ge-*** + raíz + ***-en*** · *ge**schrieb**en*
-| separable: prefijo + *ge* + raíz · *ein**ge**kauft* · sin *ge-*: *be-, ver-, er-, ent-* y los en *-ieren*
+| separable: prefijo + *ge* + raíz + *-t* o *-en* · *ein**ge**kauf**t*** · sin *ge-*: *be-, ver-, er-, ent-* y los en *-ieren*
 # praeteritum | Präteritum; preterito en aleman | verben
 | regular: raíz + **-te, -test, -te, -ten, -tet, -ten** · *ich mach**te***
 | irregular: cambia la raíz y *ich* y *er* no llevan nada · *ich **ging**, er **kam***
@@ -95,7 +95,7 @@ FORMULAS('aleman', String.raw`
 # wortstellung | Orden de la frase en alemán; el verbo en segunda posicion; satzbau; orden de las palabras en aleman | zeit-verneinung
 | algo + **verbo** + sujeto + … + segundo verbo · ***Heute gehe** ich ins Kino.*
 | en medio: cuándo, por qué, cómo, dónde · *Ich fahre **morgen mit dem Zug nach Köln**.*
-> El verbo conjugado, siempre el segundo.
+> En la frase principal que afirma o niega, el verbo conjugado va el segundo. En la subordinada, al final; en la pregunta de sí o no, el primero.
 # nebensatz | Nebensatz; subordinadas en aleman; verbo al final en aleman; weil dass wenn obwohl | zweck-relativ
 | …, ***weil / dass / wenn / obwohl / als / ob / damit*** + sujeto + … + **verbo** al final
 | si va delante, el otro verbo la sigue · ***Weil** es **regnet**, **bleibe** ich hier.*

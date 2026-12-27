@@ -56,7 +56,7 @@ $ TD=\frac{\text{menores de 15}+\text{mayores de 64}}{\text{de 15 a 64}}\cdot100
 $ SR=\frac{\text{hombres}}{\text{mujeres}}\cdot100
 ~ sex ratio|masculinidad
 # actividad | Tasa de actividad; poblacion activa | conceptos-poblacion-ciudad
-$ TA=\frac{\text{población activa}}{\text{mayores de 16}}\cdot100
+$ TA=\frac{\text{población activa}}{\text{población de 16 años o más}}\cdot100
 = TA=A/M*100
 - TA = tasa de actividad [%] ; A = población activa: con trabajo o buscándolo ; M = personas de 16 años o más
 ~ actividad|activa
@@ -120,7 +120,7 @@ $ TC=\frac{\text{exportaciones}}{\text{importaciones}}\cdot100
 > Menos de 100 %: se compra fuera más de lo que se vende, y la balanza es negativa.
 ~ cobertura|balanza|exporta
 # dependencia-energetica | Dependencia energética; grado de autoabastecimiento | energia-espana
-$ DE=\frac{\text{energía importada}}{\text{energía consumida}}\cdot100
+$ DE=\frac{\text{energía importada}-\text{exportada}}{\text{energía consumida}}\cdot100
 ~ dependencia energetica|autoabastec
 # variacion | Tasa de variación; crecimiento en porcentaje | conceptos-poblacion-ciudad
 $ TV=\frac{\text{final}-\text{inicial}}{\text{inicial}}\cdot100

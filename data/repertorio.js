@@ -22,13 +22,13 @@ Porque se quedó **solo**. En enero de 1930 preguntó a los altos mandos militar
 # plan marshall; que fue el plan marshall; el plan marshall; plan marshall y espana; por que no llego el plan marshall a espana; que fue el plan marshall y por que no llego a espana; por que espana no recibio el plan marshall | espana-europa-mundo economia-franquismo
 Dinero de Estados Unidos para **reconstruir Europa occidental** desde 1948, y para frenar al comunismo.
 **España se quedó fuera**: Franco había simpatizado con Hitler y Mussolini, y la ONU lo tenía aislado. El hambre y el racionamiento duraron más aquí.
-La ayuda llegó después y por otro lado: con los **pactos de 1953**, a cambio de bases militares. Es el fondo de la película *Bienvenido, Mister Marshall* (1953).
+La ayuda llegó después y por otro lado: con los **pactos de 1953**, a cambio de bases militares. La película *Bienvenido, Mister Marshall* (1953) se ríe de las ilusiones que se hizo un pueblo con aquella ayuda.
 ? Pactos con Estados Unidos ; Qué es la autarquía
 # iglesia en el franquismo; el papel de la iglesia en el franquismo; papel de la iglesia en el franquismo; la iglesia durante el franquismo; relacion de la iglesia con el franquismo; iglesia y franquismo; nacionalcatolicismo; que es el nacionalcatolicismo | franquismo oposicion-franquismo
 De bendecir la dictadura a separarse de ella.
 1. **En la guerra**: los obispos apoyan a Franco en una carta de 1937 y hablan de **cruzada**.
 2. **Nacionalcatolicismo**: España es católica por ley. La Iglesia controla buena parte de la enseñanza, la censura y la moral, y solo vale el matrimonio religioso para los católicos.
-3. **Concordato de 1953**: la Santa Sede reconoce al régimen, y Franco interviene en la elección de los obispos.
+3. **Concordato de 1953**: la Santa Sede pacta con el régimen y le da prestigio fuera, y Franco interviene en la elección de los obispos.
 4. **Desde los sesenta**: tras el **Concilio Vaticano II**, curas obreros y parte de los obispos, con **Tarancón**, se alejan y ayudan a la oposición.
 ? Oposición al franquismo ; Etapas del franquismo
 # colectivizaciones; las colectivizaciones; las colectivizaciones en la guerra civil; colectivizaciones en la guerra civil; que fueron las colectivizaciones; revolucion social en la guerra civil; la revolucion social de 1936 | retaguardias guerra-civil
@@ -66,7 +66,7 @@ De 1874 a 1923: calma por arriba y trampas por debajo.
 1. **Vuelven los Borbones**: el golpe de Martínez Campos, en diciembre de 1874, trae a **Alfonso XII**. Cánovas prepara el sistema y la **Constitución de 1876**.
 2. **Turno pacífico**: conservadores, con **Cánovas**, y liberales, con **Sagasta**, se reparten el poder. Primero se elige al gobierno; después se amañan las elecciones, con **caciques** y **pucherazo**.
 3. **Fuera del turno**: republicanos, carlistas, nacionalistas y el movimiento obrero.
-4. **1898**: se pierden Cuba, Puerto Rico y Filipinas. Nace el **regeneracionismo**.
+4. **1898**: se pierden Cuba, Puerto Rico y Filipinas. Coge fuerza el **regeneracionismo**.
 5. **Alfonso XIII**, desde 1902: Semana Trágica, crisis de 1917 y Annual. En 1923, el golpe de **Primo de Rivera** cierra las Cortes.
 ? Causas del desastre del 98 ; Constitución de 1876
 # resumen de la dictadura de primo de rivera; resumen de primo de rivera; primo de rivera resumen; resume la dictadura de primo de rivera | primo-de-rivera
@@ -165,7 +165,7 @@ En octubre de 1929 se hunde la bolsa de Nueva York y arrastra al mundo entero.
 - Se fabrica más de lo que se puede vender.
 - Se compran acciones con dinero prestado, porque «siempre suben».
 - El campo ya estaba en crisis desde el fin de la guerra.
-**Consecuencias**: quiebran bancos y empresas, y en Estados Unidos llega a estar en paro una de cada cuatro personas. Los préstamos se retiran de Europa, sobre todo de Alemania.
+**Consecuencias**: quiebran bancos y empresas, y en Estados Unidos llega a estar en paro uno de cada cuatro trabajadores. Los préstamos se retiran de Europa, sobre todo de Alemania.
 **La salida**: el **New Deal** de Roosevelt, desde 1933. El Estado gasta en obras públicas, controla los bancos y crea ayudas.
 **En España** pega menos, porque la economía estaba poco abierta, pero caen las exportaciones y vuelven emigrantes. La Segunda República nace con ese viento en contra.
 ? Cómo llegó la Segunda República ; Cómo llegó Hitler al poder
@@ -288,7 +288,7 @@ En mayo de 2011, el movimiento **15-M** llena las plazas españolas, con sus pro
 ? Qué fue el 15-M ; Qué es la globalización
 # quien gobernaba en la restauracion; quien gobernaba la restauracion; quien mandaba en la restauracion; reyes de la restauracion; presidentes de la restauracion; turno de partidos quienes | restauracion alfonso-xiii
 **Reyes**
-- **Alfonso XII**, de 1875 a 1885.
+- **Alfonso XII**, de 1875 a 1885. Lo proclaman rey el 29 de diciembre de 1874.
 - **María Cristina de Habsburgo**, regente de 1885 a 1902, mientras su hijo es menor.
 - **Alfonso XIII**, desde 1902.
 **Gobiernos**: se turnan dos partidos, y las elecciones se arreglan para que gane quien toca.
@@ -306,7 +306,7 @@ Nadie en solitario: la trajeron unas **elecciones municipales**, las del **12 de
 Son las dos cámaras de las **Cortes Generales**, que hacen las leyes, aprueban los presupuestos y vigilan al Gobierno.
 | | Congreso | Senado |
 | **Cuántos** | 350 diputados | algo más de 260 senadores |
-| **Cómo se eligen** | por provincias, en proporción a los votos (ley D'Hondt) | cuatro por provincia, votando nombres; otros los designan los parlamentos autonómicos |
+| **Cómo se eligen** | por provincias, en proporción a los votos (ley D'Hondt) | cuatro por provincia (en las islas, Ceuta y Melilla, menos), votando nombres; otros los designan los parlamentos autonómicos |
 | **Qué tiene de propio** | elige al presidente y puede echarlo con una **moción de censura** | es la cámara de los territorios; autoriza aplicar el **artículo 155** |
 | **Si no se ponen de acuerdo** | tiene la última palabra | puede vetar o enmendar, pero el Congreso lo levanta |
 Los dos se eligen cada cuatro años, como mucho.
@@ -326,7 +326,7 @@ Además, cada **comunidad autónoma** tiene su parlamento y su gobierno, y encim
 - **Título I**: derechos y deberes.
 - **II**: la Corona. **III**: las Cortes. **IV y V**: el Gobierno y su relación con las Cortes. **VI**: los jueces.
 - **VII**: economía. **VIII**: comunidades autónomas. **IX**: Tribunal Constitucional. **X**: cómo se reforma.
-Se votó en referéndum el **6 de diciembre de 1978**. Se ha reformado en **1992** (voto de los europeos en las municipales), en **2011** (estabilidad presupuestaria, artículo 135) y en **2024** (artículo 49, sobre las personas con discapacidad).
+Se votó en referéndum el **6 de diciembre de 1978**. Se ha reformado en **1992** (que los europeos puedan presentarse a las municipales), en **2011** (estabilidad presupuestaria, artículo 135) y en **2024** (artículo 49, sobre las personas con discapacidad).
 ? Qué es el Título VIII ; Qué es el consenso de 1978
 # que es el estado de alarma; estado de alarma; estado de excepcion; estado de sitio; diferencia entre estado de alarma y de excepcion; estados de alarma excepcion y sitio | constitucion-1978 retos-actuales
 Tres situaciones del **artículo 116** de la Constitución, de menos a más grave:
@@ -387,7 +387,7 @@ Una corriente que sigue al filósofo alemán **Krause** y que en España pesó m
 ? causas de la guerra de la Independencia ; qué fue el turno de partidos
 # que cambio con los borbones; que cambiaron los borbones; cambios con los borbones; que hizo felipe v; reinado de felipe v; quien fue felipe v; decretos de nueva planta; que fueron los decretos de nueva planta; centralismo borbonico | borbones reformismo-ilustrado
 Llegan en 1700 con **Felipe V** y copian el modelo francés: un solo rey y las mismas leyes en casi todas partes.
-- **Decretos de Nueva Planta**, de 1707 a 1716: Valencia, Aragón, Mallorca y Cataluña pierden sus leyes y sus Cortes. Navarra y las provincias vascas las conservan, porque apoyaron a Felipe.
+- **Decretos de Nueva Planta**, de 1707 a 1716: Valencia, Aragón, Mallorca y Cataluña pierden sus instituciones de gobierno, y Valencia, también su derecho civil. Navarra y las provincias vascas las conservan, porque apoyaron a Felipe.
 - **Secretarios** en vez de Consejos: deciden antes y responden ante el rey.
 - **Capitanes generales, audiencias e intendentes** gobiernan cada territorio.
 - **Impuestos** más parecidos entre reinos.
@@ -405,7 +405,7 @@ El del bando sublevado durante la guerra, con sede en **Burgos**.
 | **Apertura**, años cincuenta | Fin del racionamiento en 1952 y ayuda de Estados Unidos desde 1953. Suben los precios y falta dinero para importar |
 | **Plan de Estabilización**, 1959 | Se devalúa la peseta y se abre la puerta a la inversión de fuera |
 | **Desarrollismo**, años sesenta | Crece deprisa gracias al turismo, la inversión extranjera y el dinero de los emigrantes. Polos y planes de desarrollo |
-| **Crisis**, desde 1973 | Sube el petróleo y para el crecimiento |
+| **Crisis**, desde 1973 | Sube el petróleo, se frena el crecimiento y aumentan los precios y el paro |
 Millones de personas se van del campo a la ciudad o a Europa.
 ? qué fue el Plan de Estabilización ; qué fue el estraperlo
 # guerra de africa; que fue la guerra de africa; guerra de africa de 1859; guerra de marruecos de 1859; batalla de wad ras; expediciones de la union liberal | isabel-ii
@@ -502,7 +502,7 @@ Detrás estaban también los grandes propietarios y buena parte de las clases me
 La revuelta de los **moriscos** de Granada, de **1568 a 1571**, con Felipe II.
 - **Causa**: una orden de 1567 les prohíbe su lengua, su ropa y sus costumbres.
 - **Desarrollo**: guerra dura en la montaña. La termina Juan de Austria.
-- **Consecuencia**: decenas de miles son repartidos por Castilla. En **1609**, Felipe III expulsa a todos los moriscos.
+- **Consecuencia**: decenas de miles son repartidos por Castilla. Entre **1609** y 1614, Felipe III expulsa a los moriscos de todos sus reinos.
 # politica exterior de felipe ii; guerras de felipe ii; reinado de felipe ii; que hizo felipe ii; imperio de felipe ii; conflictos de felipe ii | austrias-mayores
 Felipe II (1556-1598) defiende dos cosas: mantener su herencia y el **catolicismo**.
 - **Francia**: victoria en San Quintín (1557).
@@ -536,7 +536,7 @@ En cambio, la cultura vive su **Siglo de Oro**.
 Venían a **comerciar**, sobre todo por los metales. Trajeron la escritura, la moneda, el torno de alfarero y el hierro, y extendieron el olivo y la vid. De ese trato salen Tartessos y la cultura íbera.
 # reino visigodo; los visigodos; visigodos en espana; reino visigodo de toledo; que hicieron los visigodos; monarquia visigoda; organizacion de los visigodos | roma-visigodos
 - **Llegada**: en 409 entran suevos, vándalos y alanos. Los visigodos vienen como aliados de Roma y acaban con reino propio y capital en **Toledo**.
-- **Unidad**: de territorio, con **Leovigildo** (585); de religión, con **Recaredo** (589, III Concilio de Toledo); de leyes, con **Recesvinto** (654).
+- **Unidad**: de casi todo el territorio, con **Leovigildo** (585, reino suevo); de religión, con **Recaredo** (589, III Concilio de Toledo); de leyes, con **Recesvinto** (654).
 - **Gobierno**: monarquía **electiva**, con el Aula Regia y los concilios. Cada sucesión podía acabar en pelea.
 - **Final**: en **711**, una de esas peleas ayuda a la conquista musulmana.
 # conquista romana; conquista romana de hispania; fases de la conquista romana; etapas de la conquista romana; como conquisto roma la peninsula; cuando llegaron los romanos | roma-visigodos raices
@@ -544,7 +544,7 @@ Duró dos siglos, de **218 a. C.** a **19 a. C.**:
 1. **Contra Cartago** (218-206 a. C.): Roma desembarca en Ampurias en la segunda guerra púnica y se queda el este y el sur.
 2. **La Meseta** (siglo II a. C.): resisten lusitanos, con **Viriato**, y celtíberos, con **Numancia**, que cae en 133 a. C.
 3. **El norte** (29-19 a. C.): Augusto somete a cántabros y astures.
-Después llega la **romanización**: latín, derecho, ciudades y calzadas.
+Con la conquista empieza la **romanización**, que sigue después: latín, derecho, ciudades y calzadas.
 # origen de los reinos cristianos; formacion de los reinos cristianos; primeros nucleos cristianos; nucleos de resistencia cristiana; reinos cristianos; origen de la reconquista | reinos-cristianos
 Tras 711, en las montañas del norte quedan grupos cristianos:
 - **Asturias**: victoria de Pelayo en Covadonga, hacia 722. De ahí sale el reino de **León** y, de León, el condado y luego reino de **Castilla**.
@@ -582,7 +582,7 @@ Eran pocos cientos de hombres. Contaron con **aliados indígenas**, armas de hie
 1. **Con el Eje** (1939-1945): ayuda a Alemania sin entrar del todo en la guerra. La **División Azul** lucha en Rusia. Desde 1943 vuelve a la neutralidad.
 2. **Aislamiento** (1945-1950): la ONU recomienda en 1946 retirar embajadores.
 3. **Vuelta** (1950-1959): con la Guerra Fría, su anticomunismo interesa. En **1953**, pactos con Estados Unidos y Concordato con el Vaticano. En **1955**, entra en la ONU.
-4. **Años sesenta y setenta**: la Comunidad Europea solo acepta un acuerdo comercial (1970), porque no es una democracia. En 1975, **Marcha Verde** y salida del Sáhara.
+4. **Años sesenta y setenta**: la Comunidad Europea solo acepta un acuerdo comercial (1970), porque no es una democracia. En 1975, **Marcha Verde** y acuerdo para dejar el Sáhara, que se completa en febrero de 1976.
 # estatutos de autonomia de la republica; autonomia en la segunda republica; estatuto de cataluna de 1932; estatuto vasco de 1936; nacionalismos en la republica | reformas-republica nacionalismos-memoria
 - **Cataluña**: estatuto en **1932**, con Generalitat, parlamento y presidente. Suspendido tras octubre de 1934 y recuperado en 1936.
 - **País Vasco**: estatuto en **octubre de 1936**, ya en guerra. Su primer lehendakari es José Antonio Aguirre.
@@ -591,7 +591,7 @@ Eran pocos cientos de hombres. Contaron con **aliados indígenas**, armas de hie
 Nacen a finales del siglo XIX, contra el centralismo de la Restauración:
 - **Catalán**: empieza como movimiento cultural, la **Renaixença**. Pide autonomía en las **Bases de Manresa** (1892). En 1901 nace la **Lliga Regionalista**, de la burguesía industrial.
 - **Vasco**: **Sabino Arana** funda el **PNV** en 1895. Reacciona a la pérdida de los fueros y a la llegada de obreros de fuera. Defiende raza, lengua y religión.
-- **Gallego**: más cultural y rural, con el **Rexurdimento** y Rosalía de Castro. El galleguismo político llega ya en el siglo XX.
+- **Gallego**: más cultural y rural, con el **Rexurdimento** y Rosalía de Castro. En política empieza con el provincialismo y el regionalismo del XIX, y se organiza como nacionalismo en el XX.
 # concordato de 1851; que fue el concordato de 1851 | isabel-ii constituciones-desamortizacion
 El acuerdo entre Isabel II y el papa, en la **Década Moderada**. La Iglesia **acepta** las ventas de la desamortización ya hechas. A cambio, el Estado paga al clero, reconoce el catolicismo como única religión y deja a la Iglesia vigilar la enseñanza.
 # institucion libre de ensenanza; que fue la institucion libre de ensenanza; francisco giner de los rios; giner de los rios; la ile | restauracion clases-ciudades
@@ -631,7 +631,7 @@ Enseña cómo vivieron y cazaron los primeros pobladores de la Península, en el
 # consecuencias de la union de castilla y aragon; consecuencias de la union de los reyes catolicos; consecuencias de la unificacion de los reyes catolicos; consecuencias de la union dinastica; consecuencias de la unidad de los reyes catolicos | monarquia-hispanica
 - **Una sola política hacia fuera**, con dos coronas: cada reino sigue con sus leyes, sus Cortes, su moneda y sus aduanas.
 - **Territorio**: toman Granada en 1492 y Fernando incorpora Navarra en 1512.
-- **Una sola religión**: Inquisición desde 1478, expulsión de los judíos en 1492 y conversión forzosa de los mudéjares.
+- **Una sola religión**, como meta: Inquisición desde 1478, expulsión de los judíos en 1492 y conversión forzosa de los mudéjares, en 1502 en Castilla y con Carlos I en Aragón.
 - **Reyes más fuertes**: Santa Hermandad, Consejo Real, corregidores y audiencias.
 - **Hacia fuera**: América, desde 1492, y bodas de sus hijos que traerán a los Habsburgo.
 ? causas de la unión de Castilla y Aragón ; qué hicieron los Reyes Católicos
@@ -701,7 +701,7 @@ No hay una sola causa: se juntan problemas viejos y una decisión concreta, la d
 - **Humanas**: cientos de miles de muertos entre el frente, la represión y el hambre. Las cifras exactas aún se discuten.
 - **Exilio**: en el invierno de 1939 cientos de miles de personas cruzan a Francia. Muchas no vuelven.
 - **Económicas**: campos, vías y fábricas destruidos, y años de hambre y cartillas de racionamiento.
-- **Políticas**: una dictadura que dura hasta 1975, sin partidos, sin derechos y sin autonomías.
+- **Políticas**: una dictadura que dura hasta 1975, con un partido único, sin derechos y sin autonomías.
 - **Sociales y culturales**: vencedores y vencidos, y un país que pierde a buena parte de sus científicos, maestras y artistas.
 # etapas de la guerra civil; fases de la guerra civil; resumen de la guerra civil; batallas de la guerra civil; fechas de la guerra civil; cronologia de la guerra civil | fases-guerra guerra-civil
 1. **De julio de 1936 a marzo de 1937, Madrid.** El ejército sublevado avanza desde el sur, pero la capital resiste. Batallas del Jarama y de Guadalajara.
@@ -785,7 +785,7 @@ Entre 1810 y 1824 se independiza casi todo el continente. Quedan Cuba y Puerto R
 4. **1856-1868, moderados y Unión Liberal.** Guerras en el exterior, crisis y descrédito de la reina. Acaba con la Gloriosa.
 # causas de la revolucion de 1868; causas de la gloriosa; por que cayo isabel ii | sexenio isabel-ii
 - **Crisis económica**: se hunden el ferrocarril y la bolsa en 1866, y falta pan en 1867 y 1868.
-- **Régimen cerrado**: los moderados gobiernan solos y no dejan votar ni protestar.
+- **Régimen cerrado**: los moderados gobiernan solos, votan muy pocos y se castiga la protesta.
 - **Descrédito de la reina**: se la culpa de elegir siempre a los mismos.
 - **Pacto de Ostende** (1866): progresistas y demócratas se unen para echarla, y después entra la Unión Liberal.
 En septiembre de 1868, Topete, Prim y Serrano se sublevan y la reina se va a Francia.
@@ -807,7 +807,7 @@ Cayó por las armas: una parte del ejército se sublevó en julio de 1936 y gan�
 - Los propios republicanos estaban partidos entre federales y unitarios.
 - Tres guerras a la vez: Cuba, los carlistas y la revuelta cantonal, con Cartagena como símbolo.
 - Sin dinero ni apoyos fuera: solo la reconocieron Estados Unidos y Suiza.
-Duró once meses y tuvo cuatro presidentes: Figueras, Pi y Margall, Salmerón y Castelar.
+Duró once meses como república parlamentaria y tuvo cuatro presidentes: Figueras, Pi y Margall, Salmerón y Castelar. Tras el golpe de Pavía siguió casi un año más, con Serrano al frente.
 # guerras carlistas; cuantas guerras carlistas hubo; etapas de las guerras carlistas | isabel-ii
 1. **Primera, 1833-1840.** La más larga. En el norte acaba con el Convenio de Vergara, en 1839.
 2. **Segunda, 1846-1849.** Sobre todo en Cataluña.
@@ -895,7 +895,7 @@ Carlos II muere en 1700 sin hijos y deja el trono a Felipe de Anjou, nieto de Lu
 - **Fuera**: es una guerra europea por el equilibrio y por el comercio con América.
 # consecuencias de la guerra de sucesion; consecuencias del tratado de utrecht; consecuencias de los decretos de nueva planta | borbones
 - **Tratado de Utrecht** (1713): Felipe V es rey, pero renuncia a Francia y pierde Flandes y los territorios italianos. Gibraltar y Menorca pasan a Inglaterra, que además logra ventajas para comerciar con América.
-- **Decretos de Nueva Planta**: Aragón, Valencia, Mallorca y Cataluña pierden sus leyes e instituciones. Navarra y las provincias vascas, que apoyaron a Felipe, las conservan.
+- **Decretos de Nueva Planta**: Aragón, Valencia, Mallorca y Cataluña pierden sus instituciones y sus leyes de gobierno. Navarra y las provincias vascas, que apoyaron a Felipe, las conservan.
 # diferencia entre expulsion de judios y moriscos; expulsion de los judios y los moriscos | monarquia-hispanica austrias-menores
 | | Judíos | Moriscos |
 | Cuándo | 1492 | 1609-1614 |
@@ -1058,7 +1058,7 @@ Consecuencia: la democracia salió reforzada, y en 1982 ganó el PSOE con mayor�
 - **Territorio**: España deja Cuba y pierde Puerto Rico, Filipinas y Guam. En 1899 vende a Alemania las Carolinas, las Marianas y las Palaos.
 - **Vidas**: decenas de miles de soldados muertos, casi todos por enfermedad. Van los que no pueden pagar para librarse.
 - **Economía**: se pierde un mercado protegido, y a la vez vuelven capitales de América.
-- **Política**: el turno sigue, pero desprestigiado. Nace el **regeneracionismo**, con Joaquín Costa: contra el caciquismo, escuela y despensa.
+- **Política**: el turno sigue, pero desprestigiado. Coge fuerza el **regeneracionismo**, con Joaquín Costa: contra el caciquismo, escuela y despensa.
 - **Ejército**: se siente culpado y mira a Marruecos.
 - **Nacionalismos**: el catalán y el vasco ganan fuerza.
 - **Cultura**: la **Generación del 98** se pregunta qué es España.
@@ -1095,13 +1095,13 @@ En el comentario mira los turnos de palabra, los pronombres de tratamiento, *tú
 Dos o más palabras que hacen lo mismo son una **locución preposicional**: *a causa de, junto a, por encima de*.
 ? Qué es un complemento de régimen ; Qué es una locución adverbial
 # que relativo o que conjuncion; como saber si un que es relativo; como se si un que es relativo; cuando es relativo un que; diferencia entre que relativo y que conjuncion; como saber si que es relativo o conjuncion; como diferencio el que relativo del que conjuncion; diferencia entre el que relativo y el que conjuncion; diferencia entre pronombre relativo y conjuncion | relativas compuesta
-Prueba a cambiarlo por **el cual, la cual, los cuales…**
+Prueba a cambiarlo por **el cual, la cual, los cuales…**, aunque suene raro. Es una prueba para reconocerlo, no una frase que se pueda escribir.
 | | Relativo | Conjunción |
 | Se cambia por *el cual* | **Sí** | No |
 | Tiene un nombre delante, su antecedente | Sí | No, o es casualidad |
 | Función dentro de su oración | Sujeto, CD… | Ninguna: solo une |
-| Tipo de subordinada | **Adjetiva** | **Sustantiva** |
-| Ejemplo | «El libro **que** leo» = «el libro el cual leo» | «Creo **que** lloverá» |
+| Tipo de subordinada | **Adjetiva** | **Sustantiva**, casi siempre; también consecutiva («habla tanto **que** cansa») o comparativa |
+| Ejemplo | «El libro **que** leo»: leo **el libro** | «Creo **que** lloverá» |
 Cuidado con «la idea **que** tuviste» y «la idea **de que** vengas»: la primera es relativa; la segunda, no.
 ? Oración adjetiva ; Valores de «que»
 # sinonimos; que son los sinonimos; que es un sinonimo; que son los antonimos; que es un antonimo; antonimos; diferencia entre sinonimos y antonimos; sinonimia; antonimia; que es la sinonimia; que es la antonimia | lexico
@@ -1915,7 +1915,7 @@ Temas: **vida, amor y muerte**, sus «tres heridas». Símbolos: el toro, el ray
 # etapas de galdos; caracteristicas de galdos; estilo de galdos; temas de galdos; rasgos de galdos; trayectoria de galdos; novelas de galdos; etapas de perez galdos; caracteristicas de perez galdos; estilo de perez galdos; temas de perez galdos; rasgos de perez galdos; trayectoria de perez galdos; novelas de perez galdos; etapas de benito perez galdos; caracteristicas de benito perez galdos; estilo de benito perez galdos; temas de benito perez galdos; rasgos de benito perez galdos; trayectoria de benito perez galdos; novelas de benito perez galdos | lit-realismo
 Benito Pérez Galdós (1843-1920) es el gran novelista del **Realismo**:
 1. **Novelas de tesis**: defienden una idea, contra la intolerancia. *Doña Perfecta* (1876).
-2. **Novelas contemporáneas**: el Madrid de su tiempo y todas sus clases. *Fortunata y Jacinta* (1886-1887).
+2. **Novelas contemporáneas**: el Madrid de su tiempo y todas sus clases. *Fortunata y Jacinta* (1887).
 3. **Novelas espirituales**: la bondad y la compasión. *Misericordia* (1897).
 Aparte, los ***Episodios nacionales***: 46 novelas que cuentan el siglo XIX.
 Estilo: narrador que lo sabe todo y opina con ironía, estilo indirecto libre y una manera de hablar para cada personaje.
@@ -9892,7 +9892,7 @@ Niebla | Miguel de Unamuno | 1914 | novela | lengua/lit-98-27
 San Manuel Bueno, mártir; San Manuel Bueno | Miguel de Unamuno | 1931 | novela | lengua/lit-98-27
 El árbol de la ciencia | Pío Baroja | 1911 | novela | lengua/lit-98-27
 La voluntad | Azorín | 1902 | novela | lengua/lit-98-27
-Fortunata y Jacinta | Benito Pérez Galdós | 1886-1887 | novela | lengua/lit-realismo
+Fortunata y Jacinta | Benito Pérez Galdós | 1887 | novela | lengua/lit-realismo
 Misericordia | Benito Pérez Galdós | 1897 | novela | lengua/lit-realismo
 Doña Perfecta | Benito Pérez Galdós | 1876 | novela | lengua/lit-realismo
 Tristana | Benito Pérez Galdós | 1892 | novela | lengua/lit-realismo

@@ -34,7 +34,7 @@ $ 6\,\text{CO}_2+18\,\text{ATP}+12\,\text{NADPH}\to\text{glucosa}+18\,\text{ADP}
 $ \text{H}_2\text{O}\to2\,\text{H}^++2\,e^-+\tfrac12\,\text{O}_2
 ~ fotolisis|fase luminosa
 # beta | Balance de la beta-oxidación; vueltas de la beta oxidacion | metabolismo
-$ \text{ácido graso de }n\text{ carbonos}:\ \frac n2\ \text{acetil-CoA},\quad \frac n2-1\ \text{vueltas}
+$ \text{ácido graso saturado de }n\text{ carbonos }(n\text{ par}):\ \frac n2\ \text{acetil-CoA},\quad \frac n2-1\ \text{vueltas}
 = v=n/2-1
 - v = vueltas ; n = carbonos del ácido graso
 > Cada vuelta da 1 NADH y 1 $\text{FADH}_2$.
@@ -70,7 +70,7 @@ $ \text{aminoácidos}=\frac{\text{bases}}{3}-1
 $ v=\frac{V_{\text{máx}}\,[S]}{K_M+[S]}
 = v=Vmax*S/(KM+S)
 - v = velocidad ; V_{max} = velocidad máxima ; S = concentración de sustrato ; K_M = constante de Michaelis
-> $K_M$ es el sustrato con el que va a la mitad de la velocidad máxima: cuanto menor, más afinidad.
+> $K_M$ es la concentración de sustrato con la que la enzima va a la mitad de la velocidad máxima: cuanto menor, más afinidad.
 ~ michaelis|\bkm\b|velocidad maxima|enzima
 ## Células
 # mitosis | Cromosomas y ADN en la mitosis; cantidad de adn en el ciclo celular | division

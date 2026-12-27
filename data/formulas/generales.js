@@ -15,7 +15,7 @@ $ P=m\,g
 $ v=\frac et
 = v=e/t
 - v = velocidad [m/s] ; e = espacio [m] ; t = tiempo [s]
-> De km/h a m/s se divide entre 3,6.
+> Es el camino que haces, de media, en cada segundo. De km/h a m/s se divide entre 3,6.
 ~ velocidad|km\/h
 # aceleracion | Aceleración; formula de la aceleracion | fuerzas-energia
 $ a=\frac{v-v_0}{t}

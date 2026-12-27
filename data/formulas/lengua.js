@@ -5,7 +5,7 @@ FORMULAS('lengua', String.raw`
 || función | prueba
 || sujeto | concuerda con el verbo: cambia el número y cambian los dos
 || complemento directo | *lo, la, los, las*; en pasiva pasa a sujeto
-|| complemento indirecto | *le, les*; siempre con *a*
+|| complemento indirecto | *le, les*; si es un nombre, lleva *a*
 || atributo | con *ser, estar, parecer*; *lo*
 || predicativo | concuerda con el sujeto o el directo, y el verbo no es copulativo
 || de régimen | preposición que pide el verbo; *de ello, en eso*
@@ -18,14 +18,15 @@ FORMULAS('lengua', String.raw`
 || tipo | qué dice | nexos
 || copulativa | suma | *y, e, ni*
 || disyuntiva | elige | *o, u, o bien*
-|| adversativa | se opone | *pero, sino, sin embargo*
+|| adversativa | se opone | *pero, sino, mas*
 || distributiva | alterna | *ya… ya, bien… bien*
 || explicativa | aclara | *es decir, o sea*
+> *Sin embargo* también opone, pero es un conector: puede cambiar de sitio y va entre comas.
 # subordinadas | Tipos de subordinadas; oraciones subordinadas; sustantivas adjetivas y adverbiales; como distinguir las subordinadas | compuesta
 || tipo | se cambia por | nexos
 || sustantiva | *eso* | *que, si, quién, qué,* infinitivo
 || de relativo | un adjetivo | *que, quien, donde, cuyo, el cual*
-|| adverbial | *así, entonces, por eso* | *cuando, como, porque, si, aunque, para que*
+|| adverbial | *así, entonces, allí*, si es de modo, tiempo o lugar | *cuando, como, porque, si, aunque, para que*
 > *Me gusta **que vengas*** → *Me gusta **eso***: sustantiva de sujeto.
 # adverbiales | Subordinadas adverbiales; clases de adverbiales; causales finales concesivas consecutivas condicionales | compuesta
 || clase | nexo de muestra
@@ -39,22 +40,22 @@ FORMULAS('lengua', String.raw`
 || consecutiva | *tan… que, así que, luego*
 || comparativa | *más… que, tan… como*
 # que | Valores de que; que conjuncion o relativo; diferencia entre que relativo y conjuncion; tipos de que | relativas
-| **relativo**: se cambia por *el cual* y tiene un antecedente · *El libro **que** leo*
-| **conjunción**: no tiene antecedente y todo se cambia por *eso* · *Quiero **que** vengas*
+| **relativo**: tiene un antecedente y vale por *el cual*, aunque suene raro · *El libro **que** leo*
+| **conjunción**: no tiene antecedente; en una sustantiva, todo se cambia por *eso* · *Quiero **que** vengas*
 | también: *más… **que***, comparativo · *tan… **que***, consecutivo · ***qué***, interrogativo o exclamativo
 # se | Valores de se; tipos de se; clases de se; se reflexivo reciproco pasiva refleja impersonal | complementos
 || valor | prueba | ejemplo
 || por *le* | va con *lo, la* | ***Se** lo di*
 || reflexivo | *a sí mismo* | *Ana **se** lava*
 || recíproco | *el uno al otro* | *Ana y Leo **se** escriben*
-|| pronominal | el verbo lo lleva siempre | ***se** arrepiente*
+|| pronominal | forma parte del verbo | ***se** arrepiente*
 || dativo de interés | se puede quitar | ***Se** comió el pan*
 || pasiva refleja | hay sujeto que concuerda | ***Se** venden pisos*
 || impersonal | no hay sujeto; verbo en singular | ***Se** vive bien aquí*
 # perifrasis | Perífrasis verbales; perifrasis verbal; tipos de perifrasis; perifrasis modales y aspectuales | sintaxis
 || clase | ejemplos
 || obligación | *tener que, haber de, deber* + infinitivo
-|| duda | *deber de, venir a* + infinitivo
+|| duda o cálculo | *deber de, venir a* + infinitivo
 || va a empezar | *ir a, estar a punto de* + infinitivo
 || empieza | *empezar a, ponerse a, echarse a* + infinitivo
 || sigue | *estar, seguir, llevar* + gerundio
@@ -70,7 +71,7 @@ FORMULAS('lengua', String.raw`
 || parasíntesis con composición | dos raíces + sufijo | ***quince**añ**ero***
 || siglas y acrónimos | iniciales o trozos | *ONU, informática*
 || acortamiento | se recorta | *foto, bici*
-> Es parasíntesis si al quitar solo el prefijo o solo el sufijo no queda una palabra: ni *entriste* ni *tristecer*.
+> Es parasíntesis si al quitar solo el prefijo o solo el sufijo no queda una palabra que se use: ni *entriste* ni *tristecer*.
 # clases | Clases de palabras; categorias gramaticales; categoria gramatical de una palabra | morfologia
 || clase | cómo se reconoce
 || sustantivo | admite *el, la, un*
@@ -98,7 +99,7 @@ FORMULAS('lengua', String.raw`
 ## Escribir bien
 # tildes | Reglas de acentuación; reglas de las tildes; cuando se pone tilde; agudas llanas esdrujulas | tildes
 || palabra | lleva tilde si acaba en
-|| aguda | vocal, *n* o *s*
+|| aguda | vocal, o *n* o *s* detrás de vocal: *robots* no lleva
 || llana | otra consonante, o *s* tras consonante: *bíceps*
 || esdrújula y sobresdrújula | siempre
 > Hiato de vocal cerrada tónica con abierta, siempre: *país, río*. Los adverbios en *-mente*, si la llevaba el adjetivo.
@@ -187,8 +188,8 @@ FORMULAS('lengua', String.raw`
 # cohesion | Mecanismos de cohesión; cohesion textual; anafora catafora elipsis; propiedades del texto | cohesion
 || mecanismo | qué hace
 || repetición | la misma palabra o una de su familia
-|| sinónimos e hiperónimos | dicen lo mismo con otra palabra
-|| campo semántico | palabras del mismo tema
+|| sinónimos e hiperónimos | nombran lo mismo con otra palabra: *el perro, el animal*
+|| campo semántico | palabras de una clase con algo común: *silla, mesa, sofá*
 || anáfora | un pronombre que señala atrás
 || catáfora | un pronombre que señala adelante
 || elipsis | se calla lo que ya se sabe

@@ -13,7 +13,7 @@ FORMULAS('frances', String.raw`
 # passe-compose | Passé composé; pasado compuesto en frances; preterito perfecto en frances | verbes
 | ***avoir*** en presente + **participio** · *J'**ai mangé**.*
 | ***être*** en presente + **participio** que concuerda · *Elle **est partie**.*
-> Con *être*: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner* y todos los pronominales.
+> Con *être*: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner* y todos los pronominales. Con complemento directo, *sortir, monter* o *descendre* llevan *avoir*: *J'ai sorti le chien.*
 # participes | Participio pasado en francés; participe passe; participios irregulares en frances | verbes
 | *-er* → **-é** · *-ir* → **-i** · *-re* → **-u**
 | *faire* → **fait** · *voir* → **vu** · *prendre* → **pris** · *mettre* → **mis** · *écrire* → **écrit** · *lire* → **lu** · *être* → **été** · *avoir* → **eu** · *ouvrir* → **ouvert**
@@ -42,7 +42,7 @@ FORMULAS('frances', String.raw`
 # subjonctif | Subjonctif; subjuntivo en frances | futur-condition
 | raíz de *ils* en presente + **-e, -es, -e, -ions, -iez, -ent**
 | *être* → que je **sois** · *avoir* → que j'**aie** · *faire* → que je **fasse** · *aller* → que j'**aille** · *pouvoir* → que je **puisse** · *savoir* → que je **sache**
-> Detrás de *il faut que, vouloir que, pour que, bien que, avant que, je ne pense pas que*. Con *espérer que*, indicativo.
+> Con *nous* y *vous*, la raíz de *nous*: *que nous prenions*. Detrás de *il faut que, vouloir que, pour que, bien que, avant que, je ne pense pas que*. Con *espérer que*, indicativo.
 # imperatif | Impératif; imperativo en frances | futur-condition
 | *tu, nous, vous* del presente, sin el pronombre; los en *-er* pierden la **-s** de *tu* · ***Écoute !***
 | afirmativo: verbo-pronombre · *Dis-**le-moi**.* Negativo: ***ne*** + pronombre + verbo + ***pas***
@@ -66,7 +66,7 @@ FORMULAS('frances', String.raw`
 | ***ne*** + verbo + ***pas / plus / jamais / rien / personne / que***
 | en tiempos compuestos, rodea al auxiliar · *Je **n'**ai **jamais** vu.* Pero: *Je **n'**ai vu **personne**.*
 | detrás de la negación, *un, une, des, du* → ***de*** · *Je n'ai pas **de** voiture.*
-> *Ne… que* no niega: quiere decir «solo».
+> Con *être*, el artículo se queda: *Ce n'est pas **une** voiture.* *Ne… que* no niega: quiere decir «solo».
 # interrogation | Interrogation; hacer preguntas en frances; formar preguntas en frances | rediger
 | *Tu viens ?* · ***Est-ce que** tu viens ?* · ***Viens-tu** ?*, de menos a más formal
 | *Quand **est-ce que** tu pars ?* = ***Quand pars-tu** ?*
@@ -85,7 +85,7 @@ FORMULAS('frances', String.raw`
 || *à* + persona | ***lui, leur***
 || *à* + cosa, lugar | ***y***
 || *de*…, cantidad | ***en***
-> Orden: *me, te, se, nous, vous* – *le, la, les* – *lui, leur* – *y* – *en* – verbo.
+> Orden: *me, te, se, nous, vous* – *le, la, les* – *lui, leur* – *y* – *en* – verbo. Con *penser à* y una persona, *à elle, à lui*: *Je pense **à elle**.*
 # demonstratifs | Demostrativos y posesivos en francés; demonstratifs; possessifs; celui celle; le mien | pronoms-ecrit
 || | masc. | fem. | plural
 || este | ***ce, cet*** + vocal | ***cette*** | ***ces***
@@ -95,6 +95,7 @@ FORMULAS('frances', String.raw`
 # accord | Accord du participe passé; concordancia del participio en frances | accords
 | con ***être***, con el sujeto · *Elles sont parti**es**.*
 | con ***avoir***, solo si el directo va **delante** · *Les lettres que j'ai écrit**es**.*
+> En los pronominales manda el directo: *elles se sont lavé**es***, pero *elles se sont lavé les mains*.
 # articles | Articles; articulos en frances; partitivos en frances; du de la des | accords
 | *à* + *le* = ***au*** · *à* + *les* = ***aux*** · *de* + *le* = ***du*** · *de* + *les* = ***des***
 | partitivo: ***du, de la, de l', des***, una parte de algo · *Je bois **de l'**eau.*
@@ -107,7 +108,7 @@ FORMULAS('frances', String.raw`
 # temps-lieu | Il y a, depuis, pendant, dans; preposiciones de tiempo en frances; depuis; il y a | comparer-situer
 | ***il y a*** + tiempo: hace, y acabó · ***depuis*** + tiempo: desde hace, y sigue, con presente
 | ***pendant***: durante · ***dans***: dentro de
-| ***en*** + país femenino · ***au*** + masculino · ***aux*** + plural · ***à*** + ciudad
+| ***en*** + país femenino o que empieza por vocal · ***au*** + masculino · ***aux*** + plural · ***à*** + ciudad
 # cause | Cause et conséquence; causa y consecuencia en frances; parce que a cause de grace a | relier
 | ***parce que, puisque, comme*** + frase · ***à cause de*** (malo), ***grâce à*** (bueno) + nombre
 | ***donc, alors, c'est pourquoi, par conséquent*** + frase · ***si … que, tellement … que***

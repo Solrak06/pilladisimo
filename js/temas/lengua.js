@@ -644,7 +644,7 @@ idea: Pegar un trozo, juntar dos raíces o cortar por la mitad.
 - *Rojecer* no existe; *igualdad*, sí. ^2
 - *Enrojecer* nació de golpe: **parasintética**. *Desigualdad* se hizo por pasos: **derivada**. ^3
 @ fabrica
-pre: ¿Cuál es parasintética: «entristecer» o «deshacer»? | Entristecer => Ni «tristecer» ni «entriste» existen: nació de golpe. | Deshacer => «Hacer» existe: solo se le añade un prefijo. | Las dos => Una nació de golpe y la otra por pasos.
+pre: ¿Cuál es parasintética: «entristecer» o «deshacer»? | Entristecer => Ni «tristecer» ni «entriste» se usan: nació de golpe. | Deshacer => «Hacer» existe: solo se le añade un prefijo. | Las dos => Una nació de golpe y la otra por pasos.
 ## Palabras recortadas
 % palabra bici-cleta / O-N-U / motel | quita 1.2 & f 1 acortamiento | 2.1 azul & 2.2 azul & 2.3 azul & f 2 sigla: iniciales | f 3 acrónimo: motor + hotel
 - Se corta la palabra y se queda el principio: *bici*, *profe*, *boli*. ^1

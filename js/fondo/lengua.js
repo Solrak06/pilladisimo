@@ -309,7 +309,7 @@ ej: Un romántico escribe sobre un pirata sin patria. Un realista, sobre la due�
 Contexto en una línea: Revolución de 1868, Primera República, Restauración desde 1874, crecimiento de las ciudades y nacimiento del movimiento obrero. La novela era la serie de la época, por entregas.
 ej: En España se da por comenzada la novela realista con *La Fontana de Oro*, de Galdós (1870). En Francia, Balzac llevaba décadas de ventaja.
 ## El estante del Realismo
-Fechas: *Pepita Jiménez*, 1874; *La Regenta*, 1884-1885; *Los pazos de Ulloa*, 1886; *Fortunata y Jacinta*, 1886-1887. Las etapas de Galdós: novelas de tesis, novelas contemporáneas y novelas espirituales, como *Misericordia*.
+Fechas: *Pepita Jiménez*, 1874; *La Regenta*, 1884-1885; *Los pazos de Ulloa*, 1886; *Fortunata y Jacinta*, 1887. Las etapas de Galdós: novelas de tesis, novelas contemporáneas y novelas espirituales, como *Misericordia*.
 ej: Una novela de tesis, *Doña Perfecta*, ya tiene decidido quién lleva razón. En *Fortunata y Jacinta*, entiendes a las dos.
 ## Bécquer: decirlo en voz baja
 Las *Rimas* se publicaron en 1871, un año después de la muerte de Bécquer, gracias a sus amigos. Tratan la poesía, el amor, el desengaño y la muerte. Sus *Leyendas* están en prosa. Rosalía llora además por quien emigra de Galicia.

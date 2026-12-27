@@ -105,7 +105,7 @@ $ h\,\nu=W_0+\tfrac12\,m\,v^2
 ~ fotoelectric|trabajo de extraccion
 # formas | Geometría molecular; tabla de geometrias trpecv; geometria de las moleculas; hibridacion | geometria
 $ \begin{array}{ccl}\text{pares}&\text{libres}&\text{forma}\\2&0&\text{lineal (180°), sp}\\3&0&\text{plana trigonal (120°), sp}^2\\3&1&\text{angular (<120°), sp}^2\\4&0&\text{tetraédrica (109,5°), sp}^3\\4&1&\text{pirámide trigonal (107°), sp}^3\\4&2&\text{angular (104,5°), sp}^3\end{array}
-> Se cuentan los pares alrededor del átomo central; un enlace doble o triple cuenta como uno.
+> Se cuentan los pares alrededor del átomo central; un enlace doble o triple cuenta como uno. 107° y 104,5° son los del amoniaco y el agua.
 ~ geometria|trpecv|rpecv|hibridacion|angulo de enlace
 # born-haber | Ciclo de Born-Haber; energia de red; energia reticular | intermoleculares
 $ \Delta H_f=\Delta H_{\text{sub}}+\tfrac12\Delta H_{\text{dis}}+EI+AE+U
@@ -283,7 +283,7 @@ $ \text{pH}=\text{p}K_a+\log\frac{[\text{sal}]}{[\text{ácido}]}
 ## Redox
 # oxidacion | Número de oxidación; reglas del numero de oxidacion; estado de oxidacion | redox
 $ \sum\text{números de oxidación}=\text{carga}
-> Elemento solo: 0. H: $+1$. O: $-2$ (en peróxidos, $-1$). Oxidarse es subir; reducirse, bajar.
+> Elemento solo: 0. H: $+1$ (en hidruros metálicos, $-1$). O: $-2$ (en peróxidos, $-1$). Oxidarse es subir; reducirse, bajar.
 ~ numeros? de oxidacion|\boxida(nte|cion|r|do|n)?\b|\breduct?(or|cion)|\bredox|semirreaccion
 # ajuste-redox | Ajuste por el método ion-electrón; ajustar una reaccion redox; metodo del ion electron | redox
 $ \text{en ácido: }\text{O}\to\text{H}_2\text{O},\ \text{H}\to\text{H}^+,\ \text{carga}\to e^-
@@ -323,7 +323,7 @@ $ \text{alcano: }\text{C}_n\text{H}_{2n+2},\qquad \text{alqueno: }\text{C}_n\tex
 # insaturaciones | Grado de insaturación; numero de insaturaciones; dobles enlaces y anillos | isomeria
 $ \Omega=\frac{2C+2+N-H-X}{2}
 = Omega=(2*C+2+N-H-X)/2
-- \Omega = dobles enlaces y anillos que hay ; C = átomos de carbono ; N = átomos de nitrógeno 0 ; H = átomos de hidrógeno ; X = átomos de halógeno 0
+- \Omega = dobles enlaces y anillos que hay, y un triple cuenta por dos ; C = átomos de carbono ; N = átomos de nitrógeno 0 ; H = átomos de hidrógeno ; X = átomos de halógeno 0
 ~ insaturacion
 # grupos | Grupos funcionales; tabla de grupos funcionales; orden de prioridad de los grupos funcionales | organica
 $ \begin{array}{ll}\text{ácido}&-\text{COOH}\\\text{éster}&-\text{COO}-\\\text{amida}&-\text{CONH}_2\\\text{nitrilo}&-\text{CN}\\\text{aldehído}&-\text{CHO}\\\text{cetona}&-\text{CO}-\\\text{alcohol}&-\text{OH}\\\text{amina}&-\text{NH}_2\\\text{éter}&-\text{O}-\end{array}

@@ -18,7 +18,7 @@
     return l.sort((a, b) => b.y - a.y || conv(a.c) - conv(b.c) || a.c.localeCompare(b.c));
   }
   // sin materia, las dos de Matemáticas
-  async function datos(m) { const L = !m || esMates(m) ? ['mat', 'cs'] : [m]; await cargar(L.length > 1 ? 'problemas' : 'pau-' + m); for (const s of L) if (!EX[s]) { for (const p of DATA[s]) { const k = s + ':' + p.id; p.s = p.m = s; p.k = k; p.pts = p.p || 2.5; Object.defineProperty(p, 't', { configurable: true, get: () => { const t = `${p.tit || ''} ${PAU.llano(k)}`; Object.defineProperty(p, 't', { value: t }); return t; } }); byId[k] = p; } EX[s] = agrupa(s); } }
+  async function datos(m) { const L = m ? [m] : ['mat', 'cs']; await cargar(!m ? 'problemas' : (esMates(m) ? 'problemas-' : 'pau-') + m); for (const s of L) if (!EX[s]) { for (const p of DATA[s]) { const k = s + ':' + p.id; p.s = p.m = s; p.k = k; p.pts = p.p || 2.5; Object.defineProperty(p, 't', { configurable: true, get: () => { const t = `${p.tit || ''} ${PAU.llano(k)}`; Object.defineProperty(p, 't', { value: t }); return t; } }); byId[k] = p; } EX[s] = agrupa(s); } }
 
   const gk = p => p.s + ':' + p.id, rotulo = e => `${e.c} ${e.y}`, bloque = p => NOMB[p.b] || p.b;
   // Título de un problema: de qué va; y en una línea, lo que pide, sin la coletilla común ni «a) (2 puntos)»

@@ -13,10 +13,10 @@ FORMULAS('euskera', String.raw`
 > *-a* se une a la palabra: *mendi**a***, *etxe**a***; si acaba en *-a*, no se dobla: *neska*.
 # leku-kasuak | Casos de lugar; leku kasuak; non nora nondik; donde adonde desde donde en euskera | deklinabidea
 || pregunta | singular | plural | nombres propios
-|| *non*, dónde | -**an** | -**etan** | -**(e)n** · *Bilbon*
-|| *nora*, adónde | -**ra** | -**etara** | -**(e)ra** · *Bilbora*
-|| *nondik*, de dónde | -**tik** | -**etatik** | -**(e)tik** · *Bilbotik*
-|| *nongo*, de qué sitio | -**ko** | -**etako** | -**(e)ko** · *Bilboko*
+|| *non*, dónde | -**(e)an** | -**etan** | -**(e)n** · *Bilbon*
+|| *nora*, adónde | -**(e)ra** | -**etara** | -**(e)ra** · *Bilbora*
+|| *nondik*, de dónde | -**(e)tik** | -**etatik** | -**(e)tik** · *Bilbotik*
+|| *nongo*, de qué sitio | -**(e)ko** | -**etako** | -**(e)ko** · *Bilboko*
 # partitiboa | Partitivo; partitiboa; rik en euskera | deklinabidea
 | *-**ik***, tras consonante · *-**rik***, tras vocal · *Ez dut diru**rik**.*
 > En negativas, preguntas y con el superlativo: *munduko mendirik altuena*.

@@ -13,7 +13,7 @@ FORMULAS('italiano', String.raw`
 # passato-prossimo | Passato prossimo; pasado en italiano; preterito perfecto en italiano | grammatica
 | ***avere*** + **participio** · *Ho **mangiato** una pizza.*
 | ***essere*** + **participio** que concuerda · *Maria è **andata** a Roma.*
-> Con *essere*: movimiento (*andare, venire, partire*), cambio (*nascere, diventare*), *essere, stare, piacere* y los reflexivos.
+> Con *essere*: ir y venir (*andare, venire, partire*; pero *ho camminato*), cambio (*nascere, diventare*), *essere, stare, piacere* y los reflexivos.
 # participio | Participio en italiano; participios irregulares en italiano | grammatica
 | *-are* → **-ato** · *-ere* → **-uto** · *-ire* → **-ito**
 | *fare* → **fatto** · *dire* → **detto** · *scrivere* → **scritto** · *leggere* → **letto** · *vedere* → **visto** · *prendere* → **preso** · *mettere* → **messo** · *aprire* → **aperto** · *essere* → **stato**
@@ -101,7 +101,7 @@ FORMULAS('italiano', String.raw`
 # pronomi | Pronomi; pronombres en italiano; pronombres combinados en italiano; me lo te lo glielo | pronomi-periodo
 | directos: ***mi, ti, lo, la, ci, vi, li, le*** · indirectos: ***mi, ti, gli, le, ci, vi, gli***
 | juntos: ***me lo, te lo, glielo, ce lo, ve lo, glielo*** · ***Glielo** dico domani.*
-> Con infinitivo, gerundio e imperativo van detrás y pegados: *dir**melo***.
+> Con infinitivo, gerundio e imperativo de *tu* y *voi* van detrás y pegados: *dir**melo***. Con *Lei*, delante: ***mi** dica*.
 # ci-ne | Ci e ne; ci y ne en italiano | ci-ne-cui
 | ***ci***: allí, en eso, a eso · *Vai a Roma? Sì, **ci** vado.*
 | ***ne***: de eso, de ellos · *Quanti ne vuoi? **Ne** voglio due.*

@@ -67,7 +67,7 @@ FORMULAS('portugues', String.raw`
 > También *deste, neste, naquele, daquele, dele, dela, num, numa*.
 # colocacao | Colocação dos pronomes; colocacion de los pronombres en portugues; enclise proclise y mesoclise | lugar-do-pronome
 | detrás y con guion: *Chamo-**me** Ana.*
-| delante, si hay *não, que, já, também, todos*, una pregunta o una subordinada · *Não **me** chamo Ana.*
+| delante, si hay *não, que, já, também, todos*, una palabra de pregunta (*como, onde*) o una subordinada · *Não **me** chamo Ana.*
 | en medio, con futuro y condicional: *Dir-**te**-ei*
 # pronomes-forma | Lo, la, no, na; cambios del pronombre en portugues; comprei-o fazê-lo | lugar-do-pronome
 | verbo en *-r, -s, -z*: se cae y ***-lo, -la*** · *fazer + o* → *fazê-**lo***

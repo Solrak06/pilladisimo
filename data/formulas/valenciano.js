@@ -3,13 +3,13 @@ FORMULAS('valenciano', String.raw`
 ## Ortografia
 # accents | Accentuació; regles d'accentuacio; reglas de acentuacion en valenciano | formes-propies
 || paraula | porta accent si acaba en
-|| aguda | **vocal, vocal + s, -en, -in**
+|| aguda | **vocal, vocal + s, -en, -in**, si no és un diftong amb *i, u* al final (*remei, espais*)
 || plana | qualsevol altra cosa
 || esdrúixola | sempre
 > En valencià, *café, francés, conéixer* amb accent tancat.
 # apostrof | Apostrofació i contraccions; apostrof; contraccions; apostrofo en valenciano | formes-propies
 | ***el, la, de, em, et, es, en*** + vocal o *h* → ***l', d', m', t', s', n'***
-| ***la*** no s'apostrofa davant *i, u* **àtones**: *la història, la universitat*
+| ***la*** no s'apostrofa davant *i, u* **àtones**: *la història, la universitat* · ni cap davant *i, u* consonants: *el iogurt*
 | *a* + *el* = ***al*** · *de* + *el* = ***del*** · *per* + *el* = ***pel***
 # formes | Formes pròpies del valencià; formes valencianes; este i aquest; meua teua; huit | formes-propies
 || tipus | formes
@@ -50,7 +50,7 @@ FORMULAS('valenciano', String.raw`
 || CD *això, allò* o una oració | ***ho***
 || CI | ***li, els***
 || CRV i CC amb *de* | ***en***
-|| CRV i CC amb una altra preposició | ***hi***
+|| CRV i CC amb una altra preposició, i els CC de manera | ***hi***
 || atribut | ***ho***
 # combinacions | Combinacions de pronoms; combinacio de pronoms febles; li'l li la li ho | pronoms-val
 || CI + CD | un sol receptor | més d'un
@@ -67,7 +67,7 @@ FORMULAS('valenciano', String.raw`
 || col·loquial | frases fetes, diminutius, exclamacions, 2a persona
 # modalitzacio | Marques de modalització; modalitzacio; impersonalitat; modalizacion en valenciano | marques-registre
 | hi ha **modalització** si veus la 1a persona, adjectius valoratius, verbs d'opinió, ironia o preguntes retòriques
-| hi ha **impersonalitat** si veus la 3a persona, *es* + verb, *cal*, subjectes generals
+| hi ha **impersonalitat** si no es diu qui: *es* + verb (*es diu*), *cal*, subjectes generals
 # connectors | Connectors textuals; connectors; conectores en valenciano; redaccio en valencia | escriure-val
 || per a | connectors
 || començar | *En primer lloc, D'entrada*

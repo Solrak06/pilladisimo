@@ -145,7 +145,7 @@ FORMULAS('latin', String.raw`
 | 3.ª y 4.ª: tema + **-am, -es, -et, -emus, -etis, -ent** · *reg**et***
 > *Reget*, regirá; *regit*, rige.
 # perfecto | Tema de perfecto latino; perfecto en latin; pluscuamperfecto latino; preterito perfecto en latin; amavi | verbos-latin
-| la raíz sale de la 3.ª forma del enunciado: *amo, -as, -are, **amav**i, amatum*
+| la raíz sale de la forma en *-i* del enunciado: *amo, -as, -are, **amav**i, amatum*
 | perfecto: *amav**i***, amé, he amado · pluscuamperfecto: raíz + **-eram** · *amav**eram*** · futuro perfecto: raíz + **-ero** · *amav**ero***
 # sum | Verbo sum; sum es est; verbo ser en latin; conjugacion de sum; possum | verbos-latin
 || tiempo | formas

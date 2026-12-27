@@ -5,7 +5,7 @@ FORMULAS('dibujo', String.raw`
 $ PA\cdot PB=PT^2=d^2-r^2
 = p=d^2-r^2
 - p = potencia [mm²] ; d = distancia del punto al centro [mm] ; r = radio [mm]
-> Positiva fuera, 0 en la circunferencia y negativa dentro. T es el punto de tangencia.
+> Positiva fuera, 0 en la circunferencia y negativa dentro. T es el punto de tangencia: solo hay $PT$ si P está fuera.
 ~ potencia
 # media | Media proporcional; teorema de la altura; teorema del cateto | potencia
 $ h^2=m\,n,\qquad b^2=m\,a
@@ -27,7 +27,7 @@ $ \text{central}=2\cdot\text{inscrito}
 $ \text{por fuera: }d=R+r,\qquad \text{por dentro: }d=R-r
 = d=R+r
 - d = distancia entre centros [mm] ; R = radio mayor [mm] ; r = radio menor [mm]
-> El centro y los dos puntos de tangencia van siempre en línea recta.
+> Los dos centros y el punto de tangencia van siempre en línea recta.
 ~ tangen|enlace
 # poligono | Ángulos de un polígono regular; angulo central de un poligono; angulo interior de un poligono | tangencias
 $ \text{central}=\frac{360°}{n},\qquad \text{interior}=180°-\frac{360°}{n}
@@ -51,7 +51,7 @@ $ PF=\text{distancia de }P\text{ a la directriz}
 > El vértice está a mitad de camino entre el foco y la directriz.
 ~ parabola
 # excentricidad | Excentricidad de una cónica | conicas
-$ e=\frac ca:\quad \text{elipse }\lt1,\ \text{parábola }=1,\ \text{hipérbola }\gt1
+$ e=\frac ca:\quad \text{elipse }\lt1,\ \text{hipérbola }\gt1,\qquad \text{parábola: }e=1
 = e=c/a
 - e = excentricidad ; c = mitad de la distancia focal [mm] ; a = mitad del eje mayor o real [mm]
 ~ excentricidad
@@ -60,7 +60,7 @@ $ e=\frac ca:\quad \text{elipse }\lt1,\ \text{parábola }=1,\ \text{hipérbola }
 $ OA'=k\cdot OA
 = B=k*A
 - B = distancia del centro al punto transformado [mm] ; k = razón ; A = distancia del centro al punto [mm]
-> Las áreas se multiplican por $k^2$. Con $k$ negativa, queda al otro lado del centro.
+> Las áreas se multiplican por $k^2$. Con $k$ negativa, queda al otro lado del centro, y la distancia se calcula sin el signo.
 ~ homotecia|semejanza
 # inversion | Inversión; razon de inversion | potencia
 $ OA\cdot OA'=k

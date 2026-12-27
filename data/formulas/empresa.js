@@ -59,7 +59,8 @@ $ TV=\frac{P_1-P_0}{P_0}\cdot100
 - TV = tasa de variación [%] ; P_1 = valor de ahora ; P_0 = valor de antes
 ~ productividad[^$]{0,300}(variacion|tasa|evolucion|crec|aument|respecto|compara)|(variacion|tasa|evolucion)[^.]{0,60}productividad|tasa de variacion
 # eficiencia | Eficiencia económica; eficiencia y eficacia | productividad
-$ \text{eficiencia}=\frac{\text{coste real de los demás}}{\text{coste propio}}
+$ \text{eficiencia}=\frac{\text{lo que les cuesta a los demás}}{\text{lo que te cuesta a ti}}
+> Con la misma producción, la técnica más barata es la eficiente. Por encima de 1, produces más barato que los demás.
 ~ eficiencia (economica|tecnica)
 ## Almacén
 # wilson | Modelo de Wilson; lote economico de pedido; volumen optimo de pedido; formula de wilson; eoq | almacen-maduracion
@@ -90,7 +91,7 @@ $ PMP=\frac{\sum\text{unidades}\cdot\text{precio}}{\sum\text{unidades}}
 # rotacion | Rotación de existencias; rotacion; numero de veces que se renueva el almacen | maduracion
 $ n=\frac{\text{consumo o ventas del año}}{\text{existencias medias}},\qquad \text{días}=\frac{365}{n}
 = n=C/E
-- n = veces que se renueva al año ; C = consumo o ventas del año [€] ; E = existencias medias [€]
+- n = veces que se renueva al año ; C = consumo o ventas del año, a precio de coste [€] ; E = existencias medias [€]
 ~ rotacion|periodo medio
 # pmm | Período medio de maduración; pmm; periodo medio de maduracion economico; ciclo de explotacion | maduracion
 $ PMM=PM_a+PM_f+PM_v+PM_c
@@ -156,7 +157,7 @@ $ C=\frac{PC}{\text{Pasivo}}
 ~ calidad de la deuda
 ## Resultados y rentabilidad
 # cuenta-resultados | Cuenta de resultados; cuenta de perdidas y ganancias; bait bai y beneficio neto; ebit | resultados
-$ \begin{array}{l}\text{ingresos}-\text{gastos de explotación}=\text{BAII}\\\text{BAII}+\text{resultado financiero}=\text{BAI}\\\text{BAI}-\text{impuesto}=\text{BN}\end{array}
+$ \begin{array}{l}\text{ingresos de explotación}-\text{gastos de explotación}=\text{BAII}\\\text{BAII}+\text{resultado financiero}=\text{BAI}\\\text{BAI}-\text{impuesto}=\text{BN}\end{array}
 ~ cuenta de (resultados|perdidas)|\bb\.?a\.?i\.?i?\.?t?\b|beneficio (neto|antes|bruto)|resultado (de explotacion|del ejercicio|neto)
 # impuesto | Impuesto de sociedades; beneficio despues de impuestos | resultados
 $ BN=BAI\left(1-\frac{t}{100}\right)
@@ -178,7 +179,7 @@ $ RF=\frac{BN}{PN}\cdot100
 # margen-rotacion | Descomposición de la rentabilidad económica; margen y rotacion; rentabilidad economica por margen y rotacion | rentabilidad
 $ RE=\underbrace{\frac{BAII}{V}}_{\text{margen}}\cdot\underbrace{\frac{V}{A}}_{\text{rotación}}
 - BAII = beneficio antes de intereses e impuestos [€] ; V = ventas [€] ; A = activo total [€]
-> El margen es lo que se gana con cada euro vendido; la rotación, cuántas veces se vende el activo en un año.
+> El margen es lo que se gana con cada euro vendido; la rotación, cuántos euros vendes al año por cada euro de activo. Por 100, sale en tanto por ciento.
 ~ margen[^.]{0,60}rotacion|rotacion[^.]{0,60}(margen|activo)
 # rentabilidad-ventas | Rentabilidad de las ventas; margen sobre ventas | rentabilidad
 $ RV=\frac{BAII}{\text{Ventas}}\cdot100

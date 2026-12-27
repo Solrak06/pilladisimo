@@ -48,7 +48,7 @@ $ E_p=m\,g\,h
 - E_p = energía potencial [J] ; m = masa [kg] ; g = gravedad [m/s²] 9.8 ; h = altura [m]
 # trabajo-campo-g | Trabajo del campo gravitatorio; trabajo para mover una masa | potencial-gravitatorio
 $ W_{A\to B}=-\Delta E_p=m\,(V_A-V_B)
-> Positivo si lo hace el campo; negativo si lo tienes que hacer tú.
+> Positivo si el campo ayuda y la energía potencial baja; negativo si el movimiento va en su contra.
 ~ trabajo[^.]{0,120}(masa|campo gravitatorio|desplaza|traslad)
 # conservacion-g | Conservación de la energía en el campo gravitatorio; velocidad de impacto; velocidad con la que llega al suelo | potencial-gravitatorio
 $ \frac12mv_1^2-\frac{GMm}{r_1}=\frac12mv_2^2-\frac{GMm}{r_2}
@@ -157,7 +157,7 @@ $ E_p=K\,\frac{Q\,q}{r}
 $ W_{A\to B}=q\,(V_A-V_B)
 = W=q*(VA-VB)
 - W = trabajo que hace el campo [J] ; q = carga, con signo [C] ; V_A = potencial de salida [V] ; V_B = potencial de llegada [V]
-> El que hace una fuerza de fuera es el mismo con el signo cambiado.
+> Si la carga sale y llega parada, el que hace una fuerza de fuera es el mismo con el signo cambiado.
 ~ trabajo[^.]{0,160}(carga|electron|proton|campo)|(carga|electron|proton)[^.]{0,120}trabajo
 # campo-uniforme | Diferencia de potencial en un campo uniforme; relacion entre campo y potencial; campo entre dos placas | campo-electrico
 $ \Delta V=E\,d
@@ -192,7 +192,7 @@ $ E=\frac{\sigma}{2\,\varepsilon_0}
 > No depende de la distancia. Entre dos placas con cargas opuestas es el doble, $\sigma/\varepsilon_0$.
 ~ (plano|lamina|placa)[^.]{0,60}(cargad|densidad|infinit)|densidad superficial
 # campo-esfera-e | Campo eléctrico de una esfera cargada; campo dentro de una esfera | gauss
-$ \text{fuera: }E=\frac{K\,Q}{r^2},\qquad \text{dentro, si la carga está repartida: }E=\frac{K\,Q\,r}{R^3}
+$ \text{fuera: }E=\frac{K\,Q}{r^2},\qquad \text{dentro, si la carga la llena por igual: }E=\frac{K\,Q\,r}{R^3}
 - R = radio de la esfera ; r = distancia al centro
 > En una esfera conductora, o en una corteza, el campo de dentro es 0.
 ~ esfera[^.]{0,80}(cargad|carga|radio)
@@ -200,7 +200,7 @@ $ \text{fuera: }E=\frac{K\,Q}{r^2},\qquad \text{dentro, si la carga está repart
 # lorentz | Fuerza de Lorentz; ley de lorentz; fuerza magnetica sobre una carga; fuerza sobre una carga en movimiento | campo-magnetico
 $ \vec F=q\,(\vec v\times\vec B),\qquad F=|q|\,v\,B\,\sin\alpha
 = F=q*v*B*sin(alpha)
-- F = fuerza magnética [N] ; q = carga, sin signo [C] ; v = velocidad [m/s] ; B = campo magnético [T] ; \alpha = ángulo entre v y B [°] 90
+- F = fuerza magnética [N] ; q = carga, sin signo para el módulo [C] ; v = velocidad [m/s] ; B = campo magnético [T] ; \alpha = ángulo entre v y B [°] 90
 > Perpendicular a los dos. Si hay también campo eléctrico, se le suma $q\vec E$.
 ~ (electron|proton|carga|particula|ion)[^.]{0,200}campo magnetico|campo magnetico[^.]{0,200}(electron|proton|carga|particula|ion\b)
 # radio-magnetico | Radio de la trayectoria en un campo magnético; radio de giro de una carga; radio de la circunferencia en un campo magnetico | campo-magnetico
@@ -289,6 +289,7 @@ $ x=A\,\sin(\omega t+\varphi_0)
 $ v=A\,\omega\,\cos(\omega t+\varphi_0)=\pm\,\omega\sqrt{A^2-x^2},\qquad v_{\text{máx}}=A\,\omega
 = v=omega*sqrt(A^2-x^2)
 - v = velocidad [m/s] ; \omega = pulsación [rad/s] ; A = amplitud [m] ; x = elongación [m] 0
+> El signo dice si va o vuelve: la cuenta da el valor, sin signo.
 ~ (armonico|oscila|muelle|resorte|vibra)[^$]{0,300}velocidad|velocidad[^$]{0,200}(armonico|oscila|muelle|resorte)
 # mas-aceleracion | Aceleración en el movimiento armónico; aceleracion maxima del mas; aceleracion del mas | mas
 $ a=-\omega^2\,x,\qquad a_{\text{máx}}=A\,\omega^2
@@ -366,6 +367,7 @@ $ \beta=10\,\log\frac{I}{I_0},\qquad I=I_0\cdot10^{\beta/10}
 ~ decibel|\bdb\b|nivel de intensidad|sonoridad|nivel sonoro
 # interferencia | Interferencia constructiva y destructiva; condicion de interferencia; interferencias | interferencias
 $ |r_2-r_1|=n\,\lambda:\ \text{constructiva},\qquad |r_2-r_1|=(2n+1)\frac\lambda2:\ \text{destructiva}
+> Con dos focos en fase. Si están en oposición de fase, se cambian los papeles.
 ~ interferenc|dos (focos|altavoces|fuentes)
 # estacionaria | Onda estacionaria; ecuacion de una onda estacionaria; nodos y vientres | interferencias
 $ y=2A\,\sin(kx)\,\cos(\omega t),\qquad \text{entre dos nodos: }\frac\lambda2
@@ -379,7 +381,8 @@ $ \lambda_n=\frac{2L}{n},\qquad f_n=\frac{n\,v}{2L}
 # tubo-cerrado | Tubo cerrado por un extremo; armonicos de un tubo cerrado | interferencias
 $ \lambda_n=\frac{4L}{2n-1},\qquad f_n=\frac{(2n-1)\,v}{4L}
 = f=(2*n-1)*v/(4*L)
-- f = frecuencia del armónico [Hz] ; n = número de armónico 1 ; v = velocidad del sonido [m/s] 340 ; L = longitud del tubo [m]
+- f = frecuencia del armónico [Hz] ; n = modo, 1, 2, 3… 1 ; v = velocidad del sonido [m/s] 340 ; L = longitud del tubo [m]
+> Solo suenan los armónicos impares: el modo 2 es el tercer armónico; el 3, el quinto.
 ~ tubo[^.]{0,60}(cerrado|un extremo)
 # doppler | Efecto Doppler; formula del efecto doppler | interferencias
 $ f'=f\,\frac{v\pm v_o}{v\mp v_f}
@@ -471,7 +474,7 @@ $ W_0=h\,f_0=\frac{h\,c}{\lambda_0}
 # frenado | Potencial de frenado | fisica-moderna
 $ E_{c,\text{máx}}=e\,V_f
 = Ec=e*Vf
-- E_c = energía cinética máxima [J] ; e = carga del electrón [C] 1.6e-19 ; V_f = potencial de frenado [V]
+- E_c = energía cinética máxima [J] ; e = carga del electrón, sin signo [C] 1.6e-19 ; V_f = potencial de frenado [V]
 ~ potencial de (frenado|detencion|corte)
 # broglie | Longitud de onda de De Broglie; hipotesis de de broglie; de broglie; longitud de onda asociada | dualidad
 $ \lambda=\frac hp=\frac{h}{m\,v}
@@ -487,6 +490,7 @@ $ \lambda=\frac{h}{\sqrt{2\,m\,q\,\Delta V}}
 $ \Delta x\cdot\Delta p\geq\frac{h}{4\pi}
 = Deltax*Deltap=h/(4*pi)
 - \Delta x = duda en la posición [m] ; \Delta p = duda en el momento lineal [kg·m/s] ; h = constante de Planck [J·s] 6.63e-34
+> La cuenta da el valor mínimo: la duda real puede ser mayor.
 ~ heisenberg|incertidumbre|indeterminacion
 # wien | Ley de Wien; ley del desplazamiento de wien | fisica-moderna
 $ \lambda_{\text{máx}}\,T=2{,}898\cdot10^{-3}\ \text{m}\cdot\text{K}
@@ -594,6 +598,7 @@ $ v=v_0+a\,t,\qquad x=x_0+v_0t+\frac12at^2,\qquad v^2=v_0^2+2a\,\Delta x
 $ x=v_0\,t+\frac12\,a\,t^2
 = x=v0*t+a*t^2/2
 - x = distancia recorrida [m] ; v_0 = velocidad inicial [m/s] 0 ; t = tiempo [s] ; a = aceleración [m/s²]
+> Si frena y da la vuelta, lo que sale es el desplazamiento, no todo el camino.
 # mru | Movimiento uniforme; velocidad media; formula de la velocidad; velocidad igual a espacio entre tiempo | campo-gravitatorio
 $ v=\frac{x}{t}
 = v=x/t

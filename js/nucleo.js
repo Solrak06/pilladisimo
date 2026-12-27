@@ -25,6 +25,8 @@
 
   /* ---------- carga bajo demanda: funciona igual abriendo el archivo que en un servidor ---------- */
   const T = f => `js/temario/${f}.js`;
+  // los problemas de una de las dos Matemáticas: data/pau tiene un archivo por materia y año
+  const PROB = m => ['js/pau.js', `data/${m}.js`, 'data/explicaciones.js', ...[2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2001, 2000].map(y => `data/pau/${m}-${y}.js`)];
   const GRUPOS = {
     temas: Object.keys(INDICE).map(m => `js/temas/${m}.js`), // y 'temas-<materia>': las lecciones de esa materia
     formulas: ['vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js'],
@@ -33,7 +35,7 @@
     graficos: ['js/plot.js', 'js/widgets.js'], linea: ['js/linea.js'],
     'lab-ciencias': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-ciencias.js'], 'lab-mas': ['data/climas.js', 'js/lab.js', 'js/lab-apuestas.js', 'js/lab-mas.js'], 'lab-mates': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-mates.js'], 'lab-letras': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-apuestas.js', 'js/lab-artes.js'],
     mates: ['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(T),
-    problemas: ['js/pau.js', 'data/mat.js', 'data/cs.js', 'data/explicaciones.js', ...['mat', 'cs'].flatMap(m => [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2001, 2000].map(y => `data/pau/${m}-${y}.js`))], // data/pau: un archivo por materia y año.
+    problemas: ['mat', 'cs'].flatMap(PROB), 'problemas-mat': PROB('mat'), 'problemas-cs': PROB('cs'),
     'problemas-lista': ['data/mat.js', 'data/cs.js'], 'problemas-mas': ['data/explicaciones.js'], huellas: ['js/pau.js', 'js/enunciados.js', 'data/huellas.js'], // el enunciado pegado en «Preguntar» o en el buscador
     figuras: ['data/figuras.js'],
     pdfs: ['js/examenes.js', 'data/modelos-madrid.js', 'js/sala.js'], visor: ['vendor/pdfjs/pdf.min.js'], // y 'ex-<materia>': los enlaces de esa materia

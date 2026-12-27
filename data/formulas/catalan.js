@@ -3,7 +3,7 @@ FORMULAS('catalan', String.raw`
 ## Ortografia
 # accents | Accentuació; regles d'accentuacio; reglas de acentuacion en catalan; on va l'accent | ortografia-cat
 || paraula | porta accent si acaba en
-|| aguda | **vocal, vocal + s, -en, -in**
+|| aguda | **vocal, vocal + s, -en, -in**, si no és un diftong amb *i, u* al final (*remei, espais*)
 || plana | qualsevol altra cosa
 || esdrúixola | sempre
 > La *à* sempre obert; la *í* i la *ú* sempre tancat; la *e* i la *o*, segons com sonen: *cafè, també, això, cançó*.
@@ -18,7 +18,7 @@ FORMULAS('catalan', String.raw`
 > No es contreu si l'article s'apostrofa: *de l'arbre*.
 # dieresi | Dièresi; dieresis en catalan | apostrof-dieresi
 | *ü* que sona: ***qüe, qüi, güe, güi*** · hiat: ***raïm, països, reüll***
-> No en porten l'infinitiu, el gerundi, el futur i el condicional (*agrair, agraint*), ni els sufixos *-isme, -ista*.
+> No en porten les terminacions d'infinitiu, gerundi, futur i condicional dels verbs en *-ir* (*agrair, agraint*), ni els sufixos *-isme, -ista*.
 ## Verbs
 # perfets | Passat perifràstic i perfet; passat perifrastic; pasado en catalan; perfet d'indicatiu | verbs-cat
 | perifràstic: ***vaig, vas, va, vam, vau, van*** + infinitiu · *Ahir **vaig anar** al cinema.*
@@ -43,7 +43,7 @@ FORMULAS('catalan', String.raw`
 || CD *això, allò* o una oració | ***ho***
 || CI | ***li, els***
 || CRV i CC amb *de* | ***en***
-|| CRV i CC amb una altra preposició | ***hi***
+|| CRV i CC amb una altra preposició, i els CC de manera | ***hi***
 || atribut | ***ho***
 || complement predicatiu | ***hi***
 # combinacions | Combinacions de pronoms; combinacio de pronoms febles; l'hi la hi els hi | hi-en-combinacions
@@ -56,7 +56,7 @@ FORMULAS('catalan', String.raw`
 || *en* | ***li'n*** | ***els en***
 # formes-pronom | Formes del pronom feble; em me m' 'm; posicio dels pronoms febles | pronoms-cat
 | davant del verb: ***em, et, es, el, en*** · davant de vocal: ***m', t', s', l', n'***
-| darrere de consonant: ***-me, -te, -se, -lo, -ne*** · darrere de vocal: ***'m, 't, 's, 'l, 'n***
+| darrere de consonant o diftong: ***-me, -te, -se, -lo, -ne*** · *mireu-**me*** · darrere de vocal sola: ***'m, 't, 's, 'l, 'n***
 > Van darrere amb infinitiu, gerundi i imperatiu afirmatiu: *dona-**me'l***.
 ## Sintaxi
 # relatius | Pronoms relatius; relatius; relativos en catalan; que qui on el qual | haver-de-relatius

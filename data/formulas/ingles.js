@@ -26,7 +26,7 @@ FORMULAS('ingles', String.raw`
 # present-perfect-continuous | Present perfect continuous; have been doing | tenses
 | sujeto + ***have / has been*** + verbo en **-ing**
 | *I**'ve been waiting** since six o'clock.*
-> Cuánto tiempo lleva algo en marcha. Con *know, be, have*, el perfecto simple.
+> Cuánto tiempo lleva algo en marcha. Con *know*, *be* o *have* de tener, el perfecto simple.
 # past-perfect | Past perfect; pluscuamperfecto en ingles; past perfect simple | past-stories
 | sujeto + ***had*** + **participio**
 | *When we arrived, the train **had left**.*
@@ -56,7 +56,7 @@ FORMULAS('ingles', String.raw`
 # first-conditional | First conditional; primer condicional; condicional tipo 1; primera condicional | conditionals-passive
 | ***If*** + presente simple, ***will*** + verbo
 | *If it **rains**, we**'ll stay** at home.*
-> Lo que puede pasar de verdad. Nunca *will* detrás de *if*.
+> Lo que puede pasar de verdad. Para hablar del futuro, nunca *will* detrás de *if*.
 # second-conditional | Second conditional; segundo condicional; condicional tipo 2; segunda condicional | conditionals-passive
 | ***If*** + pasado simple, ***would*** + verbo
 | *If I **had** time, I **would learn** Greek. If I **were** you, I **would wait**.*
@@ -158,7 +158,7 @@ FORMULAS('ingles', String.raw`
 || de quién | ***whose*** + nombre
 || lugares | ***where***
 || tiempo | ***when***
-> Entre comas, nunca *that*. Sin comas, si ya hay otro sujeto detrás, se puede quitar: *the book (that) **I bought***.
+> Entre comas, nunca *that*. Sin comas, *who, which* y *that* se pueden quitar si ya hay otro sujeto detrás: *the book (that) **I bought***.
 # contrast | Contraste en inglés; although despite in spite of however; conectores de contraste en ingles; although y despite | data-politeness
 | ***although, even though*** + sujeto + verbo · ***Although it was** cold, we went out.*
 | ***despite, in spite of*** + nombre o **-ing** · ***Despite the cold**, we went out.*

@@ -18,16 +18,17 @@ FORMULAS('gallego', String.raw`
 | detrás do verbo, o normal · *Chámo**me** Uxía.*
 | diante, con **negación**, subordinada, interrogativo, exclamativo ou adverbios como *xa, tamén, sempre, aínda* · *Non **me** chamo Uxía.*
 # cd-formas | O, lo e no; formas do pronome directo; comprouno; pronombre lo en gallego | contraccions-pronomes
-| tras vogal: ***-o, -a*** · *come**o***
+| tras vogal: ***-o, -a*** · *cóme**o***
 | tras *-r, -s*, que caen: ***-lo, -la*** · *mercar + o* → *merca**lo***
 | tras ditongo: ***-no, -na*** · *mercou**no***
-| con *che, lle*: ***cho, llo, mo*** · *Dei**llo**.*
+| con *me, che, lle*: ***mo, cho, llo*** · *Dei**llo**.*
 # plural | Plural; formacion do plural; plural en gallego | gramatica-gal
 || acaba en | plural | exemplo
 || vogal, ditongo, *-n* | **-s** | *can, cans*
 || *-r, -z, -s* aguda | **-es** | *mar, mares*
 || *-l*, unha sílaba | **-es** | *sol, soles*
 || *-l*, aguda | **-is** | *animal, animais*
+|| *-il*, aguda | **-ís** | *fusil, fusís*
 || *-l*, grave | **-es** | *fácil, fáciles*
 ## Verbos
 # preterito | Pretérito e antepretérito; preterito en gallego; antepreterito; tempos compostos en galego | verbo-gal
@@ -56,7 +57,7 @@ FORMULAS('gallego', String.raw`
 || tipo | cámbiase por | nexos
 || substantiva | *isto* | *que, se,* infinitivo
 || de relativo | un adxectivo | *que, quen, onde, cuxo, o cal*
-|| adverbial | *entón, así, por iso* | *cando, porque, se, aínda que, para que*
+|| adverbial | *entón, así, alí*, se é de tempo, modo ou lugar | *cando, porque, se, aínda que, para que*
 # conectores | Conectores; conectores en gallego; redaccion en gallego | argumentar-gal
 || para | conectores
 || comezar | *En primeiro lugar, Para comezar*

@@ -3,7 +3,7 @@ FORMULAS('mat', String.raw`
 ## Matrices y determinantes
 # producto-matrices | Producto de matrices; multiplicar matrices; multiplicacion de matrices | matrices
 $ (AB)_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}
-> Fila por columna. Solo se puede si las columnas de la primera son tantas como las filas de la segunda, y el orden importa: $AB\neq BA$.
+> Fila por columna. Solo se puede si las columnas de la primera son tantas como las filas de la segunda, y el orden importa: en general, $AB\neq BA$.
 ~ t:sistemas,matrices & e:sistema \$?ax
 ~ t:matrices,ecmatriciales,potencias & \b(ab|ba|a\^2|a\^\{2\}|b\^2|ax|xa|am|ma|mx|ap|pa|aa\^t|a\^ta|bc|cb|aba|bab)\b|producto|a\^2|a\^3
 ~~ matri(z|ces)|matriz & ecuacion matricial|producto|conmut|\ba ?[·∙*x]? ?b\b|\bb ?[·∙*]? ?a\b|\bax\b|\bxa\b|\bbx\b|comprueb|verifi|cumpl|satisf|calcul
@@ -85,7 +85,7 @@ $ \left(\begin{array}{ccc|c}*&*&*&*\\0&*&*&*\\0&0&*&*\end{array}\right)
 ~ t:sistemas & !cramer & !vertice
 ~~ resuel|resolv|resolucion|solucion & sistema
 # homogeneo | Sistema homogéneo; solucion trivial | sistemas
-$ AX=0:\qquad |A|\neq0\Rightarrow\text{solo }(0,0,0),\qquad |A|=0\Rightarrow\text{infinitas soluciones}
+$ AX=0:\qquad |A|\neq0\Rightarrow\text{solo la solución nula},\qquad |A|=0\Rightarrow\text{infinitas soluciones}
 > Un sistema homogéneo siempre tiene al menos la solución trivial.
 ~ t:discusion,sistemas,rango,determinantes & homogeneo|trivial|=0\s*\\\\[^$]*=0\s*\\\\[^$]*=0\s*\\end
 ~~ homogene
@@ -155,7 +155,7 @@ $ \begin{vmatrix}x-a_1&y-a_2&z-a_3\\u_1&u_2&u_3\\v_1&v_2&v_3\end{vmatrix}=0
 ~~ plano[^.]{0,40}contien[^.]{0,40}recta & !funcion|\bf ?\(|curva|parabola|grafica
 # haz | Haz de planos; planos que contienen una recta | planos
 $ (Ax+By+Cz+D)+\lambda(A'x+B'y+C'z+D')=0
-> Todos los planos que pasan por la recta donde se cortan esos dos.
+> Los planos que pasan por la recta donde se cortan esos dos. Con $\lambda$ salen todos menos el segundo.
 ~ t:planos,posiciones,rectas,proyecciones,distancias & haz de planos|\bhaz\b
 ~~ haz de planos
 # posicion-recta-plano | Posición relativa de una recta y un plano | posiciones
@@ -173,6 +173,7 @@ $ \vec u\nparallel\vec v:\quad[\overrightarrow{PQ},\vec u,\vec v]=0\Rightarrow\t
 # paralelo-perpendicular | Condiciones de paralelismo y perpendicularidad; rectas perpendiculares; planos perpendiculares | posiciones
 $ r\parallel\pi\iff\vec v\cdot\vec n=0,\qquad r\perp\pi\iff\vec v\parallel\vec n
 $ \pi_1\perp\pi_2\iff\vec n_1\cdot\vec n_2=0,\qquad \pi_1\parallel\pi_2\iff\vec n_1\parallel\vec n_2
+> Si $\vec v\cdot\vec n=0$, la recta es paralela al plano o está dentro: se mira con un punto.
 ~ t:planos,posiciones,rectas,proyecciones,angulos & e:paralel|perpendicular
 ~~ paralel|perpendicular|ortogonal & recta|plano & !tangente & !funcion|\bf ?\(|curva|parabola|grafica
 ## Ángulos y distancias
@@ -301,7 +302,7 @@ $ y=mx+n,\qquad m=\lim_{x\to\infty}\frac{f(x)}{x},\qquad n=\lim_{x\to\infty}\big
 ## Derivadas
 # def-derivada | Definición de derivada; derivada en un punto; derivadas laterales | derivabilidad
 $ f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}
-> Si los dos límites laterales coinciden, la función es derivable en $a$.
+> Si los dos límites laterales existen, son finitos y coinciden, la función es derivable en $a$.
 ~ t:derivabilidad
 ~ definicion de derivada
 ~~ derivab
@@ -357,7 +358,7 @@ $ y-f(a)=-\frac{1}{f'(a)}\,(x-a)
 ## Estudio de funciones
 # monotonia | Crecimiento y decrecimiento; intervalos de crecimiento; monotonia | monotonia
 $ f'(x)\gt0\Rightarrow\text{crece},\qquad f'(x)\lt0\Rightarrow\text{decrece}
-> El signo se mira entre los puntos donde $f'=0$ y los que quedan fuera del dominio.
+> El signo se mira entre los puntos donde $f'=0$, los que no tienen derivada y los que quedan fuera del dominio.
 ~ crecimiento|decrec|crece|creciente|monoton
 ~~ crecimiento|decrecimiento|creciente|decreciente|monoton|\bcrece|\bdecrece
 # extremos | Máximos y mínimos relativos; condicion de extremo; criterio de la segunda derivada | monotonia
@@ -458,6 +459,7 @@ $ \int\frac{1}{1+x^2}\,dx=\arctan x+C,\qquad \int\frac{1}{\sqrt{1-x^2}}\,dx=\arc
 ~~ arctan|arctg|arcotangente|arco tangente
 # int-compuesta | Integral de una potencia compuesta; integral casi inmediata | integrales
 $ \int f'(x)\,f(x)^n\,dx=\frac{f(x)^{n+1}}{n+1}+C
+> Con $n\neq-1$. Si es $-1$, sale un logaritmo: $\ln|f(x)|+C$.
 ~ \\int[^$]*\)\^\{?[\d-]|\\int[^$]*\\sqrt & s:\\int
 # partes | Integración por partes; formula de la integral por partes; integral por partes | tecnicas-integracion
 $ \int u\,dv=u\,v-\int v\,du
@@ -473,7 +475,7 @@ $ \int f(g(x))\,g'(x)\,dx=\int f(t)\,dt,\qquad t=g(x),\quad dt=g'(x)\,dx
 ~~ cambio de variable
 # racionales | Integral de una función racional; fracciones simples; integrales racionales; descomponer en fracciones simples | tecnicas-integracion
 $ \frac{P(x)}{(x-a)(x-b)}=\frac{A}{x-a}+\frac{B}{x-b}
-> Si el grado de arriba no es menor que el de abajo, antes se divide.
+> Con raíz doble: $\frac{A}{x-a}+\frac{B}{(x-a)^2}$. Si el grado de arriba no es menor que el de abajo, antes se divide.
 ~ fracciones simples|\\frac\{?a\}?\{x
 ~ \\int\\[dt]?frac[^$]*\{[^{}]*x\^2[+-][^{}]*x[^{}]*\}\s*(\\,)?dx & s:\\ln
 ~~ integral|primitiva|∫ & racional|x ?2 ?[−-] ?\d
@@ -507,11 +509,13 @@ $ A=\int_a^b\big(f(x)-g(x)\big)\,dx\qquad f\geq g\text{ en }[a,b]
 ~~ \barea\b|recinto|region & graficas|curvas|parabola|las funciones|y la recta|las rectas & !probabil & !restric|inecuacion
 # revolucion | Volumen de revolución; volumen de un cuerpo de revolucion | areas
 $ V=\pi\int_a^bf(x)^2\,dx
+> Al girar alrededor del eje $X$ lo que hay entre la curva y el eje.
 ~ revolucion|gira[^.]{0,30}eje|\bgirar\b
 ~~ revolucion|volumen[^.]{0,80}(girar|gira)
 ## Probabilidad
 # laplace | Regla de Laplace; probabilidad de un suceso; casos favorables entre posibles | sucesos
 $ P(A)=\frac{\text{casos favorables}}{\text{casos posibles}}
+> Solo si todos los casos son igual de probables.
 ~ t:sucesos,condicionada,bayes & laplace|al azar|baraja|dado|urna|bola|carta|casos|misma probabilidad|equiprobable
 ~~ probabil & dado|carta|\bbola|urna|moneda|baraja|al azar|elig
 # contrario | Probabilidad del suceso contrario; suceso contrario; probabilidad de al menos uno | sucesos
@@ -597,7 +601,7 @@ $ P(X\leq k)\approx P(Y\leq k+0{,}5),\qquad P(X\geq k)\approx P(Y\geq k-0{,}5)
 FORMULAS('cs', String.raw`
 ## Programación lineal
 # pl | Programación lineal; optimo en los vertices; funcion objetivo | pl
-$ F(x,y)=a\,x+b\,y\quad\text{alcanza su óptimo en un vértice de la región factible}
+$ F(x,y)=a\,x+b\,y\quad\text{si tiene óptimo, lo alcanza en un vértice de la región factible}
 > Se dibujan las rectas de las restricciones, se hallan los vértices y se prueba $F$ en cada uno. Si dos vértices empatan, vale todo el segmento que los une.
 ~ t:pl & vertice|region|maxim|minim|optim|restric|valor(es)? (maximo|minimo)|represent
 ~~ programacion lineal|region factible|restriccion|funcion objetivo|inecuacion
@@ -626,10 +630,12 @@ $ C_{\text{marginal}}(x)=C'(x),\qquad C(x)=\int C'(x)\,dx
 # media-muestral | Distribución de la media muestral; media muestral; distribucion de las medias | media-muestral
 $ \overline X\sim N\!\left(\mu,\ \frac{\sigma}{\sqrt n}\right)
 - \mu = media de la población ; \sigma = desviación típica de la población ; n = tamaño de la muestra
+> Si la población es normal, siempre. Si no lo es, vale con muestras grandes, de unos 30 en adelante.
 ~ t:media-muestral & \\overline\s*\{?x|\\bar|media (muestral|de la muestra|sea|este|observada)|muestra
 ~~ media muestral|media de la muestra|muestra[^.]{0,200}(la|su) media[^.]{0,60}(sea|este|mayor|menor|entre) & distribu[^.]{0,80}normal|sigue[^.]{0,60}normal|normal,? (de|con) media|normalmente|variable normal|\bn ?\( ?\d|normal n ?\(|tipica
 # proporcion-muestral | Distribución de la proporción muestral; proporcion muestral | media-muestral
 $ \hat p\sim N\!\left(p,\ \sqrt{\frac{p\,(1-p)}{n}}\right)
+> Es una aproximación: sirve con muestras grandes.
 ~ t:media-muestral,proporcion & \\hat|proporcion muestral|proporcion de la muestra & !intervalo
 ~~ proporcion muestral|proporcion[^.]{0,100}muestra & distribucion|probabil
 # ic-media | Intervalo de confianza para la media; formula del intervalo de confianza; intervalo de confianza | intervalos

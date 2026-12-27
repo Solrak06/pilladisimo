@@ -69,17 +69,19 @@ $ M=F\,d
 $ R=\frac P2,\qquad M_{\text{máx}}=\frac{P\,L}{4}
 = M=P*L/4
 - M = momento flector máximo [N·m] ; P = carga [N] ; L = longitud [m]
+> Viga apoyada en sus dos extremos.
 ~ viga|flector
 # viga-repartida | Viga con carga repartida; momento flector con carga uniforme | cortante-flector
 $ R=\frac{q\,L}{2},\qquad M_{\text{máx}}=\frac{q\,L^2}{8}
 = M=q*L^2/8
 - M = momento flector máximo [N·m] ; q = carga de cada metro [N/m] ; L = longitud [m]
+> Viga apoyada en sus dos extremos, con la misma carga en toda su longitud.
 ~ carga (uniforme|repartida|distribuida|continua)|uniformemente (repartida|distribuida)
 # isostatica | Estructura isostática; grado de hiperestaticidad de una celosia; nudos y barras | estructuras
 $ b=2n-3
 = b=2*n-3
 - b = barras ; n = nudos
-> Con menos barras se mueve; con más, sobran.
+> En una celosía plana con tres reacciones. Con menos barras se mueve; con más, sobran.
 ~ celosia|isostatica|barras|nudos
 ## Motores y calor
 # trabajo-potencia | Trabajo y potencia; potencia; formula de la potencia | termicas
@@ -107,10 +109,11 @@ $ r=\frac{V_u+V_c}{V_c}
 = r=(Vu+Vc)/Vc
 - r = relación de compresión ; V_u = volumen del cilindro [cm³] ; V_c = volumen de la cámara [cm³]
 ~ compresion
-# poder-calorifico | Potencia del combustible; poder calorifico; consumo de combustible | termicas
+# poder-calorifico | Energía del combustible; potencia del combustible; poder calorifico; consumo de combustible | termicas
 $ Q=m\,P_c
 = Q=m*Pc
 - Q = energía del combustible [kJ] ; m = masa de combustible [kg] ; P_c = poder calorífico [kJ/kg]
+> Con los kilos que se queman cada segundo, sale la potencia en kW.
 ~ calorifico|combustible|gasolina|gasoil
 # maquina | Primer principio en una máquina térmica; trabajo de una maquina termica | carnot
 $ Q_c=W+Q_f,\qquad \eta=\frac{W}{Q_c}=1-\frac{Q_f}{Q_c}
@@ -237,7 +240,7 @@ $ P=V\,I\cos\varphi\ \text{(W)},\qquad Q=V\,I\,\text{sen}\,\varphi\ \text{(VAr)}
 $ f_0=\frac{1}{2\pi\sqrt{L\,C}}
 = f0=1/(2*pi*sqrt(L*C))
 - f_0 = frecuencia de resonancia [Hz] ; L = inductancia [H] ; C = capacidad [F]
-> Ahí $X_L=X_C$, la impedancia es solo $R$ y la corriente es la mayor posible.
+> En un circuito en serie, ahí $X_L=X_C$, la impedancia es solo $R$ y la corriente es la mayor posible.
 ~ resonancia
 # condensador-fp | Condensador para corregir el factor de potencia; correccion del factor de potencia | impedancia-potencia
 $ C=\frac{P\,(\tan\varphi-\tan\varphi')}{2\pi f\,V^2}
@@ -275,6 +278,6 @@ $ u(t)=K_p\,e(t)+K_i\int e(t)\,dt+K_d\,\frac{de(t)}{dt}
 ~ \bpid\b|controlador (proporcional|p\b|pi\b|pid|derivativo|integral)
 # routh | Criterio de Routh; tabla de routh; estabilidad por routh | estabilidad
 $ s^3+a\,s^2+b\,s+c:\quad \text{estable si }a,b,c\gt0\ \text{y}\ a\,b\gt c
-> En general: ningún cambio de signo en la primera columna de la tabla.
+> En general: ningún cambio de signo ni ningún cero en la primera columna de la tabla.
 ~ routh|estabilidad|\bestable
 `);
