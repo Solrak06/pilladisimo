@@ -33,20 +33,25 @@
   const trozo = (k, w, r) => { const s = PAL[k]; return s === w ? 3 : w.length > 3 && RAIZ[k] === r ? 2.7 : s.startsWith(w) ? 2 : w.length > 3 && s.includes(w) || w.length > 5 && s.length > 5 && s.startsWith(w.slice(0, Math.max(5, Math.ceil(w.length * .7)))) ? 1 : 0; };
   const casa = (texto, w) => { if (!texto) return 0; let V = VISTO.get(w), m = 0; if (!V) { if (VISTO.size > 60) VISTO.clear(); VISTO.set(w, V = new Float32Array(PAL.length + 500).fill(-1)); } const L = typeof texto === 'string' ? parte(texto) : texto, r = rz(w); for (let q = 0; q < L.length; q++) { let v = V[L[q]]; if (!(v >= 0)) v = V[L[q]] = trozo(L[q], w, r); if (v > m) { m = v; if (v === 3) break; } } return m; };
   // palabras que dicen qué se quiere y no de qué: si con ellas no sale nada, se busca sin ellas. Y las que el temario dice de otra manera
-  const BLANDAS = new Set('problema problemas ejercicio ejercicios tipo tipos ejemplo ejemplos apuntes resumen esquema tema leccion diferencia diferencias entre causas consecuencias caracteristicas autor autores obra obras teoria primera segunda hallo hallar halla calculo calcular comparar comparo comento comentar'.split(' ')), OTRA = { sintactico: 'sintaxis', sintactica: 'sintaxis', inmune: 'inmunologia', defensas: 'inmunologia', writing: 'writing', reacciones: 'reaccion', bobinas: 'induccion' };
+  const BLANDAS = new Set('problema problemas ejercicio ejercicios tipo tipos ejemplo ejemplos apuntes resumen esquema tema leccion diferencia diferencias entre causas consecuencias caracteristicas autor autores obra obras teoria primera segunda hallo hallar halla calculo calcular comparar comparo comento comentar calcula calculan comenta resuelve resolver resuelvo quien quienes fue fueron era eran significa significado palabra termino hizo hicieron descubrio invento escribio pinto compuso sirve sirven diferencian distingo distinguir distingue cuando donde cuanto cuanta cuantos usa uso usar usan funciona funcionan forma forman'.split(' ')), OTRA = { sintactico: 'sintaxis', sintactica: 'sintaxis', inmune: 'inmunologia', defensas: 'inmunologia', writing: 'writing', reacciones: 'reaccion', bobinas: 'induccion' };
+  const TIBIAS = new Set('parte partes elemento elementos funcion funciones fase fases ciclo proceso estructura importancia historia definicion concepto descubridor argumento biografia vida explicacion'.split(' '));
   const pide = nq => nq.replace(/\banalisis sintacticos?\b/, 'sintaxis').split(' ').filter(w => w && !HUECAS.has(w)).map(w => OTRA[w] || w);
+  const singular = s => s.replace(/([aeiou])s\b/g, '$1').replace(/([dlnrz])es\b/g, '$1');   // «fallas» y «falla»
   function puntua(P, nq, floja) {
-    const R = [], F_ = ficha(), frase = P.join(' ');
+    const R = [], F_ = ficha(), frase = P.join(' '), uno = singular(frase);
     // sin una coincidencia entera, las palabras raras pesan más que las que salen en todas partes
     const pesa = P.map(w => { if (!floja) return 1; let k = 0; for (const f of F_) if (casa(f.A, w) > 1 || casa(f.B, w) > 1 || f.I && casa(f.I, w) > 1) k++; return !k ? .4 : Math.max(.3, Math.min(1.6, Math.log(F_.length / k) / 5)); });
     for (const f of F_) { let n = f.p, ok = true, propias = 0; for (let j = 0; j < P.length; j++) { const w = P[j], a = Math.max(casa(f.A, w), f.I ? casa(f.I, w) : 0), b = a === 3 ? 0 : Math.max(casa(f.B, w), f.N && (P.length > 1 || casa(f.N, w) > 2) ? casa(f.N, w) : 0), c = casa(f.C, w); if (a || b) { propias++; n += Math.max(a * 4, b * 2) * pesa[j]; } else if (c > 1 && f.k !== 'm' || c && f.k === 's') n += c * pesa[j]; else if (floja) n -= 5 * pesa[j]; else { ok = false; break; } }
-      if (!ok || !propias) continue; if (f.a === nq || f.ids && f.ids === frase) n += 12; else if (f.nom && f.nom.has(frase)) n += 14; else if (f.a.startsWith(nq)) n += 6; else if (P.length > 1 && (f.a.includes(nq) || f.a.length > 6 && ` ${nq} `.includes(` ${f.a} `))) n += 5; R.push({ f, n, propias }); }
+      if (!ok || !propias) continue; if (f.a === nq || f.ids && f.ids === frase) n += 12; else if (f.nom && (f.nom.has(frase) || f.nom.has(uno))) n += 14; else if (f.nom && P.length > 1 && P.every(w => f.nom.has(w))) n += 10; else if (f.a.startsWith(nq)) n += 6; else if (P.length > 1 && (f.a.includes(nq) || f.a.length > 6 && ` ${nq} `.includes(` ${f.a} `))) n += 5; R.push({ f, n, propias }); }
     const bien = floja ? R.filter(r => r.propias * 2 >= P.length) : R; return (bien.length ? bien : R).sort((x, y) => y.n - x.n);
   }
   function encuentra(txt, tope = 14) {
     const nq = limpio(txt), P = pide(nq), Q = P.filter(w => !BLANDAS.has(w)); if (!P.length) return []; let R = puntua(P, nq), floja = false; const menos = Q.length && Q.length < P.length, dice = r => 'tsfm'.includes(r.f.k), falta = () => !R.some(dice);
-    if (falta() && menos) R = R.concat(puntua(Q, nq).filter(r => !R.some(x => x.f === r.f))); const antes = R.length;
-    if (falta() && Q.length > 1) { R = R.concat(puntua(Q, nq, true).filter(r => antes ? 'ts'.includes(r.f.k) : true).slice(0, 6)); floja = !antes; }
+    if (menos) { const S = puntua(Q, Q.join(' ')); if (falta()) R = R.concat(S.filter(r => !R.some(x => x.f === r.f)));
+      // «cómo se calcula el VAN»: si lo que queda es justo el nombre de algo, va delante
+      else { const z = Q.join(' '), justo = S.filter(r => dice(r) && (r.f.a === z || r.f.nom && (r.f.nom.has(z) || r.f.nom.has(singular(z)) || Q.length > 1 && Q.every(w => r.f.nom.has(w))))); R = [...justo, ...R.filter(r => !justo.some(x => x.f === r.f))]; } } 
+    { const Z = Q.filter(w => !TIBIAS.has(w)); if (falta() && Z.length && Z.length < Q.length) R = R.concat(puntua(Z, Z.join(' ')).filter(r => !R.some(x => x.f === r.f))); }   // «partes de la célula»: «partes» se quita solo si con ella no sale nada, que en «integral por partes» importa
+    const antes = R.length; if (falta() && Q.length > 1) { R = R.concat(puntua(Q, nq, true).filter(r => antes ? 'ts'.includes(r.f.k) : true).slice(0, 6)); floja = !antes; }
     const vistos = {}, out = []; let nf = 0, ne = 0; for (const r of R) { if (r.f.k === 'f' && ++nf > 4 || r.f.k === 'e' && ++ne > 4) continue; const k = `${r.f.m}:${r.f.t || ''}`; if (r.f.t && (vistos[k] = (vistos[k] || 0) + 1) > 2) continue; out.push(r.f); if (out.length >= (floja ? 6 : tope)) break; } return floja ? Object.assign(out, { floja }) : out;
   }
   /* «lengua madrid 2025»: la materia y la comunidad se sacan de lo que pone; sin decirla, la de Ajustes */
@@ -68,7 +73,7 @@
     lista.innerHTML = grupo('Exámenes', ex) + grupo(H.floja ? 'Lo más parecido' : ex.length || G.length || fm.length || pe.length ? 'Lecciones' : 'Resultados', filas) + grupo('Preguntas de examen resueltas', pe) + grupo('Fórmulas y gramática', fm) + grupo('Otras pantallas', G.map(p => li(p[1], '', p[0], ''))) + (!H.floja && H.length + ex.length + G.length > 3 && !/\?|^(que|como|por que|cual|cuando|quien) /.test(nq) ? '' : `<p class="fila"><button class="btn hueco" data-preg>Preguntar «${esc(v.length > 42 ? v.slice(0, 40) + '…' : v)}»</button></p>`);
     const b = $('[data-preg]', lista); if (b) b.onclick = () => { cierra(false); APP.asiste().then(A => A.preguntar(v)); };
   }
-  const sale = (f, P) => { const x = P.join(' '), t = f.cl && f.nom.has(x) && f.a !== x ? f.cl.split('|').find(y => pelado(y) === x) : ''; return t ? `: <mark>${esc(t)}</mark>` : ''; };   // el término o la obra por la que ha salido la lección
+  const sale = (f, P) => { const x = P.join(' '), t = f.cl && f.nom.has(x) && f.a !== x ? f.cl.split('|').find(y => y[0] !== '~' && pelado(y) === x) : ''; return t ? `: <mark>${esc(t)}</mark>` : ''; };   // el término o la obra por la que ha salido la lección
   const clave = (f, P) => { const k = P.find(w => !casa(f.a, w) && casa(f.b, w)); if (!k) return ''; const t = f.cl.split('|').find(x => casa(limpio(x), k)); return t ? `: ${marca(t, [k])}` : ''; };
 
   function crea() {

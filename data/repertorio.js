@@ -595,7 +595,7 @@ Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
 - **Ejército**: los sublevados tenían las tropas de África y un mando único. La República empezó con milicias.
 - **División**: anarquistas y POUM querían hacer la revolución a la vez; comunistas y Negrín, primero ganar la guerra. Llegaron a luchar entre sí en Barcelona, en mayo de 1937.
 - **Comida y economía**: el campo de cereal quedó pronto en la zona sublevada.
-# quien mato a canalejas; quien asesino a canalejas; presidentes asesinados en espana; presidentes del gobierno asesinados; quien mato a canovas; quien mato a prim; quien mato a eduardo dato; quien mato a carrero blanco; magnicidios en espana | alfonso-xiii restauracion
+# quien mato a canalejas; quien asesino a canalejas; presidentes asesinados en espana; presidentes del gobierno asesinados; quien mato a canovas; quien mato a prim; quien mando matar a prim; quien asesino a prim; asesinato de prim; quien asesino a canovas; quien mato a eduardo dato; quien mato a carrero blanco; magnicidios en espana | alfonso-xiii restauracion
 | Presidente | Año | Quién |
 | Prim | 1870 | Nunca se aclaró |
 | Cánovas | 1897 | Angiolillo, anarquista |
@@ -1043,7 +1043,7 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
-# como se analiza una oracion; analiza sintacticamente*; analiza la oracion*; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
+# como se analiza una oracion; analiza sintacticamente*; analiza la oracion*; analiza la frase*; analiza esta frase*; analiza esta oracion*; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
 1. **Verbos conjugados**: tantos como proposiciones.
 2. **Nexos**: qué une cada una.
 3. **Sujeto**: cambia el número del verbo; lo que cambia con él es el sujeto.
@@ -2984,6 +2984,14 @@ Las que causan enfermedades son pocas. La mayoría son útiles:
 - La parte exacta donde encaja el anticuerpo se llama **epítopo**.
 - Los hay **de fuera** (virus, bacterias, polen, otro grupo sanguíneo) y **propios**, que en las enfermedades autoinmunes se atacan por error.
 @ generales
+# circuito en serie; circuito en paralelo; que es un circuito en serie; que es un circuito en paralelo; diferencia entre serie y paralelo; diferencia entre circuito en serie y en paralelo; resistencias en serie; resistencias en paralelo; como se calcula la resistencia equivalente; resistencia equivalente | electricidad-casa
+| | En serie | En paralelo |
+| Caminos | Uno solo | Uno para cada aparato |
+| Corriente | La misma en todos | Se reparte |
+| Voltaje | Se reparte | El mismo en todos |
+| Resistencia total | $R=R_1+R_2$ | $\dfrac1R=\dfrac1{R_1}+\dfrac1{R_2}$ |
+| Si uno se funde | Se apagan todos | Los demás siguen |
+Con dos resistencias de 6 Ω: en serie, 12 Ω; en paralelo, 3 Ω.
 # formula de la velocidad; como se calcula la velocidad; formulas de velocidad y aceleracion; formulas del movimiento; formula de la aceleracion; formulas de cinematica; formulas mru y mrua; mru; mrua | fuerzas-energia energia-trabajo
 - **Velocidad constante**: $v=\dfrac{d}{t}$ y $x=x_0+v\,t$
 - **Aceleración**: $a=\dfrac{v-v_0}{t}$
@@ -3136,6 +3144,11 @@ Son **17 comunidades** y **2 ciudades autónomas**, Ceuta y Melilla. Suman 50 pr
 - **Cinco**: Castilla-La Mancha.
 - **Ocho**: Andalucía.
 - **Nueve**: Castilla y León.
+# diferencia entre pib nominal y real; pib nominal y pib real; pib nominal y real; pib nominal; pib real; que es el pib real; que es el pib nominal | conceptos-economia
+- **Nominal**: cuenta lo producido con los precios de ese mismo año.
+- **Real**: lo cuenta con los precios de un año fijo, para que la subida de los precios no engañe.
+Si el nominal sube un 5 % y los precios un 3 %, lo que de verdad ha crecido la producción es cerca de un 2 %.
+? cómo se calcula el PIB ; qué es la inflación
 # como se calcula el pib; calculo del pib; formula del pib; pib por habitante como se calcula; pib per capita como se calcula | conceptos-economia
 Hay tres caminos y los tres dan lo mismo:
 - **Producción**: se suma el valor que añade cada empresa.
@@ -3457,7 +3470,7 @@ Hoy casi todo es dinero **bancario**: apuntes en cuentas, no billetes.
 | Cooperativa | Según sus estatutos | Suelen pedir 3 o más | Normalmente, con lo aportado |
 La limitada se divide en **participaciones**, que no se venden libremente; la anónima, en **acciones**.
 Mientras una limitada tenga menos de 3000 €, debe guardar al menos el 20 % del beneficio y los socios responden de lo que falte hasta esa cifra.
-# formula del van; van y tir; formula de la tir; diferencia entre van y tir; como se calcula el van; criterios de seleccion de inversiones | inversion
+# formula del van; van y tir; formula de la tir; diferencia entre van y tir; como se calcula el van; criterios de seleccion de inversiones; cuando interesa una inversion; cuando conviene una inversion; cuando es rentable una inversion; cuando interesa una inversion segun la tir; cuando interesa una inversion segun el van | inversion
 - **VAN** $=-D_0+\dfrac{F_1}{1+k}+\dfrac{F_2}{(1+k)^2}+\dots$ Si es positivo, interesa. Entre varias, la de mayor VAN.
 - **TIR**: el tipo de interés que hace que el VAN valga 0. Interesa si es mayor que $k$.
 - **Plazo de recuperación**: cuánto se tarda en recuperar lo invertido. Fácil, pero olvida lo que llega después.
@@ -4854,6 +4867,10 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# limite de sen x/x; limite de sen x partido por x; limite de senx/x; limite de senx entre x; limite de sen x entre x; limite del seno de x entre x; limite de seno de x partido por x | limites
+$\displaystyle\lim_{x\to0}\frac{\operatorname{sen}x}{x}=1$
+Al sustituir sale $\frac00$. Con L'Hôpital, $\displaystyle\lim_{x\to0}\frac{\cos x}{1}=1$. Cerca de 0, el seno y el ángulo **en radianes** son casi iguales.
+Si $x\to\infty$, el límite es **0**: el seno no pasa de 1 y lo de abajo crece sin parar.
 # como calculo un limite; como se calcula un limite; como calcular un limite; como hacer un limite; como se hace un limite; como resolver un limite; pasos para calcular un limite | limites
 1. **Sustituye** el valor de $x$. Si sale un número, ese es el límite.
 2. Si sale un número entre cero, es infinito: mira el signo por cada lado.
@@ -4969,6 +4986,12 @@ Le da la vuelta a la pregunta: sabes el resultado y quieres la causa.
 $P(A|B)=\dfrac{P(A)\,P(B|A)}{P(B)}$, con $P(B)$ de la **probabilidad total**: suma todas las ramas que acaban en B.
 Con un árbol: la rama que te interesa, entre la suma de todas las que llegan a lo mismo.
 Ejemplo: el 1 % está enfermo, la prueba acierta el 90 % de los enfermos y falla en el 5 % de los sanos. Con un positivo, $\dfrac{0,01\cdot0,9}{0,01\cdot0,9+0,99\cdot0,05}=0,154$: solo un 15 %.
+# cuanto vale z para el 95; cuanto vale z para el 90; cuanto vale z para el 99; valor critico del 95; valor critico para el 95; valor critico para el 90; valor critico para el 99; valores criticos; tabla de valores criticos; z alfa medios; z alfa medios del 95; z del 95; z del 99; z del 90; que z corresponde al 95 | intervalos
+| Confianza | $\alpha/2$ | $z_{\alpha/2}$ |
+| 90 % | 0,05 | **1,645** |
+| 95 % | 0,025 | **1,96** |
+| 99 % | 0,005 | **2,575** |
+Para otra confianza, busca dentro de la tabla de la normal el valor $1-\alpha/2$ y lee su $z$. Con el 95 % es 0,975.
 # formulas de intervalos de confianza; intervalo de confianza formula; formula del error; tamano de la muestra formula; error maximo formula | intervalos tamano proporcion
 - Media: $\bar x\pm z_{\alpha/2}\,\dfrac{\sigma}{\sqrt n}$.
 - Proporción: $\hat p\pm z_{\alpha/2}\sqrt{\dfrac{\hat p\,(1-\hat p)}{n}}$.
@@ -5005,7 +5028,7 @@ Polinomios, exponenciales, senos y cosenos son continuos siempre. Mira solo los 
 2. Deriva cada trozo por separado.
 3. Las derivadas por la izquierda y por la derecha tienen que ser iguales en el punto donde cambia.
 Si son distintas hay un pico: es continua y no derivable, como $|x|$ en 0.
-# integral por partes; integracion por partes; como se hace una integral por partes; como integrar por partes; como hago una integral por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | tecnicas-integracion
+# integral por partes; integracion por partes; como se hace una integral por partes; como se resuelve una integral por partes; como resolver una integral por partes; resolver una integral por partes; como se resuelven las integrales por partes; como integrar por partes; como hago una integral por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | tecnicas-integracion
 $\displaystyle\int u\,dv=u\,v-\int v\,du$
 Para elegir $u$, el primero que salga en **ALPES**: arcos, logaritmos, polinomios, exponenciales, senos y cosenos. El resto es $dv$.
 Con $\int x\,e^x\,dx$: $u=x$, $dv=e^x\,dx$, y queda $x\,e^x-e^x+C$.
@@ -5330,6 +5353,12 @@ Cuando dos placas chocan, las rocas se pliegan, se rompen y se amontonan: eso es
 - **Una placa se hunde bajo un continente**: cordillera con volcanes. Los Andes.
 - **Chocan dos continentes**: se arrugan los sedimentos que había entre ellos. El Himalaya, los Alpes, los Pirineos.
 Después la erosión las va rebajando durante millones de años.
+# como se forma un volcan; por que hay volcanes; origen de los volcanes; formacion de un volcan; como nace un volcan; donde hay volcanes | terremotos-volcanes
+Parte de la roca del manto se funde. Ese **magma** pesa menos que lo que tiene alrededor y sube. Si llega fuera, sale como lava, gases y ceniza, y lo que se amontona alrededor de la boca es el volcán.
+- **Donde las placas se separan**: dorsales. Islandia.
+- **Donde una placa se hunde**: el agua que arrastra hace que se funda parte del manto de encima. Los Andes, Japón.
+- **Puntos calientes**, lejos de los bordes: sube material muy caliente. Hawái, Canarias.
+? diferencia entre magma y lava ; por qué hay volcanes en Canarias
 # tsunami; que es un tsunami; como se forma un tsunami | terremotos-volcanes
 Olas enormes que nacen cuando el **fondo del mar se mueve de golpe**, casi siempre por un terremoto. También por un gran deslizamiento o un volcán.
 En mar abierto apenas se notan y van a cientos de kilómetros por hora. Al llegar a la costa frenan y crecen. Antes, a menudo el agua se retira: es la señal para subir a un sitio alto.
@@ -5400,7 +5429,7 @@ Después llegó la decisiva: las **bandas magnéticas** del fondo del océano.
 Las placas se mueven unos centímetros al año, pero las rocas de una falla se enganchan. Se va guardando energía hasta que **rompen de golpe**, y sale en forma de ondas. Por eso casi todos están en los bordes de las placas.
 # como se forman las montanas; como se forma una cordillera; por que hay montanas; formacion de las montanas; tipos de orogenos; orogenos | bordes
 - **Dos continentes chocan**: ninguno se hunde, se arrugan y se apilan. Himalaya, Pirineos, Béticas.
-- **Una placa oceánica se mete debajo de un continente**: se funde en parte y da volcanes. Andes.
+- **Una placa oceánica se mete debajo de un continente**: el agua que arrastra hace que se funda parte del manto de encima, y da volcanes. Andes.
 - **Dos oceánicas**: una se mete debajo de la otra y nace un arco de islas volcánicas. Japón.
 # como se data una roca; como se sabe la edad de una roca; metodos de datacion; tipos de datacion; datacion de rocas; como se calcula la edad de una roca | datacion
 - **Relativa**, antes o después: el estrato de abajo es más viejo; lo que corta es más joven que lo cortado; los **fósiles guía** dicen la época.
@@ -5702,7 +5731,7 @@ Con los dos ejes, **por puntos**:
 **Por afinidad**, más rápido: dibuja las dos circunferencias de diámetros los ejes. Traza un radio cualquiera: desde donde corta a la grande, una paralela al eje menor; desde donde corta a la pequeña, una paralela al eje mayor. Donde se cruzan, un punto.
 ? tangente a una elipse ; parábola por puntos
 
-# tangente a una circunferencia; como se hace una tangente a una circunferencia; tangentes a una circunferencia; tangente a una circunferencia desde un punto; tangentes a dos circunferencias; tangentes exteriores; tangentes interiores; rectas tangentes a dos circunferencias | tangencias
+# tangente a una circunferencia; como se hace una tangente a una circunferencia; tangentes a una circunferencia; tangente a una circunferencia desde un punto; tangente a una circunferencia desde un punto exterior; como se hace una tangente a una circunferencia desde un punto exterior; tangentes desde un punto exterior; tangentes a dos circunferencias; tangentes exteriores; tangentes interiores; rectas tangentes a dos circunferencias | tangencias
 - **En un punto $T$ de ella**: une $T$ con el centro y traza la perpendicular por $T$.
 - **Desde un punto $P$ de fuera**: une $P$ con el centro $O$, halla el punto medio y traza la circunferencia de diámetro $OP$. Corta a la tuya en los dos puntos de tangencia.
 - **A dos circunferencias, por fuera**: en el centro de la grande, una circunferencia de radio $R-r$. Tangentes a ella desde el otro centro, y después las llevas en paralelo una distancia $r$.
@@ -5855,6 +5884,9 @@ Y según el **ángulo**: normal, a la altura de los ojos; picado, desde arriba, 
 - Impersonales: *Bisogna che, è meglio che.*
 - Conectores: *affinché, benché, sebbene, prima che, a meno che.*
 Si el sujeto es el mismo, infinitivo con *di*: *Penso **di** andare.*
+# diferencia entre ser y estar en italiano; ser y estar en italiano; essere y stare; essere o stare; diferencia entre essere y stare; cuando se usa stare; estar en italiano | grammatica forme
+- ***Essere***: casi siempre, también donde en español va «estar». *Sono stanco*, estoy cansado. *Il libro è sul tavolo*, el libro está en la mesa.
+- ***Stare***: la salud (*sto bene*), quedarse en un sitio (*sto a casa*), el gerundio (*sto leggendo*, estoy leyendo) y *stare per* + infinitivo (*sto per uscire*, estoy a punto de salir).
 # passato prossimo con essere; essere o avere; auxiliar en italiano; verbos con essere en italiano; auxiliares en italiano | grammatica forme
 - **Con *essere***: movimiento (*andare, venire, partire*), estado y cambio (*essere, stare, nascere, morire, diventare*), los reflexivos y *piacere*. El participio concuerda: *Maria è andat**a***.
 - **Con *avere***: los que llevan complemento directo, y *dormire, camminare, parlare*. No concuerda con el sujeto.

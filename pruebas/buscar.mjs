@@ -2,7 +2,19 @@
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), nada = () => { }, el = { addEventListener: nada, append: nada }, w = { console, document: { addEventListener: nada, body: el, documentElement: { dataset: {} } }, localStorage: { getItem: () => null, setItem: nada }, addEventListener: nada, matchMedia: () => ({ matches: false, addEventListener: nada }), navigator: {}, location: { hash: '' }, PIEZAS: {} }; w.window = w;
 const ctx = vm.createContext(w); for (const f of ['js/materias.js', 'js/temario.js', 'js/temario/titulos.js', 'js/indice.js', 'data/buscar.js', 'js/nucleo.js', 'js/buscar.js']) vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8').replace('misMaterias } = N', 'misMaterias: _ } = N, misMaterias = () => MIAS'), Object.assign(ctx, { MIAS: ['mat', 'lengua', 'historia', 'ingles', 'fisica', 'quimica'] }), { filename: f });
-const CASOS = `integrales por partes = mat/tecnicas-integracion
+const CASOS = `quien fue ciceron = latin/prosa-latina
+quien descubrio la penicilina = biologia/bacterias
+como se calcula el van = empresa/inversion
+diferencia entre activo y pasivo = empresa/contabilidad
+oligopolio = empresa/marketing-rrhh
+fuerza electromotriz = fisica/induccion
+estructura del adn = biologia/genetica-molecular
+partes de la celula = biologia/celula
+las 4 p del marketing = empresa/cuatro-p
+tipos de fallas = geologia/pliegues-fallas
+que hizo mendel = biologia/herencia
+matriz simetrica = mat/matrices
+integrales por partes = mat/tecnicas-integracion
 no entiendo las integrales por partes = mat/tecnicas-integracion
 no me sale la regla de la cadena = f:cadena
 matrices inversas = mat/inversa

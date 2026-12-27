@@ -124,6 +124,7 @@
     if (x.t === 'W') {
       if (x.e.t === 'N' && x.e.q.n < 0) return `\\frac{1}{${tex(simp(W(x.b, N(q(-x.e.q.n, x.e.q.d)))))}}`;
       if (x.e.t === 'N' && x.e.q.d === 2) { const r = `\\sqrt{${tex(x.b)}}`; return x.e.q.n === 1 ? r : par(r) + `^{${x.e.q.n}}`; } if (x.e.t === 'N' && x.e.q.d === 3 && x.e.q.n === 1) return `\\sqrt[3]{${tex(x.b)}}`;
+      if (x.b.t === 'F' && x.b.n !== 'abs' && (x.e.t !== 'N' || x.e.q.d !== 1)) return par(tex(x.b)) + `^{${tex(x.e)}}`;
       if (x.b.t === 'F' && x.b.n !== 'abs') return `${TX[x.b.n]}^{${tex(x.e)}}${x.b.a.t === 'V' ? ' ' + tex(x.b.a) : par(tex(x.b.a))}`;
       return `${x.b.t === 'V' || x.b.t === 'C' || x.b.t === 'N' && x.b.q.d === 1 && x.b.q.n >= 0 ? tex(x.b) : par(tex(x.b))}^{${tex(x.e)}}`;
     }

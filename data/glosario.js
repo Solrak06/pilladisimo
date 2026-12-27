@@ -1264,7 +1264,7 @@ neurona; partes de una neurona; dendritas; axón | evolucion | La célula del si
 célula | celula | La parte más pequeña de un ser vivo que ya está viva. Todas tienen membrana, citoplasma y ADN; si el ADN está dentro de un núcleo, es eucariota, y si no, procariota.
 hormona; hormonas | glucidos-lipidos | Una sustancia que fabrica una glándula, viaja por la sangre y da una orden a células lejanas, como la insulina, que hace que tomen glucosa.
 vitamina; vitaminas | enzimas | Sustancias que el cuerpo necesita en cantidades muy pequeñas y casi no sabe fabricar. Muchas ayudan a las enzimas a trabajar.
-ADN; ácido desoxirribonucleico | genetica-molecular | La molécula que guarda las instrucciones de un ser vivo. Son dos cadenas enrolladas en doble hélice, unidas por parejas de bases: A con T y G con C.
+ADN; ácido desoxirribonucleico; estructura del ADN; doble hélice | genetica-molecular | La molécula que guarda las instrucciones de un ser vivo. Son dos cadenas enrolladas en doble hélice, unidas por parejas de bases: A con T y G con C.
 proteína; proteínas | proteinas | Una cadena de aminoácidos unidos por enlaces peptídicos y plegada. Su forma decide su trabajo: enzima, transporte, defensa o estructura.
 lípido; lípidos | glucidos-lipidos | Moléculas que no se disuelven en agua: grasas, fosfolípidos, ceras y esteroides. Guardan energía y forman las membranas.
 glúcido; glúcidos; hidrato de carbono; azúcares | glucidos-lipidos | Moléculas de carbono, hidrógeno y oxígeno que dan energía rápida (glucosa), la guardan (almidón, glucógeno) o sostienen (celulosa).
@@ -1356,6 +1356,7 @@ ADN recombinante | biotecnologia | El que se hace uniendo trozos de especies dis
 transgénico; organismo transgénico | biotecnologia | Organismo que lleva un gen de otra especie, como la bacteria que fabrica insulina humana.
 antígeno; inmunoglobulina | anticuerpos | Antígeno: lo que el cuerpo reconoce como extraño. Anticuerpo: la proteína que se une a él y lo marca.
 anticuerpo | anticuerpos | Proteína en forma de Y que fabrican las células plasmáticas. Se une a un antígeno concreto y lo marca para que lo destruyan. También se llama inmunoglobulina.
+anticuerpo monoclonal; anticuerpos monoclonales | anticuerpos | Anticuerpos todos iguales, fabricados por copias de una sola célula, que se unen a un único punto del antígeno. Se usan en pruebas de diagnóstico, como la de embarazo, y contra algunos cánceres.
 linfocito T; linfocito B; respuesta humoral; respuesta celular | anticuerpos | Los B se convierten en células plasmáticas y dan anticuerpos (respuesta humoral). Los T citotóxicos matan células infectadas (celular), y los cooperadores dirigen.
 inmunidad innata; respuesta inespecífica; inflamación | inmunologia | La defensa rápida, igual contra todo: piel, mucosas, fagocitos e inflamación.
 inmunidad activa; inmunidad pasiva | vacunas | Activa: el cuerpo fabrica sus anticuerpos (infección o vacuna) y guarda memoria. Pasiva: los recibe hechos (suero, lactancia) y dura poco.
@@ -1484,8 +1485,8 @@ subducción | bordes | Una placa se hunde bajo otra. Deja una fosa, terremotos p
 dorsal; dorsal oceánica | bordes | Cordillera submarina donde dos placas se separan y sale magma que crea suelo oceánico.
 punto caliente | pruebas-placas | Zona fija del manto de la que sube magma. Al pasar la placa por encima deja una fila de volcanes, como Hawái.
 ciclo de Wilson | pruebas-placas | La vida de un océano: se abre, crece, se cierra y acaba en una cordillera.
-anticlinal; sinclinal; pliegue | pliegues-fallas | Anticlinal: pliegue con lo más antiguo en el centro, casi siempre en forma de A. Sinclinal: lo más moderno en el centro.
-falla | pliegues-fallas | Rotura con desplazamiento. Normal: el bloque de arriba baja (estiramiento). Inversa: sube (compresión).
+anticlinal; sinclinal; pliegue; pliegue anticlinal; pliegue sinclinal | pliegues-fallas | Anticlinal: pliegue con lo más antiguo en el centro, casi siempre en forma de A. Sinclinal: lo más moderno en el centro.
+falla; falla geológica | pliegues-fallas | Rotura con desplazamiento. Normal: el bloque de arriba baja (estiramiento). Inversa: sube (compresión).
 falla normal | pliegues-fallas | Falla en la que el bloque de arriba **baja**, porque el terreno se estira.
 falla inversa | pliegues-fallas | Falla en la que el bloque de arriba **sube** sobre el otro, porque el terreno se comprime.
 mineral; escala de Mohs | minerales-rocas | Mineral: sólido natural, inorgánico y cristalino con composición definida. La escala de Mohs mide su dureza, del talco (1) al diamante (10).
@@ -1821,7 +1822,7 @@ lienzo Canvas; modelo Canvas; Canvas; business model canvas | modelo-negocio | U
 propuesta de valor | modelo-negocio | Lo que hace que un cliente te elija a ti: el problema que le quitas o la ventaja que le das.
 producto mínimo viable; PMV; MVP | validar | La versión más sencilla de un producto que ya sirve para aprender de clientes reales.
 patente; marca registrada | validar | La patente protege un invento durante veinte años. La marca, un nombre o un logo, y se renueva cada diez.
-marketing mix; cuatro P; 4P | cuatro-p | Las cuatro decisiones de venta: producto, precio, distribución y comunicación.
+marketing mix; cuatro P; 4P; 4 P del marketing; cuatro P del marketing | cuatro-p | Las cuatro decisiones de venta: producto, precio, distribución y comunicación.
 segmentación; segmentación de mercado; público objetivo | marketing-rrhh | Dividir el mercado en grupos de gente parecida para dirigirse mejor a cada uno.
 ciclo de vida del producto | vida-cuota | Introducción, crecimiento, madurez y declive. En cada etapa cambian las ventas y lo que conviene hacer.
 cuota de mercado; cuota | vida-cuota | La parte de las ventas de un sector que se lleva una empresa, en porcentaje.

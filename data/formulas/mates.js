@@ -327,7 +327,7 @@ $ (\sin u)'=u'\cos u,\qquad (\cos u)'=-u'\sin u
 # der-tangente | Derivada de la tangente | derivadas
 $ (\tan u)'=\frac{u'}{\cos^2u}=u'(1+\tan^2u)
 ~ s:' & e:\\tan
-# der-arcos | Derivada del arco tangente; derivada del arco seno; derivada del arcoseno; derivada de arctan; derivada de las funciones arco | derivadas
+# der-arcos | Derivada del arco tangente; derivada del arco seno; derivada del arcoseno; derivada del arcotangente; derivada de arcotangente; derivada del arcocoseno; derivada de arctan; derivada de las funciones arco | derivadas
 $ (\arctan u)'=\frac{u'}{1+u^2},\qquad (\arcsin u)'=\frac{u'}{\sqrt{1-u^2}},\qquad (\arccos u)'=\frac{-u'}{\sqrt{1-u^2}}
 ~ arctan|arcsin|arccos|arcotangente|arcoseno & s:'
 # der-producto | Derivada de un producto; derivada del producto; regla del producto | derivadas
