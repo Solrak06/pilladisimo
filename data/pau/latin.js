@@ -207,7 +207,7 @@ Explique las características del género literario de la lírica haciendo refer
 + 0.4 | Qué es: poesía que expresa sentimientos | sentimientos/siente/sentir/emociones/subjetiva/personal/intima
 + 0.4 | Origen griego | griego/griega/grecia/safo/alceo/alejandrina/helenistica/alejandrinos
 + 0.4 | Subgéneros o temas | oda/odas/elegia/elegias/epitalamio/yambo/yambos/epigrama
-+ 0.5 | Dos poetas | catulo/horacio, horacio/ovidio/tibulo/propercio/catulo
++ 0.5 | Dos poetas | 2 de catulo/horacio/ovidio/tibulo/propercio/marcial
 + 0.3 | Uno situado en su siglo | siglo/a. c./augusto/ac
 ! Citar a Virgilio como lírico. Lo suyo son la épica y la poesía del campo.
 
@@ -462,7 +462,7 @@ Explique las características del género de la oratoria haciendo referencia a s
 + 0.3 | Tipos o partes del discurso | judicial/deliberativo/deliberativa/demostrativo/demostrativa/exordium/exordio/peroratio/epidictico
 + 0.3 | Desarrollo y otros autores: Catón, Quintiliano | quintiliano/caton/graco/gracos/hortensio/seneca/imperio
 + 0.3 | Cicerón, siglo I a. C. | 106/43/siglo i
-+ 0.4 | Dos obras | catilinarias/verrinas/filipicas/orador/oratore/catilina/verres, catilinarias/verrinas/filipicas/orador/oratore/brutus/deberes/officiis/verres/archia
++ 0.4 | Dos obras | 2 de catilinarias~catilina/verrinas~verres/filipicas/orador~oratore/brutus/deberes~officiis/archia/amistad~amicitia/vejez~senectute/republica
 ! Poner las *Catilinarias* entre las obras de historia. Son discursos.
 `);
 PAU.examen('latin', '26e', 2026, 'Extraordinaria', 'https://www.ucm.es/file/lat%C3%8Dn-ii-24', String.raw`
@@ -684,7 +684,7 @@ Señale las características del género lírico haciendo referencia a su origen
 - **De qué habla.** De vivir con calma y sin excesos: *carpe diem*, aprovecha el día; *beatus ille*, feliz quien vive en el campo; *aurea mediocritas*, el término medio. ^2
 - **Su huella.** Garcilaso y, sobre todo, **fray Luis de León**, que lo tradujo. ^3
 + 0.3 | Horacio, 65-8 a. C., siglo I a. C. | 65/8/siglo i/augusto
-+ 0.4 | Dos obras: Odas, Epodos, Sátiras… | odas/carmina/epodos/satiras/epistolas/sermones/iambi, epodos/satiras/epistolas/arte/sermones/iambi/ars/carmen
++ 0.4 | Dos obras: Odas, Epodos, Sátiras… | 2 de odas~carmina/epodos~iambi/satiras~sermones/epistolas/arte poetica~ars poetica/carmen saeculare~canto secular
 + 0.3 | Temas, tópicos o influencia | carpe/beatus/mediocritas/tempus/fray/garcilaso/topicos/moderacion
 ! Poner a Virgilio como el gran lírico. Escribió las *Bucólicas*, pero lo suyo es la épica.
 
@@ -699,7 +699,7 @@ Virgilio es uno de los poetas romanos más famosos. Sitúe a Virgilio cronológi
 - **La *Eneida*.** **Eneas** huye de Troya, viaja por el Mediterráneo, deja a **Dido** en Cartago y llega al Lacio, donde sus descendientes fundarán Roma. ^3
 - **Para qué.** Une dos modelos, la *Odisea* y la *Ilíada*, y da a Roma y a Augusto un origen heroico. Eneas es el héroe del **deber**, la *pietas*. ^4
 + 0.4 | Virgilio, 70-19 a. C., siglo I a. C. | 70/19/siglo i/augusto
-+ 0.4 | Dos obras | eneida/bucolicas/georgicas/eglogas, bucolicas/georgicas/eglogas
++ 0.4 | Dos obras | 2 de eneida/bucolicas~eglogas/georgicas
 + 0.3 | La Eneida: Eneas, de Troya al Lacio, origen de Roma | eneas/troya/dido/roma/lacio
 ## La épica
 %a tiempo 240 a. C. [ship] Livio Andronico traduce la *Odisea* ; 209 a. C. [swords] Nevio: la guerra contra Cartago ; 180 a. C. [scroll-text] Ennio, los *Anales* en hexámetros ; 19 a. C. [crown] Virgilio deja la *Eneida* ; 8 [drama] Ovidio, *Metamorfosis* ; 65 [flame] Lucano, *Farsalia*

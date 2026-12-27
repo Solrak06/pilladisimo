@@ -160,7 +160,7 @@ c) (1 punto) Comente y señale las características más importantes de la arqui
 - **Qué es.** Construcciones con piedras enormes, los **megalitos**, sin mortero. Neolítico y Edad de Bronce, sobre todo en la Europa atlántica. ^0
 - **Para qué.** Enterramientos colectivos y ritos, muchas veces ligados al sol.
 - **Menhir:** una piedra clavada de pie. En fila forman un **alineamiento**, como en Carnac. ^0
-- **Dolmen:** losas verticales y una encima. Es una tumba. Con un pasillo delante, **sepulcro de corredor**: Menga, en Antequera. ^1
+- **Dolmen:** losas verticales y una encima. Es una tumba. Con un pasillo delante, **sepulcro de corredor**: Viera, en Antequera. A su lado está **Menga**, la mayor, en la que pasillo y cámara casi no se distinguen. ^1
 - **Crómlech:** menhires en círculo. El más famoso, Stonehenge. ^2
 - **Lo que revela:** mover esas piedras exige una sociedad organizada.
 + 0.3 | Piedras enormes sin mortero, en el Neolítico o el Bronce | neolitico/bronce, piedra/piedras/megalitos
@@ -229,7 +229,7 @@ b) (1,5 puntos) Realice un pequeño informe, como estudiante de arte, en el que 
 + 0.4 | Materiales: travertino, ladrillo, hormigón | hormigon/travertino/ladrillo
 + 0.3 | Función: espectáculos de gladiadores | gladiadores/espectaculos/fieras/luchas
 ! Llamarlo teatro. El teatro es medio círculo con escena; el **anfiteatro** rodea la arena.
-! Decir que las columnas sostienen el edificio. Están pegadas al muro: sostienen los arcos y el hormigón.
+! Decir que las columnas sostienen el edificio. Están pegadas al muro y adornan: el peso lo llevan los pilares, los arcos y las bóvedas de hormigón.
 `);
 PAU.examen('fundamentos', '26o', 2026, 'Ordinaria', 'https://www.ucm.es/file/fundamentos-art%C3%8Dsticos-13', String.raw`
 # 1A | 2 | Reconocer | Del Greco a Barbara Kruger
@@ -304,7 +304,7 @@ d) ¿Qué dispositivo condujo al desarrollo de la fotografía analógica?
 ~ Nombres para contestar en una línea | preguntas-breves bauhaus diseno-arquitectura fauvismo-expresionismo
 %s dib 100 58 | fig a 12 28 34 verde arbol & t 12 50 el árbol & caja k 72 28 40 34 #3c3f4c & +poli #14161f 55,14 89,14 89,42 55,42 & +poli #f8f2e4 51.6,27 55,27 55,29 51.6,29 & t 72 50 caja oscura :: Una caja cerrada con un agujero muy pequeño | +linea 12 13 87 40.3 ambar & +linea 12 42 87 16.5 ambar & t 40 8 luz :: La luz entra en línea recta y se cruza en el agujero | +poli #12a66a 81,30 88.6,30 87.6,39.5 82.4,39.5 & +poli #8a6b4a 84,17 85.6,17 85.6,30 84,30 :: Al fondo aparece el árbol, del revés. Pon ahí un papel sensible y tienes una foto
 > Lee qué pide cada una: **disciplina**, **movimiento**, **escuela** y **aparato**. Contestar otra cosa, aunque sea cierta, no puntúa igual.
-: a) | pintura/pintor/expresionismo alemán/expresionismo/pintura y grabado/grabado | 0.5
+: a) | pintura/pintor/pintura y grabado/pintura expresionista/grabado | 0.5
 : b) | Arts and Crafts/arts & crafts/artes y oficios | 0.5
 : c) | Bauhaus/la Bauhaus/escuela de la Bauhaus | 0.5
 : d) | cámara oscura/la cámara oscura/camara oscura/cámara estenopeica/estenopeica | 0.5
@@ -349,10 +349,10 @@ c) (1 punto) Comente las principales características de la siguiente obra e ind
 ## c)
 %a obra @espiral:900:640 | f 12 30 84 64 460 metros de espiral
 - **Qué es.** *Spiral Jetty*, de **Robert Smithson**, 1970, en el Gran Lago Salado de Utah.
-- **Movimiento: *land art*.** Estados Unidos, finales de los sesenta. Sale de la galería y del mercado: no se puede colgar ni vender. ^0
+- **Movimiento: *land art*.** Estados Unidos, finales de los sesenta. Sale de la galería y del museo, y pone en duda el mercado del arte: no se puede colgar en una pared. ^0
 - **Material:** rocas negras de basalto, tierra y sal del propio sitio. Unos 460 metros de camino en espiral. ^1
 - **El tiempo trabaja en ella.** El lago la cubre y la descubre; la sal la vuelve blanca o rosa. Cambia sin que nadie la toque.
-- **Cómo se mira:** se pisa por dentro y solo se ve entera desde el aire. Casi todos la conocemos por **fotos**.
+- **Cómo se mira:** se camina por ella, y la espiral entera se aprecia desde el aire o desde la ladera. Casi todos la conocemos por **fotos**.
 + 0.4 | *Land art*, con autor u obra | land, smithson/spiral/jetty/espiral
 + 0.3 | Materiales del lugar y gran escala | rocas/basalto/piedras/tierra/sal, paisaje/lugar/lago/entorno/naturaleza/escala
 + 0.3 | Fuera de la galería y cambiante | galeria/museo/mercado/efimero/efimera/cambia/cambiante/transforma/tiempo
@@ -371,7 +371,7 @@ c) (1 punto) Enumere y explique las características más destacadas de la arqui
 - **Para qué.** Es **religiosa y funeraria**: la estatua guarda el alma del muerto para siempre. ^0
 - **Cómo es.** **Frontal**, **simétrica** y rígida: brazos pegados, un pie adelantado, cara serena que mira lejos. Eso es el **hieratismo**. ^0
 - **Canon.** El cuerpo se mide en **dieciocho puños**, y se repite durante siglos.
-- **Jerarquía.** El faraón, idealizado y más grande. La gente corriente, con rasgos más naturales, como el *Escriba sentado*.
+- **Jerarquía.** El faraón, idealizado y más grande. Quien no es rey ni dios puede llevar rasgos más naturales, como el *Escriba sentado*, un funcionario.
 - **Material.** Piedra dura, madera o metal, casi siempre pintados. La **estatua cubo** apenas se separa del bloque. ^1
 + 0.3 | Función religiosa y funeraria | funeraria/funerario/religiosa/religioso/eterna/eternidad/muerto/muertos/ka
 + 0.4 | Frontal, simétrica y rígida: hieratismo | frontal/frontalidad/simetria/simetrica, hieratismo/hieratica/hieratico/rigida/rigidez/rigido
@@ -384,7 +384,7 @@ c) (1 punto) Enumere y explique las características más destacadas de la arqui
 - **Técnica.** Óleo de pincelada **suelta y rápida**, con toques largos que a veces dejan ver la tela.
 - **Color y luz.** Tonos claros. Los **blancos** nunca son blancos: llevan azul, rosa y gris. ^1
 - **Ejemplo: *La cuna*, 1872.** Su hermana mira dormir a su hija a través de un velo. La diagonal de la cortina une las dos caras. ^2
-+ 0.3 | Nombrar a la pintora y su época | morisot/cassatt/anguissola/gentileschi/kahlo/varo/carrington/lebrun/peeters/klint/okeeffe/lempicka/delaunay/goncharova/valadon/mallo/krasner/frankenthaler/kauffmann/bonheur/roldan
++ 0.3 | Nombrar a la pintora y su época | morisot/cassatt/anguissola/gentileschi/kahlo/varo/carrington/lebrun/peeters/klint/okeeffe/lempicka/delaunay/goncharova/valadon/mallo/krasner/frankenthaler/kauffmann/bonheur
 + 0.4 | Cómo pinta: técnica, color o composición | pincelada/color/colores/luz/composicion/oleo/tecnica/claroscuro
 + 0.3 | Sus temas, con una obra | cuna/obra/tema/temas/retrato/retratos/mujeres/autorretrato/autorretratos
 ## c)

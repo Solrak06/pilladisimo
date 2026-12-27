@@ -724,7 +724,7 @@ c) (0,4 puntos) Explique brevemente la función de la inmunoglobulina G, así co
 - Son **proteínas** que fabrican los linfocitos B convertidos en células plasmáticas. **Reconocen** un antígeno concreto (un virus, una bacteria, una toxina), se unen a él y lo **neutralizan** o lo marcan para que otras células lo destruyan. ^4
 - **Tipos:** IgG, IgM, IgA, IgE e IgD. Con dos basta.
 + 0.4 | Reconocen antígenos concretos y los neutralizan | reconocen/reconocer/unen/unirse, neutralizan/neutralizar/marcan/destruir/bloquean/antigenos/antigeno
-+ 0.2 | Dos tipos de inmunoglobulinas | igg/igm/iga/ige/igd
++ 0.2 | Dos tipos de inmunoglobulinas | 2 de igg/igm/iga/ige/igd
 ## c)
 - **Función:** es la protagonista de la **respuesta secundaria**, la segunda vez que llega el mismo antígeno. Lo marca para que lo coman los fagocitos (**opsonización**). Además **atraviesa la placenta** y protege al feto.
 - **Dónde está:** sobre todo en el **suero** de la sangre. También en el líquido que rodea las células y en la leche materna.

@@ -239,7 +239,7 @@ Comente los aspectos más relevantes de la obra española o hispanoamericana que
 + 0.3 | Tema y rasgos literarios | tema/narrador/tiempo/estructura/estilo/personajes/honor/honra
 + 0.2 | Relación con su época | epoca/sociedad/dictadura/transicion/memoria/pueblo/machismo/colombia/guerra
 + 0.2 | Relación con la tradición y el movimiento | boom/realismo/tragedia/policiaca/periodismo/reportaje/tradicion/movimiento/genero/generacion
-! Decir que es una novela de misterio. El asesino y la víctima se saben en la primera página.
+! Decir que es una novela de misterio. Desde la primera línea se sabe a quién matan, y muy pronto, quiénes lo hacen: la pregunta es por qué nadie lo impide.
 `);
 PAU.examen('lengua', '26o', 2026, 'Ordinaria', 'https://www.ucm.es/file/lengua-castellana-y-literatura-ii-21', String.raw`
 # 1A | 4 | Comentar y escribir | Texto de Ana Alcolea: viajar hacia fuera y hacia dentro
@@ -324,7 +324,7 @@ e) (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre
 + 0.2 | Entre 40 y 50 palabras, sin opinar ni copiar frases
 ## e)
 - **Tesis.** *Estoy de acuerdo con el autor en que casi cualquiera puede caer en la trampa. Y añadiría algo: hoy el adivino no lleva turbante, lleva un algoritmo.*
-- **Primera razón.** *En primer lugar, el engaño funciona porque queremos que hablen de nosotros. Los test de «¿qué personaje eres?» circulan sin parar, y todos los resultados son amables y vagos.*
+- **Primera razón.** *En primer lugar, el engaño funciona porque queremos que hablen de nosotros. Los tests de «¿qué personaje eres?» circulan sin parar, y todos los resultados son amables y vagos.*
 - **Segunda razón.** *Además, no es inofensivo. Quien se acostumbra a creer sin pruebas en un horóscopo está peor preparado para dudar de una cura milagrosa o de una inversión segura.*
 - **Lo que dirían en contra.** *Es cierto que muchos lo leen como un juego, y no pasa nada. El problema empieza cuando se decide algo importante con él.*
 - **Cierre.** *Por eso conviene hacerse siempre la pregunta de Forer: ¿esto valdría también para mi vecino?*
@@ -457,7 +457,7 @@ Literatura de fin de siglo: la generación del 98 y el modernismo. La novela y e
 ~ Modernismo y Generación del 98 | lit-98-27 machado-valle lit-teatro-xx
 %s compara filas: Quiere ; Habla de ; Escribe | [gem] Modernismo: belleza ; lo lejano y lo exótico ; con música y lujo | [search] Noventa y ocho: entender ; Castilla, la vida, la muerte ; con palabras sencillas
 > Cuatro bloques: crisis de fin de siglo, modernismo, 98 y teatro. Un párrafo cada uno y dos nombres por párrafo.
-- **El origen común.** En **1898** España pierde sus últimas colonias, Cuba, Puerto Rico y Filipinas. Los jóvenes rechazan el realismo y la sociedad burguesa.
+- **El origen común.** En **1898** España pierde Cuba, Puerto Rico y Filipinas. Los jóvenes rechazan el realismo y la sociedad burguesa.
 - **Modernismo.** Llega de América con **Rubén Darío**: *Azul…* (1888) y *Prosas profanas* (1896). Belleza, musicalidad, cisnes y princesas, los sentidos. En España, **Manuel Machado**, el primer **Juan Ramón Jiménez** y las *Sonatas* de **Valle-Inclán**. ^1
 - **Generación del 98.** Se preguntan **qué le pasa a España** y por el sentido de la vida. Castilla como símbolo, estilo sobrio. **Antonio Machado**, *Campos de Castilla* (1912). ^2
 - **La novela.** Rompe con la del siglo XIX: menos acción y más ideas. **Unamuno**, *Niebla* (1914), donde el personaje discute con su autor; **Baroja**, *El árbol de la ciencia* (1911), un joven que no encuentra para qué vivir; **Azorín**, *La voluntad* (1902). Después, el **novecentismo**: Pérez de Ayala, Gabriel Miró.
@@ -520,7 +520,7 @@ e) (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre
 %s hoja {a:No entiendo} que alguien utilice la IA para escribir […]. {a2:No entiendo} que […] necesites {b:un tacatá virtual} para no caerte al suelo. […] {c:Quien se hace preguntas es humano. Escribir es una actividad humana.} / ~ Jimina Sabadú, «Haz lo que quieres» | m a rojo repite y habla en primera persona & m a2 rojo otra vez | m b ambar metáfora coloquial: se burla | m c verde dos frases cortas: la tesis
 > El final junta dos frases: preguntarse es humano, escribir es humano. Ahí está la tesis: quien deja de escribir deja de preguntarse.
 ## a)
-- **El tema, en una línea y sin verbo:** *El riesgo de dejar de pensar al usar la inteligencia artificial para escribir o crear.*
+- **El tema, en una línea y empezando por un nombre:** *El riesgo de dejar de pensar al usar la inteligencia artificial para escribir o crear.*
 - «La inteligencia artificial» se queda corto: falta qué dice de ella.
 + 0.5 | El riesgo de usar la inteligencia artificial para escribir o pensar | inteligencia/ia, pensar/escribir/crear/creatividad/pensamiento
 ## b)
@@ -567,7 +567,7 @@ e) (1,4 puntos) Elabore un texto argumentativo de entre 100 y 150 palabras sobre
 %s hoja La pedagogía actual {a:está haciendo hincapié} en {b:«educar las emociones»}, como si esto no se hubiese hecho nunca. […] Estamos cayendo en lo que se denomina un {c:«paidocentrismo»} […]. Es decir, {d:olvidamos educar también para el sufrimiento}. / ~ José Carlos Ruiz, *El arte de pensar* | m a azul algo que está pasando ahora | m b ambar entre comillas: se distancia | m c lila término técnico, y lo explica | m d rojo la tesis, en la última línea
 > Aquí la tesis espera hasta la última línea. Léela primero y verás que todo lo anterior la prepara.
 ## a)
-- **El tema, en una línea y sin verbo:** *Crítica a una educación centrada en las emociones agradables, que no prepara para el sufrimiento.*
+- **El tema, en una línea y empezando por un nombre:** *Crítica a una educación centrada en las emociones agradables, que no prepara para el sufrimiento.*
 - No basta con «las emociones en la escuela»: el autor está en contra, y eso tiene que notarse.
 + 0.5 | Crítica a la educación centrada en las emociones positivas | emociones/emocional/felicidad, educacion/pedagogia/escuela/sufrimiento/ensenanza
 ## b)
@@ -644,8 +644,8 @@ b) (0,8 puntos) Escriba una secuencia gramatical de no más de quince palabras q
 + 0.2 | Adverbio relativo bien señalado | donde/cuando/como
 + 0.2 | Circunstancial de lugar bien señalado | en/donde/aqui/alli/cerca/lejos
 + 0.2 | Pronombre personal bien señalado | yo/tu/ella/nosotros/nosotras/vosotros/ellos/ellas/usted/ustedes/me/te/nos/conmigo
-! Decir que falta el complemento indirecto porque lleva *a*. *A Pedro* se cambia por *lo*, no por *le*: es directo.
-! Usar *dónde* con tilde. Ese pregunta; el relativo va sin tilde y con un nombre delante.
+! Decir que falta el complemento indirecto porque lleva *a*. *A Pedro* se cambia por *lo*: *mi hermano lo visitó*. Es directo. El *le* que se admite para un hombre también lo sería.
+! Usar *dónde* con tilde. Ese pregunta; el relativo va sin tilde. Con un nombre delante, *el bar donde*, se ve claro que lo es.
 
 # 3A | 0,8 | Reflexión sobre la lengua | «Manejables»: categoría, piezas y formación | elige 2
 Indique a qué categoría gramatical, o clase de palabras, pertenece *manejables*, analice su estructura morfológica y señale a qué proceso de formación de palabras responde.
@@ -688,7 +688,7 @@ Indique dos rasgos compartidos por la mayoría de los hablantes de español en A
 - **Seseo.** No se distinguen *s* y *z*: *casa* y *caza* suenan igual, con *s*. Es también lo normal en Canarias y en parte de Andalucía. ^1
 - ***Ustedes* en lugar de *vosotros*.** Sirve para hablar a varias personas con confianza o sin ella, y el verbo va en tercera persona: *ustedes **vienen***. ^2
 - **Otros que valen:** se prefiere *hoy **comí** tarde* a *hoy **he comido** tarde*; el yeísmo, que también es general en España, y palabras como *carro*, *celular* o *manejar*.
-- **De dónde viene:** los primeros viajes salían de Sevilla y pasaban por Canarias, y de allí llegaron el seseo y el *ustedes*.
+- **De dónde viene:** muchos de los primeros colonos eran andaluces, y los barcos salían de Sevilla y paraban en Canarias. Con ellos viajó el seseo. El *ustedes* se generalizó más tarde.
 + 0.4 | Un rasgo, con su ejemplo | seseo/ustedes/yeismo/comi/simple/indefinido/preterito/lexico
 + 0.4 | Otro rasgo, con su ejemplo | ustedes/seseo/yeismo/comi/simple/indefinido/preterito/carro/celular
 ! Contestar solo con el voseo. *Vos tenés* es general en Argentina y Uruguay, pero no lo usa la mayoría del continente.

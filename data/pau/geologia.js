@@ -123,7 +123,7 @@ d) (1 punto) Cite dos medidas preventivas de cada proceso mostrado en la FIGURA 
 : Las marmitas de gigante, en granito | *V ; F | 0.2
 : La ablación, en la cabecera | V ; *F | 0.2
 : La parte media del torrente, cono de deyección | V ; *F | 0.2
-! Decir que la morrena la forma «el hielo». El hielo solo la transporta: la morrena es roca.
+! Decir que la morrena está hecha de hielo. Es roca: la que el glaciar arranca, arrastra y deja.
 
 # 2B | 1,5 | Capas fluidas y procesos externos | Espeleotemas y el curso alto de un río
 **Cuestión 2.2.** El Valle de los Neandertales se encuentra situado en la localidad de Pinilla en el Valle Alto del río Lozoya de Madrid. En esta zona se han encontrado restos de homínidos que habitaban cavidades kársticas con múltiples espeleotemas. Defina espeleotema. Señale la ubicación de una estalactita y la de una estalagmita. Indique tres características del curso alto de un río.
@@ -170,7 +170,7 @@ En los gráficos de la siguiente FIGURA se muestran datos sobre el número de in
 **Cuestión 3.2.** Defina qué es un suelo. Realice un perfil esquemático indicando los horizontes de un suelo maduro. Cite dos usos del suelo. Indique dos consecuencias ambientales de la erosión de los suelos.
 ~ El suelo | suelo-residuos recursos-suelo
 %s suelo roca :: Todo empieza con la roca madre | c :: C: la roca, a trozos | a :: A: aparece la materia orgánica, oscura | b :: B: se acumula lo que baja con el agua | o :: O: hojas y restos por encima
-> Dibuja el perfil de abajo arriba, en el orden en que se forma: así no se te olvida ninguno.
+> Dibuja el perfil de abajo arriba, desde la roca hasta la superficie: así no se te olvida ninguno.
 ## Qué es
 - **Suelo:** capa superficial, fina y suelta, que se forma al alterarse la roca y colonizarla los seres vivos. Tiene **minerales, materia orgánica, agua y aire**. ^4
 + 0.4 | Capa superficial con fragmentos de roca, materia orgánica, agua y gases | capa/superficial/superficie, organica/humus/vivos, agua/aire/gases/minerales/roca
@@ -290,14 +290,14 @@ Clasifique las siguientes rocas según su origen (sedimentario, ígneo o metamó
 ## Ejemplos
 - **De la meteorización:** canchales, de bloques rotos por el hielo; **caolinita** y arcillas, de los feldespatos; terra rossa, laterita, bauxita.
 - **De la diagénesis:** **arenisca** y **conglomerado**. También lutita, brecha y caliza.
-+ 0.2 | Dos materiales de meteorización | canchal/canchales/pedrera/caolinita/arcilla/arcillas/terra rossa/laterita/bauxita/arena/lehm
-+ 0.2 | Dos rocas de la diagénesis | arenisca/areniscas/conglomerado/conglomerados/lutita/lutitas/caliza/calizas/brecha/brechas
++ 0.2 | Dos materiales de meteorización | 2 de canchal~pedrera/caolinita/arcilla/terra rossa/laterita/bauxita/arena/lehm
++ 0.2 | Dos rocas de la diagénesis | 2 de arenisca/conglomerado/lutita/caliza/brecha/dolomia/carbon
 ## Cinco fósiles
 - **Paleozoico:** **trilobites** (Cámbrico) y **graptolitos** (Cámbrico).
 - **Mesozoico:** **ammonites** (Jurásico) y **rudistas** (final del Jurásico; los más conocidos, del Cretácico).
 - **Cenozoico:** ***Nummulites*** (Paleógeno).
 - También *Calceola* (Devónico), *Calamites* (Carbonífero) o *Dinotherium* (Neógeno).
-+ 0.5 | Cinco fósiles con su época, 0,1 cada uno | trilobites/graptolitos/ammonites/ammonite/ammonoideos/rudistas/nummulites/calamites/calceola, paleozoico/cambrico/mesozoico/cenozoico/jurasico/cretacico/paleogeno
++ 0.5 | Cinco fósiles con su época, 0,1 cada uno | 5 de trilobites/graptolitos/ammonites~ammonoideos/rudistas/nummulites/calamites/calceola/dinotherium/arqueociatos/belemnites/goniatites/mamut/dinosaurio, paleozoico/cambrico/mesozoico/cenozoico/jurasico/cretacico/paleogeno
 ! Llamar erosión a la meteorización. Si el material no se ha movido, es meteorización.
 `);
 PAU.examen('geologia', '26o', 2026, 'Ordinaria', 'https://www.ucm.es/file/geologia-y-ciencias-ambientales-9', String.raw`
@@ -424,10 +424,10 @@ d) (1 punto) Indique la energía del flujo en cada caso.
 - **Ejemplos:** **desprendimientos** y **deslizamientos**. También flujos de barro y reptación. ^1
 - **La vegetación:** las **raíces** sujetan el suelo como una red; las hojas frenan la lluvia, y las plantas beben agua del terreno, que así pesa menos. ^2
 + 0.3 | Movimiento de materiales ladera abajo por la gravedad | materiales/rocas/suelo/tierra/sedimentos, gravedad
-+ 0.2 | Dos ejemplos | deslizamiento/deslizamientos/reptacion/flujos/flujo/colada/coladas/avalancha, desprendimiento/desprendimientos/reptacion/flujos/colada/solifluxion/deslizamiento/deslizamientos
++ 0.2 | Dos ejemplos | 2 de deslizamiento/desprendimiento/reptacion/flujo~colada/solifluxion/avalancha
 + 0.2 | Las raíces sujetan el suelo | raices/raiz/sujetan/sujeta/fijan/estabilizan/estabiliza
 ## Verdadero o falso
-- **Transporte sin meteorización:** falsa según el examen: antes de llevarse algo, la roca tiene que romperse.
+- **Transporte sin meteorización:** falsa según el examen: antes de llevarse algo, la roca tiene que romperse. En la montaña hay excepciones, como un glaciar que arranca roca sana, pero en el test se marca falsa.
 - **Plataforma de abrasión:** verdadera. Es la superficie plana que deja el acantilado al retroceder por el oleaje.
 - **Desiertos cálidos:** verdadera. Alrededor de los trópicos baja aire seco. El Sáhara es el ejemplo.
 - **Dunas:** verdadera. Arena, viento que la mueva y algo que lo frene.
@@ -493,8 +493,8 @@ En la imagen de la FIGURA siguiente se muestran datos sobre la huella hídrica d
 ## Ejemplos
 - **Metálicos:** **hierro** (hematites) y **cobre** (calcopirita). También oro, plomo o aluminio (bauxita).
 - **No metálicos:** **yeso** y **cuarzo**. También sal, fosfatos, arcillas o granito.
-+ 0.2 | Dos metálicos | hierro/oro/cobre/aluminio/bauxita/plomo/zinc/cinc/plata/galena/hematites
-+ 0.2 | Dos no metálicos | yeso/cuarzo/sal/halita/fosfatos/diamante/diamantes/grafito/arcilla/arcillas/caliza/granito/azufre
++ 0.2 | Dos metálicos | 2 de hierro~hematites/oro/cobre/aluminio~bauxita/plomo~galena/zinc~cinc/plata
++ 0.2 | Dos no metálicos | 2 de yeso/cuarzo/halita~sal gema/fosfatos/diamante/grafito/arcilla/caliza/granito/azufre
 ## Impactos
 - **En el agua:** lixiviados ácidos con metales que llegan a ríos y acuíferos. ^2
 - **En el aire:** polvo y ruido. ^2
@@ -617,7 +617,7 @@ d) (1 punto) Describa las etapas tectónicas que se reconocen, indicando en cada
 %s obra @corte26e:1201:441 | p 8 40 rojo 1 esquistos | p 25 70 ambar 2 dioritas | p 53 44 verde 3 & p 43 34 verde 4 & p 47.5 30.6 verde 5 & p 73 56 verde 6 | p 75 26 azul 7 yesos | p 20 26 lila 8 arenas | ! p 25 39 rojo a: inconformidad & p 48.5 51 ambar b: inconformidad & p 66 29 azul c: discordancia angular | ! l 58 37 59.5 61 rojo & l 59.5 61 63.4 89 rojo e: falla directa | l 45 24 58.3 36 ambar & l 58.3 36 81.6 66 ambar & l 81.6 66 98 84 ambar d: falla inversa
 > Empieza por lo que está más plegado, los esquistos, y pregúntate en cada contacto **quién corta a quién**. El que corta llegó después.
 ## a)
-- **Metamórfica:** esquistos. **Ígnea:** dioritas, que es plutónica. ^1
+- **Metamórfica:** esquistos. **Ígnea:** dioritas, que son plutónicas. ^1
 - **Sedimentarias detríticas**, hechas de trozos: brechas, litoarenitas y lutitas. **Químicas:** dolomías y yesos.
 - **Sedimento**, sin cementar: las arenas. Todavía no es una roca. ^4
 - **Metamorfismo:** **regional**, de **grado medio**, como corresponde a un esquisto. Junto a la diorita la leyenda marca además una aureola: allí el magma coció la roca, metamorfismo **de contacto**. ^0
@@ -654,7 +654,7 @@ d) (1 punto) Describa las etapas tectónicas que se reconocen, indicando en cada
 : Superficie c | Inconformidad ; *Discordancia angular ; Paraconformidad | 0.2
 : El hiato más grande | *a ; b ; c | 0.4
 ## d)
-- **Etapa 1:** se pliegan los **esquistos**. **Compresión**, deformación plástica. Antes del Carbonífero, porque la diorita ya los encontró doblados.
+- **Etapa 1:** se pliegan los **esquistos**. **Compresión**, deformación plástica. Antes que las dioritas, que son del Carbonífero y ya los encontraron doblados.
 - **Etapa 2:** se pliegan las brechas, litoarenitas, lutitas y dolomías, entre *b* y *c*. **Compresión**, deformación plástica.
 - **Etapa 3:** la **falla directa** *e*. **Distensión**: el terreno se estira y un bloque baja. Deformación frágil. ^7
 - **Etapa 4:** la **falla inversa** *d*. **Compresión**: un bloque se monta encima del otro. Corta a la falla *e*, así que es posterior. ^8
@@ -818,7 +818,7 @@ En el siguiente texto se comentan cuestiones sobre la deforestación:
 : 7 | ~Corteza continental | 0.1
 ## La expansión del fondo oceánico
 %a tectonica dorsal :: En la dorsal sube magma y nace suelo a los dos lados
-- **La teoría**, de Harry **Hess**, años sesenta: en las **dorsales** sube magma del manto, se enfría y forma **corteza oceánica nueva**, que empuja a la anterior hacia los dos lados. El océano se ensancha unos centímetros al año. ^0
+- **La teoría**, de Harry **Hess**, años sesenta: en las **dorsales** sube magma del manto, se enfría y forma **corteza oceánica nueva**, que empuja a la anterior hacia los dos lados. Donde el borde no se hunde, como en el Atlántico, el océano se ensancha unos centímetros al año. ^0
 - **Prueba 1, la edad:** las rocas del fondo son más **jóvenes** junto a la dorsal y más viejas al alejarse, igual a los dos lados. Ninguna pasa de unos 200 millones de años.
 - **Prueba 2, el magnetismo:** hay **bandas** paralelas a la dorsal con el campo magnético al derecho y al revés, **simétricas** a los dos lados.
 + 0.4 | En las dorsales sube magma y se forma corteza oceánica nueva | dorsal/dorsales, magma/corteza/nueva/material
@@ -859,9 +859,9 @@ Indique cómo se llaman los minerales que tienen la misma composición pero dife
 - **Isomorfos:** **misma estructura** interna y **distinta composición**.
 - **Dos ejemplos:** **halita y silvina**, $\mathrm{NaCl}$ y $\mathrm{KCl}$; **albita y anortita**, dos plagioclasas.
 + 0.2 | Se llaman polimorfos | polimorfos/polimorfismo/polimorfo
-+ 0.2 | Otro ejemplo | grafito/diamante/calcita/aragonito/pirita/marcasita/cuarzo
++ 0.2 | Otra pareja con la misma composición | grafito/calcita/pirita/cuarzo, diamante/aragonito/marcasita/tridimita/cristobalita/coesita
 + 0.3 | Isomorfos: misma estructura y distinta composición | estructura/forma/red, composicion/distinta/diferente
-+ 0.2 | Dos ejemplos de isomorfos | halita/albita/calcita/forsterita/siderita, silvina/anortita/magnesita/fayalita/dolomita/siderita
++ 0.2 | Dos ejemplos de isomorfos | halita/albita/calcita/forsterita, silvina/anortita/magnesita/fayalita/dolomita/siderita
 ## Tres sulfuros
 - **Galena**, $\mathrm{PbS}$: de ella sale el plomo.
 - **Blenda** o esfalerita, $\mathrm{ZnS}$: el cinc.
@@ -882,7 +882,7 @@ Indique cómo se llaman los minerales que tienen la misma composición pero dife
 ## Composición y parejas
 - De izquierda a derecha baja la **sílice** y suben el hierro y el magnesio: las rocas son cada vez más **oscuras** y pesadas. ^1
 [tabla Composición ; Ácida ; Ácida ; Intermedia ; Básica ; Ultrabásica | Volcánica ; **Riolita** ; Traquita ; **Andesita** ; **Basalto** ; Komatiita | Plutónica ; Granito ; **Sienita** ; Diorita ; Gabro ; **Peridotita**]
-- **Volcánicas:** se enfrían deprisa y los cristales no se ven a simple vista. **Plutónicas:** despacio, a gran profundidad, con cristales grandes. ^2
+- **Volcánicas:** se enfrían deprisa y casi todo son cristales que no se ven a simple vista; a veces hay alguno grande suelto, un fenocristal. **Plutónicas:** despacio, a gran profundidad, con cristales grandes. ^2
 : Granito y riolita, composición | ~Ácida/Félsica/Ácida o félsica | 0.1
 : Gabro y basalto, composición | ~Básica/Máfica/Básica o máfica | 0.1
 : Pareja volcánica del granito | ~Riolita | 0.1
@@ -897,7 +897,7 @@ Indique cómo se llaman los minerales que tienen la misma composición pero dife
 - **Gabro y basalto:** piroxeno y plagioclasa. Puede llevar olivino. ^2
 + 0.2 | Granito y riolita | cuarzo, feldespato/feldespatos/mica/ortosa
 + 0.2 | Sienita y traquita | feldespato/feldespatos/ortosa, plagioclasa/plagioclasas/anfibol
-+ 0.2 | Diorita y andesita | anfibol/anfiboles/hornblenda/piroxeno, plagioclasa/plagioclasas/piroxeno
-+ 0.2 | Gabro y basalto | piroxeno/piroxenos/olivino, plagioclasa/plagioclasas/olivino
++ 0.2 | Diorita y andesita | anfibol/anfiboles/hornblenda/piroxeno/piroxenos, plagioclasa/plagioclasas
++ 0.2 | Gabro y basalto | piroxeno/piroxenos, plagioclasa/plagioclasas/olivino
 ! Emparejar el granito con el basalto porque son las más conocidas. No salen del mismo magma: una es ácida y la otra, básica.
 `);

@@ -31,7 +31,8 @@
   const parte = (a, x) => a.cor.reduce((s, c, j) => s + (acierta(c, x[j]) ? c.p : 0), 0) / a.cor.reduce((s, c) => s + c.p, 0);
   // ¿está en el texto? «palabra/sinónimo»: vale cualquiera; una palabra larga vale también sin su final
   const raices = w => norm(w).split(' ').map(x => x.length > 6 ? x.slice(0, -2) : x);
-  const esta = (T, w) => w.split('/').some(q => raices(q.trim()).every(x => T.includes(x)));
+  // «a/b/c»: vale una; «2 de a/b~b2/c»: dos distintas, con ~ entre las maneras de decir la misma
+  const esta = (T, w) => { const hay = q => raices(q.trim()).every(x => T.includes(x)), m = w.trim().match(/^(\d) de (.+)/); return m ? m[2].split('/').filter(q => q.split('~').some(hay)).length >= +m[1] : w.split('/').some(hay); };
   // «sp³», «CO₂», «x^2» y «82 500» se leen como sp3, co2, x2 y 82500
   const lisa = t => { const T = norm(String(t || '').normalize('NFKC')).replace(/[\^_]/g, ''); return `${T} ${T.replace(/(\d)[ .\u00a0](?=\d{3}(?!\d))/g, '$1')}`; };
   const hallado = (t, r) => { const T = lisa(t); return r.w.length ? r.w.every(w => esta(T, w)) : false; };

@@ -17,7 +17,7 @@
        %e escena                    el dibujo del enunciado, con la sintaxis de js/escenas*.js; %s escena, el de la solución; %a escena, debajo de un «## a)», el de ese apartado solo
        [tabla …]                    detrás de un paso, una tabla que sale con él
        - paso ^2                    al llegar a este paso, el dibujo de la solución avanza al suyo (el 2; se cuentan desde 0)
-       + 0.5 | qué se mira | palabra, otra/sinónimo    lo que tiene que llevar una respuesta escrita, con sus puntos; las palabras lo buscan en el texto del alumno
+       + 0.5 | qué se mira | palabra, otra/sinónimo    lo que tiene que llevar una respuesta escrita, con sus puntos; las palabras lo buscan en el texto del alumno; «2 de a/b~b2/c» pide dos distintas (~ une dos maneras de decir la misma)
        : 1 | ~Jaén | 0.1           una respuesta corta que se corrige sola: rótulo, lo que se da por bueno (varias con «/»; con «~» se perdona una letra) y puntos;
                                     «: Rótulo | *Verdadero ; Falso | 0.5», para elegir: la buena lleva *
        f: ley-gravitacion campo     las fórmulas que pide (ids de data/formulas)

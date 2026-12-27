@@ -828,7 +828,7 @@ Nietzsche; Friedrich Nietzsche; Así habló Zaratustra; transvaloración; transm
 Freud; inconsciente; Sigmund Freud; psicoanálisis; maestros de la sospecha | siglo-xx | **Freud** (1856-1939): no mandamos en nuestra propia casa; mucho de lo que hacemos viene del **inconsciente**. **Ello**: impulsos. **Superyó**: normas. **Yo**: el que media. Con Marx y Nietzsche, los «maestros de la sospecha», según Ricœur.
 ello, yo y superyó | siglo-xx | Las tres partes de la mente según **Freud**. **Ello**: los deseos, que lo quieren todo ya. **Superyó**: las normas que hemos hecho nuestras. **Yo**: el que negocia entre los dos y la realidad.
 filósofos de la sospecha | siglo-xx | Marx, Nietzsche y Freud. Los tres sospechan que la conciencia engaña: detrás están la economía, la voluntad de poder o el inconsciente.
-Auguste Comte; Comte; Círculo de Viena; neopositivismo; verificacionismo | siglo-xx | **Comte**: la humanidad pasa por tres estados, religioso, metafísico y científico. **Círculo de Viena**: solo tiene sentido lo que se puede comprobar, el **verificacionismo**.
+Auguste Comte; Comte; Círculo de Viena; neopositivismo; verificacionismo | siglo-xx | **Comte**: la humanidad pasa por tres estados, religioso, metafísico y científico. **Círculo de Viena**: aparte de la lógica y las matemáticas, solo tiene sentido lo que se puede comprobar, el **verificacionismo**.
 ley de los tres estadios | siglo-xx | Según Comte, la humanidad pasa por tres etapas: explica el mundo con dioses, después con ideas abstractas y, al final, con ciencia.
 positivismo | siglo-xx | La idea de Comte: solo vale el saber que se apoya en hechos y leyes comprobables, como el de la ciencia.
 Bentham; Jeremy Bentham; John Stuart Mill; Stuart Mill; Harriet Taylor | primer-feminismo | **Bentham**: la mayor felicidad para el mayor número, y se puede contar. **Mill** (1806-1873): unos placeres valen más que otros; la libertad solo se limita para no dañar a otros. Con **Harriet Taylor**, defendió el voto y la igualdad de las mujeres.
@@ -1926,7 +1926,7 @@ autofinanciación | finanzas | Pagar las inversiones con el dinero que la propia
 VAN; valor actual neto | inversion | Lo que vale hoy todo lo que dará una inversión, menos lo que cuesta. Si es positivo, compensa.
 TIR; tasa interna de retorno | inversion | El tipo de interés con el que el VAN sale cero. Compensa si es mayor que el coste del dinero.
 pay-back; payback; plazo de recuperación | inversion | El tiempo que se tarda en recuperar lo invertido. No tiene en cuenta lo que se gana después.
-periodo medio de maduración; PMM | maduracion | Los días que pasan desde que se paga el material hasta que se cobra al cliente.
+periodo medio de maduración; PMM | maduracion | Los días que pasan desde que se compra el material hasta que se cobra al cliente: es el **económico**. El **financiero** le resta los días que se tarda en pagar al proveedor.
 outsourcing; externalización; subcontratación | fabricar-comprar | Encargar a otra empresa una parte del trabajo que podrías hacer tú.
 crowdfunding; business angel; capital riesgo | finanzas | Tres maneras de financiar una idea: muchas personas con poco, una con experiencia, o un fondo que entra en el capital.
 convenio colectivo | contratar | El acuerdo entre representantes de trabajadores y empresa sobre sueldos, horarios y condiciones.
@@ -3181,7 +3181,7 @@ clown | happening-mimo | El payaso de teatro: hace reír con sus fallos y su tor
 pantomima | happening-mimo | Contar una historia solo con gestos, sin palabras.
 Lecoq | happening-mimo | Jacques Lecoq (1921-1999), maestro francés del teatro del cuerpo: máscara neutra, mimo, clown y juego en grupo.
 zarzuela; género chico; musical | performance-critica | **Zarzuela**: teatro musical español que alterna canto y partes habladas. **Género chico**: la de un acto, popular y madrileña, como *La verbena de la Paloma*. **Musical**: canto, baile y texto, nacido en Broadway y Londres.
-circo; nuevo circo; títeres | performance-critica | **Nuevo circo**: sin animales y con una historia que une los números. **Títere**: muñeco que mueve una persona; de guante, de hilos (**marioneta**), de varilla o de sombra.
+circo; nuevo circo; circo contemporáneo; títeres | performance-critica | **Nuevo circo**: sin animales y con una historia que une los números. **Títere**: muñeco que mueve una persona; de guante, de hilos (**marioneta**), de varilla o de sombra.
 marionetas | performance-critica | Muñecos que se mueven con **hilos** desde arriba. Títere es la palabra general: también los hay de guante, de varilla y de sombra.
 pasacalles | performance-critica | Desfile de músicos y actores por las calles.
 teatro de calle | performance-critica | El que se hace en la plaza, sin escenario fijo, y busca al público donde está.
@@ -3607,7 +3607,7 @@ metateatro; teatro dentro del teatro; Pirandello; Seis personajes en busca de au
 auto sacramental; gracioso; figura del donaire; coro; corifeo; deus ex machina | terminos-teatrales | **Auto sacramental**: pieza de un acto, religiosa y con alegorías, para el Corpus. **Gracioso**: el criado que hace reír y dice verdades. **Corifeo**: el que guía el coro. **Deus ex machina**: algo de fuera que lo arregla todo de golpe.
 teatro del absurdo; Beckett; Samuel Beckett; Esperando a Godot; Ionesco; La cantante calva; Fernando Arrabal; teatro pánico | absurdo-bunraku | Tras la guerra mundial: diálogos que no llegan a nada, porque la vida tampoco. **Beckett**, *Esperando a Godot*; **Ionesco**, *La cantante calva*. **Arrabal** fundó con Topor y Jodorowsky el **teatro pánico**.
 bunraku; kabuki | absurdo-bunraku | Japón. **Bunraku**: grandes muñecos, tres personas para cada uno, a la vista. **Kabuki**: vistoso, solo con hombres. **Nō**: lento, con máscara y muy pocos elementos.
-teatro nō | absurdo-bunraku | Teatro japonés del siglo XIV: máscara, movimientos lentísimos, coro y música. Casi todo se sugiere.
+teatro nō; teatro nô; nô japonés; teatro noh | absurdo-bunraku | Teatro japonés del siglo XIV: máscara, movimientos lentísimos, coro y música. Casi todo se sugiere.
 teatro oriental | absurdo-bunraku | El de Asia, muy codificado: nō, kabuki y bunraku en Japón, kathakali en India y ópera de Pekín en China. Gesto, máscara o maquillaje dicen más que el decorado.
 dramaturgia; dramaturgo; adaptación | escribir-escena | **Dramaturgia**: el arte de escribir teatro y también el trabajo de preparar un texto para la escena. **Adaptar**: pasar al teatro una novela, o acortar y acercar un clásico.
 Molière | generos-dramaticos | Actor y autor francés (1622-1673). Comedias que se ríen de un defecto: *Tartufo*, el hipócrita; *El avaro*; *El enfermo imaginario*, en cuya cuarta función se puso malo y murió esa noche.
@@ -3631,8 +3631,8 @@ grados disjuntos | parametros | Pasar de una nota a otra **saltando** alguna: de
 frase musical | parametros | Una idea completa, que respira al final, como una frase hablada. A menudo dura ocho compases.
 melodía | parametros | Notas una detrás de otra que forman una idea con sentido. Es lo que silbas.
 tercera mayor; octava; semitono; tono | parametros | Un **semitono** es la distancia más pequeña del piano. **Tercera menor**: 3 semitonos; **mayor**, 4; **cuarta justa**, 5; **quinta justa**, 7; **octava**, 12.
-quinta justa | parametros | Intervalo de **7 semitonos**, como de do a sol. Suena muy estable.
-tercera menor | parametros | Intervalo de **3 semitonos**, como de la a do. Es el que da a un acorde su color menor.
+quinta justa; intervalo de quinta justa | parametros | Intervalo de **7 semitonos**, como de do a sol. Suena muy estable.
+tercera menor; intervalo de tercera menor | parametros | Intervalo de **3 semitonos**, como de la a do. Es el que da a un acorde su color menor.
 compás; compás simple; compás compuesto | ritmo | **Simple**: cada parte se divide en dos (2/4, 3/4, 4/4). **Compuesto**: en tres. El **6/8** tiene dos partes, cada una de tres corcheas: se cuenta «*un*-dos-tres, *cua*-cinco-seis».
 compás ternario | ritmo | El de tres partes, una fuerte y dos débiles: un vals.
 compás binario | ritmo | El de dos partes, fuerte y débil: una marcha.

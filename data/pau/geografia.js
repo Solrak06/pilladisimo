@@ -28,7 +28,7 @@ c) Aprovechamientos hídricos, impacto de la actividad humana y políticas aplic
 - **Aprovechamientos.** El principal es el **regadío**, que gasta alrededor de cuatro quintas partes del agua: huertas de Valencia y Murcia, arrozales, frutales e invernaderos. Después, el consumo de las ciudades y del turismo, la industria y la energía hidroeléctrica, sobre todo en el Pirineo.
 - Para tener agua en verano se construyeron **embalses**, y para llevarla donde falta, el **trasvase Tajo-Segura** (1979). También hay **desalinizadoras** en la costa. ^3
 - **Impactos.** Acuíferos sobreexplotados, en los que entra agua del mar; **contaminación** por abonos, que ha dañado el **Mar Menor**; embalses que retienen los sedimentos y hacen retroceder el delta del Ebro; humedales desecados y casas construidas en zonas inundables, con daños graves cuando llega una riada.
-- **Políticas.** Las **confederaciones hidrográficas** gestionan cada cuenca con su plan hidrológico. La **Directiva Marco del Agua** (2000) obliga a que ríos y lagos estén en buen estado. El convenio de **Ramsar** y los parques naturales protegen los humedales. Además se depuran las aguas, se modernizan los regadíos y se dibujan mapas de zonas inundables.
+- **Políticas.** Las **confederaciones hidrográficas** gestionan las cuencas que pasan por más de una comunidad, cada una con su plan hidrológico. Las que caben en una sola las lleva esa comunidad. La **Directiva Marco del Agua** (2000) obliga a que ríos y lagos estén en buen estado. El convenio de **Ramsar** y los parques naturales protegen los humedales. Además se depuran las aguas, se modernizan los regadíos y se dibujan mapas de zonas inundables.
 - **Conclusión:** con un clima cada vez más seco, el reto ya no es almacenar más, sino gastar menos y repartir mejor.
 + 0.3 | Usos: regadío, ciudades, turismo, energía; embalses y trasvases | regadio/riego, embalses/trasvase/trasvases
 + 0.3 | Impactos: sobreexplotación, contaminación, humedales, zonas inundables | contaminacion/contaminado, sobreexplotacion/sobreexplotados/salinizacion/acuiferos
@@ -88,7 +88,7 @@ Densidad: 1, 8,7; 2, 9,1; 3, 11,6; 4, 14,5; 5, 15,8; 6, 19,5; 7, 19,6; 8, 19,8; 
 : 9 | ~Guadalajara | 0.1
 : 10 | ~Segovia | 0.1
 ## Causas y consecuencias
-- **Qué se ve.** La media de España está cerca de 95 hab./km²; estas provincias no llegan a 23, y Soria y Teruel no llegan a 10, que es el nivel que la Unión Europea considera **desierto demográfico**. Todas son del **interior**. ^0
+- **Qué se ve.** La media de España está cerca de 95 hab./km²; estas provincias no llegan a 23, y Soria y Teruel no llegan a 10, y de ahí para abajo se suele hablar de **desierto demográfico**. La Unión Europea considera escasamente poblada una provincia con menos de 12,5. Todas son del **interior**. ^0
 - **Causas naturales.** Relieve alto, clima frío con veranos secos y suelos poco fértiles en muchas zonas.
 - **Causas históricas y económicas.** El **éxodo rural** de los años cincuenta a setenta: la mecanización quitó trabajo en el campo, y la industria estaba en Madrid, Barcelona, Bilbao o Valencia. Se fueron sobre todo los jóvenes. ^1
 - Desde entonces hay **pocos nacimientos** y muchos mayores: mueren más personas de las que nacen. Guadalajara es un caso aparte: crece junto a Madrid por el Corredor del Henares, mientras el resto de la provincia está casi vacío.
@@ -202,7 +202,7 @@ j) (0,5 puntos) Saldo migratorio
 + 0.3 | Altas presiones y tiempo estable | altas/alta, estable/seco/despejado
 + 0.2 | Dato: 1013, giro o Azores | 1013/azores/horario/reloj
 ## f)
-- Las que salen de fuentes que no se agotan o se renuevan de forma natural: sol, viento, agua, biomasa, calor de la tierra y mareas. Contaminan poco al producir electricidad, pero dependen del tiempo. En España destacan la **eólica**, la solar y la hidráulica.
+- Las que salen de fuentes que no se agotan o se renuevan de forma natural: sol, viento, agua, biomasa, calor de la tierra y mareas. Contaminan poco al producir electricidad, pero algunas, como la solar y la eólica, dependen del tiempo que haga. En España destacan la **eólica**, la solar y la hidráulica.
 + 0.3 | Fuentes que no se agotan | agotan/inagotables/renuevan/inagotable
 + 0.2 | Ejemplos | eolica/solar/hidraulica/viento/sol
 ## g)
@@ -218,7 +218,7 @@ j) (0,5 puntos) Saldo migratorio
 + 0.3 | Cauce normalmente seco que lleva agua tras lluvias intensas | seco/ocasional/esporadico/intermitente, lluvias/llueve/torrencial/torrenciales/precipitaciones
 + 0.2 | Dónde se da o riesgo | mediterraneo/mediterranea/sureste/arido/inundaciones/inundacion/levante
 ## j)
-- Diferencia entre los que llegan a un lugar y los que se van en un periodo: **inmigrantes menos emigrantes**. Si es positivo, gana población. En España lo es desde finales del siglo XX, salvo entre 2010 y 2015 aproximadamente, por la crisis.
+- Diferencia entre los que llegan a un lugar y los que se van en un periodo: **inmigrantes menos emigrantes**. Si es positivo, llega más gente de la que se va; el total puede bajar igual si hay más muertes que nacimientos. En España lo es desde finales del siglo XX, salvo entre 2010 y 2015 aproximadamente, por la crisis.
 + 0.3 | Inmigración menos emigración | inmigrantes/inmigracion/llegan/entradas, emigrantes/emigracion/van/salidas
 + 0.2 | Qué significa que sea positivo o negativo, o ejemplo | positivo/negativo
 ! Definir con la propia palabra: «el turismo cultural es el turismo que hace cultura». Di qué es, qué lo distingue y dónde se da.
@@ -245,7 +245,7 @@ c) Aprovechamiento económico
 - Los acompañan el castaño, el fresno, el abedul y el tejo, y en el **sotobosque**, helechos, musgo y acebo.
 - **Landa.** Matorral denso de **brezo, tojo y retama**. Aparece donde se degradó el bosque o donde la altura no lo deja crecer.
 - **Prados.** Hierba verde todo el año, mantenida por la siega y el ganado.
-- **Especies introducidas.** El **pino** y el **eucalipto**, de crecimiento rápido. Ocupan mucho terreno en Galicia, Asturias y Cantabria. ^2
+- **Especies introducidas.** El **eucalipto** y pinos de fuera, como el de Monterrey, de crecimiento rápido. Ocupan mucho terreno en Galicia, Asturias y Cantabria. ^2
 + 0.4 | Bosque caducifolio: roble y haya, con sus características | roble/robles, haya/hayas, caducifolio/caducifolios/caduca
 + 0.2 | Landa y prados | landa/brezo/tojo, prados/pastizales/praderas
 + 0.2 | Pino y eucalipto | eucalipto/eucaliptos, pino/pinos
@@ -273,7 +273,7 @@ Saldo vegetativo por mil habitantes: 1, −11,28; 2, −11,17; 3, −10,15; 4, �
 : 2 | ~Zamora | 0.1
 : 3 | Lugo | 0.1
 : 4 | León | 0.1
-: 5 | ~Asturias/~Oviedo | 0.1
+: 5 | ~Asturias | 0.1
 : 6 | ~Palencia | 0.1
 : 7 | ~Ávila | 0.1
 : 8 | ~Soria | 0.1
@@ -302,11 +302,11 @@ Porcentaje de viviendas de menos de 30 m²: 1, 2,1; 2, 2,0; 3, 2,0; 4, 1,9; 5, 1
 > Agrupa en tres: grandes ciudades, costa turística y Galicia. Cada grupo tiene su causa.
 ## Las provincias
 - Casi todas son de costa. Las excepciones son Madrid y Orense.
-: 1 | ~Las Palmas/~Palmas/~Gran Canaria | 0.1
+: 1 | ~Las Palmas/~Palmas | 0.1
 : 2 | ~Gerona/~Girona | 0.1
-: 3 | ~Baleares/~Islas Baleares/~Illes Balears/~Mallorca | 0.1
+: 3 | ~Baleares/~Islas Baleares/~Illes Balears | 0.1
 : 4 | ~Madrid | 0.1
-: 5 | ~Santa Cruz de Tenerife/~Tenerife | 0.1
+: 5 | ~Santa Cruz de Tenerife | 0.1
 : 6 | ~Málaga | 0.1
 : 7 | ~Orense/~Ourense | 0.1
 : 8 | ~Barcelona | 0.1
@@ -444,7 +444,7 @@ j) (0,5 puntos) Tasa de paro
 + 0.3 | Superficie llana y alta coronada por caliza | llana/plana/llanura/horizontal, caliza/alta/elevada/elevado
 + 0.2 | Dónde: cuencas de la Meseta | meseta/duero/tajo/alcarria/torozos/cuenca/cuencas
 ## j)
-- Porcentaje de personas activas que no tienen trabajo y lo buscan: **parados / población activa × 100**. Los activos son los ocupados más los parados; quien no busca empleo no cuenta. En España la mide la **EPA** y es de las más altas de la Unión Europea, sobre todo entre los jóvenes y en el sur.
+- Porcentaje de personas activas que no tienen trabajo y lo buscan: **parados / población activa × 100**. Los activos son los ocupados más los parados. Quien ni trabaja ni busca empleo no cuenta. En España la mide la **EPA** y es de las más altas de la Unión Europea, sobre todo entre los jóvenes y en el sur.
 + 0.3 | Parados entre población activa, por cien | parados/desempleados/desempleadas/paro, activa/activos
 + 0.2 | Fuente o dato: EPA, jóvenes, sur | epa/jovenes/sur/andalucia/ine
 ! En la tasa de paro, dividir entre toda la población. Se divide entre la población activa.
@@ -480,7 +480,7 @@ c) Impacto climático de la actividad humana
 %a cadena [factory] Quemamos carbón, petróleo y gas > [thermometer-sun] Sube la temperatura > [snowflake] Menos nieve y glaciares > [droplets] Ríos más irregulares
 - **Causa.** Quemar **combustibles fósiles** aumenta los gases de efecto invernadero. El resultado es el **cambio climático**.
 - **En la montaña.** La nieve llega más tarde y dura menos. Los **glaciares** del Pirineo han perdido casi toda su superficie desde el siglo XIX. Las estaciones de esquí más bajas dependen de cañones de nieve, y los ríos llevan menos agua en primavera. ^2
-- **En el norte húmedo.** Veranos más cálidos, lluvias más **torrenciales** e inundaciones, y olas de calor donde antes no las había. ^3
+- **En el norte húmedo.** Veranos más cálidos, lluvias más **torrenciales** e inundaciones, y olas de calor más frecuentes e intensas. ^3
 - **Otros impactos.** Tala del bosque caducifolio, eucaliptos, incendios al final del invierno, erosión en pistas y laderas, contaminación de rías y presión de las urbanizaciones de segunda residencia.
 - **Qué se puede hacer.** Menos emisiones, bosques autóctonos, turismo de montaña que no dependa solo de la nieve y planes que no dejen construir en zonas inundables.
 + 0.3 | Causa: emisiones y cambio climático | emisiones/combustibles/gases/invernadero, climatico/calentamiento/calentando/calienta/clima/temperaturas
@@ -519,7 +519,7 @@ Porcentaje de superficie rural: 1, 98,5; 2, 98,5; 3, 97,9; 4, 97,7; 5, 97,4; 6, 
 + 0.3 | Dónde están y qué tienen en común | interior/meseta/castilla/aragon
 + 0.6 | Causas: éxodo rural, relieve, uso agrario, poca industria | exodo/emigracion/emigraron, montana/relieve/clima/agrario/agricola/forestal, densidad/industria/ciudades/urbana/urbano/ciudad/empleos/empleo/comunicaciones
 + 0.6 | Consecuencias sociales y económicas | despoblacion/envejecimiento, servicios/infraestructuras/conectividad/transporte/escuelas/colegios/sanidad/salud/comercios, turismo/inversion/inversiones/empleo/trabajadores/cultivos/coste/costes/renovables/paisaje
-! Decir que en estas provincias la mayoría vive del campo. El mapa habla de **territorio**: casi todos sus habitantes trabajan en los servicios.
+! Decir que en estas provincias la mayoría vive del campo. El mapa habla de **territorio**: la mayoría de quienes trabajan lo hacen en los servicios.
 
 # 2B | 2,5 | La población | Mapa: a qué provincias se muda más gente
 **Mapa 2.** A la vista del mapa «Provincias con mayor tasa de inmigración interprovincial, 2024», indique el nombre de las provincias numeradas y señale las posibles causas y qué consecuencias sociales y económicas se derivan de la distribución de este hecho. *Nota aclaratoria:* mapa que refleja los cambios de residencia entre provincias.
@@ -547,7 +547,7 @@ Llegadas desde otra provincia por cada mil habitantes: 1, 39,78; 2, 36,04; 3, 28
 - **Una razón de cálculo.** Es una **tasa**. En Soria, Teruel o Cuenca vive poca gente, y unos cientos de llegadas ya la disparan.
 - **Consecuencias donde llegan.** Más población, más **joven**, y más comercio. También suben los alquileres, se llenan colegios y centros de salud, y hay atascos. Algunos municipios se vuelven **ciudades dormitorio**.
 - **Consecuencias donde se van.** Las zonas rurales más alejadas siguen perdiendo jóvenes, y crecen los **desequilibrios** entre territorios.
-- **Cuidado con el dato.** Solo cuenta a quien **llega**. Para saber si una provincia gana gente hay que restar a quien se va: el saldo migratorio.
+- **Cuidado con el dato.** Solo cuenta a quien **llega**. Para saber si una provincia gana gente con estos traslados hay que restar a quien se va. Y para el total faltan los que llegan del extranjero, los nacimientos y las muertes.
 + 0.3 | Qué mide y dónde se concentra | madrid, llegan/llegadas/residencia/cambios/tasa/provincias
 + 0.6 | Causas: vivienda, cercanía a Madrid, empleo | vivienda/viviendas/alquiler/alquileres/pisos, empleo/trabajo/industria/turismo/logistica, comunicaciones/transporte/cercania/proximidad/tren
 + 0.6 | Consecuencias donde llegan y donde se van | rejuvenecimiento/rejuvenece/rejuvenecen/joven/jovenes/crecimiento/crecen/crece, servicios/congestion/precios/atascos/presion/colegios, despoblacion/desequilibrios/envejecimiento/envejecen/envejece/rurales/pierden/pierde/se vacian/vaciada
@@ -653,7 +653,7 @@ j) (0,5 puntos) Población inactiva
 + 0.3 | Organización de las Naciones Unidas: paz y cooperación entre países | naciones, paz/cooperacion/derechos/seguridad
 + 0.2 | Fecha, sede u organismos | 1945/york/unesco/oms/fao/unicef/guerra/1955
 ## d)
-- Manera de explotar una tierra que no es tuya: el dueño la cede y quien la trabaja le paga con **una parte de la cosecha**. Se distingue del **arrendamiento**, en el que se paga una cantidad fija de dinero. Fue muy común en España y hoy queda poca.
+- Manera de explotar una tierra que no es tuya: el dueño la cede y quien la trabaja le paga con **una parte de la cosecha**. Se distingue del **arrendamiento**, en el que se paga una cantidad fija, casi siempre en dinero. Fue muy común en España y hoy queda poca.
 + 0.3 | El dueño cede la tierra a cambio de parte de la cosecha | cosecha/producto/productos/produccion/beneficios, parte/porcentaje
 + 0.2 | Diferencia con el arrendamiento | arrendamiento/alquiler/dinero/tenencia/renta/propietario
 ## e)

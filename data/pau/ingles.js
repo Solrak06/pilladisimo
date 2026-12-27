@@ -71,8 +71,8 @@ Aquí van las frases donde están:
 - **c) think → wonder.** *Wonder* es preguntarse algo a uno mismo: *that made us wonder*. ^3
 - **d) just → only.** *After only two days*, después de solo dos días. ^4
 - **e) react → respond.** ^5
-: a) provides | gives/give | 0.2
-: b) noticed | saw/see | 0.2
+: a) provides | gives | 0.2
+: b) noticed | saw | 0.2
 : c) think | wonder | 0.2
 : d) just | only | 0.2
 : e) react | respond | 0.2
@@ -367,7 +367,7 @@ b) (1 punto) Why is King Alfred better remembered than Æthelstan?
 + 0.5 | Ideas: de Alfred se conserva una biografía de su época; la de Æthelstan se perdió | wrote/written/book/biography/writer/biographer, lost/disappeared/missing/no/not/survive
 + 0.5 | Frases tuyas, completas y correctas
 ! En b), contar solo lo de Alfred. La pregunta compara a dos: di también qué pasó con el libro del otro.
-! Copiar *married off into European royal families*. Son cinco palabras seguidas del texto.
+! Copiar *into European royal families*. Son cuatro palabras seguidas del texto.
 
 # 3 | 1 | Vocabulary | Find the words: famous, custom, manner, significant
 Find the words in the text that mean:

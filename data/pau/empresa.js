@@ -370,7 +370,7 @@ c.2) Explique qué diferencia existe entre el Periodo Medio de Maduración Econ�
 = $PMP=13{,}4$ €; $V_1=9380$ €; $q_2=950$ fundas; $V_2=12\,132{,}86$ €
 ## c.2)
 %a cadena [package] Compra: espera en el almacén > [factory] Fábrica: se convierte en ropa > [store] Venta: espera al cliente > [banknote] Cobro: vuelve el dinero
-- **Qué mide.** Los días que pasan desde que la empresa pone el dinero en comprar hasta que lo recupera al cobrar.
+- **Qué mide.** Los días que pasan desde que la empresa compra hasta que cobra lo que ha vendido. Es el **económico**; si se restan los días que tarda en pagar, sale el financiero.
 - **La fábrica de ropa** tiene **cuatro** tramos: aprovisionamiento, **fabricación**, venta y cobro. ^3
 - **El supermercado no fabrica.** Compra y vende lo mismo, así que solo cuentan el tiempo de **venta** y el de **cobro**, que casi siempre es cero porque se paga en caja. Por eso el suyo es mucho más corto.
 - **1) Los proveedores dan más plazo.** El económico **no cambia**: no incluye el pago a proveedores. Quien baja es el **financiero**, que es el económico menos el plazo de pago.
@@ -416,7 +416,7 @@ b.2) Usted está interesado en conocer la satisfacción y la eficiencia de los p
 : Aumento del envejecimiento | *Oportunidad ; Amenaza ; Fortaleza ; Debilidad | 0.2
 ## b.2)
 - **Encuesta.** Un cuestionario igual para muchas personas, en la propia *app* o por correo: «Del 1 al 10, ¿cuánto te ha ayudado?». Es barata y da **números**; mide bien la **satisfacción**.
-- **Experimentación.** Un grupo usa Mentara tres meses y otro no; se comparan sus pruebas de memoria antes y después. Sirve para la **eficiencia**: si la diferencia es clara, se debe al producto.
+- **Experimentación.** Un grupo usa Mentara tres meses y otro no; se comparan sus pruebas de memoria antes y después. Sirve para saber si funciona: si la diferencia es clara, se debe al producto. En rigor eso es la **eficacia**; la eficiencia lo compara además con lo que cuesta.
 - **También valen.** La **observación** (ver cómo usan la *app* y dónde se atascan) y la **entrevista** en profundidad o el grupo de discusión, que explican el porqué de las respuestas.
 + 0.5 | Primer método, explicado y aplicado | encuesta/encuestas/cuestionario/entrevista/entrevistas/observacion/experimentacion/experimento/panel/grupo
 + 0.5 | Segundo método, distinto y explicado | encuesta/encuestas/cuestionario/entrevista/entrevistas, observacion/experimentacion/experimento/panel/grupo/entrevista/entrevistas

@@ -199,6 +199,9 @@
     r(new RegExp('\\b(I|you|we|they|he|she|it|my \\w+) (have|has|had) (\\d+|[a-z]+teen|ten|eleven|twelve|twenty|thirty|forty) years(?: old)?\\b(?! of)', 'gi'), (...a) => `${a[1]} ${be(a[1], /had/i.test(a[2]))} ${a[3]} years old`, 'La edad va con *be*'); r(/\b(I|he|she|they|we) (?:have|has) (hungry|thirsty|cold|hot|afraid|sleepy|right)\b/gi, (...a) => `${a[1]} ${be(a[1])} ${a[2]}`, 'Hambre, sed, frío o razón van con *be*'); r(/\b(I) (born|was borned|am born|have born)\b/g, 'I was born', 'Nacer es *be born*, siempre en pasiva'); r(/\b(he|she) (born|was borned|is born)\b/gi, '$1 was born', 'Nacer es *be born*, siempre en pasiva');
     // el tiempo
     r(/\b(yesterday|last (?:night|week|month|year|summer|weekend)|(?:two|three|four|five|a few|some|many) (?:days|weeks|months|years) ago),? (I|you|we|they|he|she|it|my \w+)(?: (have|has|haven't|hasn't)|'ve) ([a-z]+)\b/gi, (...a) => { const v = es(a[4].toLowerCase(), 'pp'); return !v ? null : `${a[1]}${/,/.test(a[0]) ? ',' : ''} ${a[2]} ${/n't/.test(a[3] || '') ? `didn't ${v.b}` : past(v.b)}`; }, 'Si dices cuándo pasó, *past simple* y no *present perfect*');
+    const DE_AYER = 'Pasó y ya acabó: *past simple*', aPas = w => { const x = es(w, 'base') || es(w, 's'); return x && !es(w, 'past') && !/^(?:am|is|are|was|were|be|have|has|had|do|does|did|can|could|will|would|must|may|might|should)$/.test(w) ? past(x.b) : { am: 'was', is: 'was', are: 'were', has: 'had', have: 'had' }[w] || null; };
+    r(/\b(yesterday|last (?:night|week|month|year|summer|weekend|\w+day)|(?:two|three|four|five|six|a few|some|many|\d+) (?:days|weeks|months|years) ago),? (I|you|we|they|he|she|it|my \w+|the \w+) ([a-z]+)\b(?! (?:been|\w+ed)\b)/gi, (...a) => { const v = aPas(a[3].toLowerCase()); return v ? `${a[1]}${/,/.test(a[0]) ? ',' : ''} ${a[2]} ${v}` : null; }, DE_AYER);
+    r(/(^|[.!;,] |\b(?:and|but|because) )(I|you|we|they|he|she|my \w+) ([a-z]+)\b((?: (?!and\b|but\b|because\b|that\b|who\b|which\b|when\b|if\b|about\b|not\b|I\b|you\b|we\b|they\b|he\b|she\b|it\b)[a-z]+){1,6}? (?:yesterday|last (?:night|week|month|year|summer|weekend)|(?:two|three|four|five|six|a few|some|many|\d+) (?:days|weeks|months|years) ago))\b/gi, (...a) => { const M_ = a[4].trim().toLowerCase().split(' '), v = /^(?:have|has)$/i.test(a[3]) || M_.some((w, i) => (w === 'to' && es(M_[i + 1] || '', 'base') && !/^(?:school|work|bed|town|the|a|my)$/.test(M_[i + 1])) || (es(w, 'past') && !es(w, 'base'))) ? null : aPas(a[3].toLowerCase()); return v ? `${a[1]}${a[2]} ${v}${a[4]}` : null; }, DE_AYER);
     r(/\b(have|has|haven't|hasn't|'ve) ([a-z]+)\b([^.;?!,]{0,40}?\b(?:yesterday|ago|last (?:night|week|month|year|summer|weekend|\w+day)|in (?:1\d{3}|200\d|201\d))\b)/gi, (...a) => { const x = es(a[2].toLowerCase(), 'pp'); return !x || /since|than/.test(a[3]) || /^'ve/.test(a[1]) ? null : /n't/.test(a[1]) ? `didn't ${x.b}${a[3]}` : `${past(x.b)}${a[3]}`; }, 'Si dices cuándo pasó, *past simple* y no *present perfect*');
     r(new RegExp(`\\bsince (${NUM} ${UN})\\b(?! ago)`, 'gi'), 'for $1', '*For* + cuánto tiempo; *since* + el momento en que empezó'); r(new RegExp(`\\bduring (${NUM} ${UN})\\b`, 'gi'), 'for $1', 'Para decir cuánto dura, *for*; *during* va con un nombre: *during the summer*'); r(new RegExp(`\\b(I|you|we|they|he|she|it) (am|is|are|[a-z]+)\\b((?: [a-z]+){0,6}? (?:for (?:${NUM.slice(3)} (?:years?|months?)|since (?:(?:1[89]|20)\\d\\d|I was|last \\w+|\\w+day|(?:January|February|March|April|May|June|July|August|September|October|November|December))))\\b(?!\\w)(?! (?:every|each|in the summer))`, 'gi'), (...a) => { const w = a[2].toLowerCase(), b = /^(?:am|is|are)$/.test(w) ? 'be' : (es(w, 'past') ? null : (es(w, 'base') || es(w, 's') || {}).b); return !b || /^(?:have|has|had|do|does)$/.test(w) || /\b(?:every|will|was|were|had|have|has|did|going)\b/.test(a[3].replace(/since .*$/, '')) || antes(a, /^(?:do|does|did|can|could|will|would|should|may|might|must|if|when|let|make|to|have|has|had)$/) ? null : /^ [a-z]+ing\b/.test(a[3]) && b === 'be' ? `${a[1]} ${have(a[1])} been${a[3]}` : `${a[1]} ${have(a[1])} ${pp(b)}${a[3]}`; }, 'Empezó antes y sigue: *present perfect*');
     r(/\bif ([a-z]+|my \w+|the \w+) would have ([a-z]+)\b/gi, (...a) => (es(a[2].toLowerCase(), 'pp') || a[2] === 'been' ? `if ${a[1]} had ${a[2]}` : null), 'Detrás de *if* no va *would*: *past perfect*'); r(/\bif ([a-z]+|my \w+|the \w+) would (?!like\b)([a-z]+)\b/gi, (...a) => (es(a[2].toLowerCase(), 'base') ? `if ${a[1]} ${past(a[2].toLowerCase())}` : a[2].toLowerCase() === 'be' ? `if ${a[1]} were` : null), 'Detrás de *if* no va *would*: pasado simple'); r(/\bif (I|you|he|she|it|we|they) will ([a-z]+)\b/gi, (...a) => (es(a[2].toLowerCase(), 'base') || a[2] === 'be' ? `if ${a[1]} ${a[2] === 'be' ? be(a[1]) : /^(?:he|she|it)$/i.test(a[1]) ? s3(a[2]) : a[2]}` : null), 'Detrás de *if*, para el futuro, presente');
@@ -234,8 +237,115 @@
   const INI = /^(?:[\s:;,.\-–—¿¡?]+|(?:p[aá]sa(?:r|lo|la|me|rme|rla|rlo)?|how (?:do|would|can) (?:you|i) (?:say|write|put)|con dos (?:objetos|complementos)|c[aá]mbia(?:r|la)?|transforma(?:r)?|convi[eé]rte(?:la)?|convertir|pon(?:er|la|lo|me|erla|erlo|erme)?|di(?:me)?|haz(?:me)?|escribe|completa(?:r|s)?|rellena|reescrib(?:e|ir)|rewrite|rephrase|report|complete|turn|change|put|write|make|transform|convert|give|en|la|el|esta|esa|frases?|oraci[oó]n|voz|pasiva|activa|passive|active|voice|estilo|indirecto|reported|indirect|speech|style|siguiente|por favor|please|me|puedes|c[oó]mo|se|ser[ií]a|quedar[ií]a|qued(?:a|an)|pone|dice|qu[eé]|es|al|y|ingl[eé]s|cu[aá]l|tiempo|verbal|verbo|gap|hueco|usando|using|of|from|de|del|sentence|following|con|forma|correcta|entre|par[eé]ntesis|esto|fill in(?: the gaps?)?|(?:what|which) tense is|a(?= (?:la |voz |pasiva|activa|estilo))|(?:in)?to(?= (?:the )?(?:passive|active|reported|indirect))|in(?= (?:the )?(?:passive|active|reported|indirect|english))|into|the(?= (?:passive|active|reported|indirect|following|sentence|correct|verb|gap))|with(?= the correct)|the correct form(?: of the verb)?(?: in brackets)?)(?=[\s:;,.?"“«]|$))/i, FIN = /(?:[\s,;:.\-–—¿?(]+(?:(?:(?:p[aá]sa(?:la|lo)?|ponla|cambia) )?(?:a|en|to|in|into)(?: la| the)? )?(?:voz )?(?:pasiva|activa|passive|active)(?: voice)?|[\s,;:.\-–—¿?(]+(?:(?:p[aá]salo |ponlo )?(?:al?|en|to|in|into)(?: el)? )?(?:estilo indirecto|indirecto|(?:reported|indirect) (?:speech|style))|[\s,;:.\-–—¿?]+(?:en|in) (?:ingl[eé]s|english)|[\s,;:.\-–—¿?]+por favor|[\s,;:.\-–—¿?(]+(?:en )?qu[eé] tiempo(?: verbal)?(?: es| est[aá]| hay| tiene| usa)?|[\s,;:.\-–—¿?(]+cu[aá]l es (?:el|su) tiempo(?: verbal)?|[\s,;:.\-–—¿?(]+(?:what|which) tense(?: is (?:it|this))?|[\s:;,\-–—¿)]+|\s+\?)$/i;
   const ing2 = s => /\b(?:some|many|more|most|because|with|doesn't|always|never|should|would|could|will|students?|teachers?|the|an|is|are|was|were|am|i|you|he|she|it|they|we|have|has|had|to|of|in|my|his|her|this|that|people|do|does|did|don't|didn't|for|and|not|there|their|your|our)\b/i.test(s) && (s.match(EN) || []).length + s.toLowerCase().split(/[^a-záéíóúüñ']+/).filter(x => x.length > 2 && FORM.has(x)).length >= Math.max(1, s.split(' ').length / 5) && !/\b(?:el|la|los|las|una|unos|que|cual|como|por|para|con|pero|muy|esta|son|del|al|de|en|es|lo|si|se|le|y)\b/i.test(s) && s.split(' ').length >= 3;
   const corta = q => { let s = q.trim(); for (let i = 0; i < 24; i++) { const t = s.replace(INI, '').replace(FIN, ''); if (t === s) break; s = t; } const m = s.match(/^["“«]([^"“”«»]+)["”»]\s*[.?]*$/); return (m ? m[1] : s.replace(/^["“«]([^"“”«»]+)$/, '$1').replace(/^([^"“”«»]+)["”»]\s*[.?]*$/, '$1')).trim(); };
+  /* ---------- palabras para escribir: conectores y vocabulario de redacción, del castellano al inglés ---------- */
+  const DICC = {}; `sin embargo; no obstante = however; nevertheless = However, it is not that simple.
+aunque = although; though; even though = Although it was raining, we went out.
+a pesar de; pese a = despite; in spite of = Despite the rain, we went out.
+a pesar de que = even though; despite the fact that = Even though he was ill, he came.
+además = besides; moreover; in addition = Moreover, it is cheap.
+además de = as well as; in addition to = As well as being cheap, it is useful.
+por lo tanto; por tanto; por consiguiente = therefore; so = Therefore, we must act now.
+por eso; por esta razon = that is why; for this reason = That is why I disagree.
+como consecuencia; en consecuencia = as a result; as a consequence = As a result, many people lost their jobs.
+debido a; a causa de = because of; due to = The match was cancelled because of the rain.
+ya que; puesto que = since; as = Since it was late, we left.
+porque = because = I stayed because I was tired.
+en primer lugar; primero = firstly; first of all; to begin with = First of all, it is healthy.
+en segundo lugar = secondly = Secondly, it saves money.
+por ultimo; finalmente; al final = finally; lastly; in the end = In the end, she passed.
+en conclusion; para concluir; para terminar = in conclusion; to sum up = To sum up, social media can be useful.
+por un lado; por una parte = on the one hand = On the one hand, it is fast.
+por otro lado; por otra parte = on the other hand = On the other hand, it is expensive.
+en mi opinion; desde mi punto de vista = in my opinion; from my point of view = In my opinion, exams are necessary.
+creo que; pienso que; opino que = I think that; I believe that = I believe that everyone can learn.
+estoy de acuerdo = I agree = I agree with you.
+no estoy de acuerdo = I disagree; I don't agree = I don't agree with that idea.
+por ejemplo = for example; for instance = Some sports, for instance tennis, are expensive.
+como; tal como; tales como = such as; like = Animals such as dogs need company.
+es decir; o sea = that is; in other words = In other words, he refused.
+en cambio; por el contrario = instead; on the contrary; whereas = I like tea, whereas she prefers coffee.
+mientras que = whereas; while = He is tall, whereas his brother is short.
+mientras = while = While I was cooking, he called.
+mientras tanto = meanwhile = Meanwhile, the others waited.
+en vez de; en lugar de = instead of = Instead of driving, I walk.
+en cuanto; tan pronto como = as soon as = I will call you as soon as I arrive.
+hasta = until; till; up to = I worked until ten.
+desde = since; from = I have lived here since 2015.
+desde hace; durante = for; during = I have lived here for ten years.
+hoy en dia; actualmente = nowadays; currently = Nowadays, everybody has a phone.
+en general; por lo general = in general; generally = In general, people sleep less.
+sobre todo; especialmente = especially; above all = I like music, especially jazz.
+en realidad; de hecho = actually; in fact = Actually, I have never been there.
+quiza; quizas; tal vez; a lo mejor = perhaps; maybe = Perhaps he is right.
+al menos; por lo menos = at least = You should sleep at least eight hours.
+en otras palabras = in other words = In other words, it does not work.
+en resumen = to sum up; in short = In short, it is worth it.
+a menos que; a no ser que = unless = You will fail unless you study.
+siempre que; con tal de que = as long as; provided that = You can go as long as you phone me.
+para; para que = to; in order to; so that = I study in order to pass.
+cada vez mas = more and more = More and more people work from home.
+cuanto mas = the more = The more you read, the more you learn.
+la mayoria de = most; the majority of = Most teenagers have a phone.
+mucha gente = many people; a lot of people = Many people think so.
+la gente = people = People are worried.
+actual = current; present = The current situation is difficult.
+realmente; de verdad = really; actually = I really like it.
+asistir = to attend = Many students attended the class.
+ayudar = to help; to assist = She helped me.
+exito = success = The film was a success.
+fracaso = failure = The plan was a failure.
+ventaja = advantage = It has one advantage: it is free.
+desventaja; inconveniente = disadvantage; drawback = The main drawback is the price.
+medio ambiente = the environment = We must protect the environment.
+calentamiento global = global warming = Global warming is a serious problem.
+cambio climatico = climate change = Climate change affects everyone.
+redes sociales = social media; social networks = Social media can be addictive.
+desarrollo = development = The development of the country was slow.
+paro; desempleo = unemployment = Unemployment is falling.
+conocimiento; conocimientos = knowledge = Knowledge is power. (No tiene plural)
+consejo; consejos = advice; a piece of advice = She gave me some advice. (No tiene plural)
+investigacion = research = The research was useful. (No tiene plural)
+noticia; noticias = news; a piece of news = The news is good. (Va en singular)
+informacion = information = I need some information. (No tiene plural)
+deberes = homework = I have a lot of homework. (No tiene plural)
+viaje = trip; journey = The journey took five hours. (*Travel* es el verbo)
+trabajo = job; work = She has a new job. (*Work* no lleva *a*)
+soler; solia = used to; usually = I used to play football.
+darse cuenta = to realise = I realised I was wrong.
+echar de menos = to miss = I miss my friends.
+hacer ejercicio = to exercise; to do exercise = I do exercise twice a week.
+tener exito = to be successful; to succeed = She succeeded in her job.
+vale la pena; merece la pena = it is worth + -ing = It is worth reading.
+tener en cuenta = to take into account = We must take the cost into account.
+depender de = to depend on = It depends on the weather.
+estar acostumbrado a = to be used to + -ing = I am used to getting up early.
+tener ganas de = to look forward to + -ing; to feel like + -ing = I look forward to seeing you.
+lograr; conseguir = to achieve; to manage to = She managed to finish.
+aprovechar = to make the most of; to take advantage of = Make the most of your time.
+mejorar = to improve = I want to improve my English.
+empeorar = to get worse; to worsen = Things got worse.
+aumentar = to increase; to rise = Prices are rising.
+disminuir; reducir = to decrease; to reduce = We should reduce waste.
+gastar = to spend (dinero, tiempo); to waste (malgastar) = I spend a lot of money on clothes.
+ahorrar = to save = I am saving money for a trip.
+aprobar = to pass = I passed the exam.
+suspender = to fail = He failed the exam.
+carrera = degree (de universidad); race (deporte); career (profesión) = She has a degree in Physics.`.split('\n').forEach(l => { const [k, v, e] = l.split(' = '); k.split('; ').forEach(x => { DICC[x.normalize('NFD').replace(/[\u0300-\u036f]/g, '')] = [x, v.split('; '), e]; }); });
+  const F_W = [{ t: 'Inglés: escribir', u: '#/m/ingles/writing' }];
+  function palabra(q, n) {
+    const x = n.replace(/[¿?¡!«»"“”*.,:;]/g, ' ').replace(/\s+/g, ' ').trim(), m = x.match(/^(?:como (?:se )?(?:dice|digo|diria|traduce|traduzco|escribe|pongo) (?:en ingles )?(.+?)(?: en ingles| al ingles)?|(?:traduce|traduceme|traducir|traduccion)(?: de)? (?:al ingles )?(.+?)(?: al ingles| en ingles)?|(.+?) en ingles|que es (.+) en ingles|sinonimos? de (.+?) en ingles)$/); if (!m || !/\bingles\b/.test(x)) return null; const w = (m[1] || m[2] || m[3] || m[4] || m[5]).replace(/^(?:la palabra|el conector|la expresion|sinonimos? de|que es|como se dice)\s+/, '').trim(), d = DICC[w] || DICC[w.replace(/^(?:el|la|los|las|un|una) /, '')]; if (d) { const [e, nota] = d[2].split(' ('); return { h: `<p>«${esc(w)}» es ${d[1].map((y, i) => `${i ? (i === d[1].length - 1 ? ' o ' : ', ') : ''}<b>${esc(y)}</b>`).join('')}.</p><p><i>${esc(e)}</i>${nota ? ` ${nota.replace(/\)$/, '').replace(/\*([^*]+)\*/g, '<i>$1</i>')}.` : ''}</p>`, fuentes: F_W }; }
+    return null;
+  }
+  // «una redacción sobre las redes sociales»: por dónde ir y con qué palabras, sin escribirla
+  const TEMAS_W = [[/redes sociales|social (?:media|networks?)|instagram|tiktok|movil(?:es)?|phones?|internet/, 'redes sociales y móvil', 'to post, publicar; to share, compartir; screen time, tiempo de pantalla; addictive, adictivo; privacy, privacidad; fake news, noticias falsas; to keep in touch, seguir en contacto; cyberbullying, ciberacoso'], [/medio ambiente|environment|cambio climatico|climate|contaminacion|pollution|reciclar|recycling|plastico/, 'medio ambiente', 'climate change, cambio climático; to recycle, reciclar; waste, residuos; renewable energy, energía renovable; to reduce, reducir; single-use plastic, plástico de un solo uso; endangered species, especies en peligro; carbon footprint, huella de carbono'], [/viaj|travel|turismo|tourism|vacaciones|holidays?/, 'viajes y turismo', 'trip, viaje corto; abroad, en el extranjero; to broaden your mind, abrir la mente; crowded, lleno de gente; accommodation, alojamiento; local culture, cultura local; low-cost flight, vuelo barato; mass tourism, turismo masivo'], [/deporte|sports?|ejercicio|salud|health|comida|food/, 'salud y deporte', 'to keep fit, estar en forma; healthy habits, hábitos sanos; balanced diet, dieta equilibrada; team sport, deporte de equipo; junk food, comida basura; to work out, entrenar; stress, estrés; mental health, salud mental'], [/tecnologia|technology|inteligencia artificial|artificial intelligence|\bai\b|\bia\b|robots?/, 'tecnología', 'device, aparato; to replace, sustituir; to rely on, depender de; skill, habilidad; useful, útil; harmful, dañino; privacy, privacidad; to make life easier, hacer la vida más fácil'], [/estudi|school|instituto|universidad|university|educacion|education|examen|exams?|idiomas|languages?/, 'estudios e idiomas', 'degree, carrera; to pass, aprobar; to fail, suspender; subject, asignatura; knowledge, conocimiento; skills, habilidades; to improve, mejorar; mother tongue, lengua materna'], [/trabajo|jobs?|work|dinero|money|consum|shopping|compras/, 'trabajo y dinero', 'part-time job, trabajo a media jornada; salary, sueldo; to earn, ganar; to save, ahorrar; to spend, gastar; unemployment, paro; to afford, poder permitirse; second-hand clothes, ropa de segunda mano']];
+  function redaccion(q, n, ing) {
+    const m = n.replace(/[¿?¡!«»"“”*]/g, ' ').match(/\b(?:redaccion|essay|composition|composicion|writing|texto argumentativo|texto de opinion)\b.{0,60}?\b(?:sobre|acerca de|about|on)\b (.{4,90})$/); if (!m || /\bcomo (?:se )?(?:hace|hago|escrib|redact|empiez)/.test(n)) return null; const tema = m[1].replace(/\b(?:en ingles|in english|de \d+ palabras|con \d+ palabras|\d+ palabras|\d+ words)\b/g, '').replace(/[.\s]+$/, '').trim(), t = TEMAS_W.find(x => x[0].test(tema)), pal = (n.match(/(\d{2,3}) ?(?:-|a|y|to)? ?(\d{2,3})? (?:palabras|words)/) || []), N = pal[1] ? +pal[1] : 0; if (!ing) return { h: `<p>La redacción la escribes tú, pero te dejo el armazón para «${esc(tema)}»${N ? `, con unas ${N} palabras` : ''}:</p><ol><li><b>Tu tesis</b>, en una frase: qué opinas, no de qué trata.</li><li><b>Un argumento de peso</b>, con su porqué: una causa, un dato que conozcas o un ejemplo de hoy.</li><li><b>Otro distinto</b>: si el primero habla de una persona, que este hable de la sociedad.</li><li><b>Lo que diría quien piensa lo contrario</b>, y por qué no te convence.</li><li><b>Cierre</b>: la tesis con otras palabras y lo que se podría hacer.</li></ol><p>${N ? `Son unas ${Math.max(20, Math.round(N / 5 / 5) * 5)} palabras por parte. ` : ''}Al acabar, comprueba que cada párrafo defiende la tesis.</p>`, fuentes: [{ t: 'Lengua: el texto argumentativo', u: '#/m/lengua/texto-argumentativo' }], sigue: ['Conectores para opinar', 'Partes de un texto argumentativo'] };
+    return { h: `<p>La redacción la escribes tú. Este es el armazón para «${esc(tema)}»${N ? `, con unas ${N} palabras` : ''}:</p><ol><li><b>Introduction</b>: presenta el tema y di tu postura. <i>Nowadays, … In my opinion, …</i></li><li><b>Primer argumento</b>, con un ejemplo. <i>First of all, … For instance, …</i></li><li><b>Segundo argumento, o la otra cara</b>. <i>On the other hand, … However, …</i></li><li><b>Conclusion</b>: tu idea con otras palabras. <i>To sum up, …</i></li></ol>${t ? `<p>Palabras para ${t[1]}:</p><ul>${t[2].split('; ').map(x => { const i = x.indexOf(', '); return `<li><b>${x.slice(0, i)}</b>: ${x.slice(i + 2)}</li>`; }).join('')}</ul>` : ''}<p>Cuando la tengas, pégala aquí con «corrige:» delante y te digo los fallos que vea.</p>`, fuentes: F_W, sigue: ['Conectores en inglés', 'Cómo se escribe un for and against essay'] };
+  }
+
   function responde(q0, n, H) {
-    let q = q0.replace(/\s+/g, ' ').trim().replace(/^[a-h][).]\s+/, '').replace(/^\(?\d(?:[.,]\d+)? (?:puntos?|points?|marks?)\)?:?\s*/i, ''); if (q.length < 4000 && /\b(?:corrige|corrigeme|corregir|correct|correg\w+|es correct[oa]|esta bien|mistakes?|errores|fallos?)\b/.test(n)) { const c = q.replace(/^[\s¿¡]*(?:(?:me )?(?:puedes|podr[ií]as)(?: me)? )?(?:corr[ií]ge(?:me|la|lo)?|corregir(?:me|la|lo)?|correct|es correct[oa]|est[aá] bien (?:dicho|escrito|escrita|dicha)?|(?:busca|find|encuentra|dime|qu[eé]) (?:los |the |hay )?(?:errores|fallos|mistakes))\b\s*(?:(?:en|in|de|the|mi|my|esta|este|la|el|this|si|decir|escribir) )*(?:frase|texto|oraci[oó]n|redacci[oó]n|essay|writing|text|sentence|ingl[eé]s|english)?\s*[:,.\-–—]?\s*/i, '').replace(/[,\s]*(?:¿?\s*(?:es correct[oa]|est[aá] bien(?: dicho| escrito)?|corr[ií]ge(?:lo|la|me)?|tiene (?:errores|fallos)|is (?:it|this) correct))\s*\?*\s*$/i, '').replace(/^["“«](.+)["”»]\s*\??$/, '$1').trim(); if (c !== q && ing2(c)) return corrige(c); } if (q.length > 420 || !/[a-z]/i.test(q)) return null; const ing_ = s => (s.match(EN) || []).length + s.toLowerCase().split(/[^a-záéíóúüñ']+/).filter(x => x.length > 3 && FORM.has(x)).length >= Math.max(1, Math.min(3, s.split(' ').length / 5)) && !/\b(?:el|la|los|las|una|unos|que|cual|como|por|para|con|pero|muy|esta|son|del|al|de|en|es|lo|si|se|le|y)\b/i.test(s.replace(/"[^"]*"/g, '')) && s.split(' ').length >= 3;
+    if (q0.length < 300 && !/frances|aleman|italiano|portugues|catalan|valenciano|gallego|euskera|latin\b/.test(n)) { const w = palabra(q0, n) || redaccion(q0, n, /ingles|english|essay|writing|\babout\b/.test(n) || !!(H && H.mias && H.mias[0] === 'ingles')); if (w) return w; }
+    let q = q0.replace(/\s+/g, ' ').trim().replace(/^[a-h][).]\s+/, '').replace(/^\(?\d(?:[.,]\d+)? (?:puntos?|points?|marks?)\)?:?\s*/i, ''); if (q.length < 4000 && /\b(?:corrige|corrigeme|corregir|correct|correg\w+|es correct[oa]|esta bien|mistakes?|errores|fallos?)\b/.test(n)) { const c = q.replace(/^[\s¿¡]*(?:(?:me )?(?:puedes|podr[ií]as)(?: me)? )?(?:corr[ií]ge(?:me|la|lo)?|corregir(?:me|la|lo)?|correct|es correct[oa]|est[aá] bien (?:dicho|escrito|escrita|dicha)?|(?:busca|find|encuentra|dime|qu[eé]) (?:los |the |hay )?(?:errores|fallos|mistakes))\b\s*(?:(?:en|in|de|the|mi|my|esta|este|la|el|this|si|decir|escribir) )*(?:(?:frase|texto|oraci[oó]n|redacci[oó]n|essay|writing|text|sentence)(?: (?:en |de |in )?(?:ingl[eé]s|english))?|ingl[eé]s|english)?\s*[:,.\-–—]?\s*/i, '').replace(/[,\s]*(?:¿?\s*(?:es correct[oa]|est[aá] bien(?: dicho| escrito)?|corr[ií]ge(?:lo|la|me)?|tiene (?:errores|fallos)|is (?:it|this) correct))\s*\?*\s*$/i, '').replace(/^["“«](.+)["”»]\s*\??$/, '$1').trim(); if (c !== q && ing2(c)) return corrige(c); } if (q.length > 420 || !/[a-z]/i.test(q)) return null; const ing_ = s => (s.match(EN) || []).length + s.toLowerCase().split(/[^a-záéíóúüñ']+/).filter(x => x.length > 3 && FORM.has(x)).length >= Math.max(1, Math.min(3, s.split(' ').length / 5)) && !/\b(?:el|la|los|las|una|unos|que|cual|como|por|para|con|pero|muy|esta|son|del|al|de|en|es|lo|si|se|le|y)\b/i.test(s.replace(/"[^"]*"/g, '')) && s.split(' ').length >= 3;
     const ar = q.match(/^(.+?)\s*(?:[—–→>]|\s-|\/)\s*([A-Z][^—–"“«]*?)\s*(?:…|\.{3,}|_{2,}|\.\.)\s*$/); if (ar && !/\([a-z ]+\)/i.test(q)) { const f = ar[1].replace(/^\s*(?:rewrite|rephrase|reescribe|transforma|completa|cambia)\s*[:,-]?\s*/i, '').trim(), p = limpia(ar[2]), z = p.toLowerCase(); if (ing_(f)) { const v = /["“«]/.test(f) && z.match(/^(.+?) (told|asked|suggested|offered|said|ordered|wanted to know)(?: (.+))?$/); if (v) { const di_ = f.match(/["“«][^"“”«»]+["”»]/)[0], fu = f.replace(di_, ' ').replace(/\s+/g, ' ').match(/ to (?:the \w+|my \w+|his \w+|her \w+|me|him|us|them|[A-Z]\w+)\b/); return indirecto(`${di_} ${p.split(' ').slice(0, v[1].split(' ').length).join(' ')} ${v[2]} ${v[3] || (fu ? fu[0].slice(4) : '')}`); } const K = /\bsuch\b/.test(z) ? 'such' : /^i wish/.test(z) ? 'wish' : /^unless\b/.test(z) ? 'unless' : /^if\b/.test(z) || /\b(?:would|could|might)\b/.test(z) ? 'if' : /^in spite of/.test(z) ? 'in spite of' : /^(?:although|despite|even though)/.test(z) ? z.match(/^(?:although|despite|even though)/)[0] : /\btoo \w+ (?:for .+ )?to\b/.test(limpia(f)) ? 'enough' : /\benough to\b/.test(limpia(f)) ? 'too' : / than /.test(f) ? 'not as' : /\bused to\b/.test(z) ? 'used to' : /\bdo not\b|\bneed not\b/.test(z) ? "don't have to" : /\b(?:have|has) not\b/.test(z) ? "haven't" : /\b(?:have|has)\b/.test(z) ? 'has' : ''; const x = K ? reescribe(f, K) : null; if (x) return x; const y = aPasiva(f); if (y && z.split(' ')[0] === (y.h.match(/<b>(?:The |A |An )?/) && y.h.replace(/^<p><b>/, '').split(' ')[0].toLowerCase())) return y; } }
     let s, r = null, m; if (/["“«][^"“”«»]+["”»]/.test(q)) q = q.replace(/(["”»].*?\b(?:said|asked|told)\b[^.]*)[.,]?\s+(?:he|she|they|i|we|[a-z]+) (?:said|told \w+|asked(?: \w+)?)(?: that| if)?\s*(?:\.{2,}|…|_+)\s*$/i, '$1');
     if (/_{2,}|\.{3,}|…|\[\s*\]/.test(q) && /\(\s*(?:(?:not|never|always|already|just|still|ever|usually|often)\s*[\/,]?\s*)?[a-z]+(?:\s*[\/,]?\s*(?:not|never|always|already|just|still|ever|usually|often))?\s*\)/i.test(q)) { s = corta(q); if (ing_(s.replace(/_+|\.{3,}|…/g, ''))) r = hueco(s); if (r) return r; }
@@ -249,5 +359,5 @@
     if (/que tiempo|cual es el tiempo|tiempo verbal|what tense|which tense|en que tiempo/.test(n) && !/pide|se usa|uso|futuro\?|latin|frances|hace/.test(n)) { s = corta(q).replace(/[¿?]/g, '').trim(); if (ing_(s)) return tiempo(s); }
     return null;
   }
-  const API = { responde, corrige, nota, IRR, aPasiva, aActiva, indirecto, reescribe, hueco, tiempo, limpia, grupo, sujeto, formas: { past, pp, ing, s3 } }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.INGLES = API;
+  const API = { responde, palabra, corrige, nota, IRR, aPasiva, aActiva, indirecto, reescribe, hueco, tiempo, limpia, grupo, sujeto, formas: { past, pp, ing, s3 } }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.INGLES = API;
 })(typeof window !== 'undefined' ? window : globalThis);

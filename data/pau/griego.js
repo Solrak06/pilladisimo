@@ -10,7 +10,7 @@ c) (1 punto) Analice sintácticamente: ἔστι δὲ στενὸν καὶ κ�
 *En b) hay que dar género, número y caso de los nombres, con su nominativo; y persona, número, tiempo, modo y voz de los verbos, con su primera persona. La traducción va aquí frase por frase.*
 ~ Traducir paso a paso | traduccion-griega sintaxis-griega subordinadas-griegas analisis-griego
 %s version ὑψηλὸν δὲ οὕτως ὥστε ἡ κορυφὴ αὐτοῦ ἀόρατός ἐστιν | 1 ambar atributo: alto | 3 lila adverbio: tan | 4 naranja consecutiva: que | 5-6 azul sujeto: su cima | 7 cian genitivo: de él | 8 verde atributo: invisible | 9 rojo verbo: es | 2 gris partícula: y | = 2 3 1 4 5 9 8
-> El verbo es siempre el mismo, **εἰμί**, «ser». Así que busca dos cosas en cada frase: quién es, y cómo es.
+> El verbo es casi siempre el mismo, **εἰμί**, «ser»; el otro es καλοῦνται, de καλέω, «llamar». Así que busca dos cosas en cada frase: quién es, y cómo es.
 ## a) i) τούτῳ τῷ ὄρει… Ἄτλας
 %a version τούτῳ τῷ ὄρει ὄνομά ἐστι Ἄτλας | 5 rojo verbo: es, hay | 4 azul sujeto: el nombre | 6 ambar atributo: Atlas | 1-3 lila dativo posesivo: de este monte | = 4 1 5 6
 - **El verbo:** ἐστι, «es» o «hay». **El sujeto:** ὄνομα, «nombre», neutro. ^2
@@ -47,7 +47,7 @@ c) (1 punto) Analice sintácticamente: ἔστι δὲ στενὸν καὶ κ�
 ## b)
 - **τούτῳ**: dativo singular **neutro** del demostrativo οὗτος, αὕτη, τοῦτο. Va con ὄρει, que es neutro.
 - **κυκλοτερές**: nominativo singular neutro de κυκλοτερής, -ές. Es atributo.
-- **ἐστιν**: 3.ª del singular del presente de indicativo de **εἰμί**.
+- **ἐστιν**: 3.ª del singular del presente de indicativo, en activa, de **εἰμί**.
 - **ὄρους**: genitivo singular de **ὄρος, -ους, τό**, neutro. Acaba en -ους, pero no es un acusativo plural: es de la tercera, en -σ.
 - **καλοῦνται**: 3.ª del plural del presente de indicativo, medio-pasiva, de **καλέω**.
 : τούτῳ | Dativo singular masculino ; *Dativo singular neutro ; Genitivo singular neutro | 0.2
@@ -77,7 +77,7 @@ c) (1 punto) Analice sintácticamente: ὁ περιγενόμενος ἐν το
 *En b) hay que dar género, número y caso de los nombres, con su nominativo; y persona, número, tiempo, modo y voz de los verbos, con su primera persona. La traducción va aquí frase por frase.*
 ~ Traducir paso a paso | traduccion-griega participios-griegos particulas-griegas analisis-griego
 %s version ὁ περιγενόμενος ἐν τούτοις παισὶ ἔνδοξός ἐστι | 7 rojo verbo: es | 1-2 azul participio, sujeto: el que vence | 6 ambar atributo: famoso | 3-5 cian lugar: entre estos niños | = 1 7 6 3
-> Una frase muy larga con **un solo verbo** principal: διακαρτεροῦσιν. Todo lo demás son participios y complementos con preposición.
+> Una frase muy larga con solo **dos verbos** principales: διακαρτεροῦσιν y, al final, ἐστι. Casi todo lo demás son participios y complementos con preposición.
 ## a) i) οἱ παῖδες… διακαρτεροῦσιν ἱλαροί
 %a version οἱ παῖδες παρὰ τοῖς Λακεδαιμονίοις πολλάκις διακαρτεροῦσιν ἱλαροί | 7 rojo verbo: aguantan | 1-2 azul sujeto: los niños | 3-5 cian παρά + dativo: entre los lacedemonios | 8 ambar predicativo: contentos | 6 lila adverbio: muchas veces | = 1 3 7 6 8
 - El esqueleto de la frase, sin lo del medio.
@@ -181,7 +181,7 @@ Mencione el nombre de una heroína trágica y comente el argumento de la tragedi
 - **El choque.** Antígona lo entierra. Sabe que le cuesta la vida, pero hay leyes de los dioses más antiguas que las de un rey. Su hermana Ismene no se atreve a ayudarla. ^3
 - **La caída.** Creonte la condena a morir encerrada en una cueva. El adivino Tiresias le avisa de que ofende a los dioses. Cuando cede, es tarde: Antígona se ha ahorcado.
 - **El final.** **Hemón**, su prometido e hijo de Creonte, se mata a su lado; y su madre, Eurídice, al saberlo. El rey se queda solo.
-- **De qué trata.** La ley de la familia y de los dioses contra la ley de la ciudad. Los dos creen tener razón, y ninguno cede: esa soberbia es la ***hybris***. ^4
+- **De qué trata.** La ley de la familia y de los dioses contra la ley de la ciudad. Los dos creen tener razón y ninguno escucha: Creonte cede, pero demasiado tarde. Esa soberbia es la ***hybris***. ^4
 - **Otras que valen:** *Medea*, *Electra*, *Ifigenia*, *Fedra* en el *Hipólito*, *Hécuba*, *Clitemnestra* en el *Agamenón*.
 + 0.5 | Heroína, obra y autor | antigona/medea/electra/ifigenia/fedra/hecuba/clitemnestra/alcestis/helena/andromaca/casandra, sofocles/euripides/esquilo
 + 0.8 | El argumento, con el conflicto | creonte/jason/hermano/hermanos/hijos/agamenon/egisto/hipolito/sacrificio/menelao, entierra/enterrar/entierro/mata/venganza/sacrificar/muere/sepultura/vengarse
@@ -389,7 +389,7 @@ Busque en el texto B palabras relacionadas etimológicamente con las siguientes 
 Comente lo que sepa sobre la figura de Homero y sobre una de las obras que se le atribuyen.
 ~ Homero | literatura-griega odisea-lirica
 %s dib 100 56 | caja m 50 46 100 20 cielo & ico t 6 28 5 rojo flame Troya & ico ci 22 28 5 naranja eye el cíclope & ico c 38 28 5 rosa piggy-bank Circe & ico s 54 28 5 lila music sirenas & ico k 70 28 5 verde palmtree Calipso & ico i 92 28 6 ambar house Ítaca & fig b 6 46 11 tierra barco | mueve b 22 46 | mueve b 38 46 | mueve b 54 46 | mueve b 70 46 | mueve b 92 46
-> Dos partes, un punto cada una. La *Ilíada* ya sale resuelta en el examen de junio; aquí va la otra, la **Odisea**.
+> Dos partes que pesan casi lo mismo: el autor y la obra. La *Ilíada* ya sale resuelta en el examen de junio; aquí va la otra, la **Odisea**.
 - **Quién fue Homero.** Casi no se sabe nada seguro. Los griegos lo situaban en Jonia, en la costa de Asia Menor, hacia el siglo **VIII a. C.**, y lo imaginaban **ciego**.
 - **La cuestión homérica.** Desde el siglo XVIII se discute si existió, si un solo poeta compuso las dos obras o si juntan cantos de muchos.
 - **Cómo nacieron.** Son poesía **oral**: los **aedos** las cantaban de memoria, en **hexámetros**, con **epítetos** y **fórmulas** que se repiten. Se fijaron por escrito después.

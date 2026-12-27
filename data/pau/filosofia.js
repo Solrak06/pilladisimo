@@ -53,7 +53,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 + 0.4 | Natalidad frente a mortalidad; empezar algo nuevo | nuevo/comenzar/empezar/iniciativa/comienzo, mortalidad/muerte
 ## b)
 - Se puede comparar con **Marx**. Los dos piensan la vida activa, no la contemplación, y los dos denuncian una sociedad que reduce a las personas a producir.
-- **Diferencia 1, lo propio del ser humano.** Para Marx es el **trabajo**: al transformar la naturaleza nos hacemos a nosotros mismos, y el capitalismo nos **aliena** porque nos lo quita. Para Arendt, el trabajo no basta: lo más humano es la acción, hablar y decidir con otros.
+- **Diferencia 1, lo propio del ser humano.** Para Marx es el **trabajo**: al transformar la naturaleza nos hacemos a nosotros mismos, y el capitalismo nos **aliena** porque lo que hacemos deja de ser nuestro: ni la tarea ni el producto dependen de nosotros. Para Arendt, el trabajo no basta: lo más humano es la acción, hablar y decidir con otros.
 - **Diferencia 2, cómo cambia la historia.** Marx la explica por la economía y la **lucha de clases**, que empuja hacia un final. Arendt desconfía de eso: si cada nacimiento puede empezar algo imprevisto, la historia no tiene un guion escrito.
 - **Diferencia 3, la política.** En Marx, la política es parte de la superestructura, y en la sociedad sin clases el Estado desaparece. En Arendt es un fin en sí misma: el espacio donde somos libres.
 - **Valoración propia.** Marx recuerda que sin pan y sin techo es difícil participar; Arendt, que con pan y techo todavía falta la libertad de decidir juntos.
@@ -138,7 +138,7 @@ Exponga el problema del ser humano en un autor, autora o corriente filosófica d
 ## La respuesta
 - **Problema.** ¿Hay una naturaleza humana que nos diga cómo ser? ¿Y una naturaleza femenina? Simone de Beauvoir (1908-1986) contesta que no desde el **existencialismo**.
 - **Punto de partida.** «La **existencia** precede a la esencia»: no nacemos con un modelo hecho; nos hacemos eligiendo. Cada persona es **libre** y es un **proyecto**, algo que se lanza hacia adelante.
-- **Lo que añade a Sartre: la situación.** No todo el mundo elige desde el mismo sitio. La educación, el dinero, la ley o el cuerpo abren o cierran puertas. La libertad es real, pero está **situada**.
+- **Lo que ella pone en primer plano: la situación.** Sartre ya decía que elegimos en unas circunstancias. Beauvoir muestra cuánto pesan: no todo el mundo elige desde el mismo sitio. La educación, el dinero, la ley o el cuerpo abren o cierran puertas. La libertad es real, pero está **situada**.
 - **La mujer como «lo Otro».** En *El segundo sexo* (1949) muestra que la cultura ha tomado al varón como lo humano sin más. ^0
 - A la mujer la ha definido por comparación con él, como **lo Otro**. ^1
 - **«No se nace mujer: se llega a serlo».** La biología no fija un destino. Lo que llamamos «femenino» se aprende: juegos, cuentos, gestos, tareas. Lo que se ha aprendido se puede cambiar.
@@ -208,7 +208,7 @@ Explique de forma completa la **armonía entre razón y fe** en Tomás de Aquino
 - **Dos caminos distintos.** La **filosofía** usa la razón y parte de los sentidos. ^0
 - La **teología** parte de lo **revelado** y se apoya en la fe. ^1
 - **Tres tipos de verdad.** Unas son solo de la **razón**, como la física. Otras, solo de la **fe**, como la Trinidad: superan a la razón, pero no la contradicen. Y hay una zona común, los **preámbulos de la fe**, a los que se llega por las dos vías: que Dios existe o que el alma es inmortal. ^2
-- **Se ayudan.** La razón ordena la fe, la defiende y prueba los preámbulos con las **cinco vías**, que parten de lo que vemos (el movimiento, las causas) y llegan a Dios. La fe orienta a la razón: si la razón llega a algo contrario a lo revelado, se ha equivocado y debe revisar sus pasos.
+- **Se ayudan.** La razón ordena la fe, la defiende y prueba los preámbulos. El principal, que Dios existe, con las **cinco vías**, que parten de lo que vemos: el movimiento, las causas. La fe orienta a la razón: si la razón llega a algo contrario a lo revelado, se ha equivocado y debe revisar sus pasos.
 - **Comparación.** Agustín no separaba bien las dos; Ockham las separará del todo. Tomás les da **autonomía** sin romperlas, aunque la última palabra es de la fe.
 + 0.4 | Dos fuentes de conocimiento distintas y autónomas | razon/filosofia, fe/revelacion/teologia
 + 0.4 | Zona común: preámbulos de la fe y cinco vías | preambulos/comun/vias/existencia
@@ -355,7 +355,7 @@ Exponga el problema de Dios en un autor, autora o corriente filosófica de la é
 - **El punto de partida.** Examina sus ideas. Unas vienen de fuera, otras las inventa, y otras son **innatas**. Entre estas hay una especial: la de un ser **infinito** y perfecto.
 - **Primera prueba, por la causa de la idea.** Yo soy finito y dudo, así que no he podido crear la idea de lo infinito. Tiene que haberla puesto en mí un ser infinito.
 - **Segunda prueba, por la causa de mi ser.** Si me hubiera creado yo, me habría dado todas las perfecciones. Dependo de otro ser que las tiene.
-- **Tercera prueba, el argumento ontológico.** La existencia va incluida en la idea de un ser perfecto, igual que en la del triángulo va que sus ángulos suman dos rectos. Lo tomó de Anselmo.
+- **Tercera prueba, el argumento ontológico.** La existencia va incluida en la idea de un ser perfecto, igual que en la del triángulo va que sus ángulos suman dos rectos. Anselmo ya había usado uno parecido en el siglo XI.
 - **Para qué sirve.** Dios es perfecto, y engañar es una imperfección: luego **no me engaña**. Lo que percibo con claridad y distinción es verdadero. ^2
 - Y el mundo de los cuerpos, la sustancia **extensa**, existe. ^3
 - **Críticas.** Se le acusó de un **círculo**: usa la claridad para probar a Dios y a Dios para garantizar la claridad. **Hume** negó que hubiera ideas innatas. **Kant** respondió que existir no es una propiedad: cien monedas pensadas no tienen ni una menos que cien reales, pero no puedes gastarlas.
@@ -457,7 +457,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - Se puede comparar con **Hume**, que se hace la misma pregunta: ¿cómo distinguir una idea buena de una falsa?
 - **En qué coinciden.** Los dos empiezan por lo que hay en la **mente** y los dos quieren una regla para no equivocarse.
 - **Diferencia 1, el criterio.** Descartes mira la idea **por dentro**: si es clara y distinta, vale. Hume pregunta **de dónde viene**: una idea solo es legítima si procede de una **impresión**, de algo sentido.
-- **Diferencia 2, el resultado.** Para Descartes, la razón puede conocer el yo, Dios y el mundo sin contar con los sentidos. Hume aplica su criterio a ese «yo que piensa» y no encuentra ninguna impresión de él: solo un **haz de percepciones** que cambian.
+- **Diferencia 2, el resultado.** Para Descartes, la razón llega sola al yo y a Dios, y Dios garantiza que el mundo que sentimos existe. Hume aplica su criterio a ese «yo que piensa» y no encuentra ninguna impresión de él: solo un **haz de percepciones** que cambian.
 - **Una objeción de su época.** Arnauld le señaló un **círculo**: Dios garantiza que lo claro es verdadero, pero la existencia de Dios se prueba con ideas claras.
 - **Valoración propia.** Descartes acertó al pedir que cada cual compruebe por sí mismo lo que da por cierto. Pero sentir algo como evidente no basta: también parecía evidente que el Sol giraba alrededor de la Tierra.
 + 0.4 | Otro autor o corriente, bien expuesto | hume/kant/locke/platon/agustin/husserl/nietzsche/aristoteles
@@ -526,7 +526,7 @@ Exponga el problema de la realidad y/o el conocimiento en un autor, autora o cor
 > Esta respuesta es con Aristóteles. En el modelo de 2027 está con Platón: si estudias las dos, cada una te sirve de comparación para la otra.
 ## La respuesta
 - **Problema.** Las cosas cambian: la semilla se hace árbol. ¿Cómo puede algo cambiar y seguir siendo lo mismo? ¿Y cómo conocer lo que cambia? Platón contestó con otro mundo, el de las Ideas. **Aristóteles** (384-322 a. C.), su alumno, busca la respuesta en este.
-- **La realidad: la sustancia.** Lo que existe de verdad son las cosas concretas: este caballo, esta estatua. Cada **sustancia** está hecha de **materia** y **forma**; es el **hilemorfismo**.
+- **La realidad: la sustancia.** Lo que existe de verdad son las cosas concretas: este caballo, esta estatua. Cada **sustancia** del mundo físico está hecha de **materia** y **forma**; es el **hilemorfismo**. Solo el motor inmóvil es forma sin materia.
 - La materia es aquello de lo que está hecha. ^0
 - La forma es lo que hace que sea eso y no otra cosa, su **esencia**. No está en otro mundo: está **en** la cosa. ^1
 - **El cambio.** Cambiar es pasar de la **potencia** al **acto**. La semilla es un árbol en potencia; el árbol lo es en acto. No surge de la nada, como temía Parménides: ya estaba como posibilidad.
@@ -624,9 +624,9 @@ Exponga el problema de la realidad y/o el conocimiento en un autor, autora o cor
 - **El límite.** «Los límites de mi lenguaje significan los límites de mi mundo». La ética, la religión o la belleza no describen hechos: no se pueden decir, solo se **muestran**. «De lo que no se puede hablar hay que callar». No las desprecia: le parecen lo más importante.
 - **Segunda respuesta: las *Investigaciones filosóficas* (1953).** Años después ve que el lenguaje no solo describe: con él pedimos, prometemos, bromeamos. Las palabras son como **herramientas** de una caja. ^3
 - El **significado** de una palabra es su **uso** en un **juego de lenguaje**, y cada juego forma parte de una forma de vida. «¡Agua!» es una petición en el desierto y un aviso en una fuga.
-- No hay una esencia común a todos los juegos, solo **parecidos de familia**. Y no hay un lenguaje **privado**, que solo entienda una persona: aprender a hablar es aprender reglas compartidas.
+- No hay una esencia común a todos los juegos, solo **parecidos de familia**. Y no puede haber un lenguaje **privado**, con palabras para sensaciones que nadie más pueda conocer: sin reglas compartidas, no habría manera de saber si las usas bien.
 - **La filosofía** pasa de poner límites a curar confusiones: muchos problemas nacen de sacar una palabra de su juego. ^4
-- **Comparación.** El primer Wittgenstein influyó en el **Círculo de Viena**, que solo daba sentido a lo verificable. **Popper** respondió que la ciencia no se distingue por verificar, sino por arriesgarse a ser **refutada**.
+- **Comparación.** El primer Wittgenstein influyó en el **Círculo de Viena**, que, aparte de la lógica y las matemáticas, solo daba sentido a lo verificable. **Popper** respondió que la ciencia no se distingue por verificar, sino por arriesgarse a ser **refutada**.
 - **Valoración.** Ayuda a entender discusiones de hoy en las que dos personas usan la misma palabra, «libertad», por ejemplo, en juegos distintos. Queda una duda: si todo depende del juego, ¿cómo criticar un juego injusto desde fuera?
 + 0.4 | El problema y su contexto | problema/lenguaje/contexto/russell/frege/crisis/realismo/idealismo/racionalismo/viena
 + 0.6 | La tesis sobre la realidad | hechos/mundo/vida/circunstancia/materia/devenir, figura/limite/limites/forma/realidad

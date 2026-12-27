@@ -747,7 +747,7 @@ pre: Cien vecinos tejen una manta para cubrir un puente. ¿Qué diría Beuys? | 
 - Lo que cuenta ya no es el objeto: es lo que **mueve**. ^3
 ! Buscar el objeto en la escultura social de Beuys: la obra es lo que hace la gente.
 clasifica: ¿Quién hace la obra? | Una sola persona: un óleo firmado, un busto de mármol ; Mucha gente: siete mil robles plantados, un mural vecinal
-escribe: Compara *Spiral Jetty* con *7000 robles*. | Smithson, 1970: espiral de roca en un lago salado de Utah ; Beuys, 1982: plantar 7000 árboles en Kassel, con ayuda de la gente ; Una cambia el paisaje; la otra, la ciudad y a quien participa ; La obra no se vende ni cabe en un museo
+escribe: Compara *Spiral Jetty* con *7000 robles*. | Smithson, 1970: espiral de roca en un lago salado de Utah ; Beuys, 1982: plantar 7000 árboles en Kassel, con ayuda de la gente ; Una cambia el paisaje; la otra, la ciudad y a quien participa ; Ninguna cabe en un museo
 * Miles de personas plantan un roble cada una. ¿Dónde está la obra? | en la acción de todas => Es escultura social. | en la foto del árbol => Es solo un recuerdo. | en la firma del autor => Aquí pesa menos que nunca.
 * ¿Con qué está hecha *Spiral Jetty*? | con tierra y roca => En un lago de Utah. | con hierro y vidrio => No es un edificio. | con hielo => No se derrite.
 * ¿Quién plantaba los robles de Beuys? | cualquiera que quisiera => La participación era la obra. | solo el artista => Eran siete mil. | una empresa de jardines => Perdería el sentido.

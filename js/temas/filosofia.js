@@ -1494,7 +1494,7 @@ idea: Una frase dibuja un hecho. Y una teoría vale si se atreve a poder fallar.
 - **Frege** quiere un lenguaje sin ambigüedades. ^0
 - **Russell** intenta construir con él las matemáticas. ^1
 - El primer Wittgenstein busca el límite. ^2
-- El **Círculo de Viena**: solo tiene sentido lo que se puede **verificar**. ^3
+- El **Círculo de Viena**: sobre el mundo, solo tiene sentido lo que se puede **verificar**. ^3
 - **Popper** le da la vuelta. ^4
 - Y el segundo Wittgenstein vuelve al lenguaje de la calle. ^5
 @ cisnes
@@ -1548,7 +1548,7 @@ pre: Ajedrez, solitario y pilla-pilla. ¿Por qué los llamamos juegos, según Wi
 - La misma persona, dos ideas casi opuestas. ^0
 - De mirar qué representa… ^2
 - …a mirar para qué sirve. ^3
-- Cada juego vive dentro de una **forma de vida**. No hay un lenguaje privado que solo entienda uno. ^4
+- Cada juego vive dentro de una **forma de vida**. Un lenguaje que nadie más pudiera entender no tendría reglas. ^4
 ! Mezclar las dos etapas en una misma respuesta: hay que decir de cuál hablas.
 > Comparar las dos etapas de Wittgenstein con un mismo ejemplo.
 clasifica: ¿Primer o segundo Wittgenstein? | Primero: figura del mundo, límites del lenguaje, hechos ; Segundo: juegos de lenguaje, el significado es el uso, parecidos de familia

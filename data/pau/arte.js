@@ -19,7 +19,7 @@ d) (0,5 puntos) Imagen d
 - **Autorretrato.** Retrato en el que quien pinta se representa a sí mismo. ^2
 - Este es el de **Durero**, de 1498, en el Prado. Se pinta vestido de caballero, con guantes: reclama que se le trate como a un intelectual y no como a un artesano. También vale **retrato**, si se define bien.
 + 0.2 | El término: autorretrato o retrato | autorretrato/retrato
-+ 0.3 | Qué es: el artista se representa a sí mismo | mismo/misma/propio/propia, artista/pintor/autor/representa/persona
++ 0.3 | Qué es: el artista se representa a sí mismo; si has puesto retrato, a una persona concreta | mismo/misma/propio/propia/persona, artista/pintor/autor/representa/representacion/imagen
 ## c)
 - **Altorrelieve.** Relieve en el que las figuras sobresalen del fondo más de la mitad de su bulto. Si salen poco es bajorrelieve. ^3
 - Aquí es de madera dorada, propia de los retablos castellanos del siglo XVI: el oro asoma bajo la pintura, y eso se llama **estofado**.
@@ -95,40 +95,40 @@ e) (1 punto) Salzillo
 %s galeria florencia Brunelleschi, siglo XV: la cúpula de Florencia ; meninas Velázquez, siglo XVII: el aire entre las figuras ; cuna Berthe Morisot, siglo XIX: la vida en casa
 > Tres pasos por artista: cuándo y dónde, dos o tres rasgos que solo sean suyos, y dos obras con algo que decir de cada una.
 ## a)
-- **Época.** Sevilla, 1599 – Madrid, 1660. **Barroco**. Pintor de cámara de **Felipe IV** desde 1623. ^1
+- **Época.** Sevilla, 1599 – Madrid, 1660. **Barroco**. Pintor del rey, **Felipe IV**, desde 1623. ^1
 - **Rasgos.** Empieza en Sevilla con tenebrismo y escenas de cocina. Tras ver las colecciones reales y viajar dos veces a **Italia**, aclara la paleta y suelta la pincelada: de cerca son manchas; de lejos, encajan. Pinta el aire: es la **perspectiva aérea**. Trata igual a reyes, dioses y bufones.
 - **Obras.** *Vieja friendo huevos*, *La rendición de Breda*, *Inocencio X*, ***Las meninas*** (1656) y *Las hilanderas*.
 + 0.3 | Época: Barroco, siglo XVII, corte de Felipe IV | barroco/xvii, felipe/corte/camara/sevilla
 + 0.4 | Rasgos: perspectiva aérea, pincelada suelta, evolución tras Italia | aerea/aire/atmosfera, pincelada/suelta/italia/tenebrismo
-+ 0.3 | Dos obras | meninas/hilanderas, breda/lanzas/huevos/inocencio/vulcano/baco/venus/aguador/hilanderas
++ 0.3 | Dos obras | 2 de meninas/hilanderas/breda~lanzas/huevos/inocencio/vulcano/baco~borrachos/venus/aguador/juan de pareja
 ## b)
 - **Época.** Málaga, 1881 – Mougins, Francia, 1973. Siglo XX, **vanguardias**; vive casi siempre en Francia.
 - **Rasgos.** Cambia de estilo toda su vida. **Etapa azul** (pobreza y tristeza) y **rosa** (circo). En 1907 abre el **Cubismo**, con Braque: rompe la figura en planos y junta varios puntos de vista. Primero **analítico**, casi sin color; después **sintético**, con *collage*. Más tarde, clasicismo y cercanía al Surrealismo.
 - **Obras.** *Las señoritas de Avignon* (1907), *Retrato de Ambroise Vollard* y ***Guernica*** (1937), contra la guerra.
 + 0.3 | Época: siglo XX, vanguardias | xx/vanguardias/vanguardia/1881/1973/1907
 + 0.4 | Rasgos: etapas y Cubismo, varios puntos de vista | cubismo/cubista, planos/puntos/azul/rosa/analitico/sintetico
-+ 0.3 | Dos obras | guernica, senoritas/avignon/vollard/avinon
++ 0.3 | Dos obras | 2 de guernica/avignon~avinon~senoritas/vollard/saltimbanquis/iberia/lloran/stein/silla de rejilla
 ## c)
 - **Época.** Bourges, 1841 – París, 1895. **Impresionismo**. Expone en la primera muestra del grupo, en **1874**, y en casi todas las demás. ^2
 - **Rasgos.** Pincelada muy suelta y rápida, blancos llenos de matices, luz clara. Pinta lo que una mujer de su clase podía ver: el **interior de casa**, jardines, la maternidad, el tocador. No idealiza: sus mujeres piensan. A sus colegas se les abrían los cafés y a ella no.
 - **Obras.** ***La cuna*** (1872), con su hermana y su sobrina; *Día de verano*; *El espejo psiqué*, en el Thyssen de Madrid.
 + 0.3 | Época: Impresionismo, París, siglo XIX | impresionismo/impresionista, xix/1874/paris/francia/francesa
 + 0.4 | Rasgos: pincelada suelta, luz y vida doméstica | pincelada/suelta/luz, domestica/mujeres/maternidad/intimidad/casa/hogar/femenino
-+ 0.3 | Dos obras | cuna, verano/espejo/psique/balcon/jardin/tocador
++ 0.3 | Dos obras | 2 de cuna/verano/espejo~psique/balcon/jardin/tocador/cerezo/teatro
 ## d)
 - **Época.** Florencia, 1377–1446. Primer arquitecto del **Quattrocento**, el Renacimiento del siglo XV. ^0
 - **Rasgos.** Estudia las ruinas de **Roma** y vuelve a lo clásico: columnas, arcos de medio punto, proporción. Compone con **módulos** iguales, marcados con piedra gris sobre muro blanco. Descubre las reglas de la **perspectiva lineal**.
 - **Obras.** La **cúpula de Santa María del Fiore** (1420-1436), de doble capa y levantada sin cimbra apoyada en el suelo; el Hospital de los Inocentes; San Lorenzo; la capilla Pazzi.
 + 0.3 | Época: Renacimiento, Quattrocento, Florencia | renacimiento/quattrocento, florencia/xv/florentino
 + 0.4 | Rasgos: vuelta a lo clásico, proporción o módulo, perspectiva | clasico/clasicos/clasica/roma/antiguedad, proporcion/modulo/perspectiva/modulos/proporciones
-+ 0.3 | Dos obras | cupula/fiore, inocentes/lorenzo/pazzi/espiritu/spirito
++ 0.3 | Dos obras | 2 de cupula~fiore/inocentes/lorenzo/pazzi/espiritu~spirito
 ## e)
 - **Época.** Murcia, 1707–1783. **Barroco** final, con gusto **rococó**. Hijo de un escultor napolitano, del que hereda el taller.
 - **Rasgos.** **Imaginería**: madera policromada para procesiones. Frente al dolor de la escuela castellana, busca belleza, gestos teatrales y colores suaves. Agrupa varias figuras, como en una escena.
 - **Obras.** Los pasos de Semana Santa de Murcia: ***La oración en el huerto***, con su ángel; *La Cena*; *El prendimiento*. Y su **belén**, con cientos de figuras de gente corriente.
 + 0.3 | Época: Barroco del siglo XVIII, Murcia | barroco/rococo, murcia/xviii
 + 0.4 | Rasgos: madera policromada, pasos, dulzura y teatro | madera/policromada/imaginero/imagineria, procesion/pasos/paso/teatral/dulzura/semana
-+ 0.3 | Dos obras | huerto/oracion, cena/prendimiento/belen/dolorosa/angel
++ 0.3 | Dos obras | 2 de huerto~oracion/cena/prendimiento/belen/dolorosa/columna~azotes/jeronimo
 ! Escribir una biografía. Dónde nació vale poco; lo que puntúa es en qué se reconoce su obra.
 
 # 4A | 3 | Comentario de obra | Imagen 1: una fachada de piedra
@@ -264,7 +264,7 @@ Selecciona uno de estos dos temas y explica sus principales características, ar
 - **Autoría.** Casi siempre anónima: la obra se recuerda por quien la manda hacer, Abderramán, Alhakén II, Muhammad V.
 - **Emirato y califato:** **mezquita de Córdoba**, iniciada en el siglo VIII y ampliada hasta el X, con doble arquería y el *mihrab* de Alhakén II; **Medina Azahara**. ^0
 - **Taifas, siglo XI:** palacio de la **Aljafería**, en Zaragoza.
-- **Almohades, siglo XII y XIII:** la **Giralda** y la Torre del Oro, en Sevilla. Ladrillo y paños de *sebka*.
+- **Almohades, siglos XII y XIII:** la **Giralda** y la Torre del Oro, en Sevilla. Ladrillo y paños de *sebka*.
 - **Nazaríes, siglos XIII a XV:** la **Alhambra** de Granada, con el salón de Comares y el patio de los Leones, y el Generalife. ^1
 + 0.6 | Tres obras de épocas distintas | cordoba/mezquita, alhambra/granada, giralda/aljaferia/azahara/oro
 + 0.4 | Situarlas: califal, taifa, almohade o nazarí | califal/califato/omeya/emirato, nazari/almohade/taifa/taifas/nazaries/almohades
@@ -286,35 +286,35 @@ e) (1 punto) Frank Lloyd Wright
 - **Obras.** *Virgen de la leche*; *San Miguel venciendo al demonio*, en El Escorial; el *Nazareno* de Sisante.
 + 0.3 | Época: Barroco español, escultora de cámara | barroco/barroca, camara/sevilla/xvii/carlos/corte
 + 0.4 | Rasgos: madera y barro policromados, ternura, movimiento | barro/madera/terracota/policromada, ternura/dulzura/movimiento/dulces/delicadeza/naturalidad
-+ 0.3 | Dos obras | miguel/escorial/demonio, leche/nazareno/virgen/belen/entierro/huida
++ 0.3 | Dos obras | 2 de miguel~demonio/leche/nazareno/belen/entierro/huida/sepulcro/magdalena
 ## b)
 - **Época.** Pittsburgh, 1928 – Nueva York, 1987. ***Pop art***, años sesenta, la sociedad de consumo de Estados Unidos.
 - **Rasgos.** Venía de la publicidad. Toma **imágenes que todo el mundo conoce**, latas, billetes, estrellas de cine, y las **repite** con **serigrafía**, un método casi industrial, y colores planos. Su taller se llama The Factory, «la fábrica». Borra la frontera entre arte y producto, y no aclara si critica o celebra.
 - **Obras.** *Latas de sopa Campbell* y *Díptico de Marilyn*, las dos de 1962; *Cajas de Brillo*.
 + 0.3 | Época: pop art, Estados Unidos, años sesenta | pop, estados/60/sesenta/york/consumo/americano/estadounidense
 + 0.4 | Rasgos: serigrafía, repetición, imágenes de consumo | serigrafia, repeticion/repite/consumo/famosos/publicidad/masas/cotidianos
-+ 0.3 | Dos obras | campbell/sopa/latas, marilyn/brillo/elvis/mao
++ 0.3 | Dos obras | 2 de campbell~sopa~latas/marilyn/brillo/elvis/mao/coca-cola~coca cola
 ## c)
 - **Época.** Hacia 1395–1455, Florencia. **Quattrocento**. Fraile dominico: pinta para rezar. ^0
 - **Rasgos.** Entre dos mundos. Del **Gótico** guarda el oro, el detalle y las figuras delicadas; del **Renacimiento** toma la **perspectiva** y la arquitectura clásica. Colores claros, luz limpia y mucha calma.
 - **Obras.** *La Anunciación*, del Prado, con el pórtico en perspectiva y Adán y Eva saliendo del Paraíso; los frescos del convento de **San Marcos**, en Florencia.
 + 0.3 | Época: Quattrocento, Florencia, fraile dominico | quattrocento/renacimiento/xv, florencia/dominico/fraile/monje
 + 0.4 | Rasgos: entre Gótico y Renacimiento, perspectiva, luz y color | gotico, perspectiva/luz/color/colores/delicadeza
-+ 0.3 | Dos obras | anunciacion, marcos/coronacion/frescos/fresco/descendimiento
++ 0.3 | Dos obras | 2 de anunciacion/marcos~frescos~fresco/coronacion/descendimiento/juicio final
 ## d)
 - **Época.** 1599–1667, trabaja en **Roma**. **Barroco**. Rival de **Bernini**. ^1
 - **Rasgos.** Rompe la línea recta: muros **cóncavos y convexos**, plantas de óvalos y triángulos, entablamentos que ondulan. Usa materiales baratos, ladrillo y estuco: el lujo es la geometría. Los espacios son pequeños y parecen moverse.
 - **Obras.** **San Carlo alle Quattro Fontane**, con la fachada ondulada y la cúpula ovalada; **Sant'Ivo alla Sapienza**, con una linterna en espiral; la galería del palacio Spada.
 + 0.3 | Época: Barroco, Roma, siglo XVII | barroco, roma/xvii/bernini/italiano
 + 0.4 | Rasgos: curvas, muros cóncavos y convexos, movimiento | concavo/concavos/curvas/curva/ondulante/ondulantes/ondulada/convexo, movimiento/geometria/dinamismo/planta/plantas
-+ 0.3 | Dos obras | carlo/carlos/fontane/fuentes, ivo/sapienza/spada/ines/agnese
++ 0.3 | Dos obras | 2 de carlo~carlos~fontane~fuentes/ivo~sapienza/spada/ines~agnese/filipenses~filippini
 ## e)
 - **Época.** 1867–1959, **Estados Unidos**. Movimiento Moderno, en su rama **organicista**. ^3
 - **Rasgos.** El edificio crece del lugar, como una planta. **Planta libre** en torno a la chimenea, horizontales largas, terrazas en **voladizo**, materiales de la zona junto al hormigón, y ventanas que meten el paisaje dentro. Frente a Le Corbusier, la casa no es una máquina.
 - **Obras.** *Casa Robie*, en Chicago; ***Casa de la Cascada*** (1936-1939); *Museo Guggenheim* de Nueva York, con su rampa en espiral.
 + 0.3 | Época: siglo XX, Estados Unidos, arquitectura orgánica | xx/estados/americano/estadounidense, organica/organicismo/organicista/moderno
 + 0.4 | Rasgos: integrada en la naturaleza, voladizos, planta libre | naturaleza/entorno/paisaje, voladizo/voladizos/libre/horizontal/horizontales/hormigon
-+ 0.3 | Dos obras | cascada, guggenheim/robie/johnson/taliesin
++ 0.3 | Dos obras | 2 de cascada~fallingwater/guggenheim/robie/johnson/taliesin
 ! Confundir los dos Guggenheim. El de Nueva York es de Wright, de 1959; el de Bilbao, de Frank Gehry, de 1997.
 
 # 4A | 3 | Comentario de obra | Imagen 1: tres figuras y una lucha
@@ -344,7 +344,7 @@ b) (2 puntos) Comentario formal y estilístico
 + 0.6 | Movimiento y expresión del dolor, pathos | movimiento/dinamismo/tension, dolor/pathos/sufrimiento/expresion
 + 0.5 | Tema: el sacerdote de Troya y el caballo | troya/troyano, sacerdote/caballo/castigo/dioses
 + 0.3 | Descubrimiento en 1506 e influencia | 1506/miguel/renacimiento/bernini
-! Llamarlo «clásico» sin más. Clásico es el siglo V a. C., el del *Doríforo*: calma y equilibrio.
+! Llamarlo «clásico» sin más. El clasicismo de los siglos V y IV a. C., el del *Doríforo*, es calma y equilibrio.
 
 # 4B | 3 | Comentario de obra | Imagen 2: una fachada como un tapiz
 Analice una de estas dos obras, atendiendo a los siguientes epígrafes:
@@ -426,7 +426,7 @@ Selecciona uno de estos dos temas y explica sus principales características, ar
 + 0.2 | Origen francés y etapas | francia/francesa/flamigero/isabelino/aragon/xiii/levantino
 ## Artistas y obras (1 punto)
 - **Siglo XIII, Castilla y León:** catedrales de **Burgos**, **Toledo** y **León**. A **maestro Enrique** se le vincula con Burgos y León; en Toledo trabajan maestro Martín y **Petrus Petri**.
-- **Siglo XIV, Corona de Aragón:** catedrales de Barcelona, Gerona y **Palma**, y **Santa María del Mar**. En edificios civiles, las **lonjas**: Guillem Sagrera en Palma y Pere Compte en **Valencia**.
+- **Siglo XIV, Corona de Aragón:** catedrales de Barcelona, Gerona y **Palma**, y **Santa María del Mar**. En edificios civiles, ya en el XV, las **lonjas**: Guillem Sagrera en Palma y Pere Compte en **Valencia**.
 - **Siglo XV:** **Juan de Colonia**, agujas de Burgos; **Juan Guas**, San Juan de los Reyes, en Toledo; la catedral de **Sevilla**, enorme.
 + 0.6 | Tres catedrales o edificios, situados | burgos, leon/toledo, sevilla/palma/barcelona/valencia/gerona/mar/lonja
 + 0.4 | Un maestro con su obra | enrique/colonia/guas/sagrera/compte/petri/petrus/martin
@@ -472,35 +472,35 @@ e) (1 punto) Kandinsky
 - **Obras.** *La lección de anatomía del doctor Tulp* (1632), ***La ronda de noche*** (1642), *Los síndicos de los pañeros* y sus autorretratos.
 + 0.3 | Época: Barroco, Holanda, siglo XVII | barroco, holanda/holandes/holandesa/amsterdam/xvii/neerlandes
 + 0.4 | Rasgos: claroscuro, empaste, psicología | claroscuro/luz, empaste/psicologia/psicologica/autorretratos/pincelada/espesa
-+ 0.3 | Dos obras | ronda, anatomia/tulp/autorretrato/autorretratos/sindicos/leccion
++ 0.3 | Dos obras | 2 de ronda/tulp~anatomia/autorretrato/sindicos~paneros/novia judia/buey/betsabe/hijo prodigo
 ## b)
 - **Época.** 1852–1926, **Barcelona**. **Modernismo** catalán. La burguesía industrial paga sus obras. ^3
 - **Rasgos.** Aprende de la **naturaleza**: columnas como árboles, fachadas como olas, casi ninguna recta. Usa **arcos catenarios** y superficies curvas que aguantan solas, sin arbotantes. Suma oficios: hierro forjado, vidrio, cerámica rota (***trencadís***).
 - **Obras.** Casa Batlló, Casa Milà o **La Pedrera**, Parque Güell y la **Sagrada Familia**, a la que dedica sus últimos años y que deja sin acabar.
 + 0.3 | Época: Modernismo, Barcelona, entre los siglos XIX y XX | modernismo/modernista, barcelona/xix/xx/cataluna/catalan
 + 0.4 | Rasgos: formas de la naturaleza, curvas, trencadís | naturaleza/organicas/natural/naturales, curvas/catenario/catenarios/trencadis/ondulada/ceramica
-+ 0.3 | Dos obras | sagrada, mila/pedrera/batllo/guell
++ 0.3 | Dos obras | 2 de sagrada/mila~pedrera/batllo/guell/vicens
 ## c)
 - **Época.** 1576–1636, taller en **Valladolid**. **Barroco**, escuela castellana, en plena Contrarreforma. ^1
 - **Rasgos.** Madera **policromada** para altares y procesiones. **Realismo** duro: heridas, sangre, ojos de cristal, dientes de marfil. Los paños caen en pliegues rígidos y angulosos, como de papel. Quiere conmover a quien reza.
-- **Obras.** Sus ***Cristo yacente***, como el de El Pardo; *La Piedad* y *El Descendimiento*, en Valladolid.
+- **Obras.** Sus ***Cristos yacentes***, como el de El Pardo; *La Piedad* y *El Descendimiento*, en Valladolid.
 + 0.3 | Época: Barroco, escuela castellana, Valladolid | barroco, castellana/valladolid/castilla/xvii
 + 0.4 | Rasgos: madera policromada, realismo, dolor | madera/policromada, realismo/dolor/dramatismo/sangre/heridas/realista
-+ 0.3 | Dos obras | yacente, piedad/descendimiento/flagelado/columna/inmaculada
++ 0.3 | Dos obras | 2 de yacente/piedad/descendimiento/flagelado~columna/inmaculada/bautismo
 ## d)
 - **Época.** 1841–1895, Francia. **Impresionismo**. Expone con el grupo desde **1874**. ^2
 - **Rasgos.** Pincelada muy suelta, luz clara y blancos con matices. Pinta la **vida doméstica**: maternidad, jardines, el tocador. Es el mundo al que una mujer de su clase tenía acceso, visto sin adornos.
 - **Obras.** ***La cuna*** (1872), *Día de verano* y *El espejo psiqué*, en el museo Thyssen.
 + 0.3 | Época: Impresionismo, París, siglo XIX | impresionismo/impresionista, xix/1874/paris/francia/francesa
 + 0.4 | Rasgos: pincelada suelta, luz y vida doméstica | pincelada/suelta/luz, domestica/mujeres/maternidad/intimidad/casa/hogar/femenino
-+ 0.3 | Dos obras | cuna, verano/espejo/psique/balcon/jardin/tocador
++ 0.3 | Dos obras | 2 de cuna/verano/espejo~psique/balcon/jardin/tocador/cerezo/teatro
 ## e)
 - **Época.** Moscú, 1866 – Neuilly, Francia, 1944. **Vanguardias**. En Múnich funda, con Franz Marc, ***Der Blaue Reiter***, «El jinete azul», en 1911; después enseña en la **Bauhaus**. ^4
 - **Rasgos.** Uno de los padres de la **abstracción**: hacia 1910 deja de pintar objetos. Compara el cuadro con la **música**: el color suena y la línea es ritmo. Es la abstracción **lírica**; en la Bauhaus se vuelve más geométrico. Lo explica en *De lo espiritual en el arte*.
 - **Obras.** *Primera acuarela abstracta*, ***Composición VII*** (1913), *Amarillo-rojo-azul* (1925).
 + 0.3 | Época: vanguardias, siglo XX, Blaue Reiter o Bauhaus | xx/vanguardias/vanguardia, jinete/reiter/bauhaus/munich
 + 0.4 | Rasgos: abstracción, color y música | abstraccion/abstracto/abstracta, musica/color/colores/espiritual/emocion
-+ 0.3 | Dos obras | composicion/composiciones, acuarela/amarillo/improvisacion/espiritual/impresion/viii/vii
++ 0.3 | Dos obras | 2 de composicion~composiciones/acuarela/amarillo/improvisacion/impresion/jinete azul/circulos
 ! Repetir con otro nombre la misma frase: «fue muy importante y muy innovador». No dice nada de ninguno.
 
 # 4A | 3 | Comentario de obra | Imagen 1: un ángel y una mujer
@@ -666,21 +666,21 @@ e) (1 punto) Juan de Juni
 - **Obras.** Frescos de la **capilla Scrovegni**, en Padua, con el *Llanto sobre Cristo muerto*; los de San Francisco de **Asís**, que se le atribuyen; *Madonna Ognissanti*; empezó el campanile de Florencia.
 + 0.3 | Época: Trecento, gótico italiano | trecento/xiv/gotico/gotica, florencia/italia/italiano/padua/asis
 + 0.4 | Rasgos: volumen, emoción, fin de lo bizantino | volumen/peso/tridimensionalidad/profundidad, emocion/emociones/sentimientos/bizantino/bizantina/naturalismo
-+ 0.3 | Dos obras | scrovegni/arena/padua/llanto, asis/ognissanti/campanile/francisco
++ 0.3 | Dos obras | 2 de scrovegni~arena~padua~llanto/asis~francisco/ognissanti/campanile
 ## b)
 - **Época.** París, 1755–1842. Entre el **Rococó** y el **Neoclasicismo**. Pintora de la reina **María Antonieta**; entra en la Real Academia en 1783, cuando apenas admitían mujeres. Con la **Revolución** de 1789 huye, y triunfa como retratista en Italia, Viena y Rusia.
 - **Rasgos.** **Retratos** elegantes y naturales: peinados sin empolvar, vestidos sueltos, sonrisa leve, mirada directa. Colores luminosos y telas que casi se tocan. Pinta a las madres abrazando a sus hijos, algo poco visto en un retrato de corte.
 - **Obras.** *María Antonieta con una rosa*, 1783; *María Antonieta y sus hijos*, 1787; *Autorretrato con su hija Julie*, 1786.
 + 0.3 | Época: Francia, finales del XVIII, entre Rococó y Neoclasicismo | rococo/neoclasicismo/neoclasico/neoclasica, francia/paris/xviii/antonieta/revolucion
 + 0.4 | Rasgos: retratos naturales y elegantes, texturas, color | retrato/retratos/retratista, natural/naturalidad/elegancia/elegantes/elegante/telas/texturas/luminosa/luminosidad
-+ 0.3 | Dos obras | rosa/hijos, autorretrato/julie/hija/golovina/hijos/sombrero
++ 0.3 | Dos obras | 2 de rosa/hijos/julie~hija/golovina/sombrero de paja
 ## c)
 - **Época.** París, 1840–1917. Puente entre la escultura del XIX y la **moderna**. Coincide con los impresionistas. ^3
 - **Rasgos.** Le interesa la **emoción**, no la belleza pulida. Deja las marcas de los dedos: superficie **rugosa** donde la **luz** vibra. Usa lo **inacabado**, *non finito*, aprendido de Miguel Ángel: la figura sale de un bloque sin tallar. Cuerpos en tensión, manos enormes.
 - **Obras.** *La puerta del Infierno*, inspirada en Dante, de donde sale ***El pensador***; *El beso*; ***Los burgueses de Calais***, seis hombres que van a morir, casi a ras de suelo y sin héroe; *Balzac*.
 + 0.3 | Época: Francia, finales del XIX, inicio de la escultura moderna | xix/francia/paris/frances/1840/moderna/impresionismo
 + 0.4 | Rasgos: superficie rugosa y luz, inacabado, emoción | luz/rugosa/rugosas/textura/superficie/superficies, inacabado/finito/emocion/expresion/expresividad/sentimiento/sentimientos/movimiento
-+ 0.3 | Dos obras | pensador, beso/burgueses/calais/infierno/balzac
++ 0.3 | Dos obras | 2 de pensador/beso/burgueses~calais/infierno/balzac/edad del bronce
 ## d)
 %a dib 100 58 | linea 2 52 98 52 verde & linea 22 30 22 52 #e4dfcf & linea 33 30 33 52 #e4dfcf & linea 44 30 44 52 #e4dfcf & linea 56 30 56 52 #e4dfcf & linea 67 30 67 52 #e4dfcf & linea 78 30 78 52 #e4dfcf & caja z 50 45 24 14 #5b6296 & caja v 50 23 66 15 #f4f1e8 & caja w 50 22 60 4.5 #4a90c2 & poli #f4f1e8 40,15.5 40,8 47,5.5 60,5.5 66,9 66,15.5 & t 50 56.5 Esquema de la villa Savoye | flecha 9 41 20 41 rojo & t 9 36.5 pilotis :: 1. Pilares que levantan la casa del suelo | caja pl 50 34 58 3.6 ambar planta libre :: 2. Sin muros de carga: cada piso se reparte como quieras | tinte v verde & t 91 17 fachada & t 91 21.5 libre :: 3. La fachada ya no aguanta nada | tinte w ambar :: 4. Una ventana corrida, de lado a lado | t 53 11 terraza-jardín :: 5. Y arriba, un jardín en la cubierta
 - **Época.** Charles-Édouard Jeanneret, 1887–1965, suizo y luego francés. **Movimiento Moderno**, o racionalismo: años veinte en adelante, con ciudades que reconstruir y casas que faltan.
@@ -688,14 +688,14 @@ e) (1 punto) Juan de Juni
 - **Obras.** **Villa Savoye**, en Poissy; **Unité d'Habitation**, en Marsella; capilla de **Ronchamp**; la ciudad de Chandigarh, en la India.
 + 0.3 | Época: Movimiento Moderno, siglo XX | moderno/racionalismo/racionalista/internacional, xx/20/veinte/suizo/1887
 + 0.4 | Rasgos: cinco puntos, funcionalidad, hormigón | pilotis/pilares/terraza/ventana/fachada, maquina/funcional/funcionalidad/hormigon/cinco/modulor
-+ 0.3 | Dos obras | savoye/villa, marsella/unite/ronchamp/chandigarh/notre
++ 0.3 | Dos obras | 2 de savoye/marsella~unite/ronchamp~notre/chandigarh
 ## e)
 - **Época.** Hacia 1506–1577. Nace en Francia y trabaja en España, sobre todo en **Valladolid**. **Renacimiento** español, ya **Manierismo**. ^1
 - **Rasgos.** Madera **policromada**. Cuerpos grandes y musculosos, que se retuercen; telas revueltas; rostros con **dolor** de verdad. Mucho de Miguel Ángel y del *Laocoonte*, y mucho teatro: prepara la **escultura barroca** castellana de Gregorio Fernández.
 - **Obras.** *Santo Entierro*, del Museo Nacional de Escultura de Valladolid; otro *Santo Entierro* en la catedral de Segovia; *Virgen de las Angustias*; el retablo de la Antigua, hoy en la catedral de Valladolid.
 + 0.3 | Época: Renacimiento español, Manierismo, Valladolid | valladolid/xvi, manierismo/manierista/renacimiento/renacentista
 + 0.4 | Rasgos: dramatismo, movimiento, madera policromada | dolor/dramatismo/dramatica/expresividad/patetismo/angustia, madera/policromada/policromia/movimiento/retorcidas/curvas
-+ 0.3 | Dos obras | entierro, angustias/segovia/retablo/antigua/cuchillos
++ 0.3 | Dos obras | 2 de entierro/angustias~cuchillos/segovia/antigua/san benito
 ! Escribir tres biografías. Pesan más los **rasgos** y las **obras** que las fechas de nacimiento.
 
 # 4A | 3 | Comentario de obra | Imagen 1: un paisaje amarillo

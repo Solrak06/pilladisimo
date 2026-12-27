@@ -47,7 +47,7 @@ s: ¿De qué está hecha? Bronce: material. ¿Qué es? La figura: formal.
 s: ¿Quién la hizo? El escultor: eficiente. ¿Para qué? Para la plaza: final.
 s: La más importante es la final. También en la naturaleza: el ojo es para ver.
 clave: Material, formal, eficiente y final: de qué, qué, quién y para qué.
-caza: La forma está en la cosa | Para Aristóteles la forma está [[en otro mundo => en la propia cosa => Es su crítica principal a Platón.]]. Cada sustancia se compone de ((materia y forma)). Una bellota es un roble [[en acto => en potencia => Puede llegar a serlo, pero aún no lo es.]]. Cambiar es ((pasar de la potencia al acto)). El conocimiento empieza en [[el recuerdo => los sentidos => Recordar es la tesis de Platón. Aquí se observa y se abstrae.]]. Lo primero que mueve sin moverse es ((el motor inmóvil)).
+caza: La forma está en la cosa | Para Aristóteles la forma está [[en otro mundo => en la propia cosa => Es su crítica principal a Platón.]]. Cada cosa del mundo físico se compone de ((materia y forma)). Una bellota es un roble [[en acto => en potencia => Puede llegar a serlo, pero aún no lo es.]]. Cambiar es ((pasar de la potencia al acto)). El conocimiento empieza en [[el recuerdo => los sentidos => Recordar es la tesis de Platón. Aquí se observa y se abstrae.]]. Lo primero que mueve sin moverse es ((el motor inmóvil)).
 
 # etica-aristoteles
 caso: En un incendio, una persona sale corriendo y deja a un niño. Otra entra sin mirar y muere en la puerta. Una tercera se moja la ropa, mira por dónde y entra.

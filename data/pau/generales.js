@@ -275,8 +275,8 @@ d) (0,6 puntos) Además de factores genéticos, cite tres factores que puedan co
 - **No infecciosas:** la **diabetes tipo 2** y la **hipertensión**.
 - **Relacionadas con la obesidad:** esas dos últimas, además de la arteriosclerosis y los infartos.
 - **Por qué:** la grasa de más se deposita en las **arterias**, que se estrechan, y el corazón tiene que empujar con más fuerza. Y las células dejan de hacer caso a la **insulina**, así que sube el azúcar en sangre.
-+ 0.4 | Dos infecciosas | gripe/covid/sida/vih/hepatitis/sarampion/varicela/malaria/resfriado, tuberculosis/colera/neumonia/salmonelosis/covid/sida/malaria/tetanos/hepatitis/sarampion/varicela/gripe
-+ 0.4 | Dos no infecciosas | diabetes/hipertension/cancer/colesterol/alzheimer/arteriosclerosis, hipertension/cancer/colesterol/infarto/cardiovasculares/arteriosclerosis/alzheimer/ictus/diabetes/asma
++ 0.4 | Dos infecciosas | 2 de gripe/covid/sida~vih/hepatitis/sarampion/varicela/malaria/resfriado/tuberculosis/colera/neumonia/salmonelosis/tetanos
++ 0.4 | Dos no infecciosas | 2 de diabetes/hipertension/cancer/colesterol/infarto~cardiovasculares/arteriosclerosis/alzheimer/ictus/asma
 + 0.4 | Cuáles se relacionan con la obesidad y por qué | grasa/grasas/arterias/azucar/azucares/colesterol/insulina
 ## c)
 - Son los **genes que ayudan a guardar energía** en forma de grasa. Fueron una ventaja cuando faltaba comida: quien los tenía aguantaba mejor el hambre y dejaba más hijos. ^0
@@ -501,7 +501,7 @@ d) (0,5 puntos) Elija uno de los cuatro biomas citados en el apartado anterior y
 ## c)
 - **Desierto**, **tundra**, **taiga** y **bosque mediterráneo**.
 - También valen la sabana, la selva tropical, la estepa, la alta montaña o los biomas marinos.
-+ 0.8 | Cuatro biomas distintos | desierto/tundra/taiga/sabana/selva/estepa/mediterraneo/marino/pradera/polar, tundra/taiga/sabana/selva/estepa/mediterraneo/marino/pradera/polar/montaña, taiga/sabana/selva/estepa/mediterraneo/marino/pradera/polar/montaña, sabana/selva/estepa/mediterraneo/marino/pradera/polar/montaña/encinar
++ 0.8 | Cuatro biomas distintos | 4 de desierto/tundra/taiga/sabana/selva/estepa~pradera/mediterraneo~encinar/marino/polar/montaña/caducifolio
 ## d)
 %a dib 100 54 | caja s 50 46 96 6 #e0b872 & ico o 14 10 6 ambar sun & fig c 40 32 24 tierra camello & +bola j 40 25.4 4.3 tierra & t 40 51 dromedario :: Bioma: el desierto cálido. Especie: el dromedario | t 50 7 mucho calor, poca agua & t 50 12.5 suelo de arena o piedra :: Hábitat: dónde vive | fig b 74 38 10 verde brote & flecha 66 38 57 36 verde & t 78 24 plantas secas & t 78 29 y espinosas :: Nicho: herbívoro. Es un consumidor primario
 - **Bioma y especie:** el **desierto cálido** y el **dromedario**. ^0

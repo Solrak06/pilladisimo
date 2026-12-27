@@ -24,7 +24,9 @@ for f in sorted(glob.glob(os.path.join(raiz, 'data/pau', (sys.argv[1] if len(sys
             if len(p) < 3: continue
             total += 1
             for g in p[2].split(','):
-                if g.strip() and not any(all(x in t for x in raices(a.strip())) for a in g.split('/') if a.strip()):
+                k = re.match(r'(\d) de (.+)', g.strip()); hay = lambda a: all(x in t for x in raices(a.strip()))
+                if k and '~' not in k[2] and '/' not in k[2] or not k and '~' in g: mal.append(f'{m}.js:{n}: «{g.strip()[:60]}» mal escrito')
+                if g.strip() and not (sum(any(hay(b) for b in a.split('~')) for a in k[2].split('/')) >= int(k[1]) if k else any(hay(a) for a in g.split('/') if a.strip())):
                     mal.append(f'{m}.js:{n} {donde}: «{p[1][:70]}» pide {g.strip()[:90]}')
     for n, l in enumerate(open(f, encoding='utf-8').read().split('\n'), 1):
         if l.startswith('# ') or re.search(r'PAU\.examen\(', l) or re.match(r'\[\w+\] # ', l): cierra(); crit, texto, donde = [], [], l[:40]

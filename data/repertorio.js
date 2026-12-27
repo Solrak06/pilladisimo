@@ -3,6 +3,22 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# que es el krausismo; krausismo; el krausismo; que fue el krausismo; krausistas; quienes eran los krausistas; sanz del rio; quien fue sanz del rio | restauracion
+Una corriente que sigue al filósofo alemán **Krause** y que en España pesó mucho más que en su país.
+- **La trae** Julián Sanz del Río, catedrático en Madrid, a mediados del siglo XIX.
+- **Qué defiende**: la razón, la tolerancia, la libertad de cátedra y mejorar la sociedad por medio de la educación.
+- **Qué deja**: en 1875 el gobierno aparta a los profesores que no aceptan enseñar según la religión oficial. Con **Giner de los Ríos** fundan en 1876 la **Institución Libre de Enseñanza**.
+? qué es la Institución Libre de Enseñanza
+# siglo xix en espana; esquema del siglo xix en espana; resumen del siglo xix en espana; esquema del siglo xix; resumen del siglo xix; el siglo xix espanol; etapas del siglo xix en espana; que paso en el siglo xix en espana; historia de espana del siglo xix; linea del tiempo del siglo xix | crisis-antiguo-regimen isabel-ii restauracion
+| Cuándo | Qué | Lo que hay que recordar |
+| 1808-1814 | Guerra de la Independencia | José I, Cortes de Cádiz, Constitución de 1812 |
+| 1814-1833 | Fernando VII | Absolutismo, Trienio Liberal, década ominosa; se independiza casi toda América |
+| 1833-1843 | Regencias | Primera guerra carlista, Constitución de 1837, desamortización de Mendizábal |
+| 1843-1868 | Isabel II | Moderados casi siempre, Constitución de 1845, Madoz, ferrocarril |
+| 1868-1874 | Sexenio | La Gloriosa, Constitución de 1869, Amadeo I, Primera República |
+| 1874-1902 | Restauración | Cánovas y Sagasta, Constitución de 1876, turno y caciquismo, desastre del 98 |
+**El hilo**: del rey que manda solo a un Estado liberal, con muchos golpes militares, poca gente con voto y una industria que llega tarde.
+? causas de la guerra de la Independencia ; qué fue el turno de partidos
 # que cambio con los borbones; que cambiaron los borbones; cambios con los borbones; que hizo felipe v; reinado de felipe v; quien fue felipe v; decretos de nueva planta; que fueron los decretos de nueva planta; centralismo borbonico | borbones reformismo-ilustrado
 Llegan en 1700 con **Felipe V** y copian el modelo francés: un solo rey y las mismas leyes en casi todas partes.
 - **Decretos de Nueva Planta**, de 1707 a 1716: Valencia, Aragón, Mallorca y Cataluña pierden sus leyes y sus Cortes. Navarra y las provincias vascas las conservan, porque apoyaron a Felipe.
@@ -697,6 +713,17 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# autores del exilio; escritores del exilio; autores exiliados; escritores exiliados; literatura del exilio; la literatura del exilio; quienes se exiliaron tras la guerra civil; novelistas del exilio; poetas del exilio | poesia-posguerra
+Al acabar la guerra, en 1939, se marcha buena parte de quienes escribían.
+| Género | Quién | Una obra |
+| Poesía | Juan Ramón Jiménez, Alberti, Cernuda, Salinas, Guillén, León Felipe | *La realidad y el deseo*, que Cernuda amplía en el exilio |
+| Novela | Ramón J. Sender | *Réquiem por un campesino español* |
+| Novela | Max Aub | *El laberinto mágico* |
+| Novela | Francisco Ayala | *Muertes de perro* |
+| Novela | Rosa Chacel, Arturo Barea | *Memorias de Leticia Valle*; *La forja de un rebelde* |
+| Teatro | Alejandro Casona | *La dama del alba* |
+| Pensamiento | María Zambrano | *Filosofía y poesía* |
+**Temas**: la guerra, la España perdida, la memoria y la extrañeza de vivir lejos.
 # deber y deber de; diferencia entre deber y deber de; diferencia entre perifrasis de obligacion y probabilidad; perifrasis de obligacion y de probabilidad; diferencia entre perifrasis de obligacion y de probabilidad; tipos de perifrasis verbales; clases de perifrasis verbales; perifrasis verbales; perifrasis modales y aspectuales; diferencia entre perifrasis modales y aspectuales | sintaxis errores-frecuentes
 **Modales**, dicen la actitud de quien habla:
 - **Obligación**: «debe estudiar», «tiene que venir», «hay que salir».
@@ -1036,13 +1063,13 @@ En España las divulga Ramón Gómez de la Serna, con sus greguerías.
 2. **Años cincuenta, social**: «la poesía es un arma cargada de futuro». Celaya y Blas de Otero.
 3. **Grupo del 50**: vuelve lo íntimo, con ironía. Gil de Biedma, Ángel González, Gloria Fuertes y José Ángel Valente.
 4. **Desde 1970, los novísimos**: cine, cultura y juego. Gimferrer, Ana María Moix.
-# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra | teatro-posguerra
+# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro posterior a 1936; teatro despues de 1936; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra | teatro-posguerra
 - **Comedia burguesa**: matrimonios, enredos y buen final. Benavente y sus seguidores.
 - **Humor**: Jardiel Poncela y Mihura, con *Tres sombreros de copa*, escrita en 1932 y estrenada en 1952.
 - **Realista y social**: Buero Vallejo con *Historia de una escalera* (1949) y Alfonso Sastre con *Escuadra hacia la muerte* (1953).
 - **Experimental**: Fernando Arrabal y Francisco Nieva.
 Buero escribía lo que la censura dejaba pasar; Sastre defendía escribir como si no existiera. Fue el debate del **posibilismo**.
-# caracteristicas del boom; autores del boom; caracteristicas del realismo magico; boom hispanoamericano | boom lit-actual-hispanoamerica
+# caracteristicas del boom; autores del boom; novela hispanoamericana del boom; la novela del boom; el boom de la novela hispanoamericana; novela hispanoamericana; la novela hispanoamericana; caracteristicas del realismo magico; boom hispanoamericano | boom lit-actual-hispanoamerica
 **Autores**: García Márquez, Vargas Llosa, Cortázar y Carlos Fuentes. Antes, Borges, Rulfo y Carpentier.
 - Lo imposible contado como si fuera normal: el **realismo mágico**.
 - Tiempo desordenado: saltos, círculos y finales que se saben desde el principio.
@@ -1173,6 +1200,16 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
+# obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua | lit-posguerra lit-98-27 lit-teatro-xx
+Depende de tu comunidad. Algunas dan una **lista cerrada** de lecturas y otras no: mírala en las orientaciones de Lengua, en la página de la PAU de tu universidad, o pregúntalo en tu instituto.
+En Madrid, el modelo de 2027 no da lista: una pregunta es sobre **una obra que hayas leído**.
+Con lista o sin ella, de cada obra que lleves prepara cinco cosas:
+1. **Autor, año y movimiento**, en una línea.
+2. **Argumento**, en cinco.
+3. **Dos o tres temas**, con una escena que los pruebe.
+4. **Cómo está contada**: narrador, tiempo, lenguaje.
+5. **Por qué importa** en la literatura de su época.
+? Cómo es el examen de Lengua ; Argumento de «Luces de bohemia»
 # como se analiza una oracion; analiza sintacticamente*; analiza la oracion*; analiza la frase*; analiza esta frase*; analiza esta oracion*; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
 1. **Verbos conjugados**: tantos como proposiciones.
 2. **Nexos**: qué une cada una.
@@ -1594,7 +1631,7 @@ La subordinada entera se cambia por *eso*. Lo que haga *eso* es su función.
 | De un adjetivo | Estoy seguro **de que vendrá** | Seguro *de eso* |
 ? tipos de subordinadas ; valores de que
 
-# teatro anterior a 1939; caracteristicas del teatro anterior a 1939; teatro hasta 1939; teatro de principios del siglo xx; teatro espanol anterior a 1939; teatro antes de la guerra; teatro de antes de la guerra civil; teatro del siglo xx hasta 1939; teatro desde principios de siglo hasta 1939 | lit-teatro-xx machado-valle
+# teatro anterior a 1939; teatro anterior a 1936; teatro hasta 1936; caracteristicas del teatro anterior a 1939; teatro hasta 1939; teatro de principios del siglo xx; teatro espanol anterior a 1939; teatro antes de la guerra; teatro de antes de la guerra civil; teatro del siglo xx hasta 1939; teatro desde principios de siglo hasta 1939 | lit-teatro-xx machado-valle
 Hay dos teatros a la vez: el que llena las salas y el que quiere cambiarlo.
 - **El que triunfa**: la comedia burguesa de **Benavente** (*Los intereses creados*, 1907), el teatro en verso de **Marquina** y el humor de **Arniches** y de los hermanos **Álvarez Quintero**.
 - **El que renueva**: **Unamuno**, de ideas y casi sin decorado; **Valle-Inclán**, que llega al **esperpento** con *Luces de bohemia* (1920); y **Lorca**, que une poesía y tragedia.
@@ -1621,6 +1658,15 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# que autores entran en filosofia; autores que entran en filosofia; que autores entran en filosofia en madrid; que filosofos entran en selectividad; que filosofos entran en la pau; que autores caen en filosofia; que filosofos caen; autores de filosofia para selectividad; que autores entran en historia de la filosofia | platon kant nietzsche
+Depende de tu comunidad: algunas dan una lista cerrada de autores y de textos. Mírala en las orientaciones de la materia, en la página de la PAU de tu universidad.
+**En Madrid** no se dice de antemano de quién será el texto. En el modelo de 2027 son Aristóteles y Hannah Arendt; en 2026 salieron Platón, Hume, Descartes y Marx.
+En las demás preguntas **eliges tú el autor**: «Exponga el problema del ser humano en un autor de la época moderna». Con cuatro bien sabidos las cubres casi todas:
+- **Antiguo o medieval**: Platón o Aristóteles.
+- **Moderno**: Descartes o Kant.
+- **Contemporáneo**: Marx o Nietzsche, y uno más, como Ortega o Beauvoir.
+De cada uno prepara el conocimiento, el ser humano, la ética, la política y Dios.
+? el conocimiento en Platón ; la ética en Kant ; Dios en Nietzsche
 # paradigma segun kuhn; que es un paradigma segun kuhn; que es un paradigma; revoluciones cientificas de kuhn; revolucion cientifica segun kuhn; como avanza la ciencia segun kuhn; kuhn y la ciencia; diferencia entre popper y kuhn; popper y kuhn | wittgenstein
 Un **paradigma** es la manera de ver y de investigar que comparte una comunidad científica: teorías, métodos y ejemplos.
 1. **Ciencia normal**: se resuelven problemas dentro del paradigma.
@@ -3618,7 +3664,7 @@ A **Galicia** llegan primero las borrascas del Atlántico. Chocan con las monta�
 # densidad de poblacion de espana; densidad media de espana; cual es la densidad de poblacion espanola; provincias mas densas de espana; provincias menos densas de espana; donde vive mas gente en espana | desequilibrios conceptos-poblacion-ciudad
 La **media** ronda los 97 habitantes por km², pero casi ningún sitio se parece a la media.
 - **Por encima**: Madrid, que pasa de 800, y las costas, sobre todo Barcelona, el País Vasco, la costa mediterránea y las islas.
-- **Por debajo**: el interior. Soria y Teruel rondan los 9: menos de 10 se considera un **desierto demográfico**.
+- **Por debajo**: el interior. Soria y Teruel rondan los 9: por debajo de 10 se suele hablar de **desierto demográfico**. La Unión Europea llama escasamente poblada a la provincia con menos de 12,5.
 **Causas**: el éxodo rural de los años sesenta, la industria y los servicios en Madrid y la costa, el turismo y el envejecimiento del campo.
 ? ¿Cómo se calcula la densidad de población? ; ¿Qué es la España vaciada?
 # clima oceanico caracteristicas; clima oceanico; caracteristicas del clima oceanico; clima atlantico; como es el clima oceanico | climas-peninsula clima
@@ -4381,6 +4427,35 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# causas de la caida del imperio romano; por que cayo el imperio romano; por que cae roma; causas de la caida de roma; fin del imperio romano; crisis del siglo iii en roma; decadencia del imperio romano | roma
+No hay una sola causa: se juntan varias desde el **siglo III**.
+- **Política**: en cincuenta años hay más de veinte emperadores, casi todos puestos y matados por el ejército.
+- **Económica**: moneda con cada vez menos plata, precios que suben, impuestos que ahogan. La gente deja las ciudades y busca protección en las grandes fincas del campo.
+- **Militar**: fronteras muy largas. Se contratan soldados germanos, y los **hunos** empujan a otros pueblos hacia dentro.
+- **División**: en el **395**, Teodosio reparte el Imperio entre sus dos hijos.
+**Las fechas**: los visigodos saquean Roma en el 410, y en el **476** Odoacro quita del trono a Rómulo Augústulo. En Oriente, el Imperio sigue hasta 1453.
+? Qué es la romanización ; Etapas de la historia de Roma
+# la familia romana; familia romana; que es la familia en roma; pater familias; que es el pater familias; patria potestas; tria nomina; nombre romano; como eran los nombres romanos | sociedad-romana
+***Familia*** era todo lo que dependía del padre: mujer, hijos, esclavos y bienes.
+- ***Pater familias***: el varón de más edad. Tiene la ***patria potestas***: decide sobre bodas, herencias y, en teoría, hasta sobre la vida de sus hijos.
+- ***Matrona***: dirige la casa y a los esclavos. No vota ni ocupa cargos.
+- **Religión de casa**: los **lares** cuidan el hogar; los **penates**, la despensa; los **manes** son los antepasados.
+- **El nombre** de un varón: ***praenomen*** (Marco), ***nomen*** de la *gens* (Tulio) y ***cognomen*** (Cicerón). A la hija se la llamaba con el *nomen* en femenino: Tulia.
+? La mujer en Roma ; Clases sociales en Roma
+# la educacion en roma; educacion en roma; la escuela en roma; como era la escuela en roma; la educacion romana; litterator grammaticus y rhetor | sociedad-romana
+Hasta los siete años, en casa. Después, quien podía pagarlo:
+| Etapa | Edad | Con quién | Qué se aprende |
+| **Primera** | 7 a 11 | *litterator* o *ludi magister* | leer, escribir y contar |
+| **Segunda** | 12 a 16 | *grammaticus* | poetas latinos y griegos, historia |
+| **Tercera** | desde los 16 o 17 | *rhetor* | hablar en público, para la política y los juicios |
+Escribían con un punzón, el ***stilus***, sobre tablillas de cera. Muchos maestros eran griegos, a veces esclavos. Las niñas solían quedarse en la primera etapa.
+? Qué es el cursus honorum ; La familia romana
+# valores de ne; ne en latin; que es ne en latin; usos de ne en latin; que significa ne en latin | nexos-latinos subjuntivo-latino
+- ***Ne* + subjuntivo**, tras un verbo principal: «para que no». *Fugit ne capiatur*, «huye para que no lo capturen».
+- **Tras un verbo de temor**, *timeo ne veniat*: «temo **que venga**». No lleva «no» en castellano.
+- **En una orden negativa**: *ne transieris*, «no cruces».
+- **-ne**, pegada a la primera palabra: pregunta de sí o no. *Venisne?*, «¿vienes?».
+? valores de ut ; valores de cum
 # como se traduce un ablativo absoluto; traducir un ablativo absoluto; como se traduce el ablativo absoluto; como reconocer un ablativo absoluto; ablativo absoluto en latin | infinitivo-participio
 1. **Reconócelo**: un nombre y un participio en ablativo, entre comas y sin preposición: *urbe capta*.
 2. **Comprueba que va suelto**: ese nombre no es ni el sujeto ni otro complemento de la principal.
@@ -4585,6 +4660,115 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# los juegos olimpicos en grecia; juegos olimpicos en grecia; juegos olimpicos antiguos; olimpiadas en la antigua grecia; juegos olimpicos en la antiguedad; olimpia; que son los juegos panhelenicos; juegos panhelenicos | grecia
+Se celebran en **Olimpia**, en honor de **Zeus**, cada cuatro años desde el **776 a. C.**
+- **Tregua sagrada**: durante los juegos no se atacaba a quien viajaba a ellos.
+- **Quién compite**: griegos varones y libres, desnudos. Las mujeres tenían carrera propia, en honor de Hera.
+- **Pruebas**: carrera del estadio, de unos 190 metros; pentatlón (carrera, salto, disco, jabalina y lucha); boxeo, pancracio y carros.
+- **Premio**: una corona de olivo, y la fama en su ciudad.
+Se acaban a finales del siglo IV d. C., cuando el Imperio prohíbe los cultos antiguos. Los modernos empiezan en Atenas en 1896.
+Otros juegos de todos los griegos: los **píticos**, en Delfos, los **ístmicos** y los **nemeos**.
+? Qué es la polis ; Las guerras médicas
+# caracteristicas de los dioses griegos; como eran los dioses griegos; como son los dioses griegos; que es un heroe griego; diferencia entre dios y heroe en grecia; diferencia entre dioses y heroes; que es un heroe en la mitologia; la religion griega; religion en grecia | mitos-griegos
+| Dioses | Héroes |
+| **inmortales**, siempre jóvenes | **mortales**, aunque hagan cosas increíbles |
+| viven en el Olimpo; toman néctar y ambrosía | viven entre la gente |
+| cada uno manda en algo y tiene su símbolo | muchos, hijos de un dios y de una mortal, o al revés |
+| se les hacen sacrificios en los templos | se les honra junto a su tumba |
+- Los dioses son **como personas**: se enamoran, tienen celos, se vengan. No son un modelo de conducta.
+- Tampoco lo pueden todo: hay un **destino** que ni Zeus cambia.
+- El héroe suele caer por su ***hybris***, creerse por encima de su límite.
+? Los doce trabajos de Heracles ; Dioses griegos y romanos
+# que son las contracciones en griego; contracciones en griego; verbos contractos; verbos contractos en griego; contraccion de vocales en griego; conjuga timao; conjuga poieo; conjuga deloo | verbo-griego
+Son verbos con la raíz acabada en **α**, **ε** u **ο**. Esa vocal choca con la de la terminación y las dos se funden en una larga.
+| Chocan | Queda |
+| α + ε, α + η | ᾱ |
+| α + ο, α + ω, α + ου | ω |
+| ε + ε | ει |
+| ε + ο | ου |
+| ο + ε, ο + ο | ου |
+En presente, quedan así:
+|  | τιμάω, honrar | ποιέω, hacer | δηλόω, mostrar |
+| yo | τιμῶ | ποιῶ | δηλῶ |
+| tú | τιμᾷς | ποιεῖς | δηλοῖς |
+| él, ella | τιμᾷ | ποιεῖ | δηλοῖ |
+| nosotros | τιμῶμεν | ποιοῦμεν | δηλοῦμεν |
+| vosotros | τιμᾶτε | ποιεῖτε | δηλοῦτε |
+| ellos, ellas | τιμῶσι(ν) | ποιοῦσι(ν) | δηλοῦσι(ν) |
+**Pista**: un presente con circunflejo al final casi siempre es un contracto. En el diccionario, búscalo sin contraer.
+# declina kalos; declina agathos; adjetivos griegos; adjetivos en griego; declinacion de los adjetivos griegos; declina un adjetivo griego; como se declina un adjetivo griego; primera clase de adjetivos griegos | primera-segunda articulo-griego
+Con **καλός, καλή, καλόν**, «hermoso»: el masculino y el neutro van por la 2ª declinación, y el femenino, por la 1ª.
+| Singular | Masc. | Fem. | Neutro |
+| Nominativo | καλός | καλή | καλόν |
+| Vocativo | καλέ | καλή | καλόν |
+| Acusativo | καλόν | καλήν | καλόν |
+| Genitivo | καλοῦ | καλῆς | καλοῦ |
+| Dativo | καλῷ | καλῇ | καλῷ |
+| **Plural** | | | |
+| Nominativo | καλοί | καλαί | καλά |
+| Acusativo | καλούς | καλάς | καλά |
+| Genitivo | καλῶν | καλῶν | καλῶν |
+| Dativo | καλοῖς | καλαῖς | καλοῖς |
+Igual va ἀγαθός, «bueno». Si la raíz acaba en ε, ι o ρ, el femenino lleva ᾱ: δίκαιος, δικαία, δίκαιον.
+# declina houtos; declina outos; demostrativos griegos; pronombres griegos; pronombres en griego; pronombres demostrativos en griego; este en griego | articulo-griego
+**οὗτος, αὕτη, τοῦτο**, «este, ese». Lleva τ- donde la lleva el artículo.
+| Singular | Masc. | Fem. | Neutro |
+| Nominativo | οὗτος | αὕτη | τοῦτο |
+| Acusativo | τοῦτον | ταύτην | τοῦτο |
+| Genitivo | τούτου | ταύτης | τούτου |
+| Dativo | τούτῳ | ταύτῃ | τούτῳ |
+| **Plural** | | | |
+| Nominativo | οὗτοι | αὗται | ταῦτα |
+| Acusativo | τούτους | ταύτας | ταῦτα |
+| Genitivo | τούτων | τούτων | τούτων |
+| Dativo | τούτοις | ταύταις | τούτοις |
+- **ὅδε, ἥδε, τόδε**: este de aquí. Es el artículo con -δε pegado.
+- **ἐκεῖνος, ἐκείνη, ἐκεῖνο**: aquel.
+- **αὐτός, αὐτή, αὐτό**: él mismo; con artículo delante, ὁ αὐτός, «el mismo». Fuera del nominativo, también «lo, la, le».
+# declina hos; relativo griego; pronombre relativo griego; el relativo en griego; pronombre relativo en griego | sintaxis-griega
+**ὅς, ἥ, ὅ**, «que, el cual». Se parece al artículo, pero sin τ- y siempre con espíritu áspero y tilde.
+| Singular | Masc. | Fem. | Neutro |
+| Nominativo | ὅς | ἥ | ὅ |
+| Acusativo | ὅν | ἥν | ὅ |
+| Genitivo | οὗ | ἧς | οὗ |
+| Dativo | ᾧ | ᾗ | ᾧ |
+| **Plural** | | | |
+| Nominativo | οἵ | αἵ | ἅ |
+| Acusativo | οὕς | ἅς | ἅ |
+| Genitivo | ὧν | ὧν | ὧν |
+| Dativo | οἷς | αἷς | οἷς |
+Concuerda con su antecedente en género y número. El caso lo pone lo que hace en su oración.
+# pronombres personales griegos; pronombres personales en griego; yo en griego; declina yo en griego | articulo-griego
+|  | yo | tú | nosotros | vosotros |
+| Nominativo | ἐγώ | σύ | ἡμεῖς | ὑμεῖς |
+| Acusativo | ἐμέ, με | σέ | ἡμᾶς | ὑμᾶς |
+| Genitivo | ἐμοῦ, μου | σοῦ | ἡμῶν | ὑμῶν |
+| Dativo | ἐμοί, μοι | σοί | ἡμῖν | ὑμῖν |
+Las formas cortas, με, μου y μοι, no llevan acento: se apoyan en la palabra de antes. ἡμεῖς empieza por eta, «nosotros»; ὑμεῖς, por ípsilon, «vosotros».
+# personajes de la iliada; quienes son los personajes de la iliada; heroes de la iliada; griegos y troyanos en la iliada | literatura-griega
+| Griegos | Troyanos |
+| **Aquiles**, el mejor guerrero; su cólera es el tema del poema | **Héctor**, hijo del rey, defiende la ciudad y a su familia |
+| **Agamenón**, jefe de los griegos; le quita a Briseida | **Príamo**, el rey viejo, que pide el cuerpo de su hijo |
+| **Menelao**, rey de Esparta y marido de Helena | **Paris**, que se llevó a Helena |
+| **Odiseo**, el más astuto | **Andrómaca**, mujer de Héctor |
+| **Patroclo**, el amigo de Aquiles; muere llevando las armas de este | **Eneas**, que en Roma será el héroe de la *Eneida* |
+**Los dioses** también toman partido: Hera, Atenea y Poseidón, por los griegos; Afrodita, Apolo y Ares, por los troyanos.
+? argumento de la Ilíada ; argumento de la Odisea
+# que es el teatro griego; teatro griego; el teatro griego; origen del teatro griego; como era el teatro griego; caracteristicas del teatro griego; el teatro en grecia; el teatro en la antigua grecia | teatro-griego tragicos comedia-griega
+Nace en **Atenas**, en el siglo VI a. C., en las fiestas del dios **Dioniso**. Era un concurso, lo pagaba la ciudad y acudían miles de personas.
+- **Actores**: solo hombres, con máscara. Como mucho, tres para todos los papeles.
+- **Coro**: canta, baila y comenta lo que pasa.
+- **Tragedia**: héroes y dioses, en verso elevado. Esquilo, Sófocles y Eurípides.
+- **Comedia**: gente corriente, burla y política. Aristófanes y, más tarde, Menandro.
+- **Drama satírico**: una pieza breve y burlona, con sátiros, que cerraba las tragedias.
+? partes del teatro griego ; partes de la tragedia griega
+# partes del teatro griego; partes de un teatro griego; el edificio del teatro griego; partes de un teatro en grecia | teatro-griego
+- **Graderío** (*koilon*): en semicírculo, apoyado en la ladera de una colina.
+- **Orquestra**: el círculo del centro, donde canta y baila el coro.
+- **Escena** (*skené*): la construcción del fondo. De ella salen los actores y hace de palacio o de templo.
+- **Proscenio**: la plataforma delante de la escena.
+- **Párodos**: los dos pasillos de los lados, por donde entra el coro.
+El romano se parece, pero se levanta sobre bóvedas en terreno llano, y su orquestra es un semicírculo.
 # articulo griego; declinacion del articulo griego; tabla del articulo griego | articulo-griego
 | | Masc. | Fem. | Neutro | Masc. pl. | Fem. pl. | Neutro pl. |
 | Nominativo | ὁ | ἡ | τό | οἱ | αἱ | τά |
@@ -4755,6 +4939,27 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# defining and non-defining relative clauses; defining and non-defining; defining relative clauses; non-defining relative clauses; relative clauses defining non-defining; especificativas y explicativas en ingles; diferencia entre defining y non-defining; cuando se puede quitar that; omitir el relativo en ingles | relative-modals
+| | Defining | Non-defining |
+| Qué hace | dice **cuál** | añade un dato de más |
+| Comas | no | **sí** |
+| *That* | vale | **no vale** |
+| Quitar el pronombre | sí, si detrás hay un sujeto | nunca |
+| Ejemplo | *The book (that) I read was great* | *Dune, **which** I read in May, was great* |
+- Si detrás de *who* o *which* va un verbo, el pronombre no se quita: *the man **who** lives here*.
+- *Whose* no se quita nunca: *the boy whose bike was stolen*.
+En los ejercicios de unir frases, quita el pronombre que sobra: *the book which I read*, sin *it*.
+? Relativos en inglés ; Cómo se une una frase con which
+# formal email; how to write a formal email; how to write a formal letter; formal letter; carta formal en ingles; correo formal en ingles; email formal en ingles; como se escribe una carta formal en ingles; dear sir or madam; yours faithfully o yours sincerely; letter of complaint; letter of application | emails-letters
+| Parte | Qué se escribe |
+| **Saludo** | *Dear Sir or Madam,* · con nombre, *Dear Ms Hill,* |
+| **Por qué escribes** | *I am writing to complain about / enquire about / apply for…* |
+| **Los detalles** | *Firstly, … In addition, …* |
+| **Lo que pides** | *I would be grateful if you could… · I would like to know…* |
+| **Cierre** | *I look forward to hearing from you.* |
+| **Despedida** | *Yours faithfully,* si no sabes el nombre · *Yours sincerely,* si lo sabes |
+Sin contracciones, sin exclamaciones y sin *Hi*. A un amigo es al revés: *Hi Tom, I'm…, Write soon.*
+? Linkers en inglés ; Cómo se escribe un essay
 # cuando se usa have been; have been; diferencia entre have been y have gone; have been o have gone; have been y was; diferencia entre have been y was; como se usa have been | tenses
 - **He estado** o **llevo**, hasta ahora: *I have been here for two hours*.
 - **Have been + -ing**, algo que empezó antes y sigue: *I have been studying since nine*.
@@ -4823,7 +5028,7 @@ Pídeme los de un verbo: «phrasal verbs con get».
 # phrasal verbs break; phrasal verb con break | phrasal-verbs
 - **break down**: averiarse; echarse a llorar. **break up**: romper una relación. **break into**: entrar a robar.
 - **break out**: estallar una guerra o un fuego. **break in**: entrar por la fuerza.
-# linkers; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; connectors; connectors para el writing; conectores para el writing | writing
+# linkers; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; linking words; linking words of contrast; linking words for contrast; words of contrast; connectors; connectors para el writing; conectores para el writing | writing
 | Para | Linkers | Detrás |
 | Añadir | moreover, in addition, besides | Coma |
 | Oponer | however, nevertheless, on the other hand | Coma |
@@ -4947,6 +5152,15 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
+# pronoms cod et coi; cod et coi; pronoms cod; pronoms coi; cod y coi; pronombres cod y coi en frances; complement d'objet direct et indirect; pronombres de complemento en frances; le la les lui leur | pronoms-ecrit
+| | Sustituye a | Pronombres | Ejemplo |
+| **COD** | algo sin preposición | *me, te, le, la, nous, vous, les* | *Je vois Paul* → *je **le** vois* |
+| **COI** | *à* + persona | *me, te, lui, nous, vous, leur* | *Je parle à Paul* → *je **lui** parle* |
+- Van **delante del verbo**: *je ne **le** vois pas*. Con dos verbos, delante del infinitivo: *je vais **lui** parler*.
+- *Lui* vale para él y para ella; *leur*, para varios.
+- Con *avoir*, si el COD va delante, el participio concuerda: *les fleurs que j'ai achet**ées***.
+Verbos con *à* que en español engañan: *téléphoner **à***, *répondre **à***, *demander **à***. Sin *à*: *écouter la radio*, *regarder quelqu'un*, *attendre le bus*.
+? Cuándo se usa y y en en francés ; Pronoms relatifs
 # diferencia entre indicativo y subjuntivo en frances; por que se usa el subjuntivo en frances | futur-condition but-opposition
 - **Indicativo**: lo que doy por cierto. *Je pense qu’il vient.*
 - **Subjonctif**: lo que quiero, temo, dudo o me hace falta. *Je veux qu’il vienne.*
@@ -5003,7 +5217,7 @@ Al acabar, repasa tres cosas: concordancias, acentos y tiempos.
 - **Estar de acuerdo**: *Je suis d'accord avec, il est vrai que.*
 - **No estarlo**: *Je ne suis pas d'accord, au contraire.*
 - **Matizar**: *D'une part… d'autre part, il est possible que* + subjonctif.
-# y y en en frances; pronombre y; pronombre en en frances; cuando se usa y y en; pronoms y et en; pronoms y en; les pronoms y et en | pronoms-ecrit
+# y y en en frances; en et y; y et en; en et y en frances; en y y en frances; pronombre y; pronombre en en frances; cuando se usa y y en; pronoms y et en; pronoms y en; les pronoms y et en | pronoms-ecrit
 - ***Y***: un lugar o «a algo». *Tu vas à Paris? J'**y** vais. Je pense à l'examen: j'**y** pense.*
 - ***En***: una cantidad o «de algo». *Tu veux du pain? J'**en** veux. Il parle de son travail: il **en** parle.*
 Van delante del verbo. En imperativo afirmativo, detrás: *Vas-y! Prends-en!*
@@ -5065,7 +5279,14 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
-# como se comenta un cuadro; como comentar un cuadro; comentario de un cuadro; comentar una pintura; como se comenta una pintura; pasos para comentar un cuadro; como se comenta un cuadro en el examen | comentar-obra vocabulario-imagen
+# que es el pan de oro; pan de oro; dorado; estofado; que es el estofado; fondo dorado; fondos dorados; policromia de la escultura; que es el dorado en un retablo | vocabulario-imagen
+Láminas **finísimas de oro** que se pegan sobre una tabla o una talla preparada con yeso y una arcilla roja, el bol.
+- **En la pintura medieval**: los fondos dorados no son un paisaje, son la luz de Dios, fuera del tiempo.
+- **En los retablos barrocos**: cubre la madera para que brille con las velas.
+- **Estofado**: se dora la ropa de la escultura, se pinta encima y se rasca el color para que asome el oro. Lo hacen Berruguete y los imagineros.
+- **En 1908**: Klimt lo recupera en *El beso*.
+? Qué es el temple ; Qué es un retablo
+# como se comenta un cuadro; como comentar un cuadro; tengo que comentar un cuadro que no conozco; comentar un cuadro que no conozco; no conozco el cuadro del examen; me ponen un cuadro que no conozco; comentario de un cuadro; comentar una pintura; como se comenta una pintura; pasos para comentar un cuadro; como se comenta un cuadro en el examen | comentar-obra vocabulario-imagen
 1. **Qué es**: título, autor, fecha, estilo y técnica, si es óleo, fresco o temple.
 2. **Qué se ve**: figuras, lugar y qué está pasando. Sin interpretar todavía.
 3. **Cómo está hecho**: composición, luz, color, dibujo o mancha, y cómo consigue la profundidad.
@@ -5689,6 +5910,14 @@ Un coro mixto suele ir a cuatro: soprano, contralto, tenor y bajo.
 - Ojo con el **tabaco**, el humo y el aire seco.
 - Si te **duele**, para. Si la ronquera dura más de dos semanas, al médico.
 @ musical
+# que es una tonalidad menor; tonalidad menor; diferencia entre tono mayor y menor; diferencia entre tonalidad mayor y menor; modo mayor y modo menor; mayor y menor en musica; tonalidad relativa; relativo menor | escalas-acordes cadencias
+| | Mayor | Menor |
+| **Tercera** | 4 semitonos: do-mi | 3 semitonos: do-mi bemol |
+| **Escala** | T-T-S-T-T-T-S | T-S-T-T-S-T-T |
+| **Suele sonar** | abierta, alegre | íntima, triste |
+**T** es un tono y **S**, un semitono. Cada tonalidad mayor tiene su **relativa menor**, con las mismas alteraciones, una tercera menor por debajo: do mayor y la menor.
+En menor se suele subir medio tono la séptima nota, para que tire de la tónica. En la menor, sol sostenido.
+? Qué es una cadencia perfecta ; Qué es modular
 # escala de do mayor; como se forma una escala mayor; escala mayor; escala menor; formula de la escala mayor; diferencia entre escala mayor y menor | escalas-acordes
 **Mayor**: tono, tono, semitono, tono, tono, tono, semitono. En do: do re mi fa sol la si do.
 **Menor natural**: tono, semitono, tono, tono, semitono, tono, tono. En la: la si do re mi fa sol la.
@@ -5752,6 +5981,17 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# que es una funcion inyectiva; funcion inyectiva; funcion sobreyectiva; funcion biyectiva; funciones inyectivas sobreyectivas y biyectivas; inyectiva sobreyectiva y biyectiva | funciones
+- **Inyectiva**: dos $x$ distintos nunca dan el mismo $y$. Cualquier recta horizontal corta la gráfica una vez como mucho. $x^3$ lo es; $x^2$, no, porque $2$ y $-2$ dan $4$.
+- **Sobreyectiva**: todos los valores del conjunto de llegada salen alguna vez.
+- **Biyectiva**: las dos cosas a la vez. Solo entonces hay **función inversa** en todo el conjunto.
+Para demostrar que es inyectiva: supón $f(a)=f(b)$ y llega a $a=b$. Si la derivada no cambia de signo en un intervalo, ahí también lo es.
+? Cómo se calcula la función inversa ; Qué es el recorrido de una función
+# que es una matriz triangular; matriz triangular; matriz triangular superior; matriz triangular inferior; matriz diagonal; que es una matriz diagonal; matriz escalar | matrices determinantes
+- **Triangular superior**: todo ceros por debajo de la diagonal. **Inferior**: todo ceros por encima.
+- **Diagonal**: ceros fuera de la diagonal. **Escalar**: diagonal con el mismo número repetido, $kI$.
+Su determinante es **el producto de la diagonal**, sin más cuentas. Por eso el método de Gauss busca llegar a una triangular.
+? Propiedades de los determinantes ; Método de Gauss
 # limite de sen x/x; limite de sen x partido por x; limite de senx/x; limite de senx entre x; limite de sen x entre x; limite del seno de x entre x; limite de seno de x partido por x | limites
 $\displaystyle\lim_{x\to0}\frac{\operatorname{sen}x}{x}=1$
 Al sustituir sale $\frac00$. Con L'Hôpital, $\displaystyle\lim_{x\to0}\frac{\cos x}{1}=1$. Cerca de 0, el seno y el ángulo **en radianes** son casi iguales.
@@ -6100,6 +6340,42 @@ Ejemplo: $(1+\lambda,\,2,\,\lambda)$ y $x+y+z=7$. Queda $3+2\lambda=7$, $\lambda
 ? distancia de un punto a un plano ; ángulo entre recta y plano
 
 @ diseno
+# partes de una letra; anatomia de una letra; anatomia de la letra; anatomia tipografica; que es el asta de una letra; que es el ojo de una letra; ascendente y descendente | diseno-grafico
+- **Asta**: el trazo principal, casi siempre vertical.
+- **Barra** o travesaño: el trazo horizontal de la A o la H.
+- **Remate** o serifa: el pie que acaba el asta. Sin él, la letra es de palo seco.
+- **Panza**: la curva de la b, la p o la D. El hueco que encierra es la **contraforma**.
+- **Ascendente**: lo que sube por encima de la x, en b, d, l. **Descendente**: lo que baja de la línea, en g, p, q.
+- **Altura de la x**: lo que mide una minúscula sin ascendente. Cuanto más alta, mejor se lee en pequeño.
+- **Línea base**: la línea invisible en la que se apoyan todas.
+? Tipos de tipografía ; Qué es el interlineado
+# que es el styling; styling; streamline; streamlining; estilo aerodinamico; raymond loewy | funcionalismo quien-hizo-que
+Cambiar **el aspecto** de un producto para que se venda más, sin tocar cómo funciona. Crece en Estados Unidos en los años treinta, tras la crisis de 1929.
+- **Forma**: curvas aerodinámicas, *streamline*, también en cosas que no se mueven, como una nevera.
+- **Quién**: Raymond Loewy, con trenes, coches y electrodomésticos.
+- **La crítica**: el diseño europeo de la Bauhaus y de Ulm pide lo contrario, que la forma salga de la función.
+? Quién fue Dieter Rams ; Qué es la Bauhaus
+# principios de dieter rams; diez principios de dieter rams; los diez principios del buen diseno; decalogo de dieter rams; buen diseno segun dieter rams | funcionalismo
+Para Dieter Rams, un buen diseño:
+1. Es innovador.
+2. Hace útil el producto.
+3. Es estético.
+4. Hace que el producto se entienda.
+5. Es discreto.
+6. Es honesto: no promete lo que no da.
+7. Dura muchos años.
+8. Cuida hasta el último detalle.
+9. Respeta el medio ambiente.
+10. Es **tan poco diseño como sea posible**.
+En el examen no hace falta recitarlos: elige dos o tres y aplícalos al objeto que te den.
+? Quién fue Dieter Rams ; Qué es el funcionalismo
+# que es el storytelling; storytelling; contar una historia con una marca; narrativa de marca | marca probar-justificar
+Contar un producto, una marca o un proyecto **como una historia**, porque se recuerda mejor que una lista de datos.
+- **Alguien** con un problema: una persona concreta, no «los usuarios».
+- **Qué se interpone** en su camino.
+- **Cómo cambia** su vida con el producto.
+Al defender un proyecto funciona igual: a quién viste, qué le pasaba y qué hace ahora.
+? Qué es un briefing ; Diferencia entre logotipo e isotipo
 # reticula; que es una reticula; para que sirve una reticula; reticula en diseno | funcionalismo diseno-grafico
 Las líneas invisibles que ordenan una página: márgenes, columnas y el espacio entre ellas.
 - Todo se apoya en ellas: títulos, fotos y textos quedan alineados.
@@ -6151,6 +6427,25 @@ El diseño del envase y el embalaje. Tiene que:
 | Estilo suizo | 1950 en adelante | Retícula y orden |
 | Memphis | 1981-1988 | Color y broma |
 @ escenicas
+# partes de un escenario; partes del escenario; partes de un teatro a la italiana; escenario a la italiana partes; que son las bambalinas; que son las patas en un teatro; que es el proscenio; que es el foro; que es el telar; que es el ciclorama | escenografia-luces luz-ropa-espacio
+- **Embocadura** o boca: el marco por el que mira el público. La tapa el **telón**.
+- **Proscenio**: lo que queda por delante del telón, cerca del público.
+- **Foro**: el fondo. Ahí puede ir el **ciclorama**, una tela lisa y clara que se ilumina como un cielo.
+- **Hombros**: los laterales que no se ven, donde se espera para entrar.
+- **Patas** y **bambalinas**: telas negras que tapan los lados y la parte de arriba.
+- **Telar**: la zona alta desde la que suben y bajan decorados y focos.
+- **Foso**: debajo del suelo. El de la orquesta está delante del escenario.
+Al decir derecha o izquierda, aclara **de quién**, del actor o del espectador: son contrarias.
+? Tipos de iluminación escénica ; Qué es una escenografía
+# tipos de iluminacion escenica; tipos de iluminacion en teatro; iluminacion teatral; tipos de luz en teatro; luz cenital frontal y contraluz; efectos de la luz en escena; comentar la iluminacion de una escena | escenografia-luces luz-ropa-espacio
+| Desde dónde | Qué provoca |
+| **Frontal** | se ve todo, pero aplana las caras |
+| **Lateral** | da volumen; media cara queda en duda |
+| **Cenital**, desde arriba | aísla: un círculo en el suelo y nada más |
+| **Contraluz**, desde detrás | silueta y misterio; separa del fondo |
+| **Desde abajo** | deforma la cara: miedo, pesadilla |
+Al comentarla, di tres cosas: de dónde viene, de qué color es y qué provoca. Cálida sugiere casa o recuerdo; fría, noche o distancia.
+? Partes de un escenario ; Qué es una escenografía
 # comedia del arte; commedia dell arte; que es la comedia del arte; caracteristicas de la comedia del arte; personajes de la comedia del arte | italia-siglo-oro
 Teatro popular italiano, desde el siglo XVI, con compañías profesionales y también actrices.
 - **Improvisación** sobre un guion corto, el *canovaccio*.
@@ -6371,6 +6666,43 @@ El volcán no se puede apagar; lo que se puede bajar es la exposición y la vuln
 - **Leyes y acuerdos**: límites de emisión, y el que contamina paga. El Protocolo de Montreal frenó los CFC.
 ? causas de la contaminación ; consecuencias de la contaminación
 @ dibujoartistico
+# como se dibuja una cara; canon de la cara | retrato-escorzo figura-espacio
+De frente, y como guía, porque cada cara se sale un poco:
+1. Un **óvalo** y una línea vertical por el centro.
+2. Los **ojos**, a **media altura** de la cabeza. Casi todo el mundo los pone demasiado arriba.
+3. Entre un ojo y otro cabe **otro ojo**. A lo ancho, cinco.
+4. La cara, sin contar el pelo, en **tres tercios**: nacimiento del pelo a cejas, cejas a base de la nariz, y nariz a barbilla.
+5. La **boca**, a un tercio del camino de la nariz a la barbilla. Las **orejas**, entre las cejas y la base de la nariz.
+Primero sitúa y después detalla: un ojo perfecto mal puesto estropea el parecido.
+? Proporciones del cuerpo humano ; Qué es el encaje en dibujo
+# como se sombrea una esfera; sombrear una esfera; partes de la sombra en una esfera; como dar volumen a una esfera; luces y sombras de una esfera; como se sombrea | luz-color
+De la zona más clara a la más oscura:
+1. **Brillo**: el punto que mira a la luz. Deja el papel en blanco.
+2. **Luz** y **medio tono**: se oscurece poco a poco, siguiendo la curva.
+3. **Sombra propia**: la parte más oscura de la esfera. No está en el borde, sino un poco antes.
+4. **Luz reflejada**: junto al borde, algo más clara, por la luz que rebota en la mesa.
+5. **Sombra proyectada**: la que cae sobre la mesa, más oscura cerca de la esfera y con el borde más blando al alejarse.
+Fija de dónde viene la luz antes de empezar y no la cambies.
+? Tipos de sombras ; Qué es el claroscuro
+# colores calidos y frios; colores calidos; colores frios; diferencia entre colores calidos y frios; temperatura del color; que son los colores calidos | color-ojo luz-color
+- **Cálidos**: rojo, naranja, amarillo. Parecen **acercarse** y llaman la atención.
+- **Fríos**: azul, verde azulado, violeta. Parecen **alejarse** y calman.
+Depende de lo que haya al lado: un violeta rojizo es cálido junto a un azul y frío junto a un naranja.
+Para dar profundidad, lo cercano en cálidos y lo lejano en fríos y más claro: es la perspectiva atmosférica.
+? Colores complementarios ; Qué es la saturación
+# que es un color terciario; colores terciarios; colores primarios secundarios y terciarios; colores secundarios; primarios secundarios y terciarios | color-ojo luz-color
+- **Primarios**: no salen de mezclar otros. En pintura: cian, magenta y amarillo; en muchas cajas, azul, rojo y amarillo.
+- **Secundarios**: dos primarios a partes iguales. Naranja, verde y violeta.
+- **Terciarios**: un primario con su secundario vecino. Amarillo verdoso, azul verdoso, rojo anaranjado…
+En el **círculo cromático** van en ese orden, y enfrente de cada uno está su complementario.
+? Colores complementarios ; Síntesis aditiva y sustractiva
+# que es el valor de un color; cualidades del color; propiedades del color; tono valor y saturacion; tono saturacion y luminosidad; luminosidad de un color; que es el tono de un color; que es el matiz | color-ojo luz-color
+Todo color se describe con tres cosas:
+- **Tono** o matiz: su nombre, rojo, verde, azul.
+- **Valor** o luminosidad: lo claro o lo oscuro que es. Se ve bien pasando la imagen a grises.
+- **Saturación**: lo vivo o lo apagado. Baja al mezclarlo con gris o con su complementario.
+Al comentar una obra, di las tres: «azules oscuros y poco saturados» dice mucho más que «tonos fríos».
+? Colores cálidos y fríos ; Qué es la escala de grises
 # encaje; que es el encaje; como se encaja un dibujo; encajar un dibujo; encajar una figura | dibujar-examen interpretar-modelo
 Situar en el papel el tamaño, la inclinación y las proporciones antes de dibujar ningún detalle.
 - Empieza por la forma general, con líneas suaves: una caja, un óvalo, un eje.
@@ -6441,6 +6773,15 @@ Son proporciones medias: lo que hace que se parezca es en qué se aparta esa car
 | Encáustica | Cera caliente | Calor | Al enfriarse |
 | Fresco | La cal del muro | Agua | En horas |
 @ cs
+# tipos de muestreo; clases de muestreo; muestreo aleatorio simple; muestreo sistematico; muestreo estratificado; muestreo por conglomerados; diferencia entre estratos y conglomerados | muestreo
+| Tipo | Qué se hace | Ejemplo en un instituto |
+| **Aleatorio simple** | se sortean personas de la lista entera | 60 números al azar |
+| **Sistemático** | una de cada $k$, empezando en una al azar | de 1.200, una cada 20 |
+| **Estratificado** | se divide en grupos parecidos por dentro y se sortea en todos | tantos de cada curso |
+| **Por conglomerados** | se sortean grupos enteros y se pregunta a todo el grupo | tres clases completas |
+En el estratificado, el reparto suele ser **proporcional**: $n_i=n\cdot\dfrac{N_i}{N}$.
+No son al azar el de conveniencia, a quien tienes a mano, ni el de voluntarios: no permiten hacer intervalos de confianza.
+? Qué es el sesgo ; Qué es una muestra representativa
 # como se hace un problema de programacion lineal; pasos de programacion lineal; resolver un problema de programacion lineal; programacion lineal paso a paso; region factible | pl
 1. **Llama** $x$ e $y$ a lo que hay que decidir, con sus unidades.
 2. Escribe las **condiciones** como inecuaciones. No olvides $x\ge0$, $y\ge0$.
@@ -6612,6 +6953,67 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# arco capaz; como se hace un arco capaz; como se dibuja un arco capaz; que es el arco capaz; construir el arco capaz; arco capaz de un segmento | tangencias
+Los puntos desde los que un segmento se ve **siempre con el mismo ángulo**. Es un arco de circunferencia que acaba en los extremos del segmento.
+1. Dibuja el segmento $AB$ y su **mediatriz**.
+2. En $A$, por debajo, traza una recta $r$ que forme con $AB$ el ángulo pedido.
+3. Traza en $A$ la **perpendicular a $r$**. Donde corta a la mediatriz está el centro $O$.
+4. Con centro en $O$ y radio $OA$, dibuja el arco **del lado contrario a $r$**.
+Si el ángulo es de 90°, el centro es el punto medio de $AB$: el arco es una semicircunferencia.
+? Tangencias ; Qué es la potencia de un punto
+# secciones conicas; que es una seccion conica; que son las conicas; las conicas; curvas conicas; como se obtienen las conicas | conicas hiperbola-parabola
+Las curvas que salen al **cortar un cono con un plano**:
+| Curva | Cómo corta el plano | Qué cumplen sus puntos |
+| **Circunferencia** | perpendicular al eje | todos a la misma distancia del centro |
+| **Elipse** | inclinado, corta todas las generatrices | la **suma** de distancias a los focos no cambia: $2a$ |
+| **Parábola** | paralelo a una generatriz | igual de lejos del foco que de la directriz |
+| **Hipérbola** | paralelo a dos generatrices, por ejemplo al eje | la **resta** de distancias a los focos no cambia: $2a$ |
+? Cómo se dibuja una elipse ; Cómo se construye una parábola
+# como se construye una parabola; como se dibuja una parabola; construir una parabola por puntos; parabola por puntos; parabola dado el foco y la directriz | hiperbola-parabola
+Con el foco $F$ y la directriz $d$, por puntos:
+1. Traza por $F$ la perpendicular a $d$: es el **eje**. El **vértice** está a mitad de camino entre $F$ y $d$.
+2. Dibuja una paralela a $d$, a una distancia cualquiera $x$, del lado del foco.
+3. Con centro en $F$ y radio $x$, corta esa paralela. Salen **dos puntos**, uno a cada lado del eje.
+4. Repite con otras distancias y une los puntos a mano o con plantilla.
+Funciona porque cada punto está a la misma distancia, $x$, del foco y de la directriz.
+? Qué son las cónicas ; Cómo se dibuja una elipse
+# ovalo; como se dibuja un ovalo; como se construye un ovalo; ovalo dado el eje mayor; ovoide; diferencia entre ovalo y elipse; que es un ovalo | tangencias conicas
+Una curva cerrada hecha con **arcos de circunferencia** que se enlazan sin pico. Se parece a la elipse, pero la elipse no tiene ningún trozo circular.
+Con el eje mayor $AB$:
+1. Divide $AB$ en **tres partes iguales**. Las dos marcas son $O_1$ y $O_2$.
+2. Con centro en cada una y radio $\frac{AB}{3}$, dibuja dos circunferencias. Se cortan en $C$ y $D$.
+3. Une $C$ y $D$ con $O_1$ y $O_2$ y alarga las rectas hasta las circunferencias: ahí están los **puntos de tangencia**.
+4. Con centro en $C$ y en $D$, traza los dos arcos grandes entre esos puntos.
+El **ovoide** tiene un solo eje de simetría: es un huevo, con un extremo más ancho.
+? Cómo se dibuja una elipse ; Tangencias
+# triangulo ortico; que es el triangulo ortico; circunferencia de los nueve puntos; que es la circunferencia de los nueve puntos; circunferencia de feuerbach; recta de euler; que es la recta de euler | tangencias
+- **Triángulo órtico**: el que forman los tres **pies de las alturas**. Si el triángulo es acutángulo, el ortocentro del grande es el incentro del órtico.
+- **Circunferencia de los nueve puntos**: pasa por los tres puntos medios de los lados, los tres pies de las alturas y los tres puntos medios entre el ortocentro y cada vértice. Su radio es la **mitad** del de la circunscrita.
+- **Recta de Euler**: une ortocentro, baricentro y circuncentro. El centro de los nueve puntos también está en ella, a mitad de camino entre ortocentro y circuncentro.
+? Puntos notables de un triángulo ; Tangencias
+# traslacion en dibujo tecnico; que es una traslacion; traslacion giro y simetria; movimientos en el plano; transformaciones geometricas; que es la traslacion en geometria; giro en dibujo tecnico; simetria axial y central; isometrias | homologia afinidad
+| Transformación | Qué la define | Qué conserva |
+| **Traslación** | un vector: hacia dónde y cuánto | forma y tamaño |
+| **Giro** | un centro, un ángulo y un sentido | forma y tamaño |
+| **Simetría axial** | un eje, como un espejo | forma y tamaño, dada la vuelta |
+| **Simetría central** | un centro; es un giro de 180° | forma y tamaño |
+| **Homotecia** | un centro y una razón $k$ | la forma; el tamaño se multiplica por $k$ |
+| **Afinidad** y **homología** | un eje, y una dirección o un centro | que las rectas sigan siendo rectas |
+? Qué es una homología ; Qué es una afinidad
+# sistema europeo y americano; sistema europeo y americano de vistas; sistema europeo; sistema americano; primer diedro y tercer diedro; diferencia entre sistema europeo y americano | normalizacion
+| | Europeo, primer diedro | Americano, tercer diedro |
+| **Planta** | **debajo** del alzado | **encima** del alzado |
+| **Vista desde la izquierda** | a la derecha | a la izquierda |
+| **La idea** | la pieza está entre tú y el papel | el papel está entre tú y la pieza |
+En España se usa el **europeo**. El símbolo, un tronco de cono con sus dos vistas, dice cuál se ha usado.
+? Vistas de una pieza ; Normas de acotación
+# interseccion de dos planos; interseccion de dos planos en diedrico; interseccion entre planos; como se halla la interseccion de dos planos | plano-diedrico diedrico
+Es una **recta**, y basta con dos puntos comunes. Con las trazas:
+1. Donde se cortan las dos trazas **verticales** está $v_2$. Baja a la línea de tierra: ahí está $v_1$.
+2. Donde se cortan las dos trazas **horizontales** está $h_1$. Sube a la línea de tierra: ahí está $h_2$.
+3. Une $v_1$ con $h_1$: es la proyección horizontal, $i_1$. Une $v_2$ con $h_2$: es la vertical, $i_2$.
+Si dos trazas no se cortan en el papel, usa un **plano auxiliar** horizontal: corta a los dos en dos horizontales, que se cruzan en un punto de la solución.
+? Intersección de recta y plano en diédrico ; Tipos de rectas en diédrico
 # tipos de triangulos; clases de triangulos; clasificacion de los triangulos; triangulos segun sus lados; triangulos segun sus angulos; puntos notables de un triangulo; baricentro ortocentro incentro y circuncentro; diferencia entre baricentro ortocentro incentro y circuncentro | tangencias
 | Por sus lados | Por sus ángulos |
 | **Equilátero**: tres iguales | **Acutángulo**: los tres agudos |
@@ -6709,7 +7111,7 @@ Con los dos ejes, **por puntos**:
 Marca siempre los puntos de tangencia: en el examen cuentan.
 ? arco capaz ; potencia de un punto
 
-# como hacer un pentagono; como se dibuja un pentagono; pentagono regular; construir un pentagono; pentagono inscrito en una circunferencia; pentagono dado el lado; pentagono conocido el lado | tangencias
+# como hacer un pentagono; como se dibuja un pentagono; como se dibuja un pentagono regular; dibujar un pentagono regular; como se hace un pentagono regular; pentagono regular; construir un pentagono; pentagono inscrito en una circunferencia; pentagono dado el lado; pentagono conocido el lado | tangencias
 **Dentro de una circunferencia**:
 1. Dos diámetros perpendiculares, $AB$ y $CD$. El centro es $O$.
 2. Punto medio de $OB$: $M$.
@@ -6777,6 +7179,28 @@ La de máxima pendiente da el ángulo del plano con el horizontal; la de máxima
 Acaba con la visibilidad: a un lado del punto, la recta se ve; al otro, queda detrás del plano.
 
 @ movimientos
+# que es el raccord; raccord; continuidad en cine; tipos de raccord; eje de camara; salto de eje | dada-montaje nuevos-lenguajes
+La **continuidad entre dos planos** seguidos, para que el corte no se note.
+- **De mirada**: si alguien mira a la derecha, el plano siguiente enseña lo que hay ahí.
+- **De movimiento**: el gesto que empieza en un plano sigue en el otro.
+- **De luz, ropa y objetos**: el vaso medio lleno no se llena solo.
+- **De eje**: la cámara no cruza la línea que une a dos personas, o parecerá que miran al mismo lado.
+Hay cine que lo rompe a propósito: la Nouvelle Vague corta con saltos para que notes la cámara.
+? Qué es la Nouvelle Vague ; Qué es el efecto Kuleshov
+# elipsis en cine; que es una elipsis en cine; elipsis cinematografica; elipsis en el cine; salto de tiempo en cine | dada-montaje
+Saltarse **un trozo de tiempo** que el público completa solo. Alguien cierra la puerta de casa y ya está en el avión.
+- **Por corte directo**: de un plano a otro, sin avisar.
+- **Por fundido** en negro o encadenado: avisa de que ha pasado tiempo.
+- **Con un objeto**: una vela consumida, un cenicero lleno, un niño que en el plano siguiente es adulto.
+En una redacción o una novela es lo mismo: se calla lo que no hace falta contar.
+? Qué es el raccord ; Tipos de planos de cine
+# eisenstein; quien fue eisenstein; serguei eisenstein; el acorazado potemkin; montaje de eisenstein; cine sovietico; montaje sovietico | dada-montaje
+Director soviético (1898-1948). Para él, el sentido no está en un plano, sino en **el choque de dos**.
+- ***El acorazado Potemkin*** (1925): un motín de marineros en 1905. En la escalera de Odesa se cruzan botas que bajan, caras y un cochecito que cae.
+- ***Octubre*** (1928): la revolución de 1917.
+**Montaje**: planos cortos que chocan en tamaño, dirección y ritmo, para provocar una idea o una emoción.
+Kuleshov lo había probado antes: la misma cara dice cosas distintas según el plano que va al lado.
+? Qué es el efecto Kuleshov ; Qué es el raccord
 # vanguardias historicas; tipos de vanguardias artisticas; ismos; lista de vanguardias; vanguardias en orden | vanguardias-hoy dada-montaje
 | Vanguardia | Desde | Idea | Quién |
 | Fauvismo | 1905 | Color libre | Matisse |
@@ -6819,6 +7243,25 @@ Y según el **ángulo**: normal, a la altura de los ojos; picado, desde arriba, 
 ? movimientos de cámara ; montaje
 
 @ dibujoaplicado
+# que es un teselado; teselado; teselacion; como se hace una teselacion; mosaico geometrico; que poligonos cubren el plano | modulos
+Cubrir el plano con piezas **sin huecos y sin que se pisen**.
+- **Con un solo polígono regular** solo sirven tres: triángulo, cuadrado y hexágono. Sus ángulos caben un número exacto de veces en 360°.
+- **Con varios** a la vez hay más, como octógonos y cuadrados: el suelo de muchas cocinas.
+- **Con figuras propias**: quita un trozo de un lado del cuadrado y pégalo en el lado contrario. La pieza sigue encajando. Es lo que hacía **Escher**, inspirado por la Alhambra.
+? Qué es una red modular ; Tipos de simetría
+# tipos de simetria; simetria en diseno; simetria axial central y de rotacion; que es la simetria; simetria bilateral; simetria radial | modulos
+- **Axial** o bilateral: un eje hace de espejo. Una mariposa, la letra A.
+- **Central**: cada punto tiene otro enfrente, a la misma distancia de un centro. La letra S.
+- **De rotación** o radial: la figura se repite al girar. Una flor, una estrella de cinco puntas.
+- **De traslación**: la figura se repite al desplazarla. Una cenefa.
+Da orden y calma. Si todo es simétrico, la imagen queda quieta; romperla en un punto dirige la mirada ahí.
+? Qué es un teselado ; Qué es una red modular
+# serie de fibonacci en el arte; fibonacci; sucesion de fibonacci; espiral aurea; espiral de fibonacci; proporcion aurea en el arte; fibonacci en el arte | ovalo-espiral
+**1, 1, 2, 3, 5, 8, 13, 21…** Cada número es la suma de los dos anteriores. Al dividir uno entre el de antes, el resultado se acerca al **número áureo**, 1,618.
+- **La espiral**: cuadrados de lado 1, 1, 2, 3, 5… uno junto a otro, con un cuarto de circunferencia en cada uno.
+- **En el arte**: Le Corbusier la usó en su *Modulor*, para medir edificios, y Mario Merz la escribió con neones.
+Ojo con decir que está en todas partes: en el Partenón o en la *Gioconda* no hay ningún documento que lo confirme.
+? Qué es la proporción áurea ; Qué es una red modular
 # poligonos que rellenan el plano; poligonos que teselan el plano; teselaciones regulares; tipos de teselaciones; teselaciones | modulos red-modular
 **Regulares**, con un solo polígono: triángulos, cuadrados o hexágonos. Los ángulos que se juntan en cada punto tienen que sumar 360°.
 **Semirregulares**, con dos o más polígonos regulares y los mismos en cada punto: hay ocho.
@@ -6931,6 +7374,22 @@ La trampa es *ficar*: en español no hay un solo verbo para eso.
 ? pretérito perfeito ; falsos amigos en portugués
 
 @ catalan
+# per i per a; quan s'escriu per i quan per a; diferencia entre per i per a; per o per a; per y per a en catalan; quan s'usa per a | haver-de-relatius
+| *Per* | *Per a* |
+| la **causa**: *ho fa per tu* (perquè t'estima) | el **destinatari**: *és per a tu* |
+| el **lloc** per on passes: *vaig pel parc* | la **finalitat**, davant d'un nom: *una eina per a la feina* |
+| el **mitjà**: *per correu*, *per telèfon* | el **termini**: *deures per a dilluns* |
+| qui fa l'acció en una passiva: *escrit per Rodoreda* | |
+- Un truc: si pots dir *destinat a*, és *per a*.
+- Davant d'**infinitiu**, la norma admet *per* en la major part del domini, *treballo per viure*; en valencià i en català nord-occidental se sol fer *per a viure*.
+- *Per* + *el* = *pel*; *per a* + *el* = *per al*.
+? Diferència entre per què i perquè ; Errors de català
+# dieresi; que es la dieresi; quan s'escriu dieresi; us de la dieresi; regles de la dieresi; dieresis en catalan; dieresi en catala | apostrof-dieresi
+Dos punts damunt d'una *i* o una *u*. Té dues feines:
+- **Trencar un diftong**: *raïm*, *veïna*, *països*, *diürn*. Són dues síl·labes.
+- **Fer sonar la *u*** entre *g* o *q* i *e* o *i*: *aigües*, *pingüí*, *qüestió*.
+**No se'n posa** en els infinitius, els gerundis, els futurs i els condicionals dels verbs en *-ir* (*traduir, traduint, traduiré*), ni en *-isme* i *-ista* (*egoisme*), ni si ja hi va accent (*país*, *suís*).
+? Quan s'accentua una paraula ; Per i per a
 # dialectes del catala; dialectos del catalan; varietats del catala; diferencia entre catala oriental i occidental; diferencia entre catalan oriental y occidental | dialectes-societat
 | | Oriental | Occidental |
 | Quins | Rossellonès, central, balear i alguerès | Nord-occidental i valencià |

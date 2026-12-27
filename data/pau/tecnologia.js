@@ -49,7 +49,7 @@ c) (0,5 puntos) Calcule la proporción de las fases (líquido y fase beta) prese
 d) (0,5 puntos) Determine el porcentaje de fase β que se obtiene durante la transformación eutéctica a 900 °C para una aleación con un 75 % B.
 ~ Diagramas de fases y regla de la palanca | aceros-fases
 %s dib 100 60 | linea 18 6 18 46 tinta & linea 18 46 90 46 tinta & linea 90 6 90 46 tinta & t 18 50 0 & t 90 50 100 & t 54 56 % de B & curva rojo 18,7.8 31,9.9 43.2,12.7 61.2,18 & curva rojo 61.2,18 69.8,16.4 77.8,15.2 90,14 & curva azul 18,7.8 20.9,11.6 24.5,14.4 29.7,18 & linea 90 14 80.6 18 azul & linea 29.7 18 80.6 18 tinta & curva verde 29.7,18 25.9,26 20.2,39.2 18,46 & linea 80.6 18 90 46 verde & T 60 8 L & T 22 30 α & T 85 34 β | +bola a 18 7.8 1.5 rojo & +bola b 90 14 1.5 rojo & t 27 5 1150 °C & t 82 9.5 1000 °C & +bola s 29.7 18 1.5 verde & t 34 23 16 % :: Los extremos son los metales puros | +bola e 61.2 18 1.7 ambar & punt 61.2 18 61.2 46 tinta & t 61.2 50 60 :: Eutéctico: el líquido se vuelve sólido de golpe | punt 72 18 72 46 rojo & t 72 50 75 & +linea 61.2 17.6 72 17.6 lila & +linea 72 17.6 80.6 17.6 naranja & t 83 50 87 :: Tu aleación, entre 60 y 87: el brazo de enfrente da cada fase
-> Lee primero cuatro números en el diagrama: 16, 60, 87 y las dos temperaturas de fusión. Con ellos sale todo.
+> Lee primero cinco números en el diagrama: 16, 60, 87 y las dos temperaturas de fusión. Con ellos sale todo.
 ## a)
 - Un metal puro funde a una sola temperatura: la del extremo de su lado. **A: 1150 °C. B: 1000 °C.** ^1
 - La **solubilidad máxima** de B en A es el punto más ancho de la zona α: el **16 %** de B, a 900 °C. ^1
@@ -509,8 +509,8 @@ c) (0,5 puntos) Describa en qué consiste un proceso de estampación.
 ## a)
 - **Qué es.** **Unir** dos o más piezas para formar otra o un conjunto que funcione.
 - **Uniones fijas**, o permanentes: no se separan sin **romper** algo. **Soldadura**, remaches, adhesivos. Son firmes, sin holguras. ^0
-- **Uniones desmontables**, o mecánicas: se montan y se desmontan. **Tornillo** y tuerca, pasador, chaveta. ^1
-- **La diferencia.** La desmontable deja reparar y cambiar una pieza, pero puede **aflojarse**. La fija no se afloja, pero si algo falla suele haber que cambiarlo todo.
+- **Uniones desmontables**: se montan y se desmontan sin romper nada. **Tornillo** y tuerca, pasador, chaveta. ^1
+- **La diferencia.** La desmontable deja reparar y cambiar una pieza, pero puede **aflojarse**. La fija no se afloja con las vibraciones como un tornillo, pero para separarla hay que romperla.
 + 0.3 | Qué es: unir varias piezas en una | unir/unen/union/juntar, piezas/pieza/conjunto/componentes
 + 0.2 | Los dos tipos: fijas y desmontables | fijas/permanentes/fija/permanente, desmontables/mecanicas/desmontable/mecanicos/temporales
 + 0.5 | Diferencias, con un ejemplo de cada una | soldadura/remaches/remachado/adhesivos/pegamento/soldar, tornillos/tornillo/pasadores/tuercas/tuerca/bulones, separar/romper/desmontar/destruir/reparar/sustituir

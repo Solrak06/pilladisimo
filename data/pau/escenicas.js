@@ -104,7 +104,7 @@ f) (1 punto) Explique brevemente el papel del Living Theatre en la historia de l
 - Sus personajes juegan a ser otros e invierten el bien y el mal. Critica a la sociedad respetable.
 - **Obras:** *Las criadas*, *El balcón*, *Los negros*.
 + 0.6 | Corriente y rasgos | absurdo/crueldad, inversion/critica/roles/papeles/sociedad/ceremonia
-+ 0.4 | Dos obras | criadas/balcon/negros/biombos/vigilancia
++ 0.4 | Dos obras | 2 de criadas/balcon/negros/biombos/vigilancia
 ## d)
 - Teatro en el que el **texto deja de mandar**. Vale lo mismo que el cuerpo, la imagen, el vídeo o el sonido.
 - No hay por qué contar una historia con personajes: importa lo que **ocurre** entre actores y público.
