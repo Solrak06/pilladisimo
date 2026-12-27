@@ -1464,6 +1464,8 @@ planta; plantas; vegetal | fotosintesis | Ser vivo de muchas células que fabric
 animal; animales | tipos-celula | Ser vivo de muchas células que se alimenta de otros. Sus células no tienen pared ni cloroplastos, y sí centriolos.
 sangre | inmunologia | El líquido que reparte oxígeno, alimento y defensas. **Glóbulos rojos**: llevan oxígeno. **Blancos**: defienden. **Plaquetas**: tapan las heridas. Todo flota en el **plasma**.
 vida; ser vivo; seres vivos | celula | Un ser vivo está hecho de una o más células, se alimenta, responde a lo que lo rodea y se reproduce.
+presión osmótica | membrana | La presión que habría que hacer para que el agua dejara de entrar por ósmosis. Cuanto más soluto tiene una disolución, mayor es.
+tipos de ADN; ADN mitocondrial; ADN circular | genetica-molecular | En el núcleo de las eucariotas, **lineal** y unido a histonas. En bacterias, mitocondrias y cloroplastos, **circular** y sin histonas. Casi siempre tiene dos cadenas, pero en algunos virus tiene una.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.

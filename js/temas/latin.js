@@ -684,7 +684,7 @@ idea: Roma aprende de Grecia y le pone su sello. Virgilio cuenta de dónde viene
 - La **edad de oro**: Cicerón, César, Virgilio, Horacio, Ovidio. ^2
 - La **edad de plata**: Séneca, Marcial, Tácito, Juvenal. ^4
 ## Eneas, de Troya al Lacio
-% atlas mundo@46,8,32,30 | p troya Troya :: Los griegos la queman. Eneas huye con su padre a cuestas | f troya > 37.4,25.27 azul & f 37.4,25.27 > creta azul & p creta Creta :: Busca la tierra que le prometen los dioses | f creta > 39.75,20.02 azul & f 39.75,20.02 > 38.02,12.5 azul & p 38.02,12.5 Sicilia :: Muere su padre, Anquises | f 38.02,12.5 > cartago rojo & p cartago Cartago :: La reina Dido se enamora de él | f cartago > 40.85,14.05 azul & p 40.85,14.05 Cumas :: Baja al mundo de los muertos | f 40.85,14.05 > 41.67,12.5 verde & p 41.67,12.5 Lacio :: Guerra, y una ciudad que acabará siendo Roma
+% atlas mundo@46,8,32,30 | p troya Troya :: Los griegos la queman. Eneas huye con su padre a cuestas | f troya > 37.4,25.27 azul & f 37.4,25.27 > creta azul & p creta Creta :: Busca la tierra que le prometen los dioses | f creta > 39.75,20.02 azul & f 39.75,20.02 > 38.02,12.5 azul & p 38.02,12.5 Sicilia :: Muere su padre, Anquises | f 38.02,12.5 > cartago rojo & p cartago Cartago :: La reina Dido se enamora de él | f cartago > 40.85,14.05 azul & p 40.85,14.05 Cumas :: Baja al mundo de los muertos | f 40.85,14.05 > 41.67,12.5 verde & p 41.67,12.5 Lacio :: Guerra y victoria. Sus descendientes fundarán Roma
 - La ***Eneida***, de **Virgilio**: doce libros en hexámetros.
 - Los seis primeros son un viaje, como la *Odisea*. ^2
 - Deja a Dido: los dioses le mandan seguir. Es el héroe del **deber**. ^4
