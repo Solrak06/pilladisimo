@@ -1400,7 +1400,7 @@ cáncer; oncogén; gen supresor de tumores | division | Células que se dividen 
 metástasis | division | Células de un tumor que viajan por la sangre o la linfa y forman tumores en otro sitio.
 tumor | division | Un bulto de células que se dividen sin control. Es **benigno** si se queda en su sitio y **maligno**, un cáncer, si invade otros.
 beta-oxidación; catabolismo de los lípidos; hélice de Lynen | respiracion | En la mitocondria, los ácidos grasos se cortan de dos en dos carbonos y dan acetil-CoA, NADH y FADH₂. Por eso la grasa da más del doble de energía que el azúcar.
-fotosistema; clorofila; RuBisCO | fotosintesis | **Fotosistema**: clorofila y proteínas que cazan la luz. **Fotólisis**: se rompe el agua y sale oxígeno. **RuBisCO**: la enzima que fija el CO₂; si coge oxígeno, hay **fotorrespiración** y se pierde rendimiento.
+fotosistema; RuBisCO | fotosintesis | **Fotosistema**: clorofila y proteínas que cazan la luz. **Fotólisis**: se rompe el agua y sale oxígeno. **RuBisCO**: la enzima que fija el CO₂; si coge oxígeno, hay **fotorrespiración** y se pierde rendimiento.
 fotorrespiración | fotosintesis | Cuando hace calor, la RuBisCO coge oxígeno en vez de CO₂. Se gasta energía y se pierde carbono. Las plantas C4 y CAM casi lo evitan.
 fotólisis del agua | fotosintesis | En la fase luminosa, la luz ayuda a romper el agua: sus electrones reponen los que pierde la clorofila, los protones quedan en el tilacoide y sale el **oxígeno**.
 fotofosforilación | fotosintesis | Fabricar ATP con la energía de la luz, en los tilacoides. Los electrones bombean protones, y al volver mueven la ATP sintasa.
@@ -1467,6 +1467,78 @@ sangre | inmunologia | El líquido que reparte oxígeno, alimento y defensas. **
 vida; ser vivo; seres vivos | celula | Un ser vivo está hecho de una o más células, se alimenta, responde a lo que lo rodea y se reproduce.
 presión osmótica | membrana | La presión que habría que hacer para que el agua dejara de entrar por ósmosis. Cuanto más soluto tiene una disolución, mayor es.
 tipos de ADN; ADN mitocondrial; ADN circular | genetica-molecular | En el núcleo de las eucariotas, **lineal** y unido a histonas. En bacterias, mitocondrias y cloroplastos, **circular** y sin histonas. Casi siempre tiene dos cadenas, pero en algunos virus tiene una.
+splicing; ayuste; corte y empalme; maduración del ARN mensajero | expresion | En las células eucariotas, quitar los **intrones** del ARN recién copiado y empalmar los exones, antes de que salga del núcleo.
+caperuza; caperuza 5′; cola poli-A; poliadenilación | expresion | Los dos remates del ARN mensajero eucariota: una guanina modificada en el extremo 5′ y muchas adeninas en el 3′. Lo protegen y ayudan a que el ribosoma lo reconozca.
+promotor | expresion | El trozo de ADN de delante de un gen donde se coloca la ARN polimerasa para empezar a copiar.
+ribozima; ribozimas | enzimas | Un ARN que acelera reacciones como si fuera una enzima. El que une los aminoácidos en el ribosoma es uno.
+no disyunción | mutaciones-evolucion | Que dos cromosomas que debían separarse en la meiosis se vayan al mismo gameto. Uno queda con uno de más y otro con uno de menos.
+monosomía; monosomía del X; síndrome de Turner | mutaciones-evolucion | Tener un solo cromosoma de una pareja. El síndrome de Turner es una sola X, sin otro cromosoma sexual.
+poliploidía; poliploide; triploide; tetraploide | mutaciones-evolucion | Tener juegos completos de cromosomas de más: 3n, 4n… Es corriente en las plantas, como el trigo.
+mutación génica; mutaciones génicas; mutación puntual | mutaciones-evolucion | La que cambia una o pocas bases de un gen. Si se **sustituye** una, puede cambiar un aminoácido o ninguno; si se **pierde** o se **añade**, se corre la lectura de todo lo que va detrás.
+mutación cromosómica; mutaciones cromosómicas | mutaciones-evolucion | La que cambia el orden o la cantidad de genes de un cromosoma: **deleción** (falta un trozo), **duplicación** (se repite), **inversión** (se da la vuelta) o **translocación** (pasa a otro cromosoma).
+deleción; duplicación cromosómica; inversión cromosómica; translocación | mutaciones-evolucion | Mutaciones de un trozo de cromosoma. **Deleción**: se pierde. **Duplicación**: se repite. **Inversión**: se da la vuelta. **Translocación**: pasa a otro cromosoma que no es su homólogo.
+mutación genómica; mutaciones genómicas | mutaciones-evolucion | La que cambia el número de cromosomas: uno de más o de menos (**aneuploidía**) o juegos completos (**poliploidía**).
+espermatogénesis | meiosis | La formación de espermatozoides en los testículos, desde la pubertad. De cada espermatocito primario salen cuatro.
+ovogénesis; corpúsculo polar | meiosis | La formación de óvulos en los ovarios. De cada ovocito primario sale un solo óvulo: las otras células, los **corpúsculos polares**, son muy pequeñas y se pierden.
+centrómero | division | El estrechamiento del cromosoma donde se unen las dos cromátidas hermanas. Allí se agarra el huso.
+cromátida; cromátidas hermanas | division | Cada una de las dos copias iguales de un cromosoma ya duplicado. Siguen unidas por el centrómero hasta la anafase.
+quiasma; quiasmas | meiosis | El punto en que se ven cruzadas dos cromátidas de cromosomas homólogos. Es la huella del entrecruzamiento.
+entrecruzamiento; recombinación genética | meiosis | El intercambio de trozos entre dos cromosomas homólogos en la **profase I** de la meiosis. Hace que cada gameto lleve mezclas nuevas de alelos.
+tétrada; bivalente; sinapsis de los homólogos | meiosis | Los dos cromosomas homólogos emparejados en la profase I: cuatro cromátidas juntas.
+eucromatina; tipos de cromatina | celula | La parte de la cromatina que está poco enrollada, con los genes que se están usando. La muy enrollada, sin copiar, es la **heterocromatina**.
+mureína; peptidoglucano | tipos-celula | El material de la pared de casi todas las bacterias: cadenas de azúcares unidas por péptidos cortos. La penicilina impide fabricarla.
+glucocálix; glicocálix | membrana | Los azúcares unidos a proteínas y lípidos en la cara de fuera de la membrana. Sirven para que las células se reconozcan.
+bicapa lipídica | membrana | La membrana: dos capas de fosfolípidos con las colas hacia dentro, y proteínas metidas que se mueven por ella. Es el modelo de Singer y Nicolson, de 1972.
+difusión simple | membrana | Pasar la membrana a favor del gradiente, sin gastar energía. **Simple**: por entre los lípidos, como el oxígeno. **Facilitada**: por un canal o un transportador, como la glucosa.
+acuaporina | membrana | La proteína que hace de canal para el agua en la membrana.
+pinocitosis | membrana | Meter en la célula gotas de líquido con lo que lleven disuelto, en vesículas pequeñas. Si es una partícula grande, es **fagocitosis**.
+necrosis | division | La muerte de una célula por un daño: revienta y causa inflamación. La muerte ordenada, sin daño alrededor, es la **apoptosis**.
+micela; micelas; liposoma | glucidos-lipidos | **Micela**: bolita de lípidos con las cabezas fuera y las colas dentro. **Liposoma**: vesícula cerrada por una bicapa, con agua en su interior.
+enlace éster; acilglicérido | glucidos-lipidos | Un triglicérido es una glicerina unida a tres ácidos grasos por tres enlaces éster. Cada enlace suelta una molécula de agua.
+carbono asimétrico; carbono quiral; enantiómero | glucidos-lipidos | Un carbono unido a cuatro grupos distintos. La molécula puede tener dos formas que son una la imagen de la otra en un espejo: D y L.
+enlace fosfodiéster; enlaces fosfodiéster | genetica-molecular | El que une un nucleótido con el siguiente: el fosfato enlaza el carbono 3′ de una pentosa con el 5′ de la otra.
+nucleósido; diferencia entre nucleósido y nucleótido | genetica-molecular | Una pentosa unida a una base. Si además lleva fosfato, es un **nucleótido**.
+puente de hidrógeno; enlace de hidrógeno | biomoleculas | La atracción débil entre un hidrógeno unido a oxígeno o nitrógeno y otro oxígeno o nitrógeno. Uno se rompe fácil; muchos juntos sujetan el agua, el ADN y las proteínas.
+calor específico del agua | biomoleculas | La energía que cuesta calentar el agua. Es muy alta, porque hay que romper puentes de hidrógeno: por eso regula la temperatura del cuerpo.
+tampón biológico; sistema tampón; bicarbonato en la sangre | biomoleculas | Sales que evitan que el pH cambie mucho: recogen H⁺ si sobran y los sueltan si faltan. En la sangre, el **bicarbonato**; dentro de la célula, el **fosfato**.
+topoisomerasa; girasa | genetica-molecular | La enzima que quita la tensión que se crea por delante al abrir la doble hélice.
+apoenzima; holoenzima | enzimas | **Apoenzima**: la parte de proteína de una enzima. Con su **cofactor** ya puesto es la **holoenzima**, que es la que trabaja.
+alosterismo | enzimas | Que una molécula se una a la enzima fuera del centro activo y le cambie la forma, para activarla o frenarla. Así se regulan muchas rutas.
+constante de Michaelis; Km; Vmax; Km de una enzima; Km en una enzima | enzimas | **Vmax**: la velocidad cuando todas las enzimas están ocupadas. **Km**: la cantidad de sustrato con la que va a la mitad de esa velocidad. Cuanto menor es Km, más afinidad.
+gluconeogénesis | metabolismo | Fabricar glucosa nueva a partir de moléculas que no son glúcidos, como el lactato o algunos aminoácidos. Ocurre sobre todo en el hígado.
+glucogenólisis; glucogenogénesis | metabolismo | **Glucogenogénesis**: guardar glucosa como glucógeno; la favorece la insulina. **Glucogenólisis**: romperlo para sacar glucosa; la favorece el glucagón.
+beta oxidación; betaoxidación; β-oxidación | metabolismo | La ruta que rompe los ácidos grasos en la matriz de la mitocondria. En cada vuelta corta dos carbonos, que salen como acetil-CoA.
+cuerpos cetónicos | metabolismo | Lo que fabrica el hígado con el acetil-CoA cuando falta glucosa, como en un ayuno largo. El cerebro puede usarlos.
+transaminación; desaminación | metabolismo | **Transaminación**: pasar el grupo amino de un aminoácido a otra molécula. **Desaminación**: quitarlo; el amoniaco que sale se convierte en urea en el hígado.
+NAD; NAD+; NADH; FAD; FADH2; coenzimas transportadoras de electrones | metabolismo | Coenzimas que recogen los electrones que sueltan los alimentos. Cargadas son **NADH** y **FADH₂**, y los llevan a la cadena respiratoria.
+NADPH; NADP | fotosintesis | La coenzima que lleva electrones para **construir** moléculas. La carga la fase luminosa y la gasta el ciclo de Calvin.
+clorofila; pigmentos fotosintéticos; carotenoides | fotosintesis | El pigmento verde de los tilacoides que capta la luz. Absorbe la roja y la azul y refleja la verde. Los carotenoides le ayudan con otros colores.
+cápsida; capsómero | microbiologia | La cubierta de proteínas de un virus, que protege su material genético. Sus piezas son los capsómeros.
+viroide | microbiologia | Un trozo de ARN circular, sin proteínas, que infecta plantas.
+zoonosis | microbiologia | Una enfermedad que pasa de los animales a las personas, como la rabia o la gripe aviar.
+reservorio; vector de una enfermedad | microbiologia | **Reservorio**: el ser vivo o el lugar donde el microbio se mantiene. **Vector**: el animal que lo lleva de uno a otro, como el mosquito de la malaria.
+célula plasmática; células plasmáticas | anticuerpos | El linfocito B que ya fabrica anticuerpos. Suelta miles por segundo durante unos días.
+linfocito T citotóxico; linfocito T CD8; linfocito T CD4; linfocito T colaborador; linfocito T cooperador | anticuerpos | Los **citotóxicos** (CD8) matan células infectadas o tumorales. Los **colaboradores** (CD4) dan la orden a los demás; son los que destruye el VIH.
+memoria inmunológica; linfocito de memoria; respuesta primaria y secundaria | vacunas | Tras el primer contacto quedan linfocitos que recuerdan al microbio. Si vuelve, la respuesta es más **rápida**, más **fuerte** y más larga. En eso se basan las vacunas.
+epítopo; determinante antigénico; paratopo | anticuerpos | El trozo concreto del antígeno que reconoce un anticuerpo. El hueco del anticuerpo donde encaja es el **paratopo**.
+IgG; IgM; IgA; IgE; IgD; clases de anticuerpos; tipos de inmunoglobulinas | anticuerpos | **IgM**: la primera que sale, con forma de estrella. **IgG**: la más abundante; atraviesa la placenta. **IgA**: en la saliva, las lágrimas y la leche. **IgE**: alergias y gusanos parásitos. **IgD**: en la superficie de los linfocitos B.
+opsonización; aglutinación; neutralización; precipitación de antígenos | anticuerpos | Lo que hace un anticuerpo al unirse. **Neutraliza**: tapa el virus o la toxina. **Aglutina**: junta microbios. **Precipita**: hace caer las moléculas sueltas. **Opsoniza**: marca para que los fagocitos coman mejor.
+histamina; mastocito | vacunas | **Mastocito**: la célula que suelta **histamina** en una alergia o una inflamación. Ensancha los vasos y causa el enrojecimiento, el picor y la hinchazón.
+histocompatibilidad | anticuerpos | Las proteínas de la superficie de tus células que enseñan trozos de lo que hay dentro. Los linfocitos T las leen. Son distintas en cada persona, y por eso puede rechazarse un trasplante.
+quimiotaxis; diapédesis | inmunologia | **Diapédesis**: los leucocitos salen de la sangre colándose entre las células del vaso. **Quimiotaxis**: siguen el rastro químico hasta la infección.
+alelo letal; letalidad; genes letales | herencia | Un alelo que mata al individuo antes de que se reproduzca. Al cruzar dos heterocigóticos falta un genotipo y sale 2:1 en vez de 3:1.
+herencia poligénica; caracteres cuantitativos; poligenia | herencia-especial | Que un carácter dependa de muchos genes a la vez, como la estatura o el color de la piel. Sale toda una gama, no dos o tres tipos.
+pleiotropía; epistasia | herencia-especial | **Pleiotropía**: un gen influye en varios caracteres. **Epistasia**: un gen tapa lo que hace otro distinto.
+sexo heterogamético; cromosomas sexuales; determinación del sexo | ligada-sexo | El sexo que da gametos de dos clases. En los mamíferos es el macho, **XY**: su espermatozoide decide el sexo. En las aves es la hembra, **ZW**.
+hemicigótico; hemicigosis | ligada-sexo | Que tiene un solo alelo de un gen, como el varón con los genes del cromosoma X. Lo que lleve, lo muestra.
+equilibrio de Hardy-Weinberg; ley de Hardy-Weinberg; Hardy-Weinberg | evolucion | En una población grande, con cruces al azar y sin selección, mutación ni migración, las frecuencias de los alelos no cambian. Si son p y q, los genotipos salen $p^2$, $2pq$ y $q^2$.
+electroforesis; electroforesis en gel | biotecnologia | Separar trozos de ADN por su tamaño: una corriente los mueve por un gel, y los más cortos llegan más lejos.
+huella genética; prueba de paternidad | biotecnologia | El dibujo que dan las partes del ADN que cambian de una persona a otra. Sirve para identificar a alguien o saber quién es su padre.
+secuenciación del ADN; secuenciación; Proyecto Genoma Humano | biotecnologia | Leer el orden de las bases de un ADN. El Proyecto Genoma Humano publicó el nuestro casi entero en 2003.
+proteoma | evolucion | El conjunto de proteínas que tiene una célula en un momento. Cambia de un tejido a otro, aunque el genoma sea el mismo.
+órgano homólogo; órganos homólogos; órgano análogo; órganos análogos; órgano vestigial | evolucion | **Homólogos**: mismo origen, aunque sirvan para cosas distintas, como el brazo y el ala del murciélago. **Análogos**: misma función con otro origen, como el ala de la mosca y la del ave. **Vestigiales**: restos sin apenas uso, como el cóccix.
+adaptación biológica; adaptación al medio | evolucion | Un rasgo heredado que ayuda a vivir y a dejar crías en un ambiente. No lo busca nadie: lo conserva la selección natural.
+heterótrofo; autótrofo; fotoautótrofo; quimioautótrofo | metabolismo | **Autótrofo**: fabrica su materia orgánica con CO₂; con luz es fotoautótrofo y con reacciones químicas, quimioautótrofo. **Heterótrofo**: la toma de otros seres vivos.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.

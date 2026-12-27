@@ -2499,6 +2499,58 @@ Otros que salen mucho: $\mathrm{H_2CO_3}$, carbónico; $\mathrm{H_3PO_4}$, fosf�
 ? qué es un ácido fuerte ; número de oxidación
 
 @ biologia
+# glóbulo rojo en agua destilada; hematíe en agua destilada; glóbulo rojo en agua salada; hematíe en agua con sal; célula animal en medio hipotónico; célula vegetal en medio hipotónico; célula en medio hipertónico; célula en agua con mucha sal; célula vegetal en agua con mucha sal | biomoleculas membrana
+| Medio | Qué hace el agua | Célula animal | Célula vegetal |
+| Hipotónico, como el agua destilada | Entra | Se hincha y puede reventar | Se hincha y se queda firme: **turgencia**. La pared la sujeta |
+| Isotónico | Entra y sale lo mismo | Igual | Igual |
+| Hipertónico, como el agua con mucha sal | Sale | Se arruga | La membrana se separa de la pared: **plasmólisis** |
+El agua siempre va hacia donde hay **más soluto**. Por eso el suero que se pone en la vena es isotónico.
+? Qué es la ósmosis ; Qué es la plasmólisis
+
+# cómo saber si es homocigótico o heterocigótico; saber si una planta es homocigótica; cómo se sabe si es homocigótica o heterocigótica; cómo averiguar el genotipo; saber si es AA o Aa | herencia
+Se cruza con un individuo **recesivo, aa**. Es el cruzamiento prueba.
+- Si toda la descendencia muestra el dominante, lo más probable es que sea **AA**.
+- Si sale aunque sea uno recesivo, es seguro **Aa**: ese hijo tuvo que recibir una a de cada uno.
+Aa × aa da la mitad de cada tipo.
+? Cruce Aa x aa ; Qué es el cruzamiento prueba
+
+# cantidad de ADN en cada fase; ADN en G1 y G2; ADN en G2 respecto a G1; cómo cambia la cantidad de ADN en la mitosis; cómo cambia la cantidad de ADN en la meiosis; gráfica de la cantidad de ADN | division meiosis
+| Momento | Cromosomas | ADN |
+| G1 | 2n | 2C |
+| G2, profase y metafase | 2n | **4C** |
+| Cada célula hija de la mitosis | 2n | 2C |
+| Tras la primera división de la meiosis | n | 2C |
+| Cada gameto | n | **C** |
+En la fase S se copia el ADN: en G2 hay **el doble** que en G1, pero los mismos cromosomas, cada uno con dos cromátidas.
+? Una célula en G1 tiene 6 pg de ADN, cuánto en un gameto
+
+# cómo se resuelve un problema de genética; pasos para resolver un problema de genética; cómo hacer problemas de genética; truco para problemas de genética | herencia herencia-especial ligada-sexo
+1. Decide qué alelo **domina** y ponle letras: mayúscula el dominante.
+2. Escribe el genotipo de los padres. Quien muestra el recesivo es **aa** seguro.
+3. Si no sabes el de alguno, mira a sus hijos: un hijo aa dice que los dos padres llevan una **a**.
+4. Escribe los **gametos** de cada uno.
+5. Haz el cuadro y cuenta casillas.
+6. Contesta a lo que piden: genotipos, fenotipos o probabilidad.
+Si solo lo tienen los varones, o los padres sanos tienen hijos varones enfermos y no hijas, piensa en el **cromosoma X**.
+Escríbeme el cruce, con letras o con palabras, y te hago el cuadro.
+? Cruce AaBb x AaBb ; Hijos de un padre daltónico y una madre portadora
+
+# cómo se analiza un árbol genealógico; cómo se lee un árbol genealógico; dominante o recesivo en un árbol genealógico; cómo saber si un carácter es dominante o recesivo; cómo saber si está ligado al sexo | ligada-sexo herencia
+1. **Padres sanos con un hijo enfermo**: es recesivo.
+2. **Padres enfermos con un hijo sano**: es dominante.
+3. Recesivo y **una hija enferma con el padre sano**: no está en el X, es autosómico.
+4. Recesivo y **un hijo sano con la madre enferma**: tampoco está en el X.
+5. Si solo aparece en varones, y les llega por madres sanas, lo normal es que sea recesivo ligado al X.
+Una sola familia puede encajar con varias opciones: se descarta la que no puede ser.
+? Qué es una mujer portadora ; Cómo se resuelve un problema de genética
+
+# cómo se cuentan los cromosomas; diferencia entre cromosoma y cromátida; cuántas cromátidas tiene un cromosoma; cuántos centrómeros hay | division meiosis
+Se cuentan los **centrómeros**: hay tantos cromosomas como centrómeros.
+- Antes de copiar el ADN, cada cromosoma tiene **una** cromátida.
+- Después de la fase S, **dos** cromátidas hermanas, y sigue siendo un cromosoma.
+- En la anafase se separan, y cada una cuenta ya como un cromosoma.
+? Cromosomas en anafase mitótica si 2n = 20 ; 2n = 14, meiosis, cuántos cromosomas en cada fase
+
 # organulos de la celula; funciones de los organulos; organulos celulares; tabla de organulos; partes de la celula | celula
 | Orgánulo | Qué hace |
 | Núcleo | Guarda el DNA y dirige |
