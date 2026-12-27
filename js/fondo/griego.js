@@ -23,7 +23,7 @@ ej: ἐκ τῆς οἰκίας, *desde la casa* (genitivo). τῷ λίθῳ, *c
 
 # primera-segunda
 ## Segunda: λόγος
-La segunda se parece mucho a la latina: basta con cambiar la vocal. Vale para casi todos los masculinos en -ος, y los neutros en -ον solo cambian en nominativo y acusativo.
+La segunda se parece mucho a la latina: basta con cambiar la vocal. Vale para casi todos los masculinos en -ος, y los neutros en -ον solo cambian en nominativo, vocativo y acusativo.
 ej: τοῖς λόγοις, *con las palabras*. De la misma raíz: *prólogo*, *diálogo*, *monólogo*.
 ## Primera: ἡμέρα
 Si la raíz acaba en ε, ι o ρ, la alfa se mantiene en todo el singular; si acaba en otra letra, lo normal es que cambie a η. En el plural no hay diferencias, y por eso conviene empezar aprendiendo el plural.
@@ -48,7 +48,7 @@ ej: οἱ παῖδες παίζουσιν, *los niños juegan*. Mismo verbo con
 El aumento va pegado al verbo, así que en los compuestos queda en medio, detrás de la preposición. Si buscas la palabra por la primera letra, no la encuentras: hay que quitar el aumento antes de ir al diccionario.
 ej: ἐξέβαλλον viene de ἐκβάλλω, *expulsar*: la ε de en medio es el aumento.
 ## Una sigma en medio
-Aumento y sigma son dos piezas independientes: una dice que ya pasó; la otra, que la acción se mira entera. Con esas dos preguntas se separan cuatro tiempos de golpe.
+Aumento y sigma son dos piezas independientes: el aumento dice que ya pasó; la sigma separa el futuro y el aoristo del presente y el imperfecto. Con esas dos preguntas se separan cuatro tiempos de golpe.
 ej: λύει, desata. λύσει, desatará. ἔλυε, desataba. ἔλυσε, desató.
 ## Las pistas, juntas
 Es un orden de lectura, no una regla que haya que recitar. Empieza siempre por la izquierda, porque el aumento es lo primero que se ve, y deja la persona para el final.
@@ -98,7 +98,7 @@ ej: Si ya sabes que es un verbo en aoristo, quitas el aumento y la sigma, y busc
 Es una frase perfecta para empezar: un verbo y su complemento, sin sujeto, porque en el imperativo se sobrentiende. El pronombre reflexivo σεαυτόν se reconoce por el *auto* que lleva dentro.
 ej: Sócrates la tomó como lema: antes de saber de los astros, conviene saber qué ignoras de ti.
 ## Una frase que ya has oído
-Cuando el verbo *ser* une dos nombres, los dos van en nominativo, y el artículo decide cuál es el sujeto. El que no lo lleva es el atributo. Es una regla corta que evita traducciones al revés.
+Cuando el verbo *ser* une dos nombres, los dos van en nominativo, y el artículo decide cuál es el sujeto. Si solo lo lleva uno, el otro es el atributo. Es una regla corta que evita traducciones al revés.
 ej: θεὸς ἦν ὁ λόγος, *la palabra era dios*: el sujeto es ὁ λόγος, aunque aparezca al final.
 ## El artículo abraza
 La posición entre artículo y nombre se llama atributiva. Todo lo que cae dentro, un genitivo, un adjetivo o un grupo con preposición, describe a ese nombre y se traduce pegado a él.
@@ -172,7 +172,7 @@ Hay dos familias casi iguales: *ped-*, de παῖς, niño, y *pod-*, de πού�
 ej: *Pedagogo*, quien conduce al niño. *Podólogo*, quien cuida los pies.
 ## Palabra, tiempo, alma
 λόγος es la palabra griega con más hijas en español. Según el contexto es estudio, palabra, discurso o razón, y al definir hay que elegir bien.
-ej: *Geología*, estudio de la tierra. *Diálogo*, palabra entre dos. *Lógica*, arte de razonar.
+ej: *Geología*, estudio de la tierra. *Diálogo*, palabra que va de uno a otro. *Lógica*, arte de razonar.
 
 # prefijos-griegos
 ## Encima, debajo, alrededor
@@ -238,7 +238,7 @@ ej: *Orquesta* viene de ὀρχέομαι, *bailar*: era el sitio de la danza, n
 En Atenas se celebraban las Grandes Dionisias, en primavera. Cada autor trágico presentaba tres tragedias y un drama satírico, y un ciudadano rico, el corego, pagaba el coro.
 ej: *Tragedia* viene de τράγος, *macho cabrío*, y ᾠδή, *canto*. El porqué de la cabra se discute todavía.
 ## Tres actores, muchas caras
-Todos los actores eran hombres, también para los papeles femeninos. Que hubiera como mucho tres condiciona las obras: nunca hablan más de tres personajes en una escena.
+Todos los actores eran hombres, también para los papeles femeninos. Que hubiera como mucho tres condiciona las obras: en una escena nunca hablan más de tres personajes, aparte del coro.
 ej: La máscara se llamaba πρόσωπον, *cara*. En latín, *persona*: de ahí la palabra española.
 ## Un dios colgado de una grúa
 Se llamaba μηχανή, *máquina*. Eurípides la usó más que nadie, y ya entonces se le criticaba: Aristóteles pedía que el desenlace saliera de la propia trama.
@@ -249,11 +249,11 @@ ej: *Episodio* significa lo que se añade entre dos cantos. Hoy llamamos así a 
 
 # tragicos
 ## Tres trágicos, tres miradas
-De cada uno escribieron muchas más obras de las que quedan: se conservan siete de Esquilo, siete de Sófocles y unas dieciocho de Eurípides. La *Orestíada* de Esquilo es la única trilogía completa.
+Cada uno escribió muchas más obras de las que quedan: se conservan siete de Esquilo, siete de Sófocles y unas dieciocho de Eurípides. La *Orestíada* de Esquilo es la única trilogía completa.
 ej: Una frase para distinguirlos: Esquilo mira a los dioses; Sófocles, al héroe; Eurípides, a la persona.
 ## Edipo busca al culpable
 Lo que mueve la obra es la pregunta «¿quién?», y cada respuesta acerca a Edipo a sí mismo. Aristóteles la puso como ejemplo de tragedia, porque el descubrimiento y la caída llegan a la vez.
-ej: Al saber la verdad, él se arranca los ojos: ahora que ve, no quiere ver.
+ej: Al saber la verdad, él se clava en los ojos los broches de su madre: ahora que ve, no quiere ver.
 ## Antígona y Creonte
 Enfrenta la ley de la ciudad con las leyes no escritas, las de los dioses y la familia. Creonte no es un malvado: teme el desorden. Su error es no escuchar, y cuando cede ya es tarde.
 ej: Se ha reescrito muchas veces en tiempos de dictadura; la versión de Jean Anouilh se estrenó en el París ocupado, en 1944.

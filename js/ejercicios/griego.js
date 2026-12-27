@@ -85,7 +85,7 @@ s: Es la frase del templo de Delfos.
 s: γνῶθι es imperativo de aoristo, segunda del singular.
 s: σεαυτόν es acusativo: a ti mismo.
 s: Conócete a ti mismo. Sócrates la hizo suya.
-clave: Incluso en tres palabras el orden es verbo, y después a quién.
+clave: Hasta en una frase tan corta el orden es verbo, y después a quién.
 caza: Por dónde se empieza | Los artículos ayudan a ((encontrar los casos)). Lo que queda entre el artículo y su nombre [[va aparte => lo acompaña => ἡ τοῦ ἀνδρὸς οἰκία, la casa del hombre.]]. En ὁ σοφὸς λέγει, el adjetivo con artículo hace de ((nombre)): el sabio. Si no hay verbo a la vista, puede faltar [[λύω => ἐστί => El verbo ser se omite a menudo.]].
 
 # participios-griegos
@@ -157,7 +157,7 @@ r: ¿Qué le pasa al paciente? | Tiene poco azúcar en sangre | Tiene mucho azú
 s: ὑπό, debajo: hipo-.
 s: γλυκύς, dulce: gluc-. αἷμα, sangre: -emia.
 s: Por debajo de lo normal, azúcar en la sangre.
-s: Una sola letra cambia el tratamiento: hiper- es por encima.
+s: Cambiar el prefijo cambia el tratamiento: hiper- es por encima.
 clave: Hipo, debajo. Hiper, encima. Los dos suenan parecido y son contrarios.
 caza: Sin, bien, mal | Anónimo es ((sin nombre)). Eufonía es [[sonido fuerte => buen sonido => εὐ- es bien.]]. Dislexia lleva δυσ-, ((dificultad)). Otitis es [[dolor => inflamación => Dolor es -algia: otalgia.]] del oído. Televisión es un ((híbrido)): griego y [[árabe => latín => τῆλε, lejos, y *visio*.]]. Perímetro es la medida [[de dentro => de alrededor => περί, alrededor.]].
 
@@ -182,7 +182,7 @@ clave: Aquiles gana con el brazo. Ulises, con la cabeza.
 caza: De los dioses al yo | El origen de los dioses lo cuenta ((la *Teogonía*, de Hesíodo)). *Trabajos y días* habla de [[batallas => el campo y la justicia => Son consejos a su hermano.]]. La poeta de Lesbos es ((Safo)). Al cíclope Ulises le dice que se llama [[Aquiles => Nadie => Y así nadie acude a ayudarlo.]]. Las victorias en los juegos las cantó [[Arquíloco => Píndaro => Arquíloco se burla incluso de sí mismo.]].
 
 # prosa-griega
-caso: Dos historiadores. Uno viaja, pregunta y cuenta también lo que le parece increíble. El otro solo escribe lo que puede comprobar y busca las causas.
+caso: Dos historiadores. Uno viaja, pregunta y cuenta también lo que le parece increíble. El otro contrasta a los testigos y busca las causas.
 r: ¿Quiénes son? | Heródoto y Tucídides | Tucídides y Heródoto => El de los viajes y las anécdotas es Heródoto. | Jenofonte y Esopo => Esopo no es historiador: se le atribuyen fábulas.
 s: Heródoto: guerras médicas. Lo llamaron padre de la historia.
 s: Tucídides: guerra del Peloponeso, que vivió como general.

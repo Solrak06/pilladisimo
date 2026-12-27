@@ -1,6 +1,6 @@
 TEMARIO_DE('ingles', String.raw`
 # reading | Finding the answer in the text | Reading
-idea: Read the questions first. The answer is always in one line: find it, then say it your way.
+idea: Read the questions first. The answer is in the text: find the lines, then say it your way.
 ## La respuesta está en una línea
 % hoja # A quiet ending / The council offered free bikes to every home. {a:Although the scheme was cheap,} {b:few residents signed up}, and {c:it was quietly dropped}. / ~ True or false: the scheme was a success. | m b azul pocos se apuntaron | m c rojo y se abandonó | m a ambar cheap: la trampa :: False. Evidence: «few residents signed up»
 - Pregunta: ¿fue un éxito? Busca eso, y nada más.
@@ -38,10 +38,10 @@ escribe: Read: «The library will close at six during August, so students should
 ? ¿Cómo empiezas en inglés una respuesta sobre la opinión del autor? :: *According to the author, …* o *The writer claims that …*
 ? ¿Cómo se justifica en inglés un *true or false*? :: Copiando del texto solo el trozo que lo demuestra.
 ? ¿Qué se pide con *in your own words*? :: Contar la misma idea con otras palabras, sin copiar la frase del texto.
-guia: *The film was long, but nobody left before the end.* — True or false: «The audience got bored».
-ver: hoja {a:The film was long}, but {b:nobody left before the end}. / ~ True or false: the audience got bored. | m a ambar larga no es aburrida & m b azul nadie se fue & l a > b verde but: gira ^0
+guia: *The film was long, but nobody left before the end.* — True or false: «Some people left early».
+ver: hoja {a:The film was long}, but {b:nobody left before the end}. / ~ True or false: some people left early. | m a ambar habla de la película & m b azul nadie se fue & l a > b verde but: gira ^0
 paso: ¿Qué trozo habla del público? | nobody left before the end => Nadie se marchó antes del final. | the film was long => Habla de la película. | true or false => Es la instrucción.
-paso: ¿Verdadero o falso? | False => Si nadie se fue, no se aburrían. | True => *Long* es la trampa: no significa *boring*. | Not mentioned => Lo dice con otras palabras.
+paso: ¿Verdadero o falso? | False => *Nobody left*: no se fue nadie antes. | True => *Long* es la trampa: habla de la película. | Not mentioned => El texto lo dice, con otras palabras.
 paso: ¿Cómo lo justificas? | «nobody left before the end» => Solo el trozo que lo prueba. | «The film was long, but nobody left before the end» => Sobra la mitad: hay que seleccionar. | «because they liked it» => Eso es tu explicación, no el texto.
 fin: Pregunta, línea, prueba.
 
@@ -50,7 +50,7 @@ idea: Linkers tell you what comes next. False friends tell you lies.
 ## Las palabras que avisan
 % hoja The town built a new library. {c:However,} nobody used it, {b:because} it was too far away. {r:Therefore,} the council added a bus. {m:Moreover,} the bus was free. | m c rojo contraste: el texto gira | m b ambar causa: por qué | m r verde resultado: qué pasó | m m azul suma: más de lo mismo
 - Cuatro palabras te dicen hacia dónde va el texto. ^0
-- **However**, **although**, **whereas**: el texto da la vuelta. Lo importante viene después. ^1
+- **However**, **although**, **whereas**: el texto da la vuelta. Hay dos ideas que chocan. ^1
 - **Because**, **since**, **due to**: explica por qué. ^2
 - **Therefore**, **so**, **as a result**: dice qué pasó. ^3
 - **Moreover**, **besides**: añade más de lo mismo. ^4
@@ -109,12 +109,12 @@ idea: Un texto corto y todas sus preguntas, resueltas en el orden en que convien
 % cambia a «Most drills are used / b for minutes in their whole life» => a People hardly ever need a drill, / b so buying one makes no sense.
 - Pregunta: *Why does the founder think owning a drill is unnecessary?* ^0
 - Misma idea, **otras palabras**. ^1
-- Responde a *why* con *because* o *so*. ^1
+- Responde a *why* con *because*, o con *to* si es un objetivo. ^1
 pre: La pregunta empieza por *Why*. ¿Cómo empieza una buena respuesta? | *Because…* => Da la razón con tus palabras. | *Yes, …* => *Why* no se contesta con sí o no. | *In 2019…* => Eso contestaría a *When*.
 ## La palabra escondida
 % hoja At first, {a:hardly anyone} came. Last year the shop lent {b:over} two thousand objects. People {c:borrow} drills for a few pounds. / ~ {x:almost nobody} / ~ {y:more than} / ~ {z:to take and give back} | m x azul busca un sujeto & l x > a azul es este | ! m y verde busca una cantidad & l y > b verde es esta | ! m z naranja busca un verbo & l z > c naranja es este
 - Te dan el significado y buscas la palabra. ^0
-- Mira qué **tipo** de palabra es la definición: *nobody* es un sujeto. ^1
+- Mira qué **tipo** de palabra es la definición: *nobody* es alguien, una persona. ^1
 - Busca una del **mismo tipo**. ^2
 - **Sustitúyela** en la frase: ¿funciona? ^3
 ## La redacción
@@ -138,7 +138,7 @@ escribe: Write about 50 words: «Is it better to study alone or with other peopl
 ? ¿En qué se diferencian *borrow* y *lend*? :: *Borrow* es tomar prestado; *lend*, prestar a otra persona.
 ? ¿Qué significa *hardly anyone*? :: Casi nadie.
 ? ¿Qué cuatro partes suele tener un texto de examen de Inglés? :: Algo nuevo, una dificultad, un giro y la opinión de alguien.
-guia: ¿Verdadero, falso o no lo dice? *The shop now lends more than two thousand objects a year.*
+guia: ¿Verdadero, falso o no lo dice? *Last year the shop lent more than two thousand objects.*
 ver: hoja «However, {a:last year} the shop lent {b:over two thousand objects}.» | m a azul cuándo | m b verde cuánto ^0
 paso: ¿Qué línea habla de eso? | *over two thousand* => Tiene la cifra. | *hardly anyone came* => Habla del principio. | *nothing is for sale* => Habla de vender.
 paso: ¿Qué significa over ahí? | más de => Como *more than*. | encima de => Es otro uso. | menos de => Al contrario.
@@ -210,7 +210,7 @@ pre: *When we arrived, they had left.* ¿Quién se fue o llegó primero? | Ellos
 ! Poner past perfect en todos los verbos de una historia: solo va en lo que pasó antes.
 clasifica: ¿Qué tiempo pide? | Past simple: yesterday, in 2019, two days ago ; Present perfect: since Monday, already, so far ; Future perfect: by next year ; Present continuous: right now, at the moment
 escribe: Write a short story (about 60 words) beginning: «When I got home, the door was open». | Past simple para lo que pasa: *I walked in* ; Past continuous para el fondo: *The TV was making a strange noise* ; Past perfect para lo de antes: *Someone had left the window open* ; Usas *while*, *when* o *by the time*
-* *We ___ dinner when the lights went out.* | were having => El fondo de la escena. | had => Contaría dos hechos seguidos. | have had => Llega hasta hoy.
+* *We ___ dinner when the lights went out.* | were having => El fondo de la escena. | had => Contaría dos hechos, uno detrás de otro. | have had => Llega hasta hoy.
 ver: verbal Past ; Now ; Future | h -50 rojo the lights went out | b -85 -20 azul dinner ^1
 * *When I got home, my brother ___ all the pizza.* | had eaten => Pasó antes de llegar. | has eaten => El relato está en pasado. | was eaten => El hermano no fue comido.
 * *While I ___, the phone rang.* | was cooking => Es el fondo de la escena. | cook => El relato está en pasado. | have cooked => No encaja con un relato cerrado.
@@ -467,7 +467,7 @@ idea: Transformar una frase es cambiarle la ropa: el significado tiene que salir
 % verbal Past ; Now ; Future | h -65 rojo started in 2020 :: *I started playing in 2020* | d -65 azul have played since 2020 :: *I have played since 2020*
 - *I started playing in 2020*. ^0
 - *I **have played** since 2020*. ^1
-- El mismo hecho: contado como un punto o como un tramo. ^1
+- El mismo hecho, si aún sigue: contado como un punto o como un tramo. ^1
 ## Pasó así, pero pudo ser de otra manera
 % cambia a I didn't study, / b so I failed. => a If I had studied, / b I wouldn't have failed.
 - Lo que **pasó** está en pasado simple. ^0
@@ -579,7 +579,7 @@ pre: Suena el teléfono a las tres de la mañana y dices *It must be a mistake*.
 parejas: Modales de deducción | It must be true = casi seguro que sí ; It can't be true = casi seguro que no ; It might be true = quizá ; She must have left = seguro que se ha ido
 escribe: Look at this: the lights are off, the car is not there and the dog is barking. Write three guesses and one piece of advice. | *They must be out*: casi seguro que sí ; *They can't be at home*: casi seguro que no ; *Someone might have gone in*: quizá, sobre algo pasado ; *You should call them*: consejo
 * *You ___ pay: it's free.* | don't have to => No es necesario. | mustn't => Significaría que está prohibido. | can't => Significaría que no te dejan.
-* *The lights are off. They ___ be at home.* | can't => Deducción casi segura: no están. | mustn't => Prohíbe; no deduce. | shouldn't => Aconseja o regaña.
+* *The lights are off. They ___ be at home.* | can't => Deducción casi segura: no están. | mustn't => Prohíbe; no deduce. | shouldn't => Dice lo que no conviene.
 ver: escala 0 100 | 8 ¿?: imposible ; 50 might be: quizá ; 92 must be: seguro ^0
 * *It's raining and the street was dry an hour ago. It ___ recently.* | must have started => Deduces algo pasado casi seguro. | must start => Eso habla de una obligación. | should start => Eso es una previsión.
 * *You look tired. You ___ go to bed.* | should => Un consejo. | can't => Eso es imposible o prohibido. | might => Eso es una posibilidad.
@@ -671,7 +671,7 @@ idea: A small word after the verb and the meaning changes completely.
 - *They **put off** the match*: lo aplazaron. ^2
 - *She **carried on***: siguió. ^3
 - *We've **run out of** milk*: no queda leche. ^4
-pre: *I've given up sugar.* ¿Qué toma ahora con el café? | El café solo => *Give up* es dejar algo. | Mucho azúcar => Lo ha dejado. | Azúcar prestado => *Give up* no es pedir ni dar.
+pre: *I've given up sugar.* ¿Cómo toma ahora el café? | Sin azúcar => *Give up* es dejar algo. | Mucho azúcar => Lo ha dejado. | Azúcar prestado => *Give up* no es pedir ni dar.
 ## Make o do
 % dib 100 56 | punt 50 4 50 50 gris & fig a 12 22 18 naranja persona & ico h 23 17 4.4 gris hammer & flecha 28 23 34 23 gris & ico c 41 22 6 ambar croissant & t 25 39 make a cake & t 25 46 antes no estaba :: make: a mistake, a decision, friends, progress | fig b 62 22 18 azul persona & poli papel 74,12 92,12 92,32 74,32 & linea 80 17 89 17 gris & linea 80 22 89 22 gris & linea 80 27 89 27 gris & +bola c1 77 17 1.3 verde & +bola c2 77 22 1.3 verde & +bola c3 77 27 1.3 verde & t 75 39 do homework & t 75 46 había que hacerlo :: do: exercise, research, the shopping, harm
 - ***Make***: creas algo. Antes no estaba, y ahora sí. ^0
@@ -682,7 +682,7 @@ parejas: Significado | give up = dejar de hacer algo, rendirse ; look after = cu
 clasifica: ¿Make o do? | Make: a decision, a mistake, an effort ; Do: homework, the shopping, research
 escribe: Write a short paragraph (50 words) about yesterday using *get up*, *look after*, *give up*, *make* and *do*. | Los verbos van en pasado: *got up*, *looked after*, *gave up* ; *Look after* no se separa: *I looked after my cousin* ; *Make* para crear: *make dinner, make a mistake* ; *Do* para tareas: *do homework, do the shopping*
 * *They ___ the match because of the rain.* | put off => Lo aplazaron. | gave up => Es rendirse. | found out => Es averiguar.
-* *Can you ___ my dog this weekend?* | look after => Cuidar. | look for => Buscar. | look up => Buscar en un diccionario.
+* *I'm away this weekend. Can you ___ my dog?* | look after => Cuidar. | look for => Buscar. | look up => Buscar en un diccionario.
 * *I need to ___ a decision.* | make => Es algo que creas. | do => Va con tareas: *do homework*. | give => No forma esta pareja.
 * *We've run out of bread.* ¿Qué significa? | Se ha acabado el pan => *Run out of*, quedarse sin algo. | Hemos ido a comprar pan => No hay ningún sitio al que ir. | Ha sobrado pan => Es lo contrario.
 ? ¿Qué significa *give up* en inglés? :: Rendirse o dejar de hacer algo: *She gave up smoking*.
@@ -699,7 +699,7 @@ idea: *Worked* and *wanted* don't end the same way. *Lose* and *miss* don't eith
 - Tras un sonido sordo (*k, p, s, sh*), **/t/**. *Worked* suena /wɜːkt/: una sola sílaba. ^2
 - Tras vocal o sonido sonoro, **/d/**: *played*, *lived*. ^3
 - Solo tras **t** o **d** añade una sílaba: *want-ed*. ^4
-## Riman, aunque no lo parezca
+## La misma vocal, aunque no lo parezca
 % dib 100 56 | ico s 50 28 8 rosa volume-2 & t 50 41 /uː/ :: Una sola vocal, larga | ico a 14 12 6 azul droplet & t 14 23 blue & flecha 41 23 22 14 rosa :: blue | ico b 86 12 6 tierra footprints & t 86 23 shoe & flecha 59 23 78 14 rosa :: shoe | ico c 14 38 6 rojo apple & t 14 49 fruit & flecha 41 32 22 37 rosa :: fruit | ico d 86 38 6 ambar moon & t 86 49 moon & flecha 59 32 78 37 rosa :: moon | ico e 50 8 5 gris wind & t 62 8 through :: Y through también
 - Escucha solo la vocal: /uː/. ^0
 - *Blue*. ^1
@@ -795,7 +795,7 @@ idea: A friend gets contractions; a stranger gets full forms. And nobody gets *p
 - Sin contracciones: *I **am** writing to…* ^2
 - Pides con rodeos: *I would like to know…* ^3
 - Y la despedida. Con *Dear Ms Hill*, acabas en *Yours sincerely*. ^4
-pre: Una carta formal empieza con *I'm writing to…* ¿Qué corriges? | *I am writing to…* => En lo formal no hay contracciones. | *I write to…* => Se usa el presente continuo. | *Hi, I'm writing…* => Todavía es más informal.
+pre: Una carta formal empieza con *I'm writing to…* ¿Qué corriges? | *I am writing to…* => En lo formal no hay contracciones. | *I write to…* => No quita la contracción: cambia el tiempo. | *Hi, I'm writing…* => Todavía es más informal.
 ## Los errores que se repiten
 % hoja {a:People is} happy here. / {b:Is} important to sleep. / {c:I am agree} with you. / She has {d:blues} eyes. / He {e:live} in Leeds. | c a People are | c b It is | c c I agree | c d blue | c e lives
 - *People* es **plural**. ^1
@@ -851,7 +851,7 @@ escribe: A Spanish sign says: «Prohibido bañarse sin gorro. Se alquilan en rec
 * Te piden resumir un artículo para la revista del instituto. ¿Qué es un error? | Añadir tu opinión => Transmites lo que dice otra persona. | Quitar detalles => Elegir es parte de la tarea. | Usar frases cortas => Ayuda a que se entienda.
 * Tom quiere saber si puede llevar comida al museo. ¿Qué le cuentas del folleto? | Solo la norma sobre comida => Es lo que necesita. | Todo el folleto, en orden => Le das datos de más. | La historia del museo => No responde a su duda.
 * ¿Cómo explicas *sobremesa* en inglés? | The time you spend chatting after a meal => Dices qué es. | Over the table, literally translated => Nadie lo entendería. | A kind of dessert after a meal => No es comida.
-? ¿En qué se diferencia mediar de traducir? :: Traducir pasa todas las palabras; mediar, solo lo que esa persona necesita.
+? ¿En qué se diferencia mediar de traducir? :: Traducir pasa el texto entero; mediar, solo lo que esa persona necesita.
 ? ¿Cómo explicas en inglés qué es la Selectividad? :: *It's the Spanish university entrance exam.*
 ? ¿Con qué fórmula resumes en inglés la idea principal de un texto? :: *The main idea is that…* o *The text says that…*
 guia: Un museo avisa: «Lunes cerrado. Menores de 25, entrada gratuita con DNI. Prohibido usar flash». Tu amiga Kate, de 20 años, quiere ir.

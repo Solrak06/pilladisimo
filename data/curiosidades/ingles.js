@@ -1,6 +1,6 @@
 CURIOSO('ingles', String.raw`
 # confusing-words
-## Riman, aunque no lo parezca
+## La misma vocal, aunque no lo parezca
 La k y la gh de *knight* se pronunciaban. La imprenta fijó la escritura cuando el sonido aún estaba cambiando, y las letras se quedaron ahí, mudas.
 # vocabulary
 ## Una palabra, toda la familia

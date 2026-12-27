@@ -2,7 +2,7 @@
 EJER('gallego', String.raw`
 # comentario-gal
 caso: Un artigo conta que pechou o último cine dunha vila. A autora pensa que sen un lugar común a xente deixa de coñecerse.
-r: Cal é a tese? | Sen lugares comúns, a xente illase | O peche dos cines nas vilas => É o tema: unha etiqueta sen opinión. | Pechou o último cine da vila => É o feito que dá pé ao texto.
+r: Cal é a tese? | Sen lugares comúns, a xente íllase | O peche dos cines nas vilas => É o tema: unha etiqueta sen opinión. | Pechou o último cine da vila => É o feito que dá pé ao texto.
 s: O feito: pechou o cine.
 s: O tema: a perda dos lugares de encontro.
 s: A tese: o que a autora pensa diso, cun verbo conxugado.
@@ -22,7 +22,7 @@ caza: Sinais | «Porén» anuncia ((un contraste)). «Posto que» anuncia [[un r
 
 # argumentar-gal
 caso: Tese: «O transporte escolar debe chegar a todas as aldeas». Razón: «Porque é importante».
-r: Que lle falta á razón? | Un dato ou un exemplo | Máis adxectivos => «Moi importante» tampouco proba nada. | Outra tese distinta => Con unha abonda.
+r: Que lle falta á razón? | Un dato ou un exemplo | Máis adxectivos => «Moi importante» tampouco proba nada. | Outra tese distinta => Cunha abonda.
 s: «É importante» non explica por que.
 s: Cun dato: canto tardan en chegar.
 s: Cun exemplo: unha veciña que camiña media hora.
@@ -72,11 +72,11 @@ caza: Un só pasado | Hoxe [[he cantado => cantei => O galego non ten pretérito
 
 # infinitivo-conxugado
 caso: *É mellor ___ (saír) nós agora.*
-r hueco: É mellor [sairmos] nós agora.
+r hueco: É mellor [saírmos] nós agora.
 s: O infinitivo ten o seu propio suxeito: *nós*.
 s: Terminación de nós: *-mos*.
-s: *Saír* e *-mos*: *sairmos*.
-s: Con vós: *sairdes*. Con eles: *saíren*.
+s: *Saír* e *-mos*: *saírmos*.
+s: Con vós: *saírdes*. Con eles: *saíren*.
 clave: Se o infinitivo ten persoa propia, conxúgase.
 caza: Perífrases | Queremos [[irmos => ir => É unha perífrase co mesmo suxeito.]] ao cine. Antes de ((marchares)), chámame. ((Hei de)) volver. Vou [[a facer => facer => Sen *a*.]] a comida. É hora de ((comermos)).
 

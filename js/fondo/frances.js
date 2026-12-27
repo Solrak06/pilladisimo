@@ -10,7 +10,7 @@ La justificación de *vrai ou faux* se copia entre comillas y sin cambiar nada. 
 ej: Pregunta: *Pourquoi l'auteur a-t-il quitté Paris ?* Respuesta: *D'après le texte, il est parti parce qu'il cherchait une vie plus tranquille.*
 ## Las palabras que giran
 Un conector anuncia qué viene después, y por eso conviene marcarlo antes de traducir. *Pourtant* y *cependant* avisan de un giro: lo importante suele estar detrás, no delante.
-*Car* explica lo que se acaba de decir y no abre nunca la frase. *Donc* cierra un razonamiento. *D'ailleurs* añade un argumento de refuerzo, y no significa «de otro lugar».
+*Car* explica lo que se acaba de decir y casi nunca abre la frase. *Donc* cierra un razonamiento. *D'ailleurs* añade un argumento de refuerzo, y no significa «de otro lugar».
 ej: *Il gagne peu ; pourtant, il est heureux.* La idea que defiende el texto es la segunda: es feliz.
 
 # mots-pieges
@@ -37,7 +37,7 @@ La mayoría de los verbos van con *avoir*. Con *être* van unos quince que indic
 Algunos cambian de auxiliar según lleven o no complemento directo. *Je suis sorti* es «he salido»; *j'ai sorti le chien* es «he sacado al perro». Lo mismo ocurre con *monter, descendre, passer* y *rentrer*.
 ej: *Elle est montée au troisième étage*, pero *elle a monté les valises*.
 ## Con être, el participio mira al sujeto
-Con *être*, el participio se comporta como un adjetivo: mira al sujeto y copia su género y su número. En un grupo mezclado manda el masculino: *Léa et Paul sont partis*.
+Con *être*, el participio se comporta como un adjetivo: mira al sujeto y copia su género y su número. En los pronominales hay excepciones: *elles se sont parlé*. En un grupo mezclado manda el masculino: *Léa et Paul sont partis*.
 Con *vous* hay que pensar quién es: a una señora sola se le escribe *vous êtes venue*; a un grupo, *vous êtes venus*.
 ej: *Mes sœurs sont nées à Nantes.* Femenino plural: *née* más *s*.
 ## Con avoir, mira hacia delante
@@ -65,7 +65,7 @@ ej: *Je pense qu'il est malade*, pero *Je ne pense pas qu'il **soit** malade*: a
 Una pista visual: *que* se convierte en *qu'* delante de vocal, pero *qui* no se recorta nunca. Si dudas, tapa el relativo y mira si al verbo le falta sujeto.
 ej: *Le film **qui** passe ce soir est celui **que** tu m'as conseillé.*
 ## Dont lleva un de dentro
-*Dont* sustituye a cualquier complemento que lleve *de*, venga de un verbo, de un adjetivo o de un nombre. En español se traduce de tres formas: «del que», «cuyo» o «de lo que».
+*Dont* sustituye a un complemento con *de*, venga de un verbo, de un adjetivo o de un nombre. En español se traduce de tres formas: «del que», «cuyo» o «de lo que».
 Cuidado al usarlo como «cuyo»: detrás se mantiene el artículo. *La fille dont **le** père est médecin*.
 ej: *Le livre **dont** j'ai besoin* (avoir besoin de). *Un acteur **dont** je suis fier* (fier de).
 ## Y y en
@@ -73,7 +73,7 @@ ej: *Le livre **dont** j'ai besoin* (avoir besoin de). *Un acteur **dont** je su
 *En* recoge también las cantidades. Si preguntan *Tu as des frères ?*, se responde *Oui, j'**en** ai deux*, porque *deux* solo dejaría la frase coja.
 ej: *Tu penses à ton avenir ? Oui, j'**y** pense.* *Tu parles de politique ? Non, je n'**en** parle jamais.*
 ## Dos pronombres, en su orden
-El orden es fijo y se aprende mejor como una fila: *me, te, se, nous, vous* delante; después *le, la, les*; después *lui, leur*; después *y*; y al final *en*. Nunca se juntan más de dos.
+El orden es fijo y se aprende mejor como una fila: *me, te, se, nous, vous* delante; después *le, la, les*; después *lui, leur*; después *y*; y al final *en*. Lo normal es no juntar más de dos.
 Van pegados delante del verbo, salvo en el imperativo afirmativo, donde pasan detrás con guion: *Donne-le-moi*.
 ej: *Je **vous en** parlerai demain.* *Il **me les** a prêtés.*
 
@@ -93,7 +93,7 @@ ej: *Le français est parlé au Québec* equivale a *On parle français au Québ
 ## No, nadie, nada, nunca, ya no
 Estas palabras pueden cambiar de sitio. *Personne* y *rien* pueden ser sujeto, y entonces abren la frase y el *ne* se queda: *Personne **ne** répond*, *Rien **n'**est impossible*.
 Al contestar sin verbo se usa solo la segunda parte: *Jamais*, *Personne*, *Rien*. Y para decir «tampoco», *non plus*: *Moi non plus*.
-ej: *Je ne vois **plus** mes amis d'enfance*: antes los veía. *Je ne les vois **jamais***: ni ahora ni antes.
+ej: *Je ne vois **plus** mes amis d'enfance*: antes los veía. *Je ne les vois **jamais***: ninguna vez.
 
 # discours-indirect
 ## Contar lo que otro dijo
@@ -112,7 +112,7 @@ ej: *« Qu'est-ce qui se passe ? »* pasa a *Il demande **ce qui** se passe*.
 # relier
 ## Decir por qué
 Las tres se traducen por «porque» o «como», pero no se intercambian. *Parce que* informa; *puisque* argumenta («ya que»); *comme* coloca la causa antes que el resultado.
-*Car* vale como *parce que*, es más de lengua escrita y nunca abre la frase. Queda muy bien en una redacción para no repetir.
+*Car* vale como *parce que*, es más de lengua escrita y casi nunca abre la frase. Queda muy bien en una redacción para no repetir.
 ej: *Comme les transports sont chers, beaucoup de jeunes restent chez leurs parents.*
 ## Gracias a o por culpa de
 Con estas expresiones no hay verbo detrás, solo un nombre o un pronombre: *grâce à toi, à cause du bruit*. *À* y *de* se unen al artículo: *grâce **au** professeur*, *à cause **des** travaux*.
@@ -169,7 +169,7 @@ La preposición es la misma para estar y para ir: *J'habite **en** Espagne, je v
 Para decir de dónde vienes: *de Paris, **de** France, **du** Maroc, **des** États-Unis*. Para ir o estar, los masculinos que empiezan por vocal llevan *en* (*en Iran*); para venir, *d'Iran*.
 ej: *Je suis né **à** Lisbonne, **au** Portugal, et je travaille **en** Belgique.*
 ## Depuis, pendant, il y a, dans
-*Depuis* lleva el verbo en presente si la acción continúa, igual que en español «vivo aquí desde hace tres años». Con *pendant* e *il y a* el verbo va en pasado.
+*Depuis* lleva el verbo en presente si la acción continúa, igual que en español «vivo aquí desde hace tres años». Con *il y a* el verbo va en pasado, y con *pendant*, casi siempre.
 No confundas *dans* y *en*: *dans deux heures* es cuando pasen dos horas; *en deux heures* es lo que tardas en hacerlo.
 ej: *J'ai commencé **il y a** deux ans. J'étudie le français **depuis** deux ans.* La misma fecha, contada de dos maneras.
 
@@ -179,7 +179,7 @@ El examen suele pedir el nombre de un verbo, el adjetivo de un nombre o el contr
 El género casi siempre se ve en el final: los nombres en *-tion*, *-té* y *-ure* son femeninos; los que acaban en *-ment*, *-age* y *-isme*, masculinos. Hay excepciones muy usadas: *la page*, *la plage*, *l'image* (femeninas) y *l'été* (masculina).
 ej: *polluer* da *la pollution*, *pollué* y *un pollueur*. *Changer* da *le changement*.
 ## El contrario, en dos letras
-Delante de *p* y *b* se escribe *im-* (*impossible*), delante de *l*, *il-* (*illégal*), y delante de *r*, *ir-* (*irréel*). Es la misma regla que en español.
+Delante de *p* y *b* se escribe *im-* (*impossible*), delante de *l*, *il-* (*illégal*), y delante de *r*, *ir-* (*irréel*). La idea es la del español, pero con dos letras: *illégal*, «ilegal».
 Otros contrarios no se forman, hay que saberlos: *cher* y *bon marché*, *plein* y *vide*, *facile* y *difficile*, *réussir* y *échouer*, *augmenter* y *baisser*.
 ej: *Il a réussi son examen* tiene como contrario *Il a **raté** son examen* o *Il a **échoué** à son examen*.
 ## Frases que no se traducen

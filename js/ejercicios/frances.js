@@ -40,7 +40,7 @@ s: *Avais* es imparfait: es algo irreal ahora.
 s: La otra parte va en conditionnel.
 s: Infinitivo sin la -e, *apprendr-*, y las terminaciones del imparfait: *-ais*.
 s: *Si j'aurais* es el error más conocido del francés.
-clave: Detrás de *si*, nunca condicional ni futuro.
+clave: Detrás del *si* de condición, nunca condicional ni futuro.
 caza: Si, que et demain | S'il [[pleuvra => pleut => Detrás de *si*, presente.]], nous resterons ici. Il faut que tu [[fais => fasses => *Il faut que* pide subjonctif.]] tes devoirs. Je pense qu'il ((est)) malade. Demain, je [[serai aller => serai => Futuro de *être* y ya está.]] à Lyon. Je veux que tu ((viennes)).
 
 # pronoms-ecrit
@@ -81,7 +81,7 @@ s: Si fuera malo: *à cause de la pluie*.
 s: Los dos van con un nombre, no con un verbo.
 s: Con verbo: *parce qu'elle m'a emmené*.
 clave: Gracias a, *grâce à*. Por culpa de, *à cause de*.
-caza: Cause ou conséquence | [[Parce que => Comme => Al principio de la frase se usa *comme*.]] il pleuvait, nous sommes rentrés. Il est malade, ((donc)) il ne vient pas. Je reste [[à cause que => parce que => *À cause que* no existe.]] je suis fatigué. Il a plu ; ((c'est pourquoi)) la route est fermée.
+caza: Cause ou conséquence | [[Parce que => Comme => Si la causa abre la frase, lo natural es *comme*.]] il pleuvait, nous sommes rentrés. Il est malade, ((donc)) il ne vient pas. Je reste [[à cause que => parce que => *À cause que* no existe.]] je suis fatigué. Il a plu ; ((c'est pourquoi)) la route est fermée.
 
 # but-opposition
 caso: *Je te le répète pour que tu le ___ (savoir).*

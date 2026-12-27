@@ -64,7 +64,7 @@ pre: *Bella Romani timent.* ¿Qué es *bella*? | Las guerras, complemento => *Be
 ## Cuarta y quinta
 % declina man | us azul Cuarta. Nominativo => *Manus manum lavat*: una mano lava la otra | um verde Cuarta. Acusativo => *Manum do*: doy la mano | ui lila Cuarta. Dativo => *Anulum manui aptat*: ajusta el anillo a la mano | u ambar Cuarta. Ablativo => *Manu scriptus*: escrito a mano. De ahí, manuscrito | r·es azul Quinta. Nominativo => *Res publica*: la cosa pública. De ahí, república | r·em verde Quinta. Acusativo => *Rem video*: veo la cosa | r·ei naranja Quinta. Genitivo y dativo => *Causa rei*: la causa de la cosa | r·ebus ambar Quinta. Plural => *His rebus cognitis*: conocidas estas cosas
 - Son pocas palabras, pero muy usadas. La **cuarta** lleva vocal *u*: *manus*, *exercitus*, *senatus*. ^0
-- El acusativo, como siempre, acaba en *-m*. ^1
+- El acusativo de masculinos y femeninos, como siempre, acaba en *-m*. ^1
 - El dativo hace *-ui*. ^2
 - El ablativo se queda en *-u*. ^3
 - La **quinta** lleva vocal *e*: *res*, *dies*, *fides*. ^4
@@ -138,7 +138,7 @@ idea: El adjetivo copia el caso del nombre, no su terminación. Y con *-ior* o *
 - **Iste, ista, istud**: cerca de ti. ^2
 - **Ille, illa, illud**: lejos. De aquí salen *él* y *la*. ^3
 - Otros que salen siempre: *is, ea, id* (él, ese), *qui, quae, quod* (que) e *ipse* (él mismo).
-pre: Un abogado señala al acusado que está junto a su rival y dice *iste*. ¿Qué tono tiene? | Desprecio => *Iste*, «ese de ahí», suele sonar mal. | Cercanía => Para lo cercano usaría *hic*. | Respeto => *Ille* se usa para lo famoso y lejano.
+pre: Un abogado señala al acusado que está junto a su rival y dice *iste*. ¿Qué tono suele tener? | Desprecio => *Iste*, «ese de ahí», suele sonar mal. | Cercanía => Para lo cercano usaría *hic*. | Respeto => *Ille* se usa para lo famoso y lejano.
 ## Alto, más alto, altísimo
 % dib 100 56 | linea 6 48 94 48 tierra & caja a 20 41 12 14 azul & t 20 52 altus: alto | caja b 50 35 12 26 naranja & t 50 52 altior: más alto | caja c 80 28 12 40 rojo & t 80 52 altissimus: altísimo
 - Tres grados con la misma raíz.
@@ -171,7 +171,7 @@ idea: El final dice quién. Un trozo en medio dice cuándo.
 - **Amat**: ama. Sin nada en medio, presente.
 - **-ba-**: *amabat*, amaba. ^3
 - **-bi-**: *amabit*, amará. ^4
-- En la 3.ª y la 4.ª conjugación, el futuro va con *-e-*: *reget*, regirá.
+- En la 3.ª y la 4.ª conjugación, el futuro va con *-e-*: *reget*, regirá. Solo «yo» lleva *-a-*: *regam*.
 ## Un punto y una línea
 % dib 100 56 | linea 4 32 96 32 gris & linea 66 27 66 37 tinta & t 66 42 ahora | caja a 40 32 34 5 azul & t 40 24 amabat: amaba | bola b 40 32 3.4 rojo & t 40 42 amavit: amó | bola c 14 32 3.4 lila & t 15 42 amaverat: & t 15 47 había amado | bola d 86 32 3.4 verde & t 86 24 amabit: amará
 - **Imperfecto**: la acción dura. ^1
@@ -204,7 +204,7 @@ idea: El diccionario da tres raíces. Si reconoces la de perfecto, la acción ya
 - El diccionario te da las tres raíces de una vez.
 - *Ama-*: presente, imperfecto y futuro. ^1
 - *Amav-*: lo que ya está terminado. ^2
-- *Amat-*: los participios, y con ellos la pasiva de perfecto. ^3
+- *Amat-*: el participio *amatus*, y con él la pasiva de perfecto. ^3
 ## Lo que ya está acabado
 % palabra amav-i-t / amav-era-t / amav-eri-t | parte | 1.1 ambar tema de perfecto & 2.1 ambar tema de perfecto & 3.1 ambar tema de perfecto | f 1 amó, ha amado | f 2 había amado | f 3 habrá amado
 - Si ves *amav-*, la acción está terminada. ^2
@@ -338,7 +338,7 @@ pre: *Magnam videt miles urbem.* ¿Con qué va *magnam*? | Con *urbem* => Las do
 % hoja {a:miles}, {b:militis} {c:m.}: soldado / {d:video}, {e:videre}, {f:vidi}, {g:visum}: ver | m a azul nominativo | m b rojo genitivo: raíz milit- | m c verde masculino | ! m d azul veo & m e naranja ver | m f lila vi & m g rojo supino: visto
 - Un nombre trae dos formas y el género. ^1
 - La segunda te da la declinación y la raíz. ^2
-- Un verbo trae cuatro formas. ^4
+- Un verbo trae cuatro formas, o cinco si añade la segunda persona. ^4
 - Si en el texto lees *viderunt*, búscalo por *video*. ^5
 ! Traducir palabra por palabra de izquierda a derecha: en latín el verbo suele ir al final.
 > Traducir un texto de César, Salustio, Cicerón o Eutropio. En muchas comunidades es la pregunta que más puntúa.
@@ -407,12 +407,12 @@ idea: *Qui*, *cum*, *ut* y tres preguntas: dónde, adónde y desde dónde.
 % dib 100 56 | fig a 11 24 18 azul persona & fig b 21 24 18 verde persona & t 16 39 cum amico & t 16 44.5 con un amigo :: Detrás, un ablativo: con | punt 33 6 33 48 gris & ico r 50 9 5 ambar clock & fig c 50 26 16 azul persona & flecha 38 27 45 27 gris & t 50 39 cum venit & t 50 44.5 cuando viene :: Detrás, un indicativo: cuando | punt 67 6 67 48 gris & fig d 90 26 16 azul persona & flecha 72 27 83 27 gris & ico l 84 9 5 lila hourglass & t 84 39 cum venisset & t 84 44.5 al haber venido :: Detrás, un subjuntivo: al, como
 - Mira qué lleva detrás. Con **ablativo**, es la preposición *con*. ^0
 - Con **indicativo**, *cuando*. ^1
-- Con **subjuntivo**, el *cum* histórico: «como hubiera venido», «al venir». ^2
+- Con **subjuntivo**, el *cum* histórico: «como hubiera venido», «al venir». A veces es «porque» o «aunque». ^2
 ## Ut: el modo lo cambia todo
 % dib 100 56 | punt 50 4 50 50 gris & fig a 14 24 20 azul persona & ico b 28 11 5 cian message-square & t 25 41 ut dixi & t 25 46.5 como dije :: Con indicativo: como, cuando | fig c 63 26 20 rojo soldado & flecha 70 25 82 18 verde & ico t 88 14 6 ambar trophy & t 75 41 pugnat ut vincat & t 75 46.5 lucha para vencer :: Con subjuntivo: para que, que | +ico n 88 29 4.6 rojo shield-off & t 76 52.5 ne pereat: para que no muera :: En negativo, ne
 - Con indicativo compara o sitúa en el tiempo. ^0
 - Con subjuntivo dice la finalidad o la consecuencia. ^1
-- En negativo, **ne**: *ne pereat*, para que no muera. ^2
+- Finalidad en negativo, **ne**: *ne pereat*, para que no muera. ^2
 pre: *Ut supra dixi…* ¿Cómo se traduce ese *ut*? | Como => *Dixi* está en indicativo. | Para que => Pediría subjuntivo. | Que no => Eso es *ne*.
 ## Dónde, adónde, de dónde
 % dib 100 56 | poli papel 33,15 67,15 67,41 33,41 & linea 33 15 33 41 tinta & linea 67 15 67 41 tinta & linea 33 15 67 15 tinta & linea 33 41 67 41 tinta & t 50 9 urbs, la ciudad | bola a 50 28 3.4 azul & t 50 35 in urbe: en | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola b 12 28 3.4 verde & flecha 17 28 44 28 verde & t 18 36 in urbem: a | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola c 50 28 3.4 rojo & flecha 55 28 86 28 rojo & t 82 36 ex urbe: desde | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola d 8 28 3.4 lila & flecha 13 28 90 28 lila & t 50 36 per urbem: por
@@ -477,7 +477,7 @@ escribe: Traduce y comenta: *Romulus, condita civitate, vicinos ad spectaculum i
 * *Quam* en *civitate, quam vocavit* va en acusativo. ¿Por qué? | por su función propia => Es lo que él llama. | por su antecedente => Este va en ablativo. | por la preposición => No hay ninguna.
 * *Haec* junto a *egit*, sin nombre, ¿qué es? | un neutro plural => Estas cosas. | un femenino singular => Sería el sujeto. | un masculino plural => Sería *hi*.
 * ¿Qué se hace primero ante un texto latino? | leerlo entero => Da el tema y las piezas. | buscar la primera palabra => Aún no sabes qué función tiene. | escribir en limpio => Es lo último.
-* *Condita civitate* se traduce mejor por… | fundada la ciudad => También vale *después de fundar la ciudad*. | fundar la ciudad => *Condita* es participio, no infinitivo. | la ciudad funda => *Civitate* no es sujeto: va en ablativo.
+* *Condita civitate* se traduce mejor por… | fundada la ciudad => También vale *después de fundar la ciudad*. | fundar la ciudad => *Condita* es participio, no infinitivo. | la ciudad funda => *Condita* es pasivo, «fundada»: la ciudad no funda nada.
 * *Cum uxores non haberent.* ¿Qué matiz da *cum* con subjuntivo? | Causa => *Como no tenían esposas*. | Compañía => Eso es *cum* con ablativo. | Lugar => *Cum* nunca indica lugar.
 ? ¿Qué construcción es *condita civitate*? :: Un ablativo absoluto: «fundada la ciudad».
 ? ¿Qué valor tiene *cum* con *haberent* en *cum uxores non haberent*? :: Causal o temporal, por ir con subjuntivo: «como no tenían esposas».
@@ -507,11 +507,11 @@ idea: Cada palabra se contesta con un molde fijo; cada oración, con su verbo, s
 - **Verbo**: *voco, vocare, vocavi, vocatum*, primera conjugación, llamar. ^1
 ## Formas que engañan
 % dib 100 56 | caja w 50 12 26 10 tinta rosae & flecha 42 19 24 27 gris & flecha 50 19 50 27 gris & flecha 58 19 76 27 gris & caja x 18 33 30 9 naranja de la rosa & caja y 50 33 30 9 lila a la rosa & caja z 82 33 30 9 azul las rosas & t 50 46 lo decide el verbo :: Una forma, tres casos posibles | ! caja w2 50 12 30 10 tinta consules & flecha 42 19 32 25 gris & flecha 58 19 68 25 gris & fig a 22 35 15 azul persona & fig b 30 35 15 azul persona & t 26 47 lo hacen ellos & fig c 70 35 15 verde persona & fig d 78 35 15 verde persona & t 74 47 se lo hacen :: ¿Hay otro sujeto? Entonces es acusativo | ! caja w3 50 12 24 10 tinta bella & flecha 42 19 30 27 gris & flecha 58 19 70 27 gris & ico e 26 34 6 rosa heart & t 26 46 hermosa & ico f 74 34 6 rojo swords & t 74 46 guerras :: Plural neutro de bellum, o el adjetivo bella | ! caja w4 50 12 24 10 tinta regis & flecha 42 19 30 27 gris & flecha 58 19 70 27 gris & fig g 26 33 16 ambar rey & t 26 46 del rey & fig h 71 34 16 azul persona & ico h2 81 29 4.4 azul megaphone & t 74 46 tú riges :: Nombre o verbo: ¿falta un verbo en la frase?
-- Una terminación **sola** no basta: *rosae* puede ser tres casos. ^0
+- Una terminación **sola** no basta: *rosae* puede ser de tres casos, y también vocativo. ^0
 - *Consules* puede ser quien lo hace o quien lo recibe. Mira el **resto** de la oración. ^1
 - *Bella*: guerras o hermosa. El diccionario te enseña las dos. ^2
 - Un mismo dibujo puede ser **nombre o verbo**. ^3
-pre: *Regis* puede venir de *rex* o de *rego*. ¿Cómo decides? | Mirando si ya hay otro verbo => Si lo hay, *regis* será «del rey». | Eligiendo la más corta => La longitud no dice nada. | Mirando la primera letra => Es la misma en las dos.
+pre: *Regis* puede venir de *rex* o de *rego*. ¿Cómo decides? | Mirando si ya hay otro verbo => Si lo hay, casi siempre *regis* es «del rey». | Eligiendo la más corta => La longitud no dice nada. | Mirando la primera letra => Es la misma en las dos.
 ## Sintaxis: de grande a pequeño
 % oracion Cum hostes venissent Caesar milites in castra duxit | v 8 & v 3 | n 1 | b 1-3 lila Subordinada temporal | b 4 azul Sujeto | b 5 verde CD | b 6-7 ambar CC de lugar
 - Primero, **cuántos verbos**: dos. ^0
@@ -527,10 +527,10 @@ pre: *Regis* puede venir de *rex* o de *rego*. ¿Cómo decides? | Mirando si ya 
 > En Madrid: cinco palabras del texto, un punto. Dos décimas cada una.
 clasifica: ¿Es de un nombre o de un verbo? | Se dice de un nombre: caso, género, declinación ; Se dice de un verbo: voz, modo, persona, conjugación
 escribe: Escribe el análisis morfológico completo de *militibus* y de *habuerunt*. | *Militibus*: sustantivo, 3.ª declinación, masculino, dativo o ablativo plural, de *miles, militis* ; Explicas que solo la frase dice cuál de los dos es ; *Habuerunt*: verbo, 3.ª plural, pretérito perfecto de indicativo, activa ; De *habeo, habes, habere, habui, habitum*, 2.ª conjugación
-* En *Puellae cantant*, ¿qué caso es *puellae*? | nominativo plural => El verbo está en plural y pide sujeto. | genitivo singular => No depende de ningún nombre. | dativo singular => Nadie recibe nada.
+* En *Puellae cantant*, «las niñas cantan», ¿qué caso es *puellae*? | nominativo plural => El verbo está en plural y pide sujeto. | genitivo singular => No depende de ningún nombre. | dativo singular => Nadie recibe nada.
 * ¿Qué dato no se dice de un nombre? | la voz => Es propia del verbo. | el género => Siempre se dice. | el número => Siempre se dice.
 * *Amatus est* se analiza como… | perfecto pasivo => Participio y *sum*. | presente pasivo => Sería *amatur*. | perfecto activo => Sería *amavit*.
-* ¿Qué se dice primero al analizar la sintaxis de un texto? | Cuántas oraciones hay => Se cuentan los verbos personales. | El caso de cada nombre => Eso viene al final. | La traducción completa => Es otra pregunta.
+* ¿Qué se dice primero al analizar la sintaxis de un texto? | Cuántas oraciones hay => Se empieza por los verbos personales y se buscan los infinitivos con sujeto. | El caso de cada nombre => Eso viene al final. | La traducción completa => Es otra pregunta.
 ? ¿Qué cinco datos lleva el análisis de un nombre latino? :: Caso, número, género, declinación y la palabra del diccionario con su significado.
 ? ¿Qué datos lleva el análisis de una forma verbal latina? :: Persona, número, tiempo, modo, voz y el enunciado del verbo.
 ? ¿Cómo se analiza un participio latino? :: Como verbo, tiempo y voz; como adjetivo, caso, número y género, y con quién concuerda.
@@ -614,12 +614,12 @@ pre: *Pectus* dio «pecho». ¿Qué dará *lectum*, la cama? | lecho => *-ct-* d
 - Igual en *speculum*, espejo, y *vetulum*, viejo.
 ! Olvidar que la hache de *hijo* viene de una *f*: en latín era *filium*.
 escribe: Explica la evolución de *noctem* y de *filium*. | *Noctem*: cae la *-m* y el grupo *-ct-* da *ch* ; La *-e* final se mantiene: *noche* ; *Filium*: *f-* pasa a *h-* y el grupo *-li-* da *j* ; Cae la *-m* y la *u* final pasa a *o*: *hijo*
-* *Plenum* pasó al castellano. ¿Qué palabra dio? | lleno => *Pl-* inicial da *ll-*, y *-u* pasa a *-o*. | pleno => Es el cultismo, tomado de los libros. | chleno => No es un resultado del castellano.
+* *Plenum* pasó de boca en boca al castellano. ¿Qué palabra dio? | lleno => *Pl-* inicial da *ll-*, y *-u* pasa a *-o*. | pleno => Es el cultismo, tomado de los libros. | chleno => No es un resultado del castellano.
 ver: muda plenum > plenu :: cae la -m final > pleno :: la -u final pasa a -o > lleno :: pl- inicial da ll- ^0
 * *Octo* dio *ocho*. ¿Qué regla se ve? | -ct- da -ch- => Como *noctem*, noche. | cl- da ll- => No hay grupo cl-. | f- pasa a h- => No empieza por f.
 ver: muda octo > ocho ^0
 * *Filium* dio *hijo*. ¿De dónde viene la *j*? | Del grupo *-li-* ante vocal => Como en *mulierem*, mujer. | De la *f-* inicial => Esa da la hache. | De la *-m* final => Esa cae sin dejar rastro.
-* *Clavem* dio una palabra. ¿Cuál? | llave => *Cl-* inicial da *ll-*. | clavo => Viene de *clavum*. | clave => Es el cultismo de la misma palabra.
+* *Clavem* también pasó de boca en boca. ¿Qué palabra dio? | llave => *Cl-* inicial da *ll-*. | clavo => Viene de *clavum*. | clave => Es el cultismo de la misma palabra.
 * *Speculum* dio *espejo*. ¿Qué vocal cayó? | La *u* => Está tras la tónica y es débil. | La primera *e* => Se conserva, y se añade otra delante. | La *o* => La *o* final sale de la *-um*.
 ? Evoluciona la palabra latina *factum* hasta el castellano. :: factum > factu > facto > fecho > hecho: cae la -m, -u pasa a -o, -ct- da -ch- y la a se cierra en e, y f- pasa a h-.
 ? ¿Qué da en castellano el grupo latino -ct-? :: -ch-: *noctem*, noche; *lactem*, leche.
@@ -674,7 +674,7 @@ idea: Roma aprende de Grecia y le pone su sello. Virgilio cuenta de dónde viene
 % dib 100 56 | t 9 12 Grecia & t 9 38 Roma & punt 16 25.6 98 25.6 gris & ico a 31 25.6 4 azul ship & fig a1 31 9.6 12 papel estatua & t 31 18.8 Homero & fig a2 31 38 12 azul persona & t 31 48.4 Virgilio :: Épica: de Homero a Virgilio | +ico b 58 25.6 4 rosa music & fig b1 58 9.6 12 papel estatua & t 58 18.8 Safo & fig b2 58 38 12 rosa persona & t 58 48.4 Catulo :: Lírica: de Safo y Alceo a Catulo y Horacio | +ico c 85 25.6 4 ambar drama & fig c1 85 9.6 12 papel estatua & t 85 18.8 Menandro & fig c2 85 38 12 ambar persona & t 85 48.4 Plauto :: Comedia: de Menandro a Plauto y Terencio | ! t 9 12 Grecia & t 9 38 Roma & punt 16 25.6 98 25.6 gris & ico d 31 25.6 4 verde megaphone & fig d1 31 9.6 12 papel estatua & t 31 18.8 Demóstenes & fig d2 31 38 12 verde persona & t 31 48.4 Cicerón :: Oratoria: de Demóstenes a Cicerón | +ico e 58 25.6 4 naranja turtle & fig e1 58 9.6 12 papel estatua & t 58 18.8 Esopo & fig e2 58 38 12 naranja persona & t 58 48.4 Fedro :: Fábula: de Esopo a Fedro | +ico f 85 25.6 4 rojo flame & t 85 12 nadie & fig f2 85 38 12 rojo persona & t 85 48.4 Juvenal :: Sátira: esta la reclaman como suya
 - Los romanos no lo escondían: imitar bien era un mérito. Arriba, el maestro **griego**; abajo, quien lo sigue en latín. ^0
 - Cada género tenía el suyo. ^1
-- Los argumentos de Plauto vienen de Menandro. ^2
+- Los argumentos de Plauto vienen de comedias griegas, como las de Menandro. ^2
 - Cicerón estudia a Demóstenes. ^3
 - Fedro pone en verso las fábulas de Esopo. ^4
 - Uno lo reclaman como propio: la **sátira**, con Horacio y Juvenal. ^5
@@ -884,7 +884,7 @@ idea: Roma prueba tres maneras de mandar. En la segunda nadie manda solo; en la 
 ## La escalera de los cargos
 % cumbre Cuestor => lleva el dinero > Edil => calles, mercados y juegos > Pretor => los juicios > Cónsul => el ejército y el gobierno
 - El ***cursus honorum***: la carrera política, peldaño a peldaño.
-- Cada cargo dura un año y pide una edad mínima.
+- Casi todos los cargos duran un año y piden una edad mínima.
 - Arriba, el **consulado**. ^3
 - *Candidato* viene de *candida*, la toga blanqueada con la que pedían el voto.
 pre: Un romano se presenta a unas elecciones con una toga blanquísima. ¿Qué palabra nos ha dejado? | Candidato => De *candida*, blanqueada. | Senador => Viene de *senex*, anciano. | Cónsul => Es el cargo que busca, no la toga.
@@ -930,7 +930,7 @@ escribe: Explica la conquista y la romanización de Hispania. | Empieza en 218 a
 * ¿Contra qué ciudad luchó Roma en las guerras púnicas? | Contra Cartago => La rival por el Mediterráneo occidental. | Contra Atenas => Grecia fue vencida más tarde, en otras guerras. | Contra Troya => Es una leyenda, no un enemigo.
 * ¿Por dónde desembarcan los romanos en Hispania? | Por Ampurias => En 218 a. C., en plena guerra con Cartago. | Por Cádiz => Era un puerto fenicio y luego cartaginés. | Por Gibraltar => Por ahí entrarán los musulmanes en 711.
 * ¿Qué tres provincias había en Hispania con Augusto? | Bética, Lusitania y Tarraconense => Con capitales en Córdoba, Mérida y Tarragona. | Bética, Galia y Tarraconense => La Galia es la actual Francia. | Citerior, Ulterior y Lusitania => Las dos primeras son de la época republicana.
-* ¿Qué influencia recibe Roma al conquistar Grecia? | Su cultura => El arte, la filosofía y la literatura. | Su idioma oficial => El latín siguió siéndolo. | Su democracia directa => Nunca se aplicó en Roma.
+* ¿Qué influencia recibe Roma al conquistar Grecia? | Su cultura => El arte, la filosofía y la literatura. | Su idioma oficial => El latín siguió siéndolo. | Su democracia directa => Roma siguió con su Senado y sus magistrados.
 ? ¿Cuándo y por dónde llegaron los romanos a Hispania? :: En 218 a. C., por Ampurias, en la guerra contra Cartago.
 ? ¿Qué capital tenía la provincia romana de Lusitania? :: Emerita Augusta, la actual Mérida.
 ? ¿Qué es la romanización? :: El proceso por el que un territorio adopta la lengua, las leyes y las costumbres de Roma.

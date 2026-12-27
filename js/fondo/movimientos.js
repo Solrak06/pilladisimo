@@ -91,7 +91,7 @@ El pop nace en Londres y crece en Nueva York en los años cincuenta y sesenta. U
 Puede leerse como celebración del consumo o como crítica. La ambigüedad es parte de la obra.
 ej: Warhol llamaba *Factory* a su estudio, donde varias personas producían las serigrafías.
 ## Desde 1960: la idea es la obra
-En el arte conceptual, la idea o el proceso es la obra y el objeto puede ser una instrucción. De ahí salen instalación, *performance*, arte de acción y arte digital.
+En el arte conceptual, la idea o el proceso es la obra y el objeto puede ser una instrucción. Cerca de esa idea están la instalación, la *performance* y parte del arte digital.
 La posmodernidad desconfía de los grandes relatos y cita sin jerarquías. Los enfoques de género y poscolonial revisan quién habla.
 ej: *Una y tres sillas* (1965), de Joseph Kosuth: una silla, su foto y su definición.
 ## Pop: lo popular entra en el museo
@@ -134,14 +134,14 @@ En cada paso, pregunta quién actúa: la naturaleza, el artista o el público.
 ej: Friedrich mira una montaña; Smithson la mueve; Beuys planta árboles.
 ## Mirar: la naturaleza da miedo
 Hokusai pinta el instante anterior al golpe. La espuma parece una garra y el Fuji, una ola pequeña. Une perspectiva occidental y contorno japonés, y usa un azul importado de Europa.
-Pertenece a una serie de vistas del Fuji: el tema es la montaña, aunque la ola la robe.
+Pertenece a una serie de vistas del Fuji: el tema es la montaña, aunque la ola le quite el protagonismo.
 ej: Compara la escala de los remeros con la del *Caminante* de Friedrich: allí mira; aquí lucha.
 ## Usar lo que nadie quiere: arte povera
 El *arte povera* responde a una Italia en pleno auge industrial con materiales sin valor. Opone lo natural y lo fabricado, lo antiguo y lo desechable.
 La *Venus de los trapos* junta un ideal clásico con ropa usada: belleza y consumo.
 ej: Un iglú de Merz lleva neón y ramas: casa primitiva y ciudad a la vez.
 ## El paisaje es el lienzo: land art
-El *land art* se sale de la galería: no se puede comprar ni mover. Se conoce por fotografías, y eso plantea si la obra es el lugar o su documento.
+El *land art* se sale de la galería: casi nunca se puede mover. Se conoce por fotografías, y eso plantea si la obra es el lugar o su documento.
 El tiempo es un material más: erosión, sal, estaciones.
 ej: *El campo de relámpagos* (1977), de Walter De Maria: cuatrocientos postes de acero que esperan una tormenta.
 
@@ -251,7 +251,7 @@ ej: Un profesor de química que se convierte en criminal necesita cinco temporad
 
 # instituciones-arte
 ## 1863: los rechazados
-El Salón era a la vez exposición, mercado y crítica. Quien quedaba fuera no tenía dónde enseñar su obra. Que Napoleón III autorizara una muestra de rechazados abrió una grieta: el público podía comparar.
+El Salón era a la vez exposición, mercado y crítica. Quien quedaba fuera apenas tenía dónde enseñar su obra. Que Napoleón III autorizara una muestra de rechazados abrió una grieta: el público podía comparar.
 De esa grieta salen las exposiciones independientes. En 1874, los futuros impresionistas alquilan el estudio del fotógrafo Nadar y ya no piden permiso.
 ej: La lección se repite: cuando una institución cierra la puerta, aparece otra al lado.
 ## 1889: una torre de quita y pon

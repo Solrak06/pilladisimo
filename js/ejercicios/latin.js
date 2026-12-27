@@ -24,7 +24,7 @@ caza: Neutros y vecinas | En los neutros, nominativo y acusativo son ((iguales))
 caso: En el diccionario lees *rex, regis*. En el texto encuentras *regem*.
 r: ¿Qué caso es? | Acusativo singular | Genitivo singular => Sería *regis*. | Nominativo plural => Sería *reges*.
 s: Quita la terminación del genitivo: *reg-is* da la raíz *reg-*.
-s: Todos los casos menos el nominativo se forman sobre ella.
+s: Todos los casos se forman sobre ella, menos el nominativo y el vocativo singular.
 s: *reg-em*: -em es acusativo singular de la tercera.
 s: Por eso en el diccionario se busca siempre pensando en el genitivo.
 clave: El nominativo esconde la raíz. El genitivo la enseña.
@@ -160,7 +160,7 @@ s: La patrimonial se dijo de boca en boca durante siglos y cambió.
 s: El cultismo se tomó de los libros, siglos después, casi intacto.
 s: Otros: *integrum*, entero e íntegro; *operam*, obra y ópera.
 clave: La que más se parece al latín es la que llegó más tarde.
-caza: Piezas y latinismos | Sub- quiere decir ((debajo)). Un insecticida [[lleva => mata => Lo que lleva es -fero, como en mamífero.]] insectos. *A priori* significa ((antes de comprobarlo)). *Currículum vítae* es [[carrera corta => carrera de la vida => *Vitae* es genitivo.]]. *Grosso modo* se dice [[«a grosso modo» => sin la a delante => El ablativo ya lleva la preposición dentro.]]. *Ex aequo* es ((empatados)).
+caza: Piezas y latinismos | Sub- quiere decir ((debajo)). Un insecticida [[lleva => mata => Lo que lleva es -fero, como en mamífero.]] insectos. *A priori* significa ((antes de comprobarlo)). *Curriculum vitae* es [[carrera corta => carrera de la vida => *Vitae* es genitivo.]]. *Grosso modo* se dice [[«a grosso modo» => sin la a delante => El ablativo *modo* ya quiere decir «de manera».]]. *Ex aequo* es ((empatados)).
 
 # literatura-latina
 caso: Un héroe deja a la reina que ama porque los dioses le han encargado fundar un pueblo.
@@ -223,7 +223,7 @@ clave: Dos y un año: la República teme a un rey.
 caza: De reyes a emperadores | Roma fue primero ((una monarquía)). La República empieza en [[27 a. C. => 509 a. C. => En 27 a. C. empieza el Imperio.]]. Los que defendían a la plebe eran ((los tribunos)). El primer emperador fue [[Julio César => Augusto => César fue dictador, y lo mataron en 44 a. C.]]. Augusto dijo que [[era rey => devolvía la República => Guardó las formas y se quedó con el poder.]].
 
 # hispania
-caso: En dos siglos, los pueblos de Hispania dejan sus lenguas, hablan latín, usan la moneda y las leyes de Roma y dan emperadores.
+caso: Con los siglos, los pueblos de Hispania dejan sus lenguas, hablan latín, usan la moneda y las leyes de Roma y dan emperadores.
 r: ¿Cómo se llama el proceso? | Romanización | Reconquista => Es de la Edad Media. | Colonización griega => Fue antes y solo en algunos puntos de la costa, como Ampurias.
 s: Entraron en 218 a. C., en la guerra contra Aníbal. Terminaron en 19 a. C., en el norte.
 s: Medios: soldados que se quedan a vivir, ciudades, calzadas, escuelas.

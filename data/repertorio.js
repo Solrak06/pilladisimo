@@ -2485,6 +2485,19 @@ El hierro da electrones y el oxígeno, con agua, los coge: sale óxido. Se evita
 Truco: **á**nodo y **o**xidación empiezan por vocal; **c**átodo y **r**educción, por consonante.
 # etanol; nombre de ch3-ch2-oh; ch3ch2oh; ch3-ch2-oh | organica
 **Etanol**: dos carbonos (et-), enlaces simples (-an-) y un alcohol (-ol). Es el alcohol de las bebidas y de las farmacias.
+
+# oxoacidos; acidos oxoacidos; como formular acidos oxoacidos; como se formulan los oxoacidos; formular acidos; como se nombran los acidos; nombrar oxoacidos; acido sulfurico formula; formulacion de acidos; prefijos y sufijos de los acidos | acido-base
+Un oxoácido es $\mathrm{H_aX_bO_c}$: hidrógeno, un no metal y oxígeno. El nombre dice con qué **número de oxidación** actúa el no metal, de mayor a menor:
+| | Cloro | Azufre | Nitrógeno |
+| per…ico | +7, $\mathrm{HClO_4}$ perclórico | | |
+| …ico | +5, $\mathrm{HClO_3}$ clórico | +6, $\mathrm{H_2SO_4}$ sulfúrico | +5, $\mathrm{HNO_3}$ nítrico |
+| …oso | +3, $\mathrm{HClO_2}$ cloroso | +4, $\mathrm{H_2SO_3}$ sulfuroso | +3, $\mathrm{HNO_2}$ nitroso |
+| hipo…oso | +1, $\mathrm{HClO}$ hipocloroso | | |
+**Para hallar el número**: cada O vale −2 y cada H, +1, y todo suma 0. En $\mathrm{H_2SO_4}$: $2+x-8=0$, $x=+6$.
+Otros que salen mucho: $\mathrm{H_2CO_3}$, carbónico; $\mathrm{H_3PO_4}$, fosfórico.
+**Al perder los H**, *-ico* pasa a *-ato* y *-oso* a *-ito*: $\mathrm{SO_4^{2-}}$, sulfato; $\mathrm{NO_2^-}$, nitrito.
+? qué es un ácido fuerte ; número de oxidación
+
 @ biologia
 # organulos de la celula; funciones de los organulos; organulos celulares; tabla de organulos; partes de la celula | celula
 | Orgánulo | Qué hace |
@@ -3587,6 +3600,29 @@ Si no coinciden, manda el **VAN**.
 4. **Endeudamiento**: deudas entre el total. Entre 0,4 y 0,6.
 5. **Consejo**: qué harías (alargar deuda, vender lo que sobra, ampliar capital).
 Los valores son orientativos: dependen del sector.
+
+# resultado del ejercicio; como se calcula el resultado del ejercicio; beneficio neto; como se calcula el beneficio neto; cuenta de perdidas y ganancias; como se hace la cuenta de resultados; calcular el bai; calcular el baii; diferencia entre bai y baii | resultados
+Se baja por una escalera:
+| | Ejemplo |
+| Ingresos de explotación | 100 000 € |
+| − Gastos de explotación: compras, sueldos, alquiler, amortización | −70 000 € |
+| = **BAII** | 30 000 € |
+| − Gastos financieros, y + ingresos financieros | −5000 € |
+| = **BAI** | 25 000 € |
+| − Impuesto de sociedades, 25 % | −6250 € |
+| = **Resultado del ejercicio** | 18 750 € |
+El BAII dice si el negocio funciona; el BAI ya descuenta lo que cuestan las deudas. Si el BAI es negativo, no hay impuesto que restar.
+? rentabilidad económica y financiera ; EBITDA
+
+# nomina; como se hace una nomina; que es una nomina; partes de una nomina; salario bruto y neto; diferencia entre salario bruto y neto; sueldo neto; como se calcula el salario neto | contratar
+**Bruto menos deducciones igual a neto.**
+1. **Devengos**, lo que ganas: salario base, complementos y la parte de las pagas extra. Suman el **bruto**.
+2. **Deducciones**, lo que te quitan: Seguridad Social, alrededor de un 6,5 % en la parte de quien trabaja, e IRPF, que sube con lo que ganas.
+3. **Neto**: lo que llega a tu cuenta.
+Ejemplo: 1500 € brutos, 6,5 % de Seguridad Social (97,50 €) y 10 % de IRPF (150 €). Neto: **1252,50 €**.
+Además, la empresa paga por ti a la Seguridad Social alrededor de un 30 % más, que no sale de tu sueldo.
+En el examen, los porcentajes los da el enunciado.
+
 @ latin
 # tabla de declinaciones; declinaciones latinas; declinaciones en latin; las cinco declinaciones; declinaciones del latin; primera declinacion; segunda declinacion; tercera declinacion; cuarta declinacion; quinta declinacion | declinaciones segunda-cuarta tercera-latina
 | | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
@@ -3876,7 +3912,7 @@ En griego, la *Ilíada* y la *Odisea*. En latín, la *Eneida*.
 El poeta al que los griegos atribuían la *Ilíada* y la *Odisea*, hacia el siglo VIII a. C. No se sabe si existió ni si fue uno solo: a esa duda se la llama la **cuestión homérica**.
 Los dos poemas vienen de una larga tradición de cantores que los sabían de memoria.
 # argumento de edipo rey; de que va edipo rey; de que trata edipo rey; resumen de edipo rey | tragicos
-Una peste castiga a Tebas porque nadie ha pagado por la muerte del rey Layo. **Edipo**, el rey, jura encontrar al asesino y descubre que es él: mató a su padre sin saberlo y se casó con su madre, **Yocasta**. Ella se mata; él se arranca los ojos y se va al destierro. El público lo sabe todo antes que él: es la **ironía trágica**.
+Una peste castiga a Tebas porque nadie ha pagado por la muerte del rey Layo. **Edipo**, el rey, jura encontrar al asesino y descubre que es él: mató a su padre sin saberlo y se casó con su madre, **Yocasta**. Ella se mata; él se ciega con los broches de su vestido y pide el destierro. El público lo sabe todo antes que él: es la **ironía trágica**.
 # argumento de antigona; de que va antigona; de que trata antigona; resumen de antigona | tragicos
 Los dos hermanos de **Antígona** se han matado luchando por Tebas. El rey **Creonte** prohíbe enterrar a Polinices, el que atacó la ciudad. Antígona lo entierra porque obedece una ley más antigua, la de los dioses y la familia, y Creonte la condena. Cuando se arrepiente es tarde: han muerto ella, su hijo Hemón, que iba a casarse con ella, y su mujer.
 # argumento de medea; de que va medea; de que trata medea; resumen de medea | tragicos
@@ -4597,6 +4633,16 @@ Arquitecto alemán (1886-1969), último director de la **Bauhaus**.
 Arquitecto estadounidense (1867-1959), de la **arquitectura orgánica**: el edificio nace de su sitio.
 - **Rasgos**: líneas horizontales, terrazas voladas, materiales del lugar y espacios que se comunican.
 - **Obras**: la **Casa de la Cascada** (1935-1939), la casa Robie y el museo **Guggenheim** de Nueva York, una rampa en espiral.
+
+# boveda de crucero; boveda de arista; boveda de cruceria; diferencia entre boveda de arista y de cruceria; tipos de bovedas; bovedas; boveda de canon | vocabulario-arte romanico gotico
+| Bóveda | Cómo es | Dónde |
+| De **cañón** | Un arco de medio punto alargado. Pesa en todo el muro | Roma, románico |
+| De **arista** | Dos de cañón que se cruzan. El peso va a las cuatro esquinas | Roma, criptas y naves laterales románicas |
+| De **crucería** | Arcos apuntados y nervios que se cruzan en diagonal | Gótico |
+| **Estrellada** | Muchos nervios más, en forma de estrella | Gótico final |
+Lo de «bóveda de crucero» se usa a veces para la de arista. No la confundas con el **crucero**, que es el sitio donde se cruzan dos naves.
+? qué es un arbotante ; diferencia entre románico y gótico
+
 @ musica
 # etapas de la historia de la musica; periodos de la musica; historia de la musica en orden; epocas de la musica; estilos musicales en orden | historia-musica
 | Época | Años, más o menos | Se reconoce por | Nombres |
@@ -4797,6 +4843,16 @@ Si la nota más grave no es la fundamental, está **invertido**.
 4. **Textura**: una voz, melodía con acompañamiento o varias a la vez.
 5. **Forma**: qué se repite y dónde cambia.
 6. **Época y género**, con dos razones sacadas de lo anterior.
+
+# como saber la tonalidad de una partitura; como saber en que tonalidad esta; tonalidad de una partitura; como se sabe la tonalidad; armadura; que es la armadura; orden de los sostenidos; orden de los bemoles; tonos relativos; tono relativo menor | escalas-acordes
+Mira la **armadura**, los signos junto a la clave:
+- **Con sostenidos**: el tono mayor está un semitono por encima del último. Fa♯ y do♯: re mayor.
+- **Con bemoles**: es el penúltimo bemol. Si♭ y mi♭: si♭ mayor. Con uno solo, fa mayor.
+- **Sin nada**: do mayor.
+Cada armadura vale también para su **relativo menor**, tres semitonos por debajo: do mayor y la menor. Para decidir, mira la última nota del bajo: casi siempre es la tónica.
+Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al revés.
+? tipos de acordes ; cadencias
+
 @ mat
 # como calculo un limite; como se calcula un limite; como calcular un limite; como hacer un limite; como se hace un limite; como resolver un limite; pasos para calcular un limite | limites
 1. **Sustituye** el valor de $x$. Si sale un número, ese es el límite.
@@ -5124,6 +5180,17 @@ Con los vértices $A$, $B$ y $C$:
 3. El módulo es el área del **paralelogramo**; la mitad, la del **triángulo**.
 ? volumen de un tetraedro ; producto vectorial
 
+# interseccion de recta y plano; interseccion recta y plano; punto de corte de una recta y un plano; donde corta una recta a un plano; corte de recta y plano; posicion relativa de recta y plano; posiciones relativas de recta y plano | planos rectas
+1. Escribe la recta en **paramétricas**: $x$, $y$, $z$ con una $\lambda$.
+2. Mete esas tres en la ecuación del plano. Queda una ecuación solo con $\lambda$.
+3. Mira qué sale:
+- **Un valor** de $\lambda$: se cortan. Vuelve a la recta con él y tienes el punto.
+- **$0=0$**: la recta está dentro del plano.
+- **$0=5$**: es paralela, no se tocan.
+Atajo: si el vector de la recta por el normal del plano no da 0, se cortan.
+Ejemplo: $(1+\lambda,\,2,\,\lambda)$ y $x+y+z=7$. Queda $3+2\lambda=7$, $\lambda=2$ y el punto es $(3,2,2)$.
+? distancia de un punto a un plano ; ángulo entre recta y plano
+
 @ diseno
 # reticula; que es una reticula; para que sirve una reticula; reticula en diseno | funcionalismo diseno-grafico
 Las líneas invisibles que ordenan una página: márgenes, columnas y el espacio entre ellas.
@@ -5238,6 +5305,16 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 4. **Personajes**: cómo hablan y qué callan.
 5. **Espacio y acotaciones**.
 6. **Cómo lo pondrías** en escena, con luz, ropa y movimiento.
+
+# partes de una obra de teatro; partes del teatro; estructura de una obra de teatro; actos y escenas; acto y escena; diferencia entre acto y escena; que es un acto; elementos del texto teatral; estructura externa del teatro | terminos-teatrales
+**Por fuera**:
+- **Acto**: cada gran parte, entre bajada y subida de telón. Lo clásico son tres.
+- **Cuadro**: cambia el lugar o el decorado.
+- **Escena**: cambia cuando entra o sale un personaje.
+**Por dentro**: planteamiento, nudo y desenlace.
+**En el texto**: el **diálogo**; el **monólogo**, uno solo que habla largo; el **aparte**, lo que oye el público y no los demás; y las **acotaciones**, lo que el autor indica sobre gestos, luz y decorado.
+? comentar una escena ; diferencia entre tragedia y comedia
+
 @ geologia
 # tipos de fallas; clases de fallas; falla normal e inversa; diferencia entre falla normal e inversa; que es una falla | pliegues-fallas
 | | Esfuerzo | Qué hace el bloque de encima |
@@ -5615,6 +5692,91 @@ Traza la **mediatriz** entre dos de los puntos, y otra entre otros dos. Se corta
 - **Planta**: desde arriba; va **debajo** del alzado.
 - **Perfil izquierdo**: desde la izquierda; va **a la derecha** del alzado.
 Es el sistema europeo, el del primer diedro. Lo que se ve, línea gruesa; lo escondido, a trazos; ejes, fina de raya y punto. Las medidas de una vista tienen que cuadrar con las otras.
+
+# como dibujar una elipse; como se dibuja una elipse; trazar una elipse; construir una elipse; elipse por puntos; elipse por afinidad; elipse dados los ejes; construccion de la elipse | conicas
+Con los dos ejes, **por puntos**:
+1. Halla los focos: con centro en un extremo del eje menor y radio $a$, medio eje mayor, corta al eje mayor en $F_1$ y $F_2$.
+2. Marca un punto $N$ en el eje mayor, entre los focos. Sus extremos son $A$ y $B$.
+3. Con centro $F_1$ y radio $AN$, un arco; con centro $F_2$ y radio $BN$, otro. Donde se cortan hay dos puntos de la elipse.
+4. Cambia los radios de foco y salen otros dos. Repite con más puntos $N$ y une a mano o con plantilla.
+**Por afinidad**, más rápido: dibuja las dos circunferencias de diámetros los ejes. Traza un radio cualquiera: desde donde corta a la grande, una paralela al eje menor; desde donde corta a la pequeña, una paralela al eje mayor. Donde se cruzan, un punto.
+? tangente a una elipse ; parábola por puntos
+
+# tangente a una circunferencia; como se hace una tangente a una circunferencia; tangentes a una circunferencia; tangente a una circunferencia desde un punto; tangentes a dos circunferencias; tangentes exteriores; tangentes interiores; rectas tangentes a dos circunferencias | tangencias
+- **En un punto $T$ de ella**: une $T$ con el centro y traza la perpendicular por $T$.
+- **Desde un punto $P$ de fuera**: une $P$ con el centro $O$, halla el punto medio y traza la circunferencia de diámetro $OP$. Corta a la tuya en los dos puntos de tangencia.
+- **A dos circunferencias, por fuera**: en el centro de la grande, una circunferencia de radio $R-r$. Tangentes a ella desde el otro centro, y después las llevas en paralelo una distancia $r$.
+- **A dos circunferencias, cruzadas**: lo mismo con radio $R+r$.
+Marca siempre los puntos de tangencia: en el examen cuentan.
+? arco capaz ; potencia de un punto
+
+# como hacer un pentagono; como se dibuja un pentagono; pentagono regular; construir un pentagono; pentagono inscrito en una circunferencia; pentagono dado el lado; pentagono conocido el lado | tangencias
+**Dentro de una circunferencia**:
+1. Dos diámetros perpendiculares, $AB$ y $CD$. El centro es $O$.
+2. Punto medio de $OB$: $M$.
+3. Con centro $M$ y radio $MC$, un arco que corta a $OA$ en $N$.
+4. $CN$ es el lado. Llévalo cinco veces sobre la circunferencia.
+**Con el lado $AB$ dado**:
+1. En $B$, una perpendicular de longitud igual al lado: $BN$.
+2. Punto medio de $AB$: $M$. Con centro $M$ y radio $MN$, corta la prolongación de $AB$ en $P$.
+3. $AP$ es la **diagonal**. Con radio $AP$ desde $A$ y desde $B$ sale el vértice de arriba; con el lado, los otros dos.
+? sección áurea ; polígonos estrellados
+
+# poligonos estrellados; poligono estrellado; estrella de cinco puntas; como se hace un poligono estrellado | tangencias
+Se hacen uniendo los vértices de un polígono regular **saltando** siempre el mismo número.
+Solo sale una estrella de un trazo si el paso y el número de lados no tienen divisores comunes, y el paso es menor que la mitad de los lados.
+| Lados | Pasos que valen | Estrellas |
+| 5 | 2 | 1 |
+| 6 | Ninguno | 0 |
+| 7 | 2 y 3 | 2 |
+| 8 | 3 | 1 |
+| 10 | 3 | 1 |
+
+# diferencia entre homotecia y semejanza; homotecia; que es una homotecia; semejanza; que es la semejanza | casos-limite
+- **Semejanza**: misma forma y distinto tamaño. Los ángulos son iguales y los lados, proporcionales. Puede estar girada o en cualquier sitio.
+- **Homotecia**: una semejanza colocada. Cada punto y el suyo están **alineados con un centro**, y los lados que se corresponden son **paralelos**.
+Con razón $k$, los lados se multiplican por $k$ y las áreas por $k^2$. Si $k$ es negativa, sale del revés, al otro lado del centro.
+? homología ; afinidad
+
+# coeficiente de reduccion; coeficiente de reduccion isometrica; coeficiente isometrico; 0 816; reduccion isometrica | pieza-isometrica
+En isométrica los tres ejes están inclinados igual respecto al papel, y todo se ve más corto: cada medida se multiplica por **0,816**, que es $\sqrt{2/3}$.
+Una arista de 50 mm se dibuja de 40,8 mm.
+Si el enunciado dice «sin coeficiente» o «dibujo isométrico», se llevan las medidas tal cual. **Léelo antes de empezar.**
+En la caballera, el coeficiente solo afecta al eje que se aleja, y lo da el enunciado: 0,5 o 0,7, por ejemplo.
+
+# escala 1 50; que es una escala 1 50; escalas normalizadas; tipos de escala; escala de reduccion; escala de ampliacion; como se usa una escala | normalizacion
+Una escala es lo que mide el **dibujo** entre lo que mide la **realidad**.
+- **Reducción**, 1:50: 1 cm del papel son 50 cm. Una puerta de 2 m mide 4 cm.
+- **Natural**, 1:1.
+- **Ampliación**, 5:1: 5 cm del papel son 1 cm. Para piezas pequeñas.
+Para pasar de la realidad al dibujo, multiplica por la fracción: $200\cdot\frac1{50}=4$.
+Las normalizadas van de 2, 5 y 10 en 10: 1:2, 1:5, 1:10, 1:20, 1:50, 1:100.
+? cómo se acota ; tipos de líneas en dibujo técnico
+
+# como se acota; acotacion; acotar una pieza; normas de acotacion; reglas de acotacion; como acotar | acotar normalizacion
+- La línea de cota va **paralela** a lo que mide, a unos 8 mm, con flecha en los dos extremos.
+- La cifra, encima y centrada, en **milímetros** y sin escribir «mm».
+- Se acota la medida **real**, sea cual sea la escala.
+- Cada medida, **una sola vez**, y en la vista donde se entiende mejor.
+- Nunca sobre aristas ocultas ni cruzando líneas de cota.
+- **Ø** delante de un diámetro, **R** delante de un radio, **□** delante del lado de un cuadrado.
+Las pequeñas, cerca de la pieza; las grandes, por fuera.
+? tipos de líneas en dibujo técnico
+
+# rectas notables del plano; rectas notables; rectas particulares del plano; recta horizontal de un plano; recta frontal de un plano; recta de maxima pendiente; recta de maxima inclinacion | plano-diedrico
+| Recta | Qué cumple | Cómo se ve |
+| Horizontal | Todos sus puntos a la misma cota | Su proyección horizontal, paralela a la traza horizontal |
+| Frontal | Todos al mismo alejamiento | Su proyección vertical, paralela a la traza vertical |
+| Máxima pendiente | Perpendicular a las horizontales | Su proyección horizontal, perpendicular a la traza horizontal |
+| Máxima inclinación | Perpendicular a las frontales | Su proyección vertical, perpendicular a la traza vertical |
+La de máxima pendiente da el ángulo del plano con el horizontal; la de máxima inclinación, con el vertical. Con una sola de esas dos ya se conoce el plano.
+
+# interseccion recta y plano en diedrico; interseccion de una recta con un plano en diedrico; interseccion de recta y plano diedrico; donde corta una recta a un plano en dibujo | plano-diedrico
+1. Mete la recta en un plano auxiliar. El más cómodo es uno **proyectante**: una de sus trazas coincide con una proyección de la recta.
+2. Halla la recta en que se cortan ese plano y el tuyo.
+3. Donde esa recta corta a la primera está el **punto**.
+Acaba con la visibilidad: a un lado del punto, la recta se ve; al otro, queda detrás del plano.
+
 @ movimientos
 # vanguardias historicas; tipos de vanguardias artisticas; ismos; lista de vanguardias; vanguardias en orden | vanguardias-hoy dada-montaje
 | Vanguardia | Desde | Idea | Quién |
@@ -5644,6 +5806,19 @@ Es el sistema europeo, el del primer diedro. Lo que se ve, línea gruesa; lo esc
 | Juntos dan | Blanco | Casi negro |
 | Dónde | Pantallas | Imprenta |
 **Contrastes**: claro y oscuro, cálido y frío, complementarios, de saturación y de cantidad.
+
+# tipos de planos; planos de cine; tipos de planos de cine; planos cinematograficos; tipos de planos en fotografia; escala de planos; plano general; plano medio; plano americano; planos y angulos | pop-luz-pantalla
+De más lejos a más cerca:
+| Plano | Qué entra | Para qué |
+| General | El lugar entero | Situar la acción |
+| Entero | La figura completa | Ver qué hace |
+| Americano | Hasta las rodillas | El vaquero y su revólver |
+| Medio | Hasta la cintura | Una conversación |
+| Primer plano | La cara | Lo que siente |
+| Detalle | Un ojo, una llave | «Fíjate en esto» |
+Y según el **ángulo**: normal, a la altura de los ojos; picado, desde arriba, empequeñece; contrapicado, desde abajo, engrandece.
+? movimientos de cámara ; montaje
+
 @ dibujoaplicado
 # poligonos que rellenan el plano; poligonos que teselan el plano; teselaciones regulares; tipos de teselaciones; teselaciones | modulos red-modular
 **Regulares**, con un solo polígono: triángulos, cuadrados o hexágonos. Los ángulos que se juntan en cada punto tienen que sumar 360°.
@@ -6075,6 +6250,7 @@ El 3 de mayo en Madrid; Los fusilamientos; Los fusilamientos del 3 de mayo; El t
 El 2 de mayo en Madrid; La carga de los mamelucos; El dos de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya
 La maja desnuda; La maja vestida; Las majas | Francisco de Goya | hacia 1795-1807 | pintura; están en el Museo del Prado, Madrid | arte/goya
 La Alhambra; Alhambra; Alhambra de Granada | arte nazarí | sobre todo en el siglo XIV | palacios y fortaleza; está en Granada | arte/al-andalus-arte
+El entierro del señor de Orgaz; El entierro del conde de Orgaz; Entierro del señor de Orgaz; Entierro del conde de Orgaz | El Greco | 1586-1588 | pintura; está en la iglesia de Santo Tomé, Toledo | arte/renacimiento-barroco
 La Gioconda; La Mona Lisa; Mona Lisa | Leonardo da Vinci | hacia 1503-1519 | pintura; está en el Louvre, París | arte/gran-pintura
 Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | arte/posimpresionismo
 La danza | Henri Matisse | 1909-1910 | pintura | arte/vanguardias-clave

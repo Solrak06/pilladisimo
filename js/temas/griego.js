@@ -25,7 +25,7 @@ pre: Lees χάος en un texto. ¿Qué palabra española reconoces? | caos => χ
 > Análisis de sustantivos y verbos del texto.
 parejas: ¿Qué letra es? | φ = f ; θ = z ; χ = j ; ψ = ps ; η = e larga ; ω = o larga
 escribe: Transcribe *Σωκράτης*, *φιλοσοφία* y *Ἑλλάς* y explica qué indican los signos. | Sócrates, filosofía, Hélade ; El espíritu áspero de *Ἑλλάς* suena como una h aspirada ; El espíritu suave no suena ; El acento va sobre la vocal tónica, y la iota suscrita, debajo
-* ¿Qué palabra española se esconde en θέατρον? | teatro => θ dio *t* en español, y ρ es una r. | tratado => Fíjate en la secuencia: θ, ε, α, τ, ρ. | dentro => La primera letra es una zeta griega, θ.
+* ¿Qué palabra española se esconde en θέατρον? | teatro => θ dio *t* en español, y ρ es una r. | tratado => Fíjate en la secuencia: θ, ε, α, τ, ρ. | dentro => La primera letra, θ, es *zeta* o *theta*: suena como nuestra z.
 ver: muda θέατρον > teatro ^0
 * ¿Qué letra griega suena como *n*? | ν => Parece una uve, pero es una ene. | η => Es una *e* larga. | μ => Es la *m*.
 * ¿Cuándo se escribe ς en vez de σ? | Al final de la palabra => Es la misma sigma con otra forma. | Al principio de la palabra => Ahí se escribe σ. | Delante de una vocal => La posición importa, no la letra siguiente.
@@ -105,7 +105,7 @@ ver: declina λόγ | ος azul Nominativo | ον verde Acusativo | ου naranja
 ver: version τὰ δῶρα καλά ἐστιν | 4 rojo verbo en singular | 1-2 azul neutro plural | 3 verde atributo ^1
 * ¿Qué caso es τὴν κεφαλήν? | Acusativo singular => Acaba en -ν, como su artículo. | Genitivo singular => Sería τῆς κεφαλῆς. | Dativo singular => Sería τῇ κεφαλῇ.
 * λόγοις. ¿Qué forma es? | Dativo plural => La terminación -οις es solo de dativo plural. | Nominativo plural => Es λόγοι, sin sigma. | Acusativo plural => Es λόγους.
-* Un nombre neutro acaba en -ον en nominativo. ¿Cómo hace el plural? | En -α => Todos los neutros hacen el plural en alfa. | En -οι => Así lo hacen los masculinos. | En -αι => Así lo hacen los femeninos de la primera.
+* Un nombre neutro acaba en -ον en nominativo. ¿Cómo hace el plural? | En -α => Los neutros en -ον hacen el plural en alfa. | En -οι => Así lo hacen los masculinos. | En -αι => Así lo hacen los femeninos de la primera.
 ? En griego, ¿en qué número va el verbo si el sujeto es un neutro plural? :: En singular: τὰ ζῷα τρέχει, los animales corren.
 ? ¿Cómo es el genitivo singular de los nombres griegos en -ος de la segunda declinación? :: En -ου: ὁ λόγος, τοῦ λόγου.
 ? ¿Qué tienen iguales todos los nombres neutros griegos? :: El nominativo y el acusativo, en singular y en plural.
@@ -217,15 +217,15 @@ pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ
 ! Confundir imperfecto y aoristo: el imperfecto dura; el aoristo es un hecho entero.
 orden: Identificar una forma verbal | Mira si hay aumento o reduplicación > Busca una sigma o una kappa > Lee la persona al final > Quita todo y busca el presente
 clasifica: ¿Qué tiempo es? | Imperfecto: ἔλυον, ἐλάμβανον ; Aoristo: ἔλυσα, ἔλαβον ; Perfecto: λέλυκα, τέθνηκα
-escribe: Compara *λέλυκα*, *ἔλυσα* y *ἔλαβον*. | *Λέλυκα*: perfecto, con reduplicación y kappa ; Dice el resultado que dura: «he desatado, y está desatado» ; *Ἔλυσα*: aoristo con sigma; un hecho puntual ; *Ἔλαβον*: aoristo segundo de *λαμβάνω*, cambia la raíz y lleva finales de imperfecto
+escribe: Compara *λέλυκα*, *ἔλυσα* y *ἔλαβον*. | *Λέλυκα*: perfecto, con reduplicación y kappa ; Dice el resultado que dura: «he desatado, y está desatado» ; *Ἔλυσα*: aoristo con sigma; la acción entera, ya hecha ; *Ἔλαβον*: aoristo segundo de *λαμβάνω*, cambia la raíz y lleva finales de imperfecto
 * τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la θ, que delante se queda en τ, y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
 ver: palabra τέ-θνη-κ-ε | parte | 2 ambar morir | 1 lila ¿? & 3 naranja kappa ^2
 * ἔλαβον, de λαμβάνω. ¿Qué es? | Un aoristo sin sigma => Cambia la raíz: λαβ- en vez de λαμβαν-. | Un imperfecto regular => Sería ἐλάμβανον. | Un perfecto con κ => No repite la primera letra.
-* βλέψω, de βλέπω. ¿Dónde está la sigma del futuro? | Dentro de la ψ => π y σ se escriben juntas. | Se ha perdido => Se pierde con τ, δ y θ. | En la omega final => La omega es la marca de «yo».
+* βλέψω, de βλέπω. ¿Dónde está la sigma del futuro? | Dentro de la ψ => π y σ se escriben juntas. | Se ha perdido => Con τ, δ y θ se pierde la otra consonante, nunca la sigma. | En la omega final => La omega es la marca de «yo».
 * ¿Qué matiz da el aoristo frente al imperfecto? | Un hecho visto entero => Pasó, y punto. | Una acción que duraba => Eso es el imperfecto. | Un resultado que sigue => Eso es el perfecto.
 ? ¿Qué es la reduplicación en el verbo griego? :: Repetir la primera consonante con épsilon para formar el perfecto: λέλυκα.
 ? ¿Qué diferencia de sentido hay entre un aoristo y un perfecto griegos? :: El aoristo cuenta que algo pasó; el perfecto, que su resultado sigue.
-? ¿Qué es un aoristo segundo en griego? :: El que no lleva sigma: cambia la raíz del verbo, como ἔλαβον de λαμβάνω.
+? ¿Qué es un aoristo segundo en griego? :: El que cambia la raíz del verbo en vez de añadir sigma, y lleva finales de imperfecto: ἔλαβον, de λαμβάνω.
 
 # medios-participios | Voz media, el verbo ser y los participios | El verbo
 idea: Quién recibe la acción, un verbo irregular y las formas que más abundan en los textos.
@@ -352,10 +352,10 @@ escribe: Compara un participio concertado con un genitivo absoluto. | El concert
 * ὁ γράφων lleva artículo y participio. ¿Qué significa? | el que escribe => El artículo lo convierte en nombre. | escribiendo al que => El participio no lleva complementos aquí. | el que fue escrito => γράφων es activo.
 ver: palabra ὁ -γράφ-ων | parte | 2 ambar escribir | 3 verde participio & 1 azul artículo ^2
 * τοῦ στρατηγοῦ φεύγοντος, οἱ στρατιῶται ἔφυγον. ¿Qué construcción es la primera parte? | Genitivo absoluto => Nombre y participio en genitivo, sin depender de nada. | Complemento del nombre => No acompaña a ningún nombre. | Participio concertado => El sujeto está en nominativo, y él no.
-* ὁ στρατηγὸς φεύγων ἀπέθανεν. ¿Quién huía? | El general => El participio va en nominativo, como él. | Los soldados => No están en la frase. | El enemigo => Tendría que aparecer en genitivo.
+* ὁ στρατηγὸς φεύγων ἀπέθανεν. ¿Quién huía? | El general => El participio va en nominativo, como él. | Los soldados => El participio está en singular. | El enemigo => No está en la frase.
 * En un genitivo absoluto con participio de aoristo, ¿cuándo pasó la acción? | Antes que la principal => Se traduce por *después de*. | A la vez que la principal => Eso es con participio de presente. | Después de la principal => Para eso existe el participio de futuro.
 ? ¿Qué es un genitivo absoluto en griego? :: Un nombre y un participio en genitivo que no dependen de la oración principal: «mientras los enemigos huían».
-? ¿Cómo se reconoce un infinitivo de presente activo griego? :: Acaba en -ειν: λέγειν, γράφειν.
+? ¿Cómo se reconoce un infinitivo de presente activo griego? :: Casi siempre acaba en -ειν: λέγειν, γράφειν. Aparte van otros, como εἶναι, «ser».
 ? ¿Cómo se traduce un participio griego con artículo, como ὁ φεύγων? :: Como un nombre: el que huye.
 ? ¿Qué es un participio concertado en griego? :: El que va en el mismo caso, género y número que un nombre de la oración y habla de él.
 guia: τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται (κελεύω, ordenar; μάχομαι, luchar).
@@ -729,7 +729,7 @@ clasifica: ¿Qué escribió cada uno? | Historia: Heródoto, Tucídides, Jenofon
 escribe: Compara a Heródoto y Tucídides como historiadores. | Heródoto: guerras médicas; cuenta costumbres, viajes y anécdotas ; Tucídides: guerra del Peloponeso; busca causas y contrasta testigos ; Uno deja sitio a los dioses; el otro explica por motivos humanos
 * Un historiador escribe: «Contaré lo que me han dicho, aunque no me obligo a creerlo todo». ¿A quién recuerda? | A Heródoto => Recoge relatos, también los dudosos. | A Tucídides => Prefiere lo que puede comprobar. | A Demóstenes => Es un orador, no un historiador.
 ver: compara filas: Tema ; Fuentes | [map] Heródoto: guerras contra los persas ; viajes y relatos | [search] Tucídides: guerra del Peloponeso ; testigos y documentos ^1
-* ¿Quién aplica a la historia la búsqueda de causas y desconfía de los relatos? | Tucídides => Vivió la guerra que cuenta. | Heródoto => Recoge también lo que le cuentan. | Esopo => Escribe fábulas.
+* ¿Quién cuenta la guerra del Peloponeso, busca sus causas y contrasta a los testigos? | Tucídides => Vivió la guerra que cuenta. | Heródoto => Recoge también lo que le cuentan. | Esopo => Escribe fábulas.
 * ¿Qué enseña la fábula de la liebre y la tortuga? | Que la constancia gana => La moraleja va al final. | Que el fuerte manda => Esa idea aparece en otras fábulas. | Que no hay que correr => La liebre pierde por confiada, no por correr.
 * ¿Contra quién hablaba Demóstenes en sus discursos más famosos? | Contra Filipo de Macedonia => De ahí *filípica*. | Contra Jerjes de Persia => Vivió más de un siglo antes. | Contra Pericles de Atenas => Había muerto mucho antes.
 ? ¿Qué diferencia a Heródoto de Tucídides? :: Heródoto recoge viajes y relatos; Tucídides busca causas y contrasta testigos.
@@ -837,7 +837,7 @@ idea: Primero se ríe del poder con nombres y apellidos. Después, de los líos 
 ## De la plaza al salón
 % dib 100 56 | fig a 14 20 18 naranja persona & ico a1 24 9 5 naranja laugh & fig a2 36 20 20 ambar rey & flecha 21 20 29 20 rojo & t 25 36 Aristófanes & t 25 41.5 del poder :: Comedia antigua: se ríe de quien manda | punt 50 4 50 50 gris & ico g 50 45 4.6 gris swords :: Atenas pierde la guerra y la libertad | fig c 74 20 24 tierra casa & fig c1 90 25 13 azul persona & fig c2 59 25 13 rosa mujer & t 75 36 Menandro & t 75 41.5 de la vida diaria :: Comedia nueva: hijos, amores y enredos | t 75 49 Plauto, Terencio, Molière :: Y esta es la que se hereda
 - **Aristófanes** se burla de políticos, generales y filósofos. ^0
-- Atenas pierde la guerra y su libertad: ya no se bromea con el poder. ^1
+- Atenas pierde la guerra y, más tarde, la libertad ante Macedonia: ya no se bromea con el poder. ^1
 - **Menandro** cuenta líos de familia. ^2
 - De él salen las comedias de enredo que conoces. ^3
 ! Decir que toda la comedia griega es política: la de Menandro ya no lo es.

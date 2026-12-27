@@ -1,6 +1,6 @@
 TEMARIO_DE('frances', String.raw`
 # lecture | Trouver la réponse dans le texte | Lire
-idea: Primero las preguntas, después el texto. La respuesta está siempre en una línea.
+idea: Primero las preguntas, después el texto. La respuesta está en el texto: busca la línea.
 ## La respuesta está en una línea
 % hoja # Une petite librairie / {a:Bien qu'il pleuve souvent,} {b:les touristes ne cessent d'y revenir}. Ils achètent {c:des livres d'occasion}. / ~ Vrai ou faux : les touristes n'aiment pas cet endroit. | m b azul no paran de volver | m a ambar aunque llueva :: Faux. «Les touristes ne cessent d'y revenir» | m c verde libros de segunda mano
 - Lee la pregunta y busca **quién** y **qué**.
@@ -24,7 +24,7 @@ pre: Te piden *Expliquez avec vos propres mots*. ¿Qué no debes hacer? | Copiar
 ! Copiar una frase entera cuando piden *avec vos propres mots*.
 > Preguntas de comprensión, sinónimos y verdadero o falso con justificación.
 clasifica: ¿Qué indica? | Opposition: mais, cependant, pourtant ; Cause: car, parce que, à cause de ; Conséquence: donc, c'est pourquoi, par conséquent
-escribe: Lisez : « La bibliothèque sera fermée lundi, mais on pourra rendre les livres à l'accueil. » Peut-on rendre un livre lundi ? Répondez avec vos mots. | Contestas que sí con una frase completa ; Dices dónde: *à l'accueil* ; Explicas el contraste: está cerrada, pero hay otra solución ; Cambias palabras: *Oui, il est possible de les laisser à l'entrée*
+escribe: Lisez : « La bibliothèque sera fermée lundi, mais on pourra rendre les livres à l'accueil. » Peut-on rendre un livre lundi ? Répondez avec vos mots. | Contestas que sí con una frase completa ; Dices dónde: *à l'accueil* ; Explicas el contraste: está cerrada, pero hay otra solución ; Cambias palabras: *Oui, il est possible de les déposer à l'accueil*
 * *Il est arrivé en retard car il y avait une grève.* ¿Qué anuncia *car*? | la causa => Llegó tarde **porque** había huelga. | el resultado => Sería *donc*. | un vehículo => Es la trampa: *car* también es autocar.
 ver: cadena [clock] Il est arrivé en retard > [arrow-left] car ¿? > [megaphone] il y avait une grève ^1
 * *Bien qu'il pleuve, ils sortent.* ¿Qué hacen? | Salen, aunque llueve => *Bien que* pone un obstáculo que no los para. | Se quedan, porque llueve => *Bien que* no indica causa. | Salen cuando deja de llover => La frase no habla de esperar.
@@ -124,7 +124,7 @@ idea: Lo que pasará, lo que pasaría y lo que quiero que pase.
 % palabra je parler-ai / je parler-ais | parte | 1.2 azul futuro: hablaré | 2.2 lila condicional: hablaría
 - **Futur**: el infinitivo entero y *-ai, -as, -a, -ons, -ez, -ont*. ^2
 - **Conditionnel**: la misma base y las terminaciones del imperfecto. ^3
-- Una sola letra los separa.
+- A veces, una sola letra los separa.
 - Hay raíces que cambian: *être*, *je **ser**ai*; *aller*, *j'**ir**ai*; *faire*, *je **fer**ai*.
 ## Si… nunca lleva condicional
 % dib 100 56 | poli verde 2,22 33,22 33,50 2,50 & fig a 11 12.4 18 tinta persona & ico a1 24 13 5 azul sun & +t 17.5 29 si tu viens, & +t 17.5 36 je serai content & +t 17.5 45 puede ser :: Si con presente: futuro | poli ambar 34.5,30 66,30 66,50 34.5,50 & fig b 44 20.8 17 tinta persona & ico b1 57 21 5 lila cloud & +t 50 35 si tu venais, & +t 50 41 je serais content & +t 50 47 imaginado :: Si con imperfecto: condicional | poli rojo 67.5,38 99,38 99,55 67.5,55 & fig c 77 29 16 tinta persona & ico c1 90 29 5 gris door-closed & +t 83 42 si tu étais venu, & +t 83 47 j'aurais été… & +t 83 52 ya no :: Si con pluscuamperfecto: condicional pasado
@@ -158,7 +158,7 @@ ver: balanza [heart] Subjonctif: il faut que ; je veux que | [check] Indicatif: 
 ? ¿Qué tiempo va detrás de *si* cuando la otra mitad lleva condicional en francés? :: Imparfait: *si j'avais le temps, je viendrais*.
 
 # pronoms-ecrit | Les pronoms : qui, que, dont, y, en | Construire la phrase
-idea: Palabras muy cortas que evitan repetir. Cada una esconde una preposición distinta.
+idea: Palabras muy cortas que evitan repetir. Cada una hace un trabajo distinto en la frase.
 ## Qui o que
 % hoja L'homme {a:qui} {b:parle} est mon père. / Le film {c:que} {d:j'}{e:ai vu} est long. | m b azul detrás, un verbo | m a rojo sujeto | m d verde detrás, otro sujeto | m c naranja complemento
 - Dos frases, y dos *que* en español. ^0
@@ -342,7 +342,7 @@ pre: *Malgré ___, il est sorti.* ¿Qué encaja? | *la pluie* => *Malgré* pide 
 clasifica: ¿Qué piden detrás? | Subjuntivo: bien que, pour que ; Indicativo: même si, si bien que ; Un nombre: malgré, grâce à
 escribe: Écrivez une phrase avec chaque élément : *pour que*, *bien que*, *malgré*, *en* + participe présent. | *Pour que tu comprennes*: subjuntivo ; *Bien qu'il pleuve*: subjuntivo ; *Malgré la pluie*: nombre ; *En écoutant*: dos cosas a la vez, mismo sujeto
 * *Je t'écris pour que tu ___.* ¿Qué forma de *venir* falta? | viennes => Subjuntivo detrás de *pour que*. | viens => Es indicativo. | venir => Con dos personas no va infinitivo.
-* *Elle a appris le français ___ des films.* ¿Qué falta? | en regardant => La manera de aprender. | pour regarder => Sería el objetivo. | bien que => Pide una frase entera.
+* «Aprendió viendo películas»: *Elle a appris ___ des films.* | en regardant => La manera de aprender. | pour regarder => Sería el objetivo. | bien que => Pide una frase entera.
 * *___ il soit tard, je continue.* | Bien que => Con subjuntivo: *soit*. | Même si => Pide indicativo: *même s'il est*. | Malgré => Pide un nombre.
 * *J'écoute la radio ___ le dîner.* (préparer) | en préparant => Dos cosas a la vez, el mismo sujeto. | pour préparer => Diría para qué. | en préparer => Falta *-ant*.
 ? ¿Qué modo lleva *pour que* en francés? :: Subjuntivo: *pour que tu comprennes*.
@@ -394,7 +394,7 @@ escribe: Corrigez : « Je mange de le pain et ma amie boit de la eau. C'est cont
 * *Il n'y a pas ___ lait.* ¿Qué falta? | de => Detrás de una negación, *de*. | du => Es la forma de la frase afirmativa. | le => Hablaría de una leche concreta.
 * *___ une excellente actrice.* ¿Cómo empieza? | C'est => Detrás hay artículo. | Elle est => Iría sin artículo: *elle est actrice*. | Il est => Es para masculinos, y sin artículo.
 * *Je voudrais ___ eau.* | de l' => Una cantidad sin contar, ante vocal. | du => *Eau* es femenino y empieza por vocal. | des => Es plural.
-* *Une étudiante ___.* (sérieux) | sérieuse => *-x* pasa a *-se*. | sérieuxe => No se añade una *e* sin más. | sérieux => Falta el femenino.
+* *Une étudiante ___.* (sérieux) | sérieuse => *-eux* pasa a *-euse*. | sérieuxe => No se añade una *e* sin más. | sérieux => Falta el femenino.
 ? ¿Qué le pasa a *du* en una frase negativa francesa? :: Se convierte en *de*: *je ne mange pas de pain*.
 ? ¿Cuál es el femenino de *actif* en francés? :: *Active*.
 ? ¿Por qué se dice *mon amie* y no *ma amie*? :: Porque *amie* empieza por vocal: se usa *mon* para que no choquen dos vocales.
@@ -414,7 +414,7 @@ idea: Más que, en qué país y desde cuándo.
 - País en *-e*, casi siempre femenino: ***en***. ^2
 - Masculino: ***au***. ^3
 - Plural: ***aux***. ^4
-pre: Vas a Portugal, que en francés es masculino. ¿Qué dices? | *Je vais au Portugal* => País masculino: *au*. | *Je vais en Portugal* => *En* es para los femeninos. | *Je vais à Portugal* => *À* es para las ciudades.
+pre: Vas a Portugal, que en francés es masculino. ¿Qué dices? | *Je vais au Portugal* => País masculino: *au*. | *Je vais en Portugal* => *En* es para los femeninos y los que empiezan por vocal. | *Je vais à Portugal* => *À* es para las ciudades.
 ## Depuis, pendant, il y a, dans
 % verbal Passé ; Maintenant ; Futur | d -80 azul depuis trois ans | ! b -85 -40 naranja pendant trois ans | ! h -70 rojo il y a trois ans | f 60 verde dans trois ans
 - ***Depuis***: empezó y **sigue**. *J'habite ici depuis trois ans*. ^1
@@ -586,7 +586,7 @@ pre: *Certes, c'est cher, ___ c'est nécessaire.* ¿Qué falta? | *mais* => *Cer
 % hoja {a:Mes amis habite} à Lyon. / Elles sont {b:content}. / Je vais {c:a} Paris. / ~ {d:148 mots} | c a Mes amis habitent | c b contentes | c c à | m d azul entre 120 y 150
 - Tres minutos bien gastados. ^0
 - Verbo por verbo: ¿quién lo hace? ^1
-- Plurales y femeninos: no suenan. ^2
+- Plurales y muchos femeninos: no suenan. ^2
 - Tildes: *a* y *à*, *ou* y *où*. ^3
 - Y cuenta las palabras. ^4
 ## Antes de entregar
@@ -601,7 +601,7 @@ orden: Un texto de opinión en francés | De nos jours… > À mon avis… > D'u
 escribe: Écrivez une lettre formelle pour demander un stage dans une entreprise. | *Madame, Monsieur,* y *vous* en toda la carta ; Quién eres, qué pides y por qué ; *Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées* ; Repasas concordancias, acentos y negaciones
 * Escribes a un director. ¿Qué frase encaja? | Je vous remercie de votre réponse => *Vous* y *votre*: coherente. | Je te remercie de votre réponse => Mezcla *tu* y *vous*. | Merci pour ta réponse => Es para un amigo.
 * *Il ___ téléphoné ___ sa mère.* ¿Qué falta? | a, à => *Avait téléphoné* funciona; la segunda es preposición. | à, a => Están al revés. | a, a => La segunda no es el verbo.
-* *___ dix-sept ans.* ¿Cómo empieza? | J'ai => La edad va con *avoir*. | Je suis => Es el error del español. | Je fais => No se usa para la edad.
+* «Tengo diecisiete años»: *___ dix-sept ans.* | J'ai => La edad va con *avoir*. | Je suis => Es el error del español. | Je fais => Sería «aparento».
 * *Je suis très content* suena pobre. ¿Qué pondrías? | ravi => Dice lo mismo con una palabra. | beaucoup content => *Beaucoup* no va con adjetivos. | très très content => Repetir no enriquece.
 ? ¿Cómo se cierra un correo formal en francés? :: *Cordialement*.
 ? ¿Para qué sirve *certes… mais* en una redacción francesa? :: Para reconocer un argumento contrario y responderlo.

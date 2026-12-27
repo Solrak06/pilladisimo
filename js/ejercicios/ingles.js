@@ -208,7 +208,7 @@ caso: Un amigo inglés alérgico a los frutos secos va a una cafetería. La cart
 r: What do you tell him? | Which cakes have nuts | La historia del local => No le sirve para elegir. | Everything on the menu => Tendría que buscar él lo que le importa.
 s: Pregunta: ¿qué necesita esta persona?
 s: Quita lo demás.
-s: Dilo con tus palabras: *The carrot cake has walnuts, but the lemon one is safe.*
+s: Dilo con tus palabras: *The carrot cake has walnuts, but the lemon one has no nuts. Ask the staff to be sure.*
 s: Si algo no existe allí, explícalo: *It's a kind of…*
 clave: No traduces un texto: ayudas a alguien.
 vf: In the middle

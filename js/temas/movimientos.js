@@ -13,7 +13,7 @@ idea: Primero el sentimiento ante lo inmenso; después, la gente que trabaja, ta
 ## Romanticismo: yo contra el mundo
 % obra caminante | m 38 33 23 36 ambar solo y de espaldas | m 0 28 98 40 azul naturaleza sin límites
 - Una persona sola ante algo inmenso. ^1
-- La naturaleza no es un fondo: es lo que siente. Se llama **lo sublime**. ^2
+- La naturaleza no es un fondo: es lo que siente. Si asusta y atrae a la vez, es **lo sublime**. ^2
 - Sentimiento, libertad, nación. Goya, Friedrich, Delacroix; en música, Beethoven y Verdi; en España, Bécquer.
 ## La velocidad da miedo
 % obra turner | m 56 48 20 26 rojo un tren viene hacia ti | f 0 0 98 48 todo es lluvia y vapor
@@ -42,7 +42,7 @@ idea: Atrapar un minuto. Monet lo hace con manchas y Debussy, con acordes que fl
 ## Impresionismo: el instante
 % obra impresion | z 44 20 30 30 :: El sol: un golpe de naranja sobre azul | m 54 52 12 34 ambar pinceladas sueltas
 - **Monet** quiere atrapar un minuto de luz. ^1
-- No hay contorno ni negro: manchas que tu ojo junta. ^2
+- Casi no hay contorno ni negro: manchas que tu ojo junta. ^2
 - Ayudaron la **fotografía**, que ya copiaba mejor que nadie, y los tubos de pintura, que permiten salir a pintar.
 ## El mismo instante, en música
 % voces 60 4 | flauta k Flauta sola: do#5:1.5 si4:.33 la#4:.33 la4:.34 sol#4:.5 sol4:1.5 la4:.33 si4:.33 do#5:2 :: Debussy, Preludio a la siesta de un fauno
@@ -139,7 +139,7 @@ pre: Un manifiesto dice que un coche de carreras es más bello que una estatua g
 - **Futurismo**: Marinetti, *Le Figaro*, 1909. **Surrealismo**: Breton, 1924. ^1
 - Quien está de acuerdo, firma. ^2
 - Muchas veces, las obras llegan después que las palabras. ^3
-! Llamar vanguardia a todo el arte del siglo XX: son los grupos que rompen entre 1905 y 1930, más o menos.
+! Llamar vanguardia a todo el arte del siglo XX: las primeras son los grupos que rompen entre 1905 y 1930, más o menos.
 clasifica: ¿Qué hace cada vanguardia? | Rompe la forma: cubismo ; Rompe la lógica: dadá, surrealismo ; Celebra la máquina: futurismo ; Busca la función: Bauhaus
 orden: Un siglo de rupturas | Cubismo: 1907 > Dadá: 1916 > Bauhaus: 1919 > Surrealismo: 1924 > Pop art: años 50 y 60 > Arte digital
 escribe: Compara cubismo, futurismo y Bauhaus. | Cubismo: varios puntos de vista a la vez; Picasso y Braque ; Futurismo: velocidad y máquina; Boccioni, y un manifiesto por delante ; Bauhaus, 1919-1933: une arte e industria; la forma sigue a la función ; Los tres rompen con copiar la realidad
@@ -182,7 +182,7 @@ pre: Un plano de una puerta cerrada y, después, una niña que tiembla. ¿Quién
 - Es **constructivismo** ruso, de 1919-1920. No hace falta leer: se entiende. ^3
 ! Decir que un *ready-made* no tiene autor: la obra es la elección del artista.
 escribe: Explica cómo usan el montaje Dadá, el cine y el cartel político. | Fotomontaje: Hannah Höch y John Heartfield recortan y pegan fotos ; Al juntar imágenes nace una idea que no estaba en ninguna ; Cine: Eisenstein une planos que chocan ; Heartfield ataca al nazismo; el Surrealismo busca el sueño
-* ¿Qué cambió con el cine sonoro? | el gesto dejó de exagerarse => La voz ya contaba. | la película pasó a color => Es otra innovación. | el montaje desapareció => Se siguió cortando.
+* ¿Qué cambió con el cine sonoro? | el gesto se volvió más contenido => La voz ya contaba. | la película pasó a color => Es otra innovación. | el montaje desapareció => Se siguió cortando.
 * ¿Contra qué nace dadá? | contra la razón => En 1916, en plena guerra, en Zúrich. | contra la fotografía => La usan en sus montajes. | contra los sueños => De los sueños se ocupará el surrealismo.
 * La misma cara, junto a un plato de sopa, parece hambrienta. ¿Qué lo provoca? | el montaje => El sentido nace de juntar dos planos. | la actuación => La cara no cambia. | la música => El experimento era mudo.
 * Un triángulo rojo entra en un círculo blanco. ¿Cómo cuenta la guerra este cartel? | con formas geométricas => Es constructivismo. | con retratos de soldados => No aparece nadie. | con un texto largo => Se entiende casi sin leer.
@@ -251,7 +251,7 @@ pre: Un museo europeo tiene bronces de Benín y Nigeria los reclama. ¿Qué pesa
 ## ¿Influencia o apropiación?
 % dib 100 56 | fig a 50 13 15 tierra persona & caja t 50 28 14 8 ambar & +curva rojo 44,28 46,25.6 48,30 50,25.6 52,30 54,25.6 56,28 & t 50 36 un dibujo con historia :: Una comunidad crea un dibujo que significa algo | fig b 14 16 15 azul persona & caja t1 14 32 14 8 azul & +curva rojo 8,32 10,29.6 12,34 14,29.6 16,34 18,29.6 20,32 & flecha 41 20 22 20 verde & flecha 22 14 41 11 verde & t 31 6 cita la fuente & t 14 42 influencia :: Influencia: lo conoce, lo cita y reparte el mérito | fig c 86 16 15 gris persona & caja t2 86 32 14 8 gris & +curva rojo 80,32 82,29.6 84,34 86,29.6 88,34 90,29.6 92,32 & flecha 59 20 78 20 rojo & ico e 72 10 4 ambar coins & t 86 42 apropiación & t 86 47 sin decirlo :: Apropiación: lo usa, lo vacía y cobra
 - Influirse es normal: todo el arte lo hace. ^0
-- La **influencia** conoce lo que toma y lo dice. ^1
+- La **influencia** aprende de lo que toma y no lo esconde. ^1
 - Se habla de **apropiación** cuando falta respeto, contexto o reconocimiento, sobre todo si hay desigualdad de poder. ^2
 - La frontera se discute caso a caso. ^2
 ! Hablar de arte africano como si fuera uno solo: son muchas culturas.
@@ -337,7 +337,7 @@ ver: obra hokusai~ ^0
 * ¿Qué pasa con una obra de land art cuando sube el agua o crece la hierba? | cambia, como estaba previsto => El tiempo también trabaja. | se considera destruida ya => El cambio forma parte de ella. | se traslada a un museo => Solo viajan sus fotos.
 ? ¿Cómo llega al museo una obra de land art? :: Con fotografías, vídeos, planos y muestras: la documentación.
 ? ¿Quién puso nombre al arte povera? :: El crítico Germano Celant, en 1967.
-? ¿Qué es el land art? :: Un arte que modifica el propio paisaje con materiales del lugar.
+? ¿Qué es el land art? :: Un arte que trabaja en el propio paisaje, casi siempre con materiales del lugar.
 
 # arte-efimero | Arte que desaparece y arte que cuida | Naturaleza y ciudad
 idea: Envolver, dejar una huella, pintar un bosque y ver cómo se derrite el hielo.
@@ -477,7 +477,7 @@ idea: La obra ya no es una cosa: es lo que alguien hace delante de ti.
 - El material es el **cuerpo** y el **tiempo**.
 ## Happening o performance
 % dib 100 56 | punt 50 4 50 48 gris & fig a 12 20 14 rojo persona & fig b 25 30 14 azul persona & fig c 38 19 14 verde persona & fig d 14 37 12 ambar persona & fig e 37 38 12 lila persona & vibra a 1 .6 & vibra b .8 1 & vibra c 1 .8 & vibra d .7 .7 & vibra e 1 .5 & t 25 48 happening & ico f 25 9 4.6 ambar dices :: Happening: el público participa y manda el azar | fig p 76 16 18 rojo persona & linea 60 29 92 29 gris & fig q 60 40 9 gris persona & fig r 68 41 9 gris persona & fig s 76 41.5 9 gris persona & fig t1 84 41 9 gris persona & fig u 92 40 9 gris persona & t 76 50 performance & ico g 92 10 4.6 azul file-text :: Performance: una persona, una idea y unas reglas
-- **Happening**: **Allan Kaprow**, 1959. Nadie sabe bien qué va a pasar. ^0
+- **Happening**: **Allan Kaprow**, 1959. El público entra en la acción, y no todo está previsto. ^0
 - **Performance**: hay una idea y unas reglas. El público casi siempre mira. ^1
 - En España, **Esther Ferrer**. En *Cut Piece*, de **Yoko Ono**, el público le corta la ropa a trozos. ^1
 pre: Una artista se sienta quieta y deja que el público le corte la ropa. ¿Qué tipo de obra es? | *Performance* => Hay una idea y unas reglas claras. | *Happening* => Nadie sabría qué va a pasar. | Teatro clásico => No hay personaje.
@@ -526,7 +526,7 @@ pre: Fotografías una sala con sol artificial y se la enseñas a un amigo. ¿Qu�
 ## Un juego: la historia la decides tú
 % arbol Llegas a un puente > Cruzas: el guardián te ataca, encuentras la espada ; Hablas: te deja pasar, te pide un favor ; Vuelves: el pueblo arde, alguien te sigue
 - En el cine, la historia va en línea recta.
-- En un **videojuego**, se abre en ramas. ^3
+- En un **videojuego**, tú decides, y a veces se abre en ramas. ^3
 - El MoMA incluye videojuegos en su colección desde 2012.
 - Se analizan: imagen, sonido, historia y, sobre todo, **reglas**.
 ! Llamar instalación a cualquier objeto grande: tiene que transformar el espacio y meterte dentro.
@@ -577,7 +577,7 @@ escribe: Compara una serie con una película y da tu opinión sobre las exposici
 idea: Un jurado decía qué valía. Hasta que los rechazados tuvieron su propio salón.
 ## 1863: los rechazados
 % dib 100 56 | fig t 18 24 30 lila templo el Salón & ico j 18 6 4.4 tinta gavel :: Un jurado decide qué se expone | caja a 46 12 10 7 ambar & caja b 46 23 10 7 rosa & caja c 46 34 10 7 cian & q=flecha 34 24 39 24 rojo & q=t 46 43 fuera :: Miles de cuadros se quedan en la calle | quita q & poli papel 66,10 98,10 98,40 66,40 & ico k 57 9 4.4 ambar crown & flecha 53 24 63 24 & mueve a 74 18 & mueve b 90 18 & mueve c 82 31 & t 82 45 sala de rechazados :: Napoleón III manda enseñarlos aparte | ico l 57 38 4.8 rosa laugh :: El público va a reírse. Y habla de ellos | ico s 82 5 4.4 naranja sun & t 82 51 1874 :: Los impresionistas ya exponen por su cuenta
-- El **Salón** de París era la única puerta: sin él no vendías. ^0
+- El **Salón** de París era la gran puerta: sin él costaba mucho vender. ^0
 - En **1863**, el **Salón de los Rechazados** mostró lo que el jurado no quiso. Allí estaba *Almuerzo sobre la hierba*, de **Manet**. ^3
 - **A corto plazo**: burla. **A largo plazo**: el jurado perdió su poder. ^4
 ## 1889: una torre de quita y pon

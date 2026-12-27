@@ -28,7 +28,7 @@ Por eso nuestras palabras *arma, hoja, leña* vienen de plurales neutros que se 
 ej: *Bella gerunt*: hacen guerras. *Bella* es plural de *bellum*, no «bella».
 ## Cuarta y quinta
 La cuarta y la quinta conservan muchas palabras de la vida pública. *Manus* es femenino, contra lo que su final hace pensar, y también *domus*, que mezcla la cuarta y la segunda.
-*Res* es la gran comodín: cosa, asunto, situación. *Res publica* es el Estado; *res gestae*, las hazañas.
+*Res* es el gran comodín: cosa, asunto, situación. *Res publica* es el Estado; *res gestae*, las hazañas.
 ej: *Senatus consulto*: por decisión del Senado. *Senatus* ahí es genitivo.
 
 # tercera-latina
@@ -42,7 +42,7 @@ Si en el texto lees *militibus* y buscas «milit», no lo encontrarás: hay que 
 ej: *Pes, pedis*: pedal, bípedo. *Corpus, corporis*: corporal.
 ## ¿De qué declinación es?
 Es la primera pregunta de cualquier análisis morfológico, y la respuesta está siempre en el diccionario, no en el texto. Apunta el genitivo antes de escribir nada más.
-Los adjetivos se enuncian de otra manera, por géneros: *bonus, bona, bonum*. No los confundas con un nombre.
+Los adjetivos se enuncian de otra manera, por géneros: *bonus, bona, bonum*. Si tienen una sola forma, llevan el genitivo: *sapiens, sapientis*. No los confundas con un nombre.
 ej: *Tempus, temporis* es de la tercera y neutro; *fructus, fructus*, de la cuarta y masculino.
 
 # adjetivos-latinos
@@ -150,7 +150,7 @@ ej: *Caesar, his rebus cognitis, ...* es absoluto. *Caesar, haec veritus, ...* e
 # nexos-latinos
 ## Que, el cual
 El relativo tiene doble vida: toma género y número del antecedente, pero caso propio. No busques que coincida en caso, porque es la confusión habitual.
-Si empieza frase tras un punto, es un relativo de unión y se traduce por demostrativo: *Quae cum ita sint*, siendo esto así.
+Si empieza frase tras un punto y recoge algo de la anterior, es un relativo de unión y se traduce por demostrativo: *Quae cum ita sint*, siendo esto así.
 ej: *Puella quam vides*: la niña que ves. *Quam* en acusativo, porque es lo que ves.
 ## Cum tiene tres caras
 *Cum* con subjuntivo es la fórmula favorita del relato. Imperfecto, acción simultánea: «al ver», «como viera»; pluscuamperfecto, anterior: «después de ver», «habiendo visto».
@@ -176,7 +176,7 @@ El sujeto de *vocavit* no está escrito: es Rómulo, de la frase anterior. El la
 *Ex nomine suo* es «a partir de su nombre». *Suo* se refiere al sujeto, Rómulo.
 ej: «Fundada la ciudad, a la que llamó Roma por su propio nombre».
 ## Haec fere egit
-*Haec* podría ser también femenino singular, «esta». Pero *egit* necesita un complemento directo, y el femenino en acusativo sería *hanc*. Por eliminación, neutro plural.
+*Haec* podría ser también femenino singular, «esta». Pero aquí el sujeto ya se sabe, Rómulo, y a *egit* le falta el complemento directo; el femenino en acusativo sería *hanc*. Por eliminación, neutro plural.
 Un neutro plural solo se traduce casi siempre por singular: «esto», «lo siguiente».
 ej: «Hizo más o menos esto».
 ## Cum… non haberent
@@ -330,7 +330,7 @@ ej: *Panem et circenses*: Juvenal se queja de que el pueblo solo pide comida y e
 
 # literatura-latina-examen
 ## Cuatro piezas para dos puntos
-La pregunta vale dos puntos y casi siempre pide un género o un autor. Con el mismo esqueleto sirves para los dos: si preguntan por el autor, el género es la presentación.
+La pregunta vale dos puntos y casi siempre pide un género o un autor. El mismo esqueleto te sirve para los dos: si preguntan por el autor, el género es la presentación.
 Un dato concreto vale más que tres adjetivos. «Doce libros en hexámetros» informa; «una obra muy importante», no.
 ej: Épica: poema narrativo largo, en hexámetros, sobre héroes y dioses, con modelo en Homero.
 ## Épica en doce líneas
@@ -384,7 +384,7 @@ El esclavo es una propiedad y a la vez una persona con oficio: maestro, médico,
 La clientela unía a personas de distinto rango: apoyo y votos a cambio de protección.
 ej: Tirón, esclavo y luego liberto de Cicerón, organizó sus cartas, y se le atribuye un sistema de taquigrafía.
 ## Tres nombres
-La *patria potestas* daba al padre autoridad legal sobre todos, incluso sobre los hijos casados. Con el tiempo, muchas mujeres administraron sus propios bienes.
+La *patria potestas* daba al padre autoridad legal sobre sus descendientes, incluso sobre los hijos casados. Con el tiempo, muchas mujeres administraron sus propios bienes.
 El niño libre llevaba al cuello la *bulla*, y a los dieciséis o diecisiete años cambiaba su toga infantil por la viril.
 ej: *Publius Cornelius Scipio Africanus*: el último nombre es un mote de honor por vencer en África.
 ## Dentro de una domus
@@ -402,7 +402,7 @@ La pendiente es de unos centímetros cada cien metros, y calcularla es la verdad
 El agua llegaba a un depósito y de ahí a fuentes, termas y a algunas casas que pagaban.
 ej: El de Segovia tiene más de ciento sesenta arcos de granito y no lleva argamasa.
 ## Lo que seguimos usando
-El derecho romano es la base del código civil de muchos países, con ideas que usas sin pensarlo: contrato, herencia, presunción de inocencia. También son suyos el calendario solar y buena parte de los nombres de los meses.
+El derecho romano es la base del código civil de muchos países, con ideas que usas sin pensarlo: contrato, herencia, presunción de inocencia. También viene de Roma nuestro calendario: lo ordenó Julio César, con doce meses y un día más cada cuatro años.
 Septiembre, octubre, noviembre y diciembre eran el séptimo, octavo, noveno y décimo mes, porque el año empezaba en marzo.
 ej: *In dubio pro reo*: en caso de duda, a favor del acusado.
 `);

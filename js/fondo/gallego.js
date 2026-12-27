@@ -72,7 +72,7 @@ Tamén son femininas *a ponte, a orixe, a suor, a calor*. E masculinos *o cárce
 ej: ***A** paisaxe era fermosa e **o** leite, fresco.*
 ## Plurais que non son só un s
 O plural en *-ns* é a marca máis visible do estándar: *cans, pantalóns, xardíns, irmáns*. *Camiones* é castelán.
-As agudas en *-l* dan un ditongo decrecente, e por iso o plural non leva til: *españois, hoteis, caracois*.
+As agudas en *-l* dan un ditongo decrecente, e por iso o plural non leva til: *españois, hoteis, caracois*. As en *-il* dan *-ís*, con til: *civís*.
 ej: *Os **cans** dos **españois** corren polos **xardíns** dos **hoteis**.*
 ## Hiperenxebrismos: pasarse de galego
 Prodúcese por aplicar unha regra onde non toca. Quen nota que o galego e o castelán se distinguen nunha letra acaba cambiando tamén palabras que son case iguais nas dúas linguas.
@@ -90,7 +90,7 @@ A norma coincide case toda coa do castelán. As diferenzas están nos ditongos d
 ej: *Comicamente* vai sen til, aínda que *cómico* a leve.
 ## Cantei non leva til
 É a diferenza que máis erros produce. Unha aguda que remata en ditongo decrecente (*-ei, -ai, -eu, -ou, -oi*), con ou sen *s*, non leva til: *cantei, falou, animais, papeis*.
-Por iso o pasado galego escríbese sen til e o castelán con el: *cantó, cantou*; *canté, cantei*.
+Por iso estes pasados galegos escríbense sen til e os casteláns con el: *cantó, cantou*; *canté, cantei*.
 ej: *Azuis, españois, andei, correu*: as catro son agudas e ningunha leva til.
 ## O til que separa dúas palabras
 O til diacrítico separa dúas palabras que se escriben igual. En galego distingue ademais a vogal aberta da pechada: *óso* leva *o* aberto e *oso*, pechado.
@@ -129,12 +129,12 @@ O antepretérito acaba en *-ra* e di que algo ocorreu antes doutro pasado. Equiv
 O castelán tamén ten formas en *-ra* con outro valor («si cantara»), e iso leva a usar a galega onde cómpre *-se*. En galego, *cantara* é «había cantado».
 ej: *Cando chegaron os bombeiros, o lume xa **se apagara**.*
 ## Teño visto non é he visto
-As perífrases con *ter* e participio indican repetición no pasado: varias veces, sen dicir cales. Sempre necesitan esa idea de máis dunha vez.
+As perífrases con *ter* e participio indican repetición no pasado: varias veces, sen dicir cales. Case sempre levan esa idea de máis dunha vez.
 Por iso *teño visto esa película tres veces* é correcto e *hoxe teño visto unha película* non.
 ej: *Moitas veces lle **teño dito** que non corra.*
 ## Tres formas que se confunden
 Son tres tempos con tres traballos. *Cantara* conta un feito real anterior. *Cantase* expresa un desexo, unha dúbida ou unha condición. *Cantaría* é a consecuencia.
-Nunha condición, a parte con *se* leva *-se* e a outra, *-ría*. O erro típico é trasladar o castelán «si tuviera» como *se tivera*.
+Nunha condición que non se cumpre, a parte con *se* leva *-se* e a outra, *-ría*. O erro típico é trasladar o castelán «si tuviera» como *se tivera*.
 ej: *Se **tivese** cartos, **viaxaría**.* *Dixo que xa **viaxara** antes.*
 
 # infinitivo-conxugado
@@ -148,7 +148,7 @@ Se non se marca, a frase queda xeral. *É bo durmir* vale para todo o mundo; *é
 ej: *Ao **chegarmos**, xa non quedaba ninguén.* Ao chegar nós.
 ## Nunha perífrase, non
 Nunha perífrase hai un só verbo repartido en dúas pezas: a primeira leva a persoa e a segunda queda quieta. Marcar as dúas sería dicir o mesmo dúas veces.
-Tampouco se conxuga cando o suxeito é o mesmo e vai pegado: *quero ir, podemos saír, van chover*.
+Tampouco se conxuga cando o suxeito é o mesmo e vai pegado: *quero ir, podemos saír, van chegar*.
 ej: *Temos que **marchar*** e non *temos que marcharmos*.
 ## Dous verbos, unha idea
 As perífrases galegas teñen matices que o castelán non recolle. *Haber de* ou *haber* e infinitivo: futuro ou promesa. *Dar* e participio: conseguir algo con esforzo. *Estar a* e infinitivo: acción en curso. *Andar a*: acción repetida.
@@ -157,12 +157,12 @@ ej: *Non **dou feito** estes exercicios*: inténtoo e non o consigo.
 
 # subordinadas-gal
 ## Unha oración dentro doutra
-A subordinada substantiva fai as funcións dun nome: suxeito, complemento directo ou término dunha preposición. O nexo adoita ser *que* ou *se*, ou un interrogativo.
+A subordinada substantiva fai as funcións dun nome: suxeito, complemento directo ou termo dunha preposición. O nexo adoita ser *que* ou *se*, ou un interrogativo.
 Para saber a función, substitúe por *isto* e analiza a frase curta. *Gústame que veñas* é *Gústame isto*, e *isto* é o suxeito.
 ej: *Non sei **se virá***: non sei *isto*, complemento directo.
 ## Substantiva, adxectiva, adverbial
 As tres probas: se cambia por *isto*, substantiva; se explica un nome que vai diante, adxectiva; se di cando, por que, como ou para que, adverbial.
-O mesmo *que* pode ser conxunción (non fai función) ou relativo (si a fai). No relativo hai un antecedente, e *que* pódese cambiar por *o cal*.
+O mesmo *que* pode ser conxunción (non fai función) ou relativo (si a fai). No relativo hai un antecedente, e moitas veces *que* pódese cambiar por *o cal*.
 ej: *A casa **que mercaron** é vella*: adxectiva, con *que* de complemento directo.
 
 # sociolinguistica-gal

@@ -128,7 +128,7 @@ Parientes cercanos: *provided that* y *as long as* (siempre que), *in case* (por
 ej: *You can't go in if you don't have a ticket.* → *You can't go in unless you have a ticket.*
 ## I wish: ojalá
 *Wish* da siempre un paso atrás, igual que la segunda y la tercera condicional. Presente irreal, pasado; pasado irreal, *past perfect*. *If only* funciona igual, con más emoción.
-*Wish… would* habla de cosas que dependen de otra persona, así que no se usa con *I*.
+*Wish… would* pide que cambie algo que no depende de ti, *I wish it would stop raining*, así que no se usa con *I*.
 ej: *It's a pity I can't come.* → *I wish I could come.* *I regret not going.* → *I wish I had gone.*
 
 # passive-voice
@@ -183,7 +183,7 @@ La primera palabra es la pista. *If* o *unless*: condicional. Un objeto delante:
 Antes de escribir, di en español qué significa la frase original. Al terminar, vuelve a traducir la tuya y compara las dos.
 ej: *Unless…* te está pidiendo que quites un *not*.
 ## Tiempos: empezó y sigue
-Tres parejas que se repiten: *started… ago* con *have done for*; *the last time I did* con *haven't done since*; *I've never done* con *it's the first time I've done*.
+Tres parejas que se repiten: *started… ago* con *have done for*; *the last time I did* con *haven't done since*; *I've never done this before* con *it's the first time I've done this*.
 Al cambiar, ajusta la partícula: *ago* pasa a *for*, y una fecha pasa a *since*.
 ej: *I last saw her in May.* → *I haven't seen her since May.*
 ## Pasó así, pero pudo ser de otra manera
@@ -213,7 +213,7 @@ ej: *I met a girl. Her brother plays for Getafe.* → *I met a girl whose brothe
 Cuando el relativo es complemento, puede quitarse: *the film (that) I saw*. Si es sujeto, no.
 ej: *The man who called you* necesita *who*. *The man you called* no lo necesita.
 ## Entre comas, se puede quitar
-La coma cambia el significado, no solo la pausa. *My brother who lives in Leeds* supone que hay más hermanos; *My brother, who lives in Leeds,* que solo hay uno.
+La coma cambia el significado, no solo la pausa. *My brother who lives in Leeds* supone que hay más hermanos; *My brother, who lives in Leeds,* que ya se sabe de cuál hablas.
 En las explicativas, con comas, no se usa *that* ni se puede omitir el relativo.
 ej: *Madrid, which is the capital, is very dry.* Quita lo de en medio y sigue siendo verdad.
 
@@ -260,13 +260,13 @@ Cuidado con *friendly, lovely, lonely*: acaban en *-ly* y son adjetivos.
 ej: *She has a strong ___ (person)*: detrás de adjetivo, nombre. *Personality*.
 ## Cinco maneras de decir no
 Para elegir prefijo no hay regla segura, así que apréndelos con la palabra. *Im-* va ante *m* y *p*; *il-*, ante *l*; *ir-*, ante *r*.
-No todo *in-* niega: *invaluable* es «valiosísimo» e *inflammable* arde.
+Ojo con dos que engañan: *invaluable* es «valiosísimo», no «sin valor», e *inflammable* arde.
 ej: *Honest, dishonest; legal, illegal; patient, impatient; reliable, unreliable.*
 
 # phrasal-verbs
 ## Un verbo, muchas vidas
 La partícula suele aportar una idea que se repite: *up* completa (*eat up, use up*), *off* separa o cancela (*take off, call off*), *out* hace salir o desaparecer (*run out, find out*).
-Si el complemento es un pronombre, va en medio: *look it up*, no *look up it*.
+En los verbos que se separan, el pronombre va en medio: *look it up*, no *look up it*. *Look after* no se separa: *look after him*.
 ej: *Turn the music down. Turn it down.* Pero nunca *turn down it*.
 ## Los que más salen
 Agrúpalos por situación, no por verbo: estudiar (*look up, catch up with, hand in*), salud (*get over, give up*), planes (*put off, call off, set up*).
@@ -282,7 +282,7 @@ ej: En español «hacer una foto»; en inglés, *take a photo*.
 Suena /t/ tras sonido sordo (*worked, washed*), /d/ tras sonoro (*played, called*) y /ɪd/ solo tras *t* o *d* (*wanted, needed*). Pon la mano en la garganta: si vibra, es /d/.
 Algunos adjetivos rompen la regla y sí añaden sílaba: *naked, wicked, learned*.
 ej: *Asked* tiene una sílaba: /ɑːskt/.
-## Riman, aunque no lo parezca
+## La misma vocal, aunque no lo parezca
 El inglés se escribe con reglas de hace siglos y suena como hoy. Por eso conviene aprender cada palabra oyéndola, en un diccionario con audio.
 Los homófonos también traicionan al escribir: *their, there, they're; its, it's; your, you're*.
 ej: *Tough* rima con *stuff*, *though* con *go* y *through* con *blue*.

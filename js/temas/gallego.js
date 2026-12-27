@@ -114,7 +114,7 @@ pre: «Dirán que é caro.» Que tes que escribir despois? | Unha resposta => Xi
 - Catro liñas, catro erros. ^0
 - Tiles e formas: *avó* leva til, e en feminino é ***avoa***. ^1
 - Contraccións: *con + a* é ***coa***. ^2
-- Pronomes: ningún abrindo a frase. ^3
+- Pronomes átonos (*me, che, lle, o*): ningún abrindo a frase. ^3
 - E castelanismos: ***entón***, non «entonces». ^4
 ! Empezar unha frase co pronome: *Me gusta* é castelán; en galego, *Gústame*.
 > Redacción dun texto argumentativo sobre o tema do comentario.
@@ -174,7 +174,7 @@ pre: Queres pedir o mel e a árbore de Nadal. Que artigos levan en galego? | *o 
 > Reflexión lingüística: corrixir castelanismos, dar o plural ou xustificar o xénero dunha palabra.
 clasifica: Que artigo levan? | o: leite, sangue, costume, nariz ; a: viaxe, ponte, árbore, dor
 escribe: Corrixe: «Voy a coller o coche. A viaxe foi moi larga e os animals xa estaban en a casa». | *Vou coller o coche*, sen *a* ; *Na casa*: *en* máis *a* ; *Moi longa*: *largo* é «ancho» ; *Os animais*: plural en *-ais*
-* *Volvín ___ o libro.* Que falta? | ler => *Volver* e infinitivo, sen *a*. | a ler => É un castelanismo. | lendo => Non é a perífrase.
+* *Volvín ___ o libro.* Que falta? | ler => *Volver* e infinitivo, sen *a*. | en ler => Non leva esa preposición. | lendo => Non é a perífrase.
 * Cal é o plural de *azul*? | azuis => Aguda en *-l*. | azules => É castelán. | azuís => O ditongo decrecente non leva til.
 * *___ viaxe foi longa.* Que artigo vai? | A => Os nomes en *-axe* son femininos. | O => É un castelanismo. | Os => Está en singular.
 * Cal está ben escrita? | Teño que saír => A obriga leva *que*. | Vou a saír => O futuro próximo vai sen *a*. | Hai que a saír => Sobra a preposición.
@@ -256,7 +256,7 @@ idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 % cambia a Chámo / b me / c así => d Non / b me / a chamo / c así => d Tamén / b me / a chamo / c así
 - Sen nada diante, detrás. ^0
 - Unha **negación** tira del cara a diante. ^1
-- Tamén o fan *xa, tamén, sempre, só*, as preguntas e as subordinadas: *quero que **mo** digas*. ^2
+- Tamén o fan *xa, tamén, sempre, só*, as palabras que preguntan (*que, quen, como*) e as subordinadas: *quero que **mo** digas*. ^2
 pre: «Díxome a verdade.» Agora nega a frase. | Non me dixo a verdade => A negación tira do pronome cara a diante. | Non díxome a verdade => O pronome quedou detrás. | Non dixo me a verdade => Nunca vai solto.
 ## TE ou CHE
 % dib 100 56 | punt 50 4 50 50 gris & fig a 12 22 18 azul persona & fig b 38 22 18 rosa persona & ico e 25 10 4.6 azul eye & flecha 18 21 31 21 azul & t 25 37 Vinte onte. & caja p 25 46 20 7 azul te :: A quen vin? A ti | fig c 62 22 18 azul persona & fig d 88 22 18 rosa persona & ico g 75 17 5 naranja gift & flecha 68 27 82 27 naranja & t 75 37 Deiche un regalo. & caja q 75 46 20 7 naranja che :: A quen lle dei algo? A ti
@@ -316,7 +316,7 @@ escribe: Traduce e explica: «He comido», «Había salido», «He visto esa pel
 ver: verbal Pasado ; Agora ; Futuro | h -40 azul cheguei | h -80 rojo ¿? ^2
 * «Onte ___ a Uxía.» Que encaixa? | vin => O galego non ten tempos compostos. | he visto => Non existe en galego. | teño visto => Quere dicir repetición.
 * Como se di en galego «hoy he visto a Uxía»? | Hoxe vin a Uxía. => Un só pasado. | Hoxe he visto a Uxía. => É castelán. | Hoxe teño visto a Uxía. => Indicaría repetición.
-* *Oxalá ___ mañá.* Que encaixa? | viñese => Desexo: forma en *-se*. | viñera => É o pasado do pasado. | viría => É condicional.
+* *Oxalá ___ mañá.* Que encaixa? | viñese => Desexo: forma en *-se*. | viñera => En galego adoita ser o pasado do pasado. | viría => É condicional.
 * «Teño ido a Lugo.» Que quere dicir? | que fun varias veces => Marca repetición. | que fun esta mañá => Sería *fun*. | que irei axiña => Non é futuro.
 ? Que valor ten «cantara» en galego? :: Antepretérito de indicativo: *había cantado*.
 ? Como se di en galego «he comido»? :: *Comín*: non hai tempos compostos.
@@ -444,7 +444,7 @@ pre: A Academia publica un dicionario e unha tenda rotula en galego. Quen normal
 ! Confundir bilingüismo con diglosia: na diglosia, unha das linguas ten máis prestixio.
 > Pregunta aberta de sociolingüística, moitas veces cun gráfico.
 clasifica: Normalizar ou normativizar? | Normalizar: series en galego, atención no centro de saúde ; Normativizar: dicionario, normas ortográficas
-escribe: Explica a diferenza entre bilingüismo e diglosia e entre normalizar e normativizar. | Bilingüismo: saber e usar dúas linguas ; Diglosia: unha para o formal e outra para a casa ; Normativizar: fixar as regras; normalizar: estender o uso ; A substitución comeza cando non se transmite aos fillos
+escribe: Explica a diferenza entre bilingüismo e diglosia e entre normalizar e normativizar. | Bilingüismo: saber e usar dúas linguas ; Diglosia: unha para o formal e outra para a casa ; Normativizar: fixar as regras; normalizar: estender o uso ; A substitución avanza cando non se transmite aos fillos
 * «Na aldea todos falan galego, pero os contratos asínanos en castelán.» Que é? | diglosia => Os usos están repartidos por prestixio. | seseo => É un xeito de pronunciar. | normalización => Sería o contrario.
 * Que medida é de normalización? | dobrar series ao galego => Dálle un uso novo. | publicar un dicionario => É fixar a norma. | cambiar unha regra do til => É fixar a norma.
 * A nai sabe galego, pero á filla fálalle en castelán. Que se rompe? | a transmisión => A lingua xa non pasa aos fillos. | a norma => As regras seguen igual. | a gheada => É un trazo do son.
@@ -482,7 +482,7 @@ nombra: Os tres bloques do galego | 1 | occidental ; central ; oriental
 parejas: Prexuízos e resposta | «Non serve para a ciencia» = hai teses e revistas en galego ; «É de vellos» = depende de que se transmita ; «Cada un fálao dunha maneira» = pasa en todas as linguas
 escribe: Explica os bloques dialectais do galego e responde a «O galego é de aldea». | Occidental, central e oriental ; Trazos: gheada, seseo e plurais como *cans*, *cas* ou *cais* ; É un prexuízo: asocia unha lingua cun lugar e cunha clase ; Unha lingua serve para todo; cambiar por cortesía fai perder falantes
 * Cambias de lingua porque a outra persoa che fala en castelán. Como se chama? | converxencia => Vas cara á lingua dominante. | normativización => É fixar regras. | seseo => É un trazo fonético.
-* Alguén di *ghato* por *gato*. Que trazo é? | gheada => Da metade occidental. | seseo => Sería *sapato* con *s*. | rotacismo => Cambiaría un *r*.
+* Alguén di *ghato* por *gato*. Que trazo é? | gheada => Da metade occidental. | seseo => Sería *sapato* con *s*. | rotacismo => É dicir *r* por *s*: *or mesmos*.
 * «O galego é de aldea.» Que é esta frase? | un prexuízo => Xulga sen datos. | un feito => Non se pode comprobar. | unha norma => Non regula nada.
 * Onde se oe o seseo? | na costa occidental => Coma en *sapato* con *s*. | en todo o oriente => Alí distínguense. | só en Ourense => Non é o seu territorio.
 ? Quen elabora a norma do galego? :: A Real Academia Galega, co Instituto da Lingua Galega.
@@ -529,7 +529,7 @@ escribe: Compara as tres voces do Rexurdimento. | Rosalía de Castro: *Cantares 
 ? Que obra de Rosalía é máis íntima e escura ca *Cantares gallegos*? :: *Follas novas*, de 1880.
 guia: Compara *Cantares gallegos* e *Follas novas*.
 ver: compara filas: Voz ; Tema | [users] Cantares gallegos: a do pobo ; festa e denuncia | [moon] Follas novas: a dela ; soidade e dor ^0
-paso: Que voz ten *Cantares gallegos*? | a voz popular => Parte de cantigas do pobo. | a voz dun mariñeiro => Iso é Manuel Antonio. | a voz dun narrador => É poesía.
+paso: Que voz ten *Cantares gallegos*? | a voz popular => Parte de cantigas do pobo. | a voz dun mariñeiro => Iso é Manuel Antonio. | a voz dun narrador culto => Fala o pobo, non un señor que o mira.
 paso: Que ton ten *Follas novas*? | íntimo e doído => A «negra sombra». | cómico e festivo => Non é o seu ton. | épico e guerreiro => Iso é Pondal.
 fin: Do colectivo ao íntimo: a mesma voz.
 
@@ -584,12 +584,12 @@ pre: Na *Odisea*, Penélope agarda na casa. Que cambia Xohana Torres? | Que tam�
 % dib 100 56 | linea 10 34 90 34 gris & bola p 14 34 2.6 azul & fig l 14 17 17 azul libro & t 16 42 1863 & t 16 48 Cantares gallegos :: Coa data do 17 de maio | arco 50 34 34 12 168 ambar & T 50 24 cen anos :: Pasan cen anos | bola q 86 34 2.6 rojo & ico c 86 17 8 rojo calendar & t 84 42 1963 & t 84 48 Día das Letras :: O primeiro Día das Letras Galegas
 - *Cantares gallegos* leva a data do **17 de maio**. ^0
 - Pasan cen anos. ^1
-- A Real Academia Galega crea o **Día das Letras Galegas**. Cada ano dedícase a unha persoa. ^2
+- A Real Academia Galega crea o **Día das Letras Galegas**. Cada ano dedícase a unha figura da cultura galega, ou a un grupo. ^2
 ! Dar títulos sen dicir que achegan: unha liña de cada obra vale máis ca cinco nomes.
 > O temario concreto cambia cada curso: consulta as lecturas da túa convocatoria.
 clasifica: De que época? | Posguerra: Cunqueiro, Blanco Amor, Celso Emilio Ferreiro ; Desde os sesenta: Nova Narrativa, Xohana Torres, Manuel Rivas
 parejas: De quen é? | A esmorga = Eduardo Blanco Amor ; Merlín e familia = Álvaro Cunqueiro ; Longa noite de pedra = Celso Emilio Ferreiro ; A lingua das bolboretas = Manuel Rivas ; Cantares gallegos = Rosalía de Castro
-escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os sesenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras
+escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os cincuenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras
 * Que fai Penélope no poema de Xohana Torres? | navega ela tamén => Dálle a volta ao mito. | tece e agarda => É a versión antiga. | morre no mar => O poema é unha saída.
 * Quen escribiu *A esmorga*? | Eduardo Blanco Amor => Vinte e catro horas de tres homes. | Álvaro Cunqueiro => Escribiu *Merlín e familia*. | Xohana Torres => Cambiou o mito de Penélope.
 * Que trae a Nova Narrativa Galega? | técnicas europeas => Monólogo e tempo roto. | cantigas medievais => Son moito anteriores. | contos para nenos => Non é o seu fin.

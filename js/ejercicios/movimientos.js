@@ -37,7 +37,7 @@ caza: Línea y oro | Los carteles con mujeres rodeadas de flores son de ((Mucha)
 caso: Un poeta publica en un periódico un texto en el que pide quemar los museos y cantar a la velocidad.
 r: ¿Qué es ese texto? | Un manifiesto | Una reseña => Comentaría una obra que ya existe. | Una biografía => Contaría la vida de alguien.
 s: Es de Marinetti, de 1909: el del Futurismo.
-s: Las vanguardias escriben primero lo que quieren hacer.
+s: Muchas vanguardias escriben lo que quieren hacer: es su manifiesto.
 s: Dicen contra qué van y a quién llaman.
 s: El Surrealismo tendrá el suyo en 1924.
 clave: Un manifiesto es un programa y un grito.
@@ -71,7 +71,7 @@ s: Aquí, tres veces no.
 s: Van Gogh copió a Hiroshige y lo decía con admiración.
 s: La frontera es discutible: lo que se valora es el argumento.
 clave: Tomar no es el problema. El problema es callar de quién.
-caza: Japón y Benín | *Ciruelo en flor*, de Van Gogh, copia una estampa de ((Hiroshige)). El gusto por lo japonés se llama ((japonismo)). Toulouse-Lautrec tomó de las estampas [[la perspectiva => el color plano y la silueta => La perspectiva europea no estaba en ellas.]]. Los bronces de Benín salieron de África en [[1492 => 1897 => En un ataque británico.]]. Benín está hoy en [[Egipto => Nigeria => El reino histórico, no el país que se llama Benín.]].
+caza: Japón y Benín | *Ciruelo en flor*, de Van Gogh, copia una estampa de ((Hiroshige)). El gusto por lo japonés se llama ((japonismo)). Toulouse-Lautrec tomó de las estampas [[la perspectiva => el color plano y la silueta => Las estampas la usaban poco: lo suyo era el color plano.]]. Los bronces de Benín salieron de África en [[1492 => 1897 => En un ataque británico.]]. Benín está hoy en [[Egipto => Nigeria => El reino histórico, no el país que se llama Benín.]].
 
 # citar-clasicos
 caso: Picasso pinta en 1957 más de cuarenta versiones de *Las meninas*.
@@ -135,7 +135,7 @@ r: ¿Qué es la obra? | El encuentro entre los dos | La mesa y las sillas => Son
 s: Es *The Artist is Present*, de Marina Abramović, en el MoMA.
 s: Materiales: su cuerpo, el tiempo y otra persona.
 s: Mucha gente lloraba.
-s: Es una performance: ocurre una vez y queda en fotos y recuerdos.
+s: Es una *performance*: la obra es la acción, y queda en fotos y recuerdos.
 clave: Una acción se comenta con cuatro palabras: quién, qué hace, cuánto dura y qué le pide al público.
 caza: Happening o performance | El happening lo inició ((Allan Kaprow)). En él el público [[solo mira => participa => Es parte de lo que pasa.]]. Una artista española de performance es ((Esther Ferrer)). *Cut Piece* es de [[Marina Abramović => Yoko Ono => De 1964.]]. De una acción lo que queda es ((el documento)).
 
@@ -146,7 +146,7 @@ s: Es de Yayoi Kusama.
 s: La obra es el espacio entero, y tú apareces en él.
 s: Sin nadie dentro no está completa.
 s: Se describe con lo que ves, oyes y notas al entrar.
-clave: Si puedes entrar, es instalación.
+clave: Si la obra es el espacio entero y te rodea, es instalación.
 caza: Pantallas | El pionero que apiló televisores es ((Nam June Paik)). Las figuras lentas bajo el agua son de [[Olafur Eliasson => Bill Viola => Eliasson hizo un sol dentro de la Tate.]]. En un videojuego la historia se cuenta también con ((las reglas)). La diferencia con el cine es que [[tiene mejor música => quien juega decide => Sus actos cambian lo que pasa.]].
 
 # series-inmersivo
