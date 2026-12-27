@@ -172,7 +172,7 @@ argumento de analogía | estructura-argumentos | Defender una idea comparándola
 tema; resumen; diferencia entre tema y resumen | comentario-texto | **Tema**: de qué va, en una frase corta sin verbo conjugado («La defensa de la lectura»). **Resumen**: lo esencial con tus palabras, en pocas líneas, sin copiar ni opinar.
 cómo hacer un resumen | comentario-texto | Lee dos veces, busca la idea de cada párrafo y escríbelas unidas con tus palabras, sin opinar ni copiar. Una cuarta parte del texto es buena medida.
 comentario de texto | comentario-texto | El ejercicio de la PAU en que se explica un texto: de qué trata, qué defiende, cómo está organizado y qué opinas tú, con razones.
-carta al director; reportaje; entrevista; noticia; texto periodístico | medios | **Informativos**: noticia, reportaje, entrevista. **De opinión**: **editorial** (opina el periódico y no se firma), **artículo**, **columna** (siempre el mismo autor y sitio), carta al director. **Mixtos**: crónica y crítica.
+carta al director; reportaje; noticia; texto periodístico | medios | **Informativos**: noticia, reportaje, entrevista. **De opinión**: **editorial** (opina el periódico y no se firma), **artículo**, **columna** (siempre el mismo autor y sitio), carta al director. **Mixtos**: crónica y crítica.
 artículo de opinión | medios | Texto de prensa firmado en el que alguien da su punto de vista sobre un tema de actualidad y lo defiende con argumentos.
 géneros periodísticos | medios | Las clases de texto de un periódico: informativos (noticia, reportaje), de opinión (editorial, columna, artículo) y mixtos (crónica, crítica, entrevista).
 triptongo; adiptongo | tildes | Tres vocales en una sílaba, con la abierta en medio: *lim-piáis*, *buey*.
@@ -826,7 +826,7 @@ utilitarismo | primer-feminismo | La ética que busca la mayor felicidad para el
 Tales de Mileto; monismo | presocraticos | Los primeros en buscar explicaciones sin dioses. Preguntan por el **arjé**, el origen de todo. **Tales**: el agua. **Anaximandro**: lo ilimitado. **Anaxímenes**: el aire. Son **monistas**: un solo principio.
 Anaxímenes | presocraticos | De Mileto, siglo VI a. C. Para él todo sale del **aire**: si se hace más raro, es fuego; si se aprieta, viento, agua, tierra y piedra.
 Anaximandro | presocraticos | De Mileto, siglo VI a. C. Para él el origen de todo no es nada conocido, sino el ***ápeiron***, lo ilimitado y sin forma.
-Tales | presocraticos | De Mileto, siglo VI a. C. El primero en buscar el origen de todo sin dioses: para él, el **agua**.
+Tales; Thales | presocraticos | De Mileto, siglo VI a. C. El primero en buscar el origen de todo sin dioses: para él, el **agua**.
 arché | presocraticos | El principio del que sale todo y del que todo está hecho: el agua para Tales, el aire para Anaxímenes, los átomos para Demócrito.
 presocráticos | presocraticos | Los primeros filósofos griegos, de los siglos VI y V a. C. Buscan de qué está hecho todo sin recurrir a los mitos.
 Heráclito | presocraticos | De Éfeso, hacia el 500 a. C. Todo cambia, como un río, pero con un orden, el **logos**. Su imagen es el fuego.
@@ -862,7 +862,9 @@ Copérnico | revolucion-cientifica | Astrónomo polaco (1473-1543). Puso al **So
 Francis Bacon; Bacon; método inductivo; saber es poder | revolucion-cientifica | Filósofo inglés (1561-1626): observar, reunir casos y sacar leyes, la **inducción**. Avisa de los **ídolos**, los prejuicios que nos engañan: de la tribu, la caverna, el foro y el teatro.
 Descartes; René Descartes; reglas del método | descartes | Filósofo francés (1596-1650), padre del racionalismo. Busca una verdad segura y duda de todo. Encuentra una: **pienso, luego existo**. De ahí pasa a Dios y al mundo. **Método**: evidencia, análisis, síntesis y repaso.
 método de Descartes | descartes | Cuatro reglas: **evidencia**, no aceptar nada que no sea claro; **análisis**, dividir el problema; **síntesis**, ir de lo simple a lo complejo; y **repaso**.
-Spinoza; Leibniz; racionalistas | mente-cuerpo | Los otros racionalistas. **Spinoza**: solo hay una sustancia, Dios o la Naturaleza; ser libre es entender por qué pasa lo que pasa. **Leibniz**: el mundo se compone de **mónadas**, y este es el mejor de los posibles.
+racionalistas; Spinoza; Leibniz | mente-cuerpo | Los otros racionalistas. **Spinoza**: solo hay una sustancia, Dios o la Naturaleza; ser libre es entender por qué pasa lo que pasa. **Leibniz**: el mundo se compone de **mónadas**, y este es el mejor de los posibles.
+Baruch Spinoza | mente-cuerpo | Filósofo holandés de familia judía sefardí (1632-1677). Vivía de pulir lentes. Para él hay una sola sustancia, Dios o la Naturaleza, y ser libre es entender por qué pasa lo que pasa.
+Gottfried Wilhelm Leibniz | mente-cuerpo | Filósofo y matemático alemán (1646-1716). El mundo se compone de **mónadas**, y es el mejor de los posibles. Inventó el cálculo a la vez que Newton: el signo $\int$ es suyo.
 mejor de los mundos posibles | mente-cuerpo | La respuesta de **Leibniz** al mal: Dios, que es bueno y perfecto, eligió este mundo entre todos los que podían existir. Voltaire se burló de la idea en *Cándido*.
 mónadas | mente-cuerpo | Para **Leibniz**, las piezas de las que está hecho todo: simples, sin partes y sin ventanas. Cada una refleja el universo entero, y Dios las ha puesto de acuerdo.
 panteísmo | mente-cuerpo | La idea de que Dios y la naturaleza son lo mismo. Es la de Spinoza.
@@ -1199,6 +1201,12 @@ foco | optica-geometrica | El punto donde se juntan los rayos que llegan paralel
 probabilidad; función de onda | dualidad | En física cuántica no se sabe dónde está una partícula, sino dónde es más **probable** encontrarla.
 alfa | fisica-nuclear | Un núcleo de helio, dos protones y dos neutrones, que sale despedido de un núcleo pesado. La para una hoja de papel.
 acelerador de partículas; acelerador | interacciones | Máquina que lanza partículas casi a la velocidad de la luz y las hace chocar para ver qué sale. El LHC del CERN mide 27 km.
+Werner Heisenberg | dualidad | Físico alemán (1901-1976), Nobel de 1932. En 1927 enunció el principio de incertidumbre: no se pueden conocer a la vez, con toda precisión, la posición y la velocidad.
+Louis de Broglie | dualidad | Físico francés (1892-1987), Nobel de 1929. En 1924 propuso que toda partícula lleva asociada una onda.
+Albert Einstein | relatividad | Físico nacido en Ulm, Alemania (1879-1955). En 1905 explicó el efecto fotoeléctrico, que le dio el Nobel, y publicó la relatividad especial. En 1915 presentó la general.
+Christian Doppler | interferencias | Físico austriaco (1803-1853). En 1842 explicó por qué cambia la frecuencia cuando se mueve quien emite la onda o quien la recibe.
+Heinrich Lenz | induccion | Físico nacido en Tartu (1804-1865), entonces del Imperio ruso. Vio que la corriente inducida se opone siempre al cambio que la produce.
+Augustin-Jean Fresnel | optica-fisica | Ingeniero y físico francés (1788-1827). Sus cálculos hicieron que se aceptara que la luz es una onda. Ideó para los faros una lente en escalones que hoy llevan también los focos de teatro.
 @ quimica
 ion; catión; anión; iones | iones | Un átomo o un grupo de átomos con carga. Si ha perdido electrones es positivo, un **catión** (Na⁺); si los ha ganado es negativo, un **anión** (Cl⁻).
 ácido; ácidos | acido-base | Una sustancia que cede protones, H⁺. En agua, su pH es menor que 7: el vinagre, el limón.
@@ -1340,6 +1348,19 @@ Linus Pauling; Pauling | enlace | Químico estadounidense (1901-1994). De él so
 Avogadro; Amedeo Avogadro | estructura-atomica | Científico italiano (1776-1856): volúmenes iguales de gases, a la misma presión y temperatura, tienen el mismo número de moléculas. Su número son las partículas de un mol, $6{,}022\cdot10^{23}$.
 Svante Arrhenius | cinetica | Químico sueco (1859-1927). Relacionó la velocidad de una reacción con la temperatura, y definió los ácidos como lo que da $\mathrm{H^+}$ en agua.
 Fritz Haber; proceso Haber; proceso de Haber-Bosch | le-chatelier | Químico alemán (1868-1934). Fabricó **amoniaco** con nitrógeno e hidrógeno a mucha presión y con catalizador: de ahí salen los abonos. También dirigió la guerra química alemana en 1915.
+Walther Nernst | pilas | Químico alemán (1864-1941), Nobel de 1920. Su ecuación da el potencial de una pila cuando las concentraciones no son de 1 M.
+Germain Hess | hess | Químico nacido en Ginebra (1802-1850) que trabajó en San Petersburgo. En 1840 publicó su ley: el calor de una reacción no depende del camino.
+Gilbert Lewis | enlace | Químico estadounidense (1875-1946). Explicó el enlace covalente como un par de electrones compartido, y lo dibujó con puntos: las estructuras de Lewis.
+Friedrich Hund | configuracion | Físico alemán (1896-1997). Su regla: en orbitales de la misma energía, los electrones se colocan primero de uno en uno.
+Wolfgang Pauli | configuracion | Físico austriaco (1900-1958), Nobel de 1945. Su principio: en un átomo no puede haber dos electrones con los cuatro números cuánticos iguales.
+Henry Le Châtelier | le-chatelier | Químico francés (1850-1936). Su principio: si cambias algo en un equilibrio, el sistema se mueve en el sentido que contrarresta ese cambio.
+Johannes Brønsted; Johannes Bronsted | acido-base | Químico danés (1879-1947). En 1923, a la vez que el inglés Lowry, propuso que un ácido es quien cede un protón y una base, quien lo acepta.
+Thomas Martin Lowry | acido-base | Químico inglés (1874-1936). En 1923 llegó a la misma idea de ácido y base que el danés Brønsted, cada uno por su lado.
+Johannes van der Waals; Van der Waals | intermoleculares | Físico holandés (1837-1923), Nobel de 1910. Estudió las fuerzas débiles que atraen a unas moléculas con otras, y por eso llevan su nombre.
+Fritz London | intermoleculares | Físico alemán (1900-1954), emigrado a Estados Unidos. Explicó por qué se atraen hasta las moléculas apolares: las fuerzas de dispersión.
+Vladímir Markóvnikov | reacciones-organicas | Químico ruso (1838-1904). Su regla: al añadir HX a un doble enlace, el hidrógeno va al carbono que ya tiene más hidrógenos.
+Friedrich Wöhler | organica | Químico alemán (1800-1882). En 1828 obtuvo urea sin ningún ser vivo, y se vio que los compuestos orgánicos también se pueden fabricar.
+Alessandro Volta | pilas | Físico italiano (1745-1827). En 1800 presentó la primera pila, con discos de dos metales separados por un paño mojado en agua salada. El voltio lleva su nombre.
 @ biologia
 vacuna de ARN; vacunas de ARN; vacuna de ARN mensajero; vacunas de ARN mensajero; vacuna de ARNm; vacunas de ARNm | vacunas | No lleva el microbio, sino un ARN mensajero con la receta de una de sus proteínas. Tus células la fabrican, las defensas la reconocen y guardan **memoria**. El ARN se destruye en poco tiempo y no entra en el núcleo.
 neurona; partes de una neurona; dendritas; axón | evolucion | La célula del sistema nervioso. Recibe las señales por las **dendritas**, las junta en el **cuerpo**, donde está el núcleo, y las manda por el **axón** hasta la siguiente. El punto donde se pasan la señal es la **sinapsis**.
@@ -1623,6 +1644,20 @@ proteoma | evolucion | El conjunto de proteínas que tiene una célula en un mom
 órgano homólogo; órganos homólogos; órgano análogo; órganos análogos; órgano vestigial | evolucion | **Homólogos**: mismo origen, aunque sirvan para cosas distintas, como el brazo y el ala del murciélago. **Análogos**: misma función con otro origen, como el ala de la mosca y la del ave. **Vestigiales**: restos sin apenas uso, como el cóccix.
 adaptación biológica; adaptación al medio | evolucion | Un rasgo heredado que ayuda a vivir y a dejar crías en un ambiente. No lo busca nadie: lo conserva la selección natural.
 heterótrofo; autótrofo; fotoautótrofo; quimioautótrofo | metabolismo | **Autótrofo**: fabrica su materia orgánica con CO₂; con luz es fotoautótrofo y con reacciones químicas, quimioautótrofo. **Heterótrofo**: la toma de otros seres vivos.
+Jean-Baptiste Lamarck | evolucion | Naturalista francés (1744-1829). Defendió que las especies cambian, pero creía que se heredaba lo adquirido en vida: el cuello de la jirafa.
+Alfred Russel Wallace | evolucion | Naturalista británico (1823-1913). Llegó por su cuenta a la selección natural: su texto y el de Darwin se leyeron juntos en 1858.
+Friedrich Miescher | biomoleculas | Médico suizo (1844-1895). En 1869 sacó del núcleo de células de pus una sustancia nueva, la nucleína: lo que hoy llamamos ADN.
+Antonie van Leeuwenhoek; Van Leeuwenhoek | microbiologia | Comerciante de telas holandés (1632-1723). Con microscopios que se hacía él mismo, fue el primero en ver bacterias.
+Edward Jenner | vacunas | Médico inglés (1749-1823). En 1796 protegió a un niño de la viruela con pus de la viruela de las vacas. De *vacca* viene «vacuna».
+Robert Koch | microbiologia | Médico alemán (1843-1910), Nobel de 1905. Halló las bacterias de la tuberculosis y del cólera, y dijo cómo se prueba que un microbio causa una enfermedad.
+Hans Krebs | metabolismo | Bioquímico nacido en Alemania (1900-1981) y refugiado en el Reino Unido, Nobel de 1953. En 1937 describió el ciclo que lleva su nombre.
+Melvin Calvin | fotosintesis | Bioquímico estadounidense (1911-1997), Nobel de 1961. Con carbono radiactivo siguió el camino del $\mathrm{CO_2}$ hasta el azúcar.
+Erwin Chargaff | biomoleculas | Bioquímico nacido en la actual Ucrania (1905-2002). Vio que en el ADN hay tanta adenina como timina, y tanta guanina como citosina.
+Thomas Hunt Morgan | ligada-sexo | Genetista estadounidense (1866-1945), Nobel de 1933. Con moscas de la fruta demostró que los genes están en los cromosomas y encontró la herencia ligada al sexo.
+Matthias Schleiden | celula | Botánico alemán (1804-1881). En 1838 dijo que todas las plantas están hechas de células. Con Schwann, puso la base de la teoría celular.
+Theodor Schwann | celula | Biólogo alemán (1810-1882). En 1839 extendió a los animales lo que Schleiden había dicho de las plantas: todo ser vivo está hecho de células.
+Rudolf Virchow | celula | Médico alemán (1821-1902). Completó la teoría celular: toda célula viene de otra célula.
+Karl Landsteiner | herencia-especial | Médico austriaco (1868-1943), Nobel de 1930. Descubrió los grupos sanguíneos A, B y 0.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
 terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.
@@ -1762,6 +1797,11 @@ placas; placas litosféricas | bordes | Cada uno de los trozos en que está part
 recurso; recurso natural | recursos-suelo | Todo lo que hay en la naturaleza y se puede aprovechar. La **reserva** es solo la parte conocida que hoy sale a cuenta extraer.
 reserva; reservas | recursos-suelo | La parte de un recurso que se conoce y que hoy se puede extraer ganando dinero. Cambia con el precio y con la técnica.
 riesgos internos; riesgo interno | riesgos-ambiente | Los que vienen de la energía del interior de la Tierra: terremotos y volcanes. Los externos vienen del clima: inundaciones, aludes, sequías.
+Alfred Wegener | pruebas-placas | Meteorólogo alemán (1880-1930). En 1912 propuso la deriva continental. Casi nadie le creyó: murió en Groenlandia, treinta años antes de que se le diera la razón.
+Andrija Mohorovičić | capas-fluidas | Sismólogo croata (1857-1936). En 1909 vio que las ondas de un terremoto van más deprisa a partir de cierta profundidad: ahí acaba la corteza.
+Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). En 1935 publicó la escala de magnitud, que mide el tamaño de un terremoto con un solo número.
+Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
+Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
 horst; graben; fosa tectónica | formacion-relieve | ***Horst***: el bloque que queda levantado entre dos fallas, como la sierra de Guadarrama. ***Graben*** o **fosa tectónica**: el que queda hundido.
 población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
@@ -2009,7 +2049,7 @@ cuota de mercado; cuota | vida-cuota | La parte de las ventas de un sector que s
 organigrama | organigrama | El dibujo de quién depende de quién en una empresa.
 planificación estratégica; objetivos SMART | direccion-organizacion | Fijar a dónde se quiere llegar y cómo. Los objetivos, concretos, medibles, alcanzables, relevantes y con fecha.
 pirámide de Maslow; Maslow | motivacion | Cinco niveles de necesidades: fisiológicas, de seguridad, sociales, de estima y de autorrealización.
-Herzberg; teoría de los dos factores | motivacion | Los factores de higiene (sueldo, condiciones) evitan el malestar; los motivadores (logro, reconocimiento) son los que animan.
+teoría de los dos factores; Herzberg | motivacion | Los factores de higiene (sueldo, condiciones) evitan el malestar; los motivadores (logro, reconocimiento) son los que animan.
 teoría X e Y; teoría X y teoría Y; McGregor | motivacion | Dos maneras de ver a la plantilla: la X cree que hay que vigilarla; la Y, que quiere implicarse.
 activo | contabilidad | Lo que la empresa tiene. Corriente: se convierte en dinero en menos de un año. No corriente: dura más.
 activo no corriente | contabilidad | Lo que se queda en la empresa más de un año: terrenos, edificios, máquinas, patentes.
@@ -2126,12 +2166,19 @@ David Ricardo; ventaja comparativa | empresa-entorno | Economista inglés (1772-
 Henri Fayol; Fayol | direccion-organizacion | Ingeniero francés (1841-1925). Dividió la tarea de dirigir en planificar, organizar, mandar, coordinar y controlar, y dio catorce principios.
 Elton Mayo; experimento de Hawthorne; relaciones humanas | motivacion | Psicólogo australiano (1880-1949). En la fábrica de Hawthorne vio que la plantilla rendía más cuando se sentía atendida y en grupo: la escuela de las **relaciones humanas**.
 organizar; organización | direccion-organizacion | Repartir las tareas, decidir quién manda en cada cosa y cómo se coordina la gente.
-entrevista de trabajo; entrevista | marketing-rrhh | La conversación con la que una empresa conoce a quien quiere contratar. Es una parte de la **selección**, junto con el currículum y las pruebas.
+entrevista de trabajo | marketing-rrhh | La conversación con la que una empresa conoce a quien quiere contratar. Es una parte de la **selección**, junto con el currículum y las pruebas.
 mercado | cuatro-p | Donde se encuentran quienes venden un producto y quienes lo compran. Puede ser un sitio o una web, y de ahí sale el **precio**.
 dinero | finanzas | Lo que todo el mundo acepta para pagar. Sirve también para comparar precios y para guardar.
 sueldo; salario | contratar | Lo que cobra quien trabaja. **Bruto**: antes de quitar impuestos y cotizaciones. **Neto**: lo que llega a la cuenta. La **nómina** es el papel que lo detalla.
 consumidor; consumidores | marketing-rrhh | Quien usa el producto. El **cliente** es quien lo compra, y no siempre coinciden: los juguetes los paga otra persona.
 
+Abraham Maslow | motivacion | Psicólogo estadounidense (1908-1970). En 1943 ordenó las necesidades de menos a más: fisiológicas, de seguridad, sociales, de estima y de autorrealización.
+Frederick Herzberg | motivacion | Psicólogo estadounidense (1923-2000). Separó lo que evita el malestar, como el sueldo, de lo que de verdad anima, como el logro.
+Douglas McGregor | motivacion | Psicólogo estadounidense (1906-1964). Describió dos maneras de ver a la plantilla: la teoría X desconfía de ella; la teoría Y confía.
+Michael Porter | estrategia | Economista estadounidense nacido en 1947, profesor de Harvard. De él son las cinco fuerzas y las tres estrategias para competir.
+Igor Ansoff | ansoff | Matemático y experto en empresa (1918-2002), nacido en Rusia y emigrado a Estados Unidos. En 1957 publicó la matriz de productos y mercados.
+Alexander Osterwalder | modelo-negocio | Consultor suizo nacido en 1974. Con Yves Pigneur creó el lienzo de modelo de negocio, el Canvas.
+William Edwards Deming | productividad | Estadístico estadounidense (1900-1993). Enseñó control de calidad en Japón y difundió el ciclo de planificar, hacer, comprobar y actuar.
 @ arte
 arte paleolítico; arte prehistórico; pintura rupestre; pinturas de Altamira; arte neolítico | primeras-civilizaciones | **Paleolítico**: animales grandes en el fondo de las cuevas, en rojo, ocre y negro, que aprovechan los bultos de la roca, como en **Altamira**. **Arte levantino**, posterior: figuras pequeñas de un solo color, con personas que cazan y bailan, en abrigos al aire libre.
 arte levantino | primeras-civilizaciones | Pinturas al aire libre en abrigos del este de España, posteriores a las de Altamira: figuras pequeñas de un solo color, con personas que cazan, bailan o recogen miel.
@@ -2536,6 +2583,13 @@ motor | termicas | Una máquina que convierte una energía en movimiento. **Tér
 circuito; circuito eléctrico | electricidad | Un camino cerrado por el que pasa la corriente, con al menos una fuente, cables y algo que la gaste. En **serie**, uno detrás de otro; en **paralelo**, cada uno por su rama.
 robot | bloques-pid | Una máquina que hace tareas sola: nota lo que pasa con sus **sensores**, decide con un programa y actúa con sus **motores**.
 programa; programa informático; software | informatica-emergente | Las instrucciones que sigue un ordenador, paso a paso. El **hardware** es lo que se puede tocar.
+Blaise Pascal | hidraulica | Matemático, físico y filósofo francés (1623-1662). De joven construyó una máquina de sumar. Su principio explica la prensa hidráulica, y la unidad de presión lleva su nombre.
+Robert Boyle | neumatica | Científico nacido en Irlanda (1627-1691). A temperatura constante, si comprimes un gas a la mitad de volumen, su presión se dobla: es la ley de Boyle-Mariotte.
+Arquímedes | hidraulica | Matemático e inventor de Siracusa (hacia 287-212 a. C.). Un cuerpo metido en un líquido recibe hacia arriba un empuje igual al peso del líquido que desaloja. También halló el volumen de la esfera.
+James Watt | termicas | Ingeniero escocés (1736-1819). Mejoró la máquina de vapor con un condensador aparte, y gastaba mucho menos carbón. El vatio lleva su nombre.
+Georg Simon Ohm | electricidad | Físico alemán (1789-1854). Su ley une la tensión, la intensidad y la resistencia: $V=IR$. La unidad de resistencia lleva su nombre.
+August Wöhler | dureza-choque-fatiga | Ingeniero alemán (1819-1914). Estudió por qué se partían los ejes de tren con cargas pequeñas repetidas muchas veces: la fatiga.
+Maurice Karnaugh | karnaugh | Ingeniero estadounidense (1924-2022). En 1953 publicó el mapa que simplifica funciones lógicas agrupando unos.
 @ dibujo
 polígono; polígono regular | solidos | Una figura plana y cerrada, de lados rectos. Es regular si todos sus lados y sus ángulos son iguales.
 ángulo | tangencias | La abertura entre dos rectas que se cortan. Recto, 90°; agudo, menos; obtuso, más.
@@ -2609,6 +2663,7 @@ isométrica | axonometrico | La axonometría con los tres ejes a 120°: las tres
 cajetín; cuadro de rotulación | acotar | El recuadro de una esquina del plano con el título, la escala, la fecha y quién lo ha dibujado.
 rotura; línea de rotura | cortes | Quitar en el dibujo un trozo de una pieza larga e igual, para que quepa, o romper solo una esquina para ver dentro.
 
+Euclides | tangencias | Matemático griego que enseñó en Alejandría hacia el 300 a. C. Sus *Elementos* reúnen la geometría de regla y compás que aún se estudia.
 @ latin
 declinación; declinaciones | declinaciones | Las terminaciones que toma un nombre según su caso y su número. En latín hay cinco, y se distinguen por el genitivo: -ae, -i, -is, -us, -ei.
 Senado; senado romano | roma | La asamblea de antiguos magistrados que aconsejaba y, en la República, dirigía la política exterior y el dinero de Roma. Con el Imperio perdió casi todo su poder.
@@ -3127,10 +3182,19 @@ variaciones | binomial | De cuántas formas se eligen $k$ cosas de $n$ cuando el
 Leonhard Euler; Euler | derivadas | Matemático suizo (1707-1783), de los que más han escrito. De él vienen el número $e$ y signos que usas a diario, como $f(x)$, $\Sigma$ o $i$.
 Pierre de Fermat; Fermat; último teorema de Fermat | derivadas | Jurista y matemático francés del siglo XVII. Buscaba máximos y mínimos antes de que hubiera derivadas. Su «último teorema», que $x^n+y^n=z^n$ no tiene soluciones enteras positivas si $n>2$, no se demostró hasta los años noventa.
 Bernhard Riemann | definida | Matemático alemán (1826-1866). Definió la integral como el límite de sumas de rectángulos, y estudió espacios curvos que después usó Einstein.
-Thomas Bayes | bayes | Clérigo y matemático inglés del siglo XVIII. Su teorema va hacia atrás: sabiendo lo que ha pasado, qué probabilidad tiene cada causa.
+Thomas Bayes | bayes | Clérigo y matemático inglés (hacia 1701-1761). Su teorema va hacia atrás: sabiendo lo que ha pasado, qué probabilidad tiene cada causa.
 Bernard Bolzano | teoremas | Matemático y sacerdote de Praga (1781-1848). Su teorema: una función continua que cambia de signo pasa por el cero.
 Michel Rolle | teoremas | Matemático francés (1652-1719). Su teorema: si empiezas y acabas a la misma altura, en algún punto la tangente es horizontal.
 Pierre-Simon Laplace | sucesos | Matemático y astrónomo francés (1749-1827). De él es la regla de casos favorables entre casos posibles.
+Isaac Barrow | definida | Matemático inglés (1630-1677), profesor en Cambridge antes que Newton. Vio que hallar tangentes y hallar áreas son operaciones contrarias: de ahí la regla que lleva su nombre.
+Gabriel Cramer | sistemas | Matemático suizo (1704-1752). En 1750 publicó la regla para resolver un sistema con determinantes.
+Pierre Frédéric Sarrus | determinantes | Matemático francés (1798-1861). De él es el truco de las diagonales para los determinantes de orden 3.
+Eugène Rouché | discusion | Matemático francés (1832-1910). El teorema que dice cuántas soluciones tiene un sistema lleva su nombre y el del alemán Frobenius.
+Ferdinand Georg Frobenius | discusion | Matemático alemán (1849-1917). Da nombre, con el francés Rouché, al teorema que compara los rangos de un sistema.
+Karl Weierstrass | teoremas | Matemático alemán (1815-1897). Le dio al cálculo el rigor que tiene hoy. Su teorema: una función continua en un intervalo cerrado tiene máximo y mínimo.
+Joseph-Louis Lagrange | teoremas | Matemático nacido en Turín (1736-1813) que trabajó en Berlín y en París. De él es el teorema del valor medio.
+Guillaume de L'Hôpital | limites | Marqués y matemático francés (1661-1704). En 1696 publicó el primer libro de texto de cálculo diferencial, con la regla que lleva su nombre. Se la había enseñado Johann Bernoulli.
+Abraham de Moivre | aprox-normal | Matemático francés (1667-1754) que vivió en Londres. Vio que una binomial con muchos intentos se parece a una campana.
 @ cs
 media; mediana; media, mediana y moda | muestreo | **Media**: la suma de los datos entre cuántos son. **Mediana**: el que queda en el centro al ordenarlos. **Moda**: el que más se repite. En 1, 2, 2, 3, 7: media 3, mediana 2 y moda 2.
 moda | muestreo | El valor que más se repite.

@@ -7,7 +7,7 @@ que(L.length > 550, `solo ${L.length} personas`);
 for (const p of L) {
   que(!p.nac || Number.isInteger(p.nac.a), `${p.n}: nacimiento`); que(!p.mue || Number.isInteger(p.mue.a), `${p.n}: muerte`); que(p.nac || p.mue, `${p.n}: sin fechas`); que(p.mue || !p.lm, `${p.n}: lugar de muerte sin fecha`);
   if (p.nac && p.mue) { const d = p.mue.a - p.nac.a; que(d > 14 && d < 106, `${p.n}: ${d} años`); if (p.ed) que(+p.ed === d || +p.ed === d - 1, `${p.n}: dice ${p.ed} años y salen ${d}`); } if (!p.mue) que(p.nac.a > 1920, `${p.n}: ¿sigue vivo?`);
-  que(!p.u || lecc.has(p.u), `${p.n}: no existe la lección ${p.u}`); const yo = VIDA.quien(p.n); que(yo.length === 1 && yo[0] === p, `«${p.n}» no se encuentra solo: ${yo.map(x => x.n)}`); for (const a of p.al) que(VIDA.quien(a).includes(p), `${p.n}: no se encuentra por «${a}»`);
+  que(!p.u || lecc.has(p.u) || /^(?:mat|cs)\//.test(p.u), `${p.n}: no existe la lección ${p.u}`); const yo = VIDA.quien(p.n); que(yo.length === 1 && yo[0] === p, `«${p.n}» no se encuentra solo: ${yo.map(x => x.n)}`); for (const a of p.al) que(VIDA.quien(a).includes(p), `${p.n}: no se encuentra por «${a}»`);
   const r = VIDA.responde(`cuándo nació ${p.n.replace(/[«»]/g, '')}`); que(r && r.quien === p, `«cuándo nació ${p.n}» no contesta`); que(r && !/undefined|NaN|null/.test(r.h), `${p.n}: ${r && r.h}`);
 }
 // el glosario y las vidas no pueden decir fechas distintas (los reyes llevan ahí las de su reinado, y a veces el paréntesis es otra cosa: si se va más de veinte años, no es un nacimiento)

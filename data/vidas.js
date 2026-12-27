@@ -55,7 +55,7 @@ Antonio Vivaldi |  | 1678 | 1741 | 63 | Venecia | Viena | musica/barroco-clasici
 Aristófanes |  | h-445 | h-385 |  | Atenas | Atenas | griego/comedia-griega
 Aristóteles |  | -384 | -322 |  | Estagira | Calcis | filosofia/etica-aristoteles
 Arnold Schönberg |  | 1874 | 1951 | 76 | Viena | Los Ángeles | musica/siglo-xx-musica
-Arquímedes |  | h-287 | -212 |  | Siracusa | Siracusa | 
+Arquímedes |  | h-287 | -212 |  | Siracusa | Siracusa | tecnologia/hidraulica
 Artemisia Gentileschi |  | 1593 | h1654 |  | Roma | Nápoles | arte/mujeres-arte
 Arthur Schopenhauer | Schopenhauer | 1788 | 1860 | 72 | Dánzig, hoy Gdansk | Fráncfort del Meno | filosofia/nietzsche
 Arturo Pérez-Reverte |  | 1951 |  |  | Cartagena |  | lengua/novela-hoy
@@ -646,6 +646,60 @@ Torcuato Fernández-Miranda | Fernández-Miranda | 1915 | 1980 | 64 | Gijón | L
 Valeriano Weyler | Weyler | 1838 | 1930 | 92 | Palma | Madrid | historia/nacionalismos-98
 Viriato |  |  | -139 |  |  |  | historia/raices
 Alfred Hitchcock | Hitchcock | 1899 | 1980 | 80 | Londres | Los Ángeles | movimientos/nuevos-lenguajes
+Thomas Bayes |  | h1701 | 1761 |  | Londres | Tunbridge Wells | mat/bayes
+Blaise Pascal | Pascal | 1623 | 1662 | 39 | Clermont-Ferrand | París | tecnologia/hidraulica
+Isaac Barrow | Barrow | 1630 | 1677 |  | Londres | Londres | mat/definida
+Gabriel Cramer | Cramer | 1704 | 1752 | 47 | Ginebra | Bagnols-sur-Cèze | mat/sistemas
+Karl Weierstrass | Weierstrass | 1815 | 1897 | 81 | Ostenfelde | Berlín | mat/teoremas
+Joseph-Louis Lagrange | Lagrange | 1736 | 1813 | 77 | Turín | París | mat/teoremas
+Guillaume de L'Hôpital |  | 1661 | 1704 |  | París | París | mat/limites
+Abraham de Moivre |  | 1667 | 1754 | 87 | Vitry-le-François | Londres | mat/aprox-normal
+Walther Nernst | Nernst | 1864 | 1941 | 77 |  |  | quimica/pilas
+Germain Hess |  | 1802 | 1850 | 48 | Ginebra | San Petersburgo | quimica/hess
+Gilbert Lewis |  | 1875 | 1946 | 70 | Weymouth, en Massachusetts | Berkeley | quimica/enlace
+Friedrich Hund |  | 1896 | 1997 | 101 | Karlsruhe | Gotinga | quimica/configuracion
+Wolfgang Pauli |  | 1900 | 1958 | 58 | Viena | Zúrich | quimica/configuracion
+Henry Le Châtelier | Le Châtelier | 1850 | 1936 | 85 | París | Miribel-les-Échelles | quimica/le-chatelier
+Johannes Brønsted | Brønsted | 1879 | 1947 | 68 | Varde | Copenhague | quimica/acido-base
+Thomas Martin Lowry | Lowry | 1874 | 1936 | 62 |  | Cambridge | quimica/acido-base
+Johannes van der Waals | Van der Waals | 1837 | 1923 | 85 | Leiden | Ámsterdam | quimica/intermoleculares
+Fritz London |  | 1900 | 1954 | 54 | Breslavia | Durham, en Carolina del Norte | quimica/intermoleculares
+Vladímir Markóvnikov | Markóvnikov | 1838 | 1904 | 65 |  | Moscú | quimica/reacciones-organicas
+Friedrich Wöhler |  | 1800 | 1882 | 82 | Fráncfort | Gotinga | quimica/organica
+Christian Doppler | Doppler | 1803 | 1853 | 49 | Salzburgo | Venecia | fisica/interferencias
+Heinrich Lenz | Lenz | 1804 | 1865 | 60 | Tartu, en la actual Estonia | Roma | fisica/induccion
+Augustin-Jean Fresnel | Fresnel | 1788 | 1827 | 39 | Broglie | Ville-d'Avray | fisica/optica-fisica
+Jean-Baptiste Lamarck | Lamarck | 1744 | 1829 | 85 | Bazentin | París | biologia/evolucion
+Alfred Russel Wallace |  | 1823 | 1913 | 90 | Usk, en Gales | Broadstone | biologia/evolucion
+Friedrich Miescher | Miescher | 1844 | 1895 | 51 | Basilea | Davos | biologia/biomoleculas
+Antonie van Leeuwenhoek | Leeuwenhoek; Van Leeuwenhoek | 1632 | 1723 | 90 | Delft | Delft | biologia/microbiologia
+Edward Jenner | Jenner | 1749 | 1823 | 73 | Berkeley, en Inglaterra | Berkeley, en Inglaterra | biologia/vacunas
+Robert Koch | Koch | 1843 | 1910 | 66 | Clausthal | Baden-Baden | biologia/microbiologia
+Hans Krebs | Krebs | 1900 | 1981 | 81 | Hildesheim | Oxford | biologia/metabolismo
+Melvin Calvin |  | 1911 | 1997 | 85 | Saint Paul, en Minnesota | Berkeley, en California | biologia/fotosintesis
+Erwin Chargaff | Chargaff | 1905 | 2002 | 96 | Chernivtsí, en la actual Ucrania | Nueva York | biologia/biomoleculas
+Thomas Hunt Morgan |  | 1866 | 1945 | 79 | Lexington, en Kentucky | Pasadena | biologia/ligada-sexo
+Matthias Schleiden | Schleiden | 1804 | 1881 | 77 | Hamburgo | Fráncfort | biologia/celula
+Theodor Schwann | Schwann | 1810 | 1882 | 71 | Neuss | Colonia | biologia/celula
+Rudolf Virchow | Virchow | 1821 | 1902 | 80 | Świdwin, en la actual Polonia | Berlín | biologia/celula
+Karl Landsteiner | Landsteiner | 1868 | 1943 | 75 | Baden, cerca de Viena | Nueva York | biologia/herencia-especial
+Andrija Mohorovičić | Mohorovičić | 1857 | 1936 | 79 | Volosko | Zagreb | geologia/capas-fluidas
+Charles Richter | Richter | 1900 | 1985 | 85 | Overpeck, en Ohio | Pasadena | geologia/terremotos-volcanes
+Giuseppe Mercalli | Mercalli | 1850 | 1914 | 63 | Milán | Nápoles | geologia/terremotos-volcanes
+Friedrich Mohs | Mohs | 1773 | 1839 | 66 | Gernrode | Agordo | geologia/minerales-rocas
+Georg Simon Ohm | Ohm | 1789 | 1854 | 65 | Erlangen | Múnich | tecnologia/electricidad
+August Wöhler |  | 1819 | 1914 | 94 | Soltau | Hannover | tecnologia/dureza-choque-fatiga
+Maurice Karnaugh | Karnaugh | 1924 | 2022 | 98 | Nueva York | Nueva York | tecnologia/karnaugh
+Abraham Maslow | Maslow | 1908 | 1970 | 62 | Nueva York | Menlo Park | empresa/motivacion
+Frederick Herzberg | Herzberg | 1923 | 2000 | 76 | Lynn, en Massachusetts | Salt Lake City | empresa/motivacion
+Douglas McGregor | McGregor | 1906 | 1964 |  | Detroit |  | empresa/motivacion
+Michael Porter |  | 1947 |  |  | Ann Arbor, en Míchigan |  | empresa/estrategia
+Igor Ansoff | Ansoff | 1918 | 2002 | 83 | Vladivostok | San Diego | empresa/ansoff
+Alexander Osterwalder | Osterwalder | 1974 |  |  | San Galo |  | empresa/modelo-negocio
+Gottfried Wilhelm Leibniz | Leibniz | 1646 | 1716 | 70 | Leipzig | Hannover | filosofia/mente-cuerpo
+Robert Boyle | Boyle | 1627 | 1691 | 64 | Lismore, en Irlanda | Londres | tecnologia/neumatica
+Baruch Spinoza | Spinoza | 1632 | 1677 | 44 | Ámsterdam | La Haya | filosofia/mente-cuerpo
+William Edwards Deming | Deming | 1900 | 1993 | 93 | Sioux City | Washington | empresa/productividad
 `;
 // Quién gobernó y cuándo: nombre (como arriba, o suelto) | cargo | desde | hasta | nota | e, si fue en España. Una persona puede tener varias líneas.
 window.GOBIERNOS = String.raw`

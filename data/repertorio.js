@@ -1079,6 +1079,14 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# entrevista; que es una entrevista; entrevista periodistica; caracteristicas de la entrevista; partes de una entrevista; tipos de entrevista | medios
+Un texto periodístico en forma de **diálogo**: alguien pregunta y otra persona contesta.
+1. **Entradilla**: quién es y por qué interesa ahora.
+2. **Preguntas y respuestas**, casi siempre en estilo directo y con el nombre o las iniciales delante.
+3. **Cierre**: una última respuesta con fuerza.
+Es de **información** si busca datos. Si retrata a la persona, con descripciones y comentarios de quien pregunta, es una entrevista **de personalidad**.
+En el comentario mira los turnos de palabra, los pronombres de tratamiento, *tú* o *usted*, y las marcas de lengua hablada.
+? Géneros periodísticos ; Qué es una crónica
 # lista de preposiciones; las preposiciones; cuales son las preposiciones; preposiciones en español; preposiciones en castellano; todas las preposiciones; dime las preposiciones | morfologia
 *A, ante, bajo, con, contra, de, desde, durante, en, entre, hacia, hasta, mediante, para, por, según, sin, sobre, tras.*
 - *Cabe* («junto a») y *so* («bajo») ya solo salen en textos antiguos o en frases hechas: *so pena de*.
@@ -3611,6 +3619,14 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# atmosfera de presion; atmosfera como unidad; cuantos pascales es una atmosfera; una atmosfera en pascales; atm; que es atm; 1 atm; pasar atmosferas a pascales; atmosferas a mmhg; unidades de presion | equilibrio
+**1 atm** es la presión del aire a nivel del mar.
+| Unidad | Equivale a 1 atm |
+| Pascal (Pa) | $101\,325$ Pa |
+| Milímetros de mercurio (mmHg) | $760$ mmHg |
+| Bar | $1{,}013$ bar |
+En los gases, si usas $R=0{,}082$, la presión va en **atmósferas** y el volumen en **litros**.
+? Qué es un pascal ; Ley de los gases ideales
 # ph del agua; que es el ph del agua; cual es el ph del agua; cuanto es el ph del agua; que ph tiene el agua; ph del agua pura; por que el ph del agua es 7 | acido-base
 **7**, si es pura y está a 25 °C. Unas pocas moléculas se pasan un protón entre ellas y quedan $[\mathrm{H_3O^+}]=[\mathrm{OH^-}]=10^{-7}$ M. Por eso es **neutra**.
 Su producto es siempre $K_w=10^{-14}$ a 25 °C, y de ahí sale $\text{pH}+\text{pOH}=14$. El agua del grifo suele andar entre 6,5 y 9,5, porque lleva sales y gases disueltos.
@@ -4913,7 +4929,7 @@ Los **virus** quedan fuera: no tienen células.
 | Se reproduce | Sola | Solo dentro de una célula |
 | Antibiótico | Sirve | No sirve de nada |
 | Ejemplos | Tuberculosis, salmonela | Gripe, sida, covid |
-# capas de la tierra; estructura interna de la tierra; capas de la atmosfera | universo-tierra
+# capas de la tierra; estructura interna de la tierra | universo-tierra
 **De la Tierra**, de fuera adentro: **corteza**, **manto**, **núcleo externo** (líquido) y **núcleo interno** (sólido).
 **De la atmósfera**, de abajo arriba: **troposfera** (el tiempo), **estratosfera** (el ozono), **mesosfera**, **termosfera** (auroras) y **exosfera**.
 # por que hay estaciones; por que hay estaciones del ano; por que hace mas calor en verano; por que hace calor en verano; causa de las estaciones | dia-estaciones
@@ -8646,6 +8662,15 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# atmosfera; que es la atmosfera; capas de la atmosfera; partes de la atmosfera; troposfera y estratosfera; donde esta la capa de ozono; en que capa vivimos; composicion del aire; composicion de la atmosfera; de que esta hecho el aire | capas-fluidas
+La capa de gases que rodea la Tierra: **78 %** de nitrógeno, **21 %** de oxígeno, casi un 1 % de argón y un poco de $\mathrm{CO_2}$ y de vapor de agua.
+| Capa | Hasta dónde | Qué pasa en ella |
+| **Troposfera** | unos 12 km | Vivimos en ella; aquí ocurre el tiempo. Cuanto más arriba, más frío |
+| **Estratosfera** | unos 50 km | Está la capa de **ozono**, que filtra los rayos ultravioleta. Se calienta con la altura |
+| **Mesosfera** | unos 85 km | La más fría. Se queman los meteoros |
+| **Termosfera** | cientos de km | Muy caliente y casi vacía. Auroras |
+Como unidad de presión, una **atmósfera** es la del aire a nivel del mar: $1\ \text{atm}=101\,325\ \text{Pa}=760\ \text{mmHg}$.
+? Qué es el efecto invernadero ; Capas de la Tierra
 # por que hay terremotos en japon; por que hay tantos terremotos en japon; por que japon tiene terremotos; terremotos en japon; volcanes en japon | bordes
 Porque Japón está donde se juntan **cuatro placas**. La del Pacífico y la de Filipinas se hunden bajo las otras dos: es **subducción**.
 - **Terremotos**: las placas se atascan, acumulan tensión y la sueltan de golpe. El de 2011, de magnitud 9, levantó un gran tsunami.
@@ -10009,6 +10034,7 @@ Guernica; El Guernica | Pablo Picasso | 1937 | pintura; está en el Museo Reina 
 Las señoritas de Avignon; Señoritas de Avignon | Pablo Picasso | 1907 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave
 La persistencia de la memoria; Los relojes blandos | Salvador Dalí | 1931 | pintura; está en el MoMA, Nueva York | arte/dada-surrealismo
 Fuente; La fuente; El urinario | Marcel Duchamp | 1917 | *ready-made* | arte/dada-surrealismo
+David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista
 Moisés; El Moisés | Miguel Ángel | hacia 1513-1515 | escultura; está en San Pietro in Vincoli, Roma | arte/escultura-renacentista
 La Piedad; Piedad; La Pietà | Miguel Ángel | 1498-1499 | escultura; está en San Pedro del Vaticano | arte/escultura-renacentista
 Capilla Sixtina; La Capilla Sixtina; El juicio final | Miguel Ángel | bóveda, 1508-1512; *Juicio final*, 1536-1541 | frescos; están en el Vaticano | arte/gran-pintura
