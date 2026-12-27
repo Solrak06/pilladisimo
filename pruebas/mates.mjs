@@ -96,6 +96,8 @@ para que valor de m son paralelos los planos x+my+2z=1 y 2x+4y+4z=3 => m=2
 para que valores de a tiene inversa la matriz a 1;4 a => -2 & 2
 discute el sistema x+λy=1, λx+y=1 segun λ => \\lambda =-1 & \\lambda =1
 A=(0 1;-1 0) halla A^2026 => A^{2026}=A^{2}`.split('\n')) { const [q, e] = l.split(' => '), h = pide(q); if (h) for (const x of e.split(' & ')) if (!h.replace(/\s+/g, ' ').includes(x) && !llano(h).includes(x)) di(q, 'no lleva', x, '|', llano(h).slice(-240)); }
+// programación lineal: el dibujo sale cuando la región está cerrada, y si faltan x ≥ 0 e y ≥ 0 se añaden y se dice
+for (const [q, v, d] of [['maximizar 5x + 8y con x + y <= 100, y <= 40', '620', 1], ['maximizar 30x+12y con 4x+2y<=40, y<=15', '300', 1], ['maximizar 30x+12y con 4x+2y<=40, y<=15, x>=0, y>=0', '300', 1], ['minimizar 2x+3y con x+y>=4, x<=6, y<=5, x>=0, y>=0', '8', 1], ['minimizar 2x+3y con x+y>=4, x>=0, y>=0', '8', 0]]) { n++; const x = M.responde(q, q, H); if (!x || !new RegExp(`(?:máximo|mínimo) es <b>\\$${v}\\$`).test(x.h) || !!x.esc !== !!d) di('programación lineal', q, x && llano(x.h).slice(0, 300), x && x.esc); }
 // lo que no es de aquí se deja pasar
 for (const q of ['que es un plano', 'planos de una pelicula', 'distancia entre Madrid y Barcelona', 'recta tangente a x^2 en x=1', 'el 30% de la poblacion vive en ciudades y el 20% en pueblos', 'derivada de x^2', 'producto vectorial de (1,2,3) y (4,5,6)', 'causas de la guerra civil', 'maximo de audiencia en 2020']) { n++; const x = M.responde(q, '', H); if (x) di('no era de aquí', q, llano(x.h).slice(0, 100)); }
 console.log(`${n} problemas, ${mal} mal`); if (!mal) console.log('BIEN'); process.exit(mal ? 1 : 0);

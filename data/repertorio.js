@@ -1999,6 +1999,9 @@ Se corrige con una lente **divergente** (potencia negativa), que separa un poco 
 # como se corrige la hipermetropia; correccion de la hipermetropia; que es la hipermetropia; hipermetropia; lente para la hipermetropia; que lente corrige la hipermetropia | ojo-espejos
 La **hipermetropía** es ver mal **de cerca**: el ojo es corto o converge poco, y la imagen se formaría **detrás** de la retina.
 Se corrige con una lente **convergente** (potencia positiva), que junta los rayos antes de entrar.
+# distancia focal del ojo; cuantas dioptrias tiene el ojo; potencia del ojo; dioptrias del ojo; que potencia tiene el ojo humano; acomodacion del ojo | ojo-espejos
+El ojo relajado tiene unas **60 dioptrías**. La córnea pone unos dos tercios y el cristalino, el resto. Su focal, si estuviera en el aire, sería de unos **17 mm**, $\frac1{60}$ de metro. Por dentro está lleno de un líquido parecido al agua, y la imagen se forma algo más lejos, a unos **22 mm**: en la retina.
+Para mirar de cerca, el cristalino se abomba y la potencia sube. Es la **acomodación**.
 # como se corrige la presbicia; correccion de la presbicia; que es la presbicia; presbicia; vista cansada; que es la vista cansada | ojo-espejos
 La **presbicia**, o vista cansada, llega con la edad: el cristalino pierde flexibilidad y ya no enfoca **de cerca**. Se corrige con lentes **convergentes** para leer.
 # como se corrige el astigmatismo; correccion del astigmatismo; que es el astigmatismo; astigmatismo | ojo-espejos
@@ -2165,6 +2168,10 @@ $E=\gamma\,m\,c^2$; en reposo, $E_0=m\,c^2$. A velocidades normales $\gamma$ val
 | Se mide en | Kilogramos | Newtons |
 | ¿Cambia de sitio en sitio? | No | Sí: depende de $g$ |
 $P=m\,g$. Alguien de 60 kg pesa 588 N en la Tierra y unos 97 N en la Luna, y sigue teniendo 60 kg.
+# densidad del nucleo; densidad del nucleo atomico; densidad nuclear; densidad de la materia nuclear; por que todos los nucleos tienen la misma densidad | fisica-nuclear
+Todos los núcleos tienen casi la misma densidad: unos **2,3·10¹⁷ kg/m³**. El radio es $r=r_0\,A^{1/3}$, con $r_0=1{,}2\cdot10^{-15}$ m, así que el volumen crece igual que la masa:
+$\rho=\dfrac{A\cdot1{,}66\cdot10^{-27}}{\frac43\pi\,r_0^3\,A}$
+La $A$ se va de arriba y de abajo. Un terrón de azúcar hecho de materia nuclear pesaría unos 230 millones de toneladas.
 # diferencia entre fision y fusion; fision y fusion nuclear; fision nuclear; fusion nuclear | fisica-nuclear
 | | Fisión | Fusión |
 | Qué pasa | Un núcleo grande se parte | Dos núcleos pequeños se juntan |
