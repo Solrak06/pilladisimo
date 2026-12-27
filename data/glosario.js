@@ -6,12 +6,12 @@ window.GLOSARIO = String.raw`
 interrogativa indirecta; oración interrogativa indirecta; interrogativas indirectas | sintaxis | Una pregunta metida dentro de otra oración, sin signos: «No sé **si vendrá**», «Dime **quién es**». Es una subordinada sustantiva.
 modalidad oracional; modalidad; modalidades oracionales; actitud del hablante; oración enunciativa; oración interrogativa; oración exclamativa; oración imperativa; oración exhortativa; oración desiderativa; oración dubitativa | sintaxis | La actitud de quien habla, que da el tipo de oración: **enunciativa** («Llueve»), **interrogativa** («¿Llueve?»), **exclamativa** («¡Cómo llueve!»), **imperativa** o exhortativa («Entra»), **desiderativa**, un deseo («Ojalá llueva»), o **dubitativa** («Quizá llueva»).
 núcleo; núcleo de un sintagma; núcleo del sujeto; núcleo del predicado | sintaxis | La palabra principal de un grupo, la que manda y no se puede quitar. En *el perro de Ana*, *perro*. Le da el nombre: si es un nombre, el grupo es **nominal**; si es un verbo, **verbal**.
-voz; voz del verbo | sintaxis | Dice si el sujeto hace la acción o la recibe. **Activa**: *Ana abre la puerta*. **Pasiva**: *la puerta es abierta por Ana*.
+voz; voz del verbo | sintaxis | La forma del verbo que dice cómo se mira la acción: desde quien la hace o desde quien la recibe. **Activa**: *Ana abre la puerta*. **Pasiva**: *la puerta es abierta por Ana*.
 modo; modo verbal; modos verbales; modos del verbo | morfologia | Cómo presenta quien habla lo que dice. Como un hecho, **indicativo**: *viene*. Como un deseo o una duda, **subjuntivo**: *venga*. Como una orden, **imperativo**: *ven*.
 ritmo; ritmo de un poema; métrica | generacion-27 | **Métrica**: cómo se miden los versos, contando sílabas, y cómo se agrupan en estrofas. **Ritmo**: el efecto de repetir a distancias parecidas acentos, pausas, rimas o palabras.
 se reflexivo; reflexivo | gramaticalidad | El de una acción que vuelve sobre quien la hace: «Ana se peina». Prueba: admite «a sí misma». Hace de complemento directo («se peina») o, si ya hay uno, indirecto («se peina el pelo»).
 literatura medieval | generos-discursivos | La de la Edad Media, hasta el siglo XV: el *Cantar de mio Cid*, Gonzalo de Berceo, el *Libro de buen amor*, *El conde Lucanor*, las *Coplas* de Jorge Manrique y, ya en 1499, *La Celestina*. Se estudia antes de 2.º de Bachillerato.
-literatura en democracia; literatura de la democracia; literatura actual | novela-hoy | La que se escribe desde 1975, sin censura. Hay de todo a la vez: vuelve el gusto por **contar una historia**, con novela policiaca, histórica y de la memoria, y cada autor va por su lado.
+literatura en democracia; literatura de la democracia; literatura actual | novela-hoy | La que se escribe desde 1975. La censura desaparece en los años siguientes. Hay de todo a la vez: vuelve el gusto por **contar una historia**, con novela policiaca, histórica y de la memoria, y cada autor va por su lado.
 fonología; fonema; fonemas; fonética | acentos | **Fonema**: cada sonido que distingue palabras, como /p/ y /b/ en «pata» y «bata». La **fonología** estudia los fonemas; la **fonética**, cómo se pronuncian de verdad según el sitio y la persona.
 alófono | acentos | Cada manera de pronunciar un mismo fonema sin que cambie el significado. La *d* de «dedo» suena distinta la primera vez que la segunda, y sigue siendo /d/.
 prosa | generos-discursivos | La forma normal de escribir: renglones seguidos, sin medida ni rima. Una novela, una noticia y esta respuesta están en prosa.
@@ -64,7 +64,7 @@ familia léxica | lexico | Palabras que comparten la raíz: mar, marino, marea, 
 sinonimia | lexico | Relación entre palabras distintas que significan lo mismo o casi: «empezar» y «comenzar».
 antonimia | lexico | Relación entre palabras de significado opuesto: «alto» y «bajo», «vivo» y «muerto».
 polisemia | lexico | Una sola palabra con varios significados que vienen del mismo origen: la «hoja» del árbol y la del cuaderno.
-homonimia | lexico | Dos palabras de origen distinto que han acabado escribiéndose igual: el «vino» que se bebe y «vino» de venir.
+homonimia | lexico | Dos palabras de origen distinto que han acabado sonando igual: el «vino» que se bebe y «vino» de venir. Si además se escriben igual, son **homógrafas**; si no, solo **homófonas**: «vaca» y «baca».
 paronimia; parónimos | errores-frecuentes | Parecido entre dos palabras que se confunden: «infringir» una norma e «infligir» un castigo.
 denotación | origen-palabras | El significado objetivo de una palabra, el del diccionario.
 connotación | origen-palabras | Lo que una palabra sugiere además de lo que significa: «hogar» suena más cálido que «vivienda».
@@ -141,7 +141,7 @@ poesía pura | generacion-27 | La que quita lo anecdótico y lo sentimental para
 Generación del 27 | generacion-27 | Poetas que unen tradición y vanguardia: Lorca, Alberti, Cernuda, Salinas, Guillén, Aleixandre. Se llaman así por el homenaje a Góngora de 1927.
 Sinsombrero | generacion-27 | Las artistas y escritoras de la época del 27, como María Teresa León, Concha Méndez, Ernestina de Champourcin o Maruja Mallo.
 tremendismo | lit-posguerra | Novela de los años cuarenta que muestra lo más duro y violento. Su modelo es *La familia de Pascual Duarte*, de Cela.
-realismo social; literatura social | lit-posguerra | La literatura de los años cincuenta que denuncia la desigualdad con un personaje colectivo y un narrador que casi no opina.
+realismo social; literatura social | lit-posguerra | La literatura de los años cincuenta que denuncia la desigualdad. Su novela suele tener un personaje colectivo y un narrador que casi no opina.
 poesía desarraigada | poesia-posguerra | La de quienes ven un mundo roto y lo dicen con angustia, como Dámaso Alonso en *Hijos de la ira*.
 poesía arraigada | poesia-posguerra | La de los poetas de posguerra que ven un mundo en orden, con fe y formas clásicas, como Luis Rosales.
 posibilismo | teatro-posguerra | La postura de Buero Vallejo: escribir de modo que la censura lo deje pasar y aun así diga algo.
@@ -154,21 +154,21 @@ símil; comparación | origen-palabras | Comparar dos cosas con «como» u otra 
 personificación; prosopopeya | origen-palabras | Dar rasgos humanos a lo que no lo es: «el viento se queja».
 hipérbaton | generacion-27 | Cambiar el orden normal de la frase: «Del salón en el ángulo oscuro».
 oxímoron | origen-palabras | Juntar dos palabras que se contradicen: «música callada».
-verbo | sintaxis | El **verbo** dice acción, proceso o estado, y es el centro del **predicado**, lo que se dice del sujeto. **Nominal**: con *ser, estar* o *parecer* y atributo. **Verbal**: con cualquier otro.
+verbo | sintaxis | El **verbo** dice acción, proceso o estado, y es el centro del **predicado**, lo que se dice del sujeto. **Nominal**: con *ser, estar* o *parecer* y atributo. **Verbal**: con los demás, o con *estar* sin atributo («está en casa»).
 predicado nominal | sintaxis | El que lleva *ser*, *estar* o *parecer* y un **atributo**: «Ana está cansada». Lo que informa es el atributo; el verbo solo une.
-predicado verbal | sintaxis | El que lleva cualquier otro verbo, con sus complementos: «Ana come pan». El núcleo es el verbo.
-predicado | sintaxis | Todo lo que se dice del sujeto. Su núcleo es el verbo. **Nominal**: con *ser, estar* o *parecer* y atributo. **Verbal**: con cualquier otro.
-sujeto paciente; oración pasiva; voz pasiva; voz activa; activa y pasiva | sintaxis | En la **activa**, el sujeto hace la acción: *Dos hombres robaron el cuadro*. En la **pasiva**, el sujeto no hace la acción: la recibe. *El cuadro fue robado por dos hombres*: «el cuadro» es el **sujeto paciente** y «por dos hombres», el complemento agente.
+predicado verbal | sintaxis | El que no lleva atributo: un verbo con sus complementos. «Ana come pan», «Ana está en casa». El núcleo es el verbo.
+predicado | sintaxis | Todo lo que se dice del sujeto. Su núcleo es el verbo. **Nominal**: con *ser, estar* o *parecer* y atributo. **Verbal**: con los demás, o con *estar* sin atributo («está en casa»).
+sujeto paciente; oración pasiva; voz pasiva; voz activa; activa y pasiva | sintaxis | En la **activa**, el sujeto casi siempre hace la acción: *Dos hombres robaron el cuadro*. En la **pasiva**, el sujeto no hace la acción: la recibe. *El cuadro fue robado por dos hombres*: «el cuadro» es el **sujeto paciente** y «por dos hombres», el complemento agente.
 oración yuxtapuesta; yuxtaposición | compuesta | Dos oraciones unidas **sin nexo**, con una coma, un punto y coma o dos puntos: *Llegué tarde; no quedaba nadie*. Con *y, o, pero…* serían coordinadas.
 proposición | compuesta | Cada parte de una oración compuesta que tiene su propio verbo.
-oración compuesta | compuesta | La que tiene más de un verbo conjugado, y por tanto más de una proposición. Pueden ir coordinadas, yuxtapuestas o subordinadas.
+oración compuesta | compuesta | La que tiene más de una proposición, cada una con su verbo. Casi siempre van conjugados; a veces, uno en infinitivo: «Quiero aprobar el examen». Pueden ir coordinadas, yuxtapuestas o subordinadas.
 oración sustantiva; subordinada sustantiva; completiva | compuesta | La que hace de nombre: se cambia por «eso». *Quiero **que vengas*** → *Quiero **eso***. Puede ser sujeto, complemento directo, término de preposición…
 oración adverbial; subordinada adverbial; oración causal; oración final; oración condicional; oración temporal; oración concesiva; oración consecutiva; oración comparativa | compuesta | Las que dicen cuándo, dónde, cómo, por qué o para qué. **Causal** (*porque*), **final** (*para que*), **condicional** (*si*), **concesiva** (*aunque*: un obstáculo que no impide), **consecutiva** (*tan… que*), **comparativa** (*más que*), **temporal** (*cuando*).
 sigla; abreviatura; diferencia entre sigla y acrónimo | formar-palabras | **Sigla**: iniciales (ONG, DNI). **Acrónimo**: sigla que se lee como palabra (ovni) o mezcla de dos (informática). **Abreviatura**: escrita corta, leída entera (Sr.).
 préstamo; préstamo lingüístico | origen-palabras | Palabras que vienen de otra lengua. **Préstamo adaptado**: *fútbol*. **Extranjerismo crudo**: *software*, en cursiva. **Calco**: se traduce la idea, *baloncesto*. **Arabismos**: *aceite, almohada*. **Galicismos**, del francés: *garaje*.
 arabismo | origen-palabras | Palabra que el español tomó del árabe. Muchas empiezan por *al-* o *a-*, que era el artículo: *almohada, aceite, azúcar, alcalde*.
 galicismo | origen-palabras | Palabra que el español tomó del francés: *garaje*, *menú*, *chef*.
-calco; calco semántico | origen-palabras | Traducir la idea de una palabra extranjera en vez de tomarla tal cual: *basketball* da «baloncesto»; *skyscraper*, «rascacielos».
+calco; calco semántico | origen-palabras | Traducir una palabra extranjera en vez de tomarla tal cual: *basketball* da «baloncesto»; *skyscraper*, «rascacielos». **Calco semántico**: dar a una palabra propia el significado de la extranjera, como «ratón» para el del ordenador.
 anglicismo | origen-palabras | Palabra que viene del inglés, como «fútbol» o «marketing».
 hiperonimia; hiponimia | lexico | **Hiperónimo**: el general (*flor*). **Hipónimo**: el concreto (*rosa*). **Campo semántico**: palabras de un mismo tema y categoría (*silla, mesa*). **Familia léxica**: con la misma raíz (*flor, florero*).
 campo léxico | lexico | Palabras de cualquier clase que hablan de un mismo asunto: *médico, curar, enfermo, hospital*. En el campo semántico son todas de la misma clase y comparten significado: *silla, sofá, banco*.
@@ -180,21 +180,21 @@ ensayo; diferencia entre exposición y argumentación | texto-argumentativo | **
 texto expositivo | texto-argumentativo | El que explica algo para que se entienda, sin opinar: un manual, una enciclopedia.
 texto argumentativo | texto-argumentativo | El que defiende una idea, la **tesis**, con razones para convencer a quien lee. El artículo de opinión, por ejemplo.
 estructura de un texto; estructura | estructura-argumentos | **Deductiva** o analizante: la tesis va al principio. **Inductiva** o sintetizante: al final. **Encuadrada**: al principio y al final. **Paralela**: varias ideas del mismo peso.
-tipos de argumentos; argumento de ejemplo; argumento de datos; contraargumento; argumento de causa | estructura-argumentos | De **autoridad**: lo dice un experto. De **datos**. De **ejemplo**. De **analogía**: se parece a otro caso. De **causa y efecto**. De **experiencia personal**. **Contraargumento**: adelantarse a la razón contraria para rebatirla.
+tipos de argumentos; argumento de ejemplo; argumento de datos; contraargumento; argumento de causa | estructura-argumentos | De **autoridad**: lo dice un experto. De **datos**. De **ejemplo**. De **analogía**: se parece a otro caso. De **causa y efecto**. De **experiencia personal**. **Contraargumento**: la razón contraria; quien escribe la adelanta para rebatirla.
 argumento de analogía | estructura-argumentos | Defender una idea comparándola con otro caso parecido y conocido: «Prohibir los móviles sería como prohibir los relojes».
 tema; resumen; diferencia entre tema y resumen | comentario-texto | **Tema**: de qué va, en una frase corta sin verbo conjugado («La defensa de la lectura»). **Resumen**: lo esencial con tus palabras, en pocas líneas, sin copiar ni opinar.
 cómo hacer un resumen | comentario-texto | Lee dos veces, busca la idea de cada párrafo y escríbelas unidas con tus palabras, sin opinar ni copiar. Una cuarta parte del texto es buena medida.
 comentario de texto | comentario-texto | El ejercicio de la PAU en que se explica un texto: de qué trata, qué defiende, cómo está organizado y qué opinas tú, con razones.
 carta al director; reportaje; noticia; texto periodístico | medios | **Informativos**: noticia, reportaje, entrevista. **De opinión**: **editorial** (opina el periódico y no se firma), **artículo**, **columna** (siempre el mismo autor y sitio), carta al director. **Mixtos**: crónica y crítica.
 artículo de opinión | medios | Texto de prensa firmado en el que alguien da su punto de vista sobre un tema de actualidad y lo defiende con argumentos.
-géneros periodísticos | medios | Las clases de texto de un periódico: informativos (noticia, reportaje), de opinión (editorial, columna, artículo) y mixtos (crónica, crítica, entrevista).
-triptongo; adiptongo | tildes | Tres vocales en una sílaba, con la abierta en medio: *lim-piáis*, *buey*.
+géneros periodísticos | medios | Las clases de texto de un periódico: informativos (noticia, reportaje, entrevista), de opinión (editorial, columna, artículo) y mixtos (crónica, crítica).
+triptongo | tildes | Tres vocales en una sílaba, con la abierta en medio: *lim-piáis*, *buey*.
 leísmo, laísmo y loísmo | errores-frecuentes | Cambiar los pronombres. **Laísmo**: *la dije* por *le dije*. **Loísmo**: *lo di un golpe* por *le di*. **Leísmo**: *le vi* por *lo vi*; se admite solo con un hombre en singular.
 loísmo | errores-frecuentes | Usar *lo* donde toca *le*, como complemento indirecto: *lo di un golpe* por *le di un golpe*. No se admite en la lengua culta.
 andaluz; canario; español de América | variedades | **Andaluz**: aspira o pierde la *-s*, seseo o ceceo según la zona, *ustedes* por *vosotros* en el oeste. **Canario**: seseo y *ustedes*. **Español de América**: seseo general, *ustedes*, y en varios países **voseo**: *vos tenés*.
 dialectos meridionales | variedades | Las hablas del sur: andaluz, extremeño, murciano y canario. Comparten la «s» aspirada y la pérdida de consonantes finales.
 extremeño; murciano | variedades | Hablas de paso, entre las del norte y las del sur: mezclan rasgos del leonés o del aragonés con otros del andaluz.
-plurilingüismo | variedades | Las que comparten oficialidad con el castellano en su comunidad: catalán (y valenciano), gallego, euskera, y aranés en Cataluña. **Bilingüismo**: usar dos lenguas. **Diglosia**: una con más prestigio que la otra.
+plurilingüismo | variedades | Que en un territorio convivan varias lenguas. En España hay **lenguas cooficiales**, que comparten oficialidad con el castellano en su comunidad: catalán (y valenciano), gallego, euskera, y aranés en Cataluña. **Bilingüismo**: usar dos lenguas. **Diglosia**: una con más prestigio que la otra.
 lenguas de España | variedades | Castellano, en todo el país, y catalán (o valenciano), gallego y euskera en sus territorios. También se hablan aranés, asturleonés y aragonés.
 lenguas cooficiales; lengua cooficial | variedades | Las que son oficiales junto al castellano en su comunidad: catalán, valenciano, gallego y euskera, además del aranés en Cataluña.
 sociolecto; variedades de la lengua; variedad diastrática; jerga | variedades | **Diatópicas**: por el lugar (dialectos). **Diastráticas**: por el grupo social (sociolectos, jergas). **Diafásicas**: por la situación (registros). **Idiolecto**: la manera de hablar de una persona.
@@ -218,7 +218,7 @@ Jorge Guillén; Cántico | generacion-27 | Poeta vallisoletano del 27 (1893-1984
 Vicente Aleixandre; Aleixandre; La destrucción o el amor | generacion-27 | Poeta sevillano del 27 (1898-1984). Versos largos de imagen surrealista: *La destrucción o el amor* (1935). Se quedó en España después de la guerra. Nobel en 1977.
 Dámaso Alonso; Hijos de la ira | generacion-27 | Poeta y filólogo madrileño del 27 (1898-1990). *Hijos de la ira* (1944) es el grito de la poesía **desarraigada** de posguerra. Dirigió la Real Academia Española.
 Gerardo Diego | generacion-27 | Poeta santanderino del 27 (1896-1987). Escribió a la vez poesía de vanguardia y sonetos clásicos, como «El ciprés de Silos». Su antología de 1932 presentó al grupo.
-las Sinsombrero; Concha Méndez; María Teresa León; Ernestina de Champourcin | generacion-27 | Las mujeres del 27, que se quitaron el sombrero en la Puerta del Sol. **Concha Méndez** y **Ernestina de Champourcin**, poetas; **María Teresa León**, *Memoria de la melancolía*; **Rosa Chacel**, novelista; **Zambrano**, filósofa; **Maruja Mallo**, pintora.
+las Sinsombrero; Concha Méndez; María Teresa León; Ernestina de Champourcin | generacion-27 | Las mujeres del 27. El nombre viene del día en que Maruja Mallo y Margarita Manso, con Lorca y Dalí, se quitaron el sombrero en la Puerta del Sol. **Concha Méndez** y **Ernestina de Champourcin**, poetas; **María Teresa León**, *Memoria de la melancolía*; **Rosa Chacel**, novelista; **Zambrano**, filósofa; **Maruja Mallo**, pintora.
 Rosa Chacel | generacion-27 | Novelista del 27 (1898-1994), de Valladolid. *Memorias de Leticia Valle*, *Barrio de Maravillas*. Vivió exiliada en Brasil y Argentina.
 María Zambrano | generacion-27 | Filósofa (1904-1991), discípula de Ortega. Une la razón y la poesía en la **razón poética**. Vivió exiliada hasta 1984 y fue la primera mujer con el Premio Cervantes, en 1988.
 Maruja Mallo | generacion-27 | Pintora del 27 (1902-1995), de Viveiro. Sus *Verbenas* mezclan la fiesta popular y la vanguardia. Es una de las Sinsombrero.
@@ -259,7 +259,7 @@ Leopoldo María Panero | poesia-posguerra | Poeta madrileño nacido en 1948, el 
 Ana Rossetti | poesia-posguerra | Poeta de San Fernando (Cádiz), nacida en 1950. *Los devaneos de Erato* (1980) pone el deseo en boca de una mujer, con un lenguaje rico y sensual.
 Pere Gimferrer; Gimferrer | poesia-posguerra | Poeta de Barcelona, nacido en 1945, el más conocido de los novísimos. *Arde el mar* (1966) llena el poema de cine, arte y ciudades lejanas. Después escribió también en catalán.
 Federico García Lorca; García Lorca; Lorca; Romancero gitano; Poeta en Nueva York; Bodas de sangre; Yerma | lit-teatro-xx | Poeta y dramaturgo granadino (1898-1936). En poesía une lo popular y la vanguardia: *Romancero gitano* (1928) y *Poeta en Nueva York*. En teatro enfrenta el deseo y la autoridad: *Bodas de sangre*, *Yerma* y *La casa de Bernarda Alba*. Lo asesinaron al empezar la guerra.
-La casa de Bernarda Alba; Bernarda Alba | lit-teatro-xx | Drama de Lorca, de 1936, que se estrenó en Buenos Aires en 1945. Bernarda impone ocho años de luto a sus cinco hijas; Adela, la menor, se rebela y acaba muerta. La primera y la última palabra de Bernarda es «Silencio».
+La casa de Bernarda Alba; Bernarda Alba | lit-teatro-xx | Drama de Lorca, de 1936, que se estrenó en Buenos Aires en 1945. Bernarda impone ocho años de luto a sus cinco hijas; Adela, la menor, se rebela y acaba muerta. Bernarda empieza y acaba diciendo «Silencio».
 Ramón María del Valle-Inclán; Valle-Inclán; Luces de bohemia | machado-valle | Escritor gallego (1866-1936). Empezó en el Modernismo, con las *Sonatas*, y llegó al esperpento: deformar la realidad para criticarla. *Luces de bohemia* (1920, completa en 1924) sigue a Max Estrella, poeta ciego, en su última noche por Madrid.
 Max Estrella | machado-valle | El poeta ciego de *Luces de bohemia*, de Valle-Inclán. Recorre Madrid en su última noche con don Latino y define el **esperpento**: los héroes clásicos en los espejos cóncavos.
 Antonio Buero Vallejo; Buero Vallejo; Buero; Historia de una escalera; La fundación | teatro-posguerra | Dramaturgo (1916-2000) que devolvió la vida real al escenario. *Historia de una escalera* (1949): tres generaciones que no salen de la misma escalera. En *La fundación* (1974) el público ve lo que cree ver el protagonista, y es una cárcel.
@@ -287,7 +287,7 @@ Isabel Allende | novela-hoy | Novelista chilena (1942). *La casa de los espírit
 César Vallejo | novela-hoy | Poeta peruano (1892-1938). *Trilce* (1922) rompe el idioma; *Poemas humanos* habla del dolor y de la solidaridad.
 Trilce | novela-hoy | Libro de poemas de **César Vallejo**, de 1922: la vanguardia más radical en español, con palabras inventadas y sintaxis rota para hablar del dolor.
 Octavio Paz | novela-hoy | Poeta y ensayista mexicano (1914-1998), Nobel en 1990. *El laberinto de la soledad* piensa qué es ser mexicano; *Piedra de sol* es un poema que acaba como empieza.
-Gabriela Mistral | novela-hoy | Poeta chilena (1889-1957), primera persona de América Latina con el Nobel, en 1945. Escribe sobre el dolor, la maternidad y la infancia.
+Gabriela Mistral | novela-hoy | Poeta chilena (1889-1957), primera persona de América Latina con el Nobel de Literatura, en 1945. Escribe sobre el dolor, la maternidad y la infancia.
 antítesis; paradoja; diferencia entre antítesis y paradoja | lit-realismo | **Antítesis**: dos ideas contrarias juntas («lloran los justos y gozan los culpables»). **Paradoja**: parece imposible y es verdad («vivo sin vivir en mí»). **Oxímoron**: choque en dos palabras («silencio atronador»).
 ironía; animalización; cosificación | lit-realismo | **Ironía**: decir lo contrario de lo que se piensa. **Hipérbole**: exagerar. **Personificación** o prosopopeya: dar rasgos humanos a lo que no lo es. **Animalización** y **cosificación**: volver animal o cosa a una persona, como en el esperpento.
 sinécdoque | vanguardias | Nombrar algo por una parte suya: *mil cabezas de ganado*, por mil animales. O al revés, el todo por la parte.
@@ -404,7 +404,7 @@ repoblación | reinos-cristianos | Ocupar y poner a trabajar las tierras conquis
 Reyes Católicos | monarquia-hispanica | Isabel de Castilla y Fernando de Aragón. Unieron dos coronas que conservaron sus leyes por separado, tomaron Granada y financiaron a Colón.
 Inquisición | monarquia-hispanica | Tribunal que perseguía la herejía. Los Reyes Católicos lo implantaron en Castilla en 1478, y duró hasta el siglo XIX.
 Tratado de Tordesillas | monarquia-hispanica | El reparto de las tierras por descubrir entre Castilla y Portugal, en 1494.
-Comunidades; comuneros; guerra de las Comunidades | austrias-mayores | La revuelta de las ciudades castellanas contra Carlos I, entre 1520 y 1521. Acabó con la derrota de Villalar.
+Comunidades; comuneros; guerra de las Comunidades | austrias-mayores | La revuelta de las ciudades castellanas contra Carlos I, desde 1520. La derrota decisiva fue Villalar, en abril de 1521; Toledo aguantó hasta 1522.
 Germanías | austrias-mayores | La revuelta de los artesanos de Valencia y Mallorca contra los nobles, en tiempos de Carlos I.
 mita | austrias-mayores | Trabajo obligatorio y por turnos de los indígenas, sobre todo en las minas de Potosí.
 encomienda | austrias-mayores | Grupo de indígenas que se confiaba a un español. Le daban trabajo o tributos a cambio de protección y evangelización.
@@ -449,7 +449,7 @@ Primera República | sexenio | El régimen de febrero de 1873 a 1874. Tuvo cuatr
 cantonalismo | sexenio | El levantamiento de 1873 de quienes querían una república federal hecha desde abajo. Cartagena fue el cantón que más resistió.
 Restauración | restauracion | El periodo que empieza con la vuelta de los Borbones, a fin de 1874. Su sistema de partidos duró hasta 1923.
 Cánovas; Cánovas del Castillo | restauracion | El político conservador que diseñó la Restauración, la Constitución de 1876 y el turno de partidos. Lo asesinó un anarquista en 1897.
-Sagasta | restauracion | El jefe del Partido Liberal, que se alternaba con Cánovas. Con él llegaron la ley de asociaciones y el sufragio universal masculino, en 1890.
+Sagasta | restauracion | El jefe del Partido Liberal, que se alternaba con Cánovas. Con él llegaron la ley de asociaciones, en 1887, y el sufragio universal masculino, en 1890.
 turnismo; turno pacífico; turno de partidos | restauracion | El reparto del poder entre conservadores y liberales en la Restauración. Primero se cambiaba de Gobierno y después se fabricaban las elecciones.
 caciquismo; cacique | restauracion | El control del voto por personas poderosas de cada comarca, que daban favores o presionaban.
 encasillado | restauracion | La lista de quién iba a ganar en cada distrito, que se preparaba en Madrid antes de votar.
@@ -486,21 +486,21 @@ Comité de No Intervención | guerra-civil | El acuerdo europeo para no dar arma
 batalla del Ebro | fases-guerra | La más larga y sangrienta de la guerra, de julio a noviembre de 1938. Dejó a la República sin fuerzas.
 colectivizaciones | retaguardias | Fábricas y tierras que pasaron a manos de sus trabajadores en la zona republicana, sobre todo con la CNT.
 franquismo; Franco; dictadura de Franco; dictadura franquista | franquismo | La dictadura de Franco, de 1939 a 1975: un solo jefe, un solo partido, sin derechos políticos.
-Movimiento Nacional; FET y de las JONS | franquismo | El partido único del franquismo, creado en 1937 al unir a la fuerza falangistas y carlistas.
+Movimiento Nacional; FET y de las JONS | franquismo | **FET y de las JONS** es el partido único del franquismo, creado en 1937 al unir a la fuerza falangistas y carlistas. Con el tiempo se llama **Movimiento Nacional** a ese partido y a todo lo que cuelga de él: sindicato, prensa, organizaciones.
 Leyes Fundamentales | franquismo | El conjunto de normas que hacía de constitución sin serlo durante el franquismo.
 nacionalcatolicismo | franquismo | La unión de la Iglesia y el Estado franquista: la moral católica era ley y se enseñaba en la escuela.
 autarquía | economia-franquismo | La política económica de los años cuarenta: producirlo todo dentro y apenas comerciar. Trajo hambre y mercado negro.
 estraperlo | economia-franquismo | El mercado negro de la posguerra. El nombre viene de un escándalo de juego de 1935.
 Plan de Estabilización; Plan de 1959 | economia-franquismo | Las medidas de 1959 que abrieron la economía al exterior y dieron paso al crecimiento de los sesenta.
 desarrollismo | economia-franquismo | El fuerte crecimiento de los años sesenta, con industria, turismo y dinero de los emigrantes.
-plan Marshall | economia-franquismo | La ayuda de Estados Unidos para reconstruir Europa, desde 1948. España quedó fuera por ser una dictadura.
+plan Marshall | economia-franquismo | La ayuda de Estados Unidos para reconstruir Europa, desde 1948. España quedó fuera: el régimen de Franco había apoyado a Hitler y Mussolini y estaba aislado.
 Contubernio de Múnich | oposicion-franquismo | Como llamó el régimen a la reunión de 1962 en la que opositores de dentro y de fuera pidieron democracia para España.
 proceso 1001 | oposicion-franquismo | El juicio de 1973 contra los dirigentes de Comisiones Obreras.
 Carrero Blanco | oposicion-franquismo | El presidente del Gobierno al que ETA mató en diciembre de 1973. Era quien debía continuar el régimen.
 Transición | transicion | El paso de la dictadura a la democracia, desde la muerte de Franco en 1975 hasta la consolidación de principios de los ochenta.
 Ley para la Reforma Política | transicion | La ley de 1976 que permitió elegir unas Cortes por sufragio universal. La aprobaron las propias Cortes franquistas y un referéndum.
 Adolfo Suárez | transicion | El presidente que dirigió la Transición, de 1976 a 1981, y ganó con la UCD las elecciones de 1977.
-Pactos de la Moncloa | transicion | Los acuerdos de octubre de 1977 entre Gobierno, partidos y agentes sociales para frenar la crisis económica.
+Pactos de la Moncloa | transicion | Los acuerdos de octubre de 1977 entre el Gobierno y los partidos, con apoyo de los sindicatos, para frenar la crisis económica.
 Constitución de 1978 | constitucion-1978 | La vigente: monarquía parlamentaria, Estado social y democrático de derecho y autonomías. Se votó el 6 de diciembre.
 Estado de las autonomías; Estado autonómico | constitucion-1978 | El modelo de la Constitución de 1978: comunidades con parlamento, gobierno y competencias propias.
 23-F; 23F; 23 F; 23 de febrero; 23 de febrero de 1981; golpe del 23-F; golpe de Tejero | democracia | El intento de golpe de Estado del 23 de febrero de 1981, cuando Tejero asaltó el Congreso.
@@ -511,7 +511,7 @@ ley de Memoria Democrática; memoria histórica; memoria democrática | memoria 
 CEE; entrada en Europa | espana-europa-mundo | La Comunidad Económica Europea, hoy Unión Europea. España entró el 1 de enero de 1986, a la vez que Portugal.
 OTAN | espana-europa-mundo | La alianza militar occidental. España entró en 1982 y lo confirmó en el referéndum de 1986.
 ley D'Hondt; ley de D'Hondt; sistema D'Hondt; ley de hondt | transicion | El sistema que reparte los escaños de cada provincia dividiendo los votos de cada partido entre 1, 2, 3… y eligiendo los cocientes más altos.
-fuente primaria | comentario-historia | La hecha en la misma época que se estudia: una carta, una ley, una foto. La secundaria se escribe después.
+fuente primaria | comentario-historia | La que da un testimonio directo de lo que se estudia: una carta, una ley, una foto, unas memorias. La **secundaria** es de quien lo estudia después, como un libro de Historia.
 pueblos prerromanos | raices | Los pueblos de la Península antes de Roma. **Íberos**, en el sur y el este: ciudades, escritura y trato con griegos y fenicios. **Celtas**, en el norte y el oeste: ganado y poblados en alto. **Celtíberos**, en medio, como los de Numancia.
 celtíberos | raices | Los pueblos del centro de la península, con rasgos de celtas y de íberos. **Numancia** resistió a Roma hasta el 133 a. C.
 celtas | raices | Los pueblos del norte y el oeste de la península antes de Roma. Vivían del ganado y en poblados en alto, los castros. En el centro se mezclaron con los íberos: los celtíberos.
@@ -529,7 +529,7 @@ almohades; imperio almohade | al-andalus | Imperio bereber que ocupó el lugar d
 Navas de Tolosa; batalla de las Navas de Tolosa | al-andalus | La batalla de 1212, en Jaén, en la que los reyes de Castilla, Aragón y Navarra vencieron juntos a los almohades. Abrió a los cristianos el valle del Guadalquivir.
 reino nazarí; reino de Granada; nazaríes; conquista de Granada; toma de Granada | al-andalus | El último estado musulmán de la Península (1238-1492). Duró pagando tributos a Castilla. De él queda la Alhambra. Boabdil entregó la ciudad a los Reyes Católicos el 2 de enero de 1492.
 Reconquista | reinos-cristianos | El nombre que se da al avance de los reinos cristianos hacia el sur, entre los siglos VIII y XV. Muchos historiadores lo discuten: no fue una sola guerra ni un plan de ochocientos años.
-Corona de Aragón; Corona de Castilla; diferencia entre Castilla y Aragón | reinos-cristianos | **Castilla**: un solo reino con unas Cortes y un rey fuerte. **Aragón**: unión de territorios (Aragón, Cataluña, Valencia, Mallorca), cada uno con sus leyes y Cortes; el rey tenía que pactar.
+Corona de Aragón; Corona de Castilla; diferencia entre Castilla y Aragón | reinos-cristianos | **Castilla**: varios reinos con unas mismas Cortes y un rey fuerte. **Aragón**: unión de territorios (Aragón, Cataluña, Valencia, Mallorca), cada uno con sus leyes, y los tres primeros con Cortes propias; el rey tenía que pactar.
 Cortes medievales; Cortes; Cortes de León | reinos-cristianos | La reunión del rey con nobleza, clero y ciudades, sobre todo para votar impuestos. Las primeras con representantes de las ciudades, las de **León** en 1188.
 Compromiso de Caspe | reinos-cristianos | El acuerdo de 1412 para elegir rey en la Corona de Aragón, al morir Martín I sin hijos. Nueve representantes eligieron a Fernando de Antequera, de la familia Trastámara.
 expulsión de los judíos; expulsión de los judíos de 1492 | monarquia-hispanica | El decreto de los Reyes Católicos de marzo de 1492: bautizarse o irse. Se fueron decenas de miles, los sefardíes. A los conversos los vigilaba la Inquisición.
@@ -544,14 +544,14 @@ Paz de los Pirineos; Tratado de los Pirineos | austrias-menores | El acuerdo de 
 guerra de los Treinta Años | austrias-menores | La guerra europea de 1618 a 1648, por la religión y por el poder. España lucha junto a los Habsburgo de Viena, y desde 1635 también contra Francia. La cierra la **Paz de Westfalia**.
 Felipe V | borbones | El primer Borbón (1700-1746). Ganó la Guerra de Sucesión y, con los **Decretos de Nueva Planta**, quitó sus leyes propias a los reinos de la Corona de Aragón.
 Carlos III; Carlos III de España | reformismo-ilustrado | Rey de 1759 a 1788, el modelo del **despotismo ilustrado**: reformas desde arriba. Superó el motín de Esquilache (1766), expulsó a los jesuitas (1767), hizo carreteras, colonias en Sierra Morena y libre comercio con América.
-ilustrados españoles; Sociedades Económicas de Amigos del País | reformismo-ilustrado | Los que querían reformar España con la razón y la educación. **Jovellanos** escribió el *Informe sobre la Ley Agraria* (1795), que ya propone poner en venta tierras de la Iglesia y los pueblos. Las **Sociedades Económicas** difundían las novedades.
+ilustrados españoles; Sociedades Económicas de Amigos del País | reformismo-ilustrado | Los que querían reformar España con la razón y la educación. **Jovellanos** escribió el *Informe sobre la Ley Agraria* (1795), que pide vender las tierras comunes de los pueblos y que la Iglesia no acumule más. Las **Sociedades Económicas** difundían las novedades.
 Campomanes | reformismo-ilustrado | Ilustrado y hombre fuerte de Carlos III. Defendió el comercio libre del grano, recortó el poder de la Iglesia y animó a crear las Sociedades Económicas de Amigos del País.
-Jovellanos | reformismo-ilustrado | Ilustrado asturiano (1744-1811), ministro de Carlos IV. En el *Informe sobre la Ley Agraria* (1795) propone poner en venta tierras de la Iglesia y de los pueblos. Goya lo retrató.
+Jovellanos | reformismo-ilustrado | Ilustrado asturiano (1744-1811), ministro de Carlos IV. En el *Informe sobre la Ley Agraria* (1795) pide vender las tierras comunes de los pueblos y que la Iglesia no acumule más. Goya lo retrató.
 Godoy; Manuel Godoy | crisis-antiguo-regimen | El favorito de Carlos IV (1767-1851). Se alió con Napoleón: derrota de **Trafalgar** (1805) y **Tratado de Fontainebleau** (1807), que dejó entrar a las tropas francesas camino de Portugal. Lo tumbó el motín de Aranjuez.
 Carlos IV | crisis-antiguo-regimen | Rey de 1788 a 1808. Dejó el gobierno en manos de **Godoy**. Cedió la corona dos veces: a su hijo, tras el motín de Aranjuez, y a Napoleón, en Bayona.
 Tratado de Fontainebleau | crisis-antiguo-regimen | Acuerdo de octubre de 1807 entre Godoy y Napoleón para repartirse Portugal. Dejó entrar a las tropas francesas en España, y ya no se fueron.
 motín de Aranjuez | crisis-antiguo-regimen | La revuelta de marzo de 1808 que tumbó a Godoy y obligó a Carlos IV a dejar la corona a su hijo, Fernando VII. La animaron nobles y clero contrarios a Godoy.
-José Bonaparte; José I; Estatuto de Bayona; Pepe Botella | crisis-antiguo-regimen | Hermano de Napoleón y rey de España de 1808 a 1813. Quiso reformar con el **Estatuto de Bayona**: suprimir la Inquisición y los derechos señoriales. Lo apoyaron los **afrancesados**; la mayoría no lo aceptó.
+José Bonaparte; José I; Estatuto de Bayona; Pepe Botella | crisis-antiguo-regimen | Hermano de Napoleón y rey de España de 1808 a 1813. Quiso reformar España con el **Estatuto de Bayona**, una carta otorgada. La Inquisición y los derechos señoriales los suprimió el propio Napoleón, en diciembre de 1808. Lo apoyaron los **afrancesados**; la mayoría no lo aceptó.
 Dos de Mayo; 2 de mayo de 1808; levantamiento del Dos de Mayo | crisis-antiguo-regimen | El levantamiento de Madrid contra las tropas de Murat, en 1808. Al día siguiente hubo fusilamientos. Empieza la Guerra de la Independencia.
 guerrilla; guerrillero; guerrilleros | crisis-antiguo-regimen | Grupos pequeños de civiles y soldados que atacan por sorpresa y desaparecen. En la guerra de la Independencia cortaban caminos y correos, y desgastaron a Napoleón.
 el Empecinado; Juan Martín Díez | crisis-antiguo-regimen | Juan Martín Díez, guerrillero (1775-1825) que atacaba a los franceses en el centro de la península. Era liberal, y Fernando VII lo mandó ahorcar.
@@ -585,7 +585,7 @@ Pi i Margall; presidentes de la Primera República | sexenio | Los cuatro presid
 Castelar; Emilio Castelar | sexenio | Cuarto y último presidente de la República de 1873, gran orador. Gobernó con mano dura y sin las Cortes. Al perder una votación, el general Pavía las disolvió, en enero de 1874.
 Salmerón | sexenio | Nicolás Salmerón, tercer presidente de la Primera República, en el verano de 1873. Dimitió por no firmar penas de muerte.
 Figueras | sexenio | Estanislao Figueras, primer presidente de la Primera República, de febrero a junio de 1873. Se marchó a París sin avisar.
-Alfonso XII | restauracion | Hijo de Isabel II, rey de 1875 a 1885. Lo trajo el **pronunciamiento de Sagunto** de Martínez Campos, en diciembre de 1874. Con él se cierran la guerra carlista y la primera de Cuba.
+Alfonso XII | restauracion | Hijo de Isabel II, rey de 1874 a 1885. Lo trajo el **pronunciamiento de Sagunto** de Martínez Campos, en diciembre de 1874; llegó a España en enero de 1875. Con él se cierran la guerra carlista y la primera de Cuba.
 general Pavía; Pavía; Manuel Pavía; golpe de Pavía | sexenio | General (1827-1895) que el 3 de enero de 1874 mandó entrar a la tropa en el Congreso y disolvió las Cortes. Acabó con la República parlamentaria; siguió un gobierno del general Serrano.
 Consejo de Ciento; Consell de Cent | reinos-cristianos | La asamblea que gobernaba la ciudad de Barcelona desde el siglo XIII, con unas cien personas. La suprimieron tras la derrota de 1714.
 Martínez Campos; Arsenio Martínez Campos; pronunciamiento de Sagunto | restauracion | General (1831-1900) que en diciembre de 1874 proclamó rey a Alfonso XII ante sus tropas, en **Sagunto**. En 1878 firmó la Paz de Zanjón, que cerró la guerra de los Diez Años en Cuba.
@@ -598,13 +598,13 @@ Cambó; Francesc Cambó | nacionalismos-98 | Dirigente de la **Lliga Regionalist
 Prat de la Riba | nacionalismos-98 | Político catalanista (1870-1917), autor de *La nacionalitat catalana*. Fue el primer presidente de la **Mancomunitat**, en 1914.
 Pablo Iglesias; UGT | movimiento-obrero | **Pablo Iglesias** (1850-1925), tipógrafo, fundó el **PSOE** en 1879 y su sindicato, la **UGT**, en 1888. Fue el primer diputado socialista, en 1910.
 FAI; Federación Anarquista Ibérica | movimiento-obrero | La organización anarquista más radical, fundada en 1927 dentro del entorno de la CNT. Pesó mucho en las insurrecciones contra la República y en los primeros meses de la guerra.
-anarquismo en España; anarcosindicalismo | movimiento-obrero | El sindicato anarquista, fundado en Barcelona en 1910. Rechaza la política y confía en la huelga general. Fuerte en Cataluña y Andalucía. La **FAI** (1927) es su ala más dura.
+anarquismo en España; anarcosindicalismo | movimiento-obrero | El **anarquismo** rechaza el Estado y los partidos; el **anarcosindicalismo** confía el cambio a los sindicatos y a la huelga general. Su gran sindicato es la **CNT**, fundada en Barcelona en 1910. Fuerte en Cataluña y Andalucía. La **FAI** (1927) es su ala más dura.
 Joaquín Costa; escuela y despensa | nacionalismos-98 | El gran nombre del **regeneracionismo**. En *Oligarquía y caciquismo* (1901) denuncia el sistema de la Restauración. Su lema: «escuela y despensa».
 Paz de París; Tratado de París de 1898 | nacionalismos-98 | El tratado de diciembre de 1898 que cierra la guerra con Estados Unidos. España pierde Cuba, Puerto Rico, Filipinas y Guam.
 José Martí | nacionalismos-98 | Escritor y político cubano (1853-1895). Fundó el Partido Revolucionario Cubano y puso en marcha la guerra de 1895. Murió en ella a las pocas semanas.
 Maine; hundimiento del Maine; el Maine | nacionalismos-98 | El barco de guerra de Estados Unidos que explotó en el puerto de La Habana en febrero de 1898. Culparon a España, que lo negó, y en abril entraron en la guerra.
 guerra de Cuba | nacionalismos-98 | La última empieza en 1895 con el **Grito de Baire** y acaba en 1898, con Estados Unidos dentro. Antes hubo dos: la guerra de los Diez Años (1868-1878) y la Guerra Chiquita (1879-1880).
-Alfonso XIII | alfonso-xiii | Rey de 1902 a 1931. Intervino mucho en política y aceptó la dictadura de Primo de Rivera, lo que le costó el trono: se fue tras las elecciones municipales del 12 de abril de 1931.
+Alfonso XIII | alfonso-xiii | Rey desde que nació, en 1886, hasta 1931; gobernó él desde 1902, cuando acabó la regencia de su madre. Intervino mucho en política y aceptó la dictadura de Primo de Rivera, lo que le costó el trono: se fue tras las elecciones municipales del 12 de abril de 1931.
 ley del candado | alfonso-xiii | Los dos que quisieron reformar el sistema. **Maura**, conservador: la «revolución desde arriba», y cayó por la Semana Trágica (1909). **Canalejas**, liberal: la **ley del candado**, que frenó nuevas órdenes religiosas; lo asesinaron en 1912.
 revolución desde arriba | alfonso-xiii | La idea de **Antonio Maura**: que el propio Gobierno limpie el sistema, sobre todo el caciquismo, antes de que lo haga una revolución desde abajo.
 Canalejas; José Canalejas | alfonso-xiii | Jefe liberal, presidente desde 1910. Frenó nuevas órdenes religiosas con la **ley del candado** y quitó el impuesto de consumos. Un anarquista lo mató en 1912.
@@ -662,7 +662,7 @@ fosas comunes | memoria | Los enterramientos sin nombre de los fusilados en la g
 Comunidad Económica Europea; entrada en la CEE; adhesión de España a la CEE | espana-europa-mundo | Hoy, la Unión Europea. España firmó su entrada en junio de 1985, a la vez que Portugal, y es miembro desde el **1 de enero de 1986**.
 exilio; exilio republicano; exilio de 1939; Mauthausen | franquismo | Casi medio millón de personas cruzó a Francia a comienzos de 1939. Muchas volvieron; otras siguieron a México, donde acogieron a intelectuales, o acabaron en campos nazis, como **Mauthausen**.
 niños de la guerra | franquismo | Los niños que la República mandó fuera para alejarlos de las bombas: a Francia, Bélgica, el Reino Unido, México (los «niños de Morelia») y unos 3000 a la URSS. Muchos de estos no volvieron hasta los años cincuenta, o nunca.
-señorío; mayorazgo; manos muertas | crisis-antiguo-regimen | Palabras del Antiguo Régimen. **Señorío**: tierras donde el noble o la Iglesia cobra y juzga. **Mayorazgo**: bienes que hereda entero el mayor y no se pueden vender. **Manos muertas**: tierras de la Iglesia y los pueblos, fuera del mercado.
+señorío; mayorazgo; manos muertas | crisis-antiguo-regimen | Palabras del Antiguo Régimen. **Señorío**: tierras donde el noble o la Iglesia cobra y juzga. **Mayorazgo**: bienes que hereda enteros el hijo mayor y no se pueden vender. **Manos muertas**: tierras de la Iglesia y los pueblos, fuera del mercado.
 sociedad estamental | crisis-antiguo-regimen | La del Antiguo Régimen: nobleza y clero, con privilegios y sin pagar casi impuestos, y el tercer estado, que los paga. Se nace en un estamento.
 señorío jurisdiccional | crisis-antiguo-regimen | El señorío en que el noble, además de cobrar rentas, juzga y nombra cargos en sus tierras. Lo suprimen las Cortes de Cádiz en 1811.
 proletariado; clase obrera; cuestión social | clases-ciudades | Quienes solo tienen su trabajo y viven de un sueldo. En el XIX, jornadas de doce horas o más, sin seguros, y con niños en las fábricas.
@@ -673,8 +673,8 @@ librecambismo; arancel Figuerola; arancel de 1891 | economia-sociedad-xix | **Li
 Ley de Ferrocarriles; Ley General de Ferrocarriles; ferrocarril en España | industria | La ley de 1855 que lanzó la red, en forma de estrella desde Madrid, con capital francés y un ancho de vía distinto al europeo. La primera línea peninsular, Barcelona-Mataró, es de 1848.
 tartesos; tartesios; Argantonio | raices | **Tartesos**: el Guadalquivir bajo, rico en metales, con el rey Argantonio. **Iberos**: sur y levante, ciudades y escritura, la Dama de Elche. **Celtas**: norte y oeste, castros. **Celtíberos**: en la Meseta, Numancia.
 Dama de Elche | raices | Busto ibero de piedra, de los siglos V o IV a. C., con grandes rodetes a los lados de la cara. Hallado en 1897 y hoy en el Museo Arqueológico Nacional.
-Recaredo | roma-visigodos | Rey visigodo, hijo de Leovigildo. En 589, en el III Concilio de Toledo, se hizo católico, y con él todo el reino.
-III Concilio de Toledo | roma-visigodos | La reunión de obispos y nobles de 589 en la que **Recaredo** cambió el arrianismo por el catolicismo. Acabó con la barrera religiosa entre visigodos e hispanorromanos.
+Recaredo | roma-visigodos | Rey visigodo, hijo de Leovigildo. Se hizo católico hacia 587, y en 589, en el III Concilio de Toledo, lo hizo oficial para todo el reino.
+III Concilio de Toledo | roma-visigodos | La reunión de obispos y nobles de 589 en la que **Recaredo** cambió la religión del reino: del arrianismo al catolicismo. Acabó con la barrera religiosa entre visigodos e hispanorromanos.
 Recesvinto; Liber Iudiciorum | roma-visigodos | **Recesvinto** es el rey visigodo que en 654 dio una sola ley para visigodos e hispanorromanos: el *Liber Iudiciorum*.
 reyes visigodos | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** hace católico al reino en 589, en el III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
 Guadalete; batalla de Guadalete | roma-visigodos | La batalla de 711 en la que Tariq venció a don Rodrigo, el último rey visigodo. Después, los musulmanes ocuparon casi toda la península en pocos años.
@@ -752,7 +752,7 @@ Enrique IV; Enrique IV de Castilla; Juana la Beltraneja | monarquia-hispanica | 
 Hernán Cortés; conquista de México | austrias-mayores | Conquistó el Imperio azteca entre 1519 y 1521, con ayuda de pueblos enemigos de los aztecas, como los tlaxcaltecas.
 Francisco Pizarro; Pizarro; conquista del Perú | austrias-mayores | **Pizarro** conquistó el Imperio inca desde 1532: apresó en Cajamarca a su jefe, **Atahualpa**, y lo mandó matar. Fundó Lima en 1535.
 Atahualpa | austrias-mayores | El último gran jefe del Imperio inca. Pizarro lo apresó en Cajamarca en 1532, cobró un rescate enorme de oro y plata y lo mandó matar en 1533.
-Juan de Padilla; Padilla; Juan Bravo; Francisco Maldonado; María Pacheco | austrias-mayores | **Padilla, Bravo y Maldonado** dirigían a los comuneros. Perdieron en Villalar y los ejecutaron al día siguiente, en abril de 1521. **María Pacheco**, viuda de Padilla, resistió unos meses más en Toledo.
+Juan de Padilla; Padilla; Juan Bravo; Francisco Maldonado; María Pacheco | austrias-mayores | **Padilla, Bravo y Maldonado** dirigían a los comuneros. Perdieron en Villalar y los ejecutaron al día siguiente, en abril de 1521. **María Pacheco**, viuda de Padilla, resistió en Toledo hasta febrero de 1522.
 Miguel Primo de Rivera; general Primo de Rivera | primo-de-rivera | El general que dio un golpe en septiembre de 1923, con el visto bueno de Alfonso XIII, y gobernó como dictador hasta enero de 1930. Murió en París dos meses después. Era el padre de José Antonio.
 Dámaso Berenguer; general Berenguer; Berenguer; dictablanda | primo-de-rivera | El general que gobernó de enero de 1930 a febrero de 1931, entre la dictadura y la República. Prometió volver a la normalidad tan despacio que a su gobierno lo llamaron la **dictablanda**.
 Joaquín Ruiz-Giménez; Ruiz-Giménez; Cuadernos para el Diálogo | oposicion-franquismo | Ministro de Educación de Franco hasta 1956, cuando las protestas de los estudiantes le costaron el cargo. Después pasó a la oposición, fundó la revista *Cuadernos para el Diálogo* y fue el primer Defensor del Pueblo.
@@ -1562,7 +1562,7 @@ mitosis | division | División del núcleo que da dos iguales. Sirve para crecer
 citocinesis | division | El reparto del citoplasma. En animales, por estrangulamiento; en plantas, con un tabique.
 apoptosis | division | La muerte programada de una célula, ordenada y sin inflamación.
 meiosis | meiosis | Dos divisiones seguidas que dan cuatro células con la mitad de cromosomas, y todas distintas. Forma los gametos.
-sobrecruzamiento; recombinación | meiosis | El intercambio de trozos entre cromosomas homólogos, en la profase I. Da combinaciones nuevas.
+sobrecruzamiento; recombinación; crossing over; crossing-over | meiosis | El intercambio de trozos entre cromosomas homólogos, en la profase I. Da combinaciones nuevas.
 haploide | meiosis | Célula con una sola copia de cada cromosoma: n. Son los gametos; en nuestra especie, 23.
 diploide | meiosis | Célula con dos copias de cada cromosoma, una de cada progenitor: 2n. En nuestra especie son 46.
 catabolismo | metabolismo | Las reacciones que rompen moléculas grandes en pequeñas y sueltan energía, como la respiración.
@@ -1610,6 +1610,7 @@ virus | microbiologia | Material genético envuelto en proteínas que solo se mu
 bacteriófago; fago | microbiologia | Virus que ataca a las bacterias. Se pega a su pared, mete dentro el ADN y se multiplica hasta romperla (**ciclo lítico**) o se queda dormido en su cromosoma (**lisogénico**).
 ciclo lítico | microbiologia | Lítico: el virus se multiplica y rompe la célula. Lisogénico: se queda dormido dentro del ADN de la célula.
 ciclo lisogénico | microbiologia | El virus mete su ADN en el de la célula y se queda ahí, copiándose con ella, sin romperla. Puede despertar y pasar al ciclo lítico.
+transcripción inversa; transcriptasa inversa; retrotranscripción | microbiologia | Copiar un ARN en ADN, al revés de lo normal. Lo hace la **transcriptasa inversa**, la enzima de los retrovirus, como el VIH. En el laboratorio sirve para sacar ADN de un ARN mensajero.
 retrovirus | microbiologia | Virus de ARN que se copia en ADN con la transcriptasa inversa y se mete en el genoma. El VIH es uno.
 VIH | microbiologia | El virus de la inmunodeficiencia humana, un **retrovirus** que destruye los linfocitos T cooperadores. Sin ellos las defensas caen y aparece el sida.
 prion | microbiologia | Proteína mal plegada que contagia su forma a otras. Causa el mal de las vacas locas.

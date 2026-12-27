@@ -53,7 +53,7 @@ aero | g | ἀήρ | aire | aeropuerto, aeronave, aeróbic, aerofagia
 agogia, agogo, agog | g | ἄγω | conducir, guiar | pedagogo, demagogo, pedagogía, demagogia
 algia, alg | g | ἄλγος | dolor | nostalgia, neuralgia, analgésico, lumbalgia
 andro, andr | g | ἀνήρ, ἀνδρός | hombre, varón | andrógino, androide, poliandria
-antropo, antrop | g | ἄνθρωπος | ser humano | antropología, filántropo, misántropo, antropófago
+antropo, antrop | g | ἄνθρωπος | ser humano | antropología, filántropo, misántropo, antropófago, filantropía
 arqueo | g | ἀρχαῖος | antiguo | arqueología, arqueólogo
 arquia, arca, arqu | g | ἀρχή | mando, principio | monarquía, oligarquía, anarquía, patriarca, monarca, jerarquía
 astro, aster | g | ἄστρον | estrella | astronomía, astronauta, asterisco, astrología, asteroide
@@ -82,7 +82,7 @@ edro, edr | g | ἕδρα | asiento, cara | poliedro, tetraedro, hexaedro
 etno | g | ἔθνος | pueblo, raza | etnología, etnografía
 etim | g | ἔτυμος | verdadero | etimología
 fago, fagia, fag | g | φαγεῖν | comer | antropófago, bacteriófago, esófago, sarcófago, disfagia
-filo, filia, fil | g | φίλος | amigo, que ama | filosofía, bibliófilo, filántropo, filología, cinéfilo, filarmónico
+filo, filia, fil | g | φίλος | amigo, que ama | filosofía, bibliófilo, filántropo, filantropía, filología, cinéfilo, filarmónico
 fobia, fobo, fob | g | φόβος | miedo | claustrofobia, xenofobia, agorafobia, hidrofobia, xenófobo, acrofobia
 fono, fonia, fon | g | φωνή | voz, sonido | teléfono, sinfonía, micrófono, fonética, eufonía, polifonía, afonía, fonema
 foto, fot | g | φῶς, φωτός | luz | fotografía, fotosíntesis, fotón, fotofobia
