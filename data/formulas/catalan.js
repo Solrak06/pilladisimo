@@ -52,7 +52,7 @@ FORMULAS('catalan', String.raw`
 || *la* | ***la hi*** | ***els la***
 || *els* | ***els hi*** | ***els els***
 || *les* | ***les hi*** | ***els les***
-|| *ho* | ***l'hi*** | ***els ho***
+|| *ho* | ***li ho*** | ***els ho***
 || *en* | ***li'n*** | ***els en***
 # formes-pronom | Formes del pronom feble; em me m' 'm; posicio dels pronoms febles | pronoms-cat
 | davant del verb: ***em, et, es, el, en*** · davant de vocal: ***m', t', s', l', n'***
