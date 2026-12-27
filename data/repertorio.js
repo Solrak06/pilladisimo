@@ -4,6 +4,12 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# que paso en asturias en 1934; octubre de 1934; que paso en octubre de 1934; revolucion de octubre de 1934; causas de la revolucion de asturias; consecuencias de la revolucion de asturias; causas y consecuencias de la revolucion de asturias; revolucion de asturias causas y consecuencias; que paso en cataluna en 1934 | bienio-frente-popular
+- **Causa**: en octubre de 1934 entran tres ministros de la CEDA en el Gobierno. La izquierda teme que acabe con la República, como acababa de pasar en Alemania y Austria.
+- **Qué pasa**: huelga general. En **Cataluña**, Companys proclama el Estado catalán dentro de una República federal; dura unas horas. En **Asturias**, los mineros se levantan, llegan a Oviedo y resisten unas dos semanas.
+- **Cómo acaba**: el Ejército la aplasta con tropas traídas de Marruecos. Hay más de mil muertos y miles de presos.
+- **Consecuencias**: se suspende el Estatuto catalán. Pedir la amnistía de los presos une a la izquierda en el **Frente Popular**, que gana en febrero de 1936.
+? causas de la guerra civil ; reformas del bienio reformista
 # tengo que saberme todas las fechas; hay que saberse todas las fechas; hay que saberse las fechas de historia; tengo que saberme todas las fechas de historia; que fechas hay que saberse de historia; que fechas tengo que saberme | contexto-consecuencias
 No todas. Hacen falta las que **colocan** un tema: cuándo empieza, cuándo acaba y el hecho que lo cambia. Con el siglo y la década bien puestos, un año suelto pesa poco.
 Las que no pueden fallar: **711**, **1492**, **1808**, **1812**, **1833**, **1868**, **1874**, **1898**, **1923**, **1931**, **1936-1939**, **1975** y **1978**.
@@ -434,7 +440,7 @@ España recibe en 1912 un **protectorado** en el norte de Marruecos, y las tribu
 - **1921**: desastre de **Annual**. Abd el-Krim derrota al ejército y mueren unos diez mil soldados. El **expediente Picasso** busca responsables y salpica al rey.
 - **1925**: desembarco de **Alhucemas**, con Francia. En 1927 acaba la guerra.
 Pesó mucho en la política: gastó dinero, enfrentó al ejército con los políticos y ayudó al golpe de Primo de Rivera.
-# baja edad media; que es la baja edad media; alta edad media; diferencia entre alta y baja edad media; etapas de la edad media | reinos-cristianos al-andalus
+# baja edad media; que es la baja edad media; alta edad media; diferencia entre alta y baja edad media; etapas de la edad media; resumen de la edad media; resumen de la edad media en espana; la edad media en espana; edad media en espana; edad media espanola | reinos-cristianos al-andalus
 La **Edad Media** va de la caída de Roma en Occidente (476) hasta finales del siglo XV.
 - **Alta Edad Media**, hasta el siglo XI: en la Península, visigodos y dominio de al-Ándalus.
 - **Plena Edad Media**, siglos XI al XIII: los reinos cristianos crecen hacia el sur.
@@ -534,7 +540,7 @@ Carlos I (1516-1556) quiere un **imperio cristiano** unido bajo su mando. Tiene 
 - **Turcos**: frena su avance hacia Viena (1529) y toma Túnez (1535).
 - **Protestantes** alemanes: gana en Mühlberg (1547), pero en la Paz de Augsburgo (1555) acepta que cada príncipe elija religión.
 Dentro: las **Comunidades** y las **Germanías**. Abdica en 1556: España y Flandes, para Felipe II; el Imperio, para su hermano Fernando.
-# crisis del siglo xvii; crisis del siglo xvii en espana; crisis del xvii; decadencia de los austrias; la crisis de los austrias menores; por que hubo crisis en el siglo xvii; causas de la decadencia espanola | austrias-menores
+# crisis del siglo xvii; crisis del siglo xvii en espana; crisis del xvii; decadencia de los austrias; la crisis de los austrias menores; por que hubo crisis en el siglo xvii; causas de la decadencia espanola; decadencia del imperio espanol; por que cayo el imperio espanol; caida del imperio espanol; causas de la decadencia del imperio espanol; fin del imperio espanol | austrias-menores
 - **Población**: peste, hambre, guerras y la expulsión de los moriscos (1609).
 - **Economía**: llega menos plata, la moneda pierde valor, suben los impuestos y la Hacienda quiebra varias veces.
 - **Política**: gobiernan **validos** y, en **1640**, se rebelan Cataluña y Portugal.
@@ -628,7 +634,7 @@ No confundas: **mozárabe** es el cristiano en tierra musulmana; **mudéjar**, e
 - **Campo**: acequias, norias, arroz, naranjas, berenjenas.
 - **Ciencia y pensamiento**: astronomía, medicina, el cero y las cifras que usamos. **Averroes** comenta a Aristóteles y lo hace llegar a Europa.
 - **Arte**: la mezquita de Córdoba, la Giralda de Sevilla y la Alhambra de Granada.
-# crisis de la baja edad media; crisis bajomedieval; crisis del siglo xiv; peste negra en espana; la peste negra; crisis de los siglos xiv y xv | reinos-cristianos
+# crisis de la baja edad media; crisis bajomedieval; crisis del siglo xiv; peste negra en espana; la peste negra; como afecto la peste negra; como afecto la peste negra a la peninsula; efectos de la peste negra; consecuencias de la peste negra; crisis de los siglos xiv y xv | reinos-cristianos
 En los siglos **XIV y XV**:
 - **Población**: malas cosechas y la **peste negra**, desde 1348.
 - **Economía**: campos vacíos y menos rentas. Los señores aprietan a los campesinos: en Cataluña, revuelta de los **payeses de remensa**.
@@ -862,7 +868,7 @@ En las dos se vende en **subasta** y compra quien ya tenía dinero: la tierra ca
 - Los pueblos perdieron los bienes comunales de los que vivían muchas familias.
 - La Iglesia perdió buena parte de su riqueza, y se vendieron o arruinaron conventos y obras de arte.
 - Se cultivó más tierra, aunque sin mejorar mucho las técnicas.
-# funcionamiento del turno de partidos; como funcionaba el turno; como se amanaban las elecciones | restauracion
+# funcionamiento del turno de partidos; como funcionaba el turno; como funcionaba el turnismo; como funcionaba el turno de partidos; como funcionaba el turno pacifico; como se amanaban las elecciones; pucherazo como funcionaba | restauracion
 1. El gobierno se desgasta y el rey encarga formar otro al partido contrario.
 2. El nuevo gobierno disuelve las Cortes y convoca elecciones.
 3. El ministro de la Gobernación reparte los escaños de antemano: el **encasillado**.
@@ -1021,7 +1027,7 @@ Empieza en **Gran Bretaña** a finales del siglo XVIII, porque allí se juntan v
 - **Inestabilidad**: guerras carlistas y cambios de gobierno.
 Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
 ? ¿Qué es el proteccionismo? ; Ley de Ferrocarriles
-# romanizacion consecuencias; herencia de roma; legado de roma en hispania; que dejo roma en espana | roma-visigodos raices
+# romanizacion consecuencias; que cambios trajo la romanizacion; que cambios trajeron los romanos; que trajo la romanizacion; herencia de roma; legado de roma en hispania; que dejo roma en espana; que nos dejaron los romanos | roma-visigodos raices
 - **La lengua**: del latín salen el castellano, el catalán y el gallego.
 - **El derecho**, base de nuestras leyes.
 - **Ciudades y calzadas**: Mérida, Tarragona, Zaragoza; la Vía de la Plata.
@@ -3638,7 +3644,7 @@ $\Delta x\,\Delta p\ge\dfrac{h}{4\pi}$. Cuanto mejor sabes dónde está una part
 $\Delta m=Z\,m_p+(A-Z)\,m_n-m_{\text{núcleo}}$ y $E=\Delta m\,c^2$. Una unidad de masa atómica equivale a 931,5 MeV.
 Para saber qué núcleo es más estable se divide entre $A$. El máximo está cerca del hierro.
 # ley de desintegracion; ley de la desintegracion radiactiva; actividad radiactiva; periodo de semidesintegracion formula | desintegracion
-$N=N_0\,e^{-\lambda t}$ y actividad $A=\lambda N$, en becquerels.
+$N=N_0\,e^{-\lambda t}$ y actividad $A=\lambda N$, en becquereles.
 $T_{1/2}=\dfrac{\ln 2}{\lambda}$ y la vida media es $\tau=\dfrac{1}{\lambda}$.
 # tipos de radiacion; tipos de radiactividad; radiacion alfa, beta y gamma; diferencia entre alfa, beta y gamma | desintegracion
 | | Qué sale | Cambia | Lo para |

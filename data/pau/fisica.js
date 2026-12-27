@@ -122,7 +122,7 @@ b) (1 punto) La masa de ⁶⁰Co que contiene la muestra.
 c) (1 punto) La actividad de la muestra al cabo de 1 año.
 *Dato: número de Avogadro, $N_A=6.02*10^{23}$ mol⁻¹.*
 ~ Ley de desintegración | desintegracion
-> $A=\lambda N$ une las tres cosas: la prisa ($\lambda$), cuántos hay ($N$) y cuántos caen por segundo ($A$). Con $\lambda$ en s⁻¹, la actividad sale en becquerels.
+> $A=\lambda N$ une las tres cosas: la prisa ($\lambda$), cuántos hay ($N$) y cuántos caen por segundo ($A$). Con $\lambda$ en s⁻¹, la actividad sale en becquereles.
 %s semi 60 1925 días
 ## a)
 - $\lambda=\frac{\ln2}{T_{1/2}}$, con el periodo en segundos: $1925.2*86400=1.663*10^8$ s.
@@ -457,7 +457,7 @@ b) (1 punto) La constante de desintegración y el periodo de semidesintegración
 c) (1 punto) La masa del isótopo ²²⁸Ra que se habrá transformado en ²²⁸Ac cuando hayan transcurrido 10 años.
 *Datos: número de Avogadro, $N_A=6.02*10^{23}$ mol⁻¹; masa atómica del isótopo ²²⁸Ra, $M=228$ u.*
 ~ Actividad y masa que queda | desintegracion fisica-nuclear
-> Cada núcleo que cae suelta una partícula beta, así que contar partículas por segundo es contar becquerels.
+> Cada núcleo que cae suelta una partícula beta, así que contar partículas por segundo es contar becquereles.
 %s radia beta
 ## a)
 - Un becquerel es una desintegración por segundo, y cada una emite una sola β⁻.
@@ -781,7 +781,7 @@ b) (1 punto) Calcule la masa de isótopo presente en la muestra en el instante e
 - Se vuelve a la primera lectura: $A_0=3.62*10^{13}*e^{4*0.1667}$.
 = $T_{1/2}=4.16$ h y $A_0=7.05*10^{13}$ Bq
 ## b)
-- Para usar $A_0=\lambda N_0$ en becquerels, $\lambda$ va en s⁻¹: $\frac{0.1667}{3600}=4.63*10^{-5}$ s⁻¹.
+- Para usar $A_0=\lambda N_0$ en becquereles, $\lambda$ va en s⁻¹: $\frac{0.1667}{3600}=4.63*10^{-5}$ s⁻¹.
 - $N_0=\frac{7.05*10^{13}}{4.63*10^{-5}}=1.52*10^{18}$ núcleos.
 - $m=\frac{1.52*10^{18}}{6.02*10^{23}}*98.9$. Un cuarto de miligramo.
 = $m=2.50*10^{-4}$ g
