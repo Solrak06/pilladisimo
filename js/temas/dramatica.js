@@ -44,7 +44,7 @@ idea: La historia sube como una montaña, y el escenario es tres sitios a la vez
 ## La montaña de una historia
 % dib 100 56 | curva tinta 4,46 22,44 38,34 54,20 68,8 80,24 96,40 & bola b 6 46 3 rojo & s0=t 14 38 todo en calma | mueve b 22 44 & quita s0 & s1=t 24 36 detonante: algo se rompe | mueve b 46 27 & quita s1 & s2=t 30 20 nudo: se complica | mueve b 68 8 & quita s2 & s3=t 50 6 clímax | mueve b 94 38 & quita s3 & t 84 48 desenlace
 - La historia sube hasta que ya no se puede subir más. ^3
-- El **clímax** es el punto de no retorno. Después, todo baja. ^4
+- El **clímax** es el momento de más tensión. Después, todo baja. ^4
 - Sirve para una tragedia griega y para una serie.
 ## Tres espacios en uno
 % dib 100 56 | poli tierra 12,40 88,40 96,50 4,50 & t 50 54 escénico: las tablas de verdad | poli claro 30,16 70,16 70,40 30,40 & poli claro 30,10 38,10 38,16 30,16 & poli claro 46,10 54,10 54,16 46,16 & poli claro 62,10 70,10 70,16 62,16 & t 50 28 dramático: un castillo | fig 18 30 18 azul rey & fig 82 30 18 rojo soldado< & flecha 24 44 40 44 azul & flecha 76 44 60 44 rojo & t 50 6 lúdico: el que crean al moverse
@@ -68,7 +68,7 @@ pre: Un criado se vuelve hacia ti y susurra: «Este no sabe la que le espera». 
 > En el comentario de un fragmento: conflicto, espacios y una propuesta de puesta en escena.
 parejas: Palabras del teatro | Aparte = lo oye el público y no los demás personajes ; Monólogo = habla un personaje sin esperar respuesta ; *Dramatis personae* = lista de personajes ; Subtexto = lo que se quiere decir sin decirlo
 escribe: Explica la curva dramática y los tipos de espacio con una obra que conozcas. | Planteamiento, nudo, clímax y desenlace ; Espacio escénico, dramático y lúdico ; Un ejemplo concreto en cada punto
-* Un personaje habla al público y el otro, a su lado, no se entera. ¿Qué es? | un aparte => Es un pacto con la sala. | un monólogo => El otro no estaría escuchando ni presente. | una acotación => Eso no se dice en voz alta.
+* Un personaje habla al público y el otro, a su lado, no se entera. ¿Qué es? | un aparte => Es un pacto con la sala. | un monólogo => Sería un discurso largo, sin nadie que responda. | una acotación => Eso no se dice en voz alta.
 * Los actores pisan tablas, pero tú ves un castillo. ¿Qué espacio es el castillo? | dramático => El lugar imaginado. | escénico => Son las tablas reales. | lúdico => Lo crean los cuerpos al moverse.
 * ¿Qué pasa en el clímax? | ya no hay vuelta atrás => Es el punto de más tensión. | se presentan los personajes => Eso es el planteamiento. | se cierran las historias => Eso es el desenlace.
 * Dos personajes que se odian se sientan en los extremos de un banco. ¿Qué espacio habla? | el lúdico => El que crean los cuerpos con su distancia. | el dramático => Es el lugar imaginado. | el escénico => Es el suelo que pisan.
@@ -81,8 +81,8 @@ escribe: Explica la curva dramática y los tipos de espacio con una obra que con
 idea: Alguien cae por un error suyo y tú sales de la grada distinto de como entraste.
 ## Dos máscaras
 % dib 100 56 | poli papel 10,8 42,8 42,28 34,44 26,48 18,44 10,28 & poli tinta 14,24 22,18 24,22 17,26 & poli tinta 38,24 30,18 28,22 35,26 & curva tinta 18,38 26,32 34,38 & t 26 54 tragedia | poli ambar 58,8 90,8 90,28 82,44 74,48 66,44 58,28 & curva tinta 63,22 67,17 71,22 & curva tinta 77,22 81,17 85,22 & curva tinta 65,32 74,41 83,32 & t 74 54 comedia
-- En Grecia los actores llevaban **máscara**: una para llorar, otra para reír. ^1
-- Desde entonces son el símbolo del teatro.
+- En Grecia los actores llevaban **máscara**, distinta para cada personaje. ^1
+- La que llora y la que ríe quedaron como símbolo del teatro.
 ## La misma caída
 % dib 100 56 | poli gris 3,44 3,24 10,24 10,31 17,31 17,38 24,38 24,44 & fig a 7 16 14 ambar rey & mueve a 14 23 25 36 & t 14 49 tragedia & t 14 54 miedo y compasión :: Cae alguien noble, empujado por su destino | poli gris 36,44 36,24 43,24 43,31 50,31 50,38 57,38 57,44 & fig b 40 16 14 lila persona & mueve b 47 23 58 36 & t 48 49 comedia & t 48 54 risa :: Cae alguien vanidoso, por su propio defecto | poli gris 69,44 69,24 76,24 76,31 83,31 83,38 90,38 90,44 & fig c 73 16 14 azul persona & mueve c 80 23 91 36 & t 82 49 drama & t 82 54 preguntas :: Cae alguien como tú, y la culpa es de la sociedad
 - No importa la caída: importa **quién** cae y **por qué**. ^2
@@ -93,7 +93,7 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 - El héroe no es malo: comete un **error**, la *hamartia*. ^4
 pre: El público sabe quién es el asesino y Edipo promete castigarlo. ¿Qué sientes? | Miedo por él => Sabes que se está condenando. | Curiosidad por el final => Ya lo conoces. | Alegría por la justicia => El castigo caerá sobre él.
 ## Las cuatro piezas de la caída
-% dib 100 56 | curva gris 4,36 16,22 32,12 46,12 58,24 70,42 80,46 & fig e 26 8 14 rojo rey & ico a 12 12 5 naranja swords & t 22 26 el error :: Hamartia: Edipo mata a un desconocido | mueve e 50 10 & ico b 62 12 5 ambar refresh-cw & t 80 12 la suerte cambia :: Peripecia: la peste, y la culpa se acerca | mueve e 72 36 & ico c 86 32 5 azul eye & t 74 54 descubre la verdad :: Anagnórisis: el desconocido era su padre | fig g1 12 48 12 gris persona & fig g2 24 48 12 gris persona & fig g3 36 48 12 gris persona & ico d 48 46 5 rosa heart :: Catarsis: el público se libera
+% dib 100 56 | curva gris 4,36 16,22 32,12 46,12 58,24 70,42 80,46 & fig e 26 8 14 rojo rey & ico a 12 12 5 naranja swords & t 22 26 el error :: Hamartia: Edipo mata a un desconocido | mueve e 50 10 & ico b 62 12 5 ambar refresh-cw & t 80 12 la suerte cambia :: Peripecia: quien venía a tranquilizarlo le descubre su origen | mueve e 72 36 & ico c 86 32 5 azul eye & t 74 54 descubre la verdad :: Anagnórisis: el desconocido era su padre | fig g1 12 48 12 gris persona & fig g2 24 48 12 gris persona & fig g3 36 48 12 gris persona & ico d 48 46 5 rosa heart :: Catarsis: el público se libera
 - Edipo, rey de Tebas, cae en cuatro pasos. Primero, un **error**. ^0
 - La suerte **cambia** de lado. ^1
 - **Descubre** quién es. ^2
@@ -179,7 +179,7 @@ pre: Un médico suelta latines durante diez minutos y no cura a nadie. ¿Quién 
 - En el siglo XX, el personaje se deshace. ^2
 ! Llamar plano a un tipo como si fuera un fallo: está hecho para reconocerlo al instante.
 clasifica: ¿Tipo o persona? | Tipo: Arlequín, el Doctor, Pantalone ; Personaje complejo: Hamlet, Nora, Segismundo
-escribe: Explica la diferencia entre un tipo y un personaje con psicología. | Tipo: rasgos fijos, se reconoce enseguida; Arlequín o el avaro ; Personaje redondo: cambia y tiene contradicciones; Nora ; Entremés: pieza corta y cómica entre actos, como los de Cervantes ; Cada uno sirve a un género
+escribe: Explica la diferencia entre un tipo y un personaje con psicología. | Tipo: rasgos fijos, se reconoce enseguida; Arlequín o el avaro ; Personaje redondo: tiene contradicciones y puede cambiar; Nora ; Entremés: pieza corta y cómica entre actos, como los de Cervantes ; Cada uno sirve a un género
 * Ves entrar a este personaje y ya sabes cómo es. ¿Qué es? | un tipo => Máscara y traje lo dicen todo. | un héroe trágico => Sería noble y con destino. | un personaje en crisis => No tendría rasgos claros.
 ver: obra arlequin~ ^0
 * ¿Cuándo se representaba un entremés? | entre dos actos => Breve y cómico. | en Semana Santa, en la iglesia => Los autos eran del Corpus y en la calle. | después de cenar, en palacio => Era parte de la tarde de teatro.
@@ -210,11 +210,11 @@ pre: En un corral, media sala empieza a silbar en mitad del acto. ¿Quiénes son
 - **Un** día. ^1
 - **Un** lugar. Son las **tres unidades**. ^2
 - Y no mezclar risa y llanto. **Lope de Vega**, *Arte nuevo de hacer comedias* (1609): si el público se aburre, sobra la regla. ^3
-! Decir que Lope respetaba las tres unidades: las rompe a propósito.
+! Decir que Lope respetaba las tres unidades: rompe a propósito la de tiempo y la de lugar.
 nombra: Quién se ponía dónde | 2 | tablado ; mosqueteros: de pie y gritando ; cazuela: las mujeres
 parejas: Cada cual en su sitio | patio = mosqueteros de pie ; cazuela = mujeres ; aposentos = gente rica ; tablado = actores
 escribe: Explica qué cambia Lope de Vega en el teatro y cómo era un corral. | *Arte nuevo de hacer comedias*, 1609 ; Rompe las unidades de tiempo y lugar y mezcla lo trágico con lo cómico ; Tres actos y verso variado según la situación ; Corral: patio con mosqueteros, cazuela para las mujeres y aposentos
-* Una comedia pasa en tres ciudades y dura diez años. ¿Qué rompe? | las tres unidades => La de tiempo y la de lugar. | la cuarta pared => Nadie habla al público. | el verso clásico => No sabemos si está en verso.
+* Una comedia pasa en tres ciudades y dura diez años. ¿Qué regla clásica rompe? | un día y un sitio => Son las unidades de tiempo y de lugar. | la cuarta pared => Nadie habla al público. | el verso clásico => No sabemos si está en verso.
 * ¿Por qué se actuaba de día en los corrales? | por la luz del sol => Eran patios sin techo ni focos. | por miedo a los fantasmas => No es la razón. | por respeto al rey => La causa era práctica.
 * ¿Dónde se sentaban las mujeres del pueblo? | en la cazuela => Separadas de los hombres. | en el patio => Ahí estaban los mosqueteros. | en el escenario => Es para los actores.
 * ¿Qué pesa más para Lope que las reglas? | el gusto del público => Lo dice en el *Arte nuevo*. | la opinión del rey => No escribe solo para él. | el modelo griego => Lo rompe a propósito.
@@ -264,13 +264,13 @@ idea: Un espejo que deforma, un silencio que aprieta y una censura que obliga a 
 - Deforma para que veas mejor.
 ## Lorca: el silencio
 % teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde | d Bernarda ¡Silencio! | luz Adela :: Verde: el deseo | s Adela | d Bernarda ¡Silencio, silencio he dicho! ¡Silencio!
-- La primera y la última palabra de Bernarda es la misma. ^4
+- La primera y la última palabra de Bernarda son la misma. ^4
 - Paredes blancas, luto negro y un vestido verde. ^2
 - Lorca lleva la **tragedia** a una casa de pueblo.
 ## Escribir con censura
 % dib 100 56 | poli gris 46,14 54,14 54,46 46,46 & t 50 8 censura & fig a 10 24 15 azul persona & t 14 37 Buero & curva azul 18,24 34,10 50,1 66,10 82,24 & ico a2 88 26 5 azul theater :: Buero Vallejo: la esquiva. Historia de una escalera | fig b 10 47.5 11 rojo persona & t 25 53 Sastre & flecha 18 47 44 47 rojo & +ico b2 50 42 5 rojo ban :: Alfonso Sastre: choca. Escuadra hacia la muerte | fig c 66 43 14 ambar persona & ico c2 78 41 5 ambar laugh & t 72 52 Mihura :: Miguel Mihura: se ríe por otro lado. Tres sombreros de copa
 - **Buero Vallejo** dice todo lo que puede sin que lo prohíban: *posibilismo*. ^0
-- **Alfonso Sastre** prefiere que lo prohíban. ^1
+- **Alfonso Sastre** escribe sin callarse, aunque lo prohíban. ^1
 - **Mihura** escribe un humor tan raro que tarda veinte años en estrenarse. ^2
 pre: Un autor cambia una escena para que la censura la deje pasar, pero el público la entiende. ¿A quién se parece? | A Buero Vallejo => Es el posibilismo. | A Alfonso Sastre => Prefería que se la prohibieran. | A Lope de Vega => No tuvo que lidiar con esa censura.
 ## Hoy
@@ -294,7 +294,7 @@ ver: callejon concavo ^0
 guia: En *La casa de Bernarda Alba*, lo primero y lo último que dice Bernarda es «silencio».
 ver: teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde | d Bernarda ¡Silencio! | luz Adela | s Adela | d Bernarda ¡Silencio! ^1
 paso: ¿Qué efecto tiene? | encierra la obra en un círculo => Nada ha cambiado y todo se ha roto. | manda callar al público => Habla a sus hijas. | anuncia el descanso => Está al principio y al final.
-paso: ¿Qué significa el vestido verde de Adela? | deseo y rebeldía => Es el único color de la casa. | respeto por el luto => El luto es negro. | dinero de la familia => No tiene que ver.
+paso: ¿Qué significa el vestido verde de Adela? | deseo y rebeldía => Es color en una casa de luto. | respeto por el luto => El luto es negro. | dinero de la familia => No tiene que ver.
 paso: ¿De qué habla la obra en el fondo? | del poder que ahoga => El qué dirán puede más que la vida. | de una herencia mal repartida => Es solo un detonante. | de la vida en la ciudad => Pasa en un pueblo.
 fin: Estructura, símbolo y crítica social en una sola palabra.
 
@@ -346,7 +346,7 @@ idea: Quitarlo todo, sacudirte entero o esperar a alguien que no llega.
 % dib 100 56 | bola 50 28 4 rojo & t 50 38 tú, en el centro | flecha 14 10 42 24 lila & flecha 86 10 58 24 lila & flecha 14 48 42 33 lila & flecha 86 48 58 33 lila & t 14 6 gritos & t 86 6 luz & t 14 53 cuerpos & t 86 53 ruido
 - **Teatro de la crueldad**: no va de sangre, va de sacudirte. ^1
 - La palabra deja de mandar. Cuentan el sonido, el gesto y el rito.
-pre: Sales de una sala aturdido por gritos, tambores y luces, y nadie ha dicho una frase. ¿De quién es la idea? | De Artaud => La palabra deja de mandar. | De Stanislavski => Trabaja la verdad del personaje. | De Grotowski => Quita luces y sonido: deja el cuerpo.
+pre: Sales de una sala aturdido por gritos, tambores y luces, y nadie ha dicho una frase. ¿De quién es la idea? | De Artaud => La palabra deja de mandar. | De Stanislavski => Trabaja la verdad del personaje. | De Grotowski => Quita focos y decorado: deja el cuerpo y la voz.
 ## Beckett: esperar
 % dib 100 56 | linea 50 44 50 16 & linea 50 26 40 16 & linea 50 22 60 12 & linea 4 44 96 44 & fig 26 34 20 azul persona & fig 74 34 20 naranja persona< & t 50 52 —¿Vamos? —No podemos. | bola 86 10 5 papel & t 14 8 llega la noche | ! linea 50 44 50 16 & linea 50 26 40 16 & linea 50 22 60 12 & linea 4 44 96 44 & bola 41 15 1.6 verde & bola 59 12 1.6 verde & fig 26 34 20 azul persona & fig 74 34 20 naranja persona< & t 50 52 —¿Vamos? —No podemos. & t 16 8 al día siguiente, igual
 - *Esperando a Godot* (1953): dos hombres esperan a alguien que no llega. ^0
@@ -382,12 +382,12 @@ idea: Personajes que buscan autor, espectadores que suben a escena y juicios pal
 pre: En la escena, un jefe humilla a una camarera. ¿Qué te pide Boal? | Que subas y pruebes otra salida => El público ensaya la vida real. | Que aplaudas al final => No es para mirar. | Que escribas una crítica => Quiere que actúes, no que opines.
 ## Cuando el texto ya no manda
 % dib 100 56 | poli tierra 6,42 94,42 94,46 6,46 & ico a 50 24 15 ambar file-text & tt=t 50 52 actas y testimonios :: Documento: el texto manda, pero es real | quita a tt & ico a2 30 26 11 ambar file-text & ico b 66 26 11 azul video :: Imagen: pantallas en directo | quita a2 b & ico a3 20 28 9 ambar file-text & ico b3 50 28 9 azul video & fig c 80 30 22 rojo persona & vibra c 1.6 0 :: Cuerpo: danza, cansancio, riesgo | quita a3 b3 c & ico a4 14 28 7.6 ambar file-text & ico b4 32 28 7.6 azul video & fig c4 50 30 18 rojo persona & ico d4 68 28 7.6 lila music & ico e4 86 28 7.6 verde lamp :: Posdramático: todo pesa igual
-- **Teatro documento**: un juicio de verdad, palabra por palabra. ^0
+- **Teatro documento**: un juicio de verdad, contado con lo que se dijo. ^0
 - Entra la **imagen**. ^1
 - Entra el **cuerpo**. ^2
 - **Posdramático**: el texto es uno más. Puede no haber historia ni personajes. ^3
 ! Llamar metateatro a cualquier obra con actores: tiene que hablar del propio teatro.
-parejas: Cada teatro, con lo suyo | Metateatro = Pirandello ; Teatro del oprimido = Augusto Boal ; Teatro documento = un juicio de verdad, palabra por palabra ; Posdramático = sin historia ni personajes
+parejas: Cada teatro, con lo suyo | Metateatro = Pirandello ; Teatro del oprimido = Augusto Boal ; Teatro documento = un juicio de verdad, con lo que se dijo ; Posdramático = el texto ya no manda
 escribe: Explica qué es el metateatro y el teatro del oprimido. | Metateatro: la obra habla de que es teatro ; Pirandello, *Seis personajes en busca de autor* ; Boal: teatro foro, el público sube y cambia la escena ; El espectador deja de ser pasivo
 * ¿Qué piden los personajes de Pirandello? | que alguien los represente => Buscan un autor. | que los dejen en paz => Llegan ellos al ensayo. | que les paguen => No son actores.
 * En el teatro de Boal, ¿qué hace el público? | sube y cambia la escena => Ensaya soluciones. | aplaude y se va => Eso es el teatro de siempre. | vota al mejor actor => No es un concurso.
@@ -422,7 +422,7 @@ pre: El amo sale a batirse y el criado se esconde bajo la mesa. ¿Qué enseña e
 clasifica: ¿De qué término se habla? | Coro: comenta y avisa, representa a la ciudad ; Gracioso: criado cómico, Clarín, Catalinón ; Auto sacramental: alegorías, día del Corpus
 escribe: Define coro, gracioso y auto sacramental. | Coro: grupo que comenta y representa a la comunidad ; Gracioso: criado cómico que contrasta con el galán ; Auto sacramental: un acto, alegórico, para el Corpus; Calderón ; Un ejemplo de cada uno
 * La Muerte, el Mundo y el Pobre hablan sobre un carro, en la calle. ¿Qué obra es? | un auto sacramental => Las ideas son personajes. | un esperpento => Deforma personas, no ideas. | un sainete => Pinta costumbres.
-* ¿Qué hace el coro cuando el héroe va a equivocarse? | avisa y lamenta => No decide nada. | lo detiene => No interviene en la acción. | se marcha => Sigue en escena.
+* ¿Qué hace el coro cuando el héroe va a equivocarse? | avisa y lamenta => No decide nada. | lo detiene => Aconseja, pero no lo para. | se marcha => Sigue en escena.
 * ¿Qué suele preocupar al gracioso? | comer y salvar el pellejo => Contrasta con el honor de su amo. | la honra de su familia => Eso preocupa al galán. | el destino del reino => Eso preocupa al rey.
 * ¿Qué son los personajes de un auto sacramental? | alegorías => La Hermosura, el Mundo, la Muerte. | tipos cómicos => Eso es la *Commedia dell'arte*. | personas reales => Representan ideas.
 ? ¿Qué función tiene el coro en la tragedia griega? :: Comenta la acción, aconseja y expresa lo que siente la ciudad. Habla o canta como una sola voz.
@@ -535,7 +535,7 @@ idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
 ## El lenguaje, con su efecto
 % poema {a:¿Qué es la vida?} Un frenesí. / {b:¿Qué es la vida?} Una ilusión, / {c:una sombra, una ficción,} / y el mayor bien es pequeño; / {d:que toda la vida es sueño,} / y los sueños, sueños son. | m a azul pregunta: piensa en voz alta | m b verde anáfora: insiste | m c ambar enumeración: se deshace | m d rojo paradoja: lo real no es real
 - Calderón, final de la segunda jornada. ^0
-- **Pregunta retórica**: habla solo. ^1
+- **Pregunta retórica**: no espera respuesta. ^1
 - **Anáfora**: repite la pregunta, no se conforma. ^2
 - **Enumeración**: cada palabra es menos sólida. ^3
 - El cierre **suena** a sentencia. ^4

@@ -24,7 +24,7 @@ No todo el teatro la sigue. El épico va por cuadros sueltos, y el del absurdo e
 ej: El asesinato del Comendador en *Fuenteovejuna* es el clímax; el interrogatorio, la caída.
 ## Tres espacios en uno
 El espacio escénico es físico, el dramático es ficción y el lúdico lo crean los cuerpos. Una tarima vacía puede ser un palacio si alguien se arrodilla.
-Con el tiempo se distingue la duración de la función, la de la historia y las elipsis, lo que se salta. El teatro clásico francés quería que coincidieran.
+Con el tiempo se distingue la duración de la función, la de la historia y las elipsis, lo que se salta. El teatro clásico francés quería que la historia cupiera en un día.
 ej: Dos personas de espaldas en un escenario enorme parecen lejísimos, aunque estén en la misma habitación.
 ## Hablar solo, hablar aparte
 Las convenciones del diálogo tienen función. El aparte crea complicidad; el monólogo abre la conciencia; el soliloquio es un monólogo a solas.
@@ -132,7 +132,7 @@ La obra se publicó en 1920 y en versión ampliada en 1924, pero en España no s
 ej: La muerte de Max en un portal, con su compañero robándole la cartera, es trágica y ridícula a la vez.
 ## Lorca: el silencio
 Lorca la terminó en junio de 1936, dos meses antes de ser asesinado, y se estrenó en Buenos Aires en 1945. La subtitula *Drama de mujeres en los pueblos de España*.
-El conflicto es autoridad contra libertad. Los hombres solo se mencionan, y esa ausencia pesa. Los símbolos (calor, caballo, agua, bastón) dicen lo que las hijas callan.
+El conflicto es autoridad contra libertad. Los hombres no salen a escena: se habla de ellos o se los oye cantar, y esa ausencia pesa. Los símbolos (calor, caballo, agua, bastón) dicen lo que las hijas callan.
 ej: El vestido verde de Adela es rebeldía en una casa donde todo es negro.
 ## Escribir con censura
 El debate entre Buero y Sastre, hacia 1960, va más allá del teatro: ¿se puede hablar bajo una dictadura sin traicionarse? Los dos escribieron obras críticas y sufrieron censura.
@@ -225,7 +225,7 @@ ej: Alguien dice en escena «me llamo Sergio y esto me pasó», y al final descu
 ## Pánico, absurdo y esperpento
 Los tres rompen el realismo, pero por motivos distintos. El esperpento critica una sociedad concreta, la España de su tiempo; el absurdo habla de la condición humana; el pánico busca celebrar el caos.
 Una pista útil es la fecha: esperpento, años veinte; absurdo, años cincuenta; pánico, años sesenta.
-ej: Max Estrella ante los espejos del callejón del Gato es esperpento. Dos vagabundos que esperan a nadie, absurdo.
+ej: Max Estrella y los espejos del callejón del Gato: esperpento. Dos vagabundos que esperan a quien no llega: absurdo.
 ## Muñecos casi de tamaño real
 El bunraku separa lo que en Occidente va unido: el cuerpo es un muñeco, la voz es del narrador y la música, del shamisen. El público junta las tres cosas en su cabeza.
 Quien mueve los muñecos está a la vista, y aun así deja de verse. Brecht se interesó por el teatro asiático precisamente porque emociona sin disimular el truco.

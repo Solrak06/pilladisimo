@@ -51,7 +51,7 @@ s: Las familias romanas guardaban máscaras de sus antepasados.
 s: Las arrugas querían decir experiencia y seriedad.
 s: Grecia representa una idea; Roma, a una persona.
 s: Con los emperadores vuelve la cara idealizada: Augusto nunca envejece en sus estatuas.
-clave: Si reconocerías a esa persona por la calle, es romano.
+clave: ¿Reconocerías a esa persona por la calle? Entonces es romano.
 caza: Lo que añade Roma | Los romanos construyeron con arco, ((bóveda)) y hormigón. La basílica romana era [[un templo => un edificio para juicios y negocios => Los cristianos copiaron su planta para sus iglesias.]]. En la Edad Media la imagen sirve sobre todo para ((enseñar la fe)). El Panteón está cubierto por [[una bóveda de cañón => una cúpula => Con un hueco en el centro.]].
 
 # regresos-clasicos
@@ -212,7 +212,7 @@ caza: Luz y red | Las viñetas gigantes con puntos son de ((Lichtenstein)). Los 
 caso: Un artista planta un roble y pone a su lado una columna de piedra. Invita a la ciudad a plantar otros miles.
 r: ¿Qué llama Beuys a esto? | Escultura social | Land art => Se parece, pero en el land art suele intervenir el artista solo y lejos de la ciudad. | Ready-made => Es elegir un objeto ya hecho.
 s: Es *7000 robles*, en Kassel, desde 1982.
-s: La obra no son los árboles: es que la gente los plante.
+s: La obra no son solo los árboles: también lo es que la gente los plante.
 s: Beuys decía que toda persona es artista: puede dar forma a la sociedad.
 s: Los robles siguen creciendo hoy.
 clave: La escultura es la ciudad que cambia.

@@ -1842,7 +1842,8 @@ amortización | contabilidad | Repartir el coste de un bien entre los años que 
 fondo de maniobra | liquidez | Activo corriente menos pasivo corriente: el colchón con el que se paga el día a día.
 ratio de liquidez; liquidez; solvencia | liquidez | Liquidez: poder pagar pronto (activo corriente entre pasivo corriente). Endeudamiento: cuánto del total se debe.
 ratio de endeudamiento | liquidez | Las deudas entre el total de patrimonio neto y pasivo: qué parte de la empresa se financia con dinero de otros.
-concurso de acreedores; suspensión de pagos; quiebra | liquidez | El proceso que se abre cuando una empresa no puede pagar. O se llega a un acuerdo o se liquida.
+concurso de acreedores; suspensión de pagos | liquidez | El proceso que se abre cuando una empresa no puede pagar. O se llega a un acuerdo o se liquida.
+quiebra | liquidez | Deber más de lo que se tiene: el pasivo supera al activo y el patrimonio neto es negativo.
 cuenta de resultados; pérdidas y ganancias; BAII; EBIT | resultados | Ingresos menos gastos de un año. El BAII es el beneficio antes de intereses e impuestos.
 rentabilidad económica; ROA; rentabilidad financiera; ROE | rentabilidad | Económica: BAII entre activo. Financiera: beneficio neto entre patrimonio neto; es la que miran los socios.
 apalancamiento; apalancamiento financiero | rentabilidad | Usar deuda para ganar más con el propio dinero. Funciona si la empresa rinde más de lo que cuesta el préstamo.

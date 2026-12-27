@@ -22,7 +22,7 @@ ej: En una manzana, el contorno se abre arriba, junto a la luz, y se carga abajo
 Componer es decidir por dónde entra el ojo y dónde se queda. Cuentan el lugar, el tamaño, el contraste y la dirección de las líneas. El centro exacto da calma o solemnidad; fuera del centro hay más tensión.
 Tres miniaturas de dos minutos evitan rehacer el dibujo a mitad de examen. Si el modelo es alto, el papel va en vertical.
 ej: Una botella en el cruce izquierdo de los tercios se equilibra con una sombra larga hacia la derecha.
-## Mirar un maestro
+## Mirar a un maestro
 En la *Liebre* (1502) se ven las tres capas del oficio: la mancha de acuarela que da el volumen, las pinceladas que siguen el pelo y los toques de blanco opaco al final. El detalle impresiona porque está al servicio de la forma.
 Sirve como modelo de método: Durero no copia pelos, describe cómo la luz cambia de una zona a otra.
 ej: En su ojo se refleja una ventana: un detalle minúsculo que da vida a toda la figura.
@@ -53,7 +53,7 @@ ej: Seurat usaba lápiz conté negro sobre papel verjurado, y el grano hacía el
 
 # luz-color
 ## Un círculo que se vuelve bola
-El volumen no lo da la línea, sino el paso de la luz a la sombra. Cuando ese paso es gradual, la superficie parece curva; cuando es brusco, parece una arista.
+El volumen lo da sobre todo el paso de la luz a la sombra, más que la línea. Cuando ese paso es gradual, la superficie parece curva; cuando es brusco, parece una arista.
 La luz reflejada es más oscura que cualquier medio tono, aunque el ojo la exagera porque está rodeada de sombra. Si la aclaras demasiado, la bola parece de metal.
 ej: Un cubo tiene tres tonos planos con aristas; una bola tiene todos los tonos, sin ninguna línea.
 ## Mueve la lámpara
@@ -79,7 +79,7 @@ El color de una cosa nunca es uno solo. Un limón es amarillo a la luz, verdoso 
 Distinguir los tres colores ayuda a mezclar: el tonal se consigue con el complementario y no con negro, y el ambiental, con un poco del color vecino.
 ej: Una taza blanca sobre un mantel rojo tiene una sombra rosada: es color ambiental.
 ## Las sombras tienen color
-El negro añadido ensucia, porque quita color a la vez que quita luz. Al sumar el complementario, el color se oscurece y sigue vivo. Es una enseñanza de los impresionistas, que casi expulsaron el negro de la paleta.
+El negro añadido ensucia, porque quita color a la vez que quita luz. Al sumar un poco del complementario, el color se apaga sin volverse sucio. Es una enseñanza de los impresionistas, que casi expulsaron el negro de la paleta.
 El contraste cálido y frío entre luz y sombra da además sensación de aire.
 ej: La sombra de un edificio amarillo al atardecer tiende al violeta, su complementario.
 ## El mismo gris, dos veces
@@ -200,7 +200,7 @@ Interpretar no es dibujar mal. Lo que se deforma tiene que deformarse con una re
 ej: «Todo inclinado hacia la luz» es una regla. «Unas cosas torcidas y otras no» parece un error.
 
 # interpretar-modelo
-## La misma botella, cuatro reglas
+## La misma botella, tres reglas
 Para imitar un lenguaje no hace falta copiar una obra: basta con encontrar su regla y aplicarla a tu modelo. La regla se dice en una frase con verbo: «parte las cosas en planos», «alarga las figuras», «deja solo contornos».
 Una regla aplicada a medias se lee como fallo. Si la botella es cubista, también lo son la taza, la mesa y el fondo.
 ej: Regla: «todo se construye con líneas verticales». La fruta también, aunque sea redonda.

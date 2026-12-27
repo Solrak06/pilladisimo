@@ -8,7 +8,7 @@ s: Pulso: libre, sigue el texto.
 s: Texto: latín, religioso. Instrumentos: ninguno.
 s: Todo lleva a la Edad Media y a la iglesia.
 clave: Primera pregunta en cualquier audición: cuántas melodías oigo a la vez.
-caza: Mil años en una línea | El canto gregoriano es ((monodia)). En el Renacimiento las voces son [[una sola => varias e iguales de importantes => Se imitan unas a otras.]]. El bajo continuo es la marca del ((Barroco)). Lo tocan un instrumento grave y [[una flauta => uno que hace acordes => Como el clave o el órgano.]]. El piano como instrumento de moda llega con el ((Clasicismo)).
+caza: Mil años en una línea | El canto gregoriano es ((monodia)). En el Renacimiento las voces son [[una sola => varias e igual de importantes => Se imitan unas a otras.]]. El bajo continuo es la marca del ((Barroco)). Lo tocan un instrumento grave y [[una flauta => uno que hace acordes => Como el clave o el órgano.]]. El piano como instrumento de moda llega con el ((Clasicismo)).
 
 # clasicismo-siglo-xx
 caso: Tres fragmentos: una melodía clara que se puede silbar; una orquesta enorme con pasajes que crecen y se frenan; y sonidos sin una nota que mande.
@@ -148,7 +148,7 @@ caso: En la audición oyes una voz sola con un clave y un violonchelo, y la voz 
 r: ¿Qué época escribes? | Barroco | Edad Media => No había clave ni acordes de acompañamiento. | Romanticismo => El acompañamiento sería piano u orquesta grande.
 s: Textura: melodía acompañada.
 s: Timbre: clave y violonchelo. Es un bajo continuo.
-s: Eso solo pasa en el Barroco, de 1600 a 1750.
+s: Eso es propio del Barroco, de 1600 a 1750.
 s: Razona siempre: escribe la pista y después la época.
 clave: No adivines el título: di lo que oyes y qué demuestra.
 vf: En noventa segundos

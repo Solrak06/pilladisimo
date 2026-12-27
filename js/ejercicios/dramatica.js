@@ -123,7 +123,7 @@ caza: Definir | El coro griego ((comenta la acción)). El gracioso dice [[lo que
 
 # cuarta-pared
 caso: Un autor sale a escena, dice su nombre real y cuenta la muerte de su padre. Luego admite que parte es mentira.
-r: ¿Cómo se llama? | Autoficción | Teatro documento => Se apoya en pruebas y no juega a mentir. | Distanciamiento => Es cortar la emoción para pensar.
+r: ¿Cómo se llama? | Autoficción | Teatro documento => Se apoya en pruebas y no juega a mentir. | Distanciamiento => Es recordarte que es teatro, para que pienses.
 s: Hay un yo real: mismo nombre.
 s: Y hay invención, avisada.
 s: La duda entre lo cierto y lo inventado es la gracia.

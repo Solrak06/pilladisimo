@@ -6,7 +6,7 @@ La altura depende de la tensión de las cuerdas; el volumen, de la presión del 
 ej: Al subir de tono, las cuerdas se estiran y vibran más deprisa, igual que al tensar una goma.
 ## Respirar abajo, no arriba
 La respiración costodiafragmática da más aire y, sobre todo, más control al soltarlo. El diafragma es un músculo con forma de cúpula: baja al inspirar y empuja las vísceras, y por eso se abomba la tripa.
-Levantar los hombros llena solo la parte alta de los pulmones y pone rígido el cuello, justo donde están las cuerdas.
+Levantar los hombros llena sobre todo la parte alta de los pulmones y pone rígido el cuello, justo donde están las cuerdas.
 ej: Túmbate con un libro sobre el abdomen: si sube y baja, estás respirando bien.
 ## Apoyo e impostación
 El apoyo es el equilibrio entre el aire que quiere salir y los músculos que lo frenan. Sin él, el sonido tiembla o se escapa. La impostación dirige ese sonido hacia los huesos y cavidades de la cara para que llegue lejos sin gritar.
@@ -91,7 +91,7 @@ ej: En una nota de doce tiempos, quien está a tu lado respira en el cuarto y t�
 ## Montar una pieza
 El montaje va de lo fácil a lo complejo: texto con ritmo, melodía de cada cuerda, suma de dos en dos y, al final, el conjunto. Cantar el bajo con cada una de las otras voces ayuda a fijar la armonía.
 Apuntar en la partitura respiraciones, cortes y matices con lápiz ahorra repetirlo en cada ensayo.
-ej: Soprano y bajo juntos primero: si la distancia entre ellos está bien, lo de en medio encaja.
+ej: Soprano y bajo juntos primero: si la distancia entre ellos está bien, lo de en medio encaja mucho mejor.
 
 # agrupaciones
 ## Sonar como uno
@@ -105,11 +105,11 @@ ej: *Cumpleaños feliz* a varias voces es homofonía. Un canon es contrapunto.
 ## Agrupaciones y estilos
 Cada agrupación nació de una necesidad social. La capilla, del culto y la corte; el orfeón, de la educación obrera del siglo XIX, que buscaba cultura y convivencia; el cuarteto barbershop, del ocio en la calle.
 En España, Clavé impulsó los coros obreros en Cataluña a mediados del siglo XIX, y a finales de siglo se fundan el Orfeó Català y el Orfeón Donostiarra. En el País Vasco y Navarra es típico el ochote: ocho voces graves a capela.
-ej: La Capilla Sixtina es también el nombre de un coro, no solo de una pintura.
+ej: La Capilla Sixtina es también el nombre de un coro, no solo de un sitio con frescos.
 
 # repertorio
 ## Mil años de coros
-El repertorio coral es una historia de la relación entre voz, texto y sociedad. En la Edad Media se canta para rezar; en el Renacimiento, también para entretenerse; en el XIX, para reunir a cientos de personas.
+El repertorio coral es una historia de la relación entre voz, texto y sociedad. En la Edad Media el coro canta sobre todo para rezar; en el Renacimiento, cada vez más también para entretenerse; en el XIX, para reunir a cientos de personas.
 Cada estilo tiene su sonido: casi sin vibrato en música antigua, mucho volumen y color en el Romanticismo.
 ej: El mismo coro no puede cantar igual a Victoria y a Brahms: cambia la vocal, el volumen y el ritmo del aire.
 ## Cuatro voces: SATB
@@ -135,7 +135,7 @@ Lutero quiso que toda la comunidad cantara en su lengua, y por eso el coral es s
 Un himno nacional o un cántico deportivo siguen la misma lógica: una nota por sílaba para que cualquiera se sume.
 ej: *Ein feste Burg ist unser Gott* es el coral más conocido de Lutero.
 ## Muchas notas en una sílaba
-El melisma nace del aleluya, cuya última vocal se alargaba porque la alegría «no cabe en palabras», según explicaban los teóricos medievales. El texto se detiene y la voz sigue.
+El melisma más famoso es el del aleluya, cuya última vocal se alargaba porque la alegría «no cabe en palabras», según explicaban los teóricos medievales. El texto se detiene y la voz sigue.
 Hoy se oye en el flamenco, en la música árabe y en el soul. En un comentario, señala sobre qué sílaba cae: suele ser la más importante.
 ej: En un fandango, el último «ay» puede durar más que todo el verso anterior.
 ## Pintar la palabra
@@ -155,7 +155,7 @@ ej: Ella Fitzgerald improvisando sílabas es *scat*. Una soprano de Bellini, *be
 ## Cuatro pentagramas, cuatro voces
 Una llave a la izquierda une los cuatro pentagramas: es un sistema. Al acabar la línea se salta al sistema siguiente entero, no al pentagrama de debajo.
 A veces las voces se agrupan de dos en dos, con las agudas en clave de sol y las graves en clave de fa. Entonces las plicas hacia arriba son de una voz y hacia abajo, de la otra.
-ej: Si te pides seguir solo al tenor, marca con el dedo el tercer pentagrama y olvida los demás.
+ej: Si te propones seguir solo al tenor, marca con el dedo el tercer pentagrama y olvida los demás.
 ## La clave dice dónde empieza todo
 Ese ocho pequeño debajo de la clave de sol del tenor es el aviso de la octava. Si no aparece, en un coro se da por supuesto.
 La clave no cambia el sonido, cambia el nombre de las líneas. La misma posición en el papel es una nota distinta según la clave.
@@ -163,7 +163,7 @@ ej: Una nota en la segunda línea: en clave de sol es un sol; en clave de fa, un
 ## No perderse: tres faros
 Si te pierdes, no busques nota por nota: espera a la siguiente entrada clara (una palabra nueva, un tutti, un silencio general) y vuelve a engancharte.
 Antes de que suene tienes unos segundos. Úsalos para mirar compás, clave, número de voces y dónde cambian las letras.
-ej: Una sílaba con una raya larga detrás es un melisma: el texto no avanza hasta que la raya acaba.
+ej: Una sílaba con una raya larga y muchas notas encima es un melisma: el texto no avanza hasta que la raya acaba.
 ## Signos que oyes
 Hay más: *staccato* (punto sobre la nota, corta), ligadura (sin separar), acento (más fuerte), *rit.* (se frena), *a tempo* (vuelve a la velocidad). Todas son respuestas posibles en un test.
 Una cosa es que el signo esté y otra que se cumpla. Pueden preguntarte si lo que suena coincide con lo escrito.
@@ -176,7 +176,7 @@ ej: En el papel, la imitación se ve como una escalera: el mismo dibujo, más ab
 # generos-corales
 ## Tres preguntas para acertar
 Con el latín y sin instrumentos, piensa en polifonía sacra del Renacimiento. En italiano y con texto amoroso, madrigal. En alemán y con orquesta, cantata u oratorio barroco.
-La lengua es la pista que antes se oye. Ayuda reconocer cuatro o cinco palabras: *Kyrie, Gloria, Ave* en latín; *Herr, Gott* en alemán; *amore, morire* en italiano.
+La lengua es la pista que antes se oye. Ayuda reconocer cuatro o cinco palabras: *Gloria, Ave, Sanctus* en latín; *Kyrie*, que es griego; *Herr, Gott* en alemán; *amore, morire* en italiano.
 ej: Suena «Kyrie eleison»: es griego dentro de la misa, y la obra es la primera parte de una misa.
 ## La misa: cinco partes fijas
 Al no cambiar el texto, los compositores de todas las épocas han puesto música a las mismas palabras. Eso permite comparar a Machaut, Victoria, Bach y Mozart con un solo texto delante.

@@ -13,7 +13,7 @@ idea: El mismo polvo azul da cinco pinturas. Lo que cambia es lo que lo pega.
 ## Lo que pasa por dentro
 % pintura acuarela | oleo | acrilico
 - **Acuarela**: la luz atraviesa el color y rebota en el papel. ^0
-- **Óleo**: capas de aceite que la luz recorre despacio. ^1
+- **Óleo**: capas de aceite que dejan pasar la luz. ^1
 - **Acrílico**: una película de plástico, seca en minutos. ^2
 pre: Un cuadro parece tener luz dentro y tardó meses en secar. ¿Qué técnica es? | Óleo => La luz recorre despacio las capas de aceite. | Acrílico => Seca en minutos. | Acuarela => La luz rebota en el papel, y seca enseguida.
 ## El reloj decide
@@ -64,12 +64,12 @@ pre: Pintas al óleo sobre un cartón sin preparar y a los días aparece un cerc
 > Obra con una técnica propuesta y breve memoria.
 escribe: Un cielo luminoso con manchas suaves: ¿qué técnica eliges y por qué? | Acuarela: el blanco es el papel, así que lo reservas ; Mojado sobre mojado para que se funda ; Papel grueso, para que no se ondule
 * Un óleo tiene debajo una capa muy grasa y encima otra magra. ¿Qué le pasará? | se agrietará => La de abajo sigue moviéndose. | brillará más => El brillo lo da el aceite de arriba. | se borrará => El óleo no se borra solo.
-* Quieres una nube blanca en una acuarela. ¿Qué haces? | dejar el papel sin pintar => El blanco es el papel. | pintarla de blanco al final => La acuarela blanca no tapa. | rascarla con una llave => Rompería el papel.
+* Quieres una nube blanca en una acuarela. ¿Qué haces? | dejar el papel sin pintar => El blanco es el papel. | pintarla de blanco al final => La acuarela blanca apenas tapa. | rascarla con una llave => Rompería el papel.
 * ¿Por qué el papel de acuarela es grueso? | para que no se ondule => Aguanta el agua. | para que brille => Es mate. | para que pese => El peso es la consecuencia.
 * Quieres transparencias y manchas que se funden. ¿Qué técnica encaja? | acuarela => El agua mezcla los bordes. | pastel => Es seco y opaco. | linóleo => Es para estampar.
 ? ¿En qué orden se trabaja la acuarela? :: De claro a oscuro, reservando el blanco del papel.
 ? ¿Qué quiere decir «graso sobre magro»? :: Que cada capa de óleo debe llevar más aceite que la de abajo, para que no se agriete.
-? ¿Por qué el blanco de una acuarela se deja sin pintar? :: Porque el blanco es el propio papel: la acuarela blanca no tapa.
+? ¿Por qué el blanco de una acuarela se deja sin pintar? :: Porque el blanco es el propio papel: la acuarela blanca apenas tapa.
 guia: Quieres una niebla suave sobre un río, en un papel pequeño y en una hora.
 ver: dib 100 56 | poli blanco 10,6 90,6 90,48 10,48 & t 50 53 una niebla sobre el río | poli #e3edf6 10,6 90,6 90,30 10,30 | poli #b7cfe4 10,24 34,20 58,26 90,20 90,34 10,34 | poli #6f97bd 10,36 90,36 90,48 10,48 & t 50 30 el papel hace de niebla ^0
 paso: ¿Qué técnica eliges? | acuarela sobre papel húmedo => Se funde sola y seca pronto. | óleo sobre lienzo => Tarda días en secar. | estampa de linóleo => Da masas planas y bordes duros.
@@ -104,7 +104,7 @@ escribe: Define pigmento, colorante, imprimación y gramaje. | Pigmento: polvo q
 * ¿Qué pieza mantiene tensa la tela? | el bastidor => Es un marco de madera. | el paspartú => Es cartón para enmarcar. | el tórculo => Es una prensa de grabado.
 * «Polvo de color que aún no pega.» ¿Qué se está definiendo? | el pigmento => Le falta el aglutinante. | la pintura => Ya llevaría aglutinante. | el barniz => Es una capa protectora.
 ? ¿Qué es un pigmento? :: El polvo que da color a una pintura. Puede ser natural o sintético, orgánico o inorgánico.
-? ¿Qué diferencia un pigmento orgánico de uno inorgánico? :: El orgánico viene de seres vivos o lleva carbono; el inorgánico, de minerales o metales.
+? ¿Qué diferencia un pigmento orgánico de uno inorgánico? :: El orgánico viene de plantas o animales, o se fabrica en laboratorio con esa química; el inorgánico, de minerales o metales.
 ? ¿Para qué se usa el aceite de linaza? :: Como aglutinante y diluyente del óleo. Sale de la semilla del lino.
 ? ¿Para qué se usa la goma arábiga? :: Como aglutinante de la acuarela y el gouache, y para proteger la piedra en litografía.
 ? ¿Qué es un bastidor? :: El marco de madera sobre el que se tensa el lienzo.
@@ -177,7 +177,7 @@ pre: Se te cae una gota de tinta en mitad del cielo. ¿Qué haces? | La conviert
 ! Intentar borrar una mancha de tinta: se integra en el dibujo o se empieza de nuevo.
 > La técnica mixta más agradecida: cera debajo, acuarela o tinta encima.
 clasifica: ¿Seca o húmeda? | Seca: sanguina, pastel, grafito ; Húmeda: aguada, plumilla
-escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gris. | La cera repele el agua: lo que tapa queda del color del papel ; Papel gris: es el medio tono ; Añades luz con blanco y sombra con negro
+escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gris. | La cera repele el agua: lo que tapa no coge la acuarela ; Papel gris: es el medio tono ; Añades luz con blanco y sombra con negro
 * La acuarela resbala sobre una zona del papel. ¿Qué había debajo? | cera => La grasa repele el agua. | grafito => El agua pasaría por encima. | papel gris => El color no cambia la absorción.
 * Quieres un cielo gris en degradado con tinta. ¿Qué técnica usas? | aguada => Tinta con más o menos agua. | plumilla => Da líneas, no manchas. | rotulador => Da un tono plano.
 * Dibujas en papel gris. ¿Qué pones con la barra blanca? | las luces => El medio tono ya lo da el papel. | las sombras => Van con la barra oscura. | el contorno entero => Aplanaría el dibujo.
@@ -360,7 +360,7 @@ idea: Un surco con tinta, un papel húmedo y una prensa. Con tu mano o con ácid
 ## Tu mano o el ácido
 % dib 100 56 | poli #c98d4e 8,30 44,30 44,42 28,42 26,34 24,42 8,42 & linea 36 6 27 32 & t 26 50 directa: tú rayas | poli #c98d4e 56,30 92,30 92,42 56,42 & poli tinta 56,27 70,27 70,30 56,30 & poli tinta 78,27 92,27 92,30 78,30 & t 74 22 barniz rayado & bola 74 33 3 lima & t 74 50 indirecta: muerde el ácido
 - **Directas**: **buril** y **punta seca**. ^0
-- **Indirectas**: **aguafuerte** y **aguatinta**. El ácido entra donde rayaste el barniz. ^1
+- **Indirectas**: **aguafuerte** y **aguatinta**. El ácido muerde lo que el barniz o la resina no tapan. ^1
 - El aguafuerte da líneas; la aguatinta, manchas de tono.
 ## Un aguafuerte, paso a paso
 % dib 100 56 | poli #c9793a 10,30 90,30 90,42 10,42 & b=poli #1b1b1f 10,27 90,27 90,30 10,30 & t 50 47 plancha de cobre :: Un barniz cubre el metal | quita b & v0=poli #1b1b1f 10,27 28.4,27 28.4,30 10,30 & v1=poli #1b1b1f 31.6,27 48.4,27 48.4,30 31.6,30 & v2=poli #1b1b1f 51.6,27 68.4,27 68.4,30 51.6,30 & v3=poli #1b1b1f 71.6,27 90,27 90,30 71.6,30 & l=+linea 70 26 78 10 gris & s=t 50 14 rayas el barniz :: La punta lo raya y deja el metal al aire | quita l s & a=poli #9fdcb4 10,20 90,20 90,27 10,27 & h0=+poli #8a4a1c 28.2,30 31.8,30 30,37 & h1=+poli #8a4a1c 48.2,30 51.8,30 50,37 & h2=+poli #8a4a1c 68.2,30 71.8,30 70,37 & r=t 50 16 ácido :: El ácido muerde solo donde no hay barniz. Más tiempo, línea más negra | quita a r v0 v1 v2 v3 :: Se limpia todo: quedan los surcos | n0=+poli #111114 28.2,30 31.8,30 30,37 & n1=+poli #111114 48.2,30 51.8,30 50,37 & n2=+poli #111114 68.2,30 71.8,30 70,37 & e=t 50 24 tinta en los surcos :: Se entinta y se limpia la superficie: la tinta se queda dentro | quita e & poli #fffdf3 10,26.6 90,26.6 90,30 10,30 & bola q 50 16 9 gris & flecha 74 8 74 22 rojo & t 86 14 presión & t 26 14 papel húmedo :: El tórculo aprieta el papel y la tinta sale
@@ -401,7 +401,7 @@ pre: Tapas con cinta una zona de la malla y pasas la tinta. ¿Cómo sale? | Sin 
 % dib 100 56 | poli papel 14,4 86,4 86,52 14,52 & poli #8fb3d9 22,9 78,9 78,38 22,38 & t 50 24 la imagen | t 26 45 7/50 & flecha 8 50 21 46 rojo & t 6 54 número | t 50 45 «El puerto» & t 74 45 firma, a lápiz
 - **7/50**: la copia 7 de una tirada de 50. ^1
 - ***P. A.***: prueba de artista, fuera de la numeración.
-- No es una fotocopia: es **obra original múltiple**. Si solo sale una copia, es un **monotipo**.
+- No es una fotocopia: es **obra original múltiple**. Si la imagen no se puede repetir, es un **monotipo**.
 ## Para estampar
 % estampa relieve
 - **Gubia**: herramienta de filo curvo para vaciar la plancha. ^0
@@ -424,7 +424,7 @@ escribe: Compara litografía y serigrafía y explica qué significa 12/50. | Lit
 ? ¿Qué es la serigrafía? :: Una estampación en la que la tinta atraviesa una malla.
 ? ¿Qué significa «7/50» en una estampa? :: Que es la copia número 7 de una tirada de 50.
 ? ¿Qué significa *P. A.* en una estampa? :: Prueba de artista: un ejemplar fuera de la numeración.
-? ¿Qué es un monotipo? :: Una estampa de la que solo sale una copia.
+? ¿Qué es un monotipo? :: Una estampa única: se pinta sobre la plancha y al imprimir se va la tinta.
 ? ¿Qué es una gubia? :: Una herramienta de filo curvo para tallar madera o linóleo.
 ? ¿Qué es el estarcido? :: Pintar a través de los huecos de una plantilla.
 guia: Bajo una estampa pone «7/50» y una firma a lápiz.
@@ -446,17 +446,17 @@ idea: Lee la etiqueta, lleva el aguarrás al punto limpio y aleja la acuarela de
 % dib 100 56 | caja 18 26 16 18 gris & t 18 26 fregadero & ico 18 10 4 rojo ban & t 18 42 contamina el agua | caja 50 26 16 18 gris & t 50 26 papelera & ico 50 10 4 rojo ban & t 50 42 puede arder | caja 82 26 16 18 verde & t 82 26 punto limpio & ico 82 10 4 verde check & t 82 42 aquí sí
 - El **aguarrás** usado: déjalo reposar, reutiliza lo limpio y lleva el resto al **punto limpio**. ^2
 - Los trapos con aceite de linaza, extendidos o en agua: arrugados pueden calentarse solos y arder.
-pre: Tiras un trapo con aceite de linaza, hecho una bola, a la papelera. ¿Qué puede pasar? | Que arda solo => Se calienta al secar. | Que se endurezca => Pasa, pero no es el peligro. | Que manche el suelo => Es lo de menos.
+pre: Tiras un trapo con aceite de linaza, hecho una bola, a la papelera. ¿Qué peligro hay? | Que arda solo => Se calienta al secar. | Que suelte ácido => El aceite no lo lleva. | Que manche el suelo => Es lo de menos.
 ## Que dure
 % dib 100 56 | poli papel 34,10 66,10 66,44 34,44 & forma #5e9fd6 42,20 58,20 58,34 42,34 & t 50 50 tu acuarela | ico 14 14 5 ambar sun & flecha 20 16 32 20 ambar & t 14 24 destiñe | ico 86 14 5 cian droplets & flecha 80 16 68 20 cian & t 86 24 hongos | ico 86 40 5 tierra file-warning & t 84 50 papel ácido: amarillea
 - **Luz**, **humedad** y **acidez**: los tres enemigos del papel. ^3
 ## Un marco es un escudo
 % dib 100 56 | poli tierra 16,6 84,6 84,50 16,50 & poli papel 20,10 80,10 80,46 20,46 & t 50 54 marco | poli #efe9dc 20,10 80,10 80,46 20,46 & t 50 13 paspartú sin ácido | poli blanco 32,17 68,17 68,39 32,39 & forma #5e9fd6 42,22 58,22 58,34 42,34 & t 50 28 obra & t 50 43 y delante, un cristal
-- El **paspartú** separa la obra del cristal: si se tocan, sale moho. ^2
+- El **paspartú** separa la obra del cristal: si se tocan, con humedad se pega o sale moho. ^2
 - Y lejos del sol.
 ! Dejar trapos con aceite de linaza arrugados: pueden calentarse solos y arder.
 clasifica: ¿Qué estropea? | Al papel: humedad, luz directa, acidez ; Al óleo: golpes, cambios bruscos de humedad
-escribe: Explica cinco normas de seguridad y conservación en un taller. | Ventilar y guardar los disolventes cerrados ; Guantes y mascarilla con ácidos y polvo ; Residuos en su recipiente, no por el desagüe ; Papel sin ácido, poca luz y humedad estable ; Marco con paspartú, para que el cristal no toque la obra
+escribe: Explica cinco normas de seguridad y conservación en un taller. | Ventilar y guardar los disolventes cerrados ; Guantes y gafas con los ácidos, y mascarilla con el polvo ; Residuos en su recipiente, no por el desagüe ; Papel sin ácido, poca luz y humedad estable ; Marco con paspartú, para que el cristal no toque la obra
 * ¿Qué haces con el aguarrás usado? | llevarlo al punto limpio => Contamina mucho. | tirarlo por el desagüe => Llega al agua. | echarlo a la papelera => Es inflamable.
 * Tu acuarela ha perdido color en dos años. ¿Qué pudo pasar? | le daba el sol => La luz destiñe. | tenía paspartú => Eso la protege. | estaba en un cajón => A oscuras se conserva mejor.
 * Trabajas con polvo de pastel. ¿Qué te pones? | mascarilla => No se respira el polvo. | gafas de sol => No protegen de nada. | guantes de lana => Mancharían el dibujo.

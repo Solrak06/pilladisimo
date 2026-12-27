@@ -74,7 +74,7 @@ caza: El peso | Al apoyarse en una pierna, la cadera de ese lado ((sube)). Los h
 # retrato-escorzo
 caso: Pones los ojos en la parte de arriba de la cabeza y la frente queda diminuta.
 r: ¿A qué altura van los ojos? | A la mitad de la cabeza | A un tercio, contando desde arriba => Ahí está más o menos el nacimiento del pelo y la frente. | Justo debajo del pelo => Dejarías sin frente a la persona.
-s: Mide desde la barbilla hasta lo alto del cráneo, con pelo incluido.
+s: Mide desde la barbilla hasta lo alto del cráneo, no hasta el flequillo.
 s: La mitad es la línea de los ojos.
 s: Entre los dos ojos cabe otro ojo.
 s: De ojos a barbilla, a media altura, la base de la nariz.

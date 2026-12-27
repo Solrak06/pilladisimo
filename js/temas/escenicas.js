@@ -246,7 +246,7 @@ fin: Prólogo, párodo, episodios, estásimos y éxodo: cinco palabras en orden.
 idea: Un viejo avaro, una tarde entera de teatro y cuatro reglas para gustar.
 ## Pantalone, el viejo avaro
 % obra pantalone | P 36 14 ambar nariz de gancho y barbita | P 50 45 rojo traje rojo y ceñido | P 78 60 azul capa negra
-- En la ***commedia dell'arte*** cada personaje es un tipo fijo, con su máscara y su manera de andar. ^0
+- En la ***commedia dell'arte*** cada personaje es un tipo fijo, casi siempre con máscara y con su manera de andar. ^0
 - **Pantalone**: comerciante de **Venecia**, rico, viejo y tacaño. ^1
 - Va encorvado, y siempre lo engañan sus criados. ^2
 - No había texto escrito entero: improvisaban sobre un guion. ^3
@@ -343,7 +343,7 @@ escribe: Compara el teatro dramático con el épico de Brecht. | Dramático: el 
 ? ¿Qué funciones tiene el narrador en el teatro épico? :: Adelanta los hechos, une escenas, comenta la acción y recuerda al público que está en un teatro.
 ? ¿Qué propone Augusto Boal? :: El teatro del oprimido: el público sube a escena, cambia lo que pasa y ensaya cómo defenderse en la vida.
 guia: «Contextualice a Bertolt Brecht y cite dos de sus obras.»
-ver: hoja {a:Dramaturgo alemán del siglo XX,} {b:creador del teatro épico.} {c:Busca que el público juzgue, no que se emocione.} {d:Madre Coraje y sus hijos y La ópera de los tres centavos.} | m a azul época y lugar | m b ambar corriente | m c verde rasgo | m d rosa dos obras ^1
+ver: hoja {a:Dramaturgo alemán del siglo XX,} {b:creador del teatro épico.} {c:Busca que el público juzgue, no solo que se emocione.} {d:Madre Coraje y sus hijos y La ópera de los tres centavos.} | m a azul época y lugar | m b ambar corriente | m c verde rasgo | m d rosa dos obras ^1
 paso: ¿Por dónde empiezas? | por la época y el lugar => Contextualizar es situar. | por el argumento de una obra => Se te irá el espacio. | por tu opinión => No la piden.
 paso: ¿Qué corriente le pones? | teatro épico => Lo define él mismo. | teatro del absurdo => Ese es Beckett. | teatro de la crueldad => Ese es Artaud.
 paso: ¿Qué rasgo no puede faltar? | el distanciamiento => Es su idea más conocida. | la memoria emotiva => Es de Stanislavski. | la escritura automática => Es del surrealismo.
@@ -440,7 +440,7 @@ pre: En una iglesia de Elche, un ángel baja cantando desde la cúpula. ¿De qu�
 - **Isadora Duncan** dejó el corsé y las zapatillas de punta. ^1
 - Nace la **danza moderna**: primero la emoción, después el paso.
 ! Llamar teatro a toda fiesta popular: piensa si hay historia, personajes o solo acción real.
-clasifica: ¿Con texto o sin él? | Con palabra: monólogo, sainete ; Sin palabra: mimo, danza, circo
+clasifica: ¿Con texto o sin él? | Con palabra: monólogo, sainete ; Casi sin palabra: mimo, danza, circo
 escribe: Explica qué tienen de teatro una fiesta popular y la danza-teatro de Pina Bausch. | Fiesta: espacio, vestuario, papeles y un público que participa ; *Castells* o el *Misteri d'Elx*: técnica y tradición, patrimonio ; Pina Bausch: movimiento, gesto diario y emoción sin contar una historia seguida
 * ¿Dónde se representa el *Misteri d'Elx*? | en una basílica => En Elche, cada agosto. | en un corral => Es un drama sacro. | en la playa => No sale de la iglesia.
 * ¿Qué tiene un *castell* en común con el teatro? | público, música y vestuario => Pero no representa una historia. | un texto que memorizar => No hay palabras. | personajes inventados => Cada cual es quien es.
@@ -454,7 +454,7 @@ escribe: Explica qué tienen de teatro una fiesta popular y la danza-teatro de P
 idea: Eliges qué puerta abres. Y después explicas por qué te ha gustado.
 ## Meterte dentro
 % dib 100 56 | poli papel 6,6 44,6 44,26 6,26 & poli papel 50,6 94,6 94,26 50,26 & poli papel 6,32 44,32 44,50 6,50 & poli papel 50,32 94,32 94,50 50,50 & t 25 10 cocina & t 72 10 baile & t 25 36 cárcel & t 72 36 jardín & bola a 12 20 2.6 rojo & bola b 18 20 2.6 rojo & bola c 60 20 2.6 rojo | mueve a 66 20 & mueve b 14 44 | mueve a 66 44 & mueve c 24 20
-- En el teatro **inmersivo** no hay butaca: tú eliges qué puerta abres. ^1
+- En el teatro **inmersivo** no hay butaca: estás dentro, y a menudo eliges qué puerta abres. ^1
 - Dos personas salen del mismo espectáculo habiendo visto cosas distintas. ^2
 ## Con sus propias palabras
 % dib 100 56 | fig a 14 34 24 verde persona & ico m 26 24 4.6 gris mic & T 58 14 «Yo… eh… me fui» :: Entrevista: alguien cuenta algo real | ico b 45 36 7 ambar file-text & flecha 28 36 36 36 gris & t 45 48 con sus dudas :: Transcripción: el «eh» se queda | ico c 64 36 7 azul scissors & t 64 26 se ordena :: Montaje: se elige | fig d 88 34 24 rojo persona & flecha 72 36 79 36 gris & t 87 50 igual :: Escena: un actor lo dice igual

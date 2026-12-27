@@ -59,7 +59,7 @@ idea: Hay un producto que no cambia aunque gires la recta. Con él se resuelven 
 - Una recta que gira alrededor de $P$ corta la circunferencia en $A$ y en $B$. ^0
 - $PA$ y $PB$ cambian, pero su **producto** es siempre el mismo: la **potencia** de $P$. ^0
 - Con la tangente, $A$ y $B$ se juntan en $T$: la potencia es $PT^2$. ^1
-= Potencia: $P=PA\cdot PB=d^2-r^2=PT^2$
+= Potencia, con $P$ fuera: $P=PA\cdot PB=d^2-r^2=PT^2$
 ## Eje radical: la misma potencia
 % traza p A 30 28 s & c A 14 azul & p B 70 28 s & c B 11 ambar & r A B :: Dos circunferencias | e=rad cA cB rojo :: Una recta perpendicular a la que une los centros | va P e 1 & tg _s P cA 1 & tg _u P cB 1 & r P _s verde & r P _u verde & t 84 7 {P-_s} = {P-_u} :: Desde cualquiera de sus puntos, las dos tangentes miden igual
 - El **eje radical** son los puntos con la misma potencia respecto a las dos. ^2
@@ -793,7 +793,7 @@ idea: Un mapa con curvas dice lo mismo que una maqueta. Solo hay que aprender a 
 - Un **perfil** es el corte vertical del terreno por una línea. ^1
 - Cada cruce con una curva se baja a su altura. ^1
 - Mira la izquierda: curvas juntas arriba, ladera empinada abajo. ^1
-pre: En el mapa tu camino cruza curvas muy separadas y luego muy juntas. ¿Qué notas al andar? | Llano y luego cuesta => Curvas juntas: sube en poco espacio. | Cuesta y luego llano => Es justo al revés. | Todo igual => La separación dice la pendiente.
+pre: En el mapa tu camino cruza curvas muy separadas y luego muy juntas. ¿Qué notas al andar? | Suave y luego empinado => Curvas juntas: sube en poco espacio. | Empinado y luego suave => Es justo al revés. | Todo igual => La separación dice la pendiente.
 ## Una explanada en la ladera
 % dib 100 56 | poli tierra 4,14 96,46 96,54 4,54 :: Una ladera, vista de lado | poli rojo 28,22.3 28,34 61.5,34 & t 34 18 desmonte :: Se quita la tierra que queda por encima: desmonte | poli verde 61.5,34 80,34 88,43.2 & t 82 28 terraplén :: Con ella se rellena lo que falta: terraplén | linea 28 34 82 34 tinta & t 58 14 explanada & flecha 58 17 58 33 tinta :: Queda un suelo llano para construir
 - Para construir en una ladera hace falta un suelo horizontal, la explanada.
@@ -828,7 +828,7 @@ idea: Un plano bien normalizado lo entiende igual quien lo dibuja y quien fabric
 - En Europa se usa el **primer diedro**: la planta va **debajo** del alzado. ^0
 - El perfil izquierdo va a la **derecha**: es la sombra que deja la pieza en la pared del otro lado. ^0
 - Con todas las vistas alineadas, las medidas pasan de una a otra. ^0
-pre: Tienes el alzado y quieres dibujar la planta. ¿Qué medidas ya no hace falta tomar? | Las de anchura => Se bajan en vertical desde el alzado. | Las de altura => En la planta no se ven. | Las de fondo => El alzado no las da.
+pre: Tienes el alzado y quieres dibujar la planta. ¿Qué medidas bajas del alzado a la planta? | Las de anchura => Se bajan en vertical, sin volver a medir. | Las de altura => En la planta no se ven. | Las de fondo => El alzado no las da.
 ## Cada línea dice algo
 % casquillo contorno | oculta | eje | cota
 - **Continua gruesa**: aristas y contornos que se ven. ^0
@@ -868,7 +868,7 @@ pre: Dibujas a escala 1:2 una pieza de 80 mm. ¿Qué número escribes en la cota
 ## El carné del plano
 % dib 100 56 | poli papel 5,2 95,2 95,52 5,52 & poli suave 18,12 52,12 52,32 18,32 & linea 14 22 56 22 rojo & bola o 35 22 6 papel & caja j 74 43 38 14 claro :: El plano y su cajetín | caja j1 74 38.5 36 4.4 papel Soporte de eje & caja j2 65 43.2 18 4.2 papel Escala 1:2 & caja j3 83.5 43.2 17 4.2 papel Acero & caja j4 65 47.8 18 4.2 papel Fecha & caja j5 83.5 47.8 17 4.2 papel Autoría :: Quién, qué, a qué escala
 - El **cajetín** lleva autoría, título, escala, sistema de vistas, fecha y material. ^1
-- Sin la escala, el dibujo no se puede interpretar. ^1
+- La escala dice cuánto se ha ampliado o reducido el dibujo. ^1
 ! Repetir cotas o cruzar líneas de cota.
 clasifica: ¿Qué escala es? | Reducción: 1:50, 1:2 ; Natural: 1:1 ; Ampliación: 5:1, 2:1
 escribe: Escribe cinco normas para acotar bien y explica qué pasa con la cota al cambiar de escala. | Cada medida, una sola vez y en la vista donde mejor se vea ; Fuera de la pieza y sin que se crucen las líneas ; No se acota sobre líneas ocultas ; La cota dice la medida real: no cambia con la escala ; $\varnothing$ para diámetros y R para radios

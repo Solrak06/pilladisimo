@@ -61,10 +61,10 @@ idea: *Hala ere*, *beraz*, *gainera*: cada uno avisa de lo que viene. Y el verbo
 pre: Un párrafo empieza con *Laburbilduz*, «resumiendo». ¿En qué parte estás? | *Ondorioa* => El cierre. | *Sarrera* => La entrada, donde presentas el tema. | *Garapena* => El desarrollo, donde das razones.
 ## El orden no es el del castellano
 % cambia a He leído / b el libro => b Liburua / a irakurri dut
-- En castellano, primero el verbo. ^0
+- En castellano, el verbo va antes que el libro. ^0
 - En euskera, el verbo suele ir **al final**. ^1
 ! Traducir del castellano palabra por palabra: el orden del euskera es otro.
-! Poner *hala ere* en medio como si fuera «pero»: para unir dos oraciones se usa *baina*.
+! Unir dos oraciones con *hala ere* como si fuera «pero»: para eso está *baina*. *Hala ere* es «sin embargo».
 > Comprensión de un texto y redacción. El modelo lo publica la universidad de tu comunidad.
 parejas: Lokailuak (conectores) | hala ere = sin embargo ; beraz = por tanto ; gainera = además ; adibidez = por ejemplo ; azkenik = por último ; hau da = es decir
 clasifica: ¿Para qué sirve? | Contraste: hala ere, baina, aldiz ; Consecuencia: beraz, horregatik ; Orden: lehenik, ondoren, azkenik
@@ -445,7 +445,7 @@ guia: Traduce: *« Esta película es mejor que el libro. »* Película, *filma*;
 ver: cambia a Esta película / b es / c mejor / d que el libro => a Film hau / d liburua baino / c hobea / b da ^0
 paso: ¿Qué palabra significa «que» al comparar? | baino => Va detrás del libro. | bezain => Es para la igualdad. | -la => Es para «creo que».
 paso: ¿Cómo se dice «mejor»? | hobea => Es irregular. | onagoa => *On* no sigue la regla. | onena => Es «el mejor».
-paso: ¿Dónde va *da*? | al final => El verbo cierra la frase. | al principio => Es el orden del castellano. | detrás de *film hau* => Rompería la comparación.
+paso: ¿Dónde va *da*? | al final => El verbo cierra la frase. | al principio => En euskera no abre la frase. | detrás de *film hau* => Rompería la comparación.
 fin: Film hau liburua baino hobea da.
 
 # hitzak | Hiztegia: vocabulario por piezas y por temas | Palabras y lengua
@@ -563,7 +563,7 @@ idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber
 - **Euskaltzaindia** es la academia de la lengua vasca. ^1
 - La dictadura la echa de la vida pública. ^2
 - En **Arantzazu** se acuerdan las bases del batua, con la propuesta de **Koldo Mitxelena**. ^3
-- Con el **Estatuto** es oficial; con la **ley** de 1982, entra en la escuela. ^5
+- Con el **Estatuto** es oficial; con la **ley** de 1982, entra en toda la escuela vasca. ^5
 pre: ¿Qué pasó en 1968 en Arantzazu? | Se acordó una forma común => Son las bases del batua, para escribir todos igual. | Se prohibió hablar euskera => Lo había apartado antes la dictadura. | Se aprobó el Estatuto vasco => Es de 1979.
 ## Saber no es usar
 % dib 100 56 | fig a 14 22 18 azul persona & fig b 34 22 18 rosa persona & ico m 24 9 5 verde message-circle & ico p 6 9 4 gris school & t 25 38 en clase & caja q 25 46 26 7 verde euskera :: La escuela da conocimiento | punt 50 4 50 52 gris & fig c 64 22 18 azul persona & fig d 84 22 18 rosa persona & ico n 74 9 5 naranja message-circle & ico v 74 28 4.4 gris volleyball & t 75 38 en el recreo & caja r 75 46 26 7 naranja castellano :: La calle decide el uso
@@ -664,7 +664,7 @@ pre: A un *bertsolari* le dan un tema y empieza a cantar. ¿Qué tenía ya pensa
 - **Kirmen Uribe** cuenta tres generaciones durante un viaje en avión. ^0
 - **Katixa Agirre** mezcla ensayo y novela negra. ^1
 - **Mariasun Landa** es la gran voz de la literatura infantil.
-! Decir que un bertso se lleva aprendido: se improvisa ante el público.
+! Decir que el *bertsolari* de una plaza lleva los versos aprendidos: los improvisa ante el público.
 > Las lecturas cambian cada curso: comprueba las de tu convocatoria.
 clasifica: ¿Género? | Narrativa: Obabakoak, Egunero hasten delako, Zergatik panpox ; Poesía: Harri eta Herri, Biotz-begietan
 escribe: Explica *Obabakoak* y qué es el bertsolarismo. | Bernardo Atxaga, 1988, relatos en torno a Obaba ; Mezcla memoria, fantasía y otros libros; Premio Nacional de Narrativa ; La novela moderna empieza con *Leturiaren egunkari ezkutua*, de Txillardegi, 1957 ; Bertsolaritza: improvisar versos cantados, con medida, rima y melodía

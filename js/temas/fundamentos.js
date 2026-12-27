@@ -104,7 +104,7 @@ orden: Comentar una obra | Describe lo que se ve > Analiza la forma > Busca los 
 escribe: Explica los pasos de un comentario de obra y la diferencia entre describir e interpretar. | Identificar, describir, analizar, explicar el significado y valorar ; Describir: lo que cualquiera ve ; Interpretar: lo que significa, con pruebas de la imagen ; El estilo se justifica con rasgos concretos
 * Alguien dice que el perro de este retrato representa la fidelidad. ¿Qué está haciendo? | iconografía => Reconoce un símbolo. | iconología => Eso explicaría la época. | análisis formal => Eso hablaría de línea y color.
 ver: obra arnolfini~ | m 38 78 28 20 ambar ^1
-* ¿Qué va primero en un comentario? | la descripción => Lo que se ve, sin interpretar. | la valoración => Va al final. | el contexto => Va después del análisis.
+* Ya has puesto la ficha de la obra. ¿Qué va después? | la descripción => Lo que se ve, sin interpretar. | la valoración => Va al final. | el contexto => Va después del análisis.
 * Dices que una vela encendida representa la presencia de Dios. ¿Qué nivel es? | iconográfico => Reconoces un símbolo. | descriptivo => Sería decir solo «hay una vela». | técnico => Hablaría de la pintura al óleo.
 * ¿Qué se pregunta la iconología? | qué dice la obra de su tiempo => Es el nivel más profundo. | qué colores se usan => Eso es análisis formal. | cuánto mide el cuadro => Eso es la ficha.
 ? ¿Qué estudia la iconografía? :: Los temas y símbolos de una imagen: quién es quién y qué representa cada cosa.
@@ -341,7 +341,7 @@ escribe: Compara cómo emocionan Bernini y Goya. | Bernini: teatro, luz escondid
 ver: obra tresmayo~ | f 20 34 30 46 ^1
 * ¿Qué instante elige Bernini para esculpir? | el de máxima emoción => El punto más alto de la historia. | el de reposo, antes de actuar => Eso hace el Renacimiento. | el del nacimiento => No es lo habitual.
 * ¿Por qué Goya no enseña la cara de los soldados? | para que sean una máquina => Sin rostro no hay compasión. | por falta de tiempo => Es una decisión. | para que no los detuvieran => No es la razón.
-* ¿Qué recurso comparten Caravaggio y Bernini? | la luz dirigida => Ilumina solo lo que importa. | el color plano => Eso llega con la estampa y el cartel. | la geometría pura => Eso es la abstracción.
+* ¿Qué recurso comparten Caravaggio y Bernini? | la luz dirigida => Ilumina solo lo que importa. | el color plano => Los dos buscan el volumen. | la geometría pura => Eso es la abstracción.
 ? ¿Qué quiso hacer Goya con los soldados de *El 3 de mayo*? :: Los pintó de espaldas y sin rostro, como una máquina de matar.
 ? ¿Qué recursos usa el Barroco para emocionar? :: Luz dirigida, diagonales y el instante de máxima tensión.
 ? ¿Quién esculpió el *Éxtasis de santa Teresa*? :: Gian Lorenzo Bernini, en Roma, a mediados del siglo XVII.
@@ -405,7 +405,7 @@ idea: Tinta negra, recortes, gestos y cuerpos que se deshacen.
 ## Fluxus: la obra es lo que pasa
 % dib 100 56 | poli suave 6,46 94,46 94,50 6,50 & fig 30 32 28 azul mujer & t 30 54 alguien hace una acción | fig 62 34 22 ambar persona & fig 76 34 22 verde persona< & t 72 54 el público participa | flecha 44 26 54 26 rojo & flecha 54 32 44 32 rojo & t 50 8 y al acabar no queda cuadro
 - Años 60: **George Maciunas** y **Yoko Ono** mezclan música, gesto y vida. ^1
-- No hay objeto que vender. ^2
+- Importa la acción, no el objeto. ^2
 pre: Una obra consiste en escuchar un minuto la calle. ¿Qué se puede vender? | Nada => En Fluxus, la obra es lo que pasa. | La calle => Solo es donde ocurre. | El silencio => No hay objeto que llevarse.
 ## Francis Bacon: el cuerpo que se deshace
 % dib 100 56 | linea 20 8 80 8 & linea 20 8 12 50 & linea 80 8 88 50 & linea 30 14 70 14 & linea 30 14 30 44 & linea 70 14 70 44 & linea 30 44 70 44 & t 50 52 una jaula de líneas | poli rosa 40,44 41,34 46,31 43,27 44,18 49,15 56,17 59,24 55,30 58,33 62,44 & curva rojo 41,20 48,27 60,19 & curva papel 43,25 50,20 58,27 & curva tinta 46,20 49,19 51,21 & curva rojo 45,29 52,31 57,26 & T 50 5 y dentro, una cara que se borra
@@ -517,7 +517,7 @@ pre: Te pones muy cerca de un lienzo enorme con dos rectángulos borrosos. ¿Qu�
 % obra klint | m 26 16 60 36 ambar formas que crecen | m 38 52 40 38 azul letras, espirales, pétalos
 - La sueca **Hilma af Klint** pinta cuadros abstractos ya en **1906**. ^1
 - Pidió que no se enseñaran hasta veinte años después de su muerte. Por eso los libros la olvidaron.
-! Buscar «qué se parece» en una obra abstracta.
+! Buscar a qué se parece una obra abstracta.
 parejas: Tipos de abstracción | Kandinsky = lírica ; Mondrian = geométrica ; Pollock = gestual ; Rothko = campos de color
 escribe: Explica dos caminos hacia la abstracción y qué aportó Hilma af Klint. | Mondrian simplifica el árbol hasta líneas y colores primarios ; Kandinsky busca una emoción como la de la música ; Tras 1945: gesto de Pollock y campos de color de Rothko ; Af Klint hizo obras abstractas desde 1906, antes que ellos, y casi no se conocieron
 * ¿Qué busca la abstracción? | emocionar u ordenar sin representar => Como la música sin letra. | esconder un objeto para que lo adivines => No es un acertijo. | copiar la realidad con más detalle => Eso es el hiperrealismo.
@@ -542,12 +542,12 @@ idea: Un invernadero gigante, una torre de quita y pon y una casa sin rectas.
 ## Hierro y vidrio
 % obra cristal | m 18 26 80 14 ambar piezas iguales, hechas en fábrica | m 58 18 16 22 azul vidrio en lugar de muro
 - **Paxton**, 1851: un invernadero gigante, montado en meses. ^0
-- Lo hizo un jardinero, no un arquitecto. ^1
+- Paxton era jardinero y hacía invernaderos: de ahí sacó la idea. ^1
 ## La torre que iban a desmontar
 % obra eiffel | l 24 86 48 8 rojo & l 76 86 48 8 rojo su forma sale del viento | f 38 14 24 42 la estructura, a la vista
 - 1889. Se levantó para una exposición, por veinte años. ^0
 - El hierro ya no se esconde: es la belleza. ^1
-pre: En 1889 algunos artistas firman contra una torre «inútil». ¿Qué les molestaba? | El hierro a la vista => Hasta entonces se escondía. | La piedra tallada => No lleva. | Que fuera antigua => Era lo más nuevo de París.
+pre: En 1887, con la torre a medio empezar, varios artistas firman contra ella por «inútil». ¿Qué les molestaba? | El hierro a la vista => Lo veían propio de una fábrica, no de un monumento. | La piedra tallada => No lleva. | Que fuera antigua => Era lo más nuevo de París.
 ## Modernismo: la línea que crece
 % obra metro | m 35 30 33 12 ambar hasta las letras son plantas | m 28 8 47 30 azul un tejado como un ala
 - **Guimard** en París, **Horta** en Bruselas, **Gaudí** en Barcelona. ^1
@@ -562,7 +562,7 @@ orden: Del vidrio a la curva | Crystal Palace, 1851 > Torre Eiffel, 1889 > Bocas
 escribe: Compara la arquitectura del hierro con el Modernismo. | Hierro y vidrio: piezas en serie, montaje rápido y estructura a la vista; Crystal Palace, 1851 ; Torre Eiffel, 1889: pensada para desmontarse ; Modernismo: línea curva, artesanía y naturaleza; Horta, Gaudí ; Los dos rechazan copiar estilos antiguos
 * ¿De qué estilo es esta entrada de metro? | Art Nouveau => Curvas y formas de planta. | Art Déco => Sería geométrica. | Bauhaus => No tendría adorno.
 ver: obra metro~ ^0
-* ¿Qué era por dentro el Crystal Palace? | un invernadero gigante => Piezas de hierro y vidrio montadas en meses. | un palacio de cristal de reyes => Fue para una exposición. | una estación de tren => Usaban la misma técnica, pero no lo era.
+* ¿A qué se parecía por dentro el Crystal Palace? | a un invernadero gigante => Piezas de hierro y vidrio montadas en meses. | a un palacio de reyes => Fue para una exposición. | a una catedral gótica => No hay piedra: solo hierro y vidrio.
 * ¿Qué escandalizó al principio de la torre Eiffel? | que el hierro quedara a la vista => Parecía una obra sin terminar. | que fuera demasiado baja => Fue la construcción más alta del mundo. | que tuviera vidrieras => No las tiene.
 * ¿De dónde toma sus formas Gaudí? | de la naturaleza => Huesos, conchas, plantas. | de las máquinas => Eso le interesa al futurismo. | de los templos griegos => Eso es el Neoclasicismo.
 ? ¿Quién diseñó las bocas de metro modernistas de París? :: Hector Guimard, hacia 1900.
@@ -767,7 +767,7 @@ idea: Una caja oscura, ocho horas de luz y unos cuantos nombres que caen a menud
 - **Niépce**: ocho horas o más de luz para una sola imagen. ^0
 - **Man Ray**: *El violín de Ingres* (1924). Una espalda convertida en violín, con dos trazos. ^0
 - **Ansel Adams**: paisajes de Yosemite en blanco y negro, nítidos hasta el fondo. ^1
-- **Georges Méliès**: *Viaje a la Luna* (1902), los primeros efectos especiales. ^2
+- **Georges Méliès**: *Viaje a la Luna* (1902), pionero de los efectos especiales. ^2
 pre: Una foto en blanco y negro de Yosemite, nítida del primer árbol a la última montaña. ¿De quién? | De Ansel Adams => Sus paisajes son nítidos hasta el fondo. | De Man Ray => Juega con el cuerpo y el sueño. | De Niépce => Su foto apenas se distingue.
 ## Cine en una frase
 % dib 100 56 | poli #23232b 2,4 98,4 98,44 2,44 & +poli claro 5,10 26,10 26,38 5,38 & +ico a 15.5 24 7 gris cog & t 15 50 Chaplin :: Reino Unido. Tiempos modernos: el obrero y la máquina | +poli claro 28.5,10 49.5,10 49.5,38 28.5,38 & +ico b 39 24 7 lila eye & t 39 50 Buñuel :: España. La edad de oro: surrealismo | +poli claro 52,10 73,10 73,38 52,38 & +fig c1 57 26 13 tierra soldado & +fig c2 63 26 13 tierra soldado & +fig c3 69 26 13 tierra soldado & t 62 50 Kurosawa :: Japón. Los siete samuráis | +poli claro 75.5,10 96,10 96,38 75.5,38 & +ico d 85.7 24 7 ambar trophy & t 85 50 Garci :: España. Volver a empezar: el primer Óscar
@@ -812,7 +812,7 @@ pre: Un museo cuelga entero de dos grandes vigas rojas y deja la plaza libre deb
 ! Escribir solo el apellido cuando hay dos personas famosas. «Velázquez» puede ser el pintor o el arquitecto Velázquez Bosco.
 ! Atribuir los dos Guggenheim a la misma persona: el de Nueva York es de Wright; el de Bilbao, de Gehry.
 > Preguntas de una línea: quién hizo una obra, a qué movimiento pertenece o qué es un término (Madrid).
-nombra: Las partes de un claustro | 3 | patio ; galerías ; iglesia
+nombra: Un claustro y su iglesia | 3 | patio ; galerías ; iglesia
 parejas: ¿Quién lo proyectó? | Guggenheim de Nueva York = Frank Lloyd Wright ; Guggenheim de Bilbao = Frank Gehry ; cúpula del Reichstag = Norman Foster ; Palacio de Cristal del Retiro = Velázquez Bosco ; museo de São Paulo = Lina Bo Bardi
 escribe: Elige tres edificios del siglo XX, di quién los hizo y qué los distingue. | Nombre, autor o autora, ciudad y fecha aproximada ; *Villa Savoye*, Le Corbusier: pilotis ; *Casa de la cascada*, Wright: sobre el río ; Incluyes una arquitecta, como Zaha Hadid o Lina Bo Bardi
 * ¿Quién es arquitecta? | Lina Bo Bardi => Museo de Arte de São Paulo. | Tamara de Lempicka => Es pintora. | Dorothea Lange => Es fotógrafa.

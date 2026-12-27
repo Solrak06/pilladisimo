@@ -85,7 +85,7 @@ El plano de luces se dibuja en planta e indica posición, tipo de aparato y zona
 La combinación más habitual reparte tres direcciones: frontal para la cara, lateral para el volumen y contraluz para separar la figura.
 ej: Solo con frontal, la cara queda plana, como en una foto con flash.
 ## El cuaderno de dirección
-El cuaderno de dirección o de regiduría recoge movimientos, intenciones, efectos y pies. Es un documento de trabajo que se corrige en cada ensayo.
+El cuaderno de dirección recoge movimientos e intenciones; el de regiduría, los efectos y los pies que los disparan. Es un documento de trabajo que se corrige en cada ensayo.
 Los movimientos se anotan con dibujos sencillos en planta. Así otro equipo puede reponer la obra años después.
 ej: Página izquierda: «cruza a la ventana en *mañana*». Página derecha: el texto.
 ## Sin nada
@@ -161,7 +161,7 @@ ej: «Aquí empieza el error», dice el narrador antes de una boda. La fiesta ya
 ## Teatro político y teatro documento
 Piscator llenó la escena de proyecciones, cintas transportadoras y datos en los años veinte. Brecht trabajó con él y aprendió la técnica. El teatro documento se queda con el rigor: nada que no pueda probarse.
 La diferencia es el material. El político puede inventar una fábula; el documental, no.
-ej: En *La indagación*, los testigos hablan con las palabras que dijeron en el juicio de Fráncfort.
+ej: En *La indagación*, los testigos hablan a partir de lo que se dijo en el juicio de Fráncfort.
 ## Una vida sin instrucciones
 Existencialismo y absurdo comparten el diagnóstico (la vida no trae sentido) y no la forma. Sartre lo explica con diálogos lógicos; Beckett lo hace vivir rompiendo la lógica.
 Martin Esslin puso el nombre de teatro del absurdo en 1961. Ninguno de sus autores fundó un grupo.
@@ -223,7 +223,7 @@ ej: «El apagón final llega demasiado pronto: corta la risa antes de que se con
 ## Las partes de una crítica
 La crítica tiene una parte informativa (título, compañía, sala, de qué trata), una de análisis (dirección, interpretación, luz, espacio) y una valoración razonada. No se destripa el final.
 La extensión es corta y el primer párrafo decide si alguien sigue leyendo.
-ej: Buen arranque: «Durante hora y media, tres actrices construyen una casa. En el último minuto, la desmontan».
+ej: Buen arranque: «Durante hora y media, tres actrices construyen una casa. Lo que hacen luego con ella no se cuenta aquí».
 
 # dirigir-escena
 ## Lo que pide la pregunta más larga

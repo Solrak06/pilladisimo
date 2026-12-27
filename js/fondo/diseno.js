@@ -19,7 +19,7 @@ ej: «Queremos algo moderno» no es un encargo. «Un folleto A5 para mayores de 
 
 # bocetos-prototipos
 ## Abrir y cerrar
-El modelo del doble diamante lo difundió el Design Council británico en 2005: descubrir y definir, desarrollar y entregar. Dos veces abrir, dos veces cerrar.
+El modelo del doble diamante lo difundió el Design Council británico a mediados de los 2000: descubrir y definir, desarrollar y entregar. Dos veces abrir, dos veces cerrar.
 El fallo habitual es cerrar demasiado pronto, con la primera idea, o no cerrar nunca.
 ej: Escribe veinte ideas. Las cinco primeras son las que tendría cualquiera.
 ## Tres soluciones en diez minutos
@@ -81,7 +81,7 @@ El Art Nouveau es el primer estilo que no imita a otro del pasado: mira a la nat
 Su límite fue el precio y la rapidez con que pasó de moda.
 ej: Una farola que parece un tallo es ornamento y estructura a la vez.
 ## Una curva por toda Europa
-Los nombres distintos dicen lo mismo: «arte nuevo» o «estilo joven». Cambia el acento: más orgánico en París, Bruselas y Barcelona; más geométrico en Viena y Glasgow, con Mackintosh.
+Los nombres cambian según el país: «arte nuevo», «estilo joven» o, en Viena, «Secesión», porque se separan de la Academia. Cambia el acento: más orgánico en París, Bruselas y Barcelona; más geométrico en Viena y Glasgow, con Mackintosh.
 Se difunde por revistas, carteles y exposiciones, y dura poco: hacia 1890-1910.
 ej: Una silla de respaldo altísimo y recto, de Mackintosh, también es de esa época.
 
@@ -141,9 +141,9 @@ Memphis no quería hacer muebles mejores, sino abrir la pregunta de qué es buen
 Influyó más en la imagen de los ochenta, en televisión y publicidad, que en las casas.
 ej: Una lámpara que parece un animal cumple su función peor y su papel mejor.
 ## ¿Está roto o solo parece viejo?
-Se distinguen tres obsolescencias: programada (dura poco a propósito), funcional o tecnológica (sale algo mejor) y percibida (parece viejo). La última la crea la moda.
+Se distinguen tres obsolescencias: programada (dura poco a propósito), funcional o tecnológica (ya no sirve para lo que se pide hoy) y percibida (parece viejo). La última la crea la moda.
 Desde 2024, la Unión Europea tiene una norma que refuerza el derecho a reparar. El diseño puede facilitarlo o impedirlo.
-ej: Un móvil con la batería pegada no se repara: es una decisión de diseño.
+ej: Un móvil con la batería pegada cuesta mucho de reparar: es una decisión de diseño.
 ## Y luego, la risa
 El posmodernismo recupera el color, la cita histórica y la ironía. Robert Venturi lo resumió dándole la vuelta a Mies: «menos es aburrido».
 Memphis usa laminados baratos en piezas de galería, una provocación sobre el gusto y el precio.
@@ -250,7 +250,7 @@ ej: Un punto rojo en una esquina equilibra un bloque gris enorme.
 Estático y dinámico no son mejor ni peor: responden al mensaje. Los recursos se combinan, y basta una diagonal para despertar una página ordenada.
 La dirección de lectura influye: de izquierda a derecha, una diagonal que sube parece avanzar; una que baja, caer.
 ej: Cartel de yoga: horizontal, centrado, mucho aire. Cartel de *skate*: diagonal y corte.
-## Sumar luz o restar tinta
+## Sumar luz o restarla
 La diferencia práctica está en el resultado: los colores RGB más vivos no se pueden imprimir con tinta. Por eso un logotipo necesita su versión para cada medio.
 En la imprenta se añade el negro (K), porque las tres tintas juntas dan un marrón oscuro y gastan mucho. Para un color exacto se usa una tinta plana, como las Pantone.
 ej: El verde fosforito de tu pantalla sale apagado en el papel: no es un fallo de la impresora.
@@ -281,7 +281,7 @@ ej: El morro del tren bala japonés se rediseñó a partir del pico del martín 
 ## Una rampa para cuatro
 El diseño universal o inclusivo parte de los casos extremos y mejora el uso general. Sus principios: uso equitativo, flexible, sencillo, información perceptible, tolerancia al error, poco esfuerzo y espacio suficiente.
 La accesibilidad añadida al final suele quedar fea y cara. Pensada desde el principio, ni se nota.
-ej: Subtítulos: nacieron para personas sordas y hoy los usa medio vagón de metro.
+ej: Subtítulos: imprescindibles para una persona sorda, y hoy los usa medio vagón de metro.
 ## Un envase es un papel doblado
 El desarrollo o troquel es el plano del envase abierto: líneas de corte, de doblez y solapas de pegado. Con cartón y una maqueta se prueba en minutos.
 Hay envase primario (toca el producto), secundario (lo agrupa) y terciario (para transporte).
@@ -330,7 +330,7 @@ ej: Un reloj caro da la misma hora que uno barato: la diferencia es simbólica.
 # envase-marca-cartel
 ## Si es un envase
 Un envase tiene cuatro trabajos: contener, proteger, informar y vender. A veces se contradicen, y la sostenibilidad añade un quinto: desaparecer bien.
-Los datos obligatorios dependen del producto: en alimentos, ingredientes, alérgenos, peso, caducidad y fabricante, entre otros.
+Los datos obligatorios dependen del producto: en alimentos, ingredientes, alérgenos, cantidad, fecha de caducidad o de consumo preferente y empresa responsable, entre otros.
 ej: Un tapón que se abre con una mano y de cabeza hacia abajo aprovecha todo el gel.
 ## Si es una marca
 Los criterios clásicos para una marca son sencillez, memoria, versatilidad y coherencia con lo que representa. Conviene probarla en malas condiciones: pequeña, en blanco y negro, de lejos.

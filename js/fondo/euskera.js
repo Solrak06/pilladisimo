@@ -50,7 +50,7 @@ El cierre usa la condición con *ba-*. Una sola estructura así, bien puesta, de
 ej: Para cambiar de tema bastan los nombres: *Telebista, laguna ala etsaia?*
 ## Correo formal y mensaje
 *Agur t'erdi* es un saludo tradicional y formal; también se usa *Jaun-andreok* (señoras y señores). En un correo corriente vale *Egun on* (buenos días).
-La cortesía se marca con el condicional: *nahi nuke* (querría), *lagunduko al didazu?* (¿me ayudarías?), y con *mesedez* (por favor) y *eskerrik asko* (gracias).
+La cortesía se marca con el condicional: *nahi nuke* (querría), *lagunduko al zenidake?* (¿me ayudarías?), y con *mesedez* (por favor) y *eskerrik asko* (gracias).
 ej: *Mesedez, jakin **nahi nuke** ikastaroa noiz hasten **den**.* Quisiera saber cuándo empieza el curso.
 ## La lista de repaso
 Son los cuatro errores que más se repiten en quien piensa en castellano. Búscalos de uno en uno: primero todas las *-k*, luego todos los auxiliares.
@@ -93,14 +93,14 @@ ej: *Lagunak etorri **dira*** (han venido los amigos). *Lagunak ogia ekarri **du
 ## Un auxiliar, por dentro
 El auxiliar vasco es una frase en miniatura: dice quién hace, a quién se lo hace y cuántas cosas. Por eso los pronombres sobran casi siempre: *eman dizut* ya contiene «yo» y «a ti».
 Se lee por posiciones: *d-* (presente), *-i-* (hay un «a quién»), *-zu-* (a ti), *-t* (yo). Si hay varias cosas, *-zki-* entra en medio.
-ej: *Eman di**zki**zu**t*** : te **las** he dado **yo**. Cinco palabras españolas en una.
+ej: *Eman di**zki**zu**t*** : te **las** he dado **yo**. Cinco palabras españolas en dos.
 ## Cuatro tipos según quién participa
 La pregunta que decide el auxiliar es cuántos participan. Uno solo, *nor* (*naiz*). Alguien y una cosa, *nor-nork* (*dut*). Algo que le ocurre a alguien, *nor-nori* (*zait*). Los tres, *nor-nori-nork* (*diot*).
 Cada verbo pertenece a una familia y se aprende con ella: *joan da*, *jan du*, *gustatu zait*, *eman dio*.
 ej: *Lagunak **etorri dira*** (ellos), *ogia **ekarri dute*** (ellos, el pan), *niri **eman didate*** (ellos, el pan, a mí).
 ## La tabla que más se usa
 Son las formas que más se repiten y merecen saberse sin pensar. De ir y ser: *naiz, zara, da, gara, zarete, dira*. De hacer algo: *dut, duzu, du, dugu, duzue, dute*.
-Las terminaciones de la segunda fila son las personas: *-t* yo, *-zu* tú, *-gu* nosotros, *-zue* vosotros, *-te* ellos. Reaparecen en todos los demás auxiliares.
+Las terminaciones de la segunda fila son las personas: *-t* yo, *-zu* tú, *-gu* nosotros, *-zue* vosotros, *-te* ellos. Reaparecen en muchas otras formas.
 ej: *Ikusi du**gu*** : lo hemos visto. *Ikusi du**te*** : lo han visto.
 ## Una película, dos películas
 El auxiliar concuerda con el objeto, no solo con el sujeto. Con *bat* o en singular, *dut*; con *bi, batzuk* o en plural, *ditut*. En castellano el verbo no cambia nunca por eso.
@@ -123,7 +123,7 @@ ej: *Atzo zinemara joan **nintzen**. Gaur etxean geratu **naiz**.* Ayer fui al c
 En presente se usa con *-tzen*: *gustatzen zait*. Otros verbos de la misma familia: *iruditu* (parecer), *ahaztu* (olvidarse), *interesatu*.
 ej: *Musika **gustatzen zait**. Giltzak **ahaztu zaizkit**.* Me gusta la música. Se me han olvidado las llaves.
 ## A quién le gusta
-La fila de personas en dativo se repite en todos los auxiliares: *niri -t-, zuri -zu-, hari -o-, guri -gu-, zuei -zue-, haiei -e-*. Con *gustatu*: *zait, zaizu, zaio, zaigu, zaizue, zaie*.
+La fila de personas en dativo se repite en los demás auxiliares: *niri -t-* (o *-da-* si detrás viene algo: *didazu*), *zuri -zu-, hari -o-, guri -gu-, zuei -zue-, haiei -e-*. Con *gustatu*: *zait, zaizu, zaio, zaigu, zaizue, zaie*.
 Si lo que gusta es plural, entra *-zki-*: *zaizkit, zaizkizu, zaizkio*.
 ej: *Aneri txokolatea gustatzen **zaio**. Aneri filmak gustatzen **zaizkio**.*
 ## Te lo doy, me lo das
@@ -203,7 +203,7 @@ ej: *Ezinezkoa da* : es imposible. *Ezin* es «no poder».
 Con *behar da* (hay que) y estos verbos se escribe un párrafo entero: *zaindu behar da, birziklatu behar da, gutxiago kutsatu behar da*.
 ej: *Ura aurreztu eta hondakinak birziklatu **behar ditugu**.* Tenemos que ahorrar agua y reciclar los residuos.
 ## Sareak: las pantallas
-Muchas palabras modernas se han creado con raíces propias: *ordenagailu* (ordenador), *telebista*, *webgune* (sitio web; *gune* es zona), *argazki* (foto; *argi* es luz), *bideo-joko* (videojuego; *joko* es juego).
+Muchas palabras modernas se han creado con raíces propias o mezclando las propias con otras: *ordenagailu* (ordenador), *telebista*, *webgune* (sitio web; *gune* es zona), *argazki* (foto; *argi* es luz), *bideo-joko* (videojuego; *joko* es juego).
 Para opinar: *erabilera* (el uso), *arrisku* (riesgo), *abantaila* (ventaja), *desabantaila, denbora galdu* (perder el tiempo), *harremanetan egon* (estar en contacto).
 ej: *Sare sozialek **abantailak** eta **arriskuak** dituzte.* Las redes tienen ventajas y riesgos.
 ## Ikasketak eta lana: estudios y trabajo
@@ -245,7 +245,7 @@ ej: En Navarra, la oficialidad depende de la zona: la ley de 1986 distingue vasc
 ## Saber no es usar
 Las encuestas sociolingüísticas separan conocimiento, uso y actitud. El conocimiento ha crecido mucho entre los jóvenes gracias a la escuela, pero el uso en la calle sube más despacio.
 La razón es sencilla: basta con que una persona del grupo no lo hable para que todos cambien de lengua. Por eso las campañas actuales, como *Euskaraldia*, trabajan los hábitos y no las clases.
-ej: Quien entiende euskera pero contesta en castellano es un *ulertzaile*, un hablante pasivo: falta el hábito, no el saber.
+ej: Quien entiende euskera pero contesta en castellano es un *ulertzaile*, un hablante pasivo: entiende, pero le falta soltura o costumbre de hablarlo.
 
 # literatura-eus
 ## Línea del tiempo

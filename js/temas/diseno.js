@@ -210,7 +210,7 @@ idea: Artistas y fábricas en la misma mesa. Media esfera, un tubo, un círculo:
 % dib 100 56 | poli azul 34,14 62,14 60,42 36,42 & arco 63 27 8 -90 90 tinta & t 48 28 una taza | flecha 84 14 73 22 rojo & t 84 10 asa: no te quemas | flecha 16 10 34 14 rojo & t 14 6 borde fino: bebes | flecha 16 48 36 42 rojo & t 16 52 base ancha: no cae
 - Cada curva tiene un motivo. ^3
 - La frase es del arquitecto **Louis Sullivan** (1896), no de la Bauhaus.
-pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que no sirve bien => La forma tiene que seguir a la función. | Que le falta adorno => Pedía justo lo contrario. | Que es muy barata => La frase no habla del precio.
+pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que no sirve bien => La forma tiene que seguir a la función. | Que le falta adorno => El adorno no quita el goteo. | Que es muy barata => La frase no habla del precio.
 ## Ellas también diseñaban
 % dib 100 56 | arco 17 20 8 0 180 gris & poli gris 9,20 25,20 23,24 11,24 & bola t1 17 11 1.4 tinta & linea 25 19 30 14 gris & t 17 31 Marianne Brandt :: Tetera y lámparas de la Bauhaus | poli rojo 42,8 47,8 47,24 42,24 & poli ambar 47,8 53,8 53,16 47,16 & poli azul 47,16 53,16 53,24 47,24 & poli gris 53,8 58,8 58,24 53,24 & t 50 31 Anni Albers :: Tejidos | arco 83 9 9 0 360 gris & linea 91 9 91 24 gris & linea 91 24 76 24 gris & t 83 31 Eileen Gray :: Mesa ajustable de acero y cristal | poli tierra 25,36 31,36 34,46 28,46 & linea 33 46 38 50 gris & linea 29 46 25 50 gris & poli tierra 30,43 42,45 42,47 30,46 & t 33 54 Ray Eames :: Muebles, con Charles Eames | poli rojo 58,38 66,45 74,40 84,42 84,44 74,42.6 66,48 57,40 & linea 62 48 80 48 gris & t 70 54 Charlotte Perriand :: Mobiliario moderno de acero
 - En la Bauhaus, a casi todas las mandaban al taller de **tejidos**. **Brandt** acabó dirigiendo el de metal. ^0
@@ -400,7 +400,7 @@ idea: Qué se lee primero, cuánto blanco hace falta y cómo decirlo sin idioma.
 % dib 100 56 | poli blanco 8,12 36,12 36,40 8,40 & poli negro 15,36 21,15 23,15 29,36 26,36 22,21 18,36 & poli negro 18,28 26,28 26,31 18,31 & t 22 46 se lee | poli suave 40,12 60,12 60,40 40,40 & poli claro 43,36 49,15 51,15 57,36 54,36 50,21 46,36 & poli claro 46,28 54,28 54,31 46,31 & t 50 46 cuesta | poli negro 64,12 92,12 92,40 64,40 & poli ambar 71,36 77,15 79,15 85,36 82,36 78,21 74,36 & poli ambar 74,28 82,28 82,31 74,31 & t 78 46 se lee
 - El **contraste** mínimo para texto normal en pantalla es **4,5 a 1**. ^0
 - Es el nivel AA de las pautas de accesibilidad WCAG. El máximo posible es 21 a 1. ^2
-pre: Tu texto tiene un contraste de 3 a 1. ¿Qué haces? | Oscurecer la letra => El mínimo para texto normal es 4,5 a 1. | Dejarlo como está => Mucha gente no podrá leerlo. | Bajarlo a 2 a 1 => Se leería todavía peor.
+pre: Tu texto gris sobre blanco tiene un contraste de 3 a 1. ¿Qué haces? | Oscurecer la letra => El mínimo para texto normal es 4,5 a 1. | Dejarlo como está => Mucha gente no podrá leerlo. | Bajarlo a 2 a 1 => Se leería todavía peor.
 ## Señales sin idioma
 % dib 100 56 | caja 18 26 20 24 azul & ico 18 26 7 azul accessibility & t 18 46 aquí cabes | caja 42 26 20 24 verde & ico 42 26 7 verde door-open & t 42 46 salida | caja 66 26 20 24 rojo & ico 66 26 7 rojo ban & t 66 46 prohibido | t 88 26 sin leer & t 88 32 nada
 - Un **pictograma** cuenta una idea sin palabras. ^2
@@ -445,7 +445,7 @@ pre: Una panadería usa cinco marrones distintos en bolsas, web y furgoneta. ¿Q
 parejas: Partes de una marca | Logotipo = solo letras ; Isotipo = solo símbolo ; Imagotipo = letras y símbolo separables ; Isologo = letras y símbolo fundidos
 clasifica: ¿CMYK o RGB? | CMYK: cartel impreso, revista ; RGB: web, vídeo
 escribe: Diseña la marca de una panadería y explica sus versiones y su color. | Dices el tipo: logotipo, isotipo, imagotipo o isologo ; Área de respeto y tamaño mínimo ; Versión en un color ; RGB para pantalla, CMYK o Pantone para papel
-* Vas a imprimir un cartel. ¿En qué modo de color preparas el archivo? | CMYK => Son las tintas de la imprenta. | RGB => Es para pantallas. | escala de grises => Perderías el color.
+* Vas a imprimir un cartel a todo color. ¿En qué modo de color preparas el archivo? | CMYK => Son las tintas de la imprenta. | RGB => Es para pantallas. | escala de grises => Perderías el color.
 * El símbolo de una marca se puede usar solo o junto al nombre. ¿Qué es? | un imagotipo => Letras y símbolo, separables. | un isologo => No se podrían separar. | un logotipo => Solo tendría letras.
 ver: logos imagotipo ^0
 * Una marca es solo el nombre escrito con una letra propia. ¿Qué es? | un logotipo => Solo letras. | un isotipo => Sería solo el símbolo. | un imagotipo => Llevaría los dos, separables.
@@ -511,12 +511,12 @@ idea: Repetir con orden, equilibrar lo que pesa y saber si sumas luz o restas ti
 - **Peso visual**: la fuerza con que algo llama. Pesa más lo grande, lo oscuro, lo saturado y lo que está solo o en alto. ^0
 - **Composición simétrica**: lo mismo a los dos lados de un eje. Es tranquila y solemne. ^0
 - **Asimétrica**: se equilibra con pesos distintos. Es más viva. ^1
-pre: A la izquierda hay un círculo gris enorme. ¿Qué pones a la derecha para equilibrar? | Un punto rojo pequeño => Lo saturado y solo pesa mucho. | Otro círculo igual => Quedaría simétrico y quieto. | Nada => Todo se caería hacia la izquierda.
+pre: A la izquierda hay un círculo gris enorme. ¿Qué pones a la derecha para equilibrar sin repetirlo? | Un punto rojo pequeño => Lo saturado y solo pesa mucho. | Otro círculo igual => Quedaría simétrico y quieto. | Nada => Todo se caería hacia la izquierda.
 ## Quieto o en marcha
 % dib 100 56 | poli papel 6,8 44,8 44,44 6,44 & linea 6 26 44 26 azul & linea 25 8 25 44 azul & caja 25 26 14 14 azul & t 25 51 estática | poli papel 56,8 94,8 94,44 56,44 & linea 58 42 92 10 rojo & poli rojo 68,34 80,30 84,20 72,24 : & flecha 78 40 90 28 rojo & t 75 51 dinámica
 - **Estática**: horizontales, verticales, simetría, el objeto en el centro. Buena para un centro de meditación. ^0
 - **Dinámica**: diagonales, curvas, cortes, repetición, tamaños distintos. Buena para una carrera. ^1
-## Sumar luz o restar tinta
+## Sumar luz o restarla
 % mezcla luz
 - **Síntesis aditiva**: luces roja, verde y azul (RGB). Juntas dan blanco. Es la de las **pantallas**. ^3
 - **Síntesis sustractiva**: tintas cian, magenta y amarilla (CMY). Cada una quita luz; juntas se acercan al negro. Es la de la **imprenta**. ^3
@@ -527,7 +527,7 @@ clasifica: ¿Qué transmite? | Composición estática: simetría, horizontal, ob
 escribe: Explica la diferencia entre módulo y ritmo y entre mezcla aditiva y sustractiva. | Módulo: pieza que se repite; ritmo: el orden de la repetición ; Aditiva: luz, RGB, suma blanco ; Sustractiva: tinta, CMY, tiende a negro
 num: Un cartel áureo vertical mide 50 cm de ancho. ¿Cuántos centímetros mide de alto, redondeando? | 81 | cm => 50 × 1,618 = 80,9.
 * ¿Qué mezcla usa la pantalla de un móvil? | aditiva => Suma luz roja, verde y azul. | sustractiva => Esa es de las tintas. | neutra => No existe.
-* ¿Qué pesa más en una composición? | una mancha oscura y grande => Tira de la mirada. | una mancha gris y pequeña => Pasa más desapercibida. | un hueco en blanco => Da aire, no peso.
+* ¿Qué pesa más en una composición? | una mancha oscura y grande => Tira de la mirada. | una mancha gris y pequeña => Pasa más desapercibida. | un hueco en blanco => Equilibra, pero tira menos.
 * Quieres que un cartel de atletismo dé energía. ¿Qué usas? | diagonales => Dan sensación de movimiento. | horizontales => Dan calma. | simetría central => Da quietud.
 ? ¿Qué es el ritmo visual? :: La repetición ordenada de elementos, que guía la mirada y crea movimiento.
 ? ¿Qué es un módulo en diseño? :: La unidad que se repite, igual o con variaciones, para formar una composición mayor.
@@ -650,7 +650,7 @@ fin: Uso, recorrido, luz y, al final, estilo.
 # factores-encargo | Cuatro factores para cualquier objeto | El examen: analizar y proyectar
 idea: Elige cuatro de la lista y di qué cambia en el objeto por cada uno. Nombrarlos no basta.
 ## Una lista que sirve para todo
-% dib 100 56 | ico o 50 28 11 gris scissors & ico a 14 8 5 azul user & t 32 8 6 años :: Usuario: quién lo usa | ico b 86 8 5 azul hand & t 68 8 dos manos :: Función: que sirva para diestros y zurdos | ico c 10 24 5 rojo shield-check & t 27 24 punta roma :: Seguridad: que no haga daño | ico d 90 24 5 ambar blocks & t 74 24 acero :: Material: de qué se hace | ico e 14 41 5 verde recycle & t 32 41 se separa :: Sostenibilidad: qué pasa después | ico f 86 41 5 naranja coins & t 69 41 barata :: Coste: cuánto vale hacerla | ico g 50 48 5 rosa eye & t 66 50 alegre :: Estética: qué transmite
+% dib 100 56 | ico o 50 28 11 gris scissors & ico a 14 8 5 azul user & t 32 8 6 años :: Usuario: quién lo usa | ico b 86 8 5 azul hand & t 68 8 dos manos :: Función: que sirva para diestros y zurdos | ico c 10 24 5 rojo shield-check & t 27 24 punta roma :: Seguridad: que no haga daño | ico d 90 24 5 ambar blocks & t 74 24 acero :: Material: de qué se hace | ico e 14 41 5 verde recycle & t 32 41 se separa :: Sostenibilidad: qué pasa después | ico f 86 41 5 naranja coins & t 69 41 baratas :: Coste: cuánto cuesta hacerlas | ico g 50 48 5 rosa eye & t 66 50 alegre :: Estética: qué transmite
 - Unas tijeras para el colegio. ¿**Quién** las usa? ^0
 - ¿Cómo se usan? Es la **función**. ^1
 - La **seguridad** manda con niños pequeños. ^2
@@ -740,7 +740,7 @@ idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia s
 ## Un cartel, por capas
 % obra goulue | m 15 2 70 22 rojo nombre repetido: ritmo | m 30 36 40 48 azul la figura, en el centro | m 58 45 40 52 ambar una sombra enorme: profundidad
 - El **nombre** se repite: ritmo y memoria. ^1
-- La **figura** clara recorta sobre negro. ^2
+- La **figura** clara se recorta sobre negro. ^2
 - La silueta en primer plano **empuja** hacia dentro. ^3
 pre: Un cartel repite el nombre del grupo diez veces. ¿Cómo lo escribes en el análisis? | «La repetición crea ritmo» => Dice qué hay y qué consigue. | «Sale mucho el nombre» => Solo dice lo que se ve. | «Me gusta cómo queda» => Es un gusto, no un análisis.
 ## De «no me gusta» a un fallo

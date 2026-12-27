@@ -8,7 +8,7 @@ s: Hay que ensanchar costillas y abdomen: respiración costodiafragmática.
 s: El diafragma baja y los pulmones se llenan por abajo.
 s: Después se suelta poco a poco: es el apoyo.
 clave: Los hombros no respiran.
-caza: El recorrido del aire | El aire sale de los pulmones empujado por ((el diafragma y el abdomen)). El sonido nace en [[la boca => las cuerdas vocales => La boca lo modela.]]. La garganta, la boca y la nariz ((amplifican)). La voz femenina más grave es [[la soprano => la contralto => La soprano es la más aguda.]]. La masculina más aguda del coro es ((el tenor)).
+caza: El recorrido del aire | El aire sale de los pulmones con el apoyo del ((abdomen)). El sonido nace en [[la boca => las cuerdas vocales => La boca lo modela.]]. La garganta, la boca y la nariz ((amplifican)). La voz femenina más grave es [[la soprano => la contralto => La soprano es la más aguda.]]. La masculina más aguda del coro es ((el tenor)).
 
 # cuidar-la-voz
 caso: Ensayo a las siete. Llegas ronco del recreo y quieres empezar por la nota más aguda de la pieza.

@@ -3401,6 +3401,36 @@ No son lo mismo que los **factores**, que son las causas: latitud, altitud, dist
 ? factores del clima ; diferencia entre tiempo y clima
 
 @ empresa
+# activo corriente menor que el pasivo corriente; activo corriente es menor que el pasivo corriente; pasivo corriente mayor que el activo corriente; fondo de maniobra negativo; que pasa si el fondo de maniobra es negativo; suspension de pagos; diferencia entre suspension de pagos y quiebra; suspension de pagos y quiebra; como se arregla un fondo de maniobra negativo; desequilibrio financiero | liquidez
+Si el activo corriente es menor que el pasivo corriente, el **fondo de maniobra es negativo**: lo que la empresa cobrará pronto no llega para lo que debe pagar pronto. Corre riesgo de **suspensión de pagos** (hoy, concurso de acreedores).
+| Situación | Cómo se ve |
+| Equilibrio | Activo corriente mayor que pasivo corriente |
+| Suspensión de pagos | Activo corriente menor que pasivo corriente, pero tiene más de lo que debe |
+| Quiebra | El pasivo es mayor que el activo: patrimonio neto negativo |
+**Cómo se arregla**:
+- Pasar deuda de corto a largo plazo.
+- Ampliar capital.
+- Vender activo que no usa.
+- Cobrar antes y pagar más tarde.
+Ojo: un supermercado cobra al momento y puede vivir con un fondo negativo.
+? Fondo de maniobra ; Ratios financieros
+# patrimonio neto negativo; patrimonio neto es negativo; que significa patrimonio neto negativo; cuando esta una empresa en quiebra; que es la quiebra de una empresa | liquidez contabilidad
+Que debe más de lo que tiene: el pasivo supera al activo. Es la **quiebra**: aunque vendiera todo, no pagaría sus deudas. Suele venir de varios años de pérdidas, que se comen el capital y las reservas. Se sale con dinero nuevo de los socios o con un acuerdo con los acreedores.
+# valores de los ratios; valor ideal de los ratios; cual es un buen ratio de liquidez; que es un buen ratio de liquidez; buen ratio de liquidez; buen ratio de endeudamiento; cuanto debe valer el ratio de liquidez; cuanto debe valer el ratio de endeudamiento; valores orientativos de los ratios; interpretar los ratios; como se interpretan los ratios | liquidez
+Son valores orientativos; cambian con el sector:
+| Ratio | Fórmula | Suele pedirse |
+| Liquidez | activo corriente / pasivo corriente | entre 1,5 y 2 |
+| Tesorería | (disponible + realizable) / pasivo corriente | cerca de 1 |
+| Garantía | activo / pasivo | más de 1; menos es quiebra |
+| Endeudamiento | pasivo / (patrimonio neto + pasivo) | entre 0,4 y 0,6 |
+Un ratio alto no siempre es bueno: mucha liquidez es dinero parado.
+? Fondo de maniobra negativo
+# elegir entre dos proyectos; cual proyecto es mejor; que inversion es mejor; van 1000 o uno con van; comparar inversiones; como se elige entre dos inversiones; mejor van o tir; van o tir | inversion
+- **VAN**: elige el mayor, siempre que sea positivo. Dice cuántos euros de hoy ganas.
+- **TIR**: elige la mayor, siempre que supere lo que cuesta el dinero. Dice el tanto por ciento.
+- **Pay-back**: elige el que antes devuelve el dinero. Sirve si hay prisa o riesgo, pero no mira lo que viene después.
+Si el VAN y la TIR no coinciden, suele mandar el **VAN**, porque mide lo que se gana en euros.
+? Qué es el VAN ; Qué es la TIR
 # tipos de mercados; tipos de mercado; clases de mercado; clasificacion de los mercados; que es un monopolio; monopolio; que es un oligopolio; oligopolio; que es la competencia perfecta; competencia perfecta; que es la competencia monopolistica; competencia monopolistica; diferencia entre monopolio y oligopolio | marketing-rrhh empresa-entorno
 Según cuántos venden y si pueden decidir el precio:
 | Mercado | Vendedores | Producto | ¿Fija el precio? |

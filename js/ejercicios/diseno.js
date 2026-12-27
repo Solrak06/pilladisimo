@@ -50,7 +50,7 @@ r: ¿Quién es? | William Morris | Marcel Breuer => Hizo muebles de tubo de acer
 s: Movimiento: Arts and Crafts.
 s: Quería objetos bellos y trabajo digno.
 s: Su contradicción: a mano salía caro, y solo podían comprarlo los ricos.
-s: La Bauhaus lo resuelve después: acepta la máquina.
+s: La Bauhaus busca después la salida: contar con la máquina.
 clave: La pregunta de todo el diseño: ¿bueno y para todos?
 caza: Curvas por Europa | El Art Nouveau se da hacia ((1900)). Se inspira en [[las máquinas => las plantas => Tallos, flores, alas de insecto.]]. En España se llama ((modernismo)). Los carteles de Sarah Bernhardt son de [[Toulouse-Lautrec => Mucha => Toulouse-Lautrec hizo los del Moulin Rouge.]].
 

@@ -52,7 +52,7 @@ idea: Una línea que engorda en la sombra, un cruce de tercios y una liebre que 
 - En los cruces de los **tercios**, la vista se detiene. ^1
 - Decídelo antes de encajar, con un boceto del tamaño de un sello.
 pre: Dibujas un barco solo en un mar inmenso. ¿Dónde lo pones para que se note la soledad? | En un cruce de los tercios => El vacío que lo rodea también cuenta. | En el centro exacto => Queda quieto y sin tensión. | Ocupando todo el papel => El mar desaparecería.
-## Mirar un maestro
+## Mirar a un maestro
 % obra liebre | z 28 28 50 50 | f 44 12 28 26 cada pelo, un trazo; pero el bulto ya estaba | m 76 60 20 20 azul la sombra la deja en el suelo
 - **Durero** encajó primero la liebre entera. ^0
 - El pelo llegó al final, siguiendo el volumen. ^2
@@ -186,7 +186,7 @@ idea: Un color son tres, la sombra también tiene color y el mismo gris parece d
 - **Ambiental**: el que le llega de lo que tiene cerca. ^2
 ## Las sombras tienen color
 % croma complementarios amarillo :: Mantel amarillo: su sombra tira a violeta | complementarios naranja :: Luz cálida de vela: sombra azulada | complementarios rojo
-- Una sombra no es negro: tiende al **complementario**. ^0
+- Una sombra no es negro: a menudo tira hacia el **complementario**. ^0
 - Con luz cálida, sombra fría. Y al revés. ^1
 pre: Una manzana roja con luz cálida. ¿Hacia qué color va su sombra? | Hacia un verde frío => Tira al complementario. | Hacia el negro => Queda sucia y sin vida. | Hacia un rojo más vivo => La sombra apaga, no aviva.
 ## El mismo gris, dos veces
@@ -282,7 +282,7 @@ escribe: Explica cómo encajas una cara de frente y cómo resuelves un brazo en 
 * Käthe Kollwitz dibuja un abrazo sin fondo. ¿Qué consigue? | que mande el dolor => Nada distrae. | que parezca un paisaje => No hay lugar. | que se vea la moda => No hay adornos.
 * ¿Qué dibujante usa un contorno anguloso y nervioso? | Egon Schiele => La línea cuenta cómo se siente. | Edgar Degas => Sus líneas atrapan el movimiento. | Paul Klee => La suya sale de paseo.
 ? ¿Qué es un apunte en dibujo? :: Un dibujo rápido que recoge lo esencial de una pose o un lugar.
-? ¿Qué es un escorzo? :: Una parte del cuerpo que viene hacia quien mira y se ve acortada.
+? ¿Qué es un escorzo? :: Una forma que viene hacia quien mira, o se aleja, y se ve acortada. Por ejemplo, un brazo que te señala.
 ? ¿A qué altura de la cabeza van los ojos? :: A la mitad.
 ? ¿Qué caracteriza la línea de Egon Schiele? :: Es angulosa, quebrada y tensa.
 ? ¿Qué caracteriza los dibujos de Käthe Kollwitz? :: Dolor y clase obrera, con cuerpos rotundos y casi sin fondo.
@@ -296,7 +296,7 @@ idea: Una habitación es una caja, y el horizonte está donde están tus ojos.
 ## Dónde están tus ojos
 % fuga ojos | alto | bajo
 - El **horizonte** está siempre a la altura de tus ojos. ^0
-- **Picado**: miras desde arriba. **Contrapicado**: desde abajo. Ahí aparece un tercer punto de fuga. ^2
+- **Picado**: miras desde arriba. **Contrapicado**: desde abajo. Las verticales también fugan: puede aparecer un tercer punto. ^2
 pre: Quieres que un perro pequeño parezca un gigante. ¿Dónde te colocas? | Tumbado en el suelo => Contrapicado: miras desde abajo. | Subido a una silla => Lo harías aún más pequeño. | De pie, muy lejos => Perdería presencia.
 ## Degas corta la escena
 % obra degas | m 2 10 62 68 ambar la bailarina, a un lado | m 52 18 46 22 azul otras, a medias entre bastidores | f 46 58 52 40 y casi medio cuadro es suelo vacío
@@ -320,7 +320,7 @@ idea: Primero ensaya, después acusa, luego atrapa el instante y al final se ve 
 ## Antes: el ensayo
 % obra manos | f 4 20 54 48 manos dibujadas para un cuadro | m 40 60 46 28 ambar la manga, con tinta blanca
 - **Durero** las preparó para pintar un altar. ^1
-- El altar se perdió en un incendio. El dibujo es hoy más famoso que él. ^2
+- La tabla central de aquel altar se perdió en un incendio. El dibujo es hoy más famoso. ^2
 ## Goya: el dibujo que acusa
 % obra razon | m 8 50 46 24 ambar se duerme sobre sus papeles | m 4 34 92 26 rojo y salen los monstruos
 - *Los caprichos* (1799) se ríen de la ignorancia. ^2
@@ -328,7 +328,7 @@ idea: Primero ensaya, después acusa, luego atrapa el instante y al final se ve 
 - Grabado: muchas copias baratas para mucha gente.
 ## Degas: el instante
 % obra degas | m 2 10 62 68 ambar en pleno giro | f 52 18 46 22 al fondo, cortadas como en una foto
-- Llega la **fotografía** y el dibujo deja de copiar. ^2
+- Llega la **fotografía** y el dibujo ya no necesita copiar. ^2
 - Gana encuadres raros y prisa.
 pre: En un dibujo de Degas, el borde corta a una bailarina por la mitad. ¿De dónde sale la idea? | De la fotografía => Una foto corta lo que no cabe. | De un error => Lo elegía a conciencia. | De Durero => Encajaba la figura entera.
 ## Van Gogh: el trazo se ve
@@ -340,7 +340,7 @@ orden: Cuatro maneras de usar el dibujo | Durero: estudios para un altar > Goya:
 escribe: Compara el dibujo de Goya con el de Van Gogh. | Goya: aguada y tinta, manchas, crítica de su tiempo ; Van Gogh: caña y tinta, trazos cortos con dirección ; En los dos el dibujo vale por sí mismo, no solo como ensayo ; Antes, en Durero, solía ser estudio previo
 * ¿Qué ganó el dibujo con la fotografía? | libertad para no copiar => Degas la aprovecha enseguida. | un papel mucho mejor => No es cosa del material. | más trabajo de retratista => Ese lo perdió.
 * ¿Qué diferencia a *Los desastres de la guerra* de un cuadro de batalla? | enseña víctimas, no héroes => Goya acusa a la guerra misma. | está pintado al óleo => Son grabados. | celebra una victoria => No celebra nada.
-* ¿Para qué dibujó Durero sus manos que rezan? | para preparar un altar => El altar se quemó; el dibujo quedó. | para un cartel => No existían aún. | para una novela => No es una ilustración.
+* ¿Para qué dibujó Durero sus manos que rezan? | para preparar un altar => Su tabla central se quemó; el dibujo quedó. | para un cartel => Era un estudio para una pintura. | para una novela => No es una ilustración.
 * ¿Qué ves en el trazo de Van Gogh? | su dirección => Cada pincelada es una línea. | nada: está oculto => Es lo primero que se ve. | puntos separados => Eso es Seurat.
 ? ¿Qué serie de Goya critica la guerra? :: *Los desastres de la guerra*.
 ? ¿Qué cambió la fotografía en el dibujo? :: Lo liberó de copiar y trajo encuadres cortados, como los de Degas.
@@ -378,7 +378,7 @@ clasifica: ¿Figurativo o abstracto? | Figurativo: Goya, Degas, Kollwitz ; Abstr
 orden: El dibujo cambia de papel | Goya: caprichos y desastres > Degas: el instante > Van Gogh: trazos que son textura > Klee y la Bauhaus: dibujar para pensar > Dibujo expandido: fuera del papel
 escribe: Haz tres pasos para llevar un árbol hacia la abstracción y explica cada uno. | Primero, dibujo del natural ; Segundo, simplificas en líneas y formas principales ; Tercero, queda un ritmo que ya no parece un árbol ; Citas a Mondrian o a Klee
 * Una escultura está hecha solo con líneas de alambre en el aire. ¿Cómo se llama ese dibujo? | expandido => Ha salido del papel. | preparatorio => Serviría para otra obra. | académico => Seguiría las normas de la escuela.
-* Mondrian dibujó el mismo árbol varias veces. ¿Qué fue quitando? | hojas y color => Quedan los ritmos de las ramas. | las ramas => Son lo que conserva. | el papel => Eso lo hará Calder.
+* Mondrian dibujó el mismo árbol varias veces. ¿Qué fue quitando? | color y detalle => Quedan los ritmos de las ramas. | las ramas => Son lo que conserva. | el papel => Eso lo hará Calder.
 * ¿Dónde enseñó Paul Klee? | en la Bauhaus => Allí el dibujo analiza forma y material. | en el Bateau-Lavoir => Era un taller de París. | en la Academia de San Fernando => Está en Madrid.
 * ¿Qué material usa Calder para dibujar en el aire? | alambre => Una línea que ocupa espacio. | carboncillo => Necesita papel. | acuarela => Necesita papel.
 ? ¿Qué es el dibujo expandido? :: El que sale del papel: en la pared, el espacio, el cuerpo o la pantalla.
@@ -446,7 +446,7 @@ fin: Tres materiales, tres maneras de rayar: puntos en el limón, curvas en la t
 
 # interpretar-modelo | Interpretar un modelo a la manera de… | El examen
 idea: Un estilo es una regla: qué se quita, qué se exagera y cómo se mueve la línea.
-## La misma botella, cuatro reglas
+## La misma botella, tres reglas
 % dib 100 56 | poli verde 8,48 8,24 12,20 12,10 16,10 16,20 20,24 20,48 & t 14 53 tal cual | poli verde 32,48 31,26 36,20 35,9 39,11 40,21 45,22 43,47 & poli lima 36,48 40,24 47,30 46,48 & t 39 53 cubista | poli rojo 58,48 55,30 63,22 58,10 64,8 70,22 74,28 68,49 & t 64 53 expresionista | caja 88 30 10 34 azul & caja 88 12 10 4 ambar & t 88 53 geométrica
 - **Cubista**: varias vistas a la vez. ^1
 - **Expresionista**: la forma se tuerce por la emoción. ^2

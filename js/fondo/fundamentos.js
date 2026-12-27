@@ -69,7 +69,7 @@ El retrato romano tiene función social: linaje, cargo, ejemplo. En la Repúblic
 Realismo e idealización son decisiones políticas, no etapas de habilidad.
 ej: Augusto murió con más de setenta años, y en sus estatuas siempre tiene treinta.
 ## Lo que añade Roma
-Roma piensa en espacio interior y en ingeniería. El hormigón se vierte en moldes y permite cubrir sin columnas. La cúpula del Panteón mide 43 metros de diámetro y otros tantos de altura.
+Roma piensa en espacio interior y en ingeniería. El hormigón se vierte en moldes y permite cubrir sin columnas. El interior del Panteón mide 43 metros de diámetro y otros tantos del suelo a lo alto de la cúpula.
 El óculo es su única ventana: el sol recorre la pared como un reloj.
 ej: Una esfera entera cabría dentro del Panteón y tocaría el suelo.
 ## Entre medias, la Edad Media
@@ -88,7 +88,7 @@ Se distingue del Renacimiento por su tono moral, su frialdad y su dibujo de cont
 ej: Tres arcos detrás, tres grupos delante: en *El juramento* la geometría también jura.
 ## Tercer regreso: la plaza vacía
 La pintura metafísica usa lo clásico para crear extrañeza: el tiempo parece detenido. No hay acción ni explicación, y por eso el espectador se inquieta.
-Las perspectivas tienen varios puntos de fuga, un error a propósito.
+Las perspectivas no casan entre sí, y está hecho a propósito.
 ej: Una estación, un reloj, una estatua y nadie: parece que algo acaba de ocurrir.
 ## Cuarto regreso: la cita
 La posmodernidad cita con ironía, mezcla épocas y contradice el «menos es más». La columna ya no sostiene: dice «columna».
@@ -287,7 +287,7 @@ Los cinco puntos: pilotes, planta libre, fachada libre, ventana alargada y terra
 La casa se recorre con una rampa, y las vistas se encuadran como en una película.
 ej: La familia Savoye se quejó durante años de las goteras: el icono también tenía fallos.
 ## Mies: menos es más
-En Mies, el lujo está en el material y en la proporción. El pabellón de Barcelona (1929), hecho con Lilly Reich, no tenía otra función que mostrar un espacio continuo.
+En Mies, el lujo está en el material y en la proporción. El pabellón de Barcelona (1929), hecho con Lilly Reich, representaba a Alemania en la Exposición de Barcelona. No exponía nada: lo que se enseñaba era el propio espacio continuo.
 Las torres de vidrio se copiaron en todo el mundo, muchas veces sin su cuidado. De ahí la crítica posmoderna.
 ej: En el Seagram, las vigas de bronce de la fachada no sostienen nada: enseñan la estructura que no se ve.
 ## Art Déco: la geometría se pone joyas
@@ -311,7 +311,7 @@ ej: El bailarín de delante, en gris, es Valentin *el Deshuesado*, compañero de
 ## La lección japonesa
 El *ukiyo-e*, «mundo flotante», retrataba actores, cortesanas y paisajes para un público popular. En Europa se admiró su libertad: asimetría, corte y vacío.
 La influencia llega a Degas, Van Gogh, Lautrec y al Modernismo.
-ej: Una rama en primer plano que corta el paisaje: antes de 1860 un pintor europeo la habría quitado.
+ej: Una rama en primer plano que corta el paisaje: es un encuadre de la estampa japonesa que en Europa se puso de moda.
 ## El dedo que te señala
 Kitchener era ministro de la Guerra. El cartel usa la segunda persona y elimina el fondo: no hay a dónde mirar. La propaganda convierte un deber colectivo en una llamada personal.
 En el análisis, distingue mensaje denotado (un militar señala) y connotado (si no vas, fallas).
@@ -391,7 +391,7 @@ El mosaico es pintura de piedra: resiste la humedad y el paso, y por eso cubre s
 En Bizancio, las teselas de vidrio y oro se colocan inclinadas para que la pared brille y parezca viva.
 ej: El de Issos copia una pintura griega perdida: sabemos cómo pintaban los griegos gracias a un suelo romano.
 ## Grabar: una plancha, muchas copias
-La imagen impresa cambia la historia: ideas, retratos y noticias viajan. Antes de la fotografía, era la única manera de conocer una obra lejana.
+La imagen impresa cambia la historia: ideas, retratos y noticias viajan. Antes de la fotografía, era la manera más corriente de conocer una obra lejana.
 Relieve, la xilografía; hueco, el buril y el aguafuerte; plano, la litografía. Con esos tres nombres contestas casi todo.
 ej: Rafael trabajó con un grabador, Raimondi, para difundir sus composiciones por Europa.
 ## Dos cuadros con nombre propio
@@ -415,7 +415,7 @@ ej: En *contact*, si alguien se apoya en ti y te apartas, los dos cambiáis de m
 ## Una silla de tubos y una caja para mirar
 La Wassily muestra la belleza de la industria; el cinematógrafo, la fuerza de ver juntos. En los dos casos un invento técnico crea un uso nuevo.
 El kinetoscopio de Edison era individual, con una moneda. El aparato de los Lumière proyectaba, y por eso ganó: el cine nació como acto colectivo.
-ej: La primera sesión pública y de pago, en París, el 28 de diciembre de 1895.
+ej: La primera sesión de pago del cinematógrafo Lumière, en París, el 28 de diciembre de 1895.
 
 # comentar-lamina
 ## Cinco párrafos cortos

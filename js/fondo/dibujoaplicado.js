@@ -156,7 +156,7 @@ ej: En una caja se hace la sombra de tres vértices de arriba y se unen: la somb
 # iso-vistas
 ## Tres personas miran la misma pieza
 El truco es no moverse: para cada vista imagina que estás exactamente enfrente y que no hay profundidad. Todo lo que está detrás se aplasta contra la misma hoja.
-Una arista que se aleja de ti desaparece y se convierte en un punto; una cara vista de canto se convierte en una línea. Saber eso evita la mayoría de errores.
+Una arista vista de punta se convierte en un punto; una cara vista de canto se convierte en una línea. Saber eso evita la mayoría de errores.
 ej: Una rampa vista de lado es un triángulo; vista de frente, un rectángulo.
 ## Colocarlas en su sitio
 Es el sistema europeo o del primer diedro. La pieza está entre quien mira y la pared, y por eso lo que se ve desde la izquierda se proyecta a la derecha.

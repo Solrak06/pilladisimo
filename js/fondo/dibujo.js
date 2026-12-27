@@ -110,7 +110,7 @@ ej: Un punto a 30 mm de la pared y a 20 mm del suelo: la planta, 30 mm por debaj
 Cada proyección pierde una medida y guarda dos. Desde arriba no se ve la altura; de frente, no se ve cuánto se separa. Juntas dan las tres coordenadas del punto.
 ej: Si $A''$ está en la línea de tierra, la cota es cero: el punto está en el suelo.
 ## Una recta
-Las posiciones especiales se reconocen por sus proyecciones. Una horizontal tiene el alzado paralelo a la línea de tierra; una frontal, la planta. Una vertical se queda en un punto visto desde arriba.
+Las posiciones especiales se reconocen por sus proyecciones. Una horizontal tiene el alzado paralelo a la línea de tierra; una frontal, la planta. Una vertical se queda en un punto visto desde arriba. En una recta de perfil las dos proyecciones caen en la misma vertical: para saber si un punto está en ella hay que mirarla de perfil.
 ej: Si las dos proyecciones son paralelas a la línea de tierra, la recta es paralela a los dos planos.
 
 # plano-diedrico
@@ -246,7 +246,7 @@ ej: Dos planos se cortan en la recta que une dos cruces de horizontales de la mi
 
 # cubiertas
 ## El tejado y el agua
-Leer el tejado como agua que baja ayuda a poner nombres: de una limatesa el agua se va hacia los dos lados; a una limahoya llega de los dos. Por eso las limahoyas llevan canalón y son las que tienen goteras.
+Leer el tejado como agua que baja ayuda a poner nombres: de una limatesa el agua se va hacia los dos lados; a una limahoya llega de los dos. Por eso las limahoyas llevan canalón y son un sitio típico de goteras.
 ej: Un tejado a dos aguas tiene una cumbrera y ninguna limatesa. Uno a cuatro aguas sobre un rectángulo, una cumbrera y cuatro limatesas.
 ## Bisectrices: el truco de las cubiertas
 Vale solo si se cumplen las dos condiciones a la vez, misma altura y misma pendiente. Entonces, en cada punto de la arista se ha subido lo mismo desde un alero que desde el otro, y la distancia a los dos es igual: es la definición de bisectriz.
@@ -300,7 +300,7 @@ ej: Corte A-A: en la planta se ve por dónde pasa el plano; en el alzado, la pie
 En un conjunto con dos piezas en contacto, cada una se raya en un sentido o con otra separación, para distinguirlas. El corte puede quebrarse para pasar por varios agujeros que no están alineados: es el corte por planos paralelos.
 ej: En un medio corte, a un lado del eje se ve el exterior sin líneas ocultas y al otro el interior rayado.
 ## Lo que no se raya
-No es que no se corten, es que se dibujan enteros aunque el plano pase por ellos. Cortados a lo ancho, en cambio, sí se rayan. La excepción se refiere solo al sentido largo.
+No es que no se corten, es que se dibujan enteros aunque el plano pase por ellos. Tornillos, ejes y nervios cortados a lo ancho, en cambio, sí se rayan: la excepción se refiere solo al sentido largo.
 ej: Un tornillo que une dos placas: las placas van rayadas en sentidos opuestos y el tornillo, sin rayar.
 
 # cad

@@ -41,7 +41,7 @@ Una pintura se define por su aglutinante, no por su color. Aprende las parejas: 
 La diferencia entre orgánico e inorgánico importa para la conservación: muchos pigmentos orgánicos antiguos pierden color con la luz; los minerales, como los ocres, aguantan milenios.
 ej: Los ocres de Altamira siguen ahí. Muchos rosas de cuadros antiguos se han vuelto casi blancos.
 ## Sobre qué se pinta
-Soporte es dónde se pinta; imprimación, lo que se pone entre el soporte y la pintura. Sin ella el lienzo absorbe el aceite y la pintura queda mate y frágil.
+Soporte es donde se pinta; imprimación, lo que se pone entre el soporte y la pintura. Sin ella el lienzo absorbe el aceite y la pintura queda mate y frágil.
 La imprimación tradicional es de cola y yeso; la actual, de gesso acrílico. El gramaje mide el peso de un metro cuadrado de papel.
 ej: Con papel de 80 g/m², el de la impresora, la acuarela hace olas. Con uno de 300, no.
 
@@ -52,7 +52,7 @@ El conté queda entre los dos: más duro que el carboncillo y más oscuro que el
 ej: Retrato minucioso: grafito. Cuerpo entero en tres minutos: carboncillo.
 ## De la H a la B
 La escala sale de la proporción de arcilla y grafito: más arcilla, más duro y más claro. Con un 2H, un HB y un 6B se resuelve un dibujo completo.
-Apretar un lápiz duro no lo oscurece: raya el papel. Si necesitas negro, cambia de mina.
+Apretar un lápiz duro apenas lo oscurece: marca un surco en el papel. Si necesitas negro, cambia de mina.
 ej: Un 6B sin apretar es más oscuro que un 2H apretando con todas las fuerzas.
 ## Que no se vaya
 El fijador es una resina muy diluida que se pulveriza a unos treinta centímetros, en pasadas cruzadas y en un sitio ventilado. Oscurece un poco, así que conviene probar antes.
@@ -117,7 +117,7 @@ Las jornadas se pueden contar en muchas obras: se ven las juntas entre un día y
 Antes se pasaba el dibujo desde un cartón a tamaño real, perforándolo y golpeando con carbón: es el estarcido.
 ej: Una cabeza podía ocupar una jornada entera; un trozo de cielo, varios metros.
 ## Manos de Miguel Ángel
-La Capilla Sixtina se pintó entre 1508 y 1512, sobre un andamio y de pie, no tumbado como se suele contar. La técnica obligaba a decidir cada figura en unas horas.
+Miguel Ángel pintó la bóveda de la Capilla Sixtina entre 1508 y 1512, sobre un andamio y de pie, no tumbado como se suele contar. La técnica obligaba a decidir cada figura en unas horas.
 Es un gran ejemplo para explicar cómo una técnica condiciona un estilo: contornos firmes, colores planos cambiantes, poca corrección.
 ej: Para que se vieran a veinte metros, simplificó y agrandó las figuras a partir de la mitad del techo.
 ## Con yema de huevo
@@ -149,7 +149,7 @@ ej: Entorna los ojos: si las manchas funcionan desenfocadas, el cuadro ya está 
 
 # grabado
 ## Relieve: como un sello
-En relieve se piensa en negativo: se quita lo que será blanco. Admite poca finura, pero mucha fuerza, y se puede estampar con una cuchara, sin prensa.
+En relieve se piensa en negativo: se quita lo que será blanco. Lo fino cuesta más, pero tiene mucha fuerza, y se puede estampar con una cuchara, sin prensa.
 La xilografía permitió imprimir imágenes junto al texto en los primeros libros, porque la altura de la madera era la de las letras.
 ej: *La gran ola* de Hokusai es xilografía en color, con una plancha para cada tinta.
 ## Un rinoceronte de madera
@@ -157,7 +157,7 @@ Durero dibujaba y talladores especializados cortaban. El animal lleva placas y r
 Demuestra el poder de la estampa: una imagen repetida miles de veces se convierte en verdad.
 ej: Compáralo con una foto y verás un cuerno de más en el lomo.
 ## Todo sale del revés
-La inversión ocurre en todas las técnicas en las que el papel toca la matriz. Por eso muchos zurdos aparecen en los grabados antiguos: el original era diestro.
+La inversión ocurre cuando el papel se aprieta contra la matriz: en relieve, en hueco y en litografía. En la serigrafía no. Por eso muchos zurdos aparecen en los grabados antiguos: el original era diestro.
 Truco para no fallar: dibuja en papel vegetal, dale la vuelta y calca.
 ej: La palabra «ROMA» se talla empezando por la derecha y con cada letra en espejo.
 
@@ -181,7 +181,7 @@ ej: Fondos planos y oscuros en Goya: aguatinta. Contornos: aguafuerte.
 
 # plano-tamiz
 ## Plano: agua contra grasa
-La litografía la inventó Alois Senefelder hacia 1796. Es la única donde se dibuja igual que en papel, sin cortar nada, y por eso atrajo a los pintores.
+La litografía la inventó Alois Senefelder hacia 1796. En ella se dibuja casi como en papel, sin cortar nada, y por eso atrajo a los pintores.
 Cada color necesita una piedra, y todas tienen que encajar al milímetro.
 ej: El *offset*, con el que se imprimen hoy los libros, funciona por el mismo rechazo entre agua y grasa.
 ## Carteles en piedra
@@ -193,7 +193,7 @@ La serigrafía es una plantilla sobre una malla. Permite tintas opacas, muy plan
 Warhol aprovechó los fallos de registro como parte de la obra.
 ej: Una camiseta a tres colores necesita tres pantallas.
 ## Lo que dice el margen
-La numeración garantiza cuántas copias existen. Al acabar, la plancha se cancela, con una raya que impide seguir imprimiendo.
+La numeración dice de cuántas copias es la tirada; aparte van unas pocas pruebas de artista. Al acabar, la plancha se cancela: se raya, y lo que salga después lleva la raya.
 Lo normal es escribir a lápiz bajo la imagen: número a la izquierda, título en el centro y firma a la derecha.
 ej: 7/50 no significa que sea peor que 1/50: todas son originales.
 ## Para estampar
@@ -203,7 +203,7 @@ ej: Si la pregunta es *buril*, di: herramienta de acero con punta en rombo para 
 
 # taller
 ## Que no te haga daño
-Los pictogramas indican clase de peligro: inflamable, tóxico, irritante, dañino para el medio ambiente. En el taller, lo esencial es ventilar, guantes y no comer.
+Los pictogramas indican clase de peligro: inflamable, tóxico, irritante, dañino para el medio ambiente. En el taller, lo esencial es ventilar, llevar guantes y no comer.
 Algunos pigmentos llevan metales pesados, como cadmio o plomo. No se deben lijar ni pulverizar sin mascarilla.
 ej: Blanco de plomo, usado durante siglos, envenenó a muchos pintores. Hoy se usa el de titanio.
 ## Dónde va lo que sobra

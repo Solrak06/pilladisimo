@@ -42,7 +42,7 @@ ej: En do mayor: do es I, fa es IV y sol es V.
 # parametros
 ## Melodía: pasos o saltos
 El movimiento por grados conjuntos es el más natural para la voz, y por eso domina en la música popular y en el gregoriano. El perfil puede ser ascendente, descendente, ondulado o en arco.
-En la *Novena*, Beethoven eligió una melodía de cinco notas para que pudiera cantarla toda la humanidad. La sencillez es una decisión.
+En la *Novena*, Beethoven eligió una melodía que apenas sale de cinco notas seguidas, y así la puede cantar cualquiera. La sencillez es una decisión.
 ej: Describe siempre así: «por grados conjuntos, perfil ondulado, ámbito de quinta».
 ## Cuando salta
 Los saltos dan energía y ocupan mucho registro en poco tiempo. Los de cuarta y quinta suenan a señal porque son los que dan las trompetas naturales y las trompas.
@@ -63,7 +63,7 @@ El vals nace a finales del siglo XVIII en Austria y Alemania y triunfa en el XIX
 La mazurca y el minueto también son ternarios. Cambian el acento y el tempo: la mazurca apoya el segundo o el tercer tiempo; el minueto es más tranquilo.
 ej: «Pum, pa, pa» es vals. Si el golpe cae en el dos, piensa en mazurca.
 ## Empezar antes: la anacrusa
-La anacrusa afecta a todas las frases de la pieza: si la primera empieza antes, las siguientes también. Quien empieza en el tiempo fuerte tiene comienzo tético.
+La anacrusa suele repetirse: si la primera frase empieza antes, las siguientes casi siempre también. Quien empieza en el tiempo fuerte tiene comienzo tético.
 Da impulso, como el paso atrás antes de saltar. Suele coincidir con sílabas átonas del texto: *la* o *el* antes de la palabra importante.
 ej: En *Cumpleaños feliz*, las sílabas «cum-ple» van antes del primer tiempo fuerte.
 ## A contrapelo: la síncopa
@@ -89,7 +89,7 @@ En el contrapunto importa lo horizontal: cada línea tiene sentido por sí sola.
 Se oye mejor si eliges una voz y la sigues, y en la siguiente escucha, otra.
 ej: Canon, motete y fuga son tres formas contrapuntísticas.
 ## Melodía acompañada
-La melodía acompañada nace hacia 1600, cuando la ópera necesita que se entienda lo que dice un personaje. Desde entonces domina la música occidental.
+La melodía acompañada se impone hacia 1600, cuando la ópera necesita que se entienda lo que dice un personaje. Desde entonces domina la música occidental.
 El acompañamiento tiene sus propias fórmulas: acordes repetidos, arpegios, bajo Alberti (grave, agudo, medio, agudo). Nombrarlas suma en un comentario.
 ej: Una guitarra que rasguea y una voz que canta: melodía acompañada.
 
@@ -129,7 +129,7 @@ La cadencia rota lleva la dominante al sexto grado, que comparte dos notas con l
 Sirve para alargar una frase o para retrasar un final. Es un recurso muy frecuente en el Romanticismo y en las bandas sonoras.
 ej: En do mayor, sol va a la menor en lugar de a do.
 ## Modular: cambiar de casa
-Modular es cambiar de centro, no pasar un momento por otra tonalidad. Si la alteración nueva dura un compás y se vuelve, es una dominante secundaria; si se instala con una cadencia, es una modulación.
+Modular es cambiar de centro, no pasar un momento por otra tonalidad. Si la alteración nueva dura un compás y se vuelve, suele ser una dominante secundaria; si se instala con una cadencia, es una modulación.
 En la forma sonata, lo normal es modular a la dominante si la obra está en mayor y al relativo si está en menor.
 ej: En el pop, subir todo un tono en el último estribillo es la modulación más reconocible.
 ## Tonos hermanos
@@ -161,7 +161,7 @@ La colocación tiene motivo acústico: lo más suave delante y lo más potente d
 La flauta y el saxofón son de viento madera aunque sean de metal: cuenta cómo se produce el sonido, no el material.
 ej: La trompeta vibra con los labios; el clarinete, con una caña simple; el oboe, con una doble.
 ## El timbre: la huella de cada uno
-Un sonido nunca es una sola frecuencia: lleva por encima otras más agudas, los armónicos. Cuáles suenan más y cómo empieza la nota forman el timbre.
+El sonido de un instrumento nunca es una sola frecuencia: lleva por encima otras más agudas, los armónicos. Cuáles suenan más y cómo empieza la nota forman el timbre.
 El ataque es decisivo. Si se quita el comienzo a una grabación, cuesta distinguir un piano de una guitarra.
 ej: El clarinete tiene fuertes los armónicos impares, y de ahí su sonido hueco.
 ## Cuándo pudo sonar

@@ -81,7 +81,7 @@ escribe: Prepara un calentamiento de seis minutos y tres normas para cuidar la v
 * En una vocalización de cinco notas, ¿qué cambia en cada repetición? | la altura => Un poco más agudo cada vez. | el idioma => Se usa la misma vocal. | el volumen, hasta gritar => Nunca se fuerza.
 ? ¿Qué diferencia una disfonía de una afonía? :: La disfonía altera la voz, como la ronquera; la afonía la deja sin sonido.
 ? ¿Cuándo conviene ir al médico por una ronquera? :: Cuando dura más de dos semanas.
-? ¿Por qué hay que beber agua para cantar? :: Porque las cuerdas vocales necesitan estar húmedas para vibrar sin rozarse.
+? ¿Por qué hay que beber agua para cantar? :: Porque las cuerdas vocales necesitan estar húmedas para vibrar con soltura y sin irritarse.
 
 # registros | Tesitura, registros y recursos | La voz
 idea: Tu sitio en el teclado, dónde notas que vibra y tres cosas que hacer con una nota larga.
@@ -390,13 +390,13 @@ escribe: Explica cómo seguirías una partitura SATB mientras suena. | Cada voz,
 * Ves cuatro voces con las sílabas perfectamente alineadas. ¿Qué textura es? | homofonía => Se mueven en bloque. | contrapunto => Irían desplazadas. | monodia => Hay más de una voz.
 * Una horquilla se abre hacia la derecha. ¿Qué oirás? | que el volumen crece => Es un *crescendo*. | que el volumen baja => Se cerraría. | que el tempo sube => Sería *accelerando*.
 * Te has perdido siguiendo la partitura. ¿Qué haces? | esperar a la siguiente entrada => Vuelves a engancharte ahí. | volver al principio de la hoja => La música ya no está ahí. | leer deprisa nota a nota => Vas aún más tarde.
-* ¿Qué va escrito justo debajo de cada nota en una partitura coral? | su sílaba => Es uno de tus faros. | su número => No se numeran. | su duración en segundos => La da la figura.
+* ¿Qué va escrito debajo de las notas en una partitura coral? | la letra, por sílabas => Es uno de tus faros. | el número de cada nota => No se numeran. | la duración en segundos => La da la figura.
 ? En una partitura coral, ¿qué voz va en el pentagrama de abajo? :: El bajo.
 ? ¿Qué es un sistema en una partitura? :: Los pentagramas que suenan a la vez, unidos por una llave.
 ? ¿Cómo suena el tenor escrito en clave de sol? :: Una octava más grave de lo escrito.
 ? ¿Qué indica un calderón sobre una nota? :: Que se alarga lo que decida quien dirige.
 ? ¿Cómo se ve la homofonía en una partitura? :: Las notas y las sílabas de todas las voces están alineadas en vertical.
-? ¿Qué significa una raya larga después de una sílaba en una partitura vocal? :: Que esa sílaba se mantiene durante varias notas: un melisma.
+? ¿Qué significa una raya larga después de una sílaba en una partitura vocal? :: Que esa sílaba se alarga. Si debajo hay varias notas distintas, es un melisma.
 guia: En la partitura, soprano y contralto cantan «Glo-ria» a la vez, y un compás después entran tenor y bajo con el mismo dibujo.
 ver: voces 92 4 | voz rosa Soprano: do5 re5 mi5:2 _:4 & voz rojo Contralto: la4 si4 do5:2 _:4 & voz azul Tenor: _:4 do4 re4 mi4:2 & voz verde Bajo: _:4 la3 si3 do4:2 ^0
 paso: ¿Cómo se mueven soprano y contralto entre ellas? | a la vez => Homofonía de dos en dos. | por separado => Sus sílabas coinciden. | en unísono => Cantan notas distintas.

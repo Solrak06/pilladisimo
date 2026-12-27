@@ -29,9 +29,9 @@ escribe: Resume la música de la Edad Media, el Renacimiento y el Barroco con un
 ver: voces 132 4 | voz k ¿?: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 ^0
 * ¿Cómo se llama que varias voces entren una tras otra con el mismo dibujo? | imitación => Es lo propio del Renacimiento. | monodia => Es una sola voz. | cadencia => Es un final.
 ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:4 ^1
-* ¿Qué instrumento rellena los acordes en el Barroco? | el clave => Junto al bajo, forma el continuo. | el piano => Llega con el Clasicismo. | la guitarra eléctrica => Es del siglo XX.
+* ¿Qué instrumento rellena los acordes en el Barroco? | el clave => Junto al bajo, forma el continuo. | el piano => Se impone con el Clasicismo. | la guitarra eléctrica => Es del siglo XX.
 * ¿Qué textura es típica del Renacimiento? | varias voces iguales => Se imitan unas a otras. | una melodía sola => Eso es la Edad Media. | melodía con acordes => Eso es el Clasicismo.
-? ¿Qué es el bajo continuo? :: Una línea de bajo que no se detiene, con acordes improvisados encima. Es la marca del Barroco.
+? ¿Qué es el bajo continuo? :: Una línea de bajo que sostiene toda la obra, con acordes improvisados encima. Es la marca del Barroco.
 ? ¿Qué es la monodia? :: Una sola melodía, sin acompañamiento, como el canto gregoriano.
 ? ¿Qué instrumento de tecla delata al Barroco? :: El clave.
 ? ¿Qué es la polifonía? :: Varias melodías que suenan a la vez.
@@ -188,7 +188,7 @@ escribe: Compara un motete y un madrigal y explica las danzas por parejas. | Los
 guia: Suenan cuatro voces sin instrumentos. Entran una tras otra con la misma melodía, en latín.
 ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Voz 3: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Voz 4: _:20 sol3:2 re3:2 sol2:4 ^0
 paso: ¿Cómo entran las voces? | se imitan => Cada una repite el dibujo de la anterior. | cantan al unísono => Sonaría una sola línea. | una acompaña a otra => Todas tienen la misma importancia.
-paso: ¿Qué época propones? | Renacimiento => Voces iguales y sin instrumentos. | Edad Media, siglo X => Sería una sola voz. | Clasicismo => Mandaría una melodía.
+paso: ¿Qué época propones? | Renacimiento => Voces iguales y sin instrumentos. | Edad Media, siglo X => La polifonía apenas empezaba. | Clasicismo => Mandaría una melodía.
 paso: El texto es religioso y en latín. ¿Qué género es? | motete => Como los de Victoria. | madrigal => Es profano. | lied => Es del siglo XIX.
 fin: Un motete renacentista: textura, idioma y función lo dicen.
 
@@ -227,7 +227,7 @@ ver: forma A sujeto ; A sujeto ; A sujeto ^2
 ? ¿Qué es un concierto barroco? :: Una obra que enfrenta a un solista, o a unos pocos, con el grupo. Vivaldi escribió cientos.
 ? ¿Qué cuatro danzas forman la base de una suite barroca? :: Alemanda, courante, zarabanda y giga.
 guia: «Defina bajo continuo.»
-ver: voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar no para nunca ^2
+ver: voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar lo sostiene todo ^2
 paso: ¿De qué época es? | del Barroco => De 1600 a 1750, más o menos. | del Romanticismo => Ahí ya no se usa. | de la Edad Media => No existía.
 paso: ¿Qué instrumentos lo tocan? | un clave y un chelo => Uno hace acordes y otro la línea grave. | dos flautas => Son agudas. | un tambor y una tabla => No dan acordes.
 paso: ¿Para qué sirve? | para sostener la armonía => Es el suelo de la melodía. | para marcar los pasos del baile => No es su función. | para cantar el texto => Es instrumental.
@@ -250,13 +250,13 @@ idea: Cantar una historia con decorados, cantarla sin ellos y un rey vestido de 
 % pies 1 | 2 | 3 | 4 | 5
 - Primera: talones juntos, puntas hacia fuera. ^0
 - Segunda: igual, pero separados. ^1
-- Tercera, cuarta y quinta: un pie delante del otro, cada vez más cruzados. ^4
+- Tercera y quinta: un pie cruzado delante del otro, pegados. En la cuarta, separados un paso. ^4
 - Todo el ballet empieza y acaba en una de estas cinco.
 pre: Una bailarina junta los talones y abre las puntas. ¿En qué posición está? | En primera => Talones juntos, puntas fuera. | En segunda => Los pies estarían separados. | En quinta => Los pies estarían cruzados.
 ## Barroco: un bajo que no para
 % voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo continuo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar arriba, canto; abajo, el suelo
 - **Melodía acompañada**: una voz manda y el resto la sostiene. Con ella nace la **ópera**. *Orfeo*, de **Monteverdi** (1607). ^1
-- **Bajo continuo**: línea grave que no para, con clave y chelo. Es la firma del Barroco. ^1
+- **Bajo continuo**: línea grave que sostiene la armonía, con clave y chelo. Es la firma del Barroco. ^1
 - **Clavicémbalo** o clave: pellizca la cuerda. **Pianoforte**: la golpea y deja tocar suave o fuerte. ^1
 - **Oratorio**: como una ópera religiosa sin escena. **Cantata**: más corta. ^1
 - **Fuga**: un tema que entra en una voz y luego en otra. **Bach**. ^1
@@ -286,9 +286,9 @@ idea: Una melodía que se silba, un piano que sabe susurrar y dos temas que se p
 - **Haydn**, **Mozart** y el primer Beethoven, en Viena. Hacia 1750-1820.
 ## Clave y piano no son lo mismo
 % timbre clave la cuerda se pellizca: siempre suena igual de fuerte ; piano un martillo la golpea: suave o fuerte, según la tecla
-- **Clave**: una púa pellizca la cuerda. No hay flojo ni fuerte. ^0
+- **Clave**: una púa pellizca la cuerda. Aprietes como aprietes, suena igual de fuerte. ^0
 - **Piano**: un martillo la golpea. *Pianoforte* quiere decir suave y fuerte. ^1
-- Por eso el Barroco cambia de volumen **en escalones** y el Clasicismo puede **crecer** poco a poco.
+- Por eso en el teclado barroco el volumen cambia **en escalones** y en el clásico puede **crecer** poco a poco.
 ## La forma sonata
 % forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D se mezclan ; Reexposición: A tema 1, B tema 2
 - Dos temas. El segundo suena en **otra tonalidad**: por eso está dibujado a otra altura. ^0
@@ -469,7 +469,7 @@ pre: Dos pianos tocan lo mismo y, poco a poco, uno se adelanta. ¿Qué empiezas 
 ! Decir que *4′33″* es silencio: se oye la sala.
 clasifica: ¿Qué es? | Música concreta: ruidos grabados, Pierre Schaeffer ; Azar: la sala que suena, John Cage ; Minimalismo: células que se repiten, Steve Reich, Philip Glass
 escribe: Explica qué aportan la música concreta, Cage y el minimalismo. | Música concreta: sonidos grabados; Schaeffer ; Cage: azar y silencio; *4′33″* ; Minimalismo: repetir y cambiar poco a poco; Reich, Glass ; Cambia la pregunta: qué es música
-* Oyes un dibujo corto que se repite y cambia muy poco a poco. ¿Qué corriente es? | minimalismo => Reich y Glass. | dodecafonismo => No repite notas. | impresionismo => Busca color y ambiente.
+* Oyes un dibujo corto que se repite y cambia muy poco a poco. ¿Qué corriente es? | minimalismo => Reich y Glass. | dodecafonismo => Ordena las doce notas en una serie. | impresionismo => Busca color y ambiente.
 ver: voces 176 8 | piano azul Piano: mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 ^0
 * Alguien graba una estación de tren, corta la cinta y la monta. ¿Qué hace? | música concreta => Parte de sonidos reales. | música atonal => Se escribe con notas. | poema sinfónico => Es para orquesta.
 * ¿Con qué se hace la música electrónica pura? | con sonido fabricado => No se graba la realidad. | con cantos de pájaros => Eso es música concreta. | con una orquesta => No la necesita.
@@ -518,9 +518,9 @@ pre: París, 1889: Debussy oye un grupo de gongs que no se parece a nada. ¿De d
 parejas: Cada música, con su sitio | gamelán = Indonesia ; yembé = África occidental ; flamenco = Andalucía ; blues = sur de Estados Unidos
 escribe: Explica el origen del jazz y del flamenco y qué tienen en común. | Jazz: comunidades afroamericanas, Nueva Orleans, blues y espirituales ; Improvisación, *swing* y síncopa ; Flamenco: Andalucía, aportación del pueblo gitano; cante, toque y baile ; Los dos nacen en grupos marginados y se transmiten de oído
 * ¿De dónde viene el *blues*? | de la población negra del sur => Nace en Estados Unidos, de los cantos de quienes habían sido esclavizados y de sus hijos. | de los salones de Viena => De allí viene el vals. | de los monasterios => De allí viene el gregoriano.
-* En un *ragtime*, ¿qué hace la mano derecha? | entra a contratiempo => Es la síncopa. | va como un reloj => Eso lo hace la izquierda. | descansa => Lleva la melodía.
+* En un *ragtime*, ¿qué hace la mano derecha? | toca síncopas => Acentúa donde no toca. | va como un reloj => Eso lo hace la izquierda. | descansa => Lleva la melodía.
 * ¿Desde qué año es el flamenco Patrimonio de la Humanidad? | 2010 => Lo declaró la UNESCO. | 1910 => La lista no existía. | 1975 => Todavía no.
-* ¿Con qué se toca un gamelán? | con gongs y láminas de metal => Es un grupo de Indonesia. | con guitarras y palmas => Eso es el flamenco. | con tambores de mano => Eso es el yembé.
+* ¿Con qué se toca un gamelán? | con gongs y láminas de metal => Es un grupo de Indonesia. | con guitarras y palmas => Eso es el flamenco. | con arpas y violines => No lleva esa clase de cuerdas.
 ? ¿Qué es una síncopa? :: Una nota que empieza en parte débil y se alarga sobre la fuerte.
 ? ¿Qué es un gamelán? :: Una orquesta tradicional de Indonesia, con gongs, metalófonos y tambores.
 ? ¿Qué es una improvisación en el jazz? :: Inventar una melodía en el momento sobre unos acordes conocidos.

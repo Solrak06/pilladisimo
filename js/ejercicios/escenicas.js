@@ -16,7 +16,7 @@ r: ¿Qué escenario eliges? | Circular, con público alrededor | A la italiana, 
 s: Circular: no hay fondo ni sitio donde esconderse.
 s: El público se ve también a sí mismo.
 s: Obliga a trabajar sin decorados altos, que taparían.
-s: La luz tiene que venir de arriba.
+s: La luz viene sobre todo de arriba, para no deslumbrar a nadie.
 clave: El espacio decide la relación con el público.
 caza: Mirar lo que toca | La luz sirve para ((elegir qué se mira)). Un foco desde abajo hace una cara [[más joven => inquietante => Invierte las sombras normales.]]. El vestuario cuenta ((época, oficio y estado)). En el escenario a la italiana el público está [[alrededor => delante => Alrededor es el circular.]].
 dib: La luz elige qué miras
@@ -64,7 +64,7 @@ caza: De un canto | El teatro griego nace de un canto a ((Dioniso)), el [[estás
 # italia-siglo-oro
 caso: Es la tarde en un corral. Entre el primer y el segundo acto salen dos cómicos con una pieza corta sobre un sacristán.
 r: ¿Qué es? | Un entremés | Una mojiganga => Va al final, con música y disfraces. | Una jácara => Es cantada y trata de rufianes.
-s: Va entre dos actos: de ahí el nombre.
+s: Va entre dos actos. El nombre viene de los banquetes: lo que se hacía entre plato y plato.
 s: Es breve, cómica y de gente corriente.
 s: Cervantes escribió ocho.
 s: La función completa: loa, primer acto, entremés, segundo, baile o jácara, tercero y mojiganga.

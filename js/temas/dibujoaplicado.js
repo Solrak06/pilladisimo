@@ -94,7 +94,7 @@ pre: Un arco de radio 8 toca una recta. ¿Dónde está su centro? | En una paral
 - Con centro en **C**, la punta. ^5
 ! Trazar un arco sin haber marcado el punto de tangencia: el lápiz se pasa y el enlace queda roto.
 > En Madrid, el trazado geométrico vale tres puntos.
-escribe: Explica el orden para resolver un trazado de examen con enlaces. | Analizas: qué está dado y qué se busca ; Centros y puntos de tangencia antes que los arcos ; Recta y circunferencia: el centro está a $r$ de la recta y a $R+r$ del otro centro ; Líneas auxiliares finas y resultado grueso
+escribe: Explica el orden para resolver un trazado de examen con enlaces. | Analizas: qué está dado y qué se busca ; Centros y puntos de tangencia antes que los arcos ; Recta y circunferencia: el centro está a $r$ de la recta y, si se tocan por fuera, a $R+r$ del otro centro ; Líneas auxiliares finas y resultado grueso
 * ¿Qué trazas primero en una figura simétrica? | el eje => Todo se mide desde él. | el arco más grande => Puede depender de otros. | las cotas => Van al final.
 * Dos arcos se enlazan. ¿Qué tres puntos están en línea recta? | los dos centros y el punto de unión => Es la condición de tangencia. | los extremos de los arcos => No tienen por qué. | el centro y las dos puntas => Tampoco.
 * Arco de radio 10 que toca por fuera a una circunferencia de radio 12. ¿A qué distancia están los centros? | 22 => Por fuera, los radios se suman. | 2 => Sería por dentro. | 10 => Faltaría el otro radio.
@@ -160,7 +160,7 @@ pre: Un azulejo pasa a otro sitio sin girar ni reflejarse. ¿Qué movimiento es?
 ## Lo que quitas, lo pones
 % tesela cuadrado | corta | mueve | llena
 - Recorta un trozo de un lado y pégalo en el de enfrente. ^2
-- El área no cambia, así que sigue llenando el plano. ^3
+- Lo que sale por un lado entra por el otro, así que sigue encajando. ^3
 - Así trabajaba **M. C. Escher** con pájaros y peces.
 ! Repetir el módulo sin comprobar cómo encajan los bordes.
 > Se pide diseñar un módulo y repetirlo indicando el movimiento.
@@ -175,7 +175,7 @@ ver: isometria deslizada ^0
 ? ¿Qué movimientos conservan forma y tamaño? :: Las isometrías: traslación, giro, simetría y deslizamiento.
 ? ¿Qué polígonos regulares cubren el plano por sí solos? :: El triángulo equilátero, el cuadrado y el hexágono.
 ? ¿Por qué el pentágono regular no cubre el plano? :: Porque su ángulo, 108°, no divide a 360°.
-? ¿Qué es un deslizamiento en el plano? :: Una simetría axial seguida de una traslación, como las huellas al andar.
+? ¿Qué es un deslizamiento en el plano? :: Una simetría axial seguida de una traslación en la dirección del eje, como las huellas al andar.
 ? ¿Cómo se deforma una tesela para que siga encajando? :: Se recorta un trozo de un lado y se pega en el lado opuesto: el área no cambia.
 ? ¿Cuánto suman los ángulos de las teselas que se juntan en un punto? :: 360°, ni más ni menos.
 
@@ -236,7 +236,7 @@ idea: Una para medir el mueble, otra para creerte la habitación.
 pre: Dibujas una cocina para alguien que va en silla de ruedas. ¿Dónde pones el horizonte? | En sus ojos => Más bajo que el de alguien de pie. | En el techo => Sería mirar desde arriba. | En el suelo => Nadie mira desde ahí.
 ## Un círculo tumbado
 % dib 100 56 | poli papel 14,12 42,12 42,40 14,40 & forma azul 28,12 37.9,16.1 42,26 37.9,35.9 28,40 18.1,35.9 14,26 18.1,16.1 & t 28 48 de frente: un círculo | poli papel 74,12 98,26 74,40 50,26 & forma azul 62,19 74,16 86,19 91,26 86,33 74,36 62,33 57,26 & t 74 48 en isométrica: un óvalo
-- El cuadrado se vuelve **rombo** y el círculo, **óvalo**. ^1
+- El cuadrado se vuelve **rombo** y el círculo, una elipse, que se dibuja como **óvalo**. ^1
 - Toca los cuatro lados justo en su punto medio.
 ! Usar la cónica para dar medidas: lo que está lejos se acorta.
 clasifica: ¿Qué sistema elegirías? | Para medir: un mueble, una pieza de máquina ; Para ambientar: el interior de una sala, una calle con edificios
@@ -247,13 +247,13 @@ escribe: Explica cuándo usarías isométrica y cuándo cónica para un proyecto
 * ¿Cómo se ve una circunferencia dibujada en isométrica? | como un óvalo => El cuadrado que la rodea es un rombo. | como un círculo => Solo de frente. | como un cuadrado => No cambia tanto.
 ? ¿Dónde está la línea de horizonte de un interior? :: A la altura de los ojos: a 1,60 m si estás de pie, más baja si estás sentado.
 ? ¿Cómo se ve una circunferencia en isométrica? :: Como un óvalo dentro de un rombo.
-? ¿Cuántos puntos de fuga tiene un rascacielos visto desde el suelo? :: Tres.
+? ¿Cuántos puntos de fuga tiene un rascacielos en esquina visto desde el suelo, mirando hacia arriba? :: Tres.
 
 # poliedros-sombras | Poliedros, cúpulas y sombras | Perspectiva, cuerpos y sombras
 idea: Solo hay cinco cuerpos perfectos. Y la sombra cae donde el rayo se encuentra con el suelo.
 ## Cinco cuerpos perfectos
 % cuerpos tetra | cubo | octa | dode | ico
-- Todas las caras iguales y los vértices iguales: **sólidos platónicos**. ^4
+- Caras regulares todas iguales y las mismas en cada vértice: **sólidos platónicos**. ^4
 ## ¿Por qué solo cinco?
 % dib 100 56 | poli azul 16,24 16,14 24.7,19 & poli ambar 16,24 24.7,19 24.7,29 & poli rojo 16,24 24.7,29 16,34 & t 16 44 3: 180° & t 16 49 tetraedro | poli azul 40,24 40,14 48.7,19 & poli ambar 40,24 48.7,19 48.7,29 & poli rojo 40,24 48.7,29 40,34 & poli verde 40,24 40,34 31.3,29 & t 40 44 4: 240° & t 40 49 octaedro | poli azul 64,24 64,14 72.7,19 & poli ambar 64,24 72.7,19 72.7,29 & poli rojo 64,24 72.7,29 64,34 & poli verde 64,24 64,34 55.3,29 & poli lila 64,24 55.3,29 55.3,19 & t 64 44 5: 300° & t 64 49 icosaedro | poli azul 88,24 88,14 96.7,19 & poli ambar 88,24 96.7,19 96.7,29 & poli rojo 88,24 96.7,29 88,34 & poli verde 88,24 88,34 79.3,29 & poli lila 88,24 79.3,29 79.3,19 & poli naranja 88,24 79.3,19 88,14 & t 88 44 6: 360° & t 88 49 plano
 - Para doblar un vértice hace falta **hueco**: menos de 360°. ^2
@@ -324,7 +324,7 @@ pre: Una caja está de esquina y dibujas sus aristas verticales. ¿Cómo quedan?
 - El pie y la **dirección** de la luz, en el suelo: una recta. ^2
 - La punta y el **rayo**: otra recta. ^2
 - Donde se cortan, la **punta de la sombra**. ^3
-! Medir una altura en un punto que no toca el cuadro: solo la línea de tierra da medidas reales.
+! Medir una altura en un punto que no toca el cuadro: las medidas reales solo están en el plano del cuadro, y las alturas se levantan desde la línea de tierra.
 > En Madrid, la figura en cónica con su sombra es el ejercicio que más vale: cuatro puntos.
 nombra: Las líneas de la perspectiva | 1 | línea de horizonte ; línea de tierra ; P, punto principal ; altura de los ojos
 orden: Un cubo en cónica con su sombra | horizonte y línea de tierra > puntos de fuga > planta en el suelo > alturas > sombra > línea final

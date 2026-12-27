@@ -36,7 +36,7 @@ pre: El estribillo vuelve, pero más lento y en tono triste. ¿Qué ha hecho qui
 ! Describir sensaciones sin apoyarlas en un parámetro musical.
 > Análisis de partitura y comentario de audición.
 clasifica: ¿Qué forma? | Binaria: AB, dos partes distintas y acaba ; Ternaria: ABA, la primera regresa al final ; Rondó: ABACA, un estribillo entre episodios
-escribe: Escucha una canción que te guste y escribe su forma con letras. | Primera escucha: impresión; segunda: secciones; tercera: detalles ; Estrofa, estribillo y puente, con una letra para cada uno ; Dices qué se repite, qué varía y qué contrasta ; Nombras la forma: AB, ABA o rondó ABACA
+escribe: Escucha una canción que te guste y escribe su forma con letras. | Primera escucha: qué se repite; segunda: voces e instrumentos; tercera: detalles ; Estrofa, estribillo y puente, con una letra para cada uno ; Dices qué se repite, qué varía y qué contrasta ; Nombras la forma: AB, ABA o rondó ABACA
 * ¿Qué buscas en la primera escucha para hallar la forma? | lo que se repite => De ahí salen las letras. | el volumen máximo => Es dinámica. | el número de músicos => Es plantilla.
 * Oyes A, luego B y otra vez A. ¿Qué forma es? | ternaria => La vuelta de A la cierra. | binaria => Solo tendría dos partes. | rondó => El estribillo volvería más veces.
 * En un rondó, ¿cómo se llama lo que suena entre dos estribillos? | episodio => Trae música nueva. | sujeto => Es el tema de una fuga. | coda => Es el cierre de la obra.
@@ -302,7 +302,7 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 ## ¿Cuánta gente toca?
 % dib 100 56 | fig a1 18 13 18 azul persona & ico a2 30 16 4.6 tierra piano & T 24 28 Sonata & punt 50 2 50 54 gris & punt 2 31 98 31 gris :: Una o dos personas; tres o cuatro movimientos | fig b1 62 13 16 verde persona & fig b2 71 13 16 azul persona & fig b3 80 13 16 rosa persona & fig b4 89 13 16 ambar persona & T 75 28 Cuarteto :: Cuatro, uno por parte; cuatro movimientos | fig c1 11 42 18 rojo persona & fig c2 24 43 11 gris persona & fig c3 30 43 11 gris persona & fig c4 36 43 11 gris persona & fig c5 42 43 11 gris persona & T 25 54 Concierto :: Solista y orquesta; casi siempre tres movimientos | fig d1 56 43 11 gris persona & fig d2 62 43 11 gris persona & fig d3 68 43 11 gris persona & fig d4 74 43 11 gris persona & fig d5 80 43 11 gris persona & fig d6 86 43 11 gris persona & fig d7 92 43 11 gris persona & T 75 54 Sinfonía :: Toda la orquesta; casi siempre cuatro movimientos
 - Cuenta a la gente y ya tienes el género. ^0
-- Uno por parte: **cuarteto**. ^1
+- Cuatro, uno por parte: **cuarteto**. ^1
 - Un solista delante de la orquesta: **concierto**. ^2
 - La **sinfonía** no tiene solista. ^3
 ## Un cuarteto: cuatro que conversan
@@ -314,7 +314,7 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 pre: Dos violines, una viola y un violonchelo tocan en un salón. ¿Quién dirige? | Nadie: se escuchan => Es música de cámara. | Un director con batuta => Es para grupos grandes. | El violonchelo, siempre => Los cuatro conversan.
 ## Ópera, zarzuela, musical
 % dib 100 56 | fig a 17 20 26 rojo rey & ico a1 17 39 5.4 rosa music & T 17 50 Ópera :: Italia, hacia 1600. La traviata | punt 33.5 4 33.5 52 gris & fig b 50 20 26 ambar mujer & ico b1 43 39 5.4 rosa music & ico b2 57 39 5.4 azul message-circle & T 50 50 Zarzuela :: España, siglo XVII. La verbena de la Paloma | punt 66.5 4 66.5 52 gris & fig c 83 20 26 azul persona & ico c1 72 39 5.4 rosa music & ico c2 83 39 5.4 azul message-circle & ico c3 94 39 5.4 verde footprints & T 83 50 Musical :: Estados Unidos y Londres, siglo XX. West Side Story
-- La **ópera** se canta de principio a fin. ^0
+- La **ópera** se canta casi entera. ^0
 - La **zarzuela** alterna canto y diálogo hablado. ^1
 - El **musical** añade el baile como tercera pata. ^2
 ! Llamar «sinfonía» a cualquier obra para orquesta.
@@ -351,10 +351,10 @@ idea: Cuatro familias, una huella para cada una y una fecha que lo cambia todo.
 - Tu oído lee esa mezcla y dice «oboe». Pulsa «Escuchar» en cada paso. ^3
 ## Cuándo pudo sonar
 % tiempo 1300 [guitar] laúd ; 1500 [music] viola da gamba y vihuela ; 1700 [piano] primeros pianos, de Cristofori ; 1840 [music-2] saxofón, de Adolphe Sax ; 1920 [radio] theremín ; 1964 [sliders-horizontal] sintetizador Moog
-- Si oyes un **saxofón**, la obra no puede ser de 1800. ^3
+- Si oyes un **saxofón**, no es de 1800, salvo que sea un arreglo moderno. ^3
 - El instrumento pone un límite: antes de esa fecha, imposible.
 - Las primeras fechas son aproximadas.
-pre: En una grabación «del siglo XVII» oyes un clarinete. ¿Qué piensas? | Que la fecha está mal => El clarinete aparece hacia 1700. | Que es un oboe muy grave => Es otro timbre. | Que es normal => El instrumento pone un límite.
+pre: Te dicen que una obra se escribió para clarinete en 1600. ¿Qué piensas? | Que la fecha está mal => El clarinete aparece hacia 1700. | Que es un oboe muy grave => Es otro timbre. | Que es normal => El instrumento pone un límite.
 ## Música que cuida
 % dib 100 56 | fig a 40 30 26 azul persona & fig b 60 30 26 verde persona & ico g 50 36 5 ambar guitar :: Una persona formada para ello, y un plan | ico m 14 14 6 lila brain & t 14 25 memoria :: Canciones de su juventud | ico n 86 14 6 rojo footprints & t 86 25 movimiento :: El ritmo ayuda a caminar | ico s 14 40 6 rosa smile & t 14 51 ansiedad :: Respirar con la música
 - La **musicoterapia** usa la música con un objetivo de salud. No es poner música relajante: hay alguien que la dirige. ^0
@@ -423,7 +423,7 @@ escribe: Compara el blues, el jazz, el rock y el flamenco. | Blues: doce compase
 guia: Una guitarra repite doce compases con tres acordes. La voz canta un verso, lo repite y remata.
 ver: tabla Compases ; Letra / 1 a 4 ; verso / 5 a 8 ; verso repetido / 9 a 12 ; remate | fila 1 | fila 2 | fila 3 ^0
 paso: ¿Qué forma es? | blues => Doce compases y tres versos. | rondó => Habría estribillo y episodios. | sonata => Necesita dos tonalidades.
-paso: ¿Qué acordes esperas? | I, IV y V => Tónica, subdominante y dominante. | solo I => No habría movimiento. | los doce => Sería dodecafonismo.
+paso: ¿Qué acordes esperas? | I, IV y V => Tónica, subdominante y dominante. | solo I => No habría movimiento. | uno por cada nota => Con tres le basta.
 paso: ¿Qué hace la guitarra entre versos? | contesta => Llamada y respuesta. | se calla siempre => Suele rellenar. | modula => Se queda en la rueda.
 fin: Blues de doce compases: I, IV y V, letra AAB y respuestas de la guitarra.
 
@@ -443,7 +443,7 @@ idea: Cada época deja tres huellas: qué instrumentos suenan, cómo se juntan y
 - Frases **simétricas**: pregunta y respuesta. ^1
 - Melodía clara y acompañamiento **ligero**. ^2
 - Ya hay ***crescendo***, y desaparece el clave. ^2
-pre: Oyes pregunta y respuesta del mismo tamaño, y entre ellas un respiro. ¿Qué descartas? | El Barroco => Su línea no se para. | El Clasicismo => Es justo lo que hace. | La música tonal => Las dos épocas lo son.
+pre: Oyes pregunta y respuesta del mismo tamaño, y entre ellas un respiro. ¿Qué época es menos probable? | El Barroco => Su línea casi no se para. | El Clasicismo => Es justo lo que hace. | La música tonal => Las dos épocas lo son.
 ## Romanticismo: todo más grande
 % orquesta barroca | clasica | romantica
 - La orquesta **crece** en cada época. ^2
@@ -471,7 +471,7 @@ escribe: Explica en qué te fijas para saber de qué época es una pieza. | Edad
 ? ¿Cómo reconoces el minimalismo musical de oído? :: Por una célula breve que se repite y cambia muy poco a poco.
 guia: Suenan violines y un clave. El ritmo no se detiene, y el volumen pasa de fuerte a suave de golpe.
 ver: cadena [music] clave > [activity] ritmo continuo > [bar-chart-3] volumen por terrazas ^0
-paso: ¿Qué dice el clave? | que es anterior al piano => Barroco o principios del Clasicismo. | que es del siglo XX => Casi nunca. | que es medieval => Aún no existía en la orquesta.
+paso: ¿Qué dice el clave? | que apunta al Barroco => O a principios del Clasicismo. | que apunta al siglo XX => Casi nunca. | que apunta a la Edad Media => Aún no existía en la orquesta.
 paso: ¿Y el ritmo que no para? | apunta al Barroco => El Clasicismo respira entre frases. | apunta al Clasicismo => Tendría frases separadas. | apunta al impresionismo => Allí flota.
 paso: ¿Qué autor propones? | Vivaldi => Concierto barroco para cuerda. | Chopin => Escribe para piano solo. | Debussy => No usa terrazas.
 fin: Barroco, por el bajo continuo con clave, el motor rítmico y la dinámica por terrazas.

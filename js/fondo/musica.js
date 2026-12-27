@@ -24,7 +24,7 @@ Las cadencias son frecuentes y claras, y separan las frases como puntos y comas.
 ej: La *Sonata fácil* K. 545 de Mozart empieza con una melodía y un bajo Alberti.
 ## Más gente en el escenario
 El número de músicos orienta, pero lo decisivo es la función: en el Barroco los vientos doblan o hacen solos; en el Clasicismo colorean; en el Romanticismo tienen secciones propias.
-En el Romanticismo se incorporan trombones, tuba, arpa, corno inglés y mucha percusión, y hace falta un director.
+En el Romanticismo la orquesta crece: se hacen habituales los trombones, el arpa y el corno inglés, llega la tuba, hay más percusión, y hace falta un director.
 ej: Si oyes un arpa y una tuba juntas, no es Mozart.
 ## Las reglas se rompen: siglo XX
 El siglo XX no tiene un estilo, sino muchos a la vez. La pregunta útil es qué se ha roto: la melodía, el compás, la tonalidad, el timbre o la idea misma de obra.
@@ -63,7 +63,7 @@ Antes de Guido, los neumas indicaban si la melodía subía o bajaba, pero no cu�
 Es comparable a la invención de los mapas con escala: ya no hace falta haber estado allí.
 ej: El *ut* se cambió por *do* en el siglo XVII, más fácil de cantar.
 ## Edad Media: una voz, y luego dos
-La Edad Media inventa las dos cosas que hacen posible la música occidental posterior: la notación y la polifonía. Sin escritura no se pueden coordinar varias voces distintas.
+La Edad Media inventa las dos cosas que hacen posible la música occidental posterior: la notación en pauta y la polifonía escrita. Sin escritura cuesta mucho coordinar varias voces distintas y conservar la obra.
 Cuidado con los nombres: trovador compone y suele escribir en provenzal; juglar interpreta y viaja. En el norte de Francia se llaman troveros.
 ej: El nombre de las notas viene de las primeras sílabas de un himno a san Juan: *Ut queant laxis*.
 
@@ -79,7 +79,7 @@ ej: Un coral luterano busca que todos canten; un madrigal, que cinco amigos se l
 ## Bailar por parejas
 La danza renacentista es social y se aprende con tratados. Las parejas de danzas, una lenta en compás binario y otra rápida en ternario, son el origen de la suite barroca.
 La gallarda usaba a menudo la misma melodía de la pavana con otro ritmo: un ejemplo temprano de variación.
-ej: La volta, con un salto en el que él levanta a ella, escandalizó a parte de la corte.
+ej: La volta, con un salto en el que él la levanta a ella, escandalizó a parte de la corte.
 ## Renacimiento: baile en pareja
 La imprenta musical de Petrucci, en Venecia desde 1501, permite que las obras viajen. Aparecen colecciones para aficionados y la música sale de la iglesia y de la corte.
 En España, los vihuelistas publican libros en tablatura, que indica dónde poner los dedos y no qué nota suena.
@@ -96,7 +96,7 @@ Vivaldi fija ese modelo, y Bach lo estudia y lo copia a mano.
 ej: En *La primavera*, el tema que todo el mundo tararea es el *ritornello*.
 ## Un tema que se persigue: la fuga
 En una fuga todo sale de una idea breve. Tras la exposición, el compositor puede invertir el sujeto, alargarlo o superponerlo. Es un ejercicio de ingenio y de emoción a la vez.
-De oído se reconoce porque las voces entran de una en una y ninguna se retira.
+De oído se reconoce porque las voces entran de una en una con el mismo tema.
 ej: La *Tocata y fuga en re menor* para órgano, atribuida a Bach, es la más popular.
 ## Suite: un baile detrás de otro
 Alemanda, corrente, zarabanda y giga forman el esqueleto; se pueden añadir minué, gavota o bourrée. Ya no se bailan: son danzas estilizadas para escuchar.
@@ -185,7 +185,7 @@ La línea ayuda a ver que las rupturas son casi simultáneas. Entre 1900 y 1913 
 Después de 1945 hay otra ola: electrónica, azar y minimalismo. Entre medias, el jazz y la radio cambian lo que escucha todo el mundo.
 ej: 1913, *La consagración*; 1948, música concreta; 1952, *4′33″*; 1964, *In C* de Terry Riley.
 ## Debussy: niebla en vez de casa
-El *Preludio a la siesta de un fauno* (1894) empieza con una flauta que duda. No hay desarrollo de temas, sino colores que se suceden, como en un cuadro de Monet. Debussy rechazaba la etiqueta de impresionista.
+El *Preludio a la siesta de un fauno* (1894) empieza con una flauta que duda. El tema vuelve una y otra vez con otro color, como en un cuadro de Monet. Debussy rechazaba la etiqueta de impresionista.
 Sus herramientas son la escala de tonos enteros, la pentatónica y los acordes en paralelo.
 ej: Donde Beethoven argumenta, Debussy sugiere.
 ## La consagración, 1913
