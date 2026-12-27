@@ -1211,18 +1211,18 @@ Cambia el relativo por su antecedente y analiza la frase que queda.
 3. ¿Qué es «el libro» ahí? **CD**. Esa es la función de *que*.
 | Ejemplo | Queda | Función |
 | La chica **que** vino | La chica vino | sujeto |
-| La chica **a quien** escribí | Escribí a la chica | CI |
+| La chica **a quien** escribí | Escribí a la chica | CI, con su *a* |
 | La casa **donde** vivo | Vivo en la casa | CC de lugar |
-| El tema **del que** hablamos | Hablamos del tema | complemento de régimen |
+| El tema **del que** hablamos | Hablamos del tema | complemento de régimen, con su *de* |
 | El autor **cuyo** libro leí | Leí el libro del autor | determinante de *libro* |
 ? Qué es una subordinada de relativo ; Cómo diferencio el que relativo del que conjunción
 # diferencia entre complemento circunstancial y complemento de regimen; como se si es cc o cr; como distinguir cc y creg; diferencia entre cc y cr; diferencia entre cc y creg; como distinguir el complemento de regimen; como se si es complemento de regimen; complemento de regimen o circunstancial | complementos
 Los dos pueden llevar preposición. Mira quién la elige.
 | | Complemento de régimen | Circunstancial |
 | ¿Quién elige la preposición? | El verbo: *confiar en*, *depender de* | El significado: *en casa, con mi casa, por la casa* |
-| ¿Puedes quitarlo? | No: «Confío» queda cojo o cambia | Sí: «Estudio (en casa)» |
+| ¿Puedes quitarlo? | Casi nunca: «Confío» queda cojo o cambia | Sí: «Estudio (en casa)» |
 | Se cambia por | preposición + *él, ella, eso*: «Confío **en ella**» | un adverbio: «Estudio **allí**» |
-**Prueba rápida**: si responde con *dónde, cuándo* o *cómo*, es circunstancial. Si la pregunta lleva la misma preposición (*¿en qué confías?, ¿de qué depende?*), es de régimen.
+**Prueba rápida**: si responde con *dónde, cuándo* o *cómo*, es circunstancial. Si el verbo pide siempre esa misma preposición (*confiar en, depender de*), es de régimen. Preguntar con la preposición no basta: «¿con quién estudias?» pregunta por un circunstancial.
 **Ojo**: «Vive **en Cádiz**» se puede discutir, porque el verbo lo exige y a la vez es lugar. Casi todos los libros lo dan como circunstancial de lugar.
 ? Tipos de complementos ; Diferencia entre CD y sujeto
 # pasiva refleja; que es la pasiva refleja; oracion pasiva refleja; que es una oracion pasiva refleja; diferencia entre pasiva refleja e impersonal refleja; diferencia entre pasiva refleja e impersonal; impersonal refleja; oracion impersonal refleja; se venden pisos; se busca a los culpables | gramaticalidad
@@ -1232,7 +1232,7 @@ Las dos llevan *se* y no dicen quién hace la acción. La diferencia es si hay *
 | Sujeto | *pisos* | no hay |
 | Verbo | concuerda: *se vende un piso* | siempre en singular |
 | Se puede decir | «Pisos son vendidos» | no: «los culpables» es el CD |
-**Prueba**: pon el nombre en singular o en plural. Si el verbo cambia con él, es pasiva refleja. Si no cambia, es impersonal. Una persona concreta con *a* casi siempre es CD: impersonal.
+**Prueba**: pon el nombre en singular o en plural. Si el verbo cambia con él, es pasiva refleja. Si no cambia, es impersonal. Si lo que hace falta explicar es una persona con *a*, mira si es CD (*se busca a los culpables*, impersonal) o CI (*se entregaron los premios a Ana*, pasiva refleja: el sujeto es *los premios*).
 ? Valores del se ; Cómo se busca el sujeto
 # que es una subordinada de relativo; oracion subordinada de relativo; oracion de relativo; subordinadas de relativo; que es una oracion de relativo; subordinada adjetiva; que es una subordinada adjetiva; subordinadas adjetivas; diferencia entre especificativa y explicativa; especificativa o explicativa | relativas
 Una oración que complementa a un nombre, como haría un adjetivo: «El libro **que leí**».
@@ -1319,7 +1319,7 @@ Al acabar la guerra, en 1939, se marcha buena parte de quienes escribían.
 - **En marcha**: «está leyendo», «sigue lloviendo».
 - **Se repite**: «vuelve a llamar», «suele madrugar».
 - **Termina**: «dejó de fumar», «acaba de llegar».
-**Deber** + infinitivo es obligación; **deber de** + infinitivo, probabilidad.
+**Deber de** + infinitivo es probabilidad. **Deber** + infinitivo es obligación, aunque también se usa para lo probable: «debe tener veinte años». Al revés no: para obligar, sin *de*.
 ? cómo reconocer una perífrasis verbal ; diferencia entre atributo y predicativo
 # como reconocer una perifrasis; como reconocer una perifrasis verbal; como se si es una perifrasis; como saber si es una perifrasis verbal; como distinguir una perifrasis verbal | sintaxis
 Prueba a sacar el segundo verbo:
@@ -1439,7 +1439,7 @@ Que una historia **parezca posible** dentro de su propio mundo, aunque sea inven
 - En el realismo mágico lo imposible se cuenta como normal, y dentro de la novela se cree.
 # isotopia; que es la isotopia; isotopia en un texto; campo semantico y isotopia | cohesion
 Es la **repetición de un mismo significado** a lo largo de un texto, con palabras distintas: *noche, sombra, luto, apagar* llevan todas a la muerte.
-En un comentario se dice qué palabras se unen, qué idea comparten y para qué le sirve al autor. En clase se llama a menudo **red** o **campo semántico**.
+En un comentario se dice qué palabras se unen, qué idea comparten y para qué le sirve al autor. En clase se llama a menudo **red de significado**. No es lo mismo que un campo semántico, que junta palabras de una misma clase: *silla, mesa, sofá*.
 # analiza me gusta el chocolate; analiza me gusta*; analiza sintacticamente me gusta*; analiza la oracion me gusta*; como se analiza me gusta; sujeto de me gusta; analisis de me gusta; analizar oraciones con gustar; verbo gustar en sintaxis | gramaticalidad complementos
 En «Me gusta el chocolate» el **sujeto** es *el chocolate*: si lo pones en plural, el verbo cambia, «me gustan los chocolates».
 - **Predicado**: *me gusta*. *Me* es el **complemento indirecto**: «a ella *le* gusta».
@@ -1449,10 +1449,10 @@ Pasa igual con *encantar, doler, interesar, faltar* y *sobrar*.
 - **Reflexivo**: a sí mismo. *Ana se peina.*
 - **Recíproco**: el uno al otro. *Ana y Luis se escriben.*
 - **Vale por «le»**: cuando detrás va *lo, la, los, las*. *Se lo di a Ana.*
-- **Pasiva refleja**: el verbo concuerda con un sujeto que es una cosa. *Se venden pisos.*
+- **Pasiva refleja**: el verbo concuerda con el sujeto, que recibe la acción. *Se venden pisos. Se necesitan camareros.*
 - **Impersonal**: verbo en singular y sin sujeto. *Se vive bien aquí.*
-- **Parte del verbo**: sin él no existe. *Ana se arrepintió.*
-Para distinguirlos, prueba en este orden: ¿vale por «le»?, ¿puedo añadir «a sí mismo» o «el uno al otro»?, ¿hay algo con lo que concuerde el verbo? Si no hay nada, es impersonal.
+- **Parte del verbo**: no hace ninguna función. *Ana se arrepintió*, que sin *se* no existe, o *Ana se fue*, que sin *se* cambia un poco.
+Para distinguirlos, prueba en este orden: ¿vale por «le»?, ¿puedo añadir «a sí mismo» o «el uno al otro»?, ¿el sujeto hace la acción y el *se* no se puede quitar sin más (parte del verbo)?, ¿hay algo con lo que concuerde el verbo? Si no hay nada, es impersonal.
 # diferencia entre tema y resumen; diferencia entre tema, tesis y resumen; diferencia entre tema y tesis | comentario-texto
 | | Qué es | Cómo se escribe |
 | Tema | De qué trata | Media línea que empieza por un nombre: «La crítica al turismo masivo» |
@@ -1521,10 +1521,10 @@ Un sintagma es un grupo de palabras que hace una sola función. Se llama como su
 3. Di la **clase**: nombre, adjetivo, verbo…
 4. Di **cómo se formó**. Quita el prefijo: si no queda una palabra que exista, y quitando el sufijo tampoco, es parasintética.
 | Palabra | Piezas | Formación |
-| desalmado | des- + alm + -ado | Parasintética: no existen «desalma» ni «almado» |
+| desalmado | des- + alm + -ado | Parasintética: no hay un nombre «desalma» ni un adjetivo «almado» |
 | inutilidad | in- + útil + -idad | Derivada |
 | sacacorchos | saca + corchos | Compuesta |
-| envejecer | en- + viej + -ecer | Parasintética |
+| envejecer | en- + vej + -ecer (*vej-* es la raíz de *viejo*, sin diptongo) | Parasintética |
 | picapedrero | pica + pedr + -ero | Parasintética por composición |
 # procesos de formacion de palabras; formacion de palabras; tipos de formacion de palabras; como se forman las palabras | formar-palabras
 - **Derivación**: un prefijo o un sufijo. *Casero, releer*.
@@ -1628,9 +1628,9 @@ Lo abre Rubén Darío con *Azul…* (1888). En España, el primer Machado, Juan 
 - La metáfora manda.
 1. **Hasta 1928**: poesía pura, juego y tradición.
 2. **De 1928 a 1936**: surrealismo y compromiso. *Poeta en Nueva York*, *Sobre los ángeles*.
-3. **Desde 1936**: guerra, muerte de Lorca y exilio para casi todos.
+3. **Desde 1936**: guerra, muerte de Lorca y exilio para muchos. Se quedan en España Aleixandre, Dámaso Alonso y Gerardo Diego.
 # caracteristicas de las vanguardias; tipos de vanguardias; vanguardias literarias; ismos literarios | vanguardias
-Quieren romper con todo lo anterior: sin sentimentalismo, sin anécdota y con mucho juego.
+Quieren romper con todo lo anterior. Las primeras, sin sentimentalismo, sin anécdota y con mucho juego; el surrealismo trae de vuelta el deseo y la emoción.
 - **Futurismo**: máquinas y velocidad.
 - **Cubismo**: el poema dibuja, como en los caligramas.
 - **Dadaísmo**: el azar y el absurdo.
@@ -1675,7 +1675,7 @@ Una novia deja a su marido el día de la boda para huir con Leonardo, su antiguo
 # argumento de yerma; de que va yerma; resumen de yerma | lit-teatro-xx
 Yerma quiere un hijo y no llega. Su marido, Juan, solo piensa en el trabajo y en lo que dirán. Cuando le dice que ella le basta sin hijos, Yerma lo estrangula, y con él mata su última esperanza. Lorca la estrenó en 1934.
 # argumento de historia de una escalera; de que va historia de una escalera; resumen de historia de una escalera; temas de historia de una escalera | teatro-posguerra
-Vecinos de una escalera pobre a lo largo de treinta años: 1919, 1929 y 1949. Fernando y Urbano sueñan con salir de allí y no salen; se casan con quien no quieren y sus hijos repiten las mismas promesas. La escalera, igual siempre, es el tiempo y la clase social de la que no se escapa. Buero Vallejo la estrenó en 1949.
+Vecinos de una escalera pobre a lo largo de treinta años: 1919, 1929 y 1949. Fernando y Urbano sueñan con salir de allí y no salen. Carmina y Fernando se quieren, pero él se casa con Elvira por su dinero, y ella, con Urbano. Sus hijos repiten las mismas promesas. La escalera, igual siempre, es el tiempo y la clase social de la que no se escapa. Buero Vallejo la estrenó en 1949.
 # argumento de el tragaluz; de que va el tragaluz; resumen de el tragaluz | teatro-posguerra
 Dos investigadores del futuro reconstruyen la historia de una familia de posguerra que vive en un semisótano. Vicente subió al tren y dejó a los suyos atrás; Mario, su hermano, le pide cuentas. El padre, que ha perdido la razón, acaba matando a Vicente. Pregunta quién ha pisado a quién para salir adelante. Buero Vallejo la estrenó en 1967.
 # argumento de la fundacion; de que va la fundacion; resumen de la fundacion | teatro-posguerra
@@ -1689,7 +1689,7 @@ Dos mujeres unidas por un hombre, Juanito Santa Cruz, señorito de Madrid. Jacin
 # argumento de los pazos de ulloa; de que va los pazos de ulloa; resumen de los pazos de ulloa | lit-realismo
 Julián, un cura joven y tímido, llega a un pazo gallego donde el señor vive a merced de Primitivo, su criado. Intenta poner orden y casa al marqués con su prima Nucha, que acaba maltratada y enferma. Emilia Pardo Bazán la publicó en 1886: naturaleza salvaje y un mundo noble que se pudre.
 # argumento de el arbol de la ciencia; de que va el arbol de la ciencia; resumen del arbol de la ciencia; temas de el arbol de la ciencia | lit-98-27
-Andrés Hurtado estudia Medicina en un Madrid mediocre, ejerce en un pueblo atrasado y vuelve a la capital. Se casa con Lulú y parece tranquilo, pero ella y el niño mueren en el parto y él se envenena. **Temas**: la España atrasada y la idea de que saber más hace sufrir más. Baroja la publicó en 1911.
+Andrés Hurtado estudia Medicina en un Madrid mediocre, ejerce en un pueblo atrasado y vuelve a la capital. Se casa con Lulú y parece tranquilo, pero el niño nace muerto, Lulú muere poco después y él se envenena. **Temas**: la España atrasada y la idea de que saber más hace sufrir más. Baroja la publicó en 1911.
 # argumento de niebla; de que va niebla; resumen de niebla | lit-98-27
 Augusto Pérez, rico y perdido, se enamora de Eugenia, que lo deja. Decide matarse y va a Salamanca a consultarlo con el autor. Unamuno le dice que no puede, porque es un personaje, y que será él quien lo mate. Augusto le contesta que también morirán el autor y quien lee. Es una *nivola*, de 1914.
 # argumento de san manuel bueno martir; resumen de san manuel bueno martir; san manuel bueno martir; san manuel bueno martir resumen; de que va san manuel bueno martir; resumen de san manuel bueno | lit-98-27
@@ -1741,7 +1741,7 @@ Un viejo **coronel** espera desde hace años la carta con su pensión. Él y su 
 # argumento de rayuela; de que va rayuela; resumen de rayuela | boom
 Horacio Oliveira busca un sentido a su vida en París, con la Maga, y después en Buenos Aires. Se puede leer seguida o saltando de capítulo en capítulo según un tablero. Cortázar, 1963.
 # argumento de pedro paramo; de que va pedro paramo; resumen de pedro paramo | boom lit-actual-hispanoamerica
-Juan Preciado va a Comala a buscar a su padre, Pedro Páramo, y descubre que todos los que le hablan están muertos. Entre voces y saltos de tiempo se cuenta cómo un cacique se quedó con todo menos con el amor de Susana San Juan. Juan Rulfo, 1955.
+Juan Preciado va a Comala a buscar a su padre, Pedro Páramo, y descubre que casi todos los que le hablan están muertos. Entre voces y saltos de tiempo se cuenta cómo un cacique se quedó con todo menos con el amor de Susana San Juan. Juan Rulfo, 1955.
 # tilde en solo; solo lleva tilde; cuando lleva tilde solo; solo con tilde o sin tilde; tilde diacritica en solo; este lleva tilde | tildes
 «Solo» se escribe **sin tilde**, tanto si significa «solamente» como si significa «sin compañía». Lo mismo con «este», «ese» y «aquel».
 La norma deja ponerla únicamente cuando la frase se entendería de dos maneras: «trabaja sólo los domingos». Sin tilde nunca es falta.
@@ -1778,10 +1778,10 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 | | Directo | Indirecto |
 | Se cambia por | *lo, la, los, las* | *le, les* (*se* delante de *lo*) |
 | En pasiva | Pasa a ser el sujeto | No puede |
-| Con «a» | Solo personas y cosas personificadas | Siempre |
+| Con «a» | Si es una persona, y poco más | Siempre, si es un nombre |
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
-**Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
+**Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». También hay atributo con los que hacen de copulativos, aunque ahí no valga *lo*: «Se quedó contenta». **Predicativo**: con los demás verbos; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
 # obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua; que obras tengo que leer; que libros tengo que leer; que obras hay que leer; que lecturas entran | lit-posguerra lit-98-27 lit-teatro-xx
 Depende de tu comunidad. Algunas dan una **lista cerrada** de lecturas y otras no: mírala en las orientaciones de Lengua, en la página de la PAU de tu universidad, o pregúntalo en tu instituto.
 En Madrid, el modelo de 2027 no da lista: una pregunta es sobre **una obra que hayas leído**.
@@ -1793,11 +1793,11 @@ Con lista o sin ella, de cada obra que lleves prepara cinco cosas:
 5. **Por qué importa** en la literatura de su época.
 ? Cómo es el examen de Lengua ; Argumento de «Luces de bohemia»
 # como se analiza una oracion; analiza sintacticamente*; analiza la oracion*; analiza la frase*; analiza esta frase*; analiza esta oracion*; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
-1. **Verbos conjugados**: tantos como proposiciones.
+1. **Verbos**: hay tantas proposiciones como verbos. Una perífrasis o un tiempo compuesto cuentan como uno; un infinitivo, un gerundio o un participio también pueden formar la suya.
 2. **Nexos**: qué une cada una.
 3. **Sujeto**: cambia el número del verbo; lo que cambia con él es el sujeto.
 4. ¿**Copulativo** o no? Atributo, o complementos.
-5. Prueba **lo/la** (directo) y **le** (indirecto); lo que quede, régimen o circunstancial.
+5. Prueba **lo/la** (directo) y **le** (indirecto); lo que quede: régimen, circunstancial, predicativo o agente.
 6. En las subordinadas: ¿se cambian por *eso*, por un *adjetivo* o por un *adverbio*?
 # como se hace un resumen; como hacer un resumen; hacer un resumen en la pau; resumen de un texto como se hace | comentario-texto estructura-argumentos
 Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. Va la tesis y las ideas que la apoyan; fuera ejemplos, citas y datos sueltos. No empieces por «El texto trata de», ni opines. Al final, léelo sin el texto: tiene que entenderse solo.
@@ -2048,7 +2048,7 @@ El **lago** y la **montaña** son símbolos: la duda y la fe.
 # personajes de el arbol de la ciencia; quienes son los personajes de el arbol de la ciencia; protagonistas de el arbol de la ciencia; personajes de arbol de la ciencia; quienes son los personajes de arbol de la ciencia; protagonistas de arbol de la ciencia | lit-98-27
 - **Andrés Hurtado**: estudiante de Medicina y luego médico. Busca un sentido a la vida y no lo encuentra.
 - **Iturrioz**: su tío, con quien discute de filosofía. Defiende la vida frente al saber.
-- **Lulú**: inteligente y sincera. Se casa con Andrés y muere en el parto.
+- **Lulú**: inteligente y sincera. Se casa con Andrés; su hijo nace muerto y ella muere poco después.
 - **Luisito**: el hermano pequeño, que muere de tuberculosis.
 ? Argumento de el arbol de la ciencia
 # personajes de nada; quienes son los personajes de nada; protagonistas de nada | lit-posguerra
@@ -2064,7 +2064,7 @@ Son unos trescientos, y no hay protagonista: es la ciudad entera.
 ? Argumento de la colmena
 # personajes de los santos inocentes; quienes son los personajes de los santos inocentes; protagonistas de los santos inocentes; personajes de santos inocentes; quienes son los personajes de santos inocentes; protagonistas de santos inocentes | novela-experimental
 - **Paco el Bajo** y la **Régula**: trabajan en el cortijo y obedecen. Quieren que sus hijos estudien.
-- Sus hijos: **Nieves**, **Quirce** y la **Niña Chica**, que no puede moverse ni hablar.
+- Sus hijos: **Nieves**, **Quirce**, **Rogelio** y la **Niña Chica**, que no puede moverse ni hablar.
 - **Azarías**: hermano de la Régula, con discapacidad intelectual. Cría una grajilla, su «milana bonita».
 - **El señorito Iván**: solo piensa en la caza. Mata al pájaro, y Azarías lo ahorca.
 ? Argumento de los santos inocentes
@@ -2085,7 +2085,7 @@ Son también **las dos Españas**: la cerrada y la abierta.
 - **José Arcadio Buendía** y **Úrsula Iguarán**: fundan Macondo. Ella sostiene la casa más de cien años.
 - **El coronel Aureliano Buendía**: hace treinta y dos guerras y las pierde todas.
 - **Melquíades**: el gitano que escribe la historia de la familia antes de que ocurra.
-- **Remedios, la bella**: sube al cielo mientras tiende las sábanas.
+- **Remedios, la bella**: sube al cielo mientras ayuda a doblar unas sábanas.
 - **Amaranta Úrsula** y **Aureliano Babilonia**: los últimos.
 Los nombres se repiten a propósito: el tiempo da vueltas.
 ? Argumento de cien anos de soledad
@@ -2140,7 +2140,7 @@ Con *gustar*, *doler* o *faltar*, lo que gusta, duele o falta es el **sujeto**: 
 | Repetir una palabra clave | *el agua… el agua* |
 | Sinónimo | *el coche… el automóvil* |
 | Hiperónimo, más general | *el perro… el animal* |
-| Campo semántico | *hocico, cola, ladrar* |
+| Palabras del mismo tema (campo asociativo) | *hocico, cola, ladrar* |
 | Anáfora: señala lo ya dicho | *Marta… **ella*** |
 | Catáfora: anuncia lo que viene | *Te diré **esto**: vete* |
 | Elipsis: calla lo que se entiende | *Yo pido sopa y tú, ensalada* |
@@ -2253,7 +2253,7 @@ Aristóteles (384-322 a. C.) estudia veinte años con Platón y le lleva la cont
 1. **Realidad**: cada cosa es una **sustancia**, hecha de **materia y forma**. Cambiar es pasar de la **potencia al acto**.
 2. **Conocimiento**: empieza en los sentidos. El entendimiento **abstrae** lo que muchas cosas tienen en común.
 3. **Causas**: explicar algo es decir de qué está hecho, qué es, quién lo hizo y **para qué**.
-4. **Ética**: el fin de la vida es la **felicidad**. Se llega con la **virtud**, un hábito en el punto medio entre dos excesos.
+4. **Ética**: el fin de la vida es la **felicidad**. Se llega con la **virtud**, el hábito de elegir el punto medio entre lo que sobra y lo que falta.
 5. **Política**: somos animales sociales. Es bueno el gobierno que busca el bien de todos.
 ? Causas según Aristóteles ; Ética de Aristóteles ; Diferencia entre Platón y Aristóteles
 # resumen de san agustin; resumen de agustin de hipona; san agustin resumen; filosofia de san agustin; pensamiento de san agustin; que decia san agustin; ideas principales de san agustin; resumen de agustin | medieval
@@ -2315,7 +2315,7 @@ Kant (1724-1804) junta racionalismo y empirismo, y pregunta qué puedo saber, qu
 2. **Límite**: conocemos el **fenómeno**, lo que se nos aparece. La **cosa en sí** no se puede conocer.
 3. **Metafísica**: del alma, el mundo como un todo y Dios no puede haber ciencia.
 4. **Ética**: formal y autónoma. Obra **por deber**, con el **imperativo categórico**: haz solo lo que puedas querer como ley para todos, y no uses a nadie solo como medio.
-5. **Dios, libertad y alma** vuelven aquí, como **postulados** que la moral necesita.
+5. **Dios, la libertad y la inmortalidad del alma** vuelven aquí, como **postulados** que la moral necesita.
 ? Diferencia entre imperativo hipotético y categórico ; Diferencia entre Hume y Kant ; Dios en Kant
 # resumen de marx; marx resumen; filosofia de marx; pensamiento de marx; resumen de la filosofia de marx; que decia marx; que pensaba marx; ideas principales de marx | marx ideologia
 Marx (1818-1883): los filósofos han interpretado el mundo; se trata de **cambiarlo**.
@@ -2365,7 +2365,7 @@ Sartre (1905-1980), el existencialista más conocido.
 ? Ser humano en Sartre ; Ética de Sartre
 # resumen de wittgenstein; wittgenstein resumen; filosofia de wittgenstein; pensamiento de wittgenstein; que decia wittgenstein; ideas principales de wittgenstein | wittgenstein juegos-lenguaje
 Wittgenstein (1889-1951) tuvo dos filosofías, y la segunda corrige a la primera.
-1. **Primera**, el *Tractatus*: el lenguaje es un **dibujo** de los hechos. Solo tiene sentido lo que se puede comprobar; de lo demás, la ética o Dios, «hay que callar».
+1. **Primera**, el *Tractatus*: el lenguaje es un **dibujo** de los hechos. Solo tiene sentido la frase que pinta un hecho posible; de lo demás, la ética o Dios, «hay que callar».
 2. **Segunda**, las *Investigaciones filosóficas*: el significado de una palabra es su **uso**. Hablamos en muchos **juegos de lenguaje**, cada uno con sus reglas.
 3. **La filosofía** no da teorías: aclara los líos que arma el lenguaje.
 ? Diferencia entre primer y segundo Wittgenstein
@@ -2394,7 +2394,7 @@ Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen
 Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
 ? Causa en Hume ; Resumen de Hume
 # relaciona a kant con la actualidad; kant en la actualidad; kant hoy; actualidad de kant; vigencia de kant | etica-kant ilustracion-feminismo
-- **Dignidad**: las personas no son medios. Es la base de los derechos humanos y de la bioética: nadie participa en un ensayo clínico sin su permiso.
+- **Dignidad**: a nadie se le puede usar solo como un medio. Es la base de los derechos humanos y de la bioética: nadie participa en un ensayo clínico sin su permiso.
 - **Pensar por uno mismo**: «atrévete a saber» frente a dejar que decida por ti un algoritmo.
 - **Paz perpetua**: su federación de Estados libres recuerda a la ONU y a la Unión Europea.
 Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
