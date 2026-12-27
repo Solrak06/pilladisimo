@@ -1,0 +1,61 @@
+// Vidas (window.VIDA): «¿cuándo nació Lorca?», «¿a qué edad murió Bécquer?», «¿de qué siglo es Molière?», «¿de dónde era Séneca?». Datos: data/vidas.js
+(raiz => {
+  const norm = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[«»"“”¿?¡!.,;:]/g, ' ').replace(/[’']/g, '\'').replace(/\s+/g, ' ').trim();
+  let V = null, POR = null;
+  function lee() {
+    if (V) return V; V = []; POR = new Map(); const pon = (k, p, f) => { if (!k) return; const L = POR.get(k) || []; if (!L.some(x => x.p === p)) L.push({ p, f }); POR.set(k, L); };
+    for (const l of (raiz.VIDAS || '').split('\n')) {
+      const c = l.split(' | ').map(x => x.trim()); if (c.length < 7) continue;
+      const a = x => (x ? { a: +x.replace('h', ''), h: x[0] === 'h' } : null), p = { n: c[0], al: c[1] ? c[1].split(/;\s*/) : [], nac: a(c[2]), mue: a(c[3]), ed: c[4], ln: c[5], lm: c[6], u: c[7] || '' }; V.push(p);
+      pon(norm(p.n), p, 3); p.al.forEach(x => pon(norm(x), p, 2));
+      // por el apellido, si no hay nadie que se llame justo así
+      const w = norm(p.n.replace(/,.*$/, '')).split(' '); if (w.length > 1) { pon(w.slice(1).join(' '), p, 1); pon(w.slice(-1)[0], p, 1); if (w.length > 2) pon(w.slice(-2).join(' '), p, 1); }
+    }
+    return V;
+  }
+  // a quién se refiere: primero el nombre justo, luego un apodo, luego el apellido
+  function quien(z) {
+    lee(); let k = norm(z).replace(/^(?:a |de |don |dona |el |la )?(?:poeta|poetisa|escritora?|pintora?|rey|reina|filosof[oa]|autora?|compositora?|musico|escultora?|arquitect[oa]|cientific[oa]|fisic[oa]|emperador|general|politic[oa]|novelista|dramaturg[oa]) /, '').replace(/ (?:el (?:poeta|pintor|escritor|filosofo|autor|musico|compositor|rey)|exactamente|mas o menos)$/, '');
+    const L = POR.get(k) || POR.get(k.replace(/^(?:el|la|don|dona|san|santo|santa) /, '')); if (!L) return []; const f = Math.max(...L.map(x => x.f)); return L.filter(x => x.f === f).map(x => x.p);
+  }
+  const ano = x => `${x.h ? 'hacia ' : 'en '}${x.a < 0 ? `el ${-x.a} a. C.` : x.a < 200 ? `el ${x.a} d. C.` : x.a}`, corto = x => `${x.h ? 'h. ' : ''}${Math.abs(x.a)}${x.a < 0 ? ' a. C.' : ''}`;
+  const ROM = n => { let s = ''; for (const [v, r] of [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]) while (n >= v) { s += r; n -= v; } return s; };
+  const siglo = x => ({ s: Math.ceil(Math.abs(x.a) / 100), ac: x.a < 0 }), dice = s => `${ROM(s.s)}${s.ac ? ' a. C.' : ''}`;
+  const M = '(?:nacio|nace|nacido|nacida|murio|muere|fallecio|vivio|vivia|vive)', T = [
+    [new RegExp(`^(?:cuando|en que (?:ano|anos|fecha|siglo|siglos|epoca)|que (?:ano|dia)|entre que (?:anos|siglos)) (?:es que )?(?:se )?(${M}|existio|escribio|escribia) (.+)$`), 1, 2],
+    [new RegExp(`^(?:donde|en que (?:ciudad|pais|pueblo|lugar|sitio)) (${M}) (.+)$`), 1, 2, 'donde'],
+    [/^(?:a que edad|con cuantos anos|con que edad|cuan joven) (murio|muere|fallecio) (.+)$/, 1, 2, 'edad'], [/^(?:cuantos anos|que edad) (vivio|tenia) (.+?)(?: (?:cuando|al) (?:se )?(?:murio|morir|fallecio))?$/, 1, 2, 'edad'],
+    [/^(?:de que (siglo|siglos|epoca|ano|anos)|a que (siglo|epoca) pertenece|en que (siglo|epoca) (?:se )?situa) (?:es|era|son|fue)? ?(.+)$/, 1, 4, 'siglo'],
+    [/^(?:de (?:donde|que pais|que ciudad|que nacionalidad)|que nacionalidad (?:tiene|tenia)) (?:es|era|fue)? ?(.+)$/, 0, 1, 'lugar'],
+    [/^(?:fechas?|ano|anos|dia|lugar|dia y lugar|fecha y lugar|fechas?|siglo) (?:de |del )?(?:la |su )?(nacimiento|muerte|vida|nacimiento y muerte|fallecimiento)? ?(?:de |del )(.+)$/, 1, 2],
+  ];
+  // cuándo reinó o gobernó, y quién lo hacía en un año
+  const gob = () => (raiz.GOBIERNOS || '').split('\n').map(l => l.split(' | ').map(x => x.trim().replace(/ \|$/, ''))).filter(c => c.length > 4).map(c => ({ n: c[0], c: c[1], a: +c[2].replace('h', ''), h: c[2][0] === 'h', b: c[3] ? +c[3] : null, nota: c[4].replace(/\s*\|$/, ''), e: c[5] === 'e' }));
+  const anos = g => { const f = x => (x < 0 ? `el ${-x} a. C.` : x < 200 && g.a < 0 ? `el ${x} d. C.` : x < 200 ? `el ${x}` : `${x}`); return g.b === null ? `desde ${g.a}` : `${g.h ? 'más o menos ' : ''}de ${f(g.a)} a ${f(g.b)}`.replace(/\bde el\b/g, 'del').replace(/\ba el\b/g, 'al').replace(/^(.*) a\. C\. al (\d+ a\. C\.)$/, '$1 al $2'); };
+  function mando(n, sabe) {
+    let m = n.match(/^quien(?:es)? (?:reinaba|gobernaba|mandaba|dirigia|era (?:el |la )?(?:rey|reina|presidente|jefe del estado|jefe del gobierno)(?: del gobierno)?)(?: (?:en|de) espana)? (?:en|hacia|durante) (?:el ano |el )?(\d{4})(?: en espana)?$/);
+    if (m) { const y = +m[1], L = gob().filter(g => g.e && g.a <= y && (g.b === null || g.b >= y)); if (!L.length || y > 2026) return null; return { h: `<p>${/era (?:el |la )?(?:rey|reina)/.test(n) && !L.some(g => /^(rey|reina)/.test(g.c)) ? `En ${y} España no tenía rey. Mandaba` : `En España, en ${y}`}:</p><ul>${L.map(g => `<li><b>${g.n}</b>, ${g.c}, ${anos(g).replace(/\.$/, '')}.${g.nota ? ` ${g.nota}` : ''}</li>`).join('')}</ul>`, personas: L.slice(0, 3).map(g => g.n), u: (quien(L[0].n)[0] || {}).u }; }
+    m = n.match(/^(?:cuando|en que (?:ano|anos|fecha|fechas|siglo|epoca)|cuantos anos|cuanto(?: tiempo)?|desde cuando|de cuando a cuando) (reino|reina|reinaba|goberno|gobierna|gobernaba|mando|mandaba|(?:fue|es|era) (?:rey|reina|presidente|emperador|regente|dictador)(?: (?:de espana|del gobierno|de la republica|de roma))?|(?:subio|llego) al (?:trono|poder)|estuvo en el (?:trono|poder)) (?:de |del )?(.+)$/) || n.match(/^(?:cuando (?:fue|es) |cuanto duro |fechas? (?:de|del) |anos (?:de|del) )?(?:el )?(reinado|gobierno|mandato) de (.+)$/) && !/^(?:el )?(reinado|gobierno|mandato)/.test(n) && n.match(/(reinado|gobierno|mandato) de (.+)$/);
+    // «quién fue Napoleón»: solo si el glosario no lo cuenta ya (`sabe`)
+    const q0 = !m && n.match(/^quien (?:es|fue|era) ((?!el |la |los ).+)$/); if (q0 && !sabe(q0[1])) m = [0, 0, q0[1]];
+    if (!m) return null; const P = quien(m[2]); if (P.length !== 1) return null; const G = gob().filter(g => g.n === P[0].n); if (!G.length) return null;
+    return { h: G.map(g => `<p><b>${g.n}</b> fue ${g.c} <b>${anos(g).replace(/\.$/, '')}</b>${g.b !== null && !g.h && g.a * g.b > 0 && g.b - g.a > 1 ? `: ${g.b - g.a} años` : ''}.${g.nota ? ` ${g.nota}` : ''}</p>`).join('').replace(' fue ', G[0].b === null ? ' es ' : ' fue '), personas: [P[0].n], u: P[0].u, quien: P[0], mas: q0 ? responde(`cuándo nació ${P[0].n}`, sabe).h : '' };
+  }
+  function responde(q, sabe = () => true) {
+    const g = mando(norm(q).replace(/^(?:y |oye |dime |sabes )+/, ''), sabe); if (g) return { ...g, h: g.h + (g.mas || '') }; const n = norm(q).replace(/^(?:y |oye |pues |dime |di |sabes |me dices |me puedes decir |quiero saber |exactamente )+/, '').replace(/ (?:por favor|porfa)$/, ''); if (n.length > 90) return null;
+    for (const [re, i, j, tipo] of T) {
+      const m = n.match(re); if (!m) continue; const L = quien(m[j]); if (!L.length || L.length > 3) continue;
+      const t = (tipo === 'donde' && /^(?:mu|fa)/.test(m[i]) && 'mue') || tipo || (/nac/.test(m[i] || '') ? 'nac' : /mu[er]|fallec/.test(m[i] || '') ? 'mue' : 'vida'), una = L.length === 1;
+      const uno = p => {
+        const N = p.nac, D = p.mue, con = p.ed ? `, con ${p.ed} años` : N && D && !N.h && !D.h && N.a > 0 ? `, con unos ${D.a - N.a} años` : '';
+        const nace = N ? `nació ${ano(N)}${p.ln ? `, en ${p.ln}` : ''}` : p.ln ? `nació en ${p.ln}` : 'no se sabe cuándo nació', muere = D ? `murió ${ano(D)}${p.lm ? `, en ${p.lm}` : ''}${con}` : 'vive: no consta su muerte en diciembre de 2026';
+        const may = s => s[0].toUpperCase() + s.slice(1), A = N && siglo(N), B = D ? siglo(D) : siglo({ a: 2026 }), S = !A || (A.s === B.s && A.ac === B.ac) ? `el siglo ${dice(B)}` : A.ac === B.ac ? `los siglos ${ROM(A.s)} y ${dice(B)}` : `los siglos ${dice(A)} y ${ROM(B.s)} d. C.`;
+        const orden = t === 'mue' || t === 'edad' ? [muere, nace] : [nace, muere]; let h = `${may(orden[0])}. ${may(orden[1])}.`;
+        if (t === 'siglo' || t === 'vida') h = `Vivió ${/^los/.test(S) ? 'entre' : 'en'} <b>${S}</b>${/C\.$/.test(S) ? '' : '.'} ${h}`.replace(D ? '' : 'Vivió', D ? '' : 'Vive'); if (t === 'lugar' || t === 'donde') h = p.ln || p.lm ? h : 'No tengo dónde nació ni dónde murió.';
+        return `<p><b>${p.n}</b> (${N ? corto(N) : '¿?'}-${D ? corto(D) : ''}). ${h}</p>`.replace(/(\d+) a\. C\.-(h\. )?(\d+) a\. C\.\)/, '$1-$2$3 a. C.)'); };
+      return { h: L.map(uno).join(''), personas: L.map(p => p.n), u: una ? L[0].u : (L.find(p => p.u) || {}).u, quien: una ? L[0] : null };
+    }
+    return null;
+  }
+  const API = { responde, quien, lee, gob, norm }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.VIDA = API;
+})(typeof window !== 'undefined' ? window : globalThis);

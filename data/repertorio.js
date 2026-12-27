@@ -3,6 +3,22 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# quien gobernaba en la restauracion; quien gobernaba la restauracion; quien mandaba en la restauracion; reyes de la restauracion; presidentes de la restauracion; turno de partidos quienes | restauracion alfonso-xiii
+**Reyes**
+- **Alfonso XII**, de 1875 a 1885.
+- **María Cristina de Habsburgo**, regente de 1885 a 1902, mientras su hijo es menor.
+- **Alfonso XIII**, desde 1902.
+**Gobiernos**: se turnan dos partidos, y las elecciones se arreglan para que gane quien toca.
+- **Conservador**: Cánovas del Castillo, asesinado en 1897; después, Maura y Dato.
+- **Liberal**: Sagasta; después, Canalejas y Romanones.
+El turno se rompe con el siglo XX: asesinan a Canalejas en 1912 y a Dato en 1921, y en 1923 llega el golpe de Primo de Rivera.
+? Qué fue el turno de partidos ; Qué es el caciquismo
+# quien proclamo la segunda republica; quien proclamo la republica; como se proclamo la segunda republica; como llego la segunda republica; proclamacion de la segunda republica; quien trajo la republica | primo-de-rivera segunda-republica
+Nadie en solitario: la trajeron unas **elecciones municipales**, las del **12 de abril de 1931**. Las candidaturas republicanas ganaron en casi todas las capitales de provincia.
+- **14 de abril**: Éibar la proclama la primera, de madrugada; después, Barcelona, con Macià y Companys, y Madrid.
+- **Alfonso XIII** deja España esa misma noche.
+- Manda un **Gobierno provisional** presidido por **Niceto Alcalá-Zamora**, con los partidos que habían firmado el **Pacto de San Sebastián** en agosto de 1930.
+? Reformas del primer bienio ; Causas de la caída de Alfonso XIII
 # que es el congreso y el senado; que son las cortes generales; cortes generales; diferencia entre congreso y senado; diferencias entre el congreso y el senado; que es el congreso; que es el congreso de los diputados; que es el senado; cuantos diputados hay en espana; cuantos diputados tiene el congreso | constitucion-1978
 Son las dos cámaras de las **Cortes Generales**, que hacen las leyes, aprueban los presupuestos y vigilan al Gobierno.
 | | Congreso | Senado |
@@ -780,6 +796,12 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# a que generacion pertenece antonio machado; generacion de antonio machado; machado modernismo o generacion del 98; antonio machado es de la generacion del 98 | machado-valle lit-98-27
+A la **Generación del 98**, con un comienzo **modernista**.
+- *Soledades* (1903) es modernismo intimista: sueños, tardes, fuentes.
+- *Campos de Castilla* (1912) es ya del 98: el paisaje castellano y la preocupación por España.
+En el examen, di las dos cosas y pon un libro de cada una.
+? Características de Antonio Machado ; Características de la Generación del 98
 # autores del exilio; escritores del exilio; autores exiliados; escritores exiliados; literatura del exilio; la literatura del exilio; quienes se exiliaron tras la guerra civil; novelistas del exilio; poetas del exilio | poesia-posguerra
 Al acabar la guerra, en 1939, se marcha buena parte de quienes escribían.
 | Género | Quién | Una obra |
@@ -2430,6 +2452,13 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# cuando se usa la ley de coulomb; cuando se aplica la ley de coulomb; condiciones de la ley de coulomb; para que sirve la ley de coulomb | campo-electrico
+Para la fuerza entre **dos cargas puntuales y quietas**, o entre dos esferas cargadas de manera uniforme, midiendo de centro a centro.
+- Con **más de dos cargas**: la fuerza de cada una por separado y se suman como vectores.
+- Con un **plano, un hilo o una esfera llena de carga**: mejor el teorema de Gauss.
+- Si las cargas **se mueven**, aparece además fuerza magnética.
+$K$ vale $9\cdot10^9\ \mathrm{N\,m^2/C^2}$ en el vacío. En otro medio es menor.
+? Ley de Coulomb ; Teorema de Gauss
 # por que suena distinto un violin y un piano; que es el timbre de un sonido; que es el timbre; el timbre; por que distingo dos instrumentos con la misma nota; armonicos y timbre; por que un violin y un piano suenan distinto | sonido fase-onda
 Es el **timbre**: lo que distingue dos instrumentos que tocan la misma nota. Lo da la **forma de la onda**.
 - La nota la da la **frecuencia fundamental**: un la es 440 Hz en los dos.
@@ -3030,6 +3059,20 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# productos de la fotosintesis; que productos tiene la fotosintesis; que produce la fotosintesis; que se obtiene en la fotosintesis; reactivos de la fotosintesis; reactivos y productos de la fotosintesis; que necesita la fotosintesis; ecuacion de la fotosintesis; ecuacion global de la fotosintesis | fotosintesis
+**Entra**: agua, $\mathrm{CO_2}$ y luz. **Sale**: glucosa (materia orgánica) y oxígeno.
+$$6\,\mathrm{CO_2}+6\,\mathrm{H_2O}\longrightarrow\mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2}$$
+- **Fase luminosa**, en los tilacoides: gasta agua y luz. Da **oxígeno, ATP y NADPH**.
+- **Ciclo de Calvin**, en el estroma: gasta $\mathrm{CO_2}$, ATP y NADPH. Da **azúcares**.
+El oxígeno sale del **agua**, no del $\mathrm{CO_2}$: es una pregunta clásica.
+? Fases de la fotosíntesis ; Diferencia entre fotosíntesis y respiración
+# productos de la respiracion celular; productos de la respiracion; que produce la respiracion celular; reactivos de la respiracion celular; ecuacion de la respiracion celular; ecuacion global de la respiracion; reactivos y productos de la respiracion | respiracion
+**Entra**: glucosa y oxígeno. **Sale**: $\mathrm{CO_2}$, agua y **energía en forma de ATP**.
+$$\mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2}\longrightarrow6\,\mathrm{CO_2}+6\,\mathrm{H_2O}+\text{ATP}$$
+- **Glucólisis**, en el citosol: de una glucosa, dos piruvatos.
+- **Ciclo de Krebs**, en la matriz de la mitocondria: aquí se suelta el $\mathrm{CO_2}$.
+- **Cadena respiratoria**, en la membrana interna: el oxígeno recoge los electrones y forma agua. Es donde sale casi todo el ATP.
+? Diferencia entre fotosíntesis y respiración ; Fases de la respiración celular
 # por que los gemelos no son iguales; gemelos identicos; diferencia entre gemelos y mellizos; gemelos y mellizos; gemelos monocigoticos; por que dos gemelos no son identicos | ligada-sexo mutaciones-evolucion
 Los **gemelos** salen de un solo cigoto que se parte en dos: tienen el mismo ADN. Los **mellizos** salen de dos óvulos y dos espermatozoides: se parecen como dos hermanos cualesquiera.
 Aun así, dos gemelos no son idénticos:
@@ -3742,6 +3785,37 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# vegetacion del clima oceanico; bosque atlantico; bosque caducifolio; bosque oceanico; vegetacion atlantica; vegetacion oceanica; que vegetacion tiene el clima oceanico | vegetacion climas-peninsula
+**Bosque caducifolio**: pierde la hoja en otoño. Necesita lluvia todo el año.
+- **Árboles**: roble, en las zonas bajas; haya, más arriba, porque aguanta mejor el frío y pide más humedad; castaño.
+- **Debajo**: helechos y musgo. Donde se ha perdido el bosque hay **landa**: brezo, tojo y retama.
+- **Prados** verdes todo el año: por eso hay ganado vacuno.
+- **Repoblado** con pino y eucalipto, que crecen deprisa y arden bien.
+? Características del clima oceánico ; Vegetación de cada clima
+# vegetacion del clima mediterraneo; bosque mediterraneo; bosque perennifolio; vegetacion mediterranea; maquia y garriga; maquia garriga y estepa; que vegetacion tiene el clima mediterraneo; dehesa | vegetacion climas-peninsula
+**Bosque perennifolio**: guarda la hoja todo el año. Tiene que aguantar un verano seco.
+- **Árboles**: encina, el más extendido; alcornoque, donde el suelo es ácido y llueve algo más; pinos.
+- **Cómo aguantan**: hojas duras, pequeñas y con cera; raíces profundas; corteza gruesa.
+- **Matorral**, donde el bosque se ha degradado: **maquia** (jara, madroño), densa y alta; **garriga** (tomillo, romero), más baja y con claros; **estepa** (esparto), en lo más seco.
+- **Dehesa**: encinar aclarado por las personas para que haya pasto, bellota y cultivo a la vez.
+? Características del clima mediterráneo ; Vegetación de cada clima
+# vegetacion de montaña; pisos de vegetacion; pisos bioclimaticos; cliserie; vegetacion del clima de montaña; que vegetacion tiene el clima de montaña; que es una cliserie | vegetacion climas-extremos
+Se ordena en **pisos**, porque al subir baja la temperatura. En los Pirineos, de abajo arriba:
+1. **Basal**, hasta unos 1.200 m: encina y roble.
+2. **Subalpino**, hasta unos 2.400 m: haya y abeto, y después pino negro.
+3. **Alpino**, hasta unos 3.000 m: prados, sin árboles.
+4. **Nival**, por encima: nieve, musgo y líquenes en la roca.
+En el sur de la Península los pisos quedan más altos y falta el bosque de abeto y pino negro. El dibujo con los pisos y sus alturas se llama **cliserie**.
+? Características del clima de montaña ; Vegetación de cada clima
+# vegetacion de canarias; vegetacion del clima subtropical; laurisilva; que es la laurisilva; vegetacion canaria; vegetacion del clima de canarias | vegetacion climas-extremos
+También en pisos, de la costa a la cumbre, y con muchas especies que solo hay allí:
+1. **Costa**: cardón y tabaiba, que guardan agua.
+2. **Transición**: palmera, drago y sabina.
+3. **Laurisilva**: bosque húmedo y siempre verde, de laurel. Vive de la niebla de los alisios.
+4. **Pino canario**: rebrota después de un incendio.
+5. **Cumbre**: retama y violeta del Teide, solo en las islas más altas.
+La laurisilva es un resto de los bosques que cubrían el Mediterráneo hace millones de años. La más conocida está en Garajonay, en La Gomera.
+? Clima de Canarias ; Vegetación de cada clima
 # rios de espana de norte a sur; rios mas importantes de espana; donde desembocan los rios de espana; rios de espana y donde desembocan; rios que desembocan en el atlantico; rios que desembocan en el mediterraneo | agua-vegetacion agua-guardada
 | Vertiente | Ríos | Cómo son |
 | **Cantábrica** | Bidasoa, Nervión, Nalón, Navia, Eo | Cortos, con mucha agua todo el año |
@@ -6182,6 +6256,13 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# cuando se usa la regla de cramer; cuando se puede usar la regla de cramer; cuando se puede aplicar la regla de cramer; condiciones de la regla de cramer; condiciones para usar cramer; cuando se usa cramer | sistemas
+Cuando el sistema es **compatible determinado**:
+- Tantas ecuaciones como incógnitas (o te quedas con las independientes).
+- $|A|\neq0$.
+Si $|A|=0$, no sirve: el sistema no tiene solución o tiene infinitas. Mira los rangos.
+**Con infinitas soluciones** también se puede, con un paso antes: pasa una incógnita al otro lado como parámetro y quédate con un sistema cuadrado con determinante distinto de cero.
+? Regla de Cramer ; Teorema de Rouché-Frobenius
 # que es una funcion inyectiva; funcion inyectiva; funcion sobreyectiva; funcion biyectiva; funciones inyectivas sobreyectivas y biyectivas; inyectiva sobreyectiva y biyectiva | funciones
 - **Inyectiva**: dos $x$ distintos nunca dan el mismo $y$. Cualquier recta horizontal corta la gráfica una vez como mucho. $x^3$ lo es; $x^2$, no, porque $2$ y $-2$ dan $4$.
 - **Sobreyectiva**: todos los valores del conjunto de llegada salen alguna vez.
@@ -6720,6 +6801,22 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# partes de un volcan; partes de los volcanes; partes de un volcán; como es un volcan por dentro; estructura de un volcan | terremotos-volcanes
+De abajo arriba:
+- **Cámara magmática**: el depósito de roca fundida, a unos kilómetros de profundidad.
+- **Chimenea**: el conducto por el que sube.
+- **Cráter**: la boca. Si el techo se hunde y queda un hueco enorme, es una **caldera**.
+- **Cono**: el monte que se forma con lo que el propio volcán ha echado.
+- **Conos secundarios**: salidas laterales.
+Lo que sale puede ser **líquido** (lava), **sólido** (ceniza, *lapilli* y bombas) o **gas** (sobre todo vapor de agua y $\mathrm{CO_2}$).
+? Tipos de volcanes ; Diferencia entre magma y lava
+# volcanes de espana; volcanes en espana; donde hay volcanes en espana; hay volcanes en espana; zonas volcanicas de espana; vulcanismo en espana | terremotos-volcanes
+**Activos**, solo en **Canarias**, sobre un punto caliente. La última erupción en tierra fue la de **La Palma**, de septiembre a diciembre de 2021. En 2011 hubo una submarina junto a El Hierro. El Teide, en Tenerife, es la montaña más alta de España: 3.715 m.
+**Sin actividad hoy**, en la Península:
+- **La Garrotxa**, en Girona: la última erupción fue hace unos diez mil años.
+- **Campo de Calatrava**, en Ciudad Real.
+- **Cabo de Gata**, en Almería, el más antiguo de los tres.
+? Tipos de volcanes ; Qué es un punto caliente
 # por que los polos se derriten mas rapido; por que el artico se calienta mas; por que se derriten los polos; amplificacion artica; que pasa cuando se derrite el hielo del polo; efecto albedo; realimentacion del albedo | capas-fluidas contaminacion
 Por el **albedo**. El hielo y la nieve devuelven casi toda la luz que les llega; el mar oscuro se la queda.
 1. Sube la temperatura y se derrite hielo.
