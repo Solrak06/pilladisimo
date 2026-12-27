@@ -1089,6 +1089,21 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# ensayo del siglo xx; el ensayo del siglo xx; ensayo espanol del siglo xx; el ensayo en el siglo xx; ensayo en el siglo xx; ensayistas espanoles; ensayistas del siglo xx; autores de ensayo; el ensayo actual; ensayo contemporaneo | texto-argumentativo lit-98-27
+- **Generación del 98**: España y el sentido de la vida. Unamuno, *Del sentimiento trágico de la vida*; Azorín, *Castilla*.
+- **Generación del 14**: ideas claras y mirada a Europa. Ortega y Gasset, *La deshumanización del arte* (1925) y *La rebelión de las masas* (1930); también Azaña y Marañón.
+- **En el exilio**: María Zambrano, *Filosofía y poesía* (1939).
+- **Posguerra**: Laín Entralgo, Aranguren y Julián Marías.
+- **Desde la democracia**: Carmen Martín Gaite, *Usos amorosos de la postguerra española* (1987); Fernando Savater, *Ética para Amador* (1991); Irene Vallejo, *El infinito en un junco* (2019).
+? Características del ensayo ; Qué es la generación del 14
+# caracteristicas del ensayo; rasgos del ensayo; rasgos de un ensayo; que es un ensayo literario; ensayo literario; como es un ensayo; por que es un ensayo; en que se nota que un texto es un ensayo | texto-argumentativo
+Un texto en prosa que da vueltas a una idea desde una mirada propia.
+- **Subjetivo**: se nota quién escribe, a menudo en primera persona.
+- **Libre**: cualquier tema y sin un orden fijo.
+- **Argumenta**, pero no lo demuestra todo: propone y sugiere.
+- **Estilo cuidado**: metáforas, preguntas, citas.
+- **Para todos**: no exige ser experto, como un artículo científico.
+? Ensayistas españoles
 # como escribo una opinion personal; como escribir una opinion personal; opinion personal en lengua; como escribo una opinion personal en lengua; valoracion personal de un texto; como se hace la valoracion personal; valoracion critica de un texto; como opinar en un comentario | texto-argumentativo comentario-texto
 Lo que pida el enunciado; si no lo dice, unas doce líneas. Con una idea tuya y razones: no vale repetir lo que dice el texto.
 1. **Tu postura**, en una frase: a favor, en contra o con matices.
@@ -4094,6 +4109,17 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# diferencia entre fotosintesis y respiracion; diferencia entre fotosintesis y respiracion celular; diferencias entre la fotosintesis y la respiracion; fotosintesis y respiracion; comparar fotosintesis y respiracion; compara la fotosintesis y la respiracion celular; fotosintesis vs respiracion | fotosintesis respiracion
+| | Fotosíntesis | Respiración celular |
+| Tipo | Anabolismo: construye | Catabolismo: rompe |
+| Dónde | Cloroplasto | Mitocondria, tras la glucólisis en el citosol |
+| Quién | Plantas, algas y cianobacterias | Casi todos, las plantas también |
+| Entra | CO₂, agua y luz | Glucosa y O₂ |
+| Sale | Glucosa y O₂ | CO₂, agua y ATP |
+| Electrones | Del agua al NADP⁺ | Del NADH y FADH₂ al O₂ |
+| Cuándo | Con luz | De día y de noche |
+**En común**: las dos llevan electrones por una cadena en una membrana y hacen ATP con una ATP sintasa.
+? Fases de la fotosíntesis ; Productos de la fotosíntesis
 # quien descubrio el adn; quien descubrio la estructura del adn; quien descubrio la doble helice; descubrimiento del adn; descubrimiento de la estructura del adn; historia del adn; watson y crick | genetica-molecular
 Depende de qué parte:
 - **Friedrich Miescher**, 1869: lo saca del núcleo de unos glóbulos blancos. Lo llama «nucleína».
@@ -5630,6 +5656,21 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# fallos del mercado; fallo del mercado; que son los fallos del mercado; fallos de mercado; por que interviene el estado en la economia; intervencion del estado en la economia | empresa-entorno
+Los casos en los que el mercado, por su cuenta, no reparte bien. El Estado interviene para corregirlos.
+| Fallo | Ejemplo | Qué hace el Estado |
+| Externalidades | Una fábrica contamina | Impuestos, límites, ayudas |
+| Bienes públicos | Las farolas: nadie pagaría por algo que todos usan | Los paga con impuestos |
+| Falta de competencia | Una sola empresa pone el precio que quiere | Leyes de defensa de la competencia |
+| Desigualdad | Quien no puede pagar un médico | Sanidad, educación, prestaciones |
+| Crisis | Paro y quiebras | Gasta más o baja impuestos |
+? Qué es una externalidad ; Qué es un monopolio
+# externalidad; externalidades; que es una externalidad; que son las externalidades; externalidades positivas y negativas; externalidad positiva; externalidad negativa; ejemplos de externalidades | empresa-entorno
+Lo que una actividad provoca en gente que ni compra ni vende, y que no aparece en el precio.
+- **Negativa**: una fábrica ensucia el río y el pueblo de abajo lo paga. El precio sale demasiado bajo y se produce de más.
+- **Positiva**: quien se vacuna protege también a los demás; un apicultor ayuda a los frutales del vecino.
+- **Qué se hace**: el Estado pone impuestos o límites a las negativas y ayuda a las positivas con dinero público.
+? Qué son los fallos del mercado ; Qué es la responsabilidad social corporativa
 # las 4 p; que son las 4 p; que son las cuatro p; las 4 p del marketing; 4 pes; cuatro pes del marketing | cuatro-p
 Las cuatro decisiones del **marketing mix**, por su inicial en inglés:
 | P | En castellano | Qué se decide |
@@ -7768,7 +7809,7 @@ Artista estadounidense (1928-1987), el más conocido del **pop art**.
 # caracteristicas de le corbusier; etapas de le corbusier; estilo de le corbusier; rasgos de le corbusier; caracteristicas de la obra de le corbusier; obras de le corbusier | arquitectura-xx
 Arquitecto suizo-francés (1887-1965), del **Movimiento Moderno**.
 - **Rasgos**: la casa como «máquina de habitar». Sus **cinco puntos**: pilotes, planta libre, fachada libre, ventana alargada y terraza jardín.
-- **Obras**: la **Villa Savoye** (1928-1931), la Unidad de Habitación de Marsella y la capilla de Ronchamp, ya con formas curvas.
+- **Obras**: la **Villa Savoye** (1929-1931), la Unidad de Habitación de Marsella y la capilla de Ronchamp, ya con formas curvas.
 # caracteristicas de mies van der rohe; etapas de mies van der rohe; estilo de mies van der rohe; rasgos de mies van der rohe; caracteristicas de la obra de mies van der rohe; caracteristicas de mies; etapas de mies; estilo de mies; rasgos de mies; caracteristicas de la obra de mies; obras de mies van der rohe; obras de mies | arquitectura-xx
 Arquitecto alemán (1886-1969), último director de la **Bauhaus**.
 - **Rasgos**: «**menos es más**». Acero y vidrio, planta abierta y materiales nobles sin adornos.
@@ -9826,6 +9867,13 @@ Ojo con decir que está en todas partes: en el Partenón o en la *Gioconda* no h
 - **Pentágono**, dada la circunferencia: con dos diámetros perpendiculares, halla el punto medio M de un radio. Con centro en M y abertura hasta el extremo A del otro diámetro, corta el primero en P. **AP** es el lado.
 - **Cualquiera**: divide 360° entre los lados y lleva ese ángulo desde el centro.
 @ italiano
+# differenza tra bene e buono; bene e buono; bene o buono; buono o bene; diferencia entre bene y buono; bene y buono en italiano; quando si usa bene e buono | parole-che-girano
+| Buono | Bene |
+| Acompaña a un **nombre** y concuerda: *una torta buona* | Acompaña a un **verbo** y no cambia: *canta bene* |
+| Delante del nombre se acorta como *un*: *un buon amico*, *un buono studente* | *Sto bene*, «estoy bien» |
+| Comparativo: *migliore*, «mejor» | Comparativo: *meglio*, «mejor» |
+Es lo mismo que «bueno» y «bien». Con *cattivo* y *male* pasa igual.
+? Falsos amigos en italiano
 # falsos amigos en italiano; falsi amici; lista de falsos amigos del italiano | parole-che-girano lessico
 | Parece… | …pero es |
 | burro | mantequilla (burro: *asino*) |
@@ -9881,6 +9929,14 @@ La raíz del futuro más **-ei, -esti, -ebbe, -emmo, -este, -ebbero**: *parlerei
 ? congiuntivo ; discorso indiretto
 
 @ portugues
+# diferenca entre por e para; por e para em portugues; por y para en portugues; quando se usa por e para em portugues; cuando se usa por y para en portugues; diferencia entre por y para en portugues; por ou para | contracoes
+| Para | Por |
+| Destino: *vou para Lisboa* | Paso: *passo por aqui* |
+| Quien recibe: *é para ti* | Causa: *fiz isto por ti* |
+| Finalidad: *estudo para aprender* | Medio: *mando por correio* |
+| Plazo: *é para amanhã* | Cambio: *comprei por dez euros* |
+*Por* se junta con el artículo: **pelo**, **pela**, **pelos**, **pelas**. *Vou a Lisboa* es ir y volver pronto; *vou para Lisboa*, ir a quedarse.
+? Contracciones en portugués
 # falsos amigos en portugues; falsos amigos do portugues; lista de falsos amigos del portugues | palavras-que-viram lexico
 | Parece… | …pero es |
 | esquisito | raro (exquisito: *delicioso*) |
@@ -10020,6 +10076,21 @@ El contrari és la **impersonalitat**: *es diu que*, passives, tercera persona.
 | desde | des de |
 | bueno, pues | bé, doncs |
 @ gallego
+# comentario de texto en galego; comentario de texto en gallego; como fago un comentario de texto en galego; como facer un comentario de texto en galego; como se fai un comentario de texto en galego; como se hace un comentario de texto en gallego; comentario de texto galego | comentario-gal
+1. **Le dúas veces**. Na segunda, marca a frase que o resume todo.
+2. **Tema**: de que trata, nunha frase curta e sen opinión.
+3. **Tese**: que defende quen escribe.
+4. **Resumo**: entre un cuarto e un terzo do texto, coas túas palabras e sen opinar.
+5. **Organización**: que fai cada parte e que argumentos usa.
+6. **A túa opinión**, se cha piden: unha idea clara e dúas razóns.
+O que che piden exactamente dío o modelo de exame da CIUG.
+? Conectores en galego
+# que e a lingua oral; lingua oral; lingua escrita; lingua oral e escrita; lingua oral e lingua escrita; diferenzas entre lingua oral e escrita; diferenza entre lingua oral e escrita; lengua oral y escrita en gallego | sociolinguistica-gal
+| Oral | Escrita |
+| Espontánea, sen moito tempo para pensar | Planificada: pódese corrixir |
+| Vai con xestos e entoación | Só ten as palabras e a puntuación |
+| Repeticións e frases sen rematar | Frases completas e ordenadas |
+| Quen escoita está diante | Quen le non está, e hai que explicarlle o contexto |
 # bloques dialectais; dialectos del gallego; variedades do galego; bloques linguisticos do galego | falas-prexuizos
 | Bloque | *cans* | *irmán* | Onde |
 | Occidental | *cans* | *irmán*, *irmao* | Costa atlántica; con gheada e seseo |
@@ -10270,7 +10341,7 @@ El entierro del señor de Orgaz; El entierro del conde de Orgaz; Entierro del se
 La Gioconda; La Mona Lisa; Mona Lisa | Leonardo da Vinci | hacia 1503-1519 | pintura; está en el Louvre, París | arte/gran-pintura
 Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | arte/posimpresionismo
 La danza | Henri Matisse | 1909-1910 | pintura | arte/vanguardias-clave
-Villa Savoye; La Villa Savoye | Le Corbusier | 1928-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx
+Villa Savoye; La Villa Savoye; Villa Saboya; la villa saboya | Le Corbusier | 1929-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx
 Park Güell; Parque Güell | Antoni Gaudí | 1900-1914 | parque; está en Barcelona | arte/gaudi
 La Celestina; Celestina | Fernando de Rojas | hacia 1499 | tragicomedia, escrita en diálogo | dramatica/teatro-espanol
 Don Quijote de la Mancha; El Quijote; Don Quijote; Quijote | Miguel de Cervantes | 1605 y 1615 | novela en dos partes | lengua/lit-realismo

@@ -303,10 +303,10 @@ lira | generacion-27 | Estrofa de cinco versos, 7a 11B 7a 7b 11B, con rima conso
 silva | generacion-27 | Poema que mezcla a gusto del poeta versos de 7 y 11 sílabas, con rima consonante y algunos sueltos.
 tipos de estrofas; estrofas | generacion-27 | Las más usadas son el pareado, el terceto, el cuarteto, la redondilla, la lira y la octava. El soneto, el romance y la silva son poemas enteros.
 octava real | generacion-27 | Ocho versos de once sílabas con rima ABABABCC. Es la estrofa de los poemas épicos y de la *Fábula de Polifemo y Galatea*.
-octosílabo; heptasílabo | generacion-27 | **Heptasílabo**, 7; **octosílabo**, 8; **endecasílabo**, 11; **alejandrino**, 14, en dos mitades. **Encabalgamiento**: la frase salta al verso siguiente. **Verso libre**: sin medida ni rima fijas.
+octosílabo; heptasílabo; verso octosílabo; verso heptasílabo | generacion-27 | **Heptasílabo**, 7; **octosílabo**, 8; **endecasílabo**, 11; **alejandrino**, 14, en dos mitades. **Encabalgamiento**: la frase salta al verso siguiente. **Verso libre**: sin medida ni rima fijas.
 encabalgamiento | generacion-27 | Cuando la frase no acaba con el verso y salta al siguiente. Obliga a seguir leyendo sin pausa.
-alejandrino | generacion-27 | Verso de 14 sílabas partido en dos mitades de 7. Lo recuperó el Modernismo: «La princesa está triste… ¿qué tendrá la princesa?».
-endecasílabo | generacion-27 | Verso de once sílabas. Es el del soneto y la lira, y llegó de Italia con Garcilaso y Boscán.
+alejandrino; verso alejandrino | generacion-27 | Verso de 14 sílabas partido en dos mitades de 7. Lo recuperó el Modernismo: «La princesa está triste… ¿qué tendrá la princesa?».
+endecasílabo; verso endecasílabo | generacion-27 | Verso de once sílabas. Es el del soneto y la lira, y llegó de Italia con Garcilaso y Boscán.
 versículo | generacion-27 | Verso muy largo, sin medida ni rima, que se sostiene con repeticiones. Lo usan Aleixandre y Dámaso Alonso.
 arte menor | generacion-27 | Versos de ocho sílabas o menos. Su rima se escribe con minúsculas: abba.
 arte mayor | generacion-27 | Versos de nueve sílabas o más. Su rima se escribe con mayúsculas: ABBA.
@@ -349,6 +349,7 @@ género literario; géneros literarios | lit-realismo | Cada gran familia de obr
 valor | comentario-texto | Depende de dónde lo leas. En un **texto**, algo que se considera bueno, como la libertad. En **sintaxis**, lo que hace una palabra en esa frase: los valores del «se». En **Matemáticas**, el número que toma una letra.
 clase; clases | morfologia | Un grupo de cosas parecidas. En Lengua hay nueve **clases de palabras**: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.
 @ historia
+Mano Negra | movimiento-obrero | Una supuesta sociedad secreta anarquista de Andalucía. En 1883 se la culpó de varios asesinatos en el campo de Jerez, y siete jornaleros fueron ejecutados al año siguiente. Se discute si existió: sirvió para perseguir al movimiento obrero.
 Década Moderada | isabel-ii | De 1844 a 1854: gobiernan los moderados, con el general **Narváez**. Guardia Civil (1844), Constitución de 1845, una reforma de los impuestos ese mismo año y el Concordato con la Iglesia, de 1851. Voto solo para los más ricos.
 Pacto de El Pardo; Pacto del Pardo | restauracion | El acuerdo de noviembre de 1885, al morir Alfonso XII: Cánovas deja el Gobierno a Sagasta y los dos partidos sostienen la regencia de **María Cristina de Habsburgo**. Asegura el turno.
 Austrias; los Austrias; Casa de Austria; Habsburgo | austrias-mayores | La dinastía que reina en España de 1516 a 1700. **Mayores**: Carlos I y Felipe II, el momento de más poder. **Menores**: Felipe III, Felipe IV y Carlos II, con validos y crisis. Carlos II muere sin hijos y llega la guerra.
@@ -1925,7 +1926,12 @@ relieve | relieve | Las formas de la superficie: montañas, mesetas, depresiones
 turismo | turismo-transporte | Viajar y dormir fuera de casa por ocio u otros motivos. En España da mucho empleo, pero se concentra en verano y en la costa.
 latitud; longitud geográfica | conceptos-mapa-relieve | Latitud: distancia al ecuador, norte o sur. Longitud: distancia al meridiano de Greenwich, este u oeste.
 escala de un mapa; escala | conceptos-mapa-relieve | La relación entre el mapa y la realidad. A 1:50 000, 1 cm son 500 m.
-isoyeta; isoterma; isobara; curva de nivel | conceptos-mapa-relieve | Líneas que unen puntos de igual lluvia, temperatura, presión o altura.
+isolíneas; isolínea | conceptos-mapa-relieve | Líneas de un mapa que unen puntos con el mismo valor: isoyetas (lluvia), isotermas (temperatura), isobaras (presión) y curvas de nivel (altura).
+isobara; isobaras | conceptos-mapa-relieve | Línea que une puntos con la misma presión. En el mapa del tiempo van de 4 en 4 hPa: muy juntas, mucho viento.
+isoterma; isotermas | conceptos-mapa-relieve | Línea que une puntos con la misma temperatura.
+isoyeta; isoyetas | conceptos-mapa-relieve | Línea que une puntos con la misma cantidad de lluvia.
+curva de nivel; curvas de nivel; isohipsa | conceptos-mapa-relieve | Línea que une puntos con la misma altura. Muy juntas, pendiente fuerte; separadas, terreno suave.
+mar de Tetis; océano de Tetis; Tetis | formacion-relieve | El mar que había entre África y Eurasia. Al acercarse las dos, sus sedimentos se plegaron y nacieron los Pirineos y las Béticas; una parte del Mediterráneo es lo que queda de él.
 Meseta; Meseta Central | relieve | La llanura alta y antigua del centro de la Península, dividida en dos por el Sistema Central.
 penillanura | relieve | Llanura suavemente ondulada que queda tras una erosión muy larga.
 raña | paisajes-roca | Llanura al pie de una sierra cubierta de cantos rodados y arcilla.
@@ -2113,6 +2119,9 @@ río | agua-guardada | Una corriente de agua que va por un cauce hasta el mar, u
 isla | conceptos-mapa-relieve | Tierra rodeada de agua por todas partes. Un conjunto de islas es un **archipiélago**, como Canarias o Baleares.
 país | espana-mundo | Un territorio con su gente y, casi siempre, con su propio Estado y sus fronteras.
 @ empresa
+bien público; bienes públicos | empresa-entorno | Lo que usan todos a la vez y de lo que no se puede dejar fuera a nadie, como una farola o la defensa de un país. Como nadie pagaría por su cuenta, lo paga el Estado con impuestos.
+nicho; nicho de mercado | estrategia | Un grupo pequeño de clientes con una necesidad que casi nadie atiende: zapatos de tallas muy grandes, comida para celíacos. Hay poca competencia, pero también pocas ventas.
+externalidad; externalidades; efecto externo | empresa-entorno | El efecto de una actividad sobre gente que ni compra ni vende, y que no aparece en el precio. **Negativa**: el humo de una fábrica. **Positiva**: una vacuna, que protege también a los demás.
 capital; capital social | formas-juridicas | Lo que aportan los socios para crear la empresa, en dinero o en bienes. En el balance está dentro del **patrimonio neto**. En economía, también son los medios con que se produce: máquinas, locales, herramientas.
 sociedad; sociedad mercantil | formas-juridicas | Una empresa con personalidad propia, distinta de la de sus socios. En la **SL** y la **SA** cada uno arriesga solo lo que puso; el **empresario individual** responde con todo lo suyo.
 estrategia; estrategia empresarial; estrategia competitiva | estrategia | El plan a largo plazo para sacar ventaja a los demás. Porter propone tres: ser más **barato**, ser **diferente** o centrarse en un **grupo** de clientes.
@@ -2589,6 +2598,9 @@ pintura | vocabulario-imagen | El arte de poner color en una superficie. Se mira
 artista | palabras-mirar | Quien crea obras de arte. Hasta el **Renacimiento** se le trataba como a un artesano, y casi nunca firmaba.
 cine | cine | El arte de contar con imágenes en movimiento. Se mira el **plano**, el **ángulo**, el movimiento de la **cámara**, el **montaje** y el sonido. Los **Lumière** lo enseñaron en París en 1895.
 @ tecnologia
+aluminio | aceros-fases | Metal ligero, con la tercera parte de densidad que el acero, y buen conductor. Una capa fina de su propio óxido lo protege del aire. Se saca de la **bauxita** con mucha electricidad; reciclarlo gasta cerca de un 95 % menos.
+maleabilidad; maleable | materiales | Lo bien que se deja un material aplastar en láminas sin romperse. El oro y el aluminio son muy maleables. Si es en hilos, se llama **ductilidad**.
+presión absoluta; presión relativa; presión manométrica | neumatica | **Absoluta**: la total, contando la del aire. **Relativa** o manométrica: la que marca el manómetro, por encima de la atmosférica, que ronda 1 bar. Absoluta = relativa + atmosférica, y en las leyes de los gases va siempre la absoluta.
 fase; neutro; fase y neutro | impedancia-potencia | En un enchufe, el cable con tensión; el otro es el **neutro**. En **trifásica** hay tres fases, separadas 120°. En una aleación, una fase es cada parte con la misma composición y estructura.
 tensión; voltaje; diferencia de potencial | electricidad | En electricidad, lo que empuja a las cargas entre dos puntos, en voltios. En materiales, la fuerza que aguanta cada unidad de superficie: $\sigma=\dfrac{F}{A}$, en pascales.
 sistema; sistema automático | automaticos | Un conjunto de piezas que trabajan juntas. En un sistema de control hay una **entrada**, un proceso y una **salida**. Si la salida se mide y corrige la entrada, es de **lazo cerrado**.
@@ -2668,8 +2680,7 @@ tenacidad | materiales | **Tenacidad**: aguanta golpes sin romperse; lo contrari
 fragilidad | materiales | Que un material se rompa de golpe, sin deformarse antes, como el vidrio.
 elasticidad | materiales | Que un material recupere su forma al quitar la fuerza.
 plasticidad | materiales | Quedarse con la forma nueva cuando se quita la fuerza. Lo contrario es la elasticidad.
-maleabilidad | materiales | Lo bien que se deja un material aplastar en **láminas** sin romperse. El papel de aluminio.
-ductilidad | materiales | Lo bien que se deja un material estirar en **hilos** sin romperse. El cobre y el oro son muy dúctiles.
+ductilidad; dúctil | materiales | Lo bien que se deja un material estirar en **hilos** sin romperse. El cobre y el oro son muy dúctiles.
 multiplexor; codificador; decodificador | control-digital | Circuitos combinacionales. **Multiplexor**: de varias entradas, deja pasar una a la salida, la que dicen las señales de selección. **Demultiplexor**: al revés. **Codificador**: pasa a binario la entrada activa. **Decodificador**: activa la salida que dice el código.
 demultiplexor | control-digital | Lo contrario del multiplexor: una sola entrada que se manda a una de varias salidas, según lo que digan las señales de control.
 sumador | control-digital | Circuito que suma números binarios. El semisumador suma dos bits; el sumador completo, además, el acarreo.
@@ -3161,6 +3172,8 @@ jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En �
 Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
 Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
+clímax; comunidad clímax | ecosistemas | La comunidad estable a la que llega un ecosistema si nada lo altera, como un encinar en buena parte de la Península. Es el final de la **sucesión ecológica**.
+sucesión ecológica; sucesión primaria; sucesión secundaria | ecosistemas | Cómo cambia un ecosistema con los años, de unas pocas especies pioneras a una comunidad estable, el **clímax**. **Primaria**: empieza de cero, en roca desnuda o lava. **Secundaria**: queda suelo, como tras un incendio.
 teoría cinética; teoría cinética de la materia; teoría cinética de los gases; teoría cinético-molecular | calor | La materia está hecha de partículas que no paran de moverse. Cuanto más deprisa van, mayor es la **temperatura**. En un sólido vibran en su sitio; en un líquido resbalan unas sobre otras; en un gas van sueltas, y sus choques con las paredes son la **presión**.
 potencia | energia-trabajo | La energía que se da o se gasta en cada segundo: $P=\dfrac{W}{t}$. Se mide en vatios. Una bombilla de 10 W gasta 10 julios cada segundo.
 materia | materia-reacciones | Todo lo que tiene masa y ocupa un sitio. Está hecha de átomos, y puede ser sólida, líquida o gas.
