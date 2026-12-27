@@ -79,10 +79,10 @@ d) (1 punto) Escriba el orden en el que se producen los siguientes fragmentos mu
 : ¿Qué voz es? | *Soprano ; Voces blancas | 0.25
 : ¿Qué pieza es? | *Aria ; Canto popular | 0.25
 : ¿Qué técnica usa? | *Voz de bel canto ; Sprechstimme | 0.25
-: ¿De qué género? | *Ópera ; Canto a capella | 0.25
-- **Soprano:** mujer, registro agudo. Las voces **blancas** son de niños y no llevan ese vibrato.
+: ¿De qué género? | *Ópera ; Canto a cappella | 0.25
+- **Soprano:** mujer, registro agudo. Las voces **blancas**, las de los niños, no llevan ese vibrato.
 - **Aria** de **ópera** con técnica de ***bel canto***: agilidad, adornos y línea limpia.
-- **A capella** queda fuera, porque hay orquesta.
+- ***A cappella*** queda fuera, porque hay orquesta.
 ## b)
 : Un coro da palmas y contesta a un solista muy expresivo | *Góspel ; Canto gregoriano ; Jazz vocal ; Canto lírico | 0.25
 : Una voz potente, con vibrato, llena la sala sin micrófono | *Canto lírico ; Góspel ; Canto gregoriano ; Jazz vocal | 0.25
@@ -125,7 +125,7 @@ f) (0,5 puntos) Impostar la voz.
 + 0.25 | Tesitura, función o tipos | mi/tesitura/armonia/base/fundamento/profundo/baritono
 ## b)
 - Canto **a cuatro voces, sin instrumentos**, nacido en Estados Unidos a finales del siglo XIX; dicen que en las **barberías**. Al principio, solo de hombres. Acordes muy cerrados y afinados, y mucho gesto teatral.
-+ 0.25 | Cuatro voces a capella | cuatro/4/cuarteto
++ 0.25 | Cuatro voces a cappella | cuatro/4/cuarteto
 + 0.25 | Origen estadounidense, acordes, gesto | unidos/estadounidense/americano/barberia/barberias/acordes
 ## c)
 %a dib 100 56 | poli azul 14,28 46,16 46,40 & t 8 28 *p* & t 50 28 *f* :: *Crescendo*: la misma nota, cada vez más fuerte | poli rojo 54,16 54,40 86,28 & t 92 28 *p* :: *Diminuendo*: y se va apagando

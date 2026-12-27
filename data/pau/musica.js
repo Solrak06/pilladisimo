@@ -14,7 +14,7 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 : Instrumento | *Violín ; Piano | 0.5
 : Época | *Barroco ; Impresionismo ; Expresionismo ; Atonalismo | 0.5
 - **Concierto:** todos, uno, todos, uno. ^0
-- **Violín:** es el solista, y lleva los pasajes rápidos. El piano aún no se usaba.
+- **Violín:** es el solista, y lleva los pasajes rápidos. El piano acababa de inventarse y aún no se usaba en los conciertos.
 - **Barroco:** Vivaldi publica la obra en 1725. ^1
 = Concierto · Violín · Barroco
 ## b)
@@ -189,7 +189,7 @@ Como orientación se sugieren los epígrafes siguientes:
 + 0.6 | El papel de la poesía, con algún poeta | goethe/heine/muller/schiller/poetas
 + 1 | Autores y obras, de Schubert a Mahler | schubert, schumann/brahms/wolf, mahler
 ! Escribir una lista de compositores sin decir qué cambia con cada uno. El tema pide **evolución**.
-! Llamar *lied* a cualquier canción. Un aria de ópera no lo es: ni es íntima ni va con piano.
+! Llamar *lied* a cualquier canción. Un aria no lo es: es parte de una ópera y va con orquesta. El *lied* es un poema suelto, para voz y piano.
 
 # 4B | 3 | Imagen | De Wagner al cine
 *(3, opción B)* Desarrolle el contenido de las siguientes imágenes explicando la relación entre la ópera wagneriana y el cine, ofreciendo opiniones e ideas históricamente informadas y fundamentadas acerca de esta forma de expresión artística y citando alguno de los principales compositores, intérpretes y obras. Extensión aproximada de una página.
@@ -225,7 +225,7 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 %e voces 200 2 | violin azul Violines segundos: _:.5 sol4:.5 sol4:.5 sol4:.5 mib4:2 _:.5 fa4:.5 fa4:.5 fa4:.5 re4:4 _:.5 sol4:.5 sol4:.5 sol4:.5 mib4:8 & violin verde Violas: _:12 _:.5 lab4:.5 lab4:.5 lab4:.5 sol4:6 & violin rojo Violines primeros: _:14 _:.5 mib5:.5 mib5:.5 mib5:.5 do5:4
 ~ La audición | contestar-musica romanticismo-musical clasicismo-musical
 %s voces 200 2 | violin azul Violines segundos: _:.5 sol4:.5 sol4:.5 sol4:.5 mib4:2 _:.5 fa4:.5 fa4:.5 fa4:.5 re4:4 _:.5 sol4:.5 sol4:.5 sol4:.5 mib4:8 & violin verde Violas: _:12 _:.5 lab4:.5 lab4:.5 lab4:.5 sol4:6 & violin rojo Violines primeros: _:14 _:.5 mib5:.5 mib5:.5 mib5:.5 do5:4 | = m 0-4 ambar tres cortas y una larga :: Toda la obra sale de aquí | = m 10-20 lila se lo pasan :: El mismo motivo salta de un grupo a otro
-> Aquí no te dan ni título ni autor. Tacha lo imposible: si nadie canta, fuera **coral**, **ópera** y **aria**. Quedan muy pocas.
+> Aquí no te dan ni título ni autor. Tacha lo menos probable: si nadie canta, fuera **coral** y **aria**, y la **ópera** solo si fuera una obertura. Quedan muy pocas.
 ## a)
 : Autor | *Beethoven ; Bach | 0.5
 : Quién suena | *Música instrumental ; Música coral ; Ópera ; Aria | 0.5
@@ -296,7 +296,7 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 %e voces 84 4 | voz rosa Sopranos: re5:1.5 la4:.5 si4:.5 la4:.5 _ re5:1.5 la4:.5 si4:.5 la4:.5 _ & voz azul Contraltos: la4:1.5 fa#4:.5 sol4:.5 fa#4:.5 _ la4:1.5 fa#4:.5 sol4:.5 fa#4:.5 _ & voz verde Tenores: fa#4:1.5 re4:.5 re4:.5 re4:.5 _ fa#4:1.5 re4:.5 re4:.5 re4:.5 _ & voz ambar Bajos: re3:1.5 re3:.5 sol2:.5 re3:.5 _ re3:1.5 re3:.5 sol2:.5 re3:.5 _
 ~ El oratorio | opera-ballet contestar-musica barroco-clasicismo
 %s voces 84 4 | voz rosa Sopranos: re5:1.5 la4:.5 si4:.5 la4:.5 _ re5:1.5 la4:.5 si4:.5 la4:.5 _ & voz azul Contraltos: la4:1.5 fa#4:.5 sol4:.5 fa#4:.5 _ la4:1.5 fa#4:.5 sol4:.5 fa#4:.5 _ & voz verde Tenores: fa#4:1.5 re4:.5 re4:.5 re4:.5 _ fa#4:1.5 re4:.5 re4:.5 re4:.5 _ & voz ambar Bajos: re3:1.5 re3:.5 sol2:.5 re3:.5 _ re3:1.5 re3:.5 sol2:.5 re3:.5 _ | = m 0-3 ambar ¡A-le-lu-ya! :: Todos dicen la palabra a la vez: por eso suena tan potente
-> «Aleluya» se reconoce en dos segundos. Si no te sale el autor, tacha: ni Mozart ni gregoriano tienen trompetas y timbales así.
+> «Aleluya» se reconoce en dos segundos. Si no te sale el autor, tacha: el gregoriano no lleva instrumentos, y aquí hay trompetas y timbales. Lo que apunta a Händel es el coro en inglés, unas veces en bloque y otras en fuga.
 ## a)
 : Autor | *Haendel ; Mozart | 0.5
 : Quién suena | *Música coral ; Big band ; Banda de música | 0.5
@@ -326,7 +326,7 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 : 3. Forma sonata | Improvisar sobre un tema ; Solo percusión ; *Dos temas en tonalidades distintas ; Variaciones de una danza | 0.2
 : 4. El lied | Para orquesta sinfónica ; Para banda ; Para coro a capela ; *Voz solista con piano | 0.2
 : 5. Martha Graham | *Bailarina y coreógrafa de danza moderna ; Pionera del ballet romántico ; Fundadora de una orquesta ; Escenógrafa de ópera | 0.2
-- **1. Forma.** El plano de la obra: qué parte va primero y cuál vuelve. La **textura** es cuántas melodías suenan a la vez. ^0
+- **1. Forma.** El plano de la obra: qué parte va primero y cuál vuelve. La **textura** es cómo se combinan las melodías que suenan a la vez. ^0
 - **2. Melodía, poesía y danza.** Para los griegos eran una sola cosa, el arte de las musas.
 - **3. Dos temas en tonalidades distintas.** Se exponen, se desarrollan y se reexponen. ^2
 - **4. Voz y piano.** Una canción sobre un poema en alemán.
@@ -405,7 +405,7 @@ Como orientación se sugieren los epígrafes siguientes:
 - **Dodecafonismo.** «Hacia 1923 **Schönberg** pone orden en la atonalidad. Las **doce notas** forman una **serie**, y ninguna se repite hasta que han sonado todas. La serie se puede leer al revés o invertida. *Suite para piano op. 25*. Lo siguen **Berg** y **Webern**, el más breve de los tres». ^1
 - **Neoclasicismo.** «Tras la Primera Guerra Mundial, otros piden claridad. Recuperan formas del siglo XVIII con armonías y ritmos modernos. **Stravinsky**, *Pulcinella* (1920); **Prokófiev**, *Sinfonía clásica*; en España, **Falla**, con el *Concierto para clave*». ^2
 - **Futurismo.** «Nace en Italia. **Russolo** publica *El arte de los ruidos* en 1913 y construye máquinas de ruido, los ***intonarumori***. La ciudad, la fábrica y el motor entran en la sala de conciertos». ^3
-- **Cierre.** «Tres rompen con el pasado y una lo relee. Todas amplían lo que se puede llamar música: de ahí saldrán la música concreta, la electrónica y las bandas sonoras».
+- **Cierre.** «Tres rompen con el pasado y una lo relee. Todas amplían lo que se puede llamar música: de ahí saldrán la música concreta y la electrónica, y el cine usará muchos de sus recursos».
 + 0.7 | Expresionismo: atonalidad, angustia, autor y obra | atonal/atonalidad/disonancia/disonancias/angustia, pierrot/wozzeck/schonberg/schoenberg/berg
 + 0.7 | Dodecafonismo: la serie de doce notas | serie/doce/12, schonberg/schoenberg/webern/berg
 + 0.7 | Neoclasicismo: vuelta a las formas antiguas | stravinsky/prokofiev/falla/hindemith/pulcinella, formas/clasico/clasicas/pasado/xviii/claridad/equilibrio

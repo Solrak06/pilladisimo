@@ -37,7 +37,7 @@ c) (1 punto) i) Indique la función sintáctica de *ab eo*. ii) Analice sintáct
 - ***libelli***, nominativo plural, es el sujeto de los dos: «unas notas». ^2
 - ***nuntiantes***, participio de presente, se traduce muy bien con una de relativo: «que anunciaban». Y tiene su propio directo, *coniurationem*. ^4
 - ***ab eo***: quién no las leyó. Complemento **agente**. ^6
-- **Queda:** *Unas notas que anunciaban la conjuración habían sido entregadas y no habían sido leídas por él enseguida.* También vale en activa: *le entregaron unas notas… y no las leyó*. ^9
+- **Queda:** *Unas notas que anunciaban la conjuración habían sido entregadas y no habían sido leídas por él enseguida.* También vale en activa: *le habían entregado unas notas… y no las leyó enseguida*. ^9
 + 0.4 | Unas notas o cartas que anunciaban la conjuración | notas/escritos/cartas/billetes/libelos/panfletos/mensajes, conjuracion/conspiracion/conjura
 + 0.5 | Habían sido entregadas (a César) | entregadas/entregados/dadas/dados/dieron/entregaron
 + 0.4 | Y no habían sido leídas por él enseguida | leidas/leidos/leyo, no/ni
@@ -147,7 +147,7 @@ c) (1 punto) i) Indique qué tipo de oración es *quos rex in oppido praesidii c
 + 0.2 | omnibus partibus, circunstancial de lugar | circunstancial, lugar
 + 0.1 | urbis, complemento del nombre | nombre/genitivo
 + 0.1 | interficiebantur, verbo pasivo | verbo/predicado/nucleo/pasiva
-! Traducir el ablativo absoluto con «en» o «con». Se traduce con un participio o con «cuando…».
+! Traducir el ablativo absoluto palabra por palabra, como si fuera «en el alboroto calmado». Suena mejor con un participio o con «cuando…».
 ! No ver que *proficisci* es deponente y traducirlo en pasiva.
 
 # 2A | 1 | Del latín al español | Lego, consilium y coniurationem
@@ -160,7 +160,7 @@ b) (0,4 puntos) Indique y describa dos cambios fonéticos experimentados por la 
 - ***lego***, «leer» o «escoger»: **legible**, «que se puede leer», con el sufijo *-ible*, «que se puede». También *lector*, *lectura*, *ilegible* o *colección*.
 - ***consilium***, «consejo» o «plan»: **consejero**, «persona que aconseja», con el sufijo *-ero*, de oficio. También *aconsejar* o *desaconsejar*.
 + 0.3 | Una palabra de lego, con su significado | legible/ilegible/lector/lectora/lectura/leyenda/coleccion/eleccion/lectivo/leccion/leible
-+ 0.3 | Una palabra de consilium, con su significado | consejero/consejera/aconsejar/desaconsejar/aconsejable/conciliabulo/desaconsejable/consejeria
++ 0.3 | Una palabra de consilium, con su significado | consejero/consejera/aconsejar/desaconsejar/aconsejable/desaconsejable/consejeria
 ## b)
 - **Cae la -m final:** *coniurationem* > *coniuratione*. ^1
 - **Cae la -e final** detrás de n (apócope): *coniuration*. ^2
@@ -201,7 +201,7 @@ Explique las características del género literario de la lírica haciendo refer
 - **Origen: Grecia.** Los modelos son **Safo** y **Alceo**, del siglo VII a. C., y los poetas de Alejandría, como Calímaco. En Roma llega tarde, en el siglo I a. C., con los *poetae novi*, que prefieren poemas breves y muy cuidados a la épica.
 - **Subgéneros.** La **oda**, de tema amoroso, moral o político; la **elegía**, en parejas de versos, casi siempre de amor; el epitalamio, para las bodas.
 - **Catulo** (hacia 84-54 a. C., siglo I a. C.). Sus *Carmina* cuentan su amor y su odio por **Lesbia**: *Odi et amo*. ^0
-- **Horacio** (65-8 a. C.), en tiempos de Augusto. Sus cuatro libros de *Odas* piden disfrutar de lo que hay, sin exceso: *carpe diem*, *beatus ille*. ^1
+- **Horacio** (65-8 a. C.), en tiempos de Augusto. Sus cuatro libros de *Odas* piden disfrutar de lo que hay, sin exceso: *carpe diem*. En un *Epodo*, el segundo, elogia la vida del campo: *beatus ille*. ^1
 - **La elegía:** Tibulo, Propercio y **Ovidio**, con los *Amores*. ^2
 - **Su huella:** Garcilaso, fray Luis de León y Góngora siguen a Horacio y a Catulo.
 + 0.4 | Qué es: poesía que expresa sentimientos | sentimientos/siente/sentir/emociones/subjetiva/personal/intima
@@ -242,7 +242,7 @@ c) (1 punto) i) Indique la función sintáctica de *post mediam noctem*. ii) Ana
 *La traducción va aquí frase por frase, con el diccionario delante, como en el examen.*
 ~ Traducir paso a paso | traduccion-guiada-latin pasiva-latina infinitivo-participio analisis-latin
 %s version quae incolumes ad continentem pervenerunt | 5 rojo verbo: llegaron | 1 azul relativo, sujeto: que | 2 ambar predicativo: sanas y salvas | 3-4 cian lugar: al continente | = 1 5 2 3
-> Marca primero los verbos: *venerunt, imperaverat, duplicavit, iussit, solvit, pervenerunt*. Son seis: habrá seis oraciones.
+> Marca primero los verbos: *venerunt, imperaverat, duplicavit, iussit, solvit, pervenerunt*. Son seis verbos en forma personal, así que hay al menos seis oraciones; *iussit* lleva además una de infinitivo.
 ## a) i) *Eodem die… venerunt*
 %a version Eodem die legati ab hostibus missi ad Caesarem de pace venerunt | 11 rojo verbo: vinieron | 3 azul sujeto: unos embajadores | 6 ambar participio: enviados | 4-5 lila agente: por los enemigos | 7-8 verde lugar: ante César | 9-10 naranja de + ablativo: para tratar de la paz | 1-2 cian tiempo: ese mismo día | = 1 11 7 3 6 4 9
 - **El verbo:** *venerunt*, plural, «vinieron». **El sujeto:** *legati*, «embajadores». ^2
@@ -539,7 +539,7 @@ c) (1 punto) i) Indique qué tipo de construcción es *Armis obsidibusque accept
 + 0.2 | in fines, circunstancial de lugar | circunstancial/lugar/direccion
 + 0.1 | Vocatium et Tarusatium, complementos del nombre | nombre/genitivo/genitivos
 + 0.1 | profectus est, verbo | verbo/predicado/nucleo
-! Traducir *civitates* por «ciudades» y *fines* por «fines». Son pueblos y territorio.
+! Traducir *fines* por «fines»: es el territorio. Y *civitates* son aquí pueblos o estados; «ciudades» se queda corto.
 ! Buscar un verbo personal en *dimittere*, *dare* o *parare*. Son infinitivos: el verbo es *coeperunt*.
 
 # 1B | 7 | Traducción | Catilina prepara la batalla

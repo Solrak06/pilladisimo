@@ -68,10 +68,10 @@ Dê um título ao texto. Justifique a sua resposta.
 > Busca en el párrafo donde sale la palabra o su idea. *Flexibilidade*, junto al teletrabajo; *bem-estar*, junto a la salud.
 : sinónimo 1 | versatilidade/autonomia | 0.1
 : sinónimo 2 | autonomia/versatilidade | 0.1
-: antónimo 1 | stress/stressados/insegurança/insegurança psicológica/crises | 0.1
-: antónimo 2 | insegurança psicológica/insegurança/stress/stressados/crises | 0.1
-- **Versatilidade** abre el párrafo del teletrabajo; **autonomia** lo cierra. ^2
-- El contrario de *bem-estar* es el **stress**, que en el texto sale como *stressados*. ^3
+: antónimo 1 | stress/insegurança/insegurança psicológica/crises | 0.1
+: antónimo 2 | insegurança psicológica/insegurança/stress/crises | 0.1
+- **Versatilidade** abre el párrafo del teletrabajo; **autonomia** lo cierra. Fuera de aquí no significan lo mismo, pero el documento de corrección da por buenas las dos. ^2
+- El contrario de *bem-estar* es el **stress**. En el texto sale el adjetivo, *stressados*: como *bem-estar* es un nombre, escribe el nombre. ^3
 - El texto pide *segurança psicológica*; su falta, **insegurança psicológica**, es el otro antónimo que se acepta. ^4
 ! Escribir la palabra en español: *estrés*, *inseguridad*.
 

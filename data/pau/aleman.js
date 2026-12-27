@@ -466,7 +466,7 @@ c) (0,2 puntos) sauer, bitter (5. Absatz)
 | Welche Umweltprobleme sind heute besonders wichtig? Was tun Sie persönlich, um die Umwelt zu schützen? Glauben Sie, dass der Schutz der Natur eher eine Aufgabe der Politik oder der einzelnen Menschen ist? Welche Rolle spielen Bildung und Information dabei? Was sollte sich Ihrer Meinung nach in Zukunft ändern?
 ~ Einen Text planen | aufsatz themen infinitiv zweck-relativ
 %s dib 100 56 | ico a 14 18 6.5 rojo thermometer & t 14 31 Probleme :: Qué pasa: nombra dos | ico b 38 18 6.5 verde bike & t 38 31 ich :: Qué haces tú, con *um … zu* | ico c 62 18 6.5 azul landmark & t 62 31 Politik :: Quién debe hacer más | ico d 86 18 6.5 ambar school & t 86 31 Schule :: El papel de la escuela
-> Son cinco preguntas y 150 palabras: contesta a **cuatro**, con dos o tres frases cada una.
+> Son cinco preguntas y 150 palabras: **dos o tres frases** para cada una, en el mismo orden.
 - **Probleme.** *Für mich sind heute zwei Umweltprobleme besonders wichtig: das Plastik im Meer und die Hitze. In meiner Stadt hatten wir letzten Sommer drei Wochen lang vierzig Grad.* ^0
 - **Ich.** *Um die Umwelt zu schützen, fahre ich mit dem Fahrrad zur Schule. Ich kaufe auch weniger Kleidung und nehme immer eine Flasche aus Metall mit. Das ist nicht viel, aber es ist einfach.* ^1
 - **Politik oder Menschen?** *Ich finde, dass beide etwas tun müssen. Wenn es keinen guten Bus gibt, fahren die Leute natürlich mit dem Auto. Deshalb muss die Politik zuerst handeln: Sie kann Züge billiger machen und Fabriken kontrollieren.* ^2

@@ -292,7 +292,7 @@ Catulo pertenece a los *poetae novi*: poemas breves, cultos y personales. Su Les
 Con él la lírica latina dice «yo» por primera vez con esa fuerza.
 ej: *Odi et amo*: odio y amo. El poema entero tiene dos versos.
 ## Atrapa el día
-Horacio defiende la moderación: *aurea mediocritas*, el dorado término medio. Sus *Odas* trasladan ritmos griegos al latín, y varias expresiones suyas se convirtieron en tópicos: *carpe diem, beatus ille*.
+Horacio defiende la moderación: *aurea mediocritas*, el dorado término medio. Sus *Odas* trasladan ritmos griegos al latín, y varias expresiones suyas se convirtieron en tópicos: *carpe diem*, de las *Odas*, y *beatus ille*, de los *Epodos*.
 Garcilaso, fray Luis y Góngora lo reescribieron.
 ej: *Beatus ille*: feliz aquel que, lejos de los negocios, cultiva sus campos.
 ## Cinco ideas que no han muerto

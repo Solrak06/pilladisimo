@@ -69,7 +69,7 @@ PAU.examen('dibujo', '27m', 2027, 'Modelo', 'https://www.ucm.es/file/2027-modelo
 > El plano está de canto en las dos vistas: la curva solo se ve en el **perfil**. Dibújalo primero.
 - **Qué curva es.** α es paralelo al eje del cono y no pasa por el vértice. Es paralelo a dos generatrices: sale una **hipérbola**. ^0
 - **Dibuja el perfil** del cono: el mismo triángulo, visto desde un lado. ^1
-- **Dos puntos fáciles, en la base:** donde α corta a la circunferencia de la planta. Lleva su distancia al centro al perfil: C₃ y D₃. ^2
+- **Dos puntos fáciles, en la base:** donde α corta a la circunferencia de la planta. Mide cuánto se separan del eje hacia delante y hacia atrás, y llévalo al perfil: C₃ y D₃. ^2
 - **El más alto:** donde α corta a la generatriz de la derecha, en alzado. En el perfil va sobre el eje. Es el vértice de la curva. ^3
 - **Dos intermedios:** corta el cono con un plano horizontal. En planta sale una circunferencia; donde la corta α están A₁ y B₁. Llévalos al perfil a esa misma altura. ^4
 - **Une los cinco** con una curva suave y simétrica. ^5
@@ -218,7 +218,7 @@ PAU.examen('dibujo', '26o', 2026, 'Ordinaria', 'https://www.ucm.es/file/dibujo-t
 + 1.2 | Las dos proyecciones, con el mismo radio
 + 0.3 | Construcciones a la vista y trazo limpio
 ! Dibujar en planta la circunferencia de la base. El contorno de la esfera es su círculo **máximo**, mayor que la base.
-! Poner el centro a media altura del cono. Solo coincide si el radio de la base es igual a la mitad de la altura.
+! Poner el centro a media altura del cono. Siempre queda más abajo: tiene que estar igual de lejos del vértice que del borde de la base.
 
 # 3A | 2,5 | Axonometría y cubiertas | Dos planos en caballera, con visibilidad
 *(3.1 del examen)* Determinar la intersección de los planos ABCD y EFGH y completar la representación de los mismos en el sistema dado, considerando su visibilidad.

@@ -18,7 +18,7 @@ Entregue en 1 hoja tamaño DIN A3 dividida en 4 partes de tamaño DIN A5: 1 boce
 + 1.5 | Dibujo con técnica húmeda: agua y transparencia controladas
 + 1.5 | Dibujo con técnica seca: trazo y valores
 + 1.5 | Dibujo con técnica mixta: dos técnicas que se necesitan
-! Repetir el mismo dibujo tres veces con otro material. Falta la variación.
+! Repetir el mismo dibujo tres veces y cambiar solo de material. Aprovecha para variar también el encuadre, el trazo o la luz.
 ! Dejar la húmeda para el final. No seca y mancha todo el A3.
 
 # 1B | 6 | Práctica | Una serie sobre la fugacidad del tiempo
@@ -38,7 +38,7 @@ Entregue en 1 hoja tamaño DIN A3 dividida en 4 partes de tamaño DIN A5: 1 boce
 + 1.5 | Dibujo con técnica seca
 + 1.5 | Dibujo con técnica mixta: dos técnicas que se necesitan
 ! Dibujar tres relojes. Es lo primero que se le ocurre a todo el mundo; si lo haces, que al reloj le **pase** algo.
-! Cambiar de objeto en cada lámina. Entonces son tres dibujos, no una serie.
+! Cambiar de objeto en cada lámina sin nada que las una. Una serie necesita algo que se repita: el tema, el encuadre o un color.
 
 # 2 | 2 | Justificación | Justificar la serie en ocho líneas
 Justifique la serie pictórica realizada en la pregunta previa atendiendo a los siguientes apartados ―en un máximo de 8 líneas para los cuatro apartados―:
@@ -136,7 +136,7 @@ Entregue en 1 hoja tamaño DIN A3 dividida en 4 partes de tamaño DIN A5 para qu
 > «Las batallas» no obliga a dibujar soldados. Elige **una** que conozcas: un hospital, un examen, una discusión.
 - **Del tema a la idea, 3 minutos.** Lista rápida y quédate con una. Cuanto más tuya, mejor la justificarás. ^0
 - **Una historia en tres momentos:** el choque, el combate y el silencio de después. Eso ya es una serie.
-- **Lo que se repite:** las formas en punta y dos colores enfrentados. **Lo que cambia:** cuántas hay y cuánto vacío queda.
+- **Lo que se repite:** las formas en punta que chocan. **Lo que cambia:** cuántas hay, cuánto vacío queda y el color, que en la segunda desaparece.
 - **Húmeda.** Témpera o acuarela con mucho color: puntas rojas contra una azul. ^1
 - **Seca.** Lápiz grafito o carboncillo: rayas en diagonal que se cruzan con fuerza. ^2
 - **Mixta.** Aguada gris para el fondo y pastel encima para la única punta que queda. ^3
@@ -145,7 +145,7 @@ Entregue en 1 hoja tamaño DIN A3 dividida en 4 partes de tamaño DIN A5 para qu
 + 1.5 | Dibujo con técnica húmeda
 + 1.5 | Dibujo con técnica seca
 + 1.5 | Dibujo con técnica mixta: dos técnicas que se necesitan
-! Dibujar tres batallas distintas. Entonces son tres dibujos, no una **serie**.
+! Dibujar tres batallas que no tienen nada que ver entre sí. Una **serie** necesita algo que se repita.
 ! Llenar las tres láminas por igual. El vacío del final cuenta tanto como el lío del medio.
 
 # 2 | 2 | Justificación | Justificar la serie en ocho líneas

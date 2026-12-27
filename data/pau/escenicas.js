@@ -154,7 +154,7 @@ f) (1 punto) Explique brevemente el papel del Living Theatre en la historia de l
 > Dos puntos por el **proceso** y uno por **tu parte**. Ordénalo como un calendario y no te escondas detrás de «nosotros».
 - *El montaje de este modelo es inventado. Cámbialo por el tuyo.*
 - **Punto de partida.** «Montamos tres escenas de Lorca sobre el encierro. Elegimos el tema porque veníamos de hablar de las redes». ^0
-- **Reparto y calendario.** «Fuimos doce: seis intérpretes, dirección, luces, sonido, vestuario y regiduría. Fijamos ensayos dos tardes por semana». ^1
+- **Reparto y calendario.** «Fuimos once: seis intérpretes, dirección, luces, sonido, vestuario y regiduría. Fijamos ensayos dos tardes por semana». ^1
 - **Ensayos.** «Primero, trabajo de mesa: qué quiere cada personaje. Después, movimiento con cinta en el suelo. Al final, dos pases técnicos y un ensayo general». ^2
 - **Mi participación.** «Llevé las luces. Hice el cuaderno con catorce cambios. En el ensayo general vi que la cenital tapaba los ojos de la actriz y la cambié por una lateral». ^2
 - **Resultado y crítica.** «El público se rio donde no tocaba en la segunda escena: íbamos demasiado deprisa. Lo corregimos en la segunda función. Aprendí que el silencio también se ensaya». ^3
@@ -219,9 +219,9 @@ h) (1 punto) El espacio sonoro y sus recursos.
 + 0.5 | Cómo es el lenguaje original | usted/cortesia/formal/registro/ironia/ironico/humor/frases/cortas/preguntas/contraste
 + 0.5 | Qué adaptaría y para qué público | adapto/adaptaria/adaptacion/cambio/cambiaria/publico/jovenes/actualizar/mantengo
 ## f)
-%a dib 100 56 | fig a 20 32 34 #3f6fd8 persona & t 20 53 Garcin & +poli #f4f6fb 17.5,24 22.5,24 20,29 :: Traje bueno, sin corbata: se la quitó y no lo quiere decir | fig b 50 32 34 #b3352c persona & t 50 53 Inés & +poli #1b1b1f 46.4,33 53.6,33 53.6,35 46.4,35 :: Ropa recta y oscura, sin adornos: no necesita gustar | fig c 80 32 34 #e58ab0 persona & t 80 53 Estelle & +poli ambar 77,24 83,24 82,26 78,26 :: Vestido de fiesta y collar, para una fiesta a la que nadie irá
+%a dib 100 56 | fig a 20 32 34 #3f6fd8 persona & t 20 53 Garcin & +poli #f4f6fb 17.5,24 22.5,24 20,29 :: Traje bueno, sin corbata: se la quitó y no lo quiere decir | fig b 50 32 34 #b3352c persona & t 50 53 Inés & +poli #1b1b1f 46.4,33 53.6,33 53.6,35 46.4,35 :: Ropa recta y oscura, sin adornos: no va vestida para gustar | fig c 80 32 34 #e58ab0 persona & t 80 53 Estelle & +poli ambar 77,24 83,24 82,26 78,26 :: Vestido de fiesta y collar, para una fiesta a la que nadie irá
 - **Garcin:** traje de buena tela, arrugado, sin corbata. Quiere parecer un héroe y se le nota el cansancio. ^0
-- **Inés:** ropa recta y oscura, sin adornos. No quiere gustar a nadie. ^1
+- **Inés:** ropa recta y oscura, sin adornos. Solo le importa gustar a Estelle, y Estelle ni la mira. ^1
 - **Estelle:** vestido de noche y collar. Va vestida para que la miren, y aquí la mirada es el castigo. ^2
 - Cada uno lleva el **color de su canapé**: también la ropa los deja en su rincón.
 + 0.5 | Ropa concreta para los personajes | traje/vestido/corbata/ropa/collar/chaqueta/camisa/falda/pantalon/zapatos
@@ -293,10 +293,10 @@ f) (1 punto) Explique cuatro principios teóricos del método de Konstantin Stan
 - **3. Unidades y objetivos.** Divide el papel en trozos. En cada uno, el personaje quiere algo concreto. ^2
 - **4. Superobjetivo.** Lo que el personaje busca en toda la obra. Une todos los objetivos pequeños. ^3
 - También valen el **sentido de la verdad** y la **relajación y concentración**.
-: Cuántos principios hay que explicar | cuatro/4 | 0.1
-: Principio en el que el actor se pone en la situación de la obra | circunstancias dadas/circunstancias/las circunstancias dadas/si magico/el si magico | 0.3
-: Principio que usa recuerdos propios | memoria emocional/memoria emotiva/la memoria emocional/memoria afectiva | 0.3
-: Lo que el personaje quiere en toda la obra | superobjetivo/el superobjetivo/super objetivo | 0.3
+: Principio en el que el actor se pone en la situación de la obra | circunstancias dadas/circunstancias/las circunstancias dadas/si magico/el si magico | 0.25
+: Principio que usa recuerdos propios | memoria emocional/memoria emotiva/la memoria emocional/memoria afectiva | 0.25
+: Principio que parte el papel en trozos, cada uno con lo que quiere el personaje | unidades y objetivos/unidades/objetivos/unidades u objetivos/objetivo | 0.25
+: Lo que el personaje quiere en toda la obra | superobjetivo/el superobjetivo/super objetivo | 0.25
 ! Confundir a Stanislavski con Brecht. Uno quiere que **sientas** con el personaje; el otro, que lo **juzgues**.
 ! Dar una lista de nombres en el mimo sin decir qué hizo cada uno.
 

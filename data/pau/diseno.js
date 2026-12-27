@@ -64,7 +64,7 @@ b) (1 punto) Los dos esquemas.
 + 0.5 | Un primer esquema claro, con su nombre
 + 0.5 | Un segundo esquema, de otro tipo de ritmo
 ! Dibujar dos veces el mismo ritmo cambiando la forma. Tres círculos y tres cuadrados iguales son los dos uniformes.
-! Poner solo tres elementos. Con tres no llega a notarse el ritmo.
+! Poner solo dos o tres elementos. Con tan pocos cuesta ver el ritmo: repite más.
 
 # 2B | 1,5 | Conocimientos | Tres fases para el logotipo de un equipo
 *(2.2 del examen)* Señale y explique tres fases, ordenadas según el proceso de diseño, que tendría que seguir para diseñar el logotipo de un equipo de fútbol femenino.

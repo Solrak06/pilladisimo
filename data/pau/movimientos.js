@@ -298,7 +298,7 @@ b.2) *La casa de papel* es un ejemplo de narrativa transmedia pionera en España
 %a dib 100 56 | caja s 50 28 20 12 rojo la serie & ico a 14 12 5.4 azul tv & t 14 21.5 Berlín & flecha 40 23 21 14.6 azul :: La serie cuenta el atraco. Otra serie cuenta la vida de un personaje | ico b 86 12 5.4 verde video & t 86 21.5 documental & flecha 60 23 79 14.6 verde & ico c 14 42 5.4 ambar users & t 14 51.5 redes & flecha 40 33 21 40 ambar & ico d 86 42 5.4 lila map-pin & t 86 51.5 experiencias & flecha 60 33 79 40 lila :: Cada pieza añade algo que las demás no cuentan
 - **Qué es.** Una misma historia repartida en **varios medios**, donde cada uno aporta **algo nuevo**. ^1
 - **Qué no es.** Pasar un libro a película: eso es **adaptar**, contar lo mismo en otro sitio.
-- ***La casa de papel*:** la serie original, *Berlín* sobre uno de sus personajes, un documental sobre el fenómeno, una versión coreana y experiencias en vivo. ^1
+- ***La casa de papel*:** la serie original, *Berlín* sobre uno de sus personajes, un documental sobre el fenómeno y experiencias en vivo. La versión coreana cuenta la misma historia: es más bien una adaptación. ^1
 - **Otros universos de los mismos autores:** *El embarcadero* y *Sky Rojo*.
 + 0.5 | Una historia repartida en varios medios, con contenido nuevo en cada uno | medios/plataformas/soportes/formatos, nuevo/nueva/complementa/complementario/complementaria/amplia/expande/aporta/distinto
 + 0.3 | Las piezas de *La casa de papel* | berlin/documental/coreana/corea/redes/experiencias/videojuego

@@ -38,8 +38,8 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 : Estilo | *Jazz Modal ; Free Jazz ; Chicago Blues | 0.5
 : Músicos | *Sexteto ; Big Band | 0.5
 : Compás | *4/4 con corchea de swing ; Métrica irregular ; Ternario de subdivisión ternaria ; Binario de subdivisión ternaria | 0.5
-- **Jazz modal:** se improvisa mucho tiempo sobre **una escala**, sin apenas cambios de acorde. En el *free* no habría pulso ni escala fija.
-- **Sexteto:** trompeta, dos saxofones, piano, contrabajo y batería. Seis. Una *big band* pasa de quince. ^1
+- **Jazz modal:** se improvisa mucho tiempo sobre **una escala**, sin apenas cambios de acorde. En el *free* no hay obligación de seguir un pulso ni una escala.
+- **Sexteto:** trompeta, dos saxofones, piano, contrabajo y batería. Seis. Una *big band* ronda los quince o más. ^1
 - **4/4 con corchea de swing:** cuatro tiempos, y cada uno partido en largo y corto. ^0
 = Jazz modal · Sexteto · 4/4 con corchea de swing
 ## b)
@@ -108,7 +108,7 @@ d) (1 punto) Defina qué es el contrapunto, poniendo algún ejemplo de obra en l
 %s voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo continuo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar arriba, canto; abajo, el suelo
 > Cinco líneas: una para la definición, tres para los datos y una para el ejemplo. El ejemplo no es opcional.
 ## a)
-- **1.** **Bajo continuo:** un bajo que no para, con acordes encima. **2.** **Contrastes** de fuerte y suave, de grupo y solista. ^0
+- **1.** **Bajo continuo:** una línea de bajo que recorre toda la obra, con acordes encima. **2.** **Contrastes** de fuerte y suave, de grupo y solista. ^0
 - **3.** La **tonalidad** mayor y menor, con tensión y reposo claros. **4.** Virtuosismo y **adornos**.
 - **Ejemplos:** *Conciertos de Brandeburgo*, de Bach; *El Mesías*, de Händel.
 + 0.5 | Cuatro características | bajo/continuo, contraste/contrastes/tonalidad/ornamentacion/adornos/virtuosismo
@@ -210,7 +210,7 @@ d) (1 punto) Defina el término «polifonía» y explique los distintos tipos de
 %a dib 100 56 | curva rosa 4,16 9,10 14,14 19,8 24,13 30,9 & curva azul 4,30 9,32 14,25 19,31 24,34 30,27 & t 17 44 libre :: Cada voz lleva su propia melodía | curva rosa 37,20 42,12 47,16 52,10 56,14 & curva azul 46,34 51,26 56,30 61,24 65,28 & t 51 44 imitativa :: La segunda repite a la primera, más tarde y a otra altura | curva rosa 72,16 78,10 84,14 90,9 96,13 & curva azul 72,24 78,18 84,22 90,17 96,21 & curva verde 72,32 78,26 84,30 90,25 96,29 & t 84 44 homofónica :: Todas se mueven a la vez
 - **Polifonía:** varias **voces** suenan a la vez. Lo contrario es la **monodia**, una sola melodía.
 - **Libre:** cada voz lleva un material distinto. ^0
-- **Imitativa:** una voz repite lo que otra acaba de cantar, a otra altura. Si lo hace de principio a fin, es un **canon**. ^1
+- **Imitativa:** una voz repite lo que otra acaba de cantar, a la misma altura o a otra. Si lo hace de principio a fin, es un **canon**. ^1
 - En sentido amplio se incluye la **homofonía**: las voces van al mismo ritmo y una destaca. ^2
 + 0.4 | Varias voces a la vez | voces/melodias/lineas, vez/simultanea/simultaneas/simultaneamente/varias
 + 0.6 | Dos tipos explicados | imitativa/imitacion/canon/fuga, libre/homofonia/homofonica/homorritmia/contrapunto
@@ -253,7 +253,7 @@ c) (1 punto) *(6)* Elabore un pequeño comentario reflexionando acerca de las di
 + 0.5 | Diferencias: sin temas, sin tonalidad funcional | tema/temas/motivo/motivos/melodia, tonalidad/tonal/armonia
 + 0.5 | Semejanzas: orquesta, imitación, color impresionista | orquesta/imitacion/imitativo/contrapunto/debussy/impresionismo/renacimiento/medieval
 ! Marcar «electrónica» porque suena raro. Escucha el roce del arco y el aire de las flautas.
-! Confundir clúster con acorde. En un acorde las notas están separadas y tienen función; en un clúster, pegadas y sin función.
+! Confundir clúster con un acorde de terceras. En ese las notas van separadas; en un clúster, pegadas unas a otras.
 
 # 3 | 4 | Parte C: audición con partitura | «Che farò senza Euridice», de Gluck | mejores 4
 *(Audición 2)* Se escuchará dos veces un fragmento significativo de una obra musical. Como apoyo, se adjunta la partitura correspondiente a dicho fragmento. A continuación, responda CUATRO de las siguientes cuestiones.

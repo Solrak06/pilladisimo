@@ -80,14 +80,14 @@ c) (0,5 puntos) Explique qué es el sistema CRISPR-CAS9 y para qué sirve.
 ## a)
 - **Solo contra bacterias.** No hacen nada a los **virus** (gripe, resfriado), que no tienen pared ni ribosomas propios que atacar. ^0
 - **La automedicación crea resistencias.** Entre millones de bacterias, alguna resiste por una mutación. Si tomas antibiótico sin necesitarlo, o lo dejas antes de tiempo, mueren las sensibles y **la resistente se queda sola y se multiplica**. ^2
-- Además, las bacterias se pasan el gen de la resistencia unas a otras. El resultado son infecciones que **ningún antibiótico cura**. ^3
+- Además, las bacterias se pasan el gen de la resistencia unas a otras. El resultado son infecciones **resistentes a uno o a varios antibióticos**, muy difíciles de curar. ^3
 - También matan bacterias buenas del intestino y pueden dar alergias.
 + 0.5 | Los antibióticos actúan sobre bacterias | bacterias/bacteria/bacteriano/bacterianas
 + 0.6 | Aparecen bacterias resistentes | resistentes/resistencia/resistencias/resistente
 + 0.4 | Por qué: selección, o dejan de ser útiles en el futuro | seleccion/sobreviven/sobrevive/multiplican/multiplica/mutacion/mutaciones/futuro/eficacia/eficaces/ineficaces/funcionar/virus
 ## b)
 - Un **organismo modificado genéticamente** es aquel al que se le ha cambiado el ADN en el laboratorio, por ejemplo metiéndole un **gen de otra especie**.
-- **Dos usos:** bacterias con el gen humano de la **insulina**, que la fabrican para los diabéticos; y **maíz Bt**, que lleva un gen de una bacteria y resiste al taladro, un insecto. También el arroz dorado, con más vitamina A.
+- **Dos usos:** bacterias con el gen humano de la **insulina**, que la fabrican para los diabéticos; y **maíz Bt**, que lleva un gen de una bacteria y resiste al taladro, un insecto. También el arroz dorado, con betacaroteno, del que el cuerpo saca vitamina A.
 + 0.3 | Su ADN se ha modificado con ingeniería genética | adn/gen/genes/genoma/genetico/material
 + 0.2 | Dos ejemplos | insulina/bacterias/medicamentos/vacunas/hormona, maiz/soja/arroz/plagas/cultivos/salmon/algodon/herbicidas/herbicida/plantas
 ## c)
@@ -147,12 +147,12 @@ d) (0,6 puntos) En la imagen no están representados los organismos que reciclan
 - Luego, a quien come **solo planta**: caracol, saltamontes y musaraña. ^2
 - **La paloma** come planta y también saltamontes: es consumidora primaria y secundaria. **El sapo** come caracoles y saltamontes: consumidor secundario. ^3
 - **El halcón** se come a sapo, paloma y musaraña y nadie se lo come: arriba del todo. ^4
-= Base: planta. Encima: caracol, saltamontes, musaraña y paloma. Después: sapo. Arriba: halcón
+= Base: planta. Encima: caracol, saltamontes, musaraña y paloma. Después: sapo, y la paloma si come saltamontes. Arriba: halcón
 ## b)
 - **Productores:** planta. ^1
 - **Consumidores primarios,** herbívoros: caracol, saltamontes y musaraña, y la paloma cuando come planta. ^2
 - **Consumidores secundarios,** carnívoros: sapo, y la paloma cuando come saltamontes. ^3
-- **Consumidores terciarios** o superdepredadores: halcón. ^4
+- **Consumidores terciarios** o superdepredadores: halcón. Cuando caza una musaraña, que solo come planta, hace de secundario. ^4
 : Nivel de la planta | ~Productores/Productor/Productores primarios/Autótrofos | 0.2
 : Nivel del caracol | ~Consumidores primarios/Consumidor primario/Herbívoros/Primarios | 0.2
 : Nivel del sapo | ~Consumidores secundarios/Consumidor secundario/Secundarios/Carnívoros | 0.2
@@ -165,7 +165,7 @@ d) (0,6 puntos) En la imagen no están representados los organismos que reciclan
 : La dibujada, con esos datos, es de… | Números ; Biomasa ; *Energía | 0.1
 ## d)
 - Son los **descomponedores**. Convierten restos y cadáveres en sales minerales que la planta vuelve a tomar. ^6
-- Los hacen dos tipos de seres vivos: **bacterias** y **hongos**. ^6
+- Lo hacen dos tipos de seres vivos: **bacterias** y **hongos**. ^6
 : Nivel trófico | ~Descomponedores/Descomponedor/Desintegradores | 0.2
 : Un tipo | ~Bacterias/Hongos/Bacteria/Hongo | 0.2
 : Otro tipo | ~Hongos/Bacterias/Hongo/Bacteria | 0.2
@@ -265,7 +265,7 @@ c) (0,3 puntos) Explique qué quiere decir el autor con el «genotipo ahorrador�
 d) (0,6 puntos) Además de factores genéticos, cite tres factores que puedan contribuir a aumentar la obesidad o a disminuirla.
 ~ Salud y evolución | evolucion-salud
 %s dib 100 54 | ico a 20 16 7 verde leaf & t 20 29 pocos días con comida & ico b 50 16 7 ambar piggy-bank & t 50 29 genes que guardan & ico c 80 16 7 azul heart & t 80 29 sobrevive :: Hace cien mil años, guardar grasa salvaba la vida | ! ico a2 20 16 7 rojo store & t 20 29 comida todos los días & ico b2 50 16 7 ambar piggy-bank & t 50 29 los mismos genes & ico c2 80 16 7 rojo heart-crack & t 80 29 obesidad :: Hoy, los mismos genes guardan de más | t 50 42 el cuerpo no ha cambiado; la despensa, sí :: Genotipo ahorrador
-> Infecciosa quiere decir que la causa un **microorganismo** y que se puede contagiar. Pregúntate eso en cada caso.
+> Infecciosa quiere decir que la causa un **agente patógeno**: un virus, una bacteria, un hongo. Muchas se contagian, pero no todas: el tétanos no pasa de una persona a otra.
 ## a)
 - **No es infecciosa.** No la causa ningún **microorganismo** ni se contagia. Aparece por la suma de genes, dieta y poca actividad.
 + 0.1 | No es infecciosa | no
@@ -334,7 +334,7 @@ c) (0,2 puntos) ¿Cómo se denomina también el proceso de síntesis de proteín
 - El **ribosoma**. Tiene una subunidad grande y otra pequeña, que se cierran sobre el ARN mensajero. ^4
 : Se llama | ~Ribosoma/El ribosoma/Ribosomas/Los ribosomas | 0.5
 ## b)
-- **ARN mensajero (ARNm):** **copia** la información del ADN y la lleva del núcleo al ribosoma. ^2
+- **ARN mensajero (ARNm):** es una **copia** de la información de un gen del ADN, y la lleva del núcleo al ribosoma. ^2
 - **ARN de transferencia (ARNt):** **trae el aminoácido** que toca. Por un lado lo lleva cogido y por el otro tiene el **anticodón**, tres letras que encajan con el codón del mensajero. ^4
 - **ARN ribosómico (ARNr):** **forma parte del ribosoma**, junto con proteínas, y une los aminoácidos. ^5
 + 0.6 | ARN mensajero: lleva la información del ADN al ribosoma | mensajero/arnm, informacion/copia/adn/mensaje
@@ -434,7 +434,7 @@ d) (0,6 puntos) Defina reacción exotérmica y endotérmica y ponga un ejemplo d
 ## c)
 %a mol H2O | libres | dip
 - Es una **atracción entre moléculas**: un **hidrógeno** unido a un átomo muy electronegativo (**N, O o F**) se siente atraído por el par libre de otro N, O o F. ^2
-- No es un enlace dentro de la molécula: es más débil, pero suma mucho. Por eso el **agua** es líquida a temperatura ambiente. También $\mathrm{HF}$ y $\mathrm{NH_3}$, y las dos cadenas del ADN.
+- Casi siempre une una molécula con otra, no los átomos de una misma. Es más débil que un enlace covalente, pero suma mucho. Por eso el **agua** es líquida a temperatura ambiente. También $\mathrm{HF}$ y $\mathrm{NH_3}$, y las dos cadenas del ADN.
 + 0.5 | Atracción entre un H unido a N, O o F y otro átomo de N, O o F | hidrogeno, electronegativo/electronegativos/oxigeno/fluor/nitrogeno/n/o/f, fuerza/atraccion/interaccion/intermolecular/une/union
 + 0.2 | Un ejemplo | agua/h2o/hf/nh3/amoniaco/adn/etanol/alcohol
 ## d)
@@ -463,7 +463,7 @@ d) (1,2 puntos) Calcule el calor necesario para que 0,5 L de CO₂ pasen de 25 �
 - **Al calentar** vas hacia la derecha. En A, de sólido a líquido: **fusión**. En B, de líquido a gas: **ebullición** o vaporización. ^2
 - **Al enfriar** vas hacia la izquierda. En B, de gas a líquido: **condensación** o licuefacción. En A, de líquido a sólido: **solidificación**. ^3
 : A, al calentar | ~Fusión | 0.1
-: B, al calentar | ~Ebullición/Vaporización/Evaporación | 0.1
+: B, al calentar | ~Ebullición/Vaporización | 0.1
 : A, al enfriar | ~Solidificación/Congelación | 0.1
 : B, al enfriar | ~Condensación/Licuefacción/Licuación | 0.1
 ## c)
@@ -528,7 +528,7 @@ d) (1 punto) Indique qué técnica emplearía para obtener múltiples copias de 
 - **4: un péptido**, el principio de una **proteína**: tres aminoácidos unidos, metionina, isoleucina y serina. ^4
 : Molécula 1 | ADN/DNA/acido desoxirribonucleico | 0.2
 : Molécula 3 | ARN mensajero/ARNm/ARN/mRNA | 0.2
-: Molécula 4 | peptido/proteina/polipeptido/cadena de aminoacidos/aminoacidos | 0.2
+: Molécula 4 | peptido/proteina/polipeptido/cadena de aminoacidos/oligopeptido | 0.2
 ## b)
 - **Transcripción.** Se copia un gen en forma de **ARN**, usando de molde **una** de las dos hebras del ADN. La enzima que lo hace es la ARN polimerasa. ^1
 - En una célula eucariota ocurre en el **núcleo**. También en las mitocondrias y los cloroplastos, que tienen su propio ADN.
@@ -619,7 +619,7 @@ c) (0,9 puntos) Cite los tres tipos de enlaces químicos que existen, explique b
 - **Z:** el **número atómico**, los protones. Dice qué elemento es.
 - **A:** el **número másico**, protones más neutrones.
 : X es el | simbolo/simbolo quimico/elemento | 0.2
-: A es el número | masico/numero masico/protones mas neutrones/masa | 0.2
+: A es el número | masico/numero masico/protones mas neutrones/numero de masa/numero de nucleones | 0.2
 : Z es el número | atomico/numero atomico/protones/numero de protones | 0.2
 ## b)
 - $Z=10$: diez protones y, si es neutro, diez electrones. $1s^2\,2s^2\,2p^6$. ^2
@@ -634,7 +634,7 @@ c) (0,9 puntos) Cite los tres tipos de enlaces químicos que existen, explique b
 - **Covalente.** Dos no metales **comparten** pares de electrones. $\mathrm{Cl_2}$, $\mathrm{H_2O}$, $\mathrm{CH_4}$. ^2
 - **Metálico.** Los átomos de un metal ponen en común sus electrones, que se mueven **libres** por toda la red. $\mathrm{Fe}$, $\mathrm{Cu}$. ^3
 + 0.3 | Iónico, con ejemplo | ionico, cede/ceden/transferencia/iones/atraen/atraccion, nacl/sal/kbr/kcl/cloruro
-+ 0.3 | Covalente, con ejemplo | covalente, comparten/compartir/comparte/comparticion, agua/h2o/ch4/o2/cl2/metano/co2/h2
++ 0.3 | Covalente, con ejemplo | covalente, comparten/compartir/comparte/comparticion, agua/h2o/ch4/metano/co2/nh3/amoniaco/hcl/glucosa
 + 0.3 | Metálico, con ejemplo | metalico, libres/nube/mar/red/deslocalizados, hierro/fe/cobre/cu/oro/aluminio/plata/mg
 ! Escribir $1s^2\,2s^2\,2p^8$. En un subnivel $p$ caben seis: en total, 10 electrones.
 

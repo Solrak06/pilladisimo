@@ -14,6 +14,7 @@ c) (0,5 puntos) Après la Révolution, la tour et son entourage sont devenus des
 > Cada afirmación cambia las palabras del texto. Busca la **fecha** o el **nombre propio**: eso no lo pueden cambiar.
 ## a)
 - *Vestige* es lo que queda de algo. La torre es lo único que queda de la iglesia, documentada desde el siglo XII. ^1
+- **Ojo:** la torre de hoy se empezó en 1509. El documento de corrección da la frase por verdadera: la fecha del siglo XII es la de la iglesia.
 - **Vrai.** *«La tour Saint-Jacques est l'unique vestige de l'église Saint-Jacques-de-la-Boucherie, un édifice dont l'existence est attestée dès le XIIe siècle.»*
 + 0.5 | Vrai, con la frase que empieza por «La tour Saint-Jacques est l'unique vestige» | vrai, unique vestige
 ## b)

@@ -125,7 +125,7 @@ e) (1 punto) Autoficción.
 > Medio punto es la definición y medio, el ejemplo **explicado**. Citar un título y ya no es explicar.
 ## a)
 - **Definición:** forma de teatro creada por **Valle-Inclán** en 1920. Deforma la realidad, mezcla lo trágico y lo grotesco, y trata a los personajes como muñecos o animales para criticar a España. ^1
-- **Ejemplo:** *Luces de bohemia*. Max Estrella, poeta ciego, lo explica junto a los espejos del callejón del Gato: los héroes clásicos, en un espejo cóncavo, dan el esperpento. ^1
+- **Ejemplo:** *Luces de bohemia*. Max Estrella, poeta ciego, lo explica poco antes de morir, a la puerta de su casa, con los espejos del callejón del Gato: los héroes clásicos, en un espejo cóncavo, dan el esperpento. ^1
 + 0.5 | Deformación grotesca y crítica de la realidad | deforma/deformacion/deformada/grotesco/grotesca, realidad/critica/españa/sociedad
 + 0.5 | Ejemplo explicado | luces/bohemia/estrella/espejos/espejo/concavo/martes
 ## b)
@@ -292,7 +292,7 @@ f) (0,7 puntos) Tradición en la que se inscribe e interés actual.
 + 0.2 | El conflicto de la obra: el secreto de Nora y la vida que finge | secreto/deuda/prestamo/firma/finge/fingir/apariencia/apariencias/falsa/mentira
 + 0.2 | La escena: el juego y la amenaza que entra | krogstad, amenaza/juego/tension/contraste/irrumpe/irrupcion/interrumpe
 ## d)
-- **Nora.** Cariñosa, divertida y un poco **niña**: juega, baila y se esconde bajo la mesa. Llama a sus hijos «muñequitos», igual que su marido la trata a ella. Se le escapa la inquietud con los paquetes, donde hay «una cosa mala». ^3
+- **Nora.** Cariñosa, divertida y un poco **niña**: juega, baila y se esconde bajo la mesa. Llama a sus hijos «muñequitos», igual que su marido la trata a ella. Para que Iván no descubra los regalos, bromea con que en los paquetes hay «una cosa mala». ^3
 - **Los niños.** Casi un **ruido de fondo**. No leemos lo que dicen, solo lo que ella contesta. Sirven para mostrar a Nora como madre.
 - **Mariana,** la niñera, apenas pasa: Nora quiere hacerlo todo ella.
 - **Krogstad.** No dice nada. Le basta con aparecer: es el **antagonista**. ^4

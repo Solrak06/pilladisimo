@@ -745,7 +745,7 @@ pre: Un poeta de ciudad sueña con una casa en el campo, sin prisas. ¿Qué tóp
 - Es la gran mina de la pintura y la escultura europeas.
 ! Traducir *carpe diem* como «haz locuras»: es aprovechar el día y no aplazar la vida.
 parejas: Tópicos latinos | carpe diem = aprovecha el día ; tempus fugit = el tiempo huye ; beatus ille = feliz quien vive en el campo ; locus amoenus = el lugar ideal ; aurea mediocritas = el justo medio
-escribe: Explica la obra de Catulo, Horacio y Ovidio. | Catulo: amor y odio por Lesbia, tono personal ; Horacio: *Odas*, el *carpe diem* y el *beatus ille* ; Ovidio: *Metamorfosis*, mitos de transformaciones, y *Arte de amar* ; Sus tópicos llegan a Garcilaso y a Góngora
+escribe: Explica la obra de Catulo, Horacio y Ovidio. | Catulo: amor y odio por Lesbia, tono personal ; Horacio: *Odas*, con el *carpe diem*, y *Epodos*, con el *beatus ille* ; Ovidio: *Metamorfosis*, mitos de transformaciones, y *Arte de amar* ; Sus tópicos llegan a Garcilaso y a Góngora
 * Un poema invita a disfrutar de la juventud antes de que pase. ¿Qué tópico es? | carpe diem => Aprovecha el día. | beatus ille => Es el elogio de la vida retirada. | locus amoenus => Es la descripción de un lugar ideal.
 * La ninfa de esta escultura se convierte en árbol. ¿De qué obra sale la historia? | De las *Metamorfosis* => De Ovidio: Apolo y Dafne. | De las *Catilinarias* => Son discursos políticos. | De los *Anales* => Son historia, de Tácito.
 ver: obra dafne ^0

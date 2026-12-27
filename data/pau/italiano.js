@@ -92,7 +92,7 @@ b) (0,5 puntos) Uno degli obiettivi del governo italiano è bilanciare la protez
 ~ I contrari | lessico forme
 %s dib 100 56 | t 26 8 alcuni & flecha 38 8 60 8 rojo & t 76 8 nessuno | t 26 20 migliori & flecha 38 20 60 20 rojo & t 76 20 peggiori | t 26 32 salute & flecha 38 32 60 32 rojo & t 76 32 malattia | t 26 44 diminuito & flecha 38 44 60 44 rojo & t 76 44 aumentato
 > Conserva la **forma**: el contrario de un participio es otro participio, y el de un adjetivo plural, otro plural. *Alcuni* es la excepción: *nessuno* solo va en singular.
-: alcuni | nessuno/nessuna/tutti/molti | 0.5
+: alcuni | nessuno/tutti | 0.5
 : migliori | peggiori | 0.5
 : salute | malattia/infermità | 0.5
 : diminuito | aumentato/cresciuto/salito | 0.5
@@ -155,7 +155,7 @@ Riassumere in poche parole il contenuto del testo (100 parole circa).
 + 0.5 | Orden claro y unas cien palabras
 + 1 | Gramática, ortografía y palabras precisas, con frases tuyas
 ! Escribir *secondo me*. Aquí se dice ***secondo l'autore***: la opinión es suya.
-! Copiar *cannibalizzazione algoritmica*. Si no sabrías explicarlo, no lo pongas.
+! Copiar *cannibalizzazione algoritmica*. Si no sabes explicarlo, no lo pongas.
 
 # 2 | 1 | Leggere | Vero o falso
 | […] un fenomeno di cannibalizzazione algoritmica, che avviene sotto gli occhi di tutti e che pochissimi riescono a decodificare nella sua reale ferocia. […] È necessario tornare a interrogare le fonti, aprire almeno due o tre portali diversi per ogni notizia rilevante e cercare ostinatamente la data e gli autori originali di ogni dato. […]

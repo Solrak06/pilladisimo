@@ -50,7 +50,7 @@ Se realizará en el papel Ingres de 50 x 70 cm facilitado por la universidad, co
 - **Ejes y medidas, 10 minutos.** Brazo estirado y lápiz: ¿cuántas manzanas mide la botella? Marca el eje de cada objeto y comprueba qué queda debajo de qué. ^1
 - **Formas simples, 10 minutos.** Cilindros, esferas y prismas, con línea suave. Aún se borra. ^2
 - **Contorno.** Afina los bordes y quita las líneas de construcción. ^3
-- **Luz.** Elige de dónde viene y no la cambies. Entorna los ojos y separa **tres valores**: luz, medio y sombra. Mancha primero todas las sombras a la vez, también las del suelo. ^4
+- **Luz.** Mira de dónde viene en el modelo y no la cambies. Entorna los ojos y separa **tres valores**: luz, medio y sombra. Mancha primero todas las sombras a la vez, también las del suelo. ^4
 - **Remate, 10 minutos.** Los negros más intensos, donde el objeto toca la mesa. Las luces más altas se sacan con la goma. ^5
 - **Tiempo:** unos 60 minutos. Aléjate dos metros cada diez.
 + 1 | Encuadre: el conjunto está bien colocado en el papel
@@ -91,7 +91,7 @@ Se realizará en el papel A4 facilitado por la universidad, con materiales de t�
 %e dib 100 56 | poli #e9e2d2 6,32 94,32 94,50 6,50 & poli #c98a4a 14,24 28,28 28,45 14,40 & poli #a56a35 28,28 40,23 40,39 28,45 & poli #e3b07a 14,24 26,20 40,23 28,28 & forma #b9c24a 53,18 57,24 61,32 61,40 53,45 45,40 45,32 49,24 & linea 53 18 55 13 #5a3b22 & +bola b 78 31 8 #cfe0ee & +poli #8b91a1 75,38 81,38 81,45 75,45 & +linea 74.6 40 81.4 40 #5b6070 & +linea 74.6 42.6 81.4 42.6 #5b6070 & +curva #55525f 76,38 76,32 78,29 80,32 80,38
 ~ Interpretar a la manera de un estilo | interpretar-modelo dibujo-historia dibujo-abstracto boceto-final
 %s dib 100 56 | poli #e9e2d2 6,32 94,32 94,50 6,50 & poli #c98a4a 14,24 28,28 28,45 14,40 & poli #a56a35 28,28 40,23 40,39 28,45 & poli #e3b07a 14,24 26,20 40,23 28,28 & forma #b9c24a 53,18 57,24 61,32 61,40 53,45 45,40 45,32 49,24 & linea 53 18 55 13 #5a3b22 & +bola b 78 31 8 #cfe0ee & +poli #8b91a1 75,38 81,38 81,45 75,45 & +linea 74.6 40 81.4 40 #5b6070 & +linea 74.6 42.6 81.4 42.6 #5b6070 & +curva #55525f 76,38 76,32 78,29 80,32 80,38 :: El modelo: madera, fruta y vidrio | ! poli #cfd8ea 6,6 94,6 94,50 6,50 & poli #d9b26a 6,40 94,40 94,50 6,50 & +forma #b9c24a 58,9 66,18 74,28 74,38 58,43 42,38 42,28 50,18 & +poli #5a3b22 54,43 54,33 62,33 62,43 & +poli #c98a4a 20,40 26,40 26,45 20,45 & +fig p 33 42 9 tinta persona & t 50 54 1 · otra escala :: La pera, del tamaño de una casa | ! poli #f8f2e4 6,6 94,6 94,50 6,50 & +linea 50 6 50 13 #1b1b1f & +poli #8b91a1 47,13 53,13 53,20 47,20 & +linea 46.6 15 53.4 15 #5b6070 & +linea 46.6 17.6 53.4 17.6 #5b6070 & +forma #f0d35a 50,19 55,26 60,33 59,41 50,46 41,41 40,33 45,26 & +curva #55525f 48,20 47,32 50,28 53,32 52,20 & t 50 54 2 · dos en uno :: Media bombilla, media pera | ! poli #9fb6da 6,6 94,6 94,50 6,50 & poli #2f4a72 6,42 94,42 94,50 6,50 & +poli #c98a4a 38,16 52,20 52,37 38,32 & +poli #a56a35 52,20 64,15 64,31 52,37 & +poli #e3b07a 38,16 50,12 64,15 52,20 & +poli #9fb6da 41,21 48,23 48,31 41,29 & +forma #ffffff 41.5,28 43,25.5 45,26 47,27 48,29.5 45,29.6 & +poli #22365a 40,45 62,45 66,47 36,47 & t 50 54 3 · otro sitio :: El cubo pesa, y sin embargo flota
-> Surrealismo no es «dibujar raro». Es dibujar cosas **reales y bien hechas** en una situación **imposible**, como en un sueño.
+> Surrealismo no es «dibujar raro». Con un modelo delante, lo que mejor funciona es dibujar cosas **reales y bien hechas** en una situación **imposible**, como en un sueño.
 - **Mira los tres objetos y pregunta:** ¿qué pasaría si uno fuera enorme?, ¿y si dos fueran el mismo?, ¿y si estuviera donde no puede? ^0
 - **Cambiar la escala.** La pera, tan grande que se vive dentro. Basta una puerta y una persona pequeña. ^1
 - **Fundir dos objetos.** Se parecen en la forma: la pera entra en la rosca de la bombilla. Es la transformación más fácil de justificar. ^2
@@ -136,7 +136,7 @@ Se realizará en el papel Ingres de 50 x 70 cm facilitado por la universidad, co
 > Un dibujo analítico **mide**. Antes de la primera sombra, los tres objetos tienen que estar en su sitio y a su tamaño.
 - **Encuadre, 5 minutos.** El conjunto es más ancho que alto: papel en horizontal. Una caja y aire alrededor. ^0
 - **Ejes y horizontales, 10 minutos.** Con el lápiz estirado, mira qué queda a la misma altura. Aquí, la base de la pera y la de la bombilla. ^1
-- **Tres valores, 15 minutos.** Decide de dónde viene la luz: arriba a la izquierda. El cubo te da la escala entera, porque sus tres caras son **claro, medio y oscuro**. ^2
+- **Tres valores, 15 minutos.** Mira de dónde viene la luz: aquí, de arriba a la izquierda. El cubo te da la escala entera, porque sus tres caras son **claro, medio y oscuro**. ^2
 - **Sombras, 15 minutos.** La **propia** está en el objeto; la **arrojada**, en la mesa. Todas caen hacia la derecha. ^3
 - **Acentos, 10 minutos.** Lo más negro, en la línea donde se apoyan. El brillo del vidrio se saca con la goma. ^4
 - **El fondo también lleva valor.** Un gris suave detrás de la bombilla hace que el vidrio se vea.
