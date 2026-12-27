@@ -37,6 +37,8 @@
     const T = H.T, C = H.CALC, es = (x, d = 2) => H.es(x, d), tn = (x, d = 4) => C.num(x, d), q = q0.replace(/[′’´`]/g, "'"), hay = re => re.test(n), sale = (l, pie, fuentes) => ({ h: (typeof l === 'string' ? l : ol(l)) + (pie ? p(pie) : ''), fuentes });
     const pc = x => `${es(100 * x, 2)}\u00a0%`, fr = x => { const f = fra(x); return !f ? pc(x) : f[1] === 1 ? (f[0] ? 'todos' : 'ninguno') : `${f[0]}/${f[1]}`; }, fp = x => { const f = fra(x); return x === 0 ? '0' : x === 1 ? '100 %' : f ? `${f[0]}/${f[1]} (${pc(x)})` : pc(x); }, ent = x => String(Math.round(x)).replace(/\B(?=(\d{3})+$)/g, x >= 1e4 ? ' ' : '');
     let m;
+    // «cruce de dos heterocigóticos», sin letras: se le ponen
+    if ((m = n.match(/\b(?:cruc\w*|cruz\w*|autofecunda\w*) .{0,12}\b(?:dos (?:\w+ ){0,3}?|entre )(heterocigo\w+|dihibrid\w+)(.*)$/)) && !/ y /.test(m[2]) && !/[A-Z][a-z]\b.*\bx\b/.test(q) && !hay(/homocigo|recesiv|dominan|grupo|dalton|hemofil|color|ligad|flor|semilla|pelo|ojos/)) { const d = /dihibr/.test(m[1]) || hay(/dos (?:caracteres|genes|pares)|ambos caracteres|doble/), z = d ? 'cruce AaBb x AaBb' : 'cruce Aa x Aa', r = responde(z, z.toLowerCase(), H); if (r) return r; }
 
     /* ---- una secuencia: complementaria, ARN mensajero, proteína y mutaciones ---- */
     if ((m = q.toUpperCase().replace(/[-–]/g, ' ').match(/(?:^|[\s:'«"(35])([35]?'?\s*)((?:[ACGTU]{3}\s*)+[ACGTU]{0,2})\s*([35]?'?)(?=[\s?.,;:)»"]|$)/)) && m[2].replace(/\s/g, '').length >= 6 && /[ACGTU]{3}/.test(q.toUpperCase()) && (/[ACGTU]{5,}/.test(q) || /[ACGTU]{3}[ -][ACGTU]{3}/.test(q) || hay(/transcri|traduc|secuencia|complementari|molde|arn|adn/))) {

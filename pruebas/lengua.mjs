@@ -53,6 +53,59 @@ analiza guernica => -`.trim().split('\n')) {
 }
 // clase de palabra, pronombres átonos y tipo de oración; «qué es un adjetivo» no pregunta por la palabra «que»
 for (const [q, r] of [['qué clase de palabra es rápidamente', /adverbio/], ['que es pronombre o conjunción', /relativo/], ['qué clase de palabra es que', /relativo/], ['que es un adjetivo', null], ['qué es un adverbio', null], ['cuál es un pronombre', null]]) { n++; const a = L.responde(q, norm(q), {}); if (!r ? a : !(a && r.test(a.h))) di(q, '→', a ? llano(a.h).slice(0, 140) : 'nada'); }
+// qué valor tiene «se»: cada frase, preguntada de tres maneras
+for (const l of `Se venden pisos|pasiva refleja
+Se vende piso|pasiva refleja
+se alquilan habitaciones|pasiva refleja
+Se vive bien aquí|impersonal
+Se busca a los culpables|impersonal
+Se recibió al embajador|impersonal
+Se lo di a Ana|vale por
+Ana se peina|reflexivo.*complemento directo
+Ana se lava las manos|reflexivo.*complemento indirecto
+ana y luis se escriben|recíproco
+Ana y Luis se quieren|recíproco
+Los hermanos se abrazaron|recíproco
+Ana se arrepintió|parte del verbo
+Juan se quejó del ruido|parte del verbo
+El niño se durmió en el sofá|parte del verbo
+Se cayó el vaso|parte del verbo
+Pedro se fue a Madrid|parte del verbo
+Juan se comió la tarta|énfasis
+Se dice que va a llover|pasiva refleja
+Se han vendido todas las entradas|pasiva refleja
+Se ha aprobado la ley|pasiva refleja
+Se están construyendo viviendas|pasiva refleja
+Se puede ver el mar desde aquí|pasiva refleja
+Se trabaja mucho en esta empresa|impersonal
+Se habla de ti|impersonal
+En esta casa se come bien|impersonal
+El libro se publicó en 1605|pasiva refleja
+Las casas se construyeron en 1900|pasiva refleja
+Se rompió el jarrón|voz media
+Se vende pisos|impersonal
+Se necesitan camareros|pasiva refleja
+Se le dio un premio|pasiva refleja
+María se compró un coche|reflexivo.*indirecto
+Aquí se respira tranquilidad|pasiva refleja
+Se me cayeron las llaves|parte del verbo
+No se permite fumar|infinitivo
+Los alumnos se levantan temprano|parte del verbo
+Se fue la luz|parte del verbo
+Mis padres se conocieron en 1990|recíproco
+Se llegó a un acuerdo|impersonal
+La puerta se abrió|voz media
+En Suiza se hablan cuatro lenguas|pasiva refleja
+En España se cena tarde|impersonal
+Ayer se inauguró el museo|pasiva refleja
+Se tarda dos horas|impersonal
+Se convocaron elecciones|pasiva refleja
+El perro se rasca|reflexivo
+Ellos se saludaron|recíproco
+Marta se puso el abrigo|reflexivo.*indirecto
+Se está muy bien aquí|impersonal
+Se avisó a la policía|impersonal
+Juan se afeita|reflexivo`.split('\n')) { const [f, r] = l.split('|'); for (const q of [`qué tipo de se hay en «${f}»`, `que valor tiene el se en ${f}`, `en ${f} que tipo de se es`]) { n++; const a = L.responde(q, norm(q), {}), h = a ? llano(a.h) : 'nada'; if (!new RegExp(r, 's').test(h)) di(q, '→', h.slice(0, 160)); } }
 // cada palabra de la lista: las piezas juntas dan la palabra, una parasintética trae su prueba y ninguna sale rota
 const CAT = new Set(['n', 'a', 'v', 'd']), vistas = new Set(); for (const w of L.PAL) {
   n++; const p = L.junta(w.p); if (vistas.has(p)) di('repetida', p); vistas.add(p); if (!CAT.has(w.k) || !/^[DPCQSRAF]$/.test(w.pr) || !w.d) di('mal escrita', p); if (/[PQ]/.test(w.pr) && !w.x) di('sin su prueba', p); if (w.pr === 'P' && !w.p.some(z => z[1] === '<')) di('parasintética sin prefijo', p); if (w.pr === 'D' && !/ > /.test(w.d)) di('derivada sin su origen', p); if (w.pr === 'D' && norm(w.d.split(' > ').pop()).replace(/\*/g, '') !== norm(p)) di('el origen no acaba en la palabra', p, w.d); const a = L.analiza(p), h = llano(a.h); if (/undefined|null|NaN|\*|\s[.,;]|\. \./.test(h)) di('texto roto', p, h);

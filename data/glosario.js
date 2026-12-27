@@ -229,7 +229,8 @@ Juan Goytisolo; Señas de identidad | novela-experimental | Novelista barceloné
 Últimas tardes con Teresa | novela-experimental | Novela de Juan Marsé (1966). El Pijoaparte, un ladrón de motos de un barrio pobre de Barcelona, y Teresa, una universitaria rica que lo toma por un obrero revolucionario.
 Juan Marsé | novela-experimental | Novelista de Barcelona (1933-2020). *Últimas tardes con Teresa* (1966) enfrenta a un ladrón de motos de barrio con una universitaria rica.
 novela experimental; renovación experimental | novela-experimental | La de los años sesenta y setenta que cambia la forma: varios narradores, saltos en el tiempo, monólogo interior. Empieza con *Tiempo de silencio* (1962).
-Eduardo Mendoza; La verdad sobre el caso Savolta; Antonio Muñoz Molina; Muñoz Molina; Javier Marías; Almudena Grandes; Rosa Montero | novela-hoy | **Mendoza**: *La verdad sobre el caso Savolta* (1975) devuelve el gusto por contar. **Muñoz Molina**: *El jinete polaco*. **Marías**: *Corazón tan blanco* (1992), frases largas que dudan. **Almudena Grandes**: la posguerra, en los *Episodios de una guerra interminable*.
+Eduardo Mendoza; La verdad sobre el caso Savolta; Antonio Muñoz Molina; Muñoz Molina; Javier Marías; Almudena Grandes | novela-hoy | **Mendoza**: *La verdad sobre el caso Savolta* (1975) devuelve el gusto por contar. **Muñoz Molina**: *El jinete polaco*. **Marías**: *Corazón tan blanco* (1992), frases largas que dudan. **Almudena Grandes**: la posguerra, en los *Episodios de una guerra interminable*.
+Rosa Montero | novela-hoy | Periodista y novelista madrileña, nacida en 1951. Sus personajes buscan su sitio en un mundo que no entienden: *La hija del caníbal* (1997), *La loca de la casa* (2003), a medias entre la memoria y la novela.
 Corazón tan blanco | novela-hoy | Novela de **Javier Marías**, de 1992. Un hombre recién casado va descubriendo, casi sin querer, el secreto de su padre. Frases largas que dudan y vuelven.
 novela actual | novela-hoy | La que se escribe desde 1975. Vuelve a contar historias, con géneros muy distintos: policiaca, histórica, de memoria o íntima.
 Blas de Otero | poesia-posguerra | Poeta bilbaíno (1916-1979). Va de la angustia ante Dios (*Ángel fieramente humano*, 1950) a la poesía social, escrita para «la inmensa mayoría»: *Pido la paz y la palabra* (1955).
@@ -244,7 +245,9 @@ Jaime Gil de Biedma | poesia-posguerra | Poeta barcelonés de los 50 (1929-1990)
 Gloria Fuertes | poesia-posguerra | Poeta madrileña (1917-1998), de tono directo, humor y compromiso con quien sufre. También escribió mucho para niños.
 José Ángel Valente | poesia-posguerra | Poeta de la generación del 50 (1929-2000). Empieza en lo social y acaba en una poesía breve, casi mística, que busca lo que no se puede decir.
 generación del 50 | poesia-posguerra | Poetas que empiezan en los cincuenta y convierten su vida diaria en poema, con ironía y tono de conversación: Gil de Biedma, Ángel González, Claudio Rodríguez, Valente.
-novísimos; los novísimos; Leopoldo María Panero; culturalismo; poesía de la experiencia; Luis García Montero; Ana Rossetti; poesía actual | poesia-posguerra | **Novísimos**: la antología de Castellet (1970); cine, cultura y lenguaje raro. **Gimferrer**, *Arde el mar*. **Poesía de la experiencia**, desde los ochenta: hablar claro de la vida corriente; **García Montero**, *Habitaciones separadas*.
+novísimos; los novísimos; culturalismo; poesía de la experiencia; Luis García Montero; poesía actual | poesia-posguerra | **Novísimos**: la antología de Castellet (1970); cine, cultura y lenguaje raro. **Gimferrer**, *Arde el mar*. **Poesía de la experiencia**, desde los ochenta: hablar claro de la vida corriente; **García Montero**, *Habitaciones separadas*.
+Leopoldo María Panero | poesia-posguerra | Poeta madrileño nacido en 1948, el más extremo de los **novísimos**: *Así se fundó Carnaby Street* (1970). Escribe de la locura, la muerte y el fracaso, y vivió muchos años en hospitales psiquiátricos.
+Ana Rossetti | poesia-posguerra | Poeta de San Fernando (Cádiz), nacida en 1950. *Los devaneos de Erato* (1980) pone el deseo en boca de una mujer, con un lenguaje rico y sensual.
 Pere Gimferrer; Gimferrer | poesia-posguerra | Poeta de Barcelona, nacido en 1945, el más conocido de los novísimos. *Arde el mar* (1966) llena el poema de cine, arte y ciudades lejanas. Después escribió también en catalán.
 Federico García Lorca; García Lorca; Lorca; Romancero gitano; Poeta en Nueva York; Bodas de sangre; Yerma | lit-teatro-xx | Poeta y dramaturgo granadino (1898-1936). En poesía une lo popular y la vanguardia: *Romancero gitano* (1928) y *Poeta en Nueva York*. En teatro enfrenta el deseo y la autoridad: *Bodas de sangre*, *Yerma* y *La casa de Bernarda Alba*. Lo asesinaron al empezar la guerra.
 La casa de Bernarda Alba; Bernarda Alba | lit-teatro-xx | Drama de Lorca, de 1936, que se estrenó en Buenos Aires en 1945. Bernarda impone ocho años de luto a sus cinco hijas; Adela, la menor, se rebela y acaba muerta. La primera y la última palabra de Bernarda es «Silencio».
@@ -287,6 +290,7 @@ gradación | generacion-27 | Enumerar en escalera, de menos a más o al revés: 
 enumeración | generacion-27 | Nombrar varias cosas seguidas de la misma clase: «hombres, mujeres, viejos y niños».
 pleonasmo | generacion-27 | Añadir palabras que no hacen falta para dar fuerza: «lo vi con mis propios ojos».
 apóstrofe; calambur; juego de palabras; dilogía | generacion-27 | **Apóstrofe**: hablarle a alguien o a algo («¡Oh, muerte!»). **Pregunta retórica**: no espera respuesta. **Calambur**: juntar sílabas de otra manera (*es conde / esconde*). **Paronomasia**: palabras casi iguales. **Dilogía**: una palabra con dos sentidos a la vez.
+silepsis; zeugma | generacion-27 | **Silepsis**: usar una sola vez una palabra con dos sentidos, el propio y el figurado: «más dura que mármol a mis quejas», de Garcilaso, dura como la piedra y dura con quien la quiere. **Zeugma**: no repetir una palabra que ya ha salido, como en «Ana pidió café; Luis, té».
 paronomasia | generacion-27 | Juntar palabras que suenan casi igual y significan cosas distintas: *vendado y vendido*.
 pregunta retórica; interrogación retórica | generacion-27 | Una pregunta que no espera respuesta, porque ya la lleva dentro: «¿Quién no ha tenido miedo alguna vez?».
 exclamación retórica | generacion-27 | Expresar un sentimiento fuerte con signos de exclamación, sin esperar respuesta.
@@ -593,7 +597,8 @@ Somatén; Directorio Civil | primo-de-rivera | Piezas de la dictadura de Primo d
 Unión Patriótica | primo-de-rivera | El partido que creó Primo de Rivera para apoyar su dictadura. Fue, de hecho, el partido único.
 Manuel Azaña; Azaña | segunda-republica | **Azaña** (1880-1940), escritor y político de Acción Republicana: presidente del Gobierno en el bienio reformista y de la República desde mayo de 1936; murió en el exilio. **Alcalá-Zamora**, católico y moderado, fue el primer presidente de la República, hasta 1936.
 Niceto Alcalá-Zamora; Alcalá-Zamora | segunda-republica | Republicano católico y moderado (1877-1949), antes monárquico. Presidió la República de diciembre de 1931 a abril de 1936, cuando las Cortes lo destituyeron. Lo sustituyó Azaña.
-Margarita Nelken; voto femenino | reformas-republica | **Clara Campoamor**, del Partido Radical, ganó el debate del 1 de octubre de 1931: las mujeres votan. **Victoria Kent**, también diputada, pedía aplazarlo por miedo a que votaran a la derecha. Se votó por primera vez en 1933.
+Margarita Nelken | reformas-republica | Escritora y diputada socialista por Badajoz en las tres Cortes de la República (1894-1968). Estudió la vida de las obreras y campesinas, y creía, como Victoria Kent, que el voto de la mujer llegaba demasiado pronto. En la guerra pasó al PCE y murió exiliada en México.
+voto femenino | reformas-republica | **Clara Campoamor**, del Partido Radical, ganó el debate del 1 de octubre de 1931: las mujeres votan. **Victoria Kent**, también diputada, pedía aplazarlo por miedo a que votaran a la derecha. Se votó por primera vez en 1933.
 Victoria Kent | reformas-republica | Abogada y diputada en 1931, primera directora general de Prisiones. Pidió aplazar el voto femenino por miedo a que favoreciera a la derecha; **Clara Campoamor** defendió lo contrario y ganó.
 bienio radical-cedista; bienio conservador; bienio negro | bienio-frente-popular | De finales de 1933 a febrero de 1936. **Lerroux**, del Partido Radical, gobierna con el apoyo de la CEDA de **Gil Robles**, y se frenan las reformas. Revolución de octubre de 1934 y escándalo del estraperlo.
 Lerroux; Alejandro Lerroux | bienio-frente-popular | Jefe del Partido Radical. Presidió varios gobiernos entre 1933 y 1935 con el apoyo de la CEDA. Lo hundió el escándalo del estraperlo.
@@ -608,7 +613,9 @@ POUM; hechos de mayo de 1937; sucesos de mayo de 1937 | retaguardias | **POUM**:
 Andreu Nin | retaguardias | Dirigente del **POUM**, un partido marxista contrario a Stalin. Tras los hechos de mayo de 1937 en Barcelona lo detuvieron, y unos agentes soviéticos lo mataron.
 Decreto de Unificación; Fuero del Trabajo | retaguardias | **Decreto de Unificación** (abril de 1937): Franco junta a falangistas y carlistas en un partido único. **Fuero del Trabajo** (1938): prohíbe huelgas y sindicatos libres.
 batalla de Madrid; batalla de Teruel; batalla del Jarama; batalla de Guadalajara | fases-guerra | **Madrid** resiste (invierno de 1936), con el **Jarama** y **Guadalajara** alrededor. **Teruel** (invierno de 1937-38), ida y vuelta. El **Ebro**, de julio a noviembre de 1938, la más larga: la República queda sin fuerzas.
-Ley de Responsabilidades Políticas; represión franquista; Causa General; Valle de los Caídos | franquismo | La ley de febrero de 1939 que castigaba haber apoyado a la República desde 1934. Con otras, como la de represión de la masonería y el comunismo, dio base a fusilamientos, cárcel, multas y despidos.
+Ley de Responsabilidades Políticas; represión franquista | franquismo | La ley de febrero de 1939 que castigaba haber apoyado a la República desde 1934. Con otras, como la de represión de la masonería y el comunismo, dio base a fusilamientos, cárcel, multas y despidos.
+Causa General | franquismo | La investigación que abrió el franquismo en 1940 para reunir los crímenes cometidos en la zona republicana. Sirvió para acusar a los vencidos; los crímenes de su propio bando no se investigaron.
+Valle de los Caídos; Valle de Cuelgamuros; Cuelgamuros | franquismo | La basílica con una cruz enorme que Franco mandó levantar en la sierra de Madrid entre 1940 y 1959, en parte con presos republicanos. Guarda más de 33 000 muertos de los dos bandos. Franco estuvo enterrado allí hasta 2019; desde 2022 se llama **Cuelgamuros**.
 Leyes Fundamentales del franquismo; Ley Orgánica del Estado; Ley de Sucesión; Fuero de los Españoles; Cortes franquistas | franquismo | Las siete leyes que hacían de constitución sin serlo: **Fuero del Trabajo**, **Ley de Cortes**, **Fuero de los Españoles**, **Ley de Referéndum**, **Ley de Sucesión** (1947, España es un reino sin rey), **Principios del Movimiento** y **Ley Orgánica del Estado** (1967).
 democracia orgánica; familias del régimen | franquismo | **Democracia orgánica**: se representa a la familia, el municipio y el sindicato, no a los ciudadanos. **Nacionalcatolicismo**: la Iglesia y el Estado juntos en la escuela y la moral. **Familias**: militares, falangistas, católicos, monárquicos y, después, tecnócratas.
 tecnócratas; Opus Dei; planes de desarrollo; Plan de Estabilización de 1959 | economia-franquismo | **Tecnócratas**: ministros expertos en economía, varios del **Opus Dei**, desde 1957. Abrieron la economía con el **Plan de Estabilización** (1959) y siguieron con los **planes de desarrollo**.
@@ -630,7 +637,8 @@ Felipe González | democracia | Presidente del Gobierno de 1982 a 1996, con el P
 movimiento 15-M; indignados | democracia | Las protestas que empezaron el 15 de mayo de 2011 con la acampada en la Puerta del Sol, contra la crisis, los recortes y los dos grandes partidos. De ahí salieron partidos nuevos.
 Ley de Memoria Histórica; fosas comunes | memoria | **Memoria Histórica** (2007): reconoce a las víctimas de la guerra y la dictadura. **Memoria Democrática** (2022): va más lejos; el Estado busca las fosas y se declaran nulas las condenas.
 Comunidad Económica Europea; entrada en la CEE; adhesión de España a la CEE | espana-europa-mundo | Hoy, la Unión Europea. España firmó su entrada en junio de 1985, a la vez que Portugal, y es miembro desde el **1 de enero de 1986**.
-exilio; exilio republicano; exilio de 1939; niños de la guerra; Mauthausen | franquismo | Casi medio millón de personas cruzó a Francia a comienzos de 1939. Muchas volvieron; otras siguieron a México, donde acogieron a intelectuales, o acabaron en campos nazis, como **Mauthausen**.
+exilio; exilio republicano; exilio de 1939; Mauthausen | franquismo | Casi medio millón de personas cruzó a Francia a comienzos de 1939. Muchas volvieron; otras siguieron a México, donde acogieron a intelectuales, o acabaron en campos nazis, como **Mauthausen**.
+niños de la guerra | franquismo | Los niños que la República mandó fuera para alejarlos de las bombas: a Francia, Bélgica, el Reino Unido, México (los «niños de Morelia») y unos 3000 a la URSS. Muchos de estos no volvieron hasta los años cincuenta, o nunca.
 señorío; mayorazgo; manos muertas | crisis-antiguo-regimen | Palabras del Antiguo Régimen. **Señorío**: tierras donde el noble o la Iglesia cobra y juzga. **Mayorazgo**: bienes que hereda entero el mayor y no se pueden vender. **Manos muertas**: tierras de la Iglesia y los pueblos, fuera del mercado.
 sociedad estamental | crisis-antiguo-regimen | La del Antiguo Régimen: nobleza y clero, con privilegios y sin pagar casi impuestos, y el tercer estado, que los paga. Se nace en un estamento.
 señorío jurisdiccional | crisis-antiguo-regimen | El señorío en que el noble, además de cobrar rentas, juzga y nombra cargos en sus tierras. Lo suprimen las Cortes de Cádiz en 1811.
@@ -649,7 +657,8 @@ reyes visigodos | roma-visigodos | **Leovigildo** une casi toda la península. *
 Guadalete; batalla de Guadalete | roma-visigodos | La batalla de 711 en la que Tariq venció a don Rodrigo, el último rey visigodo. Después, los musulmanes ocuparon casi toda la península en pocos años.
 Leovigildo | roma-visigodos | Rey visigodo de 568 a 586. Unió casi toda la península desde Toledo.
 don Rodrigo | roma-visigodos | El último rey visigodo. Perdió la batalla de **Guadalete**, en 711, y los musulmanes ocuparon casi toda la península.
-emirato independiente; emirato dependiente; fitna | al-andalus | **Emirato dependiente** de Damasco, 711-756. **Independiente**, con Abderramán I, 756-929. **Califato**, con Abderramán III, que levanta **Medina Azahara**. **Almanzor** gobierna de hecho y arrasa Santiago en 997; tras él, guerra civil y taifas.
+emirato independiente; emirato dependiente | al-andalus | **Emirato dependiente** de Damasco, 711-756. **Independiente**, con Abderramán I, 756-929. **Califato**, con Abderramán III, que levanta **Medina Azahara**. **Almanzor** gobierna de hecho y arrasa Santiago en 997; tras él, guerra civil y taifas.
+fitna | al-andalus | La guerra civil que rompió el Califato de Córdoba, de 1009 a 1031. Al acabar, al-Ándalus quedó partido en **taifas**.
 Medina Azahara | al-andalus | La ciudad palacio que Abderramán III mandó levantar junto a Córdoba tras proclamarse califa. La saquearon a comienzos del siglo XI, en la guerra civil que acabó con el califato.
 remensas; payeses de remensa; malos usos; irmandiños | reinos-cristianos | **Remensas**: campesinos catalanes atados a la tierra, que se levantan en el siglo XV; la **Sentencia de Guadalupe** (1486) les quita los malos usos a cambio de dinero. **Irmandiños**: revuelta gallega contra los nobles (1467-1469).
 Biga y Busca | reinos-cristianos | Los dos grupos que luchaban por el gobierno de Barcelona en el siglo XV: la Biga, de las familias ricas; la Busca, de mercaderes y artesanos.
@@ -730,6 +739,10 @@ Murat; Joachim Murat; Joaquín Murat | crisis-antiguo-regimen | Mariscal y cuña
 Daoiz y Velarde; Daoiz; Velarde; parque de Monteleón | crisis-antiguo-regimen | Dos capitanes de artillería que se unieron al pueblo el 2 de mayo de 1808, en el parque de Monteleón, en Madrid. Los dos murieron ese día.
 marqués de Esquilache; Esquilache | reformismo-ilustrado | El ministro italiano de Carlos III que quiso acortar las capas y cambiar los sombreros. Con el pan caro, Madrid se amotinó en marzo de 1766, y el rey tuvo que quitarlo.
 Felipe VI; rey de España; rey actual de España | constitucion-1978 | Rey desde junio de 2014, cuando su padre, Juan Carlos I, dejó el trono. Es el jefe del Estado: según la Constitución reina, pero no gobierna.
+primer presidente de la democracia; primer presidente del Gobierno de la democracia | transicion | **Adolfo Suárez**. El rey lo nombró en julio de 1976 y ganó las primeras elecciones, las de junio de 1977, con la UCD. Dimitió en enero de 1981.
+desamortización de Mendizábal | constituciones-desamortizacion | La de **1836**: el Estado se queda con las tierras y los conventos de las órdenes religiosas y los vende en subasta, para pagar la guerra carlista y la deuda. Las compran sobre todo quienes ya tenían dinero.
+desamortización de Madoz | constituciones-desamortizacion | La de **1855**, en el Bienio Progresista: además de lo que quedaba de la Iglesia, vende tierras de los **ayuntamientos**, las que usaban los vecinos más pobres. El dinero ayudó a construir el ferrocarril.
+tardofranquismo | oposicion-franquismo | Los últimos años de la dictadura, desde finales de los sesenta hasta la muerte de Franco, en 1975: crece la oposición, matan a Carrero Blanco (1973) y el régimen se parte entre quien quiere abrirlo y quien no.
 primer presidente de la República; primera persona que presidió la República | segunda-republica | De la **Primera** República (1873), Estanislao Figueras. De la **Segunda** (1931-1939), Niceto Alcalá-Zamora, y después Manuel Azaña.
 fuente histórica; fuentes históricas | comentario-historia | Lo que ha quedado del pasado y sirve para conocerlo: textos, imágenes, objetos, edificios. **Primaria**, si es de la época; **secundaria**, si la escribió alguien después.
 gobierno | constitucion-1978 | Quien dirige la política y hace cumplir las leyes: hoy, la presidencia y los ministerios. Es el poder ejecutivo.
@@ -855,8 +868,10 @@ demiurgo; participación; imitación; episteme | platon | **Demiurgo**: el artes
 doxa y episteme | platon | En Platón, **doxa** es la opinión, sobre lo que vemos; **episteme**, el saber de verdad, sobre las Ideas.
 símil de la línea | platon | Imagen de Platón: una línea partida en cuatro grados de saber. Imaginación y creencia son opinión; razonamiento e inteligencia, ciencia.
 dialéctica; dialéctica de Platón; dialéctica de Hegel | platon | En **Platón**, el camino de la razón de Idea en Idea hasta el Bien. En **Hegel**, la realidad avanza por choques: tesis, antítesis y síntesis. **Marx** la aplica a la lucha de clases.
-Aristóteles; motor inmóvil; primer motor; accidentes; Aristóteles y Platón | aristoteles | Discípulo de Platón (384-322 a. C.). Las formas no están en otro mundo, sino en las cosas: **materia y forma**. Todo pasa de potencia a acto, y al principio hay un **motor inmóvil** que mueve sin moverse.
-escepticismo; Pirrón; Diógenes | helenismo | Las escuelas tras Alejandro buscan la calma, la **ataraxia**. **Epicúreos**: placer tranquilo. **Estoicos**: aceptar lo que no depende de ti. **Escépticos**: suspender el juicio. **Cínicos**, como Diógenes: vivir con casi nada.
+Aristóteles; motor inmóvil; primer motor; Aristóteles y Platón | aristoteles | Discípulo de Platón (384-322 a. C.). Las formas no están en otro mundo, sino en las cosas: **materia y forma**. Todo pasa de potencia a acto, y al principio hay un **motor inmóvil** que mueve sin moverse.
+accidentes; accidente; sustancia y accidente; sustancia y accidentes | aristoteles | En Aristóteles, lo que está en una cosa y puede cambiar sin que deje de ser lo que es: el color, el tamaño, el sitio. Lo que existe por sí mismo es la **sustancia**. Que Sócrates esté moreno es un accidente; que sea un ser humano, no.
+escepticismo; Diógenes | helenismo | Las escuelas tras Alejandro buscan la calma, la **ataraxia**. **Epicúreos**: placer tranquilo. **Estoicos**: aceptar lo que no depende de ti. **Escépticos**: suspender el juicio. **Cínicos**, como Diógenes: vivir con casi nada.
+Pirrón; Pirrón de Elis | helenismo | El primer escéptico, del siglo IV a. C. Como no podemos estar seguros de cómo son las cosas, propone no afirmar nada: suspender el juicio. Quien no se empeña en tener razón vive tranquilo.
 escuelas helenísticas | helenismo | Epicúreos, estoicos, escépticos y cínicos. Tras Alejandro Magno, buscan cómo vivir tranquilo en un mundo revuelto.
 cinismo | helenismo | La escuela de Diógenes: vivir con lo mínimo, según la naturaleza, y reírse de las convenciones. No es el «cinismo» de hoy.
 Hipatia; Hipatia de Alejandría | helenismo | Filósofa y matemática neoplatónica que enseñaba en Alejandría. La asesinó una turba de cristianos en el año 415.
@@ -870,7 +885,8 @@ Galileo Galilei; revolución científica | revolucion-cientifica | Del siglo XVI
 Galileo | revolucion-cientifica | Científico italiano (1564-1642). Miró el cielo con el telescopio, midió con experimentos y escribió las leyes con matemáticas. La Inquisición lo obligó a retractarse.
 Kepler | revolucion-cientifica | Astrónomo alemán (1571-1630). Los planetas no van en círculos, sino en **elipses**, con el Sol en un foco.
 Copérnico | revolucion-cientifica | Astrónomo polaco (1473-1543). Puso al **Sol** en el centro y a la Tierra girando a su alrededor.
-Francis Bacon; Bacon; método inductivo; saber es poder | revolucion-cientifica | Filósofo inglés (1561-1626): observar, reunir casos y sacar leyes, la **inducción**. Avisa de los **ídolos**, los prejuicios que nos engañan: de la tribu, la caverna, el foro y el teatro.
+Francis Bacon; Bacon; método inductivo | revolucion-cientifica | Filósofo inglés (1561-1626): observar, reunir casos y sacar leyes, la **inducción**. Avisa de los **ídolos**, los prejuicios que nos engañan: de la tribu, la caverna, el foro y el teatro.
+saber es poder | revolucion-cientifica | La idea de Francis Bacon: se investiga la naturaleza para poder dominarla y vivir mejor, no solo para contemplarla. Quien conoce la causa de algo puede producirlo.
 Descartes; René Descartes; reglas del método | descartes | Filósofo francés (1596-1650), padre del racionalismo. Busca una verdad segura y duda de todo. Encuentra una: **pienso, luego existo**. De ahí pasa a Dios y al mundo. **Método**: evidencia, análisis, síntesis y repaso.
 método de Descartes | descartes | Cuatro reglas: **evidencia**, no aceptar nada que no sea claro; **análisis**, dividir el problema; **síntesis**, ir de lo simple a lo complejo; y **repaso**.
 racionalistas; Spinoza; Leibniz | mente-cuerpo | Los otros racionalistas. **Spinoza**: solo hay una sustancia, Dios o la Naturaleza; ser libre es entender por qué pasa lo que pasa. **Leibniz**: el mundo se compone de **mónadas**, y este es el mejor de los posibles.
@@ -902,11 +918,13 @@ mayoría de edad; qué es la Ilustración | ilustracion-feminismo | Para Kant, l
 Hegel; idealismo absoluto; espíritu absoluto; amo y esclavo | marx | Filósofo alemán (1770-1831). La realidad es razón que se va conociendo a lo largo de la historia, por contradicciones que se superan: la **dialéctica**. Marx se queda con el método y cambia las ideas por la economía.
 Marx; Karl Marx; El capital; Manifiesto comunista | marx | Filósofo y economista alemán (1818-1883). La historia es **lucha de clases**. El trabajador produce más de lo que cobra: la **plusvalía**. Con **Engels**, el *Manifiesto comunista* (1848); después, *El capital* (1867).
 Engels; Friedrich Engels | marx | Filósofo alemán (1820-1895), amigo de Marx. Firmaron juntos el *Manifiesto comunista* (1848), y él editó los tomos segundo y tercero de *El capital* cuando Marx ya había muerto.
-Nietzsche; Friedrich Nietzsche; Así habló Zaratustra; transvaloración; transmutación de los valores; vitalismo; genealogía de la moral | nietzsche | Filósofo alemán (1844-1900). Occidente ha negado la vida desde Platón con otro mundo «verdadero». «**Dios ha muerto**»: caen los valores de siempre. Hay que crear otros que digan sí a la vida: la **transvaloración**.
+Nietzsche; Friedrich Nietzsche; Así habló Zaratustra; transvaloración; transmutación de los valores; genealogía de la moral | nietzsche | Filósofo alemán (1844-1900). Occidente ha negado la vida desde Platón con otro mundo «verdadero». «**Dios ha muerto**»: caen los valores de siempre. Hay que crear otros que digan sí a la vida: la **transvaloración**.
+vitalismo | nietzsche | La filosofía que pone la **vida**, con sus impulsos y su cuerpo, por encima de la razón. El gran nombre es Nietzsche: lo que vale es lo que aumenta la vida. Ortega lo corrige con la **razón vital**: ni vida sin razón, ni razón sin vida.
 Freud; inconsciente; Sigmund Freud; psicoanálisis; maestros de la sospecha | siglo-xx | **Freud** (1856-1939): no mandamos en nuestra propia casa; mucho de lo que hacemos viene del **inconsciente**. **Ello**: impulsos. **Superyó**: normas. **Yo**: el que media. Con Marx y Nietzsche, los «maestros de la sospecha», según Ricœur.
 ello, yo y superyó | siglo-xx | Las tres partes de la mente según **Freud**. **Ello**: los deseos, que lo quieren todo ya. **Superyó**: las normas que hemos hecho nuestras. **Yo**: el que negocia entre los dos y la realidad.
 filósofos de la sospecha | siglo-xx | Marx, Nietzsche y Freud. Los tres sospechan que la conciencia engaña: detrás están la economía, la voluntad de poder o el inconsciente.
-Auguste Comte; Comte; Círculo de Viena; neopositivismo; verificacionismo | siglo-xx | **Comte**: la humanidad pasa por tres estados, religioso, metafísico y científico. **Círculo de Viena**: aparte de la lógica y las matemáticas, solo tiene sentido lo que se puede comprobar, el **verificacionismo**.
+Auguste Comte; Comte | siglo-xx | Filósofo francés, padre del **positivismo**: la humanidad pasa por tres estados, religioso, metafísico y científico. El último es el **positivo**: ya no se pregunta por qué existen las cosas, sino qué leyes siguen. Dio nombre a la sociología.
+Círculo de Viena; neopositivismo; positivismo lógico; verificacionismo | siglo-xx | Un grupo de filósofos y científicos de los años veinte, con Schlick y Carnap. Una frase solo tiene sentido si es de lógica o matemáticas o si se puede **comprobar** con la experiencia. La metafísica, dicen, no es falsa: no dice nada.
 ley de los tres estadios | siglo-xx | Según Comte, la humanidad pasa por tres etapas: explica el mundo con dioses, después con ideas abstractas y, al final, con ciencia.
 positivismo | siglo-xx | La idea de Comte: solo vale el saber que se apoya en hechos y leyes comprobables, como el de la ciencia.
 Bentham; Jeremy Bentham | primer-feminismo | Filósofo inglés (1748-1832), padre del **utilitarismo**: es bueno lo que da la mayor felicidad al mayor número, y se puede contar.
@@ -1323,12 +1341,16 @@ mecanismo de reacción | cinetica | La serie de pasos por los que ocurre de verd
 intermedio de reacción | cinetica | Sustancia que se forma en una etapa y se gasta en otra. No sale en la ecuación global.
 teoría del estado de transición | cinetica | Explica la velocidad con un paso intermedio, el complejo activado: los enlaces viejos se están rompiendo y los nuevos se están formando. Es el punto de más energía.
 molecularidad | cinetica | Cuántas partículas chocan en una etapa de la reacción: una, dos o, muy rara vez, tres.
-solubilidad; precipitación; precipitado; disolución saturada | solubilidad | **Solubilidad**: lo máximo que se disuelve, a cierta temperatura. Si el producto iónico pasa de $K_{ps}$, sobra sal y **precipita**.
+solubilidad; precipitación; precipitado | solubilidad | **Solubilidad**: lo máximo que se disuelve, a cierta temperatura. Si el producto iónico pasa de $K_{ps}$, sobra sal y **precipita**.
+disolución saturada; disolución sobresaturada | solubilidad | La que ya no admite más soluto a esa temperatura. Lo que sobra se queda en el fondo, en equilibrio con lo disuelto: ahí se cumple el $K_{ps}$. **Sobresaturada**: lleva más de lo que le toca, y basta un golpe para que cristalice.
 constante de acidez; constante de basicidad; producto iónico del agua; pOH; Ka y Kb; grado de ionización | acidos-debiles | $K_a$ mide la fuerza de un ácido débil: cuanto mayor, más fuerte. $K_w=[\mathrm{H_3O^+}][\mathrm{OH^-}]=10^{-14}$ a 25 °C. $\mathrm{pH+pOH}=14$. Para un par conjugado, $K_a\cdot K_b=K_w$.
 ácido según Arrhenius; teoría de Brønsted-Lowry | acido-base | **Arrhenius**: el ácido suelta $\mathrm{H^+}$ en agua; la base, $\mathrm{OH^-}$. **Brønsted-Lowry**: el ácido da un protón y la base lo coge. **Anfótero**: hace de los dos, como el agua.
 ácido de Lewis | acido-base | El que acepta un par de electrones para formar un enlace, como el BF₃. La base de Lewis lo da, como el NH₃.
 ajuste ion-electrón; método del ion-electrón; semirreacción; semirreacciones | redox | 1. Separa las dos **semirreacciones**. 2. Ajusta los átomos, el oxígeno con agua y el hidrógeno con $\mathrm{H^+}$. 3. Ajusta la carga con electrones. 4. Iguala electrones y suma. En medio básico, añade $\mathrm{OH^-}$ al final.
-potencial estándar de reducción; potencial de una pila; protección catódica; corrosión; galvanizado | pilas | Lo que tiende una especie a reducirse, en voltios, comparado con el hidrógeno. $E^\circ_{pila}=E^\circ_{cátodo}-E^\circ_{ánodo}$; si es positivo, va sola. **Protección catódica**: unir al hierro un metal que se oxide antes, como el cinc.
+potencial estándar de reducción; potencial de una pila | pilas | Lo que tiende una especie a reducirse, en voltios, comparado con el hidrógeno. $E^\circ_{pila}=E^\circ_{cátodo}-E^\circ_{ánodo}$; si es positivo, va sola.
+protección catódica; ánodo de sacrificio | pilas | Unir al hierro un metal que se oxide antes que él, como el cinc o el magnesio. Ese metal hace de ánodo y se gasta; el hierro hace de cátodo y no se oxida. Así se protegen cascos de barco y tuberías.
+corrosión; herrumbre; oxidación del hierro | pilas | La oxidación de un metal por el aire y la humedad. En el hierro da la **herrumbre**: el metal pierde electrones y el oxígeno, con agua, los gana. Con sal va más deprisa. Se evita con pintura, con galvanizado o con protección catódica.
+galvanizado; galvanizar | pilas | Cubrir el hierro con una capa de cinc. Protege aunque se raye, porque el cinc tiene menor potencial y se oxida antes que el hierro.
 hidrocarburo aromático | organica | Solo carbono e hidrógeno. **Alcanos**: enlaces simples, -ano. **Alquenos**: alguno doble, -eno. **Alquinos**: triple, -ino. **Aromáticos**: con el anillo del **benceno**, $\mathrm{C_6H_6}$, muy estable.
 alquino | organica | Hidrocarburo con algún enlace **triple** entre carbonos. Acaba en *-ino*: etino.
 alqueno | organica | Hidrocarburo con algún enlace **doble** entre carbonos. Acaba en *-eno*: eteno, propeno.
@@ -1345,7 +1367,10 @@ teflón | polimeros | El de las sartenes. Polímero de **adición** del tetraflu
 PVC | polimeros | Policloruro de vinilo, el plástico de tuberías y ventanas. Polímero de **adición** del cloroeteno, $\mathrm{CH_2{=}CHCl}$.
 polietileno | polimeros | El plástico de las bolsas y las botellas. Se forma por **adición**: muchas moléculas de eteno abren su doble enlace y se unen en cadena.
 polimerización | polimeros | Unir muchas moléculas pequeñas, los monómeros, en una cadena muy larga, el polímero.
-gas ideal; ecuación de los gases ideales; ley de los gases; leyes de los gases; presión parcial; ley de Dalton; condiciones normales | equilibrio | $pV=nRT$, con $R=0{,}082$ atm·L/(mol·K). **Presión parcial**: la que haría cada gas solo, $p_i=x_i\,p_T$. En condiciones normales (0 °C y 1 atm), un mol ocupa 22,4 L.
+gas ideal; ecuación de los gases ideales; ley de los gases; leyes de los gases | equilibrio | $pV=nRT$, con $R=0{,}082$ atm·L/(mol·K). En condiciones normales (0 °C y 1 atm), un mol ocupa 22,4 L.
+ley de Dalton; presión parcial; presiones parciales; ley de las presiones parciales | equilibrio | La **presión parcial** de un gas es la que haría él solo en el recipiente: $p_i=x_i\,p_T$. La **ley de Dalton** dice que la suma de todas es la presión total.
+masa molar; masa molecular; peso molecular | termoquimica | La masa de un mol, en gramos. Se suman las masas atómicas de la fórmula: el agua, $2\cdot1+16=18$ g/mol. La **masa molecular** es la de una sola molécula, en u, y tiene el mismo número.
+condiciones normales; condiciones estándar | equilibrio | **Normales**, en los problemas de gases: 0 °C y 1 atm; un mol de gas ideal ocupa 22,4 L. **Estándar**, en termoquímica y pilas: 1 bar, disoluciones 1 M y, casi siempre, 25 °C.
 grafito | fuerzas-solidos | Carbono puro en láminas que resbalan unas sobre otras. Es blando y conduce la electricidad.
 diamante | fuerzas-solidos | Carbono puro con cada átomo unido a otros cuatro en una red de tres dimensiones. Durísimo y aislante.
 alótropo | fuerzas-solidos | Cada una de las formas en que se presenta un mismo elemento, según cómo se unan sus átomos. Del carbono: diamante, grafito, grafeno y fullerenos.
@@ -1428,7 +1453,8 @@ cloroplasto | tipos-celula | Orgánulo de plantas y algas donde se hace la fotos
 teoría endosimbiótica; endosimbiosis | tipos-celula | La idea de Lynn Margulis: mitocondrias y cloroplastos fueron bacterias que se quedaron a vivir dentro de otra célula.
 transporte activo; transporte pasivo; bomba de sodio-potasio | membrana | Pasivo: a favor de gradiente y sin gastar energía. Activo: en contra y con ATP, como la bomba de sodio-potasio.
 mosaico fluido; modelo de mosaico fluido | membrana | La descripción de la membrana: una bicapa de fosfolípidos donde las proteínas flotan y se mueven.
-endocitosis; exocitosis; fagocitosis | membrana | Meter cosas en la célula envolviéndolas con la membrana es endocitosis; sacarlas en vesículas, exocitosis.
+endocitosis; exocitosis | membrana | Meter cosas en la célula envolviéndolas con la membrana es endocitosis; sacarlas en vesículas, exocitosis.
+fagocitosis | membrana | Endocitosis de algo grande, como una bacteria: la célula la rodea con su membrana, la mete en una bolsa y la digiere con los lisosomas. Así comen las amebas, y así se defienden los macrófagos y los neutrófilos.
 ciclo celular; interfase | division | La vida de una célula: crece (G1), copia su ADN (S), se prepara (G2) y se divide (M). Las tres primeras son la interfase.
 mitosis | division | División del núcleo que da dos iguales. Sirve para crecer y reparar.
 citocinesis | division | El reparto del citoplasma. En animales, por estrangulamiento; en plantas, con un tabique.
@@ -1451,7 +1477,10 @@ replicación; replicación semiconservativa | genetica-molecular | La copia del 
 fragmentos de Okazaki; Okazaki; hebra retardada | genetica-molecular | Los trozos en que se copia la hebra retardada, porque la ADN polimerasa solo trabaja de 5′ a 3′.
 transcripción | expresion | Copiar un gen del ADN en ARN mensajero. En eucariotas ocurre en el núcleo.
 traducción genética; traducción de proteínas | expresion | Leer el ARNm en el ribosoma y montar la proteína aminoácido a aminoácido.
-tipos de ARN; ARNm; ARNt; ARNr; ARN mensajero; ARN transferente; ARN ribosómico; tipos de RNA | expresion | Mensajero (lleva la copia del gen), transferente (trae los aminoácidos) y ribosómico (forma el ribosoma).
+tipos de ARN; tipos de RNA | expresion | Mensajero (lleva la copia del gen), transferente (trae los aminoácidos) y ribosómico (forma el ribosoma).
+ARNm; ARN mensajero | expresion | La copia de un gen que lleva las instrucciones del núcleo al ribosoma. Se lee de tres en tres bases: cada **codón** es un aminoácido, o una señal de parada.
+ARNt; ARN transferente | expresion | El que trae los aminoácidos al ribosoma. En una punta lleva el aminoácido; en el centro, el **anticodón**, tres bases que encajan con el codón del mensajero.
+ARNr; ARN ribosómico | expresion | El que forma los ribosomas, junto con proteínas. Es el más abundante de la célula y el que une los aminoácidos.
 maduración del ARN; intrón; exón; intrones y exones | expresion | En eucariotas, quitar los intrones y unir los exones antes de que el ARNm salga del núcleo.
 codón; código genético | codigo-genetico | Codón: tres bases del ARNm que piden un aminoácido. El código es casi universal y degenerado: varios codones piden el mismo.
 operón; operón lac | codigo-genetico | Grupo de genes bacterianos que se encienden y se apagan juntos. El lac se activa cuando hay lactosa.
@@ -1480,7 +1509,8 @@ CRISPR; CRISPR-Cas9 | biotecnologia | Una guía de ARN lleva a la enzima Cas9 ha
 enzima de restricción | biotecnologia | Tijera que corta el ADN por una secuencia fija. Con ella se une ADN de especies distintas: ADN recombinante.
 ADN recombinante | biotecnologia | El que se hace uniendo trozos de especies distintas: se cortan con enzimas de restricción y se pegan con ligasa. Así una bacteria fabrica insulina humana.
 transgénico; organismo transgénico | biotecnologia | Organismo que lleva un gen de otra especie, como la bacteria que fabrica insulina humana.
-antígeno; inmunoglobulina | anticuerpos | Antígeno: lo que el cuerpo reconoce como extraño. Anticuerpo: la proteína que se une a él y lo marca.
+antígeno | anticuerpos | Lo que el cuerpo reconoce como extraño y pone en marcha las defensas: una proteína o un azúcar de un virus, una bacteria o el polen. El **anticuerpo** es la proteína que se une a él y lo marca.
+inmunoglobulina; inmunoglobulinas; tipos de anticuerpos | anticuerpos | El otro nombre de los **anticuerpos**: dos cadenas pesadas y dos ligeras en forma de Y. Hay cinco clases: **IgG**, la más abundante, que pasa por la placenta; **IgM**, la primera en salir; **IgA**, en saliva, moco y leche; **IgE**, la de la alergia; e **IgD**, en los linfocitos B.
 anticuerpo | anticuerpos | Proteína en forma de Y que fabrican las células plasmáticas. Se une a un antígeno concreto y lo marca para que lo destruyan. También se llama inmunoglobulina.
 anticuerpo monoclonal; anticuerpos monoclonales | anticuerpos | Anticuerpos todos iguales, fabricados por copias de una sola célula, que se unen a un único punto del antígeno. Se usan en pruebas de diagnóstico, como la de embarazo, y contra algunos cánceres.
 linfocito T; linfocito B; respuesta humoral; respuesta celular | anticuerpos | Los B se convierten en células plasmáticas y dan anticuerpos (respuesta humoral). Los T citotóxicos matan células infectadas (celular), y los cooperadores dirigen.
@@ -1564,7 +1594,10 @@ antiséptico | microbiologia | Producto que mata o frena microbios **sobre la pi
 esterilización; autoclave | microbiologia | Matar **todos** los microbios, también las esporas. En el autoclave se hace con vapor a presión, a 121 °C.
 pasteurización | microbiologia | Calentar un alimento lo justo para matar los microbios que dan enfermedad, sin estropearlo. La leche, a unos 72 °C durante 15 segundos. No mata las esporas.
 asepsia | microbiologia | Trabajar sin microbios: material estéril, guantes y manos limpias. Evita que entren; la desinfección elimina los que ya hay.
-clonación; terapia génica; vector | biotecnologia | **ADN recombinante**: mezcla de ADN de dos orígenes. **Vector**: lo que mete el gen, un plásmido o un virus. **Clonar**: hacer copias de un gen o de un ser vivo, como **Dolly** (1996). **Terapia génica**: dar un gen sano a quien lo tiene dañado.
+clon; clonación; clonar | biotecnologia | Un clon es una copia con los mismos genes que el original; clonar es hacerla. Se clona un gen, metiéndolo en bacterias que lo copian al dividirse, o un ser vivo entero, como la oveja **Dolly** (1996). También es un clon lo que nace por reproducción asexual, como una fresa de un estolón.
+terapia génica | biotecnologia | Dar un gen sano a quien lo tiene dañado. Lo lleva hasta sus células un vector, casi siempre un virus al que se le ha quitado lo que hace daño.
+vector; vector de clonación | biotecnologia | Lo que lleva un gen de una célula a otra: un plásmido o un virus.
+ingeniería genética | biotecnologia | Cambiar el ADN de un ser vivo: cortar un gen, unirlo a otro ADN y meterlo en una célula que lo copie o lo use. Así fabrican insulina humana las bacterias.
 oveja Dolly | biotecnologia | El primer mamífero clonado de una célula adulta, en 1996. Se puso el núcleo de una célula de mama en un óvulo sin núcleo.
 macrófago; neutrófilo; sistema del complemento; complemento; célula presentadora de antígenos | inmunologia | **Macrófagos** y **neutrófilos**: se comen lo extraño. **Complemento**: proteínas que agujerean microbios. **Interferón**: avisa de un virus. **Presentadora**: enseña el antígeno a los linfocitos T y pone en marcha la respuesta específica.
 interferón | inmunologia | Proteína que suelta una célula infectada por un virus para avisar a las vecinas de que se protejan.
@@ -1657,7 +1690,9 @@ quimiotaxis; diapédesis | inmunologia | **Diapédesis**: los leucocitos salen d
 alelo letal; letalidad; genes letales | herencia | Un alelo que mata al individuo antes de que se reproduzca. Al cruzar dos heterocigóticos falta un genotipo y sale 2:1 en vez de 3:1.
 herencia poligénica; caracteres cuantitativos; poligenia | herencia-especial | Que un carácter dependa de muchos genes a la vez, como la estatura o el color de la piel. Sale toda una gama, no dos o tres tipos.
 pleiotropía; epistasia | herencia-especial | **Pleiotropía**: un gen influye en varios caracteres. **Epistasia**: un gen tapa lo que hace otro distinto.
-sexo heterogamético; cromosomas sexuales; determinación del sexo | ligada-sexo | El sexo que da gametos de dos clases. En los mamíferos es el macho, **XY**: su espermatozoide decide el sexo. En las aves es la hembra, **ZW**.
+sexo heterogamético | ligada-sexo | El sexo que da gametos de dos clases. En los mamíferos es el macho, **XY**: su espermatozoide decide el sexo. En las aves es la hembra, **ZW**.
+cromosomas sexuales; autosomas; cromosoma X; cromosoma Y | ligada-sexo | La pareja de cromosomas que decide el sexo: en la especie humana, **XX** en la mujer y **XY** en el hombre. Los otros 22 pares son los **autosomas**. El X lleva muchos más genes que el Y: por eso hay herencia ligada al sexo.
+determinación del sexo; determinación cromosómica del sexo | ligada-sexo | Lo que decide si un individuo es macho o hembra. En los mamíferos, el espermatozoide: si lleva X, sale hembra; si lleva Y, macho. En las aves decide el óvulo, con Z o W. En algunos reptiles, la temperatura a la que se incuba el huevo.
 hemicigótico; hemicigosis | ligada-sexo | Que tiene un solo alelo de un gen, como el varón con los genes del cromosoma X. Lo que lleve, lo muestra.
 equilibrio de Hardy-Weinberg; ley de Hardy-Weinberg; Hardy-Weinberg | evolucion | En una población grande, con cruces al azar y sin selección, mutación ni migración, las frecuencias de los alelos no cambian. Si son p y q, los genotipos salen $p^2$, $2pq$ y $q^2$.
 electroforesis; electroforesis en gel | biotecnologia | Separar trozos de ADN por su tamaño: una corriente los mueve por un gel, y los más cortos llegan más lejos.
@@ -1754,7 +1789,8 @@ borde divergente; tipos de bordes de placa; límites de placa | bordes | **Diver
 borde convergente | bordes | Donde dos placas chocan. Si una es oceánica, se hunde bajo la otra: volcanes, terremotos y fosas, como en los Andes. Si las dos son continentales, se levanta una cordillera, como el Himalaya.
 borde transformante | bordes | Donde dos placas se rozan de lado, sin crear ni destruir corteza. Hay terremotos y casi nunca volcanes: la falla de San Andrés.
 deriva continental; Wegener; Pangea; pruebas de la deriva continental | pruebas-placas | La idea de **Alfred Wegener** (1912): los continentes estuvieron juntos en **Pangea**. Pruebas: costas que encajan, los mismos fósiles y rocas a los dos lados del mar, huellas de glaciares en sitios cálidos. No supo decir qué los movía.
-expansión del fondo oceánico; paleomagnetismo; inversiones magnéticas | pruebas-placas | El suelo del mar nace en la dorsal y se aleja a los dos lados. Lo demuestran las **bandas magnéticas**, iguales a un lado y a otro, y que cuanto más lejos de la dorsal, más viejo es.
+expansión del fondo oceánico | pruebas-placas | El suelo del mar nace en la dorsal y se aleja a los dos lados. Lo demuestran las **bandas magnéticas**, iguales a un lado y a otro, y que cuanto más lejos de la dorsal, más viejo es.
+paleomagnetismo; inversiones magnéticas | pruebas-placas | El campo magnético de otras épocas, grabado en las rocas: al enfriarse la lava, sus minerales de hierro se quedan apuntando al norte de entonces. Ese norte se ha invertido muchas veces, y por eso hay **bandas** iguales a los dos lados de una dorsal.
 metamorfismo de contacto; metamorfismo regional; mármol | sedimentarias-metamorficas | **De contacto**: por el calor de un magma cercano; de la caliza sale mármol. **Regional**: por presión y temperatura en una cordillera; de la arcilla, según sube, salen pizarra, esquisto y gneis.
 gneis | sedimentarias-metamorficas | Roca metamórfica con bandas claras y oscuras, de grado alto. Sale de la arcilla o del granito.
 esquisto | sedimentarias-metamorficas | Roca metamórfica con las láminas a la vista y mucha mica. Es la arcilla con más presión y temperatura que la pizarra.
@@ -1763,7 +1799,8 @@ arenisca; caliza; conglomerado; arcilla | sedimentarias-metamorficas | Rocas sed
 petróleo | sedimentarias-metamorficas | Líquido que sale del **plancton** enterrado sin oxígeno. Se forma en la roca madre, sube y queda atrapado en una roca almacén bajo otra impermeable.
 carbón | sedimentarias-metamorficas | Roca sedimentaria orgánica, de **plantas** enterradas sin oxígeno. Cuanto más enterrada, más carbono: turba, lignito, hulla, antracita.
 rocas detríticas | sedimentarias-metamorficas | Las hechas de trozos de otras rocas, según el tamaño: **conglomerado**, con cantos; **arenisca**, con arena; **arcilla**, con lo más fino.
-principio de superposición; principio del actualismo; actualismo; uniformismo | tiempo-geologico | **Superposición**: el estrato de abajo es más viejo, si nada lo ha volcado. **Horizontalidad**: se depositan en horizontal. **Relaciones cruzadas**: lo que corta es más joven que lo cortado. **Actualismo**: los procesos de hoy son los de siempre.
+principio de superposición | tiempo-geologico | **Superposición**: el estrato de abajo es más viejo, si nada lo ha volcado. **Horizontalidad**: se depositan en horizontal. **Relaciones cruzadas**: lo que corta es más joven que lo cortado. **Actualismo**: los procesos de hoy son los de siempre.
+actualismo; principio del actualismo; uniformismo | tiempo-geologico | La idea de que los procesos de hoy, como la erosión o los volcanes, son los mismos que en el pasado. «El presente es la clave del pasado»: viendo cómo se forma una duna se entiende una roca de hace millones de años. La defendieron **Hutton** y **Lyell**.
 principio de horizontalidad | tiempo-geologico | Los sedimentos se depositan en capas horizontales. Si un estrato está inclinado o plegado, eso pasó después.
 discordancia angular | tiempo-geologico | **Hiato**: tiempo del que no quedan rocas. **Discordancia angular**: capas de abajo inclinadas y de arriba no. **Disconformidad**: paralelas, con erosión en medio. **Inconformidad**: sedimentos sobre roca ígnea o metamórfica.
 inconformidad | tiempo-geologico | Estratos que descansan sobre rocas **ígneas o metamórficas** ya erosionadas.
@@ -1792,7 +1829,8 @@ macizo ibérico | eras | La parte más vieja de la península, al oeste: granito
 modelado glaciar; circo glaciar | hielo-viento-mar | El hielo se mueve, arranca y arrastra. Deja **circos**, donde nace el glaciar; **valles en U**; picos como pirámides y **morrenas**, los montones que suelta.
 glaciar | hielo-viento-mar | Masa de hielo que se mueve despacio pendiente abajo, arranca roca y la arrastra. Deja circos, valles en U y morrenas.
 valle en U | hielo-viento-mar | El que deja un glaciar, de fondo ancho y paredes rectas. El de un río es en V.
-modelado fluvial; meandro; valle en V; terraza fluvial; cárcava | rio | El río excava arriba (**valle en V**), transporta en medio y deposita abajo (**meandros**, llanuras, deltas). Las **terrazas** son sus fondos antiguos, que quedan en alto cuando vuelve a excavar.
+modelado fluvial; meandro; valle en V; terraza fluvial | rio | El río excava arriba (**valle en V**), transporta en medio y deposita abajo (**meandros**, llanuras, deltas). Las **terrazas** son sus fondos antiguos, que quedan en alto cuando vuelve a excavar.
+cárcava; cárcavas | rio | Un surco hondo que abre el agua de la lluvia en un terreno blando y sin plantas, como la arcilla. Muchas juntas forman un paisaje de *badlands*, como el de Tabernas, en Almería.
 modelado litoral | hielo-viento-mar | **Erosión**: acantilados, plataformas de abrasión, arcos. **Depósito**: playas, flechas, albuferas y **tómbolos**, que unen una isla a la costa, como Peñíscola.
 playa | hielo-viento-mar | Depósito de arena o cantos que dejan las olas en zonas tranquilas de la costa.
 plataforma de abrasión | hielo-viento-mar | El escalón de roca plano que queda al pie de un acantilado cuando el mar lo va comiendo. Se ve con la marea baja.
@@ -1805,6 +1843,7 @@ suelo | suelo-residuos | La capa viva de encima de la roca: minerales, restos de
 desertificación; erosión del suelo | suelo-residuos | Cuando un suelo fértil se degrada y deja de dar vida, por talar, pastar de más, regar mal o por la sequía. Se frena con árboles, terrazas y arando siguiendo las curvas de nivel.
 mapa geológico; corte geológico; mapa topográfico | leer-mapa | **Topográfico**: el relieve, con curvas que unen puntos a la misma altura. **Geológico**: qué rocas afloran, su edad y sus fallas y pliegues. El **corte** enseña lo que hay debajo a lo largo de una línea.
 curvas de nivel | leer-mapa | Las líneas de un mapa que unen puntos a la misma altura. Si están juntas, la pendiente es fuerte.
+sismógrafo; sismograma | terremotos-volcanes | El aparato que registra las sacudidas del suelo. Lo que dibuja es el **sismograma**: por el rato que pasa entre la llegada de las ondas P y la de las S se sabe a qué distancia fue; con tres estaciones, dónde.
 hipocentro | terremotos-volcanes | **Hipocentro**: el punto de dentro donde se rompe. **Epicentro**: el de la superficie, justo encima. La magnitud (Richter o de momento) mide la energía; la **intensidad** (Mercalli, EMS), los daños.
 epicentro | terremotos-volcanes | El punto de la **superficie** que está justo encima del foco de un terremoto.
 escala de Mercalli; escala MSK | terremotos-volcanes | Miden la intensidad de un terremoto: los daños y lo que nota la gente en cada lugar, de I a XII.
@@ -1899,7 +1938,8 @@ suelo urbano; suelo rústico | vivir-ciudad | Urbano: ya tiene calles y servicio
 suelo urbanizable | vivir-ciudad | El que el plan deja para que la ciudad crezca: aún no tiene calles ni servicios, pero podrá tenerlos.
 minifundio | economia-espacios | Minifundio: finca muy pequeña, típica del norte. Latifundio: muy grande, típica del sur y el oeste.
 latifundio | economia-espacios | Finca muy grande, de más de 100 hectáreas. Típica de Andalucía, Extremadura y Castilla-La Mancha.
-openfield; bocage; campos abiertos; campos cerrados | economia-espacios | Campos sin vallas, como en Castilla, o cerrados con setos o muros, como en el norte.
+openfield; campos abiertos | economia-espacios | Paisaje de campos abiertos, sin vallas ni setos entre las parcelas, como en Castilla. Va con el cereal y los pueblos concentrados.
+bocage; campos cerrados | economia-espacios | Paisaje de campos pequeños y cerrados con setos, árboles o muros de piedra, como en Galicia y la cornisa cantábrica.
 barbecho | economia-espacios | Dejar descansar la tierra un tiempo, sin sembrar, para que recupere agua y nutrientes.
 regadío | economia-espacios | Cultivo al que se le lleva agua: fruta, hortaliza, arroz.
 secano | economia-espacios | Cultivo que solo recibe agua de lluvia: cereal, vid, olivo.
@@ -2089,7 +2129,8 @@ patrimonio neto | contabilidad | Lo que es de los socios: lo que pusieron más l
 balance; balance de situación | contabilidad | La foto de una empresa en un día: a un lado, lo que tiene; al otro, de dónde ha salido el dinero. Siempre cuadra.
 amortización | contabilidad | Repartir el coste de un bien entre los años que dura, porque se gasta. En un préstamo, devolver lo prestado.
 fondo de maniobra | liquidez | Activo corriente menos pasivo corriente: el colchón con el que se paga el día a día.
-ratio de liquidez; liquidez; solvencia | liquidez | Liquidez: poder pagar pronto (activo corriente entre pasivo corriente). Endeudamiento: cuánto del total se debe.
+ratio de liquidez; liquidez | liquidez | Liquidez: poder pagar pronto (activo corriente entre pasivo corriente).
+solvencia; ratio de solvencia; ratio de garantía | liquidez | Poder pagar **todas** las deudas, también las de largo plazo. El ratio de garantía es activo entre pasivo: por debajo de 1, la empresa está en quiebra, porque debe más de lo que tiene.
 ratio de endeudamiento | liquidez | Las deudas entre el total de patrimonio neto y pasivo: qué parte de la empresa se financia con dinero de otros.
 concurso de acreedores; suspensión de pagos | liquidez | El proceso que se abre cuando una empresa no puede pagar. O se llega a un acuerdo o se liquida.
 quiebra | liquidez | Deber más de lo que se tiene: el pasivo supera al activo y el patrimonio neto es negativo.
@@ -2104,7 +2145,9 @@ TIR; tasa interna de retorno | inversion | El tipo de interés con el que el VAN
 pay-back; payback; plazo de recuperación | inversion | El tiempo que se tarda en recuperar lo invertido. No tiene en cuenta lo que se gana después.
 periodo medio de maduración; PMM | maduracion | Los días que pasan desde que se compra el material hasta que se cobra al cliente: es el **económico**. El **financiero** le resta los días que se tarda en pagar al proveedor.
 outsourcing; externalización; subcontratación | fabricar-comprar | Encargar a otra empresa una parte del trabajo que podrías hacer tú.
-crowdfunding; business angel; capital riesgo | finanzas | Tres maneras de financiar una idea: muchas personas con poco, una con experiencia, o un fondo que entra en el capital.
+crowdfunding | finanzas | Financiar una idea con poco dinero de **muchas personas**, casi siempre por internet. A cambio reciben el producto, una recompensa, intereses o una parte de la empresa.
+business angel; inversor ángel | finanzas | Una persona con dinero y experiencia que invierte en una empresa que empieza, a cambio de una parte. También aconseja y presenta contactos.
+capital riesgo; sociedad de capital riesgo | finanzas | Un fondo que entra en el capital de empresas con mucho futuro y mucho peligro. No presta: compra una parte, y gana si dentro de unos años la vende más cara.
 convenio colectivo | contratar | El acuerdo entre representantes de trabajadores y empresa sobre sueldos, horarios y condiciones.
 empresario | empresa-entorno | Quien organiza los recursos y asume el riesgo. **Autónomo**: una persona sola, que responde con todo lo suyo. **Schumpeter**: el empresario innova y rompe el mercado.
 Schumpeter | empresa-entorno | Economista austriaco (1883-1950). El empresario es quien **innova**, y al hacerlo rompe el mercado: la «destrucción creadora».
@@ -2149,7 +2192,8 @@ recursos humanos; selección de personal; reclutamiento; formación; funciones d
 Taylor | motivacion | Frederick Taylor (1856-1915), padre de la organización científica del trabajo: medir cada tarea, separar a quien piensa de quien ejecuta y pagar por lo producido.
 Mayo | motivacion | Elton Mayo: en la fábrica de Hawthorne vio que rinde más quien se siente tenido en cuenta. El **grupo** importa, no solo el sueldo.
 motivación | motivacion | Lo que hace que alguien quiera esforzarse: el sueldo, la seguridad, el grupo, el reconocimiento o el propio trabajo.
-departamentalización; delegación; descentralización; organización informal | direccion-organizacion | **Dirigir** es planificar, organizar, gestionar personas y controlar. **Departamentos**: por función, zona, producto o cliente. **Delegar**: pasar tarea y autoridad. **Informal**: las relaciones que nadie ha diseñado.
+departamentalización; delegación; organización informal | direccion-organizacion | **Dirigir** es planificar, organizar, gestionar personas y controlar. **Departamentos**: por función, zona, producto o cliente. **Delegar**: pasar tarea y autoridad. **Informal**: las relaciones que nadie ha diseñado.
+descentralización | direccion-organizacion | Repartir las decisiones hacia abajo, para que las tome quien está más cerca del problema. En una empresa **centralizada** decide casi todo la dirección: va más ordenada, pero más lenta.
 planificación | direccion-organizacion | Decidir los objetivos y los pasos, el dinero y los plazos para conseguirlos.
 funciones de la dirección | direccion-organizacion | Planificar, organizar, dirigir a las personas y controlar.
 organización formal | direccion-organizacion | La que decide la dirección y sale en el organigrama: puestos, tareas y quién manda a quién.
@@ -2163,7 +2207,8 @@ contrato indefinido | contratar | El que no tiene fecha de fin. Es el normal des
 salario neto | contratar | Lo que llega a la cuenta del trabajador: el bruto menos su cotización a la Seguridad Social y el IRPF.
 salario bruto | contratar | Lo que gana un trabajador antes de descuentos.
 nómina | contratar | El papel que detalla lo que cobra un trabajador cada mes: lo que gana, lo que se le descuenta y lo que recibe.
-contabilidad; patrimonio; libro diario; plan general de contabilidad; imagen fiel; masas patrimoniales | contabilidad | Llevar por escrito lo que tiene, debe y gana una empresa, para dar su **imagen fiel**. **Activo** = **patrimonio neto** + **pasivo**, siempre. El activo se ordena por lo fácil que es volverlo dinero.
+contabilidad; patrimonio; plan general de contabilidad; imagen fiel; masas patrimoniales | contabilidad | Llevar por escrito lo que tiene, debe y gana una empresa, para dar su **imagen fiel**. **Activo** = **patrimonio neto** + **pasivo**, siempre. El activo se ordena por lo fácil que es volverlo dinero.
+libro diario; libro mayor; libros contables | contabilidad | **Diario**: apunta cada operación por orden de fecha. **Mayor**: junta los apuntes de cada cuenta. El de **inventarios y cuentas anuales** recoge el balance y los resultados.
 endeudamiento | liquidez | Cuánto debe la empresa: deudas entre patrimonio neto, o entre el total de patrimonio neto y pasivo.
 equilibrio financiero | liquidez | Que el activo corriente supere al pasivo corriente: así se paga lo que vence pronto. El fondo de maniobra es positivo.
 BAI | rentabilidad | Beneficio **antes de impuestos**: el BAII menos los intereses de las deudas.
@@ -2179,7 +2224,8 @@ contrato de leasing | finanzas | Alquilar un bien, un camión o una máquina, co
 descuento comercial | finanzas | El banco adelanta el dinero de una letra o factura que vence más tarde y se queda con intereses y comisión.
 línea de crédito | finanzas | Un límite de dinero que el banco pone a disposición de la empresa. Solo se pagan intereses por lo que se usa.
 confirming | finanzas | Un banco paga las facturas de una empresa a sus proveedores, que pueden cobrar antes de la fecha a cambio de un descuento.
-tipo de interés; IVA; impuesto de sociedades; impuestos de la empresa; IAE | resultados | **Impuesto de sociedades**: sobre el beneficio; el general es del 25 %. **IRPF**: el de las personas, también autónomos. **IVA**: lo paga quien consume; la empresa lo cobra y lo entrega. **Tipo de interés**: el precio del dinero.
+tipo de interés; IVA; impuesto de sociedades; impuestos de la empresa | resultados | **Impuesto de sociedades**: sobre el beneficio; el general es del 25 %. **IRPF**: el de las personas, también autónomos. **IVA**: lo paga quien consume; la empresa lo cobra y lo entrega. **Tipo de interés**: el precio del dinero.
+IAE; Impuesto sobre Actividades Económicas | resultados | El Impuesto sobre Actividades Económicas, que cobran los ayuntamientos por el hecho de tener un negocio. Solo lo pagan las empresas que venden un millón de euros o más al año.
 IRPF | resultados | El impuesto sobre la renta de las personas. Es progresivo: quien más gana paga un porcentaje mayor.
 inflación | resultados | La subida general de los precios. Con el mismo dinero se compra menos.
 lean startup; freemium; pivotar | validar | **Lean startup**: construir, medir y aprender rápido. **MVP**: la versión más sencilla que ya se puede probar. **Pivotar**: cambiar de rumbo con lo aprendido. **Freemium**: gratis lo básico, de pago lo demás.
@@ -2285,7 +2331,8 @@ fresco | vocabulario-imagen | Pintar con pigmento y agua sobre cal húmeda. Al s
 veladura | vocabulario-imagen | Veladura: capa fina y transparente. Empaste: capa gruesa que se nota.
 empaste | vocabulario-imagen | Capa gruesa de pintura en la que se nota la pincelada, como en Van Gogh.
 mozárabe; mudéjar; arte mudéjar | al-andalus-arte | Mozárabe: de cristianos con influencia andalusí. Mudéjar: ladrillo, yeso y cerámica de tradición islámica en edificios de los reinos cristianos.
-nave; nave central; tribuna | palabras-mirar | **Nave**: el pasillo. **Transepto**: el que cruza. **Crucero**: donde se cortan. **Ábside**: el final redondo, con el altar. **Girola**: el pasillo que lo rodea. **Triforio**: galería estrecha sobre los arcos. **Claristorio**: las ventanas de arriba.
+nave; nave central | palabras-mirar | **Nave**: el pasillo. **Transepto**: el que cruza. **Crucero**: donde se cortan. **Ábside**: el final redondo, con el altar. **Girola**: el pasillo que lo rodea. **Triforio**: galería estrecha sobre los arcos. **Claristorio**: las ventanas de arriba.
+tribuna | palabras-mirar | En una iglesia, la galería ancha que va encima de las naves laterales y se abre a la central. La tienen las grandes iglesias de peregrinación, como la catedral de Santiago: cabe más gente y contrarresta el empuje de la bóveda.
 claristorio | palabras-mirar | La fila de ventanas altas de la nave central, por donde entra la luz.
 triforio | palabras-mirar | Galería estrecha que corre sobre los arcos de la nave central y se abre a ella.
 transepto | palabras-mirar | La nave que cruza a las demás y da a la iglesia forma de cruz. Donde se cortan está el crucero.
@@ -2369,7 +2416,8 @@ primitivos flamencos | pintura-gotica | Los pintores de Flandes del siglo XV: Va
 Rogier van der Weyden | pintura-gotica | Pintor flamenco (hacia 1399-1464): dolor contenido y figuras casi esculpidas. *El descendimiento*, en el Prado.
 Duccio | pintura-gotica | Pintor de Siena (hacia 1255-1319): elegancia, color y fondo de oro. Su gran obra es la *Maestà*.
 Trecento | pintura-gotica | El siglo XIV en el arte italiano, con Giotto y Duccio. Anuncia el Renacimiento.
-El Bosco; Hieronymus Bosch; El jardín de las delicias; Brueghel | pintura-gotica | Pintor flamenco (hacia 1450-1516) de mundos llenos de monstruos y símbolos sobre el pecado. *El jardín de las delicias*, tríptico, está en el Prado: Felipe II lo coleccionaba.
+El Bosco; Hieronymus Bosch; El jardín de las delicias | pintura-gotica | Pintor flamenco (hacia 1450-1516) de mundos llenos de monstruos y símbolos sobre el pecado. *El jardín de las delicias*, tríptico, está en el Prado: Felipe II lo coleccionaba.
+Brueghel; Pieter Brueghel el Viejo; Bruegel | pintura-gotica | Pintor flamenco del siglo XVI. Pinta la vida del campo y refranes con mucha gente pequeña: *Cazadores en la nieve*, *La torre de Babel*. *El triunfo de la Muerte*, en el Prado, recuerda al Bosco.
 León Battista Alberti; San Pietro in Montorio; Villa Rotonda | arquitectura-clave | **Brunelleschi**: la cúpula de Florencia. **Alberti**: Santa Maria Novella y los tratados. **Bramante**: San Pietro in Montorio. **Palladio**: Villa Rotonda. **Herrera**: El Escorial, desnudo y enorme.
 Brunelleschi | arquitectura-clave | Arquitecto florentino (1377-1446). La **cúpula** de la catedral de Florencia, levantada sin cimbra, y la perspectiva.
 Juan de Herrera | arquitectura-clave | Arquitecto de Felipe II (1530-1597). **El Escorial**: enorme, geométrico y casi sin adornos.
@@ -2411,7 +2459,8 @@ barroco español | siglo-oro-arte | El siglo XVII, el Siglo de Oro de la pintura
 Gregorio Fernández | siglo-oro-arte | Escultor barroco con taller en Valladolid (1576-1636). Cristos y vírgenes en madera pintada, con heridas y lágrimas, para las procesiones de Castilla.
 Luisa Roldán | siglo-oro-arte | La Roldana (1652-1706), escultora sevillana del Barroco. Barro y madera llenos de ternura. Fue escultora de cámara de Carlos II y Felipe V.
 Alonso Cano | siglo-oro-arte | Artista granadino (1601-1667): pintor, escultor y arquitecto. Vírgenes serenas de madera y la fachada de la catedral de Granada.
-Churriguera; churrigueresco; Fernando Casas Novoa; Pedro de Ribera; Juvara; Palacio Real de Madrid | arquitectura-barroca | **Churriguera** y su familia: retablos y fachadas repletos, lo **churrigueresco**. **Casas Novoa**: la fachada del Obradoiro, en Santiago. El **Palacio Real** de Madrid, de Juvara y Sachetti, viene ya de Italia.
+Churriguera; churrigueresco; Fernando Casas Novoa; Juvara; Palacio Real de Madrid | arquitectura-barroca | **Churriguera** y su familia: retablos y fachadas repletos, lo **churrigueresco**. **Casas Novoa**: la fachada del Obradoiro, en Santiago. El **Palacio Real** de Madrid, de Juvara y Sachetti, viene ya de Italia.
+Pedro de Ribera | arquitectura-barroca | Arquitecto del barroco madrileño del siglo XVIII. Fachadas lisas con una portada que lo concentra todo, como un retablo de piedra: el **Hospicio**, hoy Museo de Historia de Madrid. Suyo es también el puente de Toledo.
 Obradoiro | arquitectura-barroca | La fachada barroca de la catedral de Santiago, de **Fernando de Casas Novoa**, del siglo XVIII. Dos torres altísimas y mucho cristal para que entre la luz.
 El columpio; Jacques-Louis David; David; Juramento de los Horacios; La muerte de Marat | rococo-neoclasicismo | **Rococó**: lujo ligero, pastel y juegos, *El columpio* de **Fragonard**. **Neoclasicismo**: orden y virtud; **David**, *Juramento de los Horacios* y *La muerte de Marat*; **Canova**, mármol liso; **Villanueva**, el Prado.
 Fragonard | rococo-neoclasicismo | Pintor rococó francés (1732-1806). *El columpio*: colores pastel, un jardín y un juego de enamorados.
@@ -2500,11 +2549,13 @@ dureza; ensayo Brinell; ensayo Vickers; ensayo Rockwell | dureza-choque-fatiga |
 resiliencia; péndulo de Charpy | dureza-choque-fatiga | La energía que absorbe un material al romperse de un golpe. Se mide con el péndulo de Charpy.
 fatiga; fluencia | dureza-choque-fatiga | Fatiga: romperse por cargas que se repiten, aunque sean pequeñas. Fluencia: deformarse poco a poco con una carga constante.
 temple; revenido; recocido | aceros-fases | Temple: enfriar rápido para endurecer. Revenido: recalentar un poco para quitar fragilidad. Recocido: enfriar despacio para ablandar.
-eutéctico; diagrama de fases | aceros-fases | Eutéctico es la mezcla que funde a la temperatura más baja y de golpe, como si fuera un metal puro.
+eutéctico | aceros-fases | Eutéctico es la mezcla que funde a la temperatura más baja y de golpe, como si fuera un metal puro.
+diagrama de fases; diagrama de equilibrio | aceros-fases | El dibujo que dice cómo está una aleación, sólida, líquida o mitad y mitad, según su temperatura y su composición. Por encima de la línea de **líquidus** todo es líquido; por debajo de la de **sólidus**, todo sólido.
 esfuerzo cortante; momento flector | cortante-flector | Cortante: el que intenta cortar la viga. Flector: el que intenta doblarla. Donde el cortante es cero, el flector es máximo.
 rendimiento; ciclo de Carnot; rendimiento de Carnot | carnot | La parte de la energía que se aprovecha. El máximo de un motor térmico es el de Carnot: $\eta=1-\frac{T_f}{T_c}$, en kelvin.
 ciclo Otto; ciclo Diésel; motor de cuatro tiempos | termicas | Admisión, compresión, explosión y escape. En el Otto salta una chispa; en el diésel, el aire muy comprimido enciende el combustible.
-bomba de calor; COP; eficiencia frigorífica | nevera-bomba | Máquina que lleva calor de un sitio frío a otro caliente. Su eficiencia puede pasar de 1, porque mueve calor en vez de crearlo.
+bomba de calor | nevera-bomba | Máquina que lleva calor de un sitio frío a otro caliente. Su eficiencia puede pasar de 1, porque mueve calor en vez de crearlo.
+COP; coeficiente de operación; eficiencia frigorífica; EER | nevera-bomba | Cuánto calor mueve una máquina por cada unidad de trabajo que gasta. **Bomba de calor**: $COP=\frac{Q_c}{W}$. **Nevera**: $\varepsilon=\frac{Q_f}{W}$. Para la misma máquina, el primero es el segundo más 1.
 principio de Pascal; prensa hidráulica | hidraulica | La presión en un líquido encerrado es igual en todas partes: $\frac{F_1}{S_1}=\frac{F_2}{S_2}$. Así se multiplica la fuerza.
 impedancia; reactancia | impedancia-potencia | Impedancia: lo que se opone al paso de la corriente alterna, sumando resistencia y reactancia: $Z=\sqrt{R^2+(X_L-X_C)^2}$.
 potencia activa | impedancia-potencia | La parte **útil** de la potencia en corriente alterna, la que se convierte en luz, calor o movimiento. En vatios: $P=V\,I\cos\varphi$.
@@ -2517,7 +2568,8 @@ mapa de Karnaugh; Karnaugh | karnaugh | Tabla para simplificar una función lóg
 biestable; flip-flop; biestable JK | biestables | Circuito que recuerda un bit. El JK, con las dos entradas a 1, cambia de estado con cada pulso.
 circuito combinacional | biestables | Combinacional: la salida depende solo de las entradas de ahora. Secuencial: también de lo que pasó antes.
 circuito secuencial | biestables | Aquel en el que la salida depende de las entradas de ahora y de lo que pasó antes, porque tiene **memoria**: biestables, contadores, registros.
-lazo abierto; realimentación | automaticos | Lazo abierto: no mira el resultado (tostadora). Cerrado: lo mide y corrige (termostato).
+lazo abierto | automaticos | Lazo abierto: no mira el resultado (tostadora). Cerrado: lo mide y corrige (termostato).
+realimentación; retroalimentación | automaticos | Mandar la salida de vuelta a la entrada para compararla con lo que se quería. **Negativa**: corrige el error, como un termostato. **Positiva**: lo aumenta, como el pitido de un micrófono junto a su altavoz.
 lazo cerrado | automaticos | Sistema que **mide el resultado** y lo corrige solo, como un termostato.
 controlador PID; PID; regulador PID; reguladores PID | bloques-pid | Corrige el error de tres maneras: según cuánto hay ahora (P), cuánto se ha acumulado (I) y a qué ritmo cambia (D).
 celosía; cercha; estructura de celosía | estructuras | Una estructura de barras unidas en triángulos por sus extremos, los nudos. Cada barra solo trabaja a tracción o a compresión, así que aguanta mucho con poco peso: grúas, puentes, cubiertas.
@@ -2635,14 +2687,16 @@ parábola | hiperbola-parabola | Los puntos que están a la misma distancia de u
 homología; eje de homología | homologia | Transformación en la que cada punto y su homólogo están alineados con un centro, y cada recta corta a la suya en el eje.
 afinidad | afinidad | Homología con el centro en el infinito: las rectas que unen puntos afines son paralelas.
 homotecia | casos-limite | Ampliar o reducir desde un centro con la misma razón en todas direcciones.
-sistema diédrico; línea de tierra; cota | diedrico | Dibujar un objeto con dos vistas sobre planos perpendiculares. Cota: altura. Alejamiento: distancia al plano vertical.
+sistema diédrico; cota | diedrico | Dibujar un objeto con dos vistas sobre planos perpendiculares. Cota: altura. Alejamiento: distancia al plano vertical.
+línea de tierra | diedrico | La recta donde se cortan el plano horizontal y el vertical. En el papel separa las dos vistas: la vertical va encima y la horizontal, debajo. Se marca con dos trazos cortos en los extremos.
 alejamiento | diedrico | En diédrico, la distancia de un punto al plano **vertical**. Se ve en la proyección horizontal.
 trazas de un plano; trazas de una recta | plano-diedrico | Por donde un plano o una recta cortan al suelo y a la pared del diédrico.
 abatimiento; verdadera magnitud | medir-diedrico | Girar un plano hasta el horizontal para ver sus figuras con su tamaño real.
 perspectiva isométrica; coeficiente de reducción | axonometrico | Axonometría con los tres ejes a 120°. El coeficiente de reducción es 0,816; si no se aplica, es un dibujo isométrico.
 perspectiva militar | axonometrico | Perspectiva oblicua en la que la **planta** sale sin deformar y las alturas van en vertical.
 perspectiva caballera | axonometrico | Perspectiva oblicua en la que el **alzado** sale sin deformar y la profundidad va inclinada, con su coeficiente.
-perspectiva cónica; línea de horizonte; punto de vista | conica-perspectiva | La que imita al ojo: lo lejano se ve más pequeño y las paralelas se juntan. El horizonte está a la altura de los ojos.
+perspectiva cónica; línea de horizonte | conica-perspectiva | La que imita al ojo: lo lejano se ve más pequeño y las paralelas se juntan. El horizonte está a la altura de los ojos.
+punto de vista | conica-perspectiva | El ojo desde el que se mira. De él salen todas las rectas que proyectan el objeto en el cuadro. Si se acerca, la perspectiva se exagera; su altura es la de la línea de horizonte.
 sistema acotado; intervalo de una recta | acotados | Dibujar en planta con la altura escrita al lado. Intervalo: lo que hay que andar en horizontal para subir 1.
 corte y sección; sección en dibujo | cortes | Sección: solo lo que toca el plano. Corte: eso y lo que se ve detrás.
 corte | cortes | Dibujar lo que toca el plano que corta la pieza **y lo que se ve detrás**. La sección es solo lo que toca.
@@ -2822,7 +2876,8 @@ pronombre relativo latino; qui quae quod; pronombre demostrativo latino; is ea i
 iste | adjetivos-latinos | Demostrativo de segunda persona, «ese». A veces, con desprecio.
 idem | adjetivos-latinos | *Idem, eadem, idem*: «el mismo», el de antes: *eodem die*, el mismo día.
 ipse | adjetivos-latinos | *Ipse, ipsa, ipsum*: «él mismo, en persona». Da énfasis: *Caesar ipse venit*, vino César en persona. De él sale «ese».
-tema de presente; tema de perfecto; enunciado de un verbo; enunciado del verbo; verbo sum; formas nominales | temas-latinos | Enunciado: *amo, amas, amare, amavi, amatum*. Del **presente** (*ama-*) salen presente, imperfecto y futuro. Del **perfecto** (*amav-*), los perfectos. Del **supino** (*amat-*), el participio. *Sum, es, esse, fui*, ser o estar.
+tema de presente; tema de perfecto; enunciado de un verbo; enunciado del verbo; verbo sum | temas-latinos | Enunciado: *amo, amas, amare, amavi, amatum*. Del **presente** (*ama-*) salen presente, imperfecto y futuro. Del **perfecto** (*amav-*), los perfectos. Del **supino** (*amat-*), el participio. *Sum, es, esse, fui*, ser o estar.
+formas nominales; formas no personales del verbo latino | temas-latinos | Las del verbo que no llevan persona: **infinitivo** (*amare*), **participio** (*amans, amatus, amaturus*), **gerundio** (*amandi*), **gerundivo** (*amandus*) y **supino** (*amatum*). Hacen de nombre o de adjetivo.
 participio de presente; participio latino; participio concertado | infinitivo-participio | **De presente**, activo: *amans, amantis*, «que ama». **De perfecto**, pasivo: *amatus*, «amado». **De futuro**, activo: *amaturus*, «que va a amar». Concuerda con su nombre y se traduce con «que» o «cuando».
 participio de perfecto | infinitivo-participio | *Amatus, -a, -um*, «amado»: pasivo y de algo ya hecho. Se declina como *bonus* y concuerda con un nombre: *urbs capta*, «la ciudad tomada».
 valores de ut; ut; ut final; ut consecutivo | nexos-latinos | Con **indicativo**: «como», «cuando». Con **subjuntivo**: «para que» (final, se niega con *ne*), «de modo que» (consecutiva, se niega con *ut non* y suele llevar *tam, ita, tantus*) o «que», tras verbos de pedir.
@@ -3113,8 +3168,11 @@ comensalismo | relaciones-nicho | Relación en la que una especie gana y a la ot
 simbiosis | relaciones-nicho | Dos especies que viven muy unidas. Si las dos ganan, es mutualismo, como el liquen.
 calor; diferencia entre calor y temperatura; conducción; convección; radiación | calor | **Temperatura**: lo deprisa que se mueven las partículas. **Calor**: la energía que pasa de lo caliente a lo frío: por **conducción** (contacto), **convección** (el fluido se mueve) o **radiación** (sin nada en medio, como el Sol).
 reacción química; reactivos; productos; ley de Lavoisier; conservación de la masa | cambios-reacciones | Unas sustancias, los **reactivos**, se convierten en otras, los **productos**: se rompen enlaces y se forman otros. La masa total no cambia (**Lavoisier**), porque los átomos son los mismos.
-ácido; base; pH | cambios-reacciones | El **pH** mide la acidez de 0 a 14: menos de 7, **ácido** (limón, vinagre); 7, neutro (agua pura); más de 7, **básico** (lejía, jabón).
-voltaje; intensidad; ley de Ohm; efecto Joule | electricidad-casa | **Voltaje**: lo que empuja. **Intensidad**: la carga que pasa cada segundo. **Resistencia**: lo que frena. $V=I\cdot R$. El **efecto Joule** es el calor que sueltan los cables al pasar corriente.
+ácido | cambios-reacciones | Una sustancia con el pH menor que 7: el limón, el vinagre, el jugo del estómago. Los más fuertes atacan metales y queman la piel. Con una base se neutraliza.
+base; básico; sustancia básica | cambios-reacciones | Una sustancia con el pH mayor que 7: la lejía, el jabón, el bicarbonato. Las más fuertes, como la sosa, queman. Con un ácido se neutraliza, y salen una sal y agua.
+pH; escala de pH | cambios-reacciones | Un número que mide la acidez, de 0 a 14: menos de 7, **ácido** (limón, vinagre); 7, neutro (agua pura); más de 7, **básico** (lejía, jabón). Cada punto son diez veces más o menos.
+voltaje; intensidad; efecto Joule | electricidad-casa | **Voltaje**: lo que empuja. **Intensidad**: la carga que pasa cada segundo. **Resistencia**: lo que frena. $V=I\cdot R$. El **efecto Joule** es el calor que sueltan los cables al pasar corriente.
+ley de Ohm | electricidad-casa | La intensidad que pasa por un aparato es el voltaje entre su resistencia: $I=\frac VR$, o $V=I\cdot R$. Con el mismo enchufe, a menos resistencia, más corriente.
 corriente eléctrica | electricidad-casa | El movimiento ordenado de cargas por un conductor. Su intensidad se mide en amperios.
 inteligencia artificial generativa; IA generativa; ChatGPT | teorias-causas | Programas que, tras aprender de millones de ejemplos, crean textos, imágenes o sonido nuevos. Escriben lo que es probable, no lo que han comprobado: pueden inventar datos con total seguridad.
 pseudociencia; pseudociencias | teorias-causas | Lo que se presenta como ciencia sin serlo: no se puede poner a prueba o ya se ha visto que falla. Astrología, homeopatía, terraplanismo.
@@ -3176,7 +3234,9 @@ tipificar | normal | Restar la media y dividir entre la desviación, para poder 
 dominio; dominio de una función | continuidad | **Dominio**: los $x$ para los que hay función. Quita los que anulan un denominador, los que dejan negativo una raíz par y los que dan cero o menos en un logaritmo. **Recorrido**: los valores de $y$ que salen.
 imagen de una función; recorrido | continuidad | Todos los valores que la función llega a tomar. En $x^2$, los números de 0 en adelante.
 recta tangente; recta normal; pendiente; ecuación de la recta tangente | derivadas | **Tangente** en $x=a$: $y-f(a)=f'(a)(x-a)$. **Normal**, la perpendicular: pendiente $-\dfrac{1}{f'(a)}$.
-máximo; mínimo; extremo relativo; crecimiento y decrecimiento; curvatura; concavidad; convexidad; monotonía | monotonia | Donde $f'=0$ y cambia de signo: de más a menos, **máximo**; de menos a más, **mínimo**. **Curvatura**: con $f''>0$ la gráfica tiene forma de U; con $f''<0$, de colina.
+máximo; mínimo; extremo relativo | monotonia | Donde $f'=0$ y cambia de signo: de más a menos, **máximo**; de menos a más, **mínimo**.
+monotonía; crecimiento y decrecimiento | monotonia | Dónde sube y dónde baja una función. Con $f'>0$ crece; con $f'<0$ decrece. Se deriva, se iguala a 0 y se mira el signo en cada tramo.
+curvatura; concavidad; convexidad | monotonia | Hacia dónde se dobla la gráfica. Con $f''>0$ tiene forma de **U**; con $f''<0$, de **colina**. Donde cambia hay un punto de inflexión. A cuál se llama cóncava depende del libro: di la forma y no te equivocas.
 integral definida; área entre dos curvas; área bajo una curva | definida | $\int_a^b f=F(b)-F(a)$. Es área solo si $f$ es positiva; si no, se parte en los cortes y se toma valor absoluto. Entre dos curvas, la de arriba menos la de abajo.
 matriz adjunta; tipos de matrices | matrices | Tabla de números en filas y columnas. **Traspuesta**: filas por columnas. **Identidad**: unos en la diagonal. **Simétrica**: $A=A^t$. **Antisimétrica**: $A=-A^t$. **Adjunta**: la de los adjuntos, con sus signos.
 matriz identidad | matrices | Cuadrada, con unos en la diagonal y ceros en lo demás. Es el 1 de las matrices: $A\,I=A$.
@@ -3304,6 +3364,8 @@ Carmen | opera-nacionalismos | Ópera de Bizet (1875), en francés y ambientada 
 Puccini | opera-nacionalismos | Compositor italiano de ópera (1858-1924): *La bohème*, *Tosca*, *Madama Butterfly*, *Turandot*.
 Bizet | opera-nacionalismos | Compositor francés (1838-1875), autor de la ópera **Carmen**, ambientada en Sevilla.
 Rossini | opera-nacionalismos | Compositor italiano (1792-1868), rey de la ópera cómica, con ritmos que crecen sin parar. *El barbero de Sevilla*.
+ópera bufa; opera buffa; ópera cómica italiana | opera-ballet | Ópera italiana de tema cómico, con personajes corrientes y en la lengua de la calle, del siglo XVIII: *La serva padrona*, de Pergolesi. En Francia abrió la **querella de los bufones** (1752).
+ópera seria; opera seria | opera-ballet | Ópera italiana de tema noble, con héroes y dioses, recitativos y arias *da capo* para lucirse. Es la gran ópera del Barroco tardío, como *Julio César* de Händel.
 ópera romántica | opera-nacionalismos | La ópera del siglo XIX. En Italia manda la voz: Rossini, Bellini, Donizetti y Verdi. En Alemania, Wagner funde música y teatro.
 Manuel de Falla; Falla; El amor brujo | opera-nacionalismos | Compositor gaditano (1876-1946), el mayor del nacionalismo español: *El amor brujo*, *El sombrero de tres picos*, *Noches en los jardines de España*. Murió en Argentina.
 Albéniz; Isaac Albéniz | opera-nacionalismos | Pianista y compositor catalán (1860-1909). *Iberia*, doce piezas para piano, lleva a la sala de conciertos ritmos y giros andaluces.
@@ -3351,7 +3413,8 @@ Martha Graham | danza-historia | Bailarina y coreógrafa estadounidense (1894-19
 Chaikovski; Tchaikovsky; Tchaikovski; Piotr Chaikovski | danza-historia | Compositor ruso (1840-1893) de los tres grandes ballets: *El lago de los cisnes*, *La bella durmiente* y *El cascanueces*.
 danza contemporánea | danza-historia | La que sale de la danza moderna desde mediados del siglo XX: mezcla estilos, usa el suelo y no obliga a contar una historia. Pina Bausch.
 Marius Petipa | danza-historia | Coreógrafo francés (1818-1910) que creó el ballet clásico en San Petersburgo. *La bella durmiente* y, con Ivanov, *El lago de los cisnes*.
-jazz; Louis Armstrong; Miles Davis; improvisación | jazz-flamenco | Nace en Nueva Orleans hacia 1900. **Dixieland**, todos improvisan; **swing**, grandes bandas para bailar (Duke Ellington); **bebop**, rápido y para escuchar (Charlie Parker); **cool**, más tranquilo (Miles Davis).
+jazz; Miles Davis; improvisación | jazz-flamenco | Nace en Nueva Orleans hacia 1900. **Dixieland**, todos improvisan; **swing**, grandes bandas para bailar (Duke Ellington); **bebop**, rápido y para escuchar (Charlie Parker); **cool**, más tranquilo (Miles Davis).
+Louis Armstrong | jazz-flamenco | Trompetista y cantante de Nueva Orleans (1901-1971). Hizo del **solo** el centro del jazz y popularizó el *scat*, cantar con sílabas sin sentido, como si la voz fuera una trompeta.
 bebop | jazz-flamenco | Jazz de los cuarenta, rápido y difícil, para escuchar más que para bailar. Charlie Parker.
 swing | jazz-flamenco | Jazz de los años treinta para bailar, con grandes bandas: Duke Ellington, Count Basie.
 dixieland | jazz-flamenco | El primer jazz, el de Nueva Orleans: grupo pequeño en el que todos improvisan a la vez.
@@ -3439,7 +3502,8 @@ foco PAR; focos PAR; tipos de focos; focos de teatro; foco Fresnel; Fresnel; foc
 teatro documental; teatro documento | politico-crueldad | Obra hecha con materiales reales: actas de un juicio, cartas, noticias, testimonios. No inventa la historia, la monta. Piscator abrió el camino, y Peter Weiss lo usó en *La indagación*, sobre Auschwitz.
 proyección de la voz; proyectar la voz; proyección vocal | preparar-personaje | Dirigir la voz con aire y buena articulación para que llegue a la última fila. No es gritar.
 teatro circular | luz-ropa-espacio | El público rodea la escena por todos lados. No hay decorado alto, porque taparía.
-Shakespeare; obras de Shakespeare; William Shakespeare; Hamlet; Romeo y Julieta; Macbeth; The Globe; El Globo | raices-autores | Dramaturgo inglés (1564-1616), autor de *Hamlet*, *Macbeth*, *Romeo y Julieta* y *El sueño de una noche de verano*. Mezcla risa y tragedia, no respeta las tres unidades y estrenaba en **El Globo**, un teatro al aire libre.
+Shakespeare; obras de Shakespeare; William Shakespeare; Hamlet; Romeo y Julieta; Macbeth | raices-autores | Dramaturgo inglés (1564-1616), autor de *Hamlet*, *Macbeth*, *Romeo y Julieta* y *El sueño de una noche de verano*. Mezcla risa y tragedia, no respeta las tres unidades y estrenaba en **El Globo**, un teatro al aire libre.
+The Globe; El Globo; teatro El Globo | raices-autores | El teatro de Londres, de 1599, donde estrenaba la compañía de Shakespeare. Era redondo, de madera y sin techo en el centro: los más pobres veían la obra de pie, delante del escenario. Ardió en 1613, y hoy hay una copia cerca de allí.
 personaje; construcción del personaje; antecedentes del personaje | preparar-personaje | Para prepararlo: qué dice el texto de él, qué quiere en la escena (**objetivo**) y en la obra (**superobjetivo**), qué se lo impide, y cómo anda, respira y habla.
 objetivo | preparar-personaje | Lo que un personaje quiere conseguir en una escena. Se dice con un verbo: convencerla, esconder la carta.
 superobjetivo | preparar-personaje | En Stanislavski, lo que un personaje quiere en **toda la obra**, lo que une lo que quiere en cada escena.
@@ -3481,7 +3545,8 @@ semiótica; semiología | lenguaje-escenico | El estudio de los **signos**: cóm
 
 @ catalan
 Mercè Rodoreda; La plaça del Diamant; Mirall trencat; Colometa | avantguarda-postguerra | Narradora barcelonina (1908-1983). *La plaça del Diamant* (1962) conta, en primera persona, la vida de Natàlia, a qui el marit posa de nom Colometa, de la República a la postguerra. També va escriure *Mirall trencat* (1974).
-Joan Maragall; El comte Arnau; vitalisme | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
+Joan Maragall; El comte Arnau | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
+vitalisme | modernisme-noucentisme | El corrent del Modernisme que exalta la vida, l'energia i l'acció, sota la influència de Nietzsche. És el de Joan Maragall, i s'oposa al **decadentisme**, que busca la malaltia, el somni i la tristesa.
 Àngel Guimerà; Terra baixa | modernisme-noucentisme | Dramaturg (1845-1924). A *Terra baixa*, Manelic, un pastor de la muntanya, s'enfronta a Sebastià, l'amo que ho domina tot. L'enfrontament és també el de la muntanya neta contra la terra corrompuda.
 Santiago Rusiñol; L'auca del senyor Esteve | modernisme-noucentisme | Pintor i escriptor modernista (1861-1931). *L'auca del senyor Esteve* parla del xoc entre l'artista i el botiguer que només pensa en el negoci.
 Víctor Català; Caterina Albert; Solitud | modernisme-noucentisme | Víctor Català és el nom amb què firmava **Caterina Albert** (1869-1966). *Solitud* (1905) explica com la Mila, sola en una ermita, acaba decidint sobre la seva vida.
@@ -3489,7 +3554,9 @@ Modernisme; modernisme català | modernisme-noucentisme | Moviment de finals del
 Noucentisme; noucentisme català | modernisme-noucentisme | Moviment de les primeres dècades del segle XX: ordre, ciutat i classicisme. L'artista col·labora amb les institucions. Eugeni d'Ors, Josep Carner.
 Josep Carner | modernisme-noucentisme | Poeta barceloní (1884-1970), el més important del Noucentisme, amb *Els fruits saborosos* (1906). Més tard, a l'exili, va escriure *Nabí*.
 Eugeni d'Ors | modernisme-noucentisme | Escriptor i filòsof (1881-1954). Va posar nom al **Noucentisme** als seus articles, el *Glosari*, que signava com a Xènius. *La ben plantada* (1911) n'és el símbol.
-Carles Riba; Màrius Torres; Joan Vinyoli | avantguarda-postguerra | **Carles Riba** (1893-1959), poeta i traductor de l'*Odissea*, va escriure a l'exili les *Elegies de Bierville*. **Màrius Torres** va morir jove en un sanatori; és autor de *La ciutat llunyana*.
+Carles Riba | avantguarda-postguerra | **Carles Riba** (1893-1959), poeta i traductor de l'*Odissea*, va escriure a l'exili les *Elegies de Bierville*.
+Joan Vinyoli | avantguarda-postguerra | Poeta barceloní (1914-1984), deixeble de Carles Riba i lector de Rilke. Parla de la mort, l'amor i el pas del temps amb paraules senzilles: *Vent d'aram*, *Passeig d'aniversari*.
+Màrius Torres | avantguarda-postguerra | Poeta de Lleida (1910-1942). Va morir jove en un sanatori, i allà va escriure gairebé tota l'obra: *La ciutat llunyana* parla de la guerra perduda.
 Joan Salvat-Papasseit | avantguarda-postguerra | Poeta d'avantguarda (1894-1924), de família obrera. Va fer cal·ligrames i poemes d'amor i de vida quotidiana, com *La rosa als llavis*.
 J. V. Foix; Foix | avantguarda-postguerra | Poeta (1893-1987) que barreja la tradició medieval amb el somni i l'avantguarda. *Sol, i de dol*. És seva la frase «m'exalta el nou i m'enamora el vell».
 Salvador Espriu; La pell de brau | avantguarda-postguerra | Poeta, narrador i dramaturg (1913-1985). A *La pell de brau* (1960) demana diàleg i respecte entre els pobles de Sefarad, que és com anomena Espanya.
@@ -3665,7 +3732,8 @@ Marianne Brandt | bauhaus | Diseñadora alemana (1893-1983). En el taller de met
 Anni Albers | bauhaus | Diseñadora textil alemana (1899-1994), formada en la Bauhaus. Trató el tejido como arte y como material de arquitectura.
 modernismo; Gaudí; Sagrada Familia; art nouveau | diseno-arquitectura | Hacia 1900: curvas, plantas y artesanía en edificios, muebles y carteles. En Barcelona, **Gaudí**: Sagrada Familia, Casa Batlló, Park Güell, con cerámica rota, el *trencadís*.
 art déco | movimiento-moderno | Años veinte y treinta: geometría, simetría y materiales caros. El edificio Chrysler, los carteles de Tamara de Lempicka… lujo para la era de las máquinas.
-composición; ritmo visual; equilibrio; peso visual | comentario-obra | Cómo se colocan las cosas para llevar la mirada: **simetría** o no, **diagonales** que mueven, **ritmo** al repetir, **peso** de lo grande, oscuro o de color vivo, y dónde cae el centro de interés.
+composición; ritmo visual; peso visual | comentario-obra | Cómo se colocan las cosas para llevar la mirada: **simetría** o no, **diagonales** que mueven, **ritmo** al repetir, **peso** de lo grande, oscuro o de color vivo, y dónde cae el centro de interés.
+equilibrio; equilibrio visual | comentario-obra | Que la obra no parezca caerse hacia un lado. Es **simétrico** si las dos mitades pesan lo mismo, y **asimétrico** si algo pequeño y llamativo compensa algo grande y tranquilo.
 tipos de planos | pop-luz-pantalla | **General**: el lugar. **Entero**: la figura. **Americano**: hasta las rodillas. **Medio**: hasta la cintura. **Primer plano**: la cara. **Detalle**: un trozo.
 plano general | pop-luz-pantalla | El lugar entero, con las personas pequeñas. Sitúa la acción.
 plano americano | pop-luz-pantalla | La persona, hasta las rodillas. Se usó en el *western* para que se viera el revólver.
@@ -3757,7 +3825,8 @@ diseño de interiores | campos-diseno | El que ordena un espacio por dentro para
 diseño industrial | campos-diseno | El de objetos que se fabrican en serie: sillas, lámparas, coches. Tienen que ser útiles, bonitos y posibles de fabricar.
 Arts and Crafts; William Morris | historia-diseno | Movimiento inglés de la segunda mitad del XIX: contra los objetos feos de la fábrica, volver al oficio bien hecho. **William Morris** diseñó papeles pintados, telas y libros. Lo suyo era caro: solo llegaba a unos pocos.
 modernismo; art nouveau; Alphonse Mucha; Hector Guimard | historia-diseno | Hacia 1900: líneas curvas, plantas y mujeres de pelo largo en carteles, joyas y bocas de metro. **Mucha** en el cartel, **Guimard** en el metro de París, **Gaudí** en Barcelona.
-Bauhaus; Walter Gropius; Marcel Breuer; silla Wassily | bauhaus | Escuela alemana (1919-1933) que unió arte, artesanía e industria. Weimar, Dessau y Berlín. **Breuer** hizo la silla Wassily, de tubo de acero; **Brandt**, teteras y lámparas; **Herbert Bayer**, letras sin mayúsculas.
+Bauhaus; Marcel Breuer; silla Wassily | bauhaus | Escuela alemana (1919-1933) que unió arte, artesanía e industria. Weimar, Dessau y Berlín. **Breuer** hizo la silla Wassily, de tubo de acero; **Brandt**, teteras y lámparas; **Herbert Bayer**, letras sin mayúsculas.
+Walter Gropius | bauhaus | Arquitecto alemán (1883-1969). Fundó la Bauhaus en Weimar en 1919 y la dirigió hasta 1928. Suyo es el edificio de **Dessau**, con su fachada de cristal.
 Marianne Brandt | bauhaus | Diseñadora de la Bauhaus (1893-1983). Teteras y lámparas de metal con formas geométricas puras.
 De Stijl; neoplasticismo; Gerrit Rietveld; silla roja y azul | quien-hizo-que | Holanda, 1917: líneas rectas, planos y colores primarios con blanco, negro y gris. **Mondrian** en pintura; **Rietveld**, con la silla Roja y Azul y la casa Schröder.
 constructivismo; constructivismo ruso; El Lissitzky; Ródchenko | quien-hizo-que | Rusia, tras la Revolución de 1917: arte útil, para la propaganda y la fábrica. Diagonales, rojo y negro, letras grandes y fotomontaje. **Ródchenko**, **El Lissitzky**, **Várvara Stepánova**.
@@ -3765,7 +3834,8 @@ art déco | quien-hizo-que | Años veinte y treinta: geometría, simetría, lujo
 Cassandre | quien-hizo-que | Cartelista del *art déco* (1901-1968). Barcos y trenes enormes, vistos desde abajo y casi sin detalles: *Normandie*, *Nord Express*.
 funcionalismo; la forma sigue a la función; Louis Sullivan | funcionalismo | La idea de que la forma de un objeto sale de su uso, sin adornos. «La forma sigue a la función» es de **Louis Sullivan**, arquitecto de Chicago.
 escuela suiza; estilo internacional; Helvetica; retícula | funcionalismo | Años cincuenta: **retícula**, letra sin remates, foto y mucho espacio vacío, para que la información mande. De ahí sale la **Helvetica** (1957).
-Dieter Rams; Braun; diez principios del buen diseño; escuela de Ulm | funcionalismo | **Dieter Rams** diseñó para Braun aparatos sencillos y ordenados. Su lema: «menos, pero mejor». Entre sus diez principios, que un buen diseño es útil, honesto, dura y es lo menos diseño posible.
+Dieter Rams; Braun; diez principios del buen diseño | funcionalismo | **Dieter Rams** diseñó para Braun aparatos sencillos y ordenados. Su lema: «menos, pero mejor». Entre sus diez principios, que un buen diseño es útil, honesto, dura y es lo menos diseño posible.
+escuela de Ulm; HfG Ulm; Hochschule für Gestaltung | funcionalismo | La escuela alemana (1953-1968) que siguió el camino de la Bauhaus, con más método y más ciencia y menos arte. La fundaron **Max Bill**, Inge Scholl y **Otl Aicher**, y de su trabajo con **Braun** salieron aparatos sobrios y fáciles de usar.
 Memphis; grupo Memphis; Ettore Sottsass; diseño posmoderno | diseno-hoy | Milán, 1981: colores chillones, laminado de plástico y formas absurdas, en broma contra el «menos es más». **Ettore Sottsass**, con la estantería Carlton.
 ecodiseño; diseño sostenible | diseno-hoy | **Ecodiseño**: pensar desde el principio en cuánto contamina un objeto, de la materia prima a la basura. **Obsolescencia programada**: hacerlo para que dure poco. **Economía circular**: que el residuo vuelva a ser material.
 economía circular | diseno-hoy | Que los residuos vuelvan a ser material: reparar, reutilizar y reciclar en vez de tirar.
@@ -3775,7 +3845,8 @@ palo seco | diseno-grafico | Letra sin remates en los extremos, *sans serif*: He
 cuerpo | diseno-grafico | El **tamaño** de la letra, en puntos. Para leer un texto impreso, de 9 a 12.
 tracking | diseno-grafico | El espacio entre **todas** las letras de una palabra o un texto. El *kerning* es el de una pareja concreta.
 legibilidad | diseno-grafico | Lo fácil que es leer un texto. Depende del tamaño, del contraste, del interlineado, del largo de la línea y de la letra elegida.
-jerarquía visual; cartel; funciones del cartel; Toulouse-Lautrec | cartel-jerarquia | **Jerarquía**: que se vea primero lo más importante, por tamaño, color o sitio. Un **cartel** se entiende en segundos y de lejos: una imagen, una frase, los datos.
+jerarquía visual; cartel; funciones del cartel | cartel-jerarquia | **Jerarquía**: que se vea primero lo más importante, por tamaño, color o sitio. Un **cartel** se entiende en segundos y de lejos: una imagen, una frase, los datos.
+Toulouse-Lautrec | cartel-jerarquia | Pintor y cartelista francés (1864-1901). Con Chéret, hizo del **cartel** un arte: figuras recortadas, colores planos y letras dibujadas a mano, con influencia de la estampa japonesa. El del *Moulin Rouge* es de 1891.
 logotipo | marca | El nombre de una marca escrito de una manera propia, **solo con letras**, como Coca-Cola.
 isologo | marca | La marca con símbolo y nombre **fundidos**, que no se pueden separar, como la de Burger King.
 imagotipo | marca | La marca con símbolo y nombre que **se pueden separar**, como la de Adidas.
@@ -3825,7 +3896,9 @@ soporte; imprimación; gramaje; papel de acuarela | pigmentos-soportes | **Sopor
 carboncillo; sanguina; pastel; fijador; difumino | dibujo-tecnicas | **Carboncillo**: rama quemada, negro mate. **Sanguina**: tierra con óxido de hierro, rojiza. **Pastel**: pigmento casi puro en barra. Los tres sueltan polvo: se funden con el **difumino** y se protegen con **fijador**.
 tinta china; aguada | tinta-cera | **Tinta china**: negra, no se borra ni se va con el agua una vez seca. **Aguada**: tinta rebajada con agua para sacar grises, de clara a oscura.
 plumilla; caña | tinta-cera | Punta de metal o de caña que se moja en tinta. Al apretar, el trazo se hace más ancho.
-cera; encáustica; batik; esgrafiado | tinta-cera | La cera repele el agua: de ahí la **reserva**, pintar encima y que no agarre. **Esgrafiado**: rascar la capa de arriba para que asome la de abajo.
+cera; esgrafiado | tinta-cera | La cera repele el agua: de ahí la **reserva**, pintar encima y que no agarre. **Esgrafiado**: rascar la capa de arriba para que asome la de abajo.
+encáustica | tinta-cera | Pintar con pigmentos mezclados con **cera caliente**. Seca enseguida, brilla y aguanta siglos: así están hechos los retratos de El Fayum, en el Egipto romano.
+batik | tinta-cera | Teñir una tela tapando con cera lo que no debe coger color. Se tiñe, se quita la cera y se repite con otro tono. Viene de Indonesia, sobre todo de Java.
 frottage; collage; dripping; Max Ernst | palabras-dibujo | **Frottage**: frotar un lápiz sobre un papel puesto encima de una textura (Max Ernst). **Grattage**: rascar pintura. **Collage**: pegar papeles u objetos. **Décollage**: arrancarlos. **Dripping**: dejar gotear la pintura (Pollock).
 grattage | palabras-dibujo | Rascar la pintura para que salga la capa de debajo. Lo usó Max Ernst.
 décollage | palabras-dibujo | Lo contrario del collage: pegar capas, sobre todo carteles, y **arrancarlas** para que asome lo de abajo.
@@ -3850,7 +3923,8 @@ monotipo | plano-tamiz | Estampa **única**: se pinta sobre una plancha lisa y s
 tirada | plano-tamiz | El número de copias que se hacen de una plancha. En 5/50, es la quinta de cincuenta.
 estampa | plano-tamiz | Cada copia en papel que se saca de una plancha.
 offset | plano-tamiz | Impresión industrial: la imagen pasa de la plancha a un rodillo de goma y de ahí al papel. Sale de la litografía.
-derechos de autor; propiedad intelectual; Creative Commons | memoria-derechos | Hay **derechos morales** (que se diga quién lo hizo), que no se venden, y **de explotación** (copiar, vender), que sí. En España duran, por regla general, 70 años tras la muerte del autor. Después, **dominio público**.
+derechos de autor; propiedad intelectual | memoria-derechos | Hay **derechos morales** (que se diga quién lo hizo), que no se venden, y **de explotación** (copiar, vender), que sí. En España duran, por regla general, 70 años tras la muerte del autor. Después, **dominio público**.
+Creative Commons; licencia Creative Commons; copyleft | memoria-derechos | Unas licencias con las que el autor deja usar su obra con condiciones: **BY**, citarlo; **NC**, sin ganar dinero; **ND**, sin cambiarla; **SA**, compartir lo nuevo con la misma licencia.
 dominio público | memoria-derechos | Una obra que ya puede usar cualquiera, porque han pasado los años de protección: en España, 70 desde la muerte del autor, u 80 si murió antes de diciembre de 1987. Hay que seguir diciendo de quién es.
 conservación de una obra | taller | **Conservar**: evitar el daño controlando luz, humedad y temperatura. **Restaurar**: reparar lo dañado, sin inventar y de forma que se pueda deshacer.
 restauración | taller | **Intervenir** en una obra dañada para que vuelva a leerse. Lo que se añade tiene que poder quitarse y distinguirse de cerca.
@@ -3858,12 +3932,14 @@ reserva; reservar | elegir-tecnica | Dejar sin pintar una zona para que se vea e
 estampación en hueco; hueco | hueco | La tinta se queda en los surcos de la plancha y el papel húmedo la saca con la presión del **tórculo**: buril, punta seca, aguafuerte y aguatinta.
 técnicas indirectas | hueco | Las que abren la plancha con **ácido** en vez de a mano. En el aguafuerte se dibuja sobre un barniz y el ácido muerde solo donde lo has quitado.
 @ dibujoaplicado
-tangencia; enlace; punto de tangencia; recta tangente a una circunferencia | aplicado | Dos líneas son **tangentes** si se tocan en un punto sin cortarse. El radio que llega a ese punto es perpendicular a la recta. Si son dos circunferencias, los centros y el punto están en línea.
+tangencia; punto de tangencia; recta tangente a una circunferencia | aplicado | Dos líneas son **tangentes** si se tocan en un punto sin cortarse. El radio que llega a ese punto es perpendicular a la recta. Si son dos circunferencias, los centros y el punto están en línea.
+enlace; enlaces | aplicado | Unir dos líneas con un arco sin que se note el paso de una a otra: el arco es **tangente** a las dos. Está en las esquinas redondeadas de casi cualquier objeto.
 óvalo; ovoide; espiral; voluta | ovalo-espiral | **Óvalo**: curva cerrada con dos ejes, hecha con arcos tangentes. **Ovoide**: con forma de huevo, un solo eje. **Espiral**: da vueltas alejándose del centro. **Voluta**: espiral hecha con arcos de varios centros.
 simetría radial; simetría central | modulos | **Axial**: a los dos lados de una línea, como un espejo. **Central**: girar 180° alrededor de un punto. **Radial**: repetir girando alrededor de un centro, como una flor.
 simetría axial | modulos | Las dos mitades son iguales a cada lado de una recta, como en un espejo.
 simetría | modulos | Cuando una figura se repite igual a los dos lados de una recta, alrededor de un punto o al girar.
-módulo; submódulo; supermódulo; red modular; teselación; teselas | modulos | **Módulo**: la figura que se repite. **Teselación**: cubrir el plano sin huecos ni solapes. Solo tres polígonos regulares lo hacen solos: triángulo, cuadrado y hexágono, porque sus ángulos juntos suman 360°.
+módulo; red modular; teselación; teselas | modulos | **Módulo**: la figura que se repite. **Teselación**: cubrir el plano sin huecos ni solapes. Solo tres polígonos regulares lo hacen solos: triángulo, cuadrado y hexágono, porque sus ángulos juntos suman 360°.
+submódulo; supermódulo | modulos | **Submódulo**: cada una de las piezas más pequeñas en que se parte un módulo. **Supermódulo**: varios módulos juntos que se repiten como si fueran uno.
 mosaico | modulos | Superficie cubierta con piezas que encajan sin huecos ni solapes.
 hueso nazarí; pajarita nazarí; avión nazarí; mosaicos de la Alhambra; Escher | red-modular | Teselas que salen de deformar un polígono: lo que quitas de un lado lo pones en otro. **Hueso** y **avión**, del cuadrado; **pajarita**, del triángulo. **Escher** las aprendió en la Alhambra y las volvió animales.
 escala; escala gráfica; escala de un plano | escala-formatos | Lo que mide el dibujo entre lo que mide la realidad. En **1:100**, 1 cm es 1 m. En **2:1**, el dibujo es el doble que la pieza.
@@ -3877,7 +3953,8 @@ imagen vectorial; vectorial | escala-formatos | La que se guarda como líneas y 
 mapa de bits; píxeles | escala-formatos | Una imagen hecha de cuadraditos de color. Es buena para fotos, pero al ampliarla mucho se ven los cuadros.
 vista; vistas; alzado; planta; perfil | ovalo-espiral | Cada dibujo de una pieza mirada de frente a una cara: **alzado**, de frente; **planta**, desde arriba; **perfil**, de lado.
 @ dramatica
-texto principal; texto secundario; acotación; didascalia; réplica | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario** o **acotaciones**: lo que explica el autor (lugar, gestos, luz), casi siempre en cursiva y entre paréntesis. **Réplica**: cada intervención en un diálogo.
+texto principal; texto secundario; acotación; réplica | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario** o **acotaciones**: lo que explica el autor (lugar, gestos, luz), casi siempre en cursiva y entre paréntesis. **Réplica**: cada intervención en un diálogo.
+didascalia; didascalias | del-texto-a-escena | Todo lo que el autor escribe y los personajes no dicen: el título, el nombre de quien habla, el lugar, los gestos. Las que van dentro del diálogo se llaman **acotaciones**.
 parlamento | del-texto-a-escena | Un texto largo que dice un personaje sin que lo corten.
 monólogo; soliloquio; aparte; diferencia entre monólogo y soliloquio | del-texto-a-escena | **Monólogo**: habla uno solo, a otros o al público. **Soliloquio**: piensa en voz alta a solas, como Segismundo en *La vida es sueño*. **Aparte**: lo dice para el público y los demás no lo «oyen».
 diálogo | del-texto-a-escena | Dos o más personajes que se hablan. Es lo que hace avanzar la acción en el teatro.
@@ -3885,6 +3962,8 @@ subtexto; texto y subtexto | del-texto-a-escena | Lo que un personaje quiere dec
 conflicto; conflicto dramático; protagonista; antagonista | tension-espacio | **Conflicto**: alguien quiere algo y otro, la sociedad o él mismo se lo impide. **Protagonista**: el que lo quiere. **Antagonista**: el que se opone. Sin conflicto no hay drama.
 acción dramática | tension-espacio | Lo que los personajes quieren y hacen, y que cambia la situación de principio a fin.
 clímax; acto; cuadro; escena; anagnórisis; peripecia | tension-espacio | **Acto**: cada parte grande. **Cuadro**: cambia el lugar. **Escena**: entra o sale alguien. **Clímax**: el punto de más tensión. **Peripecia**: el giro de la suerte. **Anagnórisis**: descubrir quién es alguien.
+nudo; nudo dramático | tension-espacio | La parte central de una obra, donde el conflicto se complica. Va entre el planteamiento, que lo presenta, y el desenlace, que lo resuelve.
+escaleta | del-texto-a-escena | Lista ordenada de las escenas de una obra o un guion, con lo que pasa en cada una y sin diálogos. Se hace antes de escribirlas, para ver si la historia avanza.
 estructura dramática; planteamiento, nudo y desenlace | tension-espacio | Presentar el conflicto, complicarlo y resolverlo. Suele repartirse en tres actos, con el clímax cerca del final.
 tres unidades; unidad de acción, tiempo y lugar; regla de las tres unidades | tension-espacio | Una sola **acción**, en un **lugar** y en un **tiempo** de un día, más o menos. Se atribuye a Aristóteles, pero la hicieron norma los teóricos del Renacimiento. Lope se la saltó.
 tragedia; hamartía; hybris; héroe trágico | generos-dramaticos | Un héroe noble cae por un error (**hamartía**) o por su soberbia (**hybris**). El público siente miedo y compasión, y sale limpio de ellos: la **catarsis**.
@@ -3907,7 +3986,8 @@ Buero Vallejo; Historia de una escalera; Angélica Liddell; Juan Mayorga; teatro
 Alfonso Sastre | teatro-siglo-xx | Dramaturgo madrileño (1926-2021), del teatro social y comprometido. *Escuadra hacia la muerte*, prohibida en 1953.
 Stanislavski; método Stanislavski; Actors Studio; Lee Strasberg | teatro-moderno | Actor y director ruso (1863-1938). El actor no finge: busca qué quiere el personaje y lo vive. En Nueva York, el **Actors Studio** y **Lee Strasberg** sacaron de ahí «el Método».
 metateatro; teatro dentro del teatro; Pirandello; Seis personajes en busca de autor | teatro-dentro | Una obra que habla del propio teatro o lleva otra dentro, como la de los cómicos en *Hamlet*. En **Pirandello**, seis personajes entran en un ensayo a pedir que alguien termine su historia.
-auto sacramental; gracioso; figura del donaire; coro; corifeo; deus ex machina | terminos-teatrales | **Auto sacramental**: pieza de un acto, religiosa y con alegorías, para el Corpus. **Gracioso**: el criado que hace reír y dice verdades. **Corifeo**: el que guía el coro. **Deus ex machina**: algo de fuera que lo arregla todo de golpe.
+auto sacramental; coro; corifeo; deus ex machina | terminos-teatrales | **Auto sacramental**: pieza de un acto, religiosa y con alegorías, para el Corpus. **Gracioso**: el criado que hace reír y dice verdades. **Corifeo**: el que guía el coro. **Deus ex machina**: algo de fuera que lo arregla todo de golpe.
+gracioso; figura del donaire | terminos-teatrales | El criado cómico de la comedia del Siglo de Oro. Acompaña al galán y es su contrario: cobarde donde él es valiente, práctico donde él sueña. Hace reír y dice verdades que nadie más se atreve a decir.
 teatro del absurdo | absurdo-bunraku | Tras la guerra mundial: diálogos que no llegan a nada, porque la vida tampoco. **Beckett**, *Esperando a Godot*; **Ionesco**, *La cantante calva*.
 Beckett; Samuel Beckett; Esperando a Godot | absurdo-bunraku | Escritor irlandés (1906-1989), Nobel en 1969. En *Esperando a Godot* (1953), dos vagabundos esperan a alguien que no llega. Escribía en francés y en inglés.
 Ionesco; La cantante calva | absurdo-bunraku | Eugène Ionesco, dramaturgo rumano y francés (1909-1994). En *La cantante calva* (1950), dos matrimonios hablan con frases hechas hasta que el lenguaje se rompe. No sale ninguna cantante.
@@ -3983,14 +4063,18 @@ familias de instrumentos; Hornbostel-Sachs; cordófono; idiófono; timbre | inst
 electrófono | instrumentos | Instrumento que saca o amplía su sonido con **electricidad**: sintetizador, guitarra eléctrica, theremín.
 membranófono | instrumentos | Instrumento que suena porque vibra un **parche**: tambor, timbal, pandereta.
 aerófono | instrumentos | Instrumento que suena porque vibra el **aire**: flauta, trompeta, órgano.
-blues; jazz; rock; hip hop; rap; doce compases; música urbana | urbana-jazz | **Blues**: canto de los afroamericanos, en doce compases y con tres acordes. De él salen el **jazz**, que improvisa y tiene *swing*, y el **rock**, con guitarra eléctrica y batería. **Rap**: hablar con ritmo sobre una base.
+blues; jazz; rock; rap; doce compases | urbana-jazz | **Blues**: canto de los afroamericanos, en doce compases y con tres acordes. De él salen el **jazz**, que improvisa y tiene *swing*, y el **rock**, con guitarra eléctrica y batería. **Rap**: hablar con ritmo sobre una base.
+hip hop | urbana-jazz | La cultura que nació en el Bronx, en Nueva York, en los años setenta: **rap**, *DJ*, *breakdance* y grafiti. La base se hace con trozos de otras canciones, los *samples*, puestos en bucle.
+música urbana | urbana-jazz | La que sale de las calles de la ciudad y de sus mezclas: rap, reguetón, trap. Manda el ritmo, sobre una base hecha con ordenador, y la voz habla tanto como canta.
 reguetón | urbana-jazz | Música de Puerto Rico y Panamá, de los años noventa, con el ritmo *dembow* y voz rapeada o cantada.
 soul | urbana-jazz | Música afroamericana de los años sesenta que junta góspel y rhythm and blues. Aretha Franklin, Otis Redding.
-flamenco; palos del flamenco; soleá; bulería; amalgama; cante jondo | urbana-jazz | Cante, toque y baile de Andalucía. Un **palo** es cada estilo: soleá, bulería, tangos, fandangos. Muchos usan un compás de doce con acentos desiguales. Patrimonio de la Humanidad desde 2010.
+flamenco; palos del flamenco; soleá; bulería; cante jondo | urbana-jazz | Cante, toque y baile de Andalucía. Un **palo** es cada estilo: soleá, bulería, tangos, fandangos. Muchos usan un compás de doce con acentos desiguales. Patrimonio de la Humanidad desde 2010.
+amalgama; compás de amalgama; compases de amalgama | urbana-jazz | El compás que junta dos distintos: **5/4** es 3 + 2; **7/8**, 2 + 2 + 3. En el flamenco, la soleá y la bulería mezclan grupos de tres y de dos en doce tiempos.
 música programática; música descriptiva; música diegética | generos-musicales | **Programática**: cuenta algo de fuera de la música, como una tormenta. **Absoluta**: no cuenta nada. En cine, **diegética**: la que oyen también los personajes, como una radio.
 música absoluta | generos-musicales | La que no cuenta nada de fuera: vale por sí misma. Una sinfonía de Brahms. Lo contrario es la programática.
 banda sonora | generos-musicales | Todo lo que suena en una película: diálogos, ruidos y música. A menudo se llama así solo a la música.
-derechos de autor en la música; sampling; sampleo; plagio | derechos-musica | Una canción tiene derechos de quien la escribe, de quien la canta y de quien la graba. **Samplear**: usar un trozo de otra grabación; hay que pedir permiso. Aquí los gestiona, entre otras, la **SGAE**.
+derechos de autor en la música; sampling; sampleo | derechos-musica | Una canción tiene derechos de quien la escribe, de quien la canta y de quien la graba. **Samplear**: usar un trozo de otra grabación; hay que pedir permiso. Aquí los gestiona, entre otras, la **SGAE**.
+plagio | derechos-musica | Copiar una obra, o parte de ella, y firmarla como propia. No hay un número de notas ni de segundos que se pueda copiar gratis: lo decide un juez, que compara melodía, armonía y letra con ayuda de músicos.
 SGAE | derechos-musica | Sociedad General de Autores y Editores: cobra por el uso de la música y el teatro de sus socios y se lo reparte. En España hay más entidades como ella.
 bombo; bombo a negras | urbana-jazz | El tambor más grave de la batería, que se toca con el pie. En el *house* y el *techno* suena en todos los tiempos.
 @ coro

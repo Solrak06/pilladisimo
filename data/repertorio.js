@@ -1469,7 +1469,7 @@ En «Me gusta el chocolate» el **sujeto** es *el chocolate*: si lo pones en plu
 - **Predicado**: *me gusta*. *Me* es el **complemento indirecto**: «a ella *le* gusta».
 - No hay complemento directo.
 Pasa igual con *encantar, doler, interesar, faltar* y *sobrar*.
-# valores de se; valores del se; funcion del se; funciones del se; que funcion tiene el se; tipos de se; como distingo los valores de se; clases de se; usos de se; como distingo el se; como distinguir el se; que valores tiene el se; como se que se es | gramaticalidad
+# valores de se; que es se; que es el se; valores del se; funcion del se; funciones del se; que funcion tiene el se; tipos de se; como distingo los valores de se; clases de se; usos de se; como distingo el se; como distinguir el se; que valores tiene el se; como se que se es | gramaticalidad
 - **Reflexivo**: a sí mismo. *Ana se peina.*
 - **Recíproco**: el uno al otro. *Ana y Luis se escriben.*
 - **Vale por «le»**: cuando detrás va *lo, la, los, las*. *Se lo di a Ana.*
@@ -1482,6 +1482,14 @@ Para distinguirlos, prueba en este orden: ¿vale por «le»?, ¿puedo añadir «
 | Tema | De qué trata | Media línea que empieza por un nombre: «La crítica al turismo masivo» |
 | Tesis | Qué defiende quien escribe | Una frase con verbo: «El turismo masivo vacía los barrios» |
 | Resumen | Lo que dice, en pequeño | De tres a cinco líneas, con tus palabras, sin opinar ni copiar |
+# como se hace una resena; como hacer una resena; que es una resena; resena de un libro; como se escribe una resena; partes de una resena; como hago la resena de un libro; resena critica; resena de una pelicula; como se hace la resena de un libro | texto-argumentativo medios
+Una reseña cuenta de qué va una obra **y la valora**. Las dos cosas, y en ese orden:
+1. **Presenta**: título, autor, año y género, en una frase.
+2. **De qué va**, en pocas líneas y sin contar el final.
+3. **Qué te parece y por qué**: el tema, los personajes, cómo está escrita. Cada opinión, con un ejemplo de la obra.
+4. **Para quién** la recomiendas, o por qué no.
+Es un texto expositivo y argumentativo a la vez. El fallo más corriente es quedarse en el resumen.
+? Cómo se escribe una opinión personal ; Tipos de textos periodísticos
 # como empezar un comentario critico; como empiezo un comentario critico; frases para un comentario critico; comentario critico ejemplo; como empezar un texto argumentativo; como empiezo un texto argumentativo; como se hace un comentario critico; como hago un comentario critico; como hacer un comentario critico; comentario critico | texto-argumentativo comentario-texto
 Empieza por tu postura, no por «En este texto…». Una entrada que funciona tiene dos frases: la situación y lo que tú defiendes.
 1. **Situación**: «Cada verano, medio país se queja del turismo y el otro medio vive de él».
@@ -3413,10 +3421,10 @@ Los seres vivos toman carbono-14 del aire o de la comida mientras viven. Al mori
 Se mide cuánto queda y se despeja el tiempo de $N=N_0\,e^{-\lambda t}$, con $\lambda=\dfrac{\ln 2}{T_{1/2}}$.
 Sirve para restos que estuvieron vivos, hasta unos 50 000 años. Para rocas o dinosaurios se usan otros, como el uranio o el potasio.
 ? ley de desintegración radiactiva ; qué es el periodo de semidesintegración
-# como se corrige la miopia; correccion de la miopia; que es la miopia; miopia; lente para la miopia; que lente corrige la miopia | ojo-espejos
+# como se corrige la miopia; que es la miopia y como se corrige; correccion de la miopia; que es la miopia; miopia; lente para la miopia; que lente corrige la miopia | ojo-espejos
 La **miopía** es ver mal **de lejos**: el ojo es demasiado largo o converge demasiado, y la imagen se forma **delante** de la retina.
 Se corrige con una lente **divergente** (potencia negativa), que separa un poco los rayos antes de entrar y lleva la imagen a la retina.
-# como se corrige la hipermetropia; correccion de la hipermetropia; que es la hipermetropia; hipermetropia; lente para la hipermetropia; que lente corrige la hipermetropia | ojo-espejos
+# como se corrige la hipermetropia; que es la hipermetropia y como se corrige; correccion de la hipermetropia; que es la hipermetropia; hipermetropia; lente para la hipermetropia; que lente corrige la hipermetropia | ojo-espejos
 La **hipermetropía** es ver mal **de cerca**: el ojo es corto o converge poco, y la imagen se formaría **detrás** de la retina.
 Se corrige con una lente **convergente** (potencia positiva), que junta los rayos antes de entrar.
 # distancia focal del ojo; cuantas dioptrias tiene el ojo; potencia del ojo; dioptrias del ojo; que potencia tiene el ojo humano; acomodacion del ojo | ojo-espejos
@@ -3595,7 +3603,15 @@ La $A$ se va de arriba y de abajo. Un terrón de azúcar hecho de materia nuclea
 | Se usa en | Centrales nucleares | Todavía en pruebas |
 | Residuos | Radiactivos durante mucho tiempo | Muchos menos |
 En las dos sobra energía porque falta masa: $E=\Delta m\,c^2$.
-# leyes de kepler; que dicen las leyes de kepler; las tres leyes de kepler; kepler leyes; cuales son las leyes de kepler; tres leyes de kepler | orbitas
+# paradoja de los gemelos; que es la paradoja de los gemelos; la paradoja de los gemelos | relatividad
+Una gemela viaja en una nave casi a la velocidad de la luz y vuelve. Su hermana, que se quedó en la Tierra, **ha envejecido más**.
+- **Por qué**: el tiempo de quien se mueve muy deprisa pasa más despacio visto desde fuera, $\Delta t=\gamma\,\Delta t_0$.
+- **Dónde está la paradoja**: para la viajera, la que se mueve es la Tierra. ¿No debería ser al revés?
+- **La salida**: no son casos iguales. La viajera frena, da la vuelta y cambia de sistema de referencia; la otra, no.
+Ejemplo: a $0{,}8c$, $\gamma=1{,}67$. Si para la viajera pasan 6 años, en la Tierra pasan 10.
+Se ha medido con relojes atómicos en aviones y satélites.
+? Qué es la dilatación del tiempo ; Contracción de longitudes
+# leyes de kepler; ley de kepler; que dicen las leyes de kepler; las tres leyes de kepler; kepler leyes; cuales son las leyes de kepler; tres leyes de kepler | orbitas
 1. **Primera**: cada planeta da vueltas en una **elipse**, con el Sol en un foco.
 2. **Segunda**: la línea del Sol al planeta barre **áreas iguales en tiempos iguales**. Cerca del Sol va más deprisa.
 3. **Tercera**: $T^2=\dfrac{4\pi^2}{GM}\,r^3$. Cuanto más lejos, más tarda.
@@ -3650,6 +3666,20 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# gases nobles; que son los gases nobles; propiedades de los gases nobles; por que los gases nobles no reaccionan; cuales son los gases nobles; por que son estables los gases nobles | tabla-periodica
+Los del **grupo 18**: helio, neón, argón, kriptón, xenón y radón. Son gases de átomos sueltos, sin color ni olor.
+- **Por qué apenas reaccionan**: tienen la última capa completa, $ns^2np^6$; el helio, $1s^2$. Ni les compensa ganar electrones ni soltarlos.
+- **En la tabla**: tienen la energía de ionización más alta de su periodo.
+- Los demás átomos tienden a quedarse como el gas noble más cercano: es la **regla del octeto**.
+Los grandes, como el xenón, sí forman algún compuesto, con flúor u oxígeno.
+? Cómo varía la energía de ionización ; Regla del octeto
+# como se calcula la masa molar; como se halla la masa molar; calcular la masa molar; como se calcula la masa molecular; diferencia entre masa molar y masa molecular | termoquimica
+Suma las **masas atómicas** de todos los átomos de la fórmula, cada una por las veces que sale. Para $\mathrm{H_2SO_4}$:
+$$2\cdot1+32+4\cdot16=98\ \text{g/mol}$$
+- **Con paréntesis**, multiplica todo lo de dentro: $\mathrm{Ca(OH)_2}$ son $40+2\cdot(16+1)=74$ g/mol.
+- **Masa molecular** es la de una molécula, en u; **masa molar**, la de un mol, en gramos. El número es el mismo.
+Con ella pasas de gramos a moles: $n=\dfrac mM$.
+? Masa molar del CaCO3 ; Cuántos moles hay en 10 g de NaOH
 # como formulo un hidrocarburo; como se formula un hidrocarburo; formular hidrocarburos; como formular alcanos alquenos y alquinos; como se nombran los hidrocarburos; como nombrar un hidrocarburo | organica
 El nombre dice los pasos. Con el **but-2-eno**:
 1. **Cuántos carbonos**: met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6. Aquí, cuatro en fila.
@@ -6780,6 +6810,91 @@ Si una palabra **negativa** abre la frase, el auxiliar pasa **delante del sujeto
 | We had **hardly** left when it rained. | **Hardly had we** left when it rained. |
 Si no hay auxiliar, se pone *do, does* o *did*, y el verbo vuelve a la forma base.
 ? Not only but also ; Question tags
+# vocabulario de medio ambiente en ingles; vocabulario sobre medio ambiente en ingles; palabras de medio ambiente en ingles; argumentos sobre medio ambiente en ingles; essay sobre medio ambiente; writing sobre medio ambiente; redaccion sobre medio ambiente en ingles; ideas sobre medio ambiente en ingles; vocabulario de el medio ambiente en ingles; vocabulario sobre el medio ambiente en ingles; palabras de el medio ambiente en ingles; argumentos sobre el medio ambiente en ingles; essay sobre el medio ambiente; writing sobre el medio ambiente; redaccion sobre el medio ambiente en ingles; ideas sobre el medio ambiente en ingles; vocabulario de el cambio climatico en ingles; vocabulario sobre el cambio climatico en ingles; palabras de el cambio climatico en ingles; argumentos sobre el cambio climatico en ingles; essay sobre el cambio climatico; writing sobre el cambio climatico; redaccion sobre el cambio climatico en ingles; ideas sobre el cambio climatico en ingles; vocabulario de cambio climatico en ingles; vocabulario sobre cambio climatico en ingles; palabras de cambio climatico en ingles; argumentos sobre cambio climatico en ingles; essay sobre cambio climatico; writing sobre cambio climatico; redaccion sobre cambio climatico en ingles; ideas sobre cambio climatico en ingles; vocabulario de la contaminacion en ingles; vocabulario sobre la contaminacion en ingles; palabras de la contaminacion en ingles; argumentos sobre la contaminacion en ingles; essay sobre la contaminacion; writing sobre la contaminacion; redaccion sobre la contaminacion en ingles; ideas sobre la contaminacion en ingles; vocabulario de reciclaje en ingles; vocabulario sobre reciclaje en ingles; palabras de reciclaje en ingles; argumentos sobre reciclaje en ingles; essay sobre reciclaje; writing sobre reciclaje; redaccion sobre reciclaje en ingles; ideas sobre reciclaje en ingles; environment vocabulary; vocabulary about the environment; essay about the environment; essay about climate change; vocabulario del medio ambiente en ingles | writing vocabulary
+| Inglés | Castellano |
+| climate change, global warming | cambio climático, calentamiento global |
+| greenhouse gases | gases de efecto invernadero |
+| fossil fuels | combustibles fósiles |
+| renewable energy | energía renovable |
+| waste, rubbish | residuos, basura |
+| single-use plastics | plásticos de un solo uso |
+| to run out of water | quedarse sin agua |
+| to cut emissions | reducir las emisiones |
+| endangered species | especies en peligro |
+| drought, flood | sequía, inundación |
+Frases que puedes usar:
+- *If we do not cut emissions, droughts will become more common.*
+- *Governments should invest in renewable energy.*
+- *Small changes, such as using public transport, make a difference.*
+? Vocabulario de redes sociales en inglés ; Linkers en inglés
+# vocabulario de redes sociales en ingles; vocabulario sobre redes sociales en ingles; palabras de redes sociales en ingles; argumentos sobre redes sociales en ingles; essay sobre redes sociales; writing sobre redes sociales; redaccion sobre redes sociales en ingles; ideas sobre redes sociales en ingles; vocabulario de las redes sociales en ingles; vocabulario sobre las redes sociales en ingles; palabras de las redes sociales en ingles; argumentos sobre las redes sociales en ingles; essay sobre las redes sociales; writing sobre las redes sociales; redaccion sobre las redes sociales en ingles; ideas sobre las redes sociales en ingles; vocabulario de tecnologia en ingles; vocabulario sobre tecnologia en ingles; palabras de tecnologia en ingles; argumentos sobre tecnologia en ingles; essay sobre tecnologia; writing sobre tecnologia; redaccion sobre tecnologia en ingles; ideas sobre tecnologia en ingles; vocabulario de la tecnologia en ingles; vocabulario sobre la tecnologia en ingles; palabras de la tecnologia en ingles; argumentos sobre la tecnologia en ingles; essay sobre la tecnologia; writing sobre la tecnologia; redaccion sobre la tecnologia en ingles; ideas sobre la tecnologia en ingles; vocabulario de moviles en ingles; vocabulario sobre moviles en ingles; palabras de moviles en ingles; argumentos sobre moviles en ingles; essay sobre moviles; writing sobre moviles; redaccion sobre moviles en ingles; ideas sobre moviles en ingles; vocabulario de internet en ingles; vocabulario sobre internet en ingles; palabras de internet en ingles; argumentos sobre internet en ingles; essay sobre internet; writing sobre internet; redaccion sobre internet en ingles; ideas sobre internet en ingles; vocabulario de inteligencia artificial en ingles; vocabulario sobre inteligencia artificial en ingles; palabras de inteligencia artificial en ingles; argumentos sobre inteligencia artificial en ingles; essay sobre inteligencia artificial; writing sobre inteligencia artificial; redaccion sobre inteligencia artificial en ingles; ideas sobre inteligencia artificial en ingles; social media vocabulary; vocabulary about social media; vocabulary about technology; essay about social media; essay about technology; essay about mobile phones | writing vocabulary
+| Inglés | Castellano |
+| social media, social networks | redes sociales |
+| to post, to share | publicar, compartir |
+| to be addicted to | estar enganchado a |
+| screen time | tiempo de pantalla |
+| to keep in touch | mantener el contacto |
+| fake news | noticias falsas |
+| cyberbullying | ciberacoso |
+| privacy, personal data | privacidad, datos personales |
+| device | aparato |
+| artificial intelligence (AI) | inteligencia artificial |
+Frases que puedes usar:
+- *Social media help us keep in touch with people who live far away.*
+- *Teenagers spend too much time looking at screens.*
+- *We should think twice before sharing personal data.*
+? Vocabulario de medio ambiente en inglés ; Frases hechas para el writing
+# vocabulario de inmigracion en ingles; vocabulario sobre inmigracion en ingles; palabras de inmigracion en ingles; argumentos sobre inmigracion en ingles; essay sobre inmigracion; writing sobre inmigracion; redaccion sobre inmigracion en ingles; ideas sobre inmigracion en ingles; vocabulario de la inmigracion en ingles; vocabulario sobre la inmigracion en ingles; palabras de la inmigracion en ingles; argumentos sobre la inmigracion en ingles; essay sobre la inmigracion; writing sobre la inmigracion; redaccion sobre la inmigracion en ingles; ideas sobre la inmigracion en ingles; vocabulario de racismo en ingles; vocabulario sobre racismo en ingles; palabras de racismo en ingles; argumentos sobre racismo en ingles; essay sobre racismo; writing sobre racismo; redaccion sobre racismo en ingles; ideas sobre racismo en ingles; vocabulario de refugiados en ingles; vocabulario sobre refugiados en ingles; palabras de refugiados en ingles; argumentos sobre refugiados en ingles; essay sobre refugiados; writing sobre refugiados; redaccion sobre refugiados en ingles; ideas sobre refugiados en ingles; immigration vocabulary; vocabulary about immigration; essay about immigration; essay about racism | writing vocabulary
+| Inglés | Castellano |
+| immigrant, refugee | inmigrante, refugiado |
+| to flee from war | huir de la guerra |
+| to seek a better life | buscar una vida mejor |
+| host country | país de acogida |
+| to settle in | instalarse en |
+| skills, workforce | capacidades, mano de obra |
+| to fit in | encajar, integrarse |
+| language barrier | barrera del idioma |
+| prejudice, discrimination | prejuicios, discriminación |
+| to contribute to | contribuir a |
+Frases que puedes usar:
+- *Immigrants contribute to the economy of the host country by working and paying taxes.*
+- *Many people leave their homes because they are fleeing from war.*
+- *Living with other cultures makes us more open-minded.*
+? Vocabulario de trabajo en inglés ; Linkers en inglés
+# vocabulario de salud en ingles; vocabulario sobre salud en ingles; palabras de salud en ingles; argumentos sobre salud en ingles; essay sobre salud; writing sobre salud; redaccion sobre salud en ingles; ideas sobre salud en ingles; vocabulario de la salud en ingles; vocabulario sobre la salud en ingles; palabras de la salud en ingles; argumentos sobre la salud en ingles; essay sobre la salud; writing sobre la salud; redaccion sobre la salud en ingles; ideas sobre la salud en ingles; vocabulario de salud mental en ingles; vocabulario sobre salud mental en ingles; palabras de salud mental en ingles; argumentos sobre salud mental en ingles; essay sobre salud mental; writing sobre salud mental; redaccion sobre salud mental en ingles; ideas sobre salud mental en ingles; vocabulario de deporte en ingles; vocabulario sobre deporte en ingles; palabras de deporte en ingles; argumentos sobre deporte en ingles; essay sobre deporte; writing sobre deporte; redaccion sobre deporte en ingles; ideas sobre deporte en ingles; vocabulario de el deporte en ingles; vocabulario sobre el deporte en ingles; palabras de el deporte en ingles; argumentos sobre el deporte en ingles; essay sobre el deporte; writing sobre el deporte; redaccion sobre el deporte en ingles; ideas sobre el deporte en ingles; vocabulario de comida sana en ingles; vocabulario sobre comida sana en ingles; palabras de comida sana en ingles; argumentos sobre comida sana en ingles; essay sobre comida sana; writing sobre comida sana; redaccion sobre comida sana en ingles; ideas sobre comida sana en ingles; vocabulario de habitos saludables en ingles; vocabulario sobre habitos saludables en ingles; palabras de habitos saludables en ingles; argumentos sobre habitos saludables en ingles; essay sobre habitos saludables; writing sobre habitos saludables; redaccion sobre habitos saludables en ingles; ideas sobre habitos saludables en ingles; health vocabulary; vocabulary about health; essay about healthy habits; essay about sport; essay about mental health | writing vocabulary
+| Inglés | Castellano |
+| healthy habits | hábitos saludables |
+| a balanced diet | una dieta equilibrada |
+| junk food | comida basura |
+| to keep fit | mantenerse en forma |
+| to work out, to do exercise | hacer ejercicio |
+| mental health | salud mental |
+| stress, anxiety | estrés, ansiedad |
+| to get enough sleep | dormir lo suficiente |
+| to quit smoking | dejar de fumar |
+| to be overweight | tener sobrepeso |
+Frases que puedes usar:
+- *Doing exercise reduces stress and helps you sleep better.*
+- *Junk food is cheap, but it is bad for your health.*
+- *Mental health is as important as physical health.*
+? Vocabulario de estudios en inglés ; Linkers en inglés
+# vocabulario de estudios en ingles; vocabulario sobre estudios en ingles; palabras de estudios en ingles; argumentos sobre estudios en ingles; essay sobre estudios; writing sobre estudios; redaccion sobre estudios en ingles; ideas sobre estudios en ingles; vocabulario de educacion en ingles; vocabulario sobre educacion en ingles; palabras de educacion en ingles; argumentos sobre educacion en ingles; essay sobre educacion; writing sobre educacion; redaccion sobre educacion en ingles; ideas sobre educacion en ingles; vocabulario de la educacion en ingles; vocabulario sobre la educacion en ingles; palabras de la educacion en ingles; argumentos sobre la educacion en ingles; essay sobre la educacion; writing sobre la educacion; redaccion sobre la educacion en ingles; ideas sobre la educacion en ingles; vocabulario de trabajo en ingles; vocabulario sobre trabajo en ingles; palabras de trabajo en ingles; argumentos sobre trabajo en ingles; essay sobre trabajo; writing sobre trabajo; redaccion sobre trabajo en ingles; ideas sobre trabajo en ingles; vocabulario de el trabajo en ingles; vocabulario sobre el trabajo en ingles; palabras de el trabajo en ingles; argumentos sobre el trabajo en ingles; essay sobre el trabajo; writing sobre el trabajo; redaccion sobre el trabajo en ingles; ideas sobre el trabajo en ingles; vocabulario de universidad en ingles; vocabulario sobre universidad en ingles; palabras de universidad en ingles; argumentos sobre universidad en ingles; essay sobre universidad; writing sobre universidad; redaccion sobre universidad en ingles; ideas sobre universidad en ingles; vocabulario de la universidad en ingles; vocabulario sobre la universidad en ingles; palabras de la universidad en ingles; argumentos sobre la universidad en ingles; essay sobre la universidad; writing sobre la universidad; redaccion sobre la universidad en ingles; ideas sobre la universidad en ingles; vocabulario de estudiar en el extranjero en ingles; vocabulario sobre estudiar en el extranjero en ingles; palabras de estudiar en el extranjero en ingles; argumentos sobre estudiar en el extranjero en ingles; essay sobre estudiar en el extranjero; writing sobre estudiar en el extranjero; redaccion sobre estudiar en el extranjero en ingles; ideas sobre estudiar en el extranjero en ingles; vocabulario de los deberes en ingles; vocabulario sobre los deberes en ingles; palabras de los deberes en ingles; argumentos sobre los deberes en ingles; essay sobre los deberes; writing sobre los deberes; redaccion sobre los deberes en ingles; ideas sobre los deberes en ingles; education vocabulary; vocabulary about education; vocabulary about work; vocabulary about jobs; essay about education; essay about university; essay about studying abroad; essay about homework | writing vocabulary
+| Inglés | Castellano |
+| degree | carrera, título |
+| to study abroad | estudiar en el extranjero |
+| to get good marks (UK), grades (US) | sacar buenas notas |
+| to pass / to fail an exam | aprobar / suspender un examen |
+| a gap year | un año sabático |
+| to apply for a job | solicitar un trabajo |
+| part-time job | trabajo a tiempo parcial |
+| salary, wages | sueldo |
+| unemployment | paro |
+| work experience | experiencia laboral |
+Frases que puedes usar:
+- *Studying abroad is a great way to become independent.*
+- *Having a part-time job teaches you the value of money.*
+- *A degree does not always guarantee a good job.*
+? Vocabulario de salud en inglés ; Cómo se escribe un for and against essay
 # sinonimos en ingles; synonyms; sinonimos para el writing; sinonimos para un essay en ingles; sinonimo de important; sinonimo de good en ingles; sinonimo de bad en ingles; sinonimo de big en ingles; sinonimo de think en ingles; sinonimo de say en ingles; sinonimos para no repetir palabras en ingles; vocabulario para no repetir en ingles; como evitar repetir palabras en ingles | writing vocabulary
 Para no repetir siempre la misma en el *writing*:
 | En vez de | Prueba |
@@ -6910,7 +7025,7 @@ Pídeme los de un verbo: «phrasal verbs con get».
 # phrasal verbs break; phrasal verb con break | phrasal-verbs
 - **break down**: averiarse; echarse a llorar. **break up**: romper una relación. **break into**: entrar a robar.
 - **break out**: estallar una guerra o un fuego. **break in**: entrar por la fuerza.
-# linkers; palabras para conectar ideas en ingles; palabras para unir ideas en ingles; palabras de enlace en ingles; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; linking words; linking words of contrast; linking words for contrast; words of contrast; connectors; connectors para el writing; conectores para el writing | writing
+# linkers; palabras para conectar ideas en ingles; palabras para unir ideas en ingles; palabras de enlace en ingles; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; linking words; connectors for an essay; connectors for an opinion essay; linkers for an essay; linkers for an opinion essay; linking words of contrast; linking words for contrast; words of contrast; connectors; connectors para el writing; conectores para el writing | writing
 | Para | Linkers | Detrás |
 | Añadir | moreover, in addition, besides | Coma |
 | Oponer | however, nevertheless, on the other hand | Coma |
@@ -7034,6 +7149,18 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
+# ser y estar en frances; diferencia entre ser y estar en frances; como se dice ser y estar en frances; como se dice estar en frances; me lio con el ser y el estar en frances; me lio con ser y estar en frances; ser o estar en frances; verbo ser en frances; verbo estar en frances; verbo etre; presente de etre; conjuga etre en presente | verbes
+El francés usa **un solo verbo**, *être*, para las dos cosas:
+| Castellano | Francés |
+| Soy alto | *Je suis grand* |
+| Estoy cansado | *Je suis fatigué* |
+| Estamos en casa | *Nous sommes à la maison* |
+Su presente: *je suis, tu es, il est, nous sommes, vous êtes, ils sont*.
+Donde el castellano dice *estar*, a veces va otro verbo:
+- Salud: *Je vais bien*, «estoy bien».
+- Estar haciendo algo: *Je mange*, o *Je suis en train de manger* si está pasando ahora mismo.
+Y *tener* en vez de *estar*: *J'ai faim*, *j'ai froid*.
+? Cuándo se usa être o avoir ; Conjuga être en imparfait
 # avoir o etre; diferencia entre etre y avoir; diferencia entre avoir y etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances | verbes
 En el *passé composé*, casi todos con **avoir**: *j'ai mangé*. Con **être**, solo estos:
 1. **Ir, venir y cambiar de estado**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir…*
@@ -7568,7 +7695,7 @@ Pintor del **Realismo** francés (1819-1877).
 Pintor francés (1832-1883), entre el Realismo y el Impresionismo.
 - **Rasgos**: **color plano**, poca sombra, contornos marcados y vida moderna. Se inspira en Velázquez y en Goya.
 - **Obras**: *Almuerzo sobre la hierba*, *Olympia* y *Un bar del Folies-Bergère*.
-# caracteristicas de monet; etapas de monet; estilo de monet; rasgos de monet; caracteristicas de la obra de monet; caracteristicas de claude monet; etapas de claude monet; estilo de claude monet; rasgos de claude monet; caracteristicas de la obra de claude monet; obras de monet; obras de claude monet | impresionismo
+# caracteristicas de monet; etapas de monet; estilo de monet; rasgos de monet; caracteristicas de la obra de monet; caracteristicas de claude monet; etapas de claude monet; estilo de claude monet; rasgos de claude monet; caracteristicas de la obra de claude monet; obras de monet; obras de claude monet; cuadros de monet; cuadros de claude monet; cuadros famosos de monet | impresionismo
 Pintor francés (1840-1926), el más fiel al **Impresionismo**.
 - **Rasgos**: pinta al aire libre la **luz** de un instante, con pinceladas sueltas de color puro y sombras de color.
 - **Obras**: *Impresión, sol naciente* (1872), que da nombre al grupo, y sus **series**: la catedral de Ruan, los almiares y los nenúfares.
@@ -7722,6 +7849,15 @@ Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una 
 - **Viento metal**: trompa, trompeta, trombón y tuba.
 - **Percusión**: afinada (timbales, xilófono) y sin afinar (caja, platos).
 Por el modo de sonar: cordófonos, aerófonos, membranófonos, idiófonos y electrófonos.
+# partes de una sinfonia; movimientos de una sinfonia; cuantos movimientos tiene una sinfonia; estructura de una sinfonia; partes de la sinfonia; movimientos de la sinfonia clasica | clasicismo-musical
+Cuatro movimientos, desde Haydn:
+| Movimiento | Tempo | Forma corriente |
+| 1.º | Rápido, a veces con una introducción lenta | Forma sonata |
+| 2.º | Lento | Lied o tema con variaciones |
+| 3.º | Moderado, de baile | Minueto con trío; desde Beethoven, *scherzo* |
+| 4.º | Rápido | Rondó o forma sonata |
+Hay excepciones: la *Sexta* de Beethoven tiene cinco, y la *Inacabada* de Schubert se quedó en dos.
+? Partes de la forma sonata ; Características del Clasicismo musical
 # formas musicales; tipos de formas musicales; estructuras musicales; forma sonata partes; partes de la forma sonata | clasicismo-musical barroco-clasicismo
 - **Binaria**: A B. **Ternaria**: A B A.
 - **Rondó**: A B A C A.
@@ -7920,6 +8056,11 @@ Tres o más notas a la vez. El más básico, la **tríada**: fundamental, tercer
 | Disminuida | Menor + menor | do mi♭ sol♭ |
 | Aumentada | Mayor + mayor | do mi sol♯ |
 Si la nota más grave no es la fundamental, está **invertido**.
+# acorde de septima de dominante; que es un acorde de septima de dominante; septima de dominante; que es la septima de dominante; dominante con septima | escalas-acordes
+El acorde de **cuatro notas** que se forma sobre el quinto grado: la tríada de dominante más una séptima menor. En do mayor, **sol, si, re, fa** (G7).
+- **Por qué tira tanto**: entre la tercera y la séptima, si y fa, hay un **tritono**, que suena inestable.
+- **Cómo resuelve**: la sensible, si, sube a do; la séptima, fa, baja a mi. Sale el acorde de tónica.
+? Séptima de dominante de sol mayor ; Cadencia perfecta en do mayor
 # clases de acordes; acordes; triadas; acordes de septima; tabla de acordes | escalas-acordes
 | Acorde | Desde la nota de abajo | Ejemplo |
 | Mayor | 4 semitonos y 3 | do-mi-sol |
@@ -9359,6 +9500,14 @@ Con el foco $F$ y la directriz $d$, por puntos:
 4. Repite con otras distancias y une los puntos a mano o con plantilla.
 Funciona porque cada punto está a la misma distancia, $x$, del foco y de la directriz.
 ? Qué son las cónicas ; Cómo se dibuja una elipse
+# dividir un segmento en partes iguales; como se divide un segmento en partes iguales; como dividir un segmento en partes iguales; como divido un segmento en partes iguales; dividir un segmento en tres partes iguales; dividir un segmento en cinco partes iguales; como se divide un segmento en n partes; division de un segmento | tangencias
+Con el **teorema de Tales**. Para dividir $AB$ en cinco partes:
+1. Desde $A$, traza una semirrecta cualquiera, inclinada.
+2. Con el compás, lleva sobre ella **cinco medidas iguales**, del tamaño que quieras.
+3. Une la última marca con $B$.
+4. Por las demás marcas, traza **paralelas** a esa recta con escuadra y cartabón. Donde corten a $AB$ están las divisiones.
+Sirve igual para tres, siete o las partes que te pidan.
+? Teorema de Tales ; Cómo se traza una mediatriz
 # ovalo; como se dibuja un ovalo; como se construye un ovalo; ovalo dado el eje mayor; ovoide; diferencia entre ovalo y elipse; que es un ovalo | tangencias conicas
 Una curva cerrada hecha con **arcos de circunferencia** que se enlazan sin pico. Se parece a la elipse, pero la elipse no tiene ningún trozo circular.
 Con el eje mayor $AB$:
