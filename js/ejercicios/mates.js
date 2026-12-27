@@ -143,6 +143,7 @@ s: Hay una raíz: multiplica y divide por el conjugado, $\sqrt{x^2+6x}+x$.
 s: Arriba queda $(x^2+6x)-x^2=6x$.
 s: $\dfrac{6x}{\sqrt{x^2+6x}+x}$: abajo se parece a $x+x=2x$. El límite es $\frac{6}{2}=3$.
 clave: Con raíces que se restan, conjugado.
+dib: Cocientes de polinomios
 
 # continuidad
 gen: m-continua
@@ -157,6 +158,7 @@ caza: Tres condiciones | Para ser continua en $a$: que exista $f(a)$, que exista
 
 # derivadas
 gen: m-derivada
+dib: Las reglas que más usas
 gen: m-tangente
 caza: Derivar sin despistes | La derivada de $\operatorname{sen}(3x)$ es [[$\cos(3x)$ => $3\cos(3x)$ => Falta la derivada de dentro.]]. La de $x^2e^x$ es ((igual a $(x^2+2x)e^x$)). La de $\sqrt x$ es [[$2\sqrt x$ => $\frac{1}{2\sqrt x}$ => Exponente $\frac12$, que baja a $-\frac12$.]]. La de $\frac{1}{x}$ es ((igual a $-\frac{1}{x^2}$)). La de $\pi^2$ es [[$2\pi$ => $0$ => Es un número: no cambia.]].
 
@@ -205,6 +207,7 @@ s: $f''(x)=-e^{-x}-(1-x)e^{-x}=(x-2)e^{-x}$.
 s: $e^{-x}$ nunca es cero: solo cuenta $x-2$. Se anula en $x=2$.
 s: Antes es negativa (∩) y después positiva (∪). Hay inflexión.
 clave: Con exponenciales, saca factor común: el signo lo decide el otro factor.
+dib: El punto de inflexión
 caza: Cuenco o montaña | Si $f''>0$, la gráfica es ((un cuenco ∪)). En una inflexión cambia [[el signo de $f'$ => el signo de $f''$ => Con $f'$ cambiaría la subida.]]. Si $f''(1)=0$, en 1 [[hay inflexión => puede haber inflexión => Hay que ver si cambia de signo.]]. Donde $f'$ tiene un máximo, $f$ tiene ((una inflexión)).
 
 # optimizacion
@@ -323,6 +326,7 @@ vf: Cuánto baila
 
 # intervalos
 gen: m-intervalo
+dib: Cuánto se abre
 caso: Con la misma muestra calculas un intervalo del 90 % y otro del 99 %.
 r: ¿Cuál es más ancho? | El del 99 % | El del 90 % => Con menos confianza, la red puede ser más pequeña. | Miden lo mismo => Solo si tienen la misma $z$.
 s: El 90 % usa $z=1{,}645$ y el 99 %, $2{,}575$.
