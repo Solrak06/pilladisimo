@@ -2,11 +2,11 @@
 PAU.examen('quimica', '26o', 2026, 'Ordinaria', 'https://www.ucm.es/file/qu%C3%8Dmica-26', String.raw`
 # 1 | 2,5 | Reacciones químicas | El cloruro de amonio, un fertilizante
 Los fertilizantes nitrogenados comenzaron a producirse a gran escala una vez desarrollado el proceso industrial de obtención del amoníaco. La reacción de amoniaco con ácidos permite formar sales amoniacales como el cloruro de amonio ($\mathrm{NH_{4}Cl}$), utilizado como fertilizante para cultivos de trigo, arroz y algodón.
-a) (1 punto) Sabiendo que la reacción de obtención de cloruro de amonio es $\mathrm{HCl}\,(\text{g})+\mathrm{NH_{3}}\,(\text{g})\to \mathrm{NH_{4}Cl}\,(\text{s})$: i) Calcule la variación de entalpía correspondiente a la obtención de 90,00 g de cloruro de amonio a 25 ºC, utilizando los datos termodinámicos de la Tabla. ii) Determine la temperatura a partir de la cual el proceso es espontáneo. (Considere que $\Delta H_r^\circ$ y $\Delta S_r^\circ$ no varían con la temperatura).
+a) (1 punto) Sabiendo que la reacción de obtención de cloruro de amonio es $\mathrm{HCl}\,(\text{g})+\mathrm{NH_{3}}\,(\text{g})\to \mathrm{NH_{4}Cl}\,(\text{s})$: i) Calcule la variación de entalpía correspondiente a la obtención de 90,00 g de cloruro de amonio a 25 °C, utilizando los datos termodinámicos de la Tabla. ii) Determine la temperatura a partir de la cual el proceso es espontáneo. (Considere que $\Delta H_r^\circ$ y $\Delta S_r^\circ$ no varían con la temperatura).
 [tabla ; $\Delta H_f^\circ$ (kJ·mol⁻¹) ; $S^\circ$ (J·mol⁻¹·K⁻¹) | $\mathrm{NH_4Cl}$ (s) ; −315,40 ; 94,60 | $\mathrm{HCl}$ (g) ; −92,30 ; 186,90 | $\mathrm{NH_3}$ (g) ; −46,30 ; 192,74]
-b) (1 punto) Se burbujea cierta cantidad de $\mathrm{NH_{3}}$ (g) sobre agua a 25 ºC y se obtiene una disolución acuosa de amoniaco con un pH = 11,0. Calcule la concentración inicial de la disolución de $\mathrm{NH_{3}}$.
+b) (1 punto) Se burbujea cierta cantidad de $\mathrm{NH_{3}}$ (g) sobre agua a 25 °C y se obtiene una disolución acuosa de amoniaco con un pH = 11,0. Calcule la concentración inicial de la disolución de $\mathrm{NH_{3}}$.
 c) (0,5 puntos) A 20 mL de una disolución acuosa de cloruro de amonio 0,10 M se le añaden 10 mL de nitrato de plata 0,10 M. Determine si se producirá precipitación de cloruro de plata. (Considere volúmenes aditivos).
-*Datos. Masas atómicas (u): H = 1,00; N = 14,00; Cl = 35,50. A 25 ºC: pK_b(NH₃) = 4,75; K_s(cloruro de plata) = 1,00×10⁻¹⁰.*
+*Datos. Masas atómicas (u): H = 1,00; N = 14,00; Cl = 35,50. A 25 °C: pK_b(NH₃) = 4,75; K_s(cloruro de plata) = 1,00×10⁻¹⁰.*
 ~ Entalpía, espontaneidad, pH de una base débil y precipitación | hess espontaneidad acidos-debiles precipitacion
 > Son tres problemas cortos con el mismo compuesto. En a) la tabla da la entalpía y la entropía de un mol; en b) se va del pH hacia atrás; en c) se compara $Q$ con $K_s$.
 %s perfil -90 60 | dh :: Reactivos arriba, producto abajo: sale calor
@@ -166,7 +166,7 @@ c) (1 punto) Complete las siguientes reacciones formulando y nombrando todos los
 Conteste a las siguientes cuestiones:
 a) (1 punto) Se construye una pila utilizando dos semiceldas: una con cromo metálico en contacto con una disolución 1,0 M de $\mathrm{Cr^{3+}}$, y otra con hierro metálico en contacto con una disolución 1,0 M de $\mathrm{Fe^{2+}}$. i) Escriba las semirreacciones que se producen en el ánodo y en el cátodo y la reacción iónica global. ii) Calcule el potencial estándar y escriba la notación simplificada de la pila.
 b) (1 punto) Tras funcionar durante un tiempo la pila del apartado anterior, se ha observado que la masa del electrodo del cátodo ha aumentado en 3,45 g. Determine la masa del electrodo del ánodo que ha reaccionado sabiendo que el rendimiento del proceso es del 77,8%.
-c) (0,5 puntos) Justifique qué ocurre cuando en un recipiente de $\mathrm{Ni}\,(\text{s})$ se almacena una disolución de sulfato de cobre(II) 1,0 M a 25 ºC. Utilice los potenciales estándar y escriba la reacción espontánea que se produce.
+c) (0,5 puntos) Justifique qué ocurre cuando en un recipiente de $\mathrm{Ni}\,(\text{s})$ se almacena una disolución de sulfato de cobre(II) 1,0 M a 25 °C. Utilice los potenciales estándar y escriba la reacción espontánea que se produce.
 *Datos. E°(Cr³⁺/Cr) = −0,74 V; E°(Fe²⁺/Fe) = −0,44 V; E°(Ni²⁺/Ni) = −0,25 V; E°(Cu²⁺/Cu) = 0,34 V. Masas atómicas (u): Cr = 52,0; Fe = 55,8.*
 ~ Pilas y potenciales | pilas electrolisis redox
 > El par con el potencial mayor se reduce: es el cátodo. Aquí los dos son negativos, y gana el menos negativo, el hierro.
@@ -198,9 +198,9 @@ c) (0,5 puntos) Justifique qué ocurre cuando en un recipiente de $\mathrm{Ni}\,
 ! El rendimiento va dividiendo: si el proceso aprovecha menos, hace falta gastar más, no menos.
 # 4B | 2,5 | Reacciones químicas | Velocidad y equilibrio del yoduro de hidrógeno
 Conteste a las siguientes cuestiones:
-a) (1 punto) Para la reacción de descomposición: $2\,\mathrm{AB}\,(\text{g})\rightleftharpoons \mathrm{A_{2}}\,(\text{g})+\mathrm{B_{2}}\,(\text{g})$, se sabe que su constante de velocidad a 50 ºC es: $k=8.8*10^{-4}$ s⁻¹. Escriba la ecuación de velocidad y explique, de forma razonada, si la velocidad de reacción aumenta o disminuye con el tiempo.
-b) (1 punto) En un recipiente de 5,0 L se introducen 0,40 mol de $\mathrm{HI}$ y, una vez cerrado, con una presión total de 1,0 atm y a 360 ºC, se establece el equilibrio: $2\,\mathrm{HI}\,(\text{g})\rightleftharpoons \mathrm{H_{2}}\,(\text{g})+\mathrm{I_{2}}\,(\text{g})$, con $K_c=0.040$ y $\Delta H_r^\circ<0$. Calcule la concentración de cada especie en el equilibrio y el valor de $K_p$.
-c) (0,5 puntos) Justifique si $K_c$ del equilibrio del apartado b) será mayor a 500 ºC que a 360 ºC. Considere que $\Delta H_r^\circ$ no varía con la temperatura.
+a) (1 punto) Para la reacción de descomposición: $2\,\mathrm{AB}\,(\text{g})\rightleftharpoons \mathrm{A_{2}}\,(\text{g})+\mathrm{B_{2}}\,(\text{g})$, se sabe que su constante de velocidad a 50 °C es: $k=8.8*10^{-4}$ s⁻¹. Escriba la ecuación de velocidad y explique, de forma razonada, si la velocidad de reacción aumenta o disminuye con el tiempo.
+b) (1 punto) En un recipiente de 5,0 L se introducen 0,40 mol de $\mathrm{HI}$ y, una vez cerrado, con una presión total de 1,0 atm y a 360 °C, se establece el equilibrio: $2\,\mathrm{HI}\,(\text{g})\rightleftharpoons \mathrm{H_{2}}\,(\text{g})+\mathrm{I_{2}}\,(\text{g})$, con $K_c=0.040$ y $\Delta H_r^\circ<0$. Calcule la concentración de cada especie en el equilibrio y el valor de $K_p$.
+c) (0,5 puntos) Justifique si $K_c$ del equilibrio del apartado b) será mayor a 500 °C que a 360 °C. Considere que $\Delta H_r^\circ$ no varía con la temperatura.
 ~ Orden de reacción y equilibrio | ecuacion-velocidad equilibrio le-chatelier
 > Las unidades de $k$ dicen el orden: s⁻¹ es orden 1, aunque el coeficiente sea 2. En el equilibrio, un cuadrado perfecto evita la ecuación de segundo grado.
 %s equil HI ; H₂,I₂ | 20 0 | 14 6 :: Parte del HI se descompone, no todo
@@ -221,9 +221,9 @@ c) (0,5 puntos) Justifique si $K_c$ del equilibrio del apartado b) será mayor a
 - $\Delta H_r^\circ<0$: la reacción directa es exotérmica, desprende calor.
 - Al calentar, el equilibrio se desplaza hacia donde se absorbe calor: hacia la izquierda.
 - Quedan menos productos y más reactivo, así que $K_c$ baja.
-= No: a 500 ºC, $K_c$ es menor.
+= No: a 500 °C, $K_c$ es menor.
 + 0.25 | La reacción es exotérmica y al calentar se desplaza hacia los reactivos | exotermica, reactivos/izquierda/inversa
-+ 0.25 | $K_c$ es menor a 500 ºC | menor/disminuye/baja
++ 0.25 | $K_c$ es menor a 500 °C | menor/disminuye/baja
 ! El orden no se lee en los coeficientes. Con $k$ en s⁻¹ es 1, aunque en la ecuación ponga «2 AB».
 `);
 PAU.examen('quimica', '26o2', 2026, 'Ordinaria, otra fecha', 'https://www.ucm.es/file/qu%C3%8Dmica-27', String.raw`
@@ -231,8 +231,8 @@ PAU.examen('quimica', '26o2', 2026, 'Ordinaria, otra fecha', 'https://www.ucm.es
 En un laboratorio de materiales se estudia la corrosión del cobre en presencia de ácido nítrico diluido, porque esta reacción es la responsable tanto de la disolución de cobre metálico en procesos industriales como de la generación de óxidos de nitrógeno contaminantes. En el proceso de corrosión, el cobre metálico reacciona con el ácido nítrico dando lugar a nitrato de cobre(II), óxido de nitrógeno(II) y agua.
 a) (1 punto) Ajuste la reacción molecular por el método del ion electrón, indicando cuáles son las semirreacciones de oxidación y reducción.
 b) (0,5 puntos) A partir de la reacción del apartado anterior, un estudiante propone reproducir el proceso de corrosión del cobre en una celda electroquímica formada por un electrodo de Cu y otro electrodo inerte de platino, ambos sumergidos en una disolución de $\mathrm{HNO_{3}}$ 1 M. Identifique el ánodo y el cátodo especificando en qué electrodo tiene lugar la oxidación y en cuál la reducción y calcule el potencial estándar de la pila.
-c) (1 punto) Por motivos medioambientales, es importante reducir la cantidad de iones $\mathrm{Cu^{2+}}$ presentes en disoluciones acuosas. Se sabe que si añadimos una disolución de $\mathrm{NaOH}$ de pH = 9,0, se puede formar un precipitado de $\mathrm{Cu(OH)_{2}}$, lo que permite eliminar el cobre por filtración. Escriba la ecuación química del equilibrio de solubilidad de $\mathrm{Cu(OH)_{2}}$, indicando el estado físico de cada especie. Determine la concentración molar de iones $\mathrm{Cu^{2+}}$ a partir de la cual comienza a precipitar $\mathrm{Cu(OH)_{2}}$ al añadir la disolución de $\mathrm{NaOH}$ de pH = 9,0 a 25 ºC.
-*Datos. E°(V): (Cu²⁺/Cu) = 0,34; (NO₃⁻/NO) = 0,96. A 25 ºC, K_s(Cu(OH)₂) = 2,2·10⁻²⁰.*
+c) (1 punto) Por motivos medioambientales, es importante reducir la cantidad de iones $\mathrm{Cu^{2+}}$ presentes en disoluciones acuosas. Se sabe que si añadimos una disolución de $\mathrm{NaOH}$ de pH = 9,0, se puede formar un precipitado de $\mathrm{Cu(OH)_{2}}$, lo que permite eliminar el cobre por filtración. Escriba la ecuación química del equilibrio de solubilidad de $\mathrm{Cu(OH)_{2}}$, indicando el estado físico de cada especie. Determine la concentración molar de iones $\mathrm{Cu^{2+}}$ a partir de la cual comienza a precipitar $\mathrm{Cu(OH)_{2}}$ al añadir la disolución de $\mathrm{NaOH}$ de pH = 9,0 a 25 °C.
+*Datos. E°(V): (Cu²⁺/Cu) = 0,34; (NO₃⁻/NO) = 0,96. A 25 °C, K_s(Cu(OH)₂) = 2,2·10⁻²⁰.*
 ~ Ajuste redox, pila y precipitación | redox pilas precipitacion
 > El cobre pasa de 0 a +2 y el nitrógeno de +5 a +2. Con eso ya se sabe quién se oxida y quién se reduce.
 %s pila Cu Pt=NO₃- 0,62
@@ -400,7 +400,7 @@ b) (1,5 puntos) Complete las siguientes reacciones con el producto mayoritario, 
 Se pretende sintetizar metanol líquido, $\mathrm{CH_{3}OH}$, mediante la reacción del monóxido de carbono con hidrógeno molecular.
 a) (1 punto) Escriba la ecuación química ajustada detallando el estado de las especies, y calcule la energía de Gibbs estándar de la reacción a 25 °C.
 b) (0,5 puntos) A 25 °C, la reacción de síntesis de metanol es termodinámicamente posible, pero cinéticamente muy lenta. Justifique razonadamente cuál o cuáles de las siguientes propuestas aumentan la velocidad de reacción: i) Uso de un catalizador adecuado. ii) Aumento de la temperatura de operación. iii) Aumento de las presiones parciales de los reactivos.
-c) (1 punto) En un experimento se han sintetizado 145 mL de metanol de densidad 0,786 g·cm⁻³. Suponiendo que el rendimiento de la reacción es del 87,0 %, calcule el volumen de hidrógeno que ha reaccionado, medido a 25 ºC y 0,980 atm.
+c) (1 punto) En un experimento se han sintetizado 145 mL de metanol de densidad 0,786 g·cm⁻³. Suponiendo que el rendimiento de la reacción es del 87,0 %, calcule el volumen de hidrógeno que ha reaccionado, medido a 25 °C y 0,980 atm.
 *Datos. A 298 K, ΔH_f° (kJ·mol⁻¹): CH₃OH (l) = −238,7; CO (g) = −110,5. S° (J·mol⁻¹·K⁻¹): CH₃OH (l) = 126,8; CO (g) = 197,7; H₂ (g) = 130,7. R = 0,0820 atm·L·mol⁻¹·K⁻¹. Masas atómicas (u): H = 1,0; C = 12,0; O = 16,0.*
 ~ Energía de Gibbs, velocidad y rendimiento | espontaneidad cinetica hess
 > No dan $\Delta G_f^\circ$, pero sí entalpías y entropías: $\Delta G=\Delta H-T\Delta S$. La entalpía de formación del $\mathrm{H_{2}}$ es cero, su entropía no.
@@ -431,7 +431,7 @@ Conteste a las siguientes cuestiones:
 a) (0,5 puntos) En una planta industrial de síntesis de amoniaco se preparan disoluciones para su comercialización mezclándolo con agua. Calcule la molaridad de la disolución de amoniaco comercial preparada sabiendo que se almacena en botellas de 1,0 L, al 8,0% en masa, y siendo la densidad de la disolución de 0,85 g·cm⁻³.
 b) (1 punto) Calcule el pH y el grado de disociación de la disolución del apartado anterior.
 c) (1 punto) Se hacen reaccionar 15,00 mL de una disolución acuosa de $\mathrm{HCl}$ 2,50 M con 25,00 mL de otra disolución acuosa de $\mathrm{NaOH}$ 1,70 M, ambas a 25 °C. Escriba la ecuación de la reacción que ocurre y calcule el pH de la disolución resultante. Considere volúmenes aditivos.
-*Datos. A 25 ºC, K_b(NH₃) = 1,8·10⁻⁵. Masas atómicas (u): H = 1,0; N = 14,0.*
+*Datos. A 25 °C, K_b(NH₃) = 1,8·10⁻⁵. Masas atómicas (u): H = 1,0; N = 14,0.*
 ~ Concentración, base débil y neutralización | acidos-debiles acido-base valoraciones
 > El amoniaco es una base débil: hace falta $K_b$. El ácido clorhídrico y la sosa son fuertes: basta con ver cuál sobra.
 %s acido debil :: Una base débil se comporta igual: casi todo se queda sin reaccionar
@@ -456,7 +456,7 @@ c) (1 punto) Se hacen reaccionar 15,00 mL de una disolución acuosa de $\mathrm{
 `);
 PAU.examen('quimica', '26e', 2026, 'Extraordinaria', 'https://www.ucm.es/file/qu%C3%8Dmica-28', String.raw`
 # 1 | 2,5 | Reacciones químicas | Dos botellas sin etiqueta
-En el laboratorio se dispone de dos disoluciones acuosas: ácido clorhídrico 0,85 M y ácido acético (ácido etanoico) 1,1 M. Las etiquetas se han borrado y, con el fin de identificarlas correctamente, se han hecho los siguientes experimentos a 25 ºC:
+En el laboratorio se dispone de dos disoluciones acuosas: ácido clorhídrico 0,85 M y ácido acético (ácido etanoico) 1,1 M. Las etiquetas se han borrado y, con el fin de identificarlas correctamente, se han hecho los siguientes experimentos a 25 °C:
 * Experimento 1: se ha medido el pH de ambas disoluciones de ácidos, obteniéndose: 0,071 y 2,4.
 * Experimento 2: se han valorado 10 mL de cada ácido con una disolución acuosa de hidróxido de potasio 1,2 M.
 * Experimento 3: se ha hecho reaccionar el ácido de pH = 0,071 con óxido de manganeso(IV).
@@ -464,7 +464,7 @@ Responda a las siguientes cuestiones:
 a) (1 punto) Calcule el valor de pH de cada disolución, compárelo con los valores experimentales obtenidos en el experimento 1, e identifique correctamente ambas disoluciones.
 b) (0,5 puntos) Para cada ácido, escriba la reacción de neutralización que se produce en el experimento 2 y determine el volumen de hidróxido de potasio necesario para alcanzar el punto de equivalencia.
 c) (1 punto) Sabiendo que en el experimento 3 tiene lugar una reacción redox, en la que se forman cloruro de manganeso(II), agua y cloro gaseoso, escriba y ajuste por el método de ion electrón las semirreacciones de oxidación y reducción resultantes, y las reacciones iónica y molecular.
-*Dato. A 25 ºC, pK_a (ácido acético) = 4,8.*
+*Dato. A 25 °C, pK_a (ácido acético) = 4,8.*
 ~ Ácido fuerte y débil, valoración y ajuste redox | acido-base acidos-debiles valoraciones redox
 > El clorhídrico es fuerte: se disocia entero y su pH sale directo. El acético es débil: hace falta $K_a$.
 %s acido debil :: El ácido acético casi no se disocia: por eso su pH es más alto aunque esté más concentrado
@@ -623,7 +623,7 @@ c) (1 punto) Formule la reacción de adición de $\mathrm{Cl_{2}}$ a $\mathrm{CH
 + 0.5 | Aumenta: más choques superan la energía de activación (Arrhenius) | aumenta/mayor/crece, activacion/arrhenius/choques/colisiones
 ! Los números del nombre se cuentan desde el grupo que manda: en el 2,3,3-trimetilbutanal, desde el CHO.
 # 4A | 2,5 | Reacciones químicas | El equilibrio del NOBr
-Se introducen 2,50 mol de $\mathrm{NOBr}$ en un recipiente de 10,0 L, se calienta a 300 ºC y se deja que se alcance el siguiente equilibrio: $2\,\mathrm{NOBr}\,(\text{g})\rightleftharpoons 2\,\mathrm{NO}\,(\text{g})+\mathrm{Br_{2}}\,(\text{g})$. Se observa que, una vez alcanzado dicho equilibrio, la presión parcial de $\mathrm{Br_{2}}$ es de 4,85 atm.
+Se introducen 2,50 mol de $\mathrm{NOBr}$ en un recipiente de 10,0 L, se calienta a 300 °C y se deja que se alcance el siguiente equilibrio: $2\,\mathrm{NOBr}\,(\text{g})\rightleftharpoons 2\,\mathrm{NO}\,(\text{g})+\mathrm{Br_{2}}\,(\text{g})$. Se observa que, una vez alcanzado dicho equilibrio, la presión parcial de $\mathrm{Br_{2}}$ es de 4,85 atm.
 a) (1 punto) Calcule las presiones parciales de todas las especies en el equilibrio.
 b) (0,5 puntos) Determine $K_p$ y $K_c$.
 c) (0,5 puntos) Razone cómo evoluciona el equilibrio si se disminuye el volumen del recipiente.
@@ -656,7 +656,7 @@ d) (0,5 puntos) Escriba y justifique la ecuación de velocidad de la reacción d
 + 0.25 | $v=k[\mathrm{NOBr}]^2$ | nobr
 ! Por cada $\mathrm{Br_2}$ salen dos NO: la presión del NO es el doble, no la misma.
 # 4B | 2,5 | Reacciones químicas | El fluoruro de magnesio
-La cantidad máxima de fluoruro de magnesio que se puede disolver a 25 ºC en 500 mL de agua es de 65,4 mg.
+La cantidad máxima de fluoruro de magnesio que se puede disolver a 25 °C en 500 mL de agua es de 65,4 mg.
 a) (0,5 puntos) Formule el equilibrio de solubilidad del fluoruro de magnesio en agua, detallando el estado de agregación de cada especie.
 b) (1 punto) Calcule la solubilidad molar y la constante del producto de solubilidad del fluoruro de magnesio en agua. Considere despreciable el volumen que ocupa el fluoruro de magnesio sólido.
 c) (1 punto) Una de las formas de obtención de fluoruro de magnesio es mediante la siguiente reacción: $\mathrm{Mg(OH)_{2}}\,(\text{s})+2\,\mathrm{HF}\,(\text{ac})\to \mathrm{MgF_{2}}\,(\text{s})+2\,\mathrm{H_{2}O}\,(\text{l})$. Calcule el rendimiento de esta reacción si al reaccionar 180 mg de $\mathrm{Mg(OH)_{2}}$ con 75 mL de $\mathrm{HF}$ 0,10 M, se obtienen 0,16 g de $\mathrm{MgF_{2}}$.
@@ -686,7 +686,7 @@ PAU.examen('quimica', '25o', 2025, 'Ordinaria', 'https://www.ucm.es/file/qu%C3%8
 Responda a las siguientes preguntas:
 [tabla A 300 K ; $\Delta G_f^\circ$ (kJ·mol⁻¹) ; $\Delta H_f^\circ$ (kJ·mol⁻¹) ; $S^\circ$ (J·K⁻¹·mol⁻¹) | $\mathrm{NH_4NO_3}$ ; −184 ; −366 ; 151 | $\mathrm{HNO_3}$ ; −81 ; ; | $\mathrm{NH_3}$ ; −17 ; ; | $\mathrm{N_2O}$ ; ; 82 ; 220 | $\mathrm{H_2O}$ ; ; −241 ; 189]
 a) (0,75 puntos) El nitrato de amonio es un compuesto con muchas aplicaciones, cuya síntesis se realiza por reacción directa de ácido nítrico y amoniaco. Escriba la reacción ajustada que se produce y, haciendo uso de la Tabla, calcule $\Delta G_r^\circ$ a 300 K. Justifique la espontaneidad de la reacción.
-b) (0,75 puntos) Una de las aplicaciones del nitrato de amonio es como explosivo, ya que en ciertas condiciones (temperaturas por encima de 175 ºC) se produce de forma explosiva la reacción de descomposición que da lugar a óxido de dinitrógeno y agua. Escriba la reacción ajustada y con los datos de la Tabla calcule $\Delta H_r^\circ$ y $\Delta S_r^\circ$. Determine $\Delta G_r^\circ$ a 450 K para dicha reacción. Considere que $\Delta H_r^\circ$ y $\Delta S_r^\circ$ no cambian con la temperatura. Justifique si la reacción es exotérmica y espontánea.
+b) (0,75 puntos) Una de las aplicaciones del nitrato de amonio es como explosivo, ya que en ciertas condiciones (temperaturas por encima de 175 °C) se produce de forma explosiva la reacción de descomposición que da lugar a óxido de dinitrógeno y agua. Escriba la reacción ajustada y con los datos de la Tabla calcule $\Delta H_r^\circ$ y $\Delta S_r^\circ$. Determine $\Delta G_r^\circ$ a 450 K para dicha reacción. Considere que $\Delta H_r^\circ$ y $\Delta S_r^\circ$ no cambian con la temperatura. Justifique si la reacción es exotérmica y espontánea.
 c) (0,5 puntos) Escriba la ley de velocidad de la reacción de descomposición del nitrato de amonio considerando que las unidades de su constante de velocidad son s⁻¹, e indique el orden de la reacción.
 d) (0,5 puntos) Explique cómo afecta a la velocidad de la reacción de descomposición del nitrato de amonio una disminución de la temperatura.
 ~ Energía de Gibbs, entropía y velocidad | espontaneidad hess ecuacion-velocidad cinetica
@@ -860,9 +860,9 @@ c) (1 punto) Dados los compuestos $\mathrm{CH_{3}\text{–}CHOH\text{–}CH_{3}}
 + 0.3 | Es el mayoritario, según la regla de Markovnikov | mayoritario, markovnikov
 ! Hidratar un alqueno y deshidratar un alcohol son la misma reacción en los dos sentidos. Un alcohol no puede hidratarse.
 # 4A | 2,5 | Reacciones químicas | El ácido butanoico
-El ácido butanoico ($\mathrm{C_{3}H_{7}COOH}$) es un ácido monoprótico débil que se utiliza en muchas aplicaciones de la vida cotidiana, por ejemplo para mantener la frescura del pan, como aromatizante en jarabes o para mejorar la jugosidad de la carne, entre otras. A 25 ºC se preparan 250 mL de una disolución 0,250 M de este ácido con pH = 2,72.
+El ácido butanoico ($\mathrm{C_{3}H_{7}COOH}$) es un ácido monoprótico débil que se utiliza en muchas aplicaciones de la vida cotidiana, por ejemplo para mantener la frescura del pan, como aromatizante en jarabes o para mejorar la jugosidad de la carne, entre otras. A 25 °C se preparan 250 mL de una disolución 0,250 M de este ácido con pH = 2,72.
 a) (1,5 puntos) Escriba ajustada la reacción de disociación en agua y calcule el porcentaje de disociación del ácido y el pK_a.
-b) (0,5 puntos) A 25 ºC se prepara una disolución de butanoato de sodio ($\mathrm{C_{3}H_{7}COONa}$). Razone, si su pH será mayor, menor o igual que el de la disolución del enunciado.
+b) (0,5 puntos) A 25 °C se prepara una disolución de butanoato de sodio ($\mathrm{C_{3}H_{7}COONa}$). Razone, si su pH será mayor, menor o igual que el de la disolución del enunciado.
 c) (0,5 puntos) Justifique si se formaría una disolución reguladora al mezclar la disolución del enunciado con una disolución de butanoato de sodio.
 ~ Ácido débil, hidrólisis y disolución reguladora | acidos-debiles acido-base
 > El pH da directamente lo que se ha disociado. El volumen, 250 mL, no hace falta.
@@ -889,7 +889,7 @@ c) (0,5 puntos) Justifique si se formaría una disolución reguladora al mezclar
 + 0.25 | Amortigua el pH al añadir ácido o base | ph
 ! $[\mathrm{H_3O^+}]=10^{-\text{pH}}$, no $\text{pH}/14$ ni nada parecido. Y el 0,250 es la concentración inicial, no la del equilibrio.
 # 4B | 2,5 | Reacciones químicas | La síntesis del amoniaco
-En un recipiente de 2,50 L se introducen 0,0200 mol de $\mathrm{N_{2}}$ y 0,0300 mol de $\mathrm{H_{2}}$. Se eleva la temperatura hasta 400 ºC, y la reacción $\mathrm{N_{2}}\,(\text{g})+3\,\mathrm{H_{2}}\,(\text{g})\rightleftharpoons 2\,\mathrm{NH_{3}}\,(\text{g})$ alcanza el equilibrio, obteniéndose $\Delta H_r<0$ y una concentración de $\mathrm{NH_{3}}$ (g) de 0,00375 mol·L⁻¹.
+En un recipiente de 2,50 L se introducen 0,0200 mol de $\mathrm{N_{2}}$ y 0,0300 mol de $\mathrm{H_{2}}$. Se eleva la temperatura hasta 400 °C, y la reacción $\mathrm{N_{2}}\,(\text{g})+3\,\mathrm{H_{2}}\,(\text{g})\rightleftharpoons 2\,\mathrm{NH_{3}}\,(\text{g})$ alcanza el equilibrio, obteniéndose $\Delta H_r<0$ y una concentración de $\mathrm{NH_{3}}$ (g) de 0,00375 mol·L⁻¹.
 a) (1 punto) Calcule las presiones parciales de cada sustancia en el equilibrio y la presión total.
 b) (0,5 puntos) Obtenga $K_p$ y $K_c$.
 c) (0,5 puntos) Justifique si el rendimiento del proceso aumenta realizándolo a menor temperatura.
@@ -1333,7 +1333,7 @@ d) (0,75 puntos) Las temperaturas de ebullición del etano, cloroetano y etanol 
 En el proceso de la fotosíntesis, el dióxido de carbono y el agua, en presencia de clorofila y luz solar, se convierten en carbohidratos, como la glucosa, y se libera oxígeno molecular. Responda a las siguientes preguntas:
 a) (0,5 puntos) Escriba y ajuste la reacción de formación de la glucosa ($\mathrm{C_{6}H_{12}O_{6}}$) a través del proceso de fotosíntesis a 25 °C. Indique el estado de los compuestos.
 b) (0,75 puntos) Calcule la entalpía y la entropía de la reacción.
-c) (0,5 puntos) Razone si la reacción es espontánea a 25 ºC.
+c) (0,5 puntos) Razone si la reacción es espontánea a 25 °C.
 d) (0,75 puntos) ¿Qué volumen de dióxido de carbono se necesitará para llevar a cabo la síntesis de 1,00 kg de glucosa a 25 °C y 1,00 atm de presión?
 *Datos. A 298 K, ΔH_f⁰ (kJ⋅mol⁻¹): C₆H₁₂O₆ (s) = −1268,0; CO₂ (g) = −393,5; H₂O (l) = −285,8. S⁰ (J⋅mol⁻¹⋅K⁻¹): C₆H₁₂O₆ (s) = 213,7; CO₂ (g) = 213,6; H₂O (l) = 69,9; O₂ (g) = 205,0. Masas atómicas (u): H = 1; C = 12; O = 16. R = 0,0820 atm⋅L⋅mol⁻¹⋅K⁻¹.*
 ~ Entalpía, entropía y espontaneidad | hess espontaneidad termoquimica
@@ -1360,7 +1360,7 @@ d) (0,75 puntos) ¿Qué volumen de dióxido de carbono se necesitará para lleva
 ! La entropía viene en julios y la entalpía en kilojulios: antes de restar, las dos en lo mismo.
 # 4B | 2,5 | Reacciones químicas | Dos frases sobre el pH
 Razone si las siguientes afirmaciones son verdaderas o falsas. Escriba las reacciones que tienen lugar para justificar su respuesta y realice, en su caso, los cálculos necesarios.
-a) (1,25 puntos) “El pH a 25 ºC de la disolución resultante de mezclar 50 mL de una disolución 0,5 M de ácido nitroso con 50 mL de una disolución de hidróxido de sodio de igual concentración es neutro”.
+a) (1,25 puntos) “El pH a 25 °C de la disolución resultante de mezclar 50 mL de una disolución 0,5 M de ácido nitroso con 50 mL de una disolución de hidróxido de sodio de igual concentración es neutro”.
 b) (1,25 puntos) “La cantidad de fenilamina ($\mathrm{C_{6}H_{5}\text{–}NH_{2}}$) necesaria para preparar una disolución de 100 mL de pH = 9, es mayor de 1 g”.
 *Datos. pK_a (ácido nitroso) = 3,3; pK_b (fenilamina) = 9,13; Masas atómicas (u): H = 1; C = 12; N = 14.*
 ~ Hidrólisis y base débil | acidos-debiles acido-base valoraciones
@@ -1386,7 +1386,7 @@ El encalado es una práctica tradicional donde la “cal viva” reacciona con a
 a) (0,5 puntos) La cal viva, $\mathrm{CaO}$, se obtiene por calcinación de carbonato de calcio a una temperatura de unos 900 °C, según la reacción: $\mathrm{CaCO_{3}}\,(\text{s})\to \mathrm{CaO}\,(\text{s})+\mathrm{CO_{2}}\,(\text{g})$, con aporte de calor. Utilice los datos termodinámicos adjuntos para calcular la variación de entalpía correspondiente a la formación de 100 g de cal viva. (Se admite que $\Delta H_r^\circ$ se mantiene constante con la temperatura).
 b) (0,75 puntos) Se valoran 250 mL de disolución 0,00100 M de cal apagada, $\mathrm{Ca(OH)_{2}}$, con una disolución 0,0500 M de ácido nítrico. Escriba ajustada la reacción de neutralización y calcule el volumen de disolución de ácido nítrico necesario para alcanzar el punto de equivalencia.
 c) (0,5 puntos) Justifique, sin hacer cálculos, si el pH en el punto de equivalencia de una neutralización de cal apagada con ácido acético es mayor, igual o menor a 7. Formule todas las reacciones que tienen lugar.
-d) (0,75 puntos) Calcule el pH de una disolución saturada de $\mathrm{Ca(OH)_{2}}$ en agua a 25 ºC. Escriba el equilibrio de solubilidad indicando el estado de las especies involucradas.
+d) (0,75 puntos) Calcule el pH de una disolución saturada de $\mathrm{Ca(OH)_{2}}$ en agua a 25 °C. Escriba el equilibrio de solubilidad indicando el estado de las especies involucradas.
 *Datos. A 298 K, ΔH_f⁰ (kJ⋅mol⁻¹): CaCO₃ (s) = −1206,9; CaO (s) = −635,1; CO₂ (g) = −393,5. Masas atómicas (u): O = 16,0; Ca = 40,1. pK_a (ácido acético) = 4,75. K_s (Ca(OH)₂) = 1,00×10⁻⁵.*
 ~ Entalpía, valoración, hidrólisis y solubilidad | hess valoraciones acidos-debiles solubilidad
 > Cada $\mathrm{Ca(OH)_{2}}$ suelta **dos** $\mathrm{OH^{-}}$. Ese 2 aparece en b) y en d).
@@ -1563,7 +1563,7 @@ c) (0,75 puntos) Complete las siguientes reacciones, indicando el tipo de reacci
 El permanganato de potasio, en medio ácido clorhídrico, oxida al peróxido de hidrógeno produciendo oxígeno, cloruro de manganeso(II), cloruro de potasio y agua. Conteste a las siguientes cuestiones:
 a) (1,5 puntos) Ajuste las semirreacciones de oxidación y reducción utilizando el método del ion electrón, y las reacciones iónica y molecular. Indique el agente oxidante y el reductor, así como el elemento que se oxida y el que se reduce.
 b) (0,5 puntos) Calcule el volumen en mL, de disolución de permanganato de potasio 0,10 M que es necesario para oxidar 100 mL de una disolución 0,20 M de peróxido de hidrógeno.
-c) (0,5 puntos) Calcule el volumen de oxígeno obtenido a 1,0 atm y 25 ºC en la reacción del apartado b).
+c) (0,5 puntos) Calcule el volumen de oxígeno obtenido a 1,0 atm y 25 °C en la reacción del apartado b).
 *Dato. R = 0,0820 atm·L·mol⁻¹·K⁻¹.*
 ~ Ajuste redox y cálculos | redox
 > En el agua oxigenada, el oxígeno tiene número de oxidación −1, no −2. Al pasar a $\mathrm{O_{2}}$ sube a 0: se oxida.
@@ -1589,11 +1589,11 @@ c) (0,5 puntos) Calcule el volumen de oxígeno obtenido a 1,0 atm y 25 ºC en la
 = $V=0.49$ L
 ! El HCl aquí solo pone los $\mathrm{H^{+}}$ y los cloruros de las sales. No se oxida.
 # 4B | 2,5 | Reacciones químicas | La disociación del pentafluoruro de bromo
-En un recipiente de 20 L se introducen 0,20 mol de $\mathrm{BrF_{5}}$ y, una vez cerrado, con una presión total de 2,0 atm y 947 ºC, se establece el equilibrio: $\mathrm{BrF_{5}}\,(\text{g})\rightleftharpoons \tfrac12\,\mathrm{Br_{2}}\,(\text{g})+\tfrac52\,\mathrm{F_{2}}\,(\text{g})$, siendo $\Delta H_r^\circ>0$. Responda a las siguientes cuestiones:
+En un recipiente de 20 L se introducen 0,20 mol de $\mathrm{BrF_{5}}$ y, una vez cerrado, con una presión total de 2,0 atm y 947 °C, se establece el equilibrio: $\mathrm{BrF_{5}}\,(\text{g})\rightleftharpoons \tfrac12\,\mathrm{Br_{2}}\,(\text{g})+\tfrac52\,\mathrm{F_{2}}\,(\text{g})$, siendo $\Delta H_r^\circ>0$. Responda a las siguientes cuestiones:
 a) (0,75 puntos) Calcule el grado de disociación del $\mathrm{BrF_{5}}$.
 b) (0,75 puntos) Calcule la concentración de cada especie en el equilibrio y los valores de $K_c$ y $K_p$.
 c) (0,5 puntos) Razone cómo se altera el equilibrio cuando: i) se reduce el volumen; ii) se aumenta la temperatura.
-d) (0,5 puntos) Calcule la velocidad de descomposición del $\mathrm{BrF_{5}}$ a 650 ºC cuando su concentración es $5.0*10^{-2}$ mol·L⁻¹, sabiendo que su constante de velocidad a esa temperatura es $5.0*10^{-3}$ s⁻¹.
+d) (0,5 puntos) Calcule la velocidad de descomposición del $\mathrm{BrF_{5}}$ a 650 °C cuando su concentración es $5.0*10^{-2}$ mol·L⁻¹, sabiendo que su constante de velocidad a esa temperatura es $5.0*10^{-3}$ s⁻¹.
 *Dato. R = 0,0820 atm·L·mol⁻¹·K⁻¹.*
 ~ Grado de disociación, equilibrio y velocidad | equilibrio le-chatelier ecuacion-velocidad
 > De un mol de reactivo salen tres de productos. La presión total cuenta los moles que hay, y con ellos sale $\alpha$.

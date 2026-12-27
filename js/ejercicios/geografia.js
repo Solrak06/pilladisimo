@@ -296,7 +296,7 @@ caza: Dónde están las fábricas | Las dos grandes áreas industriales son ((Ma
 caso: Un país gasta 120 unidades de energía al año. Produce 36 y el resto lo compra fuera.
 r num: ¿Cuál es su dependencia energética, en %? | 70 | %
 s: Lo que compra fuera: $120-36=84$.
-s: En proporción: $\dfrac{84}{120}\cdot100=70$ %.
+s: En proporción: $\dfrac{84}{120}\cdot100=70\,\%$.
 s: Es parecida a la de España, que compra casi todo el petróleo y el gas.
 s: Las renovables la bajan: el sol y el viento no se importan.
 clave: Dependencia no es gastar mucho, sino no producir lo que gastas.

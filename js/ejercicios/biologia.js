@@ -200,13 +200,13 @@ caza: Las leyes de Mendel | El genotipo son ((los alelos que tienes)) y el fenot
 
 # herencia-especial
 gen: mendel-dos
-caso: Una madre es del grupo A y un padre, del grupo B. Su primer hijo es del grupo O.
-r: ¿De qué grupos pueden ser sus próximos hijos? | De A, de B, de AB o de O | Solo de A, de B o de O => También pueden recibir el alelo A de uno y el B del otro. | Solo de O => Ese es uno de los cuatro casos posibles.
-s: El grupo O es recesivo: el hijo es *ii*, y recibió una *i* de cada uno.
+caso: Una madre es del grupo A y un padre, del grupo B. Su primer hijo es del grupo 0.
+r: ¿De qué grupos pueden ser sus próximos hijos? | De A, de B, de AB o de 0 | Solo de A, de B o de 0 => También pueden recibir el alelo A de uno y el B del otro. | Solo de 0 => Ese es uno de los cuatro casos posibles.
+s: El grupo 0 es recesivo: el hijo es *ii*, y recibió una *i* de cada uno.
 s: Entonces la madre es $I^Ai$ y el padre, $I^Bi$.
-s: Combina: $I^AI^B$ (AB), $I^Ai$ (A), $I^Bi$ (B) e $ii$ (O). Un cuarto cada uno.
+s: Combina: $I^AI^B$ (AB), $I^Ai$ (A), $I^Bi$ (B) e $ii$ (0). Un cuarto cada uno.
 s: A y B aparecen a la vez en el grupo AB porque son codominantes.
-clave: Un hijo O descubre que los dos padres llevan una *i* escondida.
+clave: Un hijo 0 descubre que los dos padres llevan una *i* escondida.
 vf: Cuando ninguno manda
 + En la herencia intermedia, una flor roja y una blanca dan flores rosas => El heterocigoto muestra una mezcla.
 - En la codominancia el heterocigoto muestra un rasgo intermedio => Muestra los dos rasgos a la vez, sin mezclarse. Es el caso del grupo AB.

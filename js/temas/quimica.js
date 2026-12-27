@@ -394,7 +394,7 @@ num: Se rompen enlaces por 700 kJ y se forman por 900 kJ. ¿Cuánto vale $\Delta
 # hess | La ley de Hess y las entalpías de formación | Energía y velocidad de las reacciones
 idea: Da igual el camino: la altura ganada es la misma. Por eso se pueden sumar reacciones.
 ## Ley de Hess: da igual el camino
-% dib 100 56 | linea 14 7 86 7 tinta & t 50 3 C + O₂ & linea 14 49 86 49 tinta & t 50 53 CO₂ & flecha 22 8 22 48 rojo & t 33 28 −393,5 kJ :: Camino directo | linea 52 19 86 19 tinta & t 60 15.5 CO + ½ O₂ & flecha 76 8 76 18 azul & t 87 13 −110,5 :: Otro camino: primero a CO | flecha 76 20 76 48 azul & t 87 34 −283,0 :: Y después a CO₂ | T 58 34 suman lo mismo :: $-110{,}5-283{,}0=-393{,}5$
+% dib 100 56 | linea 14 7 86 7 tinta & t 50 3 C + O₂ & linea 14 49 86 49 tinta & t 50 53 CO₂ & flecha 22 8 22 48 rojo & t 33 28 −393,5 kJ :: Camino directo | linea 52 19 86 19 tinta & t 60 15.5 CO + ½ O₂ & flecha 76 8 76 18 azul & t 87 13 −110,5 :: Otro camino: primero a CO | flecha 76 20 76 48 azul & t 87 34 −283,0 :: Y después a CO₂ | T 54 34 suman lo mismo :: $-110{,}5-283{,}0=-393{,}5$
 - La entalpía solo depende del principio y del final. ^0
 - Puedes ir por un camino con etapas. ^1
 - La suma de las etapas da lo mismo que el camino directo. ^3

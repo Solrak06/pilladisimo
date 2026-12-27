@@ -238,7 +238,7 @@ gen: rentabilidad
 caso: Dos tiendas ganan 20 mil euros cada una. En la primera los dueños pusieron 100 mil; en la segunda, 400 mil.
 r: ¿Cuál es más rentable para sus dueños? | La primera: 20 % | La segunda: 5 % => Es la que menos rinde: gana lo mismo con cuatro veces más dinero. | Son iguales => Ganan lo mismo, pero no con el mismo dinero.
 s: Rentabilidad financiera: beneficio neto entre patrimonio neto.
-s: Primera: $\dfrac{20}{100}=20$ %. Segunda: $\dfrac{20}{400}=5$ %.
+s: Primera: $\dfrac{20}{100}=20\,\%$. Segunda: $\dfrac{20}{400}=5\,\%$.
 s: Cada euro puesto en la primera rinde cuatro veces más.
 clave: El beneficio es una cantidad. La rentabilidad, una comparación.
 

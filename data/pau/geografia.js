@@ -103,7 +103,7 @@ Densidad: 1, 8,7; 2, 9,1; 3, 11,6; 4, 14,5; 5, 15,8; 6, 19,5; 7, 19,6; 8, 19,8; 
 # 3A | 2,5 | El clima | Climograma y noticia: Galicia ante el cambio climático
 Realice un comentario del climograma y del texto presentado atendiendo a estos aspectos:
 %e climo 9,6 10,4 12,4 13,0 15,8 18,6 20,4 20,6 18,8 15,7 12,1 10,3 / 178 133 120 143 118 64 44 56 95 224 222 216 | lluvia | temp
-Altitud: 113 m. Precipitación anual: 1613 mm. Temperatura media anual: 14,8 ºC. Fuente: elaboración propia a partir de AEMET.
+Altitud: 113 m. Precipitación anual: 1613 mm. Temperatura media anual: 14,8 °C. Fuente: elaboración propia a partir de AEMET.
 | **«¿Cómo se verá afectada Galicia si el cambio climático se agudiza?»**
 | … Existen tres grandes sectores que se pueden ver muy afectados. En primer lugar, los incendios señalan un punto clave de la economía gallega: la industria de la madera. Otro punto clave es la agricultura en sus diversas formas, incluyendo el pastoreo y la ganadería intensiva o extensiva. El tercer punto es la pesca y el marisqueo. Se puede añadir un cuarto: el turismo, muy dependiente de la estacionalidad según lo que busquen los y las turistas.
 www.galiciapress.es, 30 de marzo de 2024
@@ -114,8 +114,8 @@ c) Relación del texto con el gráfico
 %s climo 9,6 10,4 12,4 13,0 15,8 18,6 20,4 20,6 18,8 15,7 12,1 10,3 / 178 133 120 143 118 64 44 56 95 224 222 216 | temp :: De 9,6 a 20,6 °C: suaves todo el año | amplitud :: 11 °C de diferencia: mar cerca | lluvia :: 1613 mm, con el máximo en otoño e invierno | secos :: Ningún mes queda por debajo de la línea: no hay sequía
 > El orden es siempre el mismo: temperaturas, lluvia, meses secos, clima y lugar. Usa los números del gráfico en cada frase.
 ## a)
-- **Temperaturas.** La media anual es de **14,8 ºC**. El mes más frío es enero, con 9,6 ºC, y el más cálido agosto, con 20,6 ºC: inviernos suaves y veranos frescos, sin llegar a 22 ºC. ^1
-- La **amplitud térmica** es de **11 ºC** (20,6 − 9,6), baja: el mar está cerca y modera el calor y el frío. ^2
+- **Temperaturas.** La media anual es de **14,8 °C**. El mes más frío es enero, con 9,6 °C, y el más cálido agosto, con 20,6 °C: inviernos suaves y veranos frescos, sin llegar a 22 °C. ^1
+- La **amplitud térmica** es de **11 °C** (20,6 − 9,6), baja: el mar está cerca y modera el calor y el frío. ^2
 - **Precipitaciones.** Son **abundantes, 1613 mm**, y caen todo el año. El máximo es de octubre a enero, y el mínimo en verano, con 44 mm en julio. ^3
 - **Aridez.** Un mes es seco si llueve menos del doble de su temperatura (P < 2T). En julio, 2 · 20,4 = 40,8 y llueven 44 mm: por poco, **no hay ningún mes seco**. ^4
 + 0.4 | Temperaturas: media, mes frío, mes cálido y amplitud | 14, amplitud
@@ -408,7 +408,7 @@ j) (0,5 puntos) Tasa de paro
 ~ Definir conceptos | conceptos-mapa-relieve conceptos-clima-agua conceptos-poblacion-ciudad conceptos-economia
 > Con unas siglas no basta decir qué significan: hay que explicar qué hacía ese organismo.
 ## a)
-- Distancia en grados desde un punto de la Tierra hasta el **meridiano de Greenwich**. Va de 0º a 180º, hacia el este o hacia el oeste. Madrid está a unos 3º 41' oeste. Junto con la latitud, sitúa cualquier lugar.
+- Distancia en grados desde un punto de la Tierra hasta el **meridiano de Greenwich**. Va de 0° a 180°, hacia el este o hacia el oeste. Madrid está a unos 3° 41' oeste. Junto con la latitud, sitúa cualquier lugar.
 + 0.3 | Distancia en grados al meridiano de Greenwich | greenwich/meridiano
 + 0.2 | De 0 a 180, este u oeste | 180/este/oeste
 ## b)
@@ -462,9 +462,9 @@ c) Impacto climático de la actividad humana
 ## a)
 - **Oceánico, dónde.** El norte: **Galicia**, Asturias, Cantabria, País Vasco y el norte de Navarra. Es la España húmeda. ^0
 - **Por qué es así.** Las **borrascas** del Atlántico llegan todo el año, el mar suaviza la temperatura y las montañas pegadas a la costa obligan al aire a subir y soltar el agua: **lluvia orográfica**.
-- **Cómo es.** Más de **800 mm** al año, bien repartidos y sin sequía de verano. Inviernos suaves, veranos frescos, de unos 20º, y poca **amplitud térmica**, que crece hacia el interior.
+- **Cómo es.** Más de **800 mm** al año, bien repartidos y sin sequía de verano. Inviernos suaves, veranos frescos, de unos 20 °C, y poca **amplitud térmica**, que crece hacia el interior.
 - **De montaña, dónde.** Pirineos, Cordillera Cantábrica, sistemas Central e Ibérico y Béticas, a partir de unos **1.000 o 1.200 m**. ^1
-- **Por qué es así.** Manda la **altitud**: la temperatura baja unos 0,6º cada cien metros. También cuenta la orientación: la ladera de **barlovento** recibe la lluvia y la de sotavento queda seca.
+- **Por qué es así.** Manda la **altitud**: la temperatura baja unos 0,6 °C cada cien metros. También cuenta la orientación: la ladera de **barlovento** recibe la lluvia y la de sotavento queda seca.
 - **Cómo es.** Inviernos largos y muy fríos, veranos cortos y frescos, y muchas veces más de **1.000 mm**, buena parte en forma de **nieve**.
 + 0.4 | Oceánico: norte, borrascas y lluvia regular | norte/galicia/cantabrico/cantabrica, 800/regular/repartidas/abundantes/borrascas
 + 0.4 | Montaña: altitud, frío y nieve | altitud/altura/1000/1200, nieve/frio/frios/bajas

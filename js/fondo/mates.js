@@ -478,8 +478,8 @@ ej: $x+y=3$, $y-z=1$. Con $y=t$: $x=3-t$, $z=t-1$. Punto $(3,0,-1)$ y vector $(-
 Si multiplicas toda la ecuación por un número, el plano es el mismo. Por eso puedes cambiar la normal por otra proporcional más cómoda. Si falta una letra, su número es 0.
 ej: $2x-y+3z=5$ tiene normal $(2,-1,3)$. La de $x+z=1$ es $(1,0,1)$.
 ## Con un punto y la normal
-El número $d$ solo desplaza el plano; la inclinación la pone la normal. Comprueba siempre que el punto cumple la ecuación final.
-ej: Normal $(1,2,-1)$ y punto $(3,0,1)$: $3+0-1+d=0$, y $d=-2$. Plano: $x+2y-z-2=0$.
+El número $D$ solo desplaza el plano; la inclinación la pone la normal. Comprueba siempre que el punto cumple la ecuación final.
+ej: Normal $(1,2,-1)$ y punto $(3,0,1)$: $3+0-1+D=0$, y $D=-2$. Plano: $x+2y-z-2=0$.
 ## Con tres puntos
 Los tres no pueden estar en línea: si lo están, el producto vectorial sale $(0,0,0)$ y hay infinitos planos. Al final, prueba los tres puntos en la ecuación.
 ej: $(1,0,0)$, $(0,1,0)$ y $(0,0,1)$: sale $x+y+z=1$, y los tres la cumplen.

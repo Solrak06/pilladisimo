@@ -44,9 +44,9 @@ Sabiendo que la longitud de la barra es de 450 mm, obtenga el diámetro de la ba
 **Cuestión 2.2.** A partir del diagrama de equilibrio de fases simplificado de dos metales A y B que se muestra en la figura, responda a las siguientes cuestiones.
 %e dib 100 60 | linea 18 6 18 46 tinta & linea 18 46 90 46 tinta & linea 90 6 90 46 tinta & linea 18 6 90 6 claro & linea 18 14 90 14 claro & linea 18 22 90 22 claro & linea 18 30 90 30 claro & linea 18 38 90 38 claro & linea 32.4 6 32.4 46 claro & linea 46.8 6 46.8 46 claro & linea 61.2 6 61.2 46 claro & linea 75.6 6 75.6 46 claro & t 11 6 1200 & t 11 14 1000 & t 11.5 22 800 & t 11.5 30 600 & t 11.5 38 400 & t 11.5 46 200 & t 18 50 0 & t 32.4 50 20 & t 46.8 50 40 & t 61.2 50 60 & t 75.6 50 80 & t 90 50 100 & t 54 56 % en peso de B & t 5 1.5 T (°C) & curva rojo 18,7.8 31,9.9 43.2,12.7 61.2,18 & curva rojo 61.2,18 69.8,16.4 77.8,15.2 90,14 & curva azul 18,7.8 20.9,11.6 24.5,14.4 29.7,18 & linea 90 14 80.6 18 azul & linea 29.7 18 80.6 18 tinta & curva verde 29.7,18 25.9,26 20.2,39.2 18,46 & linea 80.6 18 90 46 verde & T 64 10 L & T 22 26 α & T 87 24 β
 a) (0,5 puntos) Determine la temperatura de fusión de los metales A y B, así como la solubilidad máxima del metal B en A.
-b) (0,5 puntos) Determine el porcentaje de cada metal en la aleación de composición eutéctica a 900 ºC y dibuje la microestructura habitual resultante de la transformación eutéctica.
-c) (0,5 puntos) Calcule la proporción de las fases (líquido y fase beta) presentes para una aleación con un 75 % de B a 905 ºC.
-d) (0,5 puntos) Determine el porcentaje de fase β que se obtiene durante la transformación eutéctica a 900 ºC para una aleación con un 75 % B.
+b) (0,5 puntos) Determine el porcentaje de cada metal en la aleación de composición eutéctica a 900 °C y dibuje la microestructura habitual resultante de la transformación eutéctica.
+c) (0,5 puntos) Calcule la proporción de las fases (líquido y fase beta) presentes para una aleación con un 75 % de B a 905 °C.
+d) (0,5 puntos) Determine el porcentaje de fase β que se obtiene durante la transformación eutéctica a 900 °C para una aleación con un 75 % B.
 ~ Diagramas de fases y regla de la palanca | aceros-fases
 %s dib 100 60 | linea 18 6 18 46 tinta & linea 18 46 90 46 tinta & linea 90 6 90 46 tinta & t 18 50 0 & t 90 50 100 & t 54 56 % de B & curva rojo 18,7.8 31,9.9 43.2,12.7 61.2,18 & curva rojo 61.2,18 69.8,16.4 77.8,15.2 90,14 & curva azul 18,7.8 20.9,11.6 24.5,14.4 29.7,18 & linea 90 14 80.6 18 azul & linea 29.7 18 80.6 18 tinta & curva verde 29.7,18 25.9,26 20.2,39.2 18,46 & linea 80.6 18 90 46 verde & T 60 8 L & T 22 30 α & T 85 34 β | +bola a 18 7.8 1.5 rojo & +bola b 90 14 1.5 rojo & t 27 5 1150 °C & t 82 9.5 1000 °C & +bola s 29.7 18 1.5 verde & t 34 23 16 % :: Los extremos son los metales puros | +bola e 61.2 18 1.7 ambar & punt 61.2 18 61.2 46 tinta & t 61.2 50 60 :: Eutéctico: el líquido se vuelve sólido de golpe | punt 72 18 72 46 rojo & t 72 50 75 & +linea 61.2 17.6 72 17.6 lila & +linea 72 17.6 80.6 17.6 naranja & t 83 50 87 :: Tu aleación, entre 60 y 87: el brazo de enfrente da cada fase
 > Lee primero cuatro números en el diagrama: 16, 60, 87 y las dos temperaturas de fusión. Con ellos sale todo.
@@ -96,7 +96,7 @@ b) (1,5 puntos) Represente los diagramas de esfuerzo cortante y momento flector.
 ! Dibujar el flector con curvas. Si solo hay fuerzas en puntos, son rectas; la curva aparece con carga repartida.
 
 # 3B | 2 | Máquinas térmicas | Un motor de vapor entre 200 °C y 50 °C
-**Cuestión 3.2.** Un motor térmico de vapor trabaja entre dos focos que se encuentran a 200 ºC y 50 ºC. La potencia que desarrolla es de 80 kW con un rendimiento del 50 % del que le correspondería a una máquina ideal que trabaje entre los mismos focos. Calcule:
+**Cuestión 3.2.** Un motor térmico de vapor trabaja entre dos focos que se encuentran a 200 °C y 50 °C. La potencia que desarrolla es de 80 kW con un rendimiento del 50 % del que le correspondería a una máquina ideal que trabaje entre los mismos focos. Calcule:
 a) (0,6 puntos) El rendimiento real de la máquina térmica.
 b) (0,7 puntos) El calor absorbido por la caldera en una hora de funcionamiento.
 c) (0,7 puntos) El calor entregado al foco frío en una hora de funcionamiento.
@@ -317,7 +317,7 @@ b) (1,5 puntos) Represente los diagramas de esfuerzo cortante y momento flector.
 ! Cambiar el signo de $R_A$ «porque no puede ser negativa». Si lo cambias, las fuerzas dejan de sumar cero.
 
 # 3B | 2 | Máquinas térmicas | La potencia de una nevera de Carnot
-**Cuestión 3.2.** Una nevera que funciona según un ciclo de Carnot absorbe una cantidad de calor de 400 kJ en una hora. La temperatura en el interior de la nevera debe ser de –15 ºC, mientras que la temperatura ambiente en el exterior es de 28 ºC. Determine:
+**Cuestión 3.2.** Una nevera que funciona según un ciclo de Carnot absorbe una cantidad de calor de 400 kJ en una hora. La temperatura en el interior de la nevera debe ser de –15 °C, mientras que la temperatura ambiente en el exterior es de 28 °C. Determine:
 a) (1 punto) La potencia que debe tener el motor para conseguir la temperatura fijada para el interior.
 b) (1 punto) Si ahora el rendimiento de la nevera es el 70 % del ciclo de Carnot, ¿cuál debería ser entonces la potencia del motor?
 ~ Eficiencia de una nevera | nevera-bomba carnot

@@ -1173,7 +1173,7 @@ En CCSS es muy habitual un ejercicio con una función (a menudo a trozos) que de
 <div class="quiz"><h3>Autoevaluación</h3>
 <div class="q"><p>1. Si $B(x)=-x^2+40x-300$ (en euros), ¿cuántas unidades dan beneficio máximo y cuál es?</p><details><summary>Ver solución</summary><p>$B'(x)=-2x+40=0\Rightarrow x=20$, $B''=-2\lt0$. $B(20)=-400+800-300=100$ €.</p></details></div>
 <div class="q"><p>2. ¿Cuál es el umbral de rentabilidad del ejercicio anterior?</p><details><summary>Ver solución</summary><p>$B(x)=0\iff x^2-40x+300=0\iff x=10$ o $x=30$. Hay beneficios entre 10 y 30 unidades; el umbral es 10 unidades.</p></details></div>
-<div class="q"><p>3. Interpreta $T'(14)=-2$ si $T(t)$ es la temperatura en ºC a las $t$ horas.</p><details><summary>Ver solución</summary><p>A las 14:00 la temperatura está bajando a un ritmo de 2 ºC por hora.</p></details></div>
+<div class="q"><p>3. Interpreta $T'(14)=-2$ si $T(t)$ es la temperatura en °C a las $t$ horas.</p><details><summary>Ver solución</summary><p>A las 14:00 la temperatura está bajando a un ritmo de 2 °C por hora.</p></details></div>
 <div class="q"><p>4. Halla $a$ para que $f(t)=\begin{cases}at+2,&amp;0\le t\le3\\ t^2-1,&amp;3\lt t\le5\end{cases}$ sea continua.</p><details><summary>Ver solución</summary><p>$3a+2=9-1=8\Rightarrow a=2$.</p></details></div>
 </div>
 `

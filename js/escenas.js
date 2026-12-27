@@ -33,7 +33,9 @@
     g(p) { return this.s('g', {}, p); }
     // etiqueta HTML centrada en (x, y); al: 'i' pega a la izquierda, 'd' a la derecha
     t(x, y, h, o = {}) { const e = document.createElement('div'); e.className = 'lt ' + (o.cl || ''); e.innerHTML = o.crudo ? h : H(h); Object.assign(e.style, { left: x + 'px', top: y + 'px', fontSize: (o.f || 22) + 'px', color: o.c || '', background: o.bg || '', width: o.an ? o.an + 'px' : '', maxWidth: (o.w || 300) + 'px', translate: `${o.al === 'i' ? 0 : o.al === 'd' ? -100 : -50}% ${o.ar ? 0 : -50}%`, textAlign: o.al === 'i' ? 'left' : o.al === 'd' ? 'right' : 'center', fontWeight: o.b || '' }); this.d.append(e); return e; }
-    caja(x, y, h, o = {}) { return this.t(x, y, h, { ...o, cl: 'fx ' + (o.cl || '') }); }
+    caja(x, y, h, o = {}) { const e = this.t(x, y, h, { ...o, cl: 'fx ' + (o.cl || '') }), B = e.querySelectorAll('.base'); if (!B.length) return e;
+      // una fórmula no se parte: si no cabe, la caja se ensancha un poco y después baja la letra
+      const cabe = () => { const r = e.getBoundingClientRect(); return [...B].every(b => { const q = b.getBoundingClientRect(); return q.left > r.left + 2 && q.right < r.right - 2; }); }; if (cabe()) return e; e.style.maxWidth = (o.w || 300) * 1.3 + 'px'; for (let f = o.f || 22; f > 13 && !cabe(); f--) e.style.fontSize = f - 1 + 'px'; if (!cabe()) e.style.maxWidth = 'none'; return e; }
     // círculo con icono
     ico(x, y, n, o = {}) { const r = o.r || 42, b = o.bg || C.ca, e = this.t(x, y, ico(n, r * 1.05, o.c || (OSC.has(b) || o.cl ? '#fff' : b === C.ca ? C.ti : b === C.t2 || b === C.ti ? C.ca : b === '#1b1b1f' ? '#fff' : '#1b1b1f')), { crudo: 1, bg: b }); Object.assign(e.style, { width: r * 2 + 'px', height: r * 2 + 'px', maxWidth: 'none', borderRadius: '50%', display: 'grid', placeItems: 'center' }); return e; }
     linea(x1, y1, x2, y2, o = {}) { return this.via(`M${x1},${y1}L${x2},${y2}`, o); }

@@ -131,7 +131,7 @@ idea: Una función es continua si puedes dibujarla sin levantar el lápiz.
 - Y que las dos alturas, la del límite y la del punto, sean **la misma**. ^0
 = Continua en a: $\displaystyle\lim_{x\to a}f(x)=f(a)$
 ## Tres maneras de romperse
-% graf -3 4 -3 5 | f x+1 & hueco 1 2 & p 1 4 el punto está en otro sitio :: **Evitable**: hay límite, pero el punto falta o está fuera | ! f 0.5*x-1 en -3 1 & f 0.5*x+2 en 1 4 & vert 1 :: **Salto finito**: los lados van a alturas distintas | ! f 1/(x-1) en -3 0.75 & f 1/(x-1) en 1.25 4 & asi v 1 :: **Salto infinito**: algún lado se escapa
+% graf -3 4 -3 5 | f x+1 & hueco 1 2 & p 1 4 está fuera :: **Evitable**: hay límite, pero el punto falta o está fuera | ! f 0.5*x-1 en -3 1 & f 0.5*x+2 en 1 4 & vert 1 :: **Salto finito**: los lados van a alturas distintas | ! f 1/(x-1) en -3 0.75 & f 1/(x-1) en 1.25 4 & asi v 1 :: **Salto infinito**: algún lado se escapa
 - Con un agujero, bastaría rellenar el punto: por eso se llama evitable. ^0
 - Si los lados van a alturas distintas, hay un escalón. ^1
 - Si uno se va al infinito, hay un muro. ^2

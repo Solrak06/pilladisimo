@@ -158,11 +158,11 @@ orden: De implícitas a paramétricas | Llama t a una incógnita > Despeja las o
 idea: Para conocer un plano basta un punto y saber hacia dónde apunta su flecha perpendicular, la normal.
 ## La flecha que lo define
 % esp 4 | plano 1 0 2 2 $x+2z=2$ | vec 1 0 2 0 0 1 $\vec n=(1,0,2)$ & ang 1 0 2 2 0 -1 0 0 1 :: Los números que acompañan a $x$, $y$, $z$
-- Un plano se escribe $ax+by+cz+d=0$. ^1
-- Los números $(a,b,c)$ forman el **vector normal**: una flecha perpendicular al plano. ^2
+- Un plano se escribe $Ax+By+Cz+D=0$. ^1
+- Los números $(A,B,C)$ forman el **vector normal**: una flecha perpendicular al plano. ^2
 - Con esa flecha y un punto, el plano queda fijo. ^2
 ## Con un punto y la normal
-% resuelve \vec n=(2,-1,3),\;\;P(1,2,-1) => 2x-y+3z+d=0 :: la normal pone los coeficientes => 2\cdot1-2+3\cdot(-1)+d=0 :: P está en el plano: sustituye => d=3 => 2x-y+3z+3=0
+% resuelve \vec n=(2,-1,3),\;\;P(1,2,-1) => 2x-y+3z+D=0 :: la normal pone los coeficientes => 2\cdot1-2+3\cdot(-1)+D=0 :: P está en el plano: sustituye => D=3 => 2x-y+3z+3=0
 - La normal te da los tres primeros números. ^1
 - Para hallar $d$, sustituye el punto. ^2
 - Despeja y ya lo tienes. ^4
@@ -186,16 +186,16 @@ guia: Halla el plano que pasa por $A(1,0,0)$, $B(0,2,0)$ y $C(0,0,1)$.
 ver: esp 3 | punto 1 0 0 $A$ & punto 0 2 0 $B$ & punto 0 0 1 $C$ | vec -1 2 0 1 0 0 & vec -1 0 1 1 0 0 | vec 2 1 2 0.3 0.6 0.4 $\vec n$ | plano 2 1 2 2 ^1
 paso: ¿Qué dos vectores del plano usas? | $\overrightarrow{AB}=(-1,2,0)$ y $\overrightarrow{AC}=(-1,0,1)$ => Final menos inicial, los dos desde $A$. | $A=(1,0,0)$ y $B=(0,2,0)$ => Son puntos, no vectores del plano. | $\overrightarrow{AB}=(1,2,0)$ y $\overrightarrow{AC}=(1,0,1)$ => Has sumado en vez de restar.
 paso: ¿Cuánto vale $\overrightarrow{AB}\times\overrightarrow{AC}$? | $(2,1,2)$ => $(2\cdot1-0,\;-(-1\cdot1-0),\;0+2)$. | $(2,-1,2)$ => Falta cambiar el signo de la segunda. | $(1,0,0)$ => Has multiplicado coordenada a coordenada.
-paso num: El plano es $2x+y+2z+d=0$. Sustituye $A$. ¿Cuánto vale $d$? | -2 | => $2+0+0+d=0$.
+paso num: El plano es $2x+y+2z+D=0$. Sustituye $A$. ¿Cuánto vale $D$? | -2 | => $2+0+0+D=0$.
 fin: $2x+y+2z-2=0$. Los otros dos puntos también lo cumplen.
 escribe: Halla el plano que pasa por $A(1,0,0)$, $B(0,2,0)$ y $C(0,0,3)$. | $\overrightarrow{AB}=(-1,2,0)$ y $\overrightarrow{AC}=(-1,0,3)$ ; Normal: $\overrightarrow{AB}\times\overrightarrow{AC}=(6,3,2)$ ; $6x+3y+2z=6$ ; Compruebas que los tres puntos lo cumplen
 * ¿Cuál es la normal del plano $3x-z+5=0$? | $(3,0,-1)$ => Falta la $y$: su coeficiente es 0. | $(3,-1,5)$ => El 5 no forma parte. | $(3,-1,0)$ => El $-1$ acompaña a la $z$.
 * ¿Qué plano es paralelo a $x+2y-z=1$? | $2x+4y-2z=7$ => Los coeficientes son el doble. | $x-2y+z=1$ => Cambian dos signos: otra normal. | $x+2y+z=1$ => La $z$ cambia de signo.
 * Una recta tiene vector $(1,2,-1)$. ¿Qué plano le es perpendicular? | $x+2y-z=4$ => Su normal es el vector de la recta. | $x-y-z=4$ => $1-2+1=0$: ese es paralelo a la recta. | $2x-y=4$ => $2-2=0$: ese también es paralelo.
-num: El plano $2x+y-z+d=0$ pasa por $(1,1,1)$. ¿Cuánto vale $d$? | -2 | => $2+1-1+d=0$.
+num: El plano $2x+y-z+D=0$ pasa por $(1,1,1)$. ¿Cuánto vale $D$? | -2 | => $2+1-1+D=0$.
 num: ¿En qué $x$ corta al eje X el plano $2x+3y-z=8$? | 4 | => En el eje X, $y=0$ y $z=0$: queda $2x=8$.
 clasifica: Respecto al plano $x+2y-z=1$ | Paralelo: $2x+4y-2z=7$, $x+2y-z=0$ ; El mismo: $3x+6y-3z=3$ ; Perpendicular: $x-y-z=0$
-? ¿Qué vector se lee en $ax+by+cz+d=0$? :: El normal, $(a,b,c)$, perpendicular al plano.
+? ¿Qué vector se lee en $Ax+By+Cz+D=0$? :: El normal, $(A,B,C)$, perpendicular al plano.
 ? ¿Cómo se halla el plano que pasa por tres puntos? :: Con $\overrightarrow{AB}\times\overrightarrow{AC}$ como normal y uno de los puntos para hallar $d$.
 ? Un plano es perpendicular a una recta. ¿Cuál es su vector normal? :: El vector director de la recta.
 ? ¿Cuándo son paralelos dos planos? :: Cuando sus normales son proporcionales y los términos independientes no guardan la misma proporción.
