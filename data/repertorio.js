@@ -1079,6 +1079,13 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# lista de preposiciones; las preposiciones; cuales son las preposiciones; preposiciones en español; preposiciones en castellano; todas las preposiciones; dime las preposiciones | morfologia
+*A, ante, bajo, con, contra, de, desde, durante, en, entre, hacia, hasta, mediante, para, por, según, sin, sobre, tras.*
+- *Cabe* («junto a») y *so* («bajo») ya solo salen en textos antiguos o en frases hechas: *so pena de*.
+- *Versus* y *vía* también se usan: «vuela a Lima vía Bogotá».
+- **Al** es *a + el*, y **del**, *de + el*.
+Dos o más palabras que hacen lo mismo son una **locución preposicional**: *a causa de, junto a, por encima de*.
+? Qué es un complemento de régimen ; Qué es una locución adverbial
 # que relativo o que conjuncion; como saber si un que es relativo; como se si un que es relativo; cuando es relativo un que; diferencia entre que relativo y que conjuncion; como saber si que es relativo o conjuncion; como diferencio el que relativo del que conjuncion; diferencia entre el que relativo y el que conjuncion; diferencia entre pronombre relativo y conjuncion | relativas compuesta
 Prueba a cambiarlo por **el cual, la cual, los cuales…**
 | | Relativo | Conjunción |
@@ -4920,6 +4927,32 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# industria punta; que es la industria punta; que es la industria de punta; industria de punta; industrias de alta tecnologia; que son los parques tecnologicos; parques tecnologicos; que es un parque tecnologico; sectores punta | areas-industriales industria-energia
+La que fabrica con **alta tecnología**: informática, telecomunicaciones, biotecnología, aeronáutica o robots.
+- Necesita **investigación** y personal muy preparado, y poco espacio. Contamina menos.
+- Se instala cerca de universidades y buenas comunicaciones, en **parques tecnológicos**: Tres Cantos, en Madrid; el Vallès, junto a Barcelona; Zamudio, en Bizkaia, o la Cartuja, en Sevilla.
+Lo contrario es la industria **madura**, como la siderurgia o el textil, que ha perdido demanda y ha tenido que reconvertirse.
+? Qué fue la reconversión industrial ; Qué es la I+D+i
+# capitales de las comunidades autonomas; capital de extremadura; capital de andalucia; capital de galicia; capital de aragon; capital de asturias; capital de cantabria; capital de navarra; capital de la rioja; capital de canarias; capital de baleares; capital de cataluña; capital de murcia; capital de castilla la mancha; capital de castilla y leon; capital del pais vasco; capital de euskadi; capital de la comunidad valenciana; capitales de comunidades; cuales son las capitales de las comunidades | territorio
+| Comunidad | Capital |
+| Andalucía | Sevilla |
+| Aragón | Zaragoza |
+| Asturias | Oviedo |
+| Baleares | Palma |
+| Canarias | Santa Cruz de Tenerife y Las Palmas de Gran Canaria, compartida |
+| Cantabria | Santander |
+| Castilla-La Mancha | Toledo |
+| Castilla y León | Sin capital oficial; el gobierno está en Valladolid |
+| Cataluña | Barcelona |
+| Comunidad de Madrid | Madrid |
+| Comunitat Valenciana | València |
+| Extremadura | **Mérida** |
+| Galicia | Santiago de Compostela |
+| La Rioja | Logroño |
+| Murcia | Murcia; la Asamblea está en Cartagena |
+| Navarra | Pamplona |
+| País Vasco | Vitoria-Gasteiz, sede del gobierno y del parlamento |
+? Cuántas provincias tiene España ; Comunidades uniprovinciales
 # presion atmosferica; que es la presion atmosferica; que es la presion del aire; que son las altas presiones; que son las bajas presiones | conceptos-clima-agua clima
 El peso del aire que tienes encima. A nivel del mar es de unos **1013 hPa**, y baja al subir a una montaña.
 - **Alta presión**, más de 1013: **anticiclón**. El aire baja y trae tiempo estable.
@@ -5525,6 +5558,28 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# las 4 p; que son las 4 p; que son las cuatro p; las 4 p del marketing; 4 pes; cuatro pes del marketing | cuatro-p
+Las cuatro decisiones del **marketing mix**, por su inicial en inglés:
+| P | En castellano | Qué se decide |
+| Product | **Producto** | Qué es, marca, envase, servicio |
+| Price | **Precio** | Cuánto cuesta y con qué descuentos |
+| Place | **Distribución** | Dónde se vende y cómo llega |
+| Promotion | **Comunicación** | Publicidad, promociones, redes |
+Tienen que ir a una: un producto de lujo no se vende barato ni en un puesto de mercadillo.
+? Ciclo de vida del producto ; Estrategias de precios
+# jit; que es el jit; just in time; que es el just in time; justo a tiempo; metodo just in time; sistema just in time; que es el metodo toyota | almacen-maduracion
+*Just in time*, **justo a tiempo**: se pide y se fabrica solo lo que hace falta, cuando hace falta. Lo desarrolló **Toyota**.
+- **A favor**: casi no hay almacén, así que hay menos dinero parado, menos espacio y menos productos que se quedan viejos.
+- **En contra**: si un proveedor falla o se corta el transporte, la fábrica se para. Pasó con las mascarillas y los chips en 2020 y 2021.
+Pide proveedores cercanos y de fiar, y mucha calidad: no hay piezas de sobra para cambiar una mala.
+? Modelo de Wilson ; Costes de almacén
+# como mejorar la rentabilidad economica; como mejoro la rentabilidad economica; como subir la rentabilidad economica; como aumentar la rentabilidad economica; mejorar la rentabilidad de una empresa; como mejorar la rentabilidad; estrategias para mejorar la rentabilidad economica | rentabilidad
+Pártela en dos y verás por dónde:
+$$RE=\frac{BAII}{\text{Activo}}=\underbrace{\frac{BAII}{\text{Ventas}}}_{\text{margen}}\cdot\underbrace{\frac{\text{Ventas}}{\text{Activo}}}_{\text{rotación}}$$
+- **Subir el margen**: ganar más con cada venta, con mejor precio o menos costes. Es la vía de una marca de lujo.
+- **Subir la rotación**: vender más con lo que ya tienes, o vender lo que no usas. Es la vía de un supermercado.
+Los intereses no cuentan aquí: el BAII es antes de intereses. Cuentan en la rentabilidad **financiera**.
+? Diferencia entre rentabilidad económica y financiera ; Qué es el apalancamiento
 # capital minimo de una sociedad limitada; capital minimo de una sl; capital minimo sociedad limitada; cuanto capital hace falta para una sociedad limitada; capital social minimo; capital minimo; cuanto capital hace falta para crear una empresa | formas-juridicas
 | Sociedad | Capital mínimo |
 | Limitada | **1 €**, desde 2022 |
