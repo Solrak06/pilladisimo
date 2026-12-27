@@ -3,6 +3,73 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# que es el congreso y el senado; que son las cortes generales; cortes generales; diferencia entre congreso y senado; diferencias entre el congreso y el senado; que es el congreso; que es el congreso de los diputados; que es el senado; cuantos diputados hay en espana; cuantos diputados tiene el congreso | constitucion-1978
+Son las dos cámaras de las **Cortes Generales**, que hacen las leyes, aprueban los presupuestos y vigilan al Gobierno.
+| | Congreso | Senado |
+| **Cuántos** | 350 diputados | algo más de 260 senadores |
+| **Cómo se eligen** | por provincias, en proporción a los votos (ley D'Hondt) | cuatro por provincia, votando nombres; otros los designan los parlamentos autonómicos |
+| **Qué tiene de propio** | elige al presidente y puede echarlo con una **moción de censura** | es la cámara de los territorios; autoriza aplicar el **artículo 155** |
+| **Si no se ponen de acuerdo** | tiene la última palabra | puede vetar o enmendar, pero el Congreso lo levanta |
+Los dos se eligen cada cuatro años, como mucho.
+? Qué es una moción de censura ; Qué dice la Constitución de 1978
+# quien manda en espana; como se gobierna espana; forma de gobierno de espana; que tipo de gobierno tiene espana; division de poderes en espana; poderes del estado en espana; quien gobierna en espana | constitucion-1978 democracia
+España es una **monarquía parlamentaria** y un Estado de las autonomías. Nadie manda en todo: el poder está repartido.
+- **Rey**: jefe del Estado. Representa, firma las leyes y no decide.
+- **Legislativo**: las **Cortes**, Congreso y Senado. Hacen las leyes.
+- **Ejecutivo**: el **Gobierno**, con su presidente, que sale del Congreso.
+- **Judicial**: jueces y magistrados. Arriba, el Tribunal Supremo.
+- **Tribunal Constitucional**: aparte de los tres, dice si una ley cabe en la Constitución.
+Además, cada **comunidad autónoma** tiene su parlamento y su gobierno, y encima están las leyes de la **Unión Europea**.
+? Qué es el Congreso y el Senado ; Qué es la monarquía parlamentaria
+# cuantos articulos tiene la constitucion espanola; cuantos articulos tiene la constitucion; partes de la constitucion espanola; estructura de la constitucion espanola; estructura de la constitucion de 1978; como se reforma la constitucion; reformas de la constitucion; cuantas veces se ha reformado la constitucion | constitucion-1978
+**169 artículos**: un título preliminar y diez más, con un preámbulo delante y unas disposiciones detrás.
+- **Preliminar**: España es un Estado social y democrático de derecho; monarquía parlamentaria; unidad y autonomía.
+- **Título I**: derechos y deberes.
+- **II**: la Corona. **III**: las Cortes. **IV y V**: el Gobierno y su relación con las Cortes. **VI**: los jueces.
+- **VII**: economía. **VIII**: comunidades autónomas. **IX**: Tribunal Constitucional. **X**: cómo se reforma.
+Se votó en referéndum el **6 de diciembre de 1978**. Se ha reformado en **1992** (voto de los europeos en las municipales), en **2011** (estabilidad presupuestaria, artículo 135) y en **2024** (artículo 49, sobre las personas con discapacidad).
+? Qué es el Título VIII ; Qué es el consenso de 1978
+# que es el estado de alarma; estado de alarma; estado de excepcion; estado de sitio; diferencia entre estado de alarma y de excepcion; estados de alarma excepcion y sitio | constitucion-1978 retos-actuales
+Tres situaciones del **artículo 116** de la Constitución, de menos a más grave:
+| Estado | Para qué | Quién lo decide |
+| **Alarma** | catástrofe, epidemia, falta de algo básico | el Gobierno, 15 días; el Congreso autoriza las prórrogas |
+| **Excepción** | orden público muy alterado | el Gobierno, con permiso previo del Congreso, 30 días |
+| **Sitio** | ataque a la soberanía o a la independencia del Estado | el Congreso, por mayoría absoluta |
+El de alarma se ha usado en **2010**, por los controladores aéreos, y en **2020**, por la covid. Los otros dos, nunca desde 1978.
+? Qué dice la Constitución de 1978 ; Qué es el Congreso y el Senado
+# que es un referendum; referendum; referendums en espana; que referendums ha habido en espana; cuantos referendums ha habido en espana | transicion constitucion-1978
+Una votación en la que la ciudadanía dice **sí o no** a una decisión o a una ley.
+En España, desde la muerte de Franco, los de todo el país son cuatro:
+- **1976**: Ley para la Reforma Política.
+- **6 de diciembre de 1978**: la Constitución.
+- **1986**: seguir en la OTAN.
+- **2005**: la Constitución europea, que luego no salió adelante porque la rechazaron Francia y los Países Bajos.
+Franco también los hizo, en 1947 y en 1966, pero sin libertad para defender el no.
+? Qué fue la Ley para la Reforma Política ; Qué fue la Transición
+# que fue el 15m; 15m; 15 m; movimiento 15m; los indignados; movimiento de los indignados; que paso el 15 de mayo de 2011 | democracia retos-actuales
+Una protesta que empezó el **15 de mayo de 2011** con manifestaciones en muchas ciudades y una acampada en la Puerta del Sol de Madrid.
+- **Por qué**: la crisis de 2008, el paro (cerca de la mitad de los jóvenes que buscaban trabajo), los desahucios, los recortes y la corrupción.
+- **Qué decían**: «Democracia real ya», «No nos representan». No lo dirigía ningún partido ni sindicato.
+- **Qué dejó**: asambleas de barrio, plataformas contra los desahucios y nuevos partidos. Desde 2015 el Congreso ya no se reparte casi solo entre PP y PSOE.
+? Consecuencias de la crisis de 2008 ; Presidentes desde 1977
+# por que hay guerra en ucrania; guerra de ucrania; causas de la guerra de ucrania; por que rusia invadio ucrania; cuando empezo la guerra de ucrania; conflicto de rusia y ucrania; que pasa en ucrania | espana-europa-mundo retos-actuales
+**Rusia invadió Ucrania el 24 de febrero de 2022.** El conflicto venía de antes.
+- **1991**: se deshace la URSS y Ucrania se hace independiente.
+- **2014**: protestas en Kiev hacen caer a un presidente cercano a Moscú. Rusia se anexiona **Crimea** y apoya a los separatistas del **Donbás**.
+- **2022**: invasión a gran escala.
+**Qué alega Rusia**: que la OTAN se acerca a sus fronteras y que defiende a la población de habla rusa. **Qué dice la mayoría de los países de la ONU**: que es una agresión contra un Estado soberano, prohibida por su Carta.
+**Consecuencias**: millones de refugiados, subida del gas, del cereal y de los precios en Europa, y la entrada de Finlandia y Suecia en la OTAN.
+Es actualidad: para lo último, mira un periódico.
+? Qué es la OTAN ; Qué fue la guerra fría
+# que es el feminismo; feminismo; olas del feminismo; historia del feminismo; que es el machismo; machismo; diferencia entre feminismo y machismo; etapas del feminismo; el feminismo en espana; sufragismo | mujeres-movimientos mujeres-dictadura-democracia
+El **feminismo** es el movimiento que pide los **mismos derechos y oportunidades** para mujeres y hombres. El **machismo** es la idea de que el hombre vale más o debe mandar. No son contrarios: uno pide igualdad y el otro, superioridad.
+- **Raíces, siglo XVIII**: Olympe de Gouges, *Declaración de los derechos de la mujer* (1791); Mary Wollstonecraft (1792).
+- **Primera ola, XIX y principios del XX**: el **sufragismo**. Voto, estudios, propiedad.
+- **Segunda ola, años sesenta y setenta**: trabajo, familia, sexualidad. Beauvoir: «No se nace mujer: se llega a serlo».
+- **Después**: diversidad entre mujeres, violencia machista y, desde los años diez, movilización por internet y grandes 8 de marzo.
+**En España**: Concepción Arenal y Pardo Bazán en el XIX; **Clara Campoamor** consigue el voto en **1931** y se estrena en 1933; el franquismo lo quita; la Constitución de 1978 devuelve la igualdad ante la ley.
+Algunos libros cuentan las olas de otra manera, con la Ilustración como primera. Di cuál usas.
+? Debate del voto femenino ; Simone de Beauvoir
 # que es el krausismo; krausismo; el krausismo; que fue el krausismo; krausistas; quienes eran los krausistas; sanz del rio; quien fue sanz del rio | restauracion
 Una corriente que sigue al filósofo alemán **Krause** y que en España pesó mucho más que en su país.
 - **La trae** Julián Sanz del Río, catedrático en Madrid, a mediados del siglo XIX.
@@ -2363,6 +2430,34 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# por que suena distinto un violin y un piano; que es el timbre de un sonido; que es el timbre; el timbre; por que distingo dos instrumentos con la misma nota; armonicos y timbre; por que un violin y un piano suenan distinto | sonido fase-onda
+Es el **timbre**: lo que distingue dos instrumentos que tocan la misma nota. Lo da la **forma de la onda**.
+- La nota la da la **frecuencia fundamental**: un la es 440 Hz en los dos.
+- Pero ninguno vibra solo a 440: a la vez suenan sus **armónicos**, 880, 1320, 1760… Cada instrumento los mezcla en una proporción distinta.
+- También cuenta cómo empieza y cómo se apaga: el piano golpea la cuerda y se va muriendo; el violín la frota y puede mantenerla.
+| Cualidad | De qué depende |
+| **Tono** | frecuencia |
+| **Intensidad** | amplitud |
+| **Timbre** | forma de la onda, es decir, sus armónicos |
+? Nivel de intensidad sonora ; Ondas estacionarias en una cuerda
+# por que se ve doblado un lapiz en el agua; por que parece doblado un lapiz en el agua; por que una piscina parece menos honda; profundidad aparente; por que se ve roto un palo en el agua; por que parece que hay menos agua | optica-fisica reflexion-total
+Por la **refracción**: al salir del agua al aire, la luz cambia de velocidad y se dobla, alejándose de la normal.
+Tu cerebro cuenta con que la luz viaja recta, así que coloca la punta del lápiz donde estaría si el rayo no se hubiera doblado: **más arriba** de donde está.
+$$n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$$
+Por lo mismo una piscina parece menos honda. Mirando desde arriba, la profundidad que se ve es la real dividida entre $n$: con $n=1{,}33$, dos metros parecen 1,5.
+? Ley de Snell ; Qué es la reflexión total
+# que es la paralaje; paralaje; como se mide la distancia a una estrella; como se sabe la distancia a una estrella; que es un parsec; parsec; como se mide la distancia a las estrellas | universo cosmologia
+Con la **paralaje**: se mira la estrella dos veces, con seis meses de diferencia, desde los dos lados de la órbita de la Tierra. Las estrellas cercanas parecen moverse un poco respecto a las del fondo.
+Haz la prueba: estira el brazo, mira el pulgar con un ojo y luego con el otro. Salta. Cuanto más cerca, más salta.
+$$d\,(\text{parsecs})=\frac{1}{p\,(\text{segundos de arco})}$$
+El ángulo $p$ es la mitad de ese salto. Un **parsec** son 3,26 años luz. Próxima Centauri tiene una paralaje de 0,77″: está a 1,3 parsecs, unos 4,2 años luz.
+Para galaxias lejanas el ángulo es demasiado pequeño. Se usan estrellas cuyo brillo real se conoce, y el **corrimiento al rojo** con la ley de Hubble.
+? Ley de Hubble ; Qué es un año luz
+# que es el wifi; como funciona el wifi; wifi; como funciona un movil; que ondas usa el movil; con que ondas funciona el wifi; que es el bluetooth | optica-fisica movimiento-ondulatorio
+Comunicación por **ondas de radio**, sin cable. El aparato cambia un poco la onda, en amplitud, frecuencia o fase, y en esos cambios van los ceros y los unos.
+El wifi trabaja a **2,4 o 5 GHz**; el móvil, entre unos 700 MHz y 3,5 GHz. Con $\lambda=c/f$, a 2,4 GHz la onda mide unos **12,5 cm**.
+Es la misma zona del espectro que el microondas de la cocina, pero con miles de veces menos potencia. Son ondas **no ionizantes**: un fotón suyo no tiene energía para romper una molécula.
+? Espectro electromagnético ; Energía de un fotón
 # que pasa si meto un iman en una bobina; que pasa si se mete un iman en una bobina; que pasa al acercar un iman a una bobina; acercar un iman a una bobina; iman y bobina; mover un iman dentro de una bobina; por que se genera corriente al mover un iman | induccion
 Mientras el imán **se mueve**, cambia el flujo que atraviesa la bobina y aparece una corriente. Si lo dejas quieto, aunque esté dentro, no hay corriente.
 - **Al acercarlo**, la bobina crea un campo que lo rechaza. **Al alejarlo**, uno que lo atrae. Es la **ley de Lenz**: se opone al cambio.
@@ -2626,6 +2721,20 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que el jabon limpia; como limpia el jabon; que es un tensioactivo; tensioactivo; tensioactivos; como funciona el jabon; que es una micela; micela; micelas; que es la saponificacion; saponificacion | intermoleculares oxidacion-esteres
+El jabón es un **tensioactivo**: su molécula tiene **dos partes que se llevan mal**.
+- una **cabeza con carga**, que se junta con el agua (hidrófila);
+- una **cola larga de carbonos**, que se junta con la grasa (hidrófoba).
+Las colas se clavan en la gota de grasa y las cabezas quedan por fuera, mirando al agua. Esa bolita se llama **micela**: el agua ya puede arrastrarla.
+El agua sola no puede: es polar, y la grasa no. **Semejante disuelve a semejante**.
+**De dónde sale**: grasa más sosa. Es la **saponificación**, la hidrólisis de un éster en medio básico: $\text{grasa}+3\,\mathrm{NaOH}\to\text{jabón}+\text{glicerina}$.
+? Qué es un éster ; Fuerzas intermoleculares
+# que pasa si meto una pila en agua salada; pila en agua con sal; electrolisis casera; electrolisis del agua con sal; electrolisis del agua salada; que gases salen en la electrolisis del agua con sal | electrolisis
+La pila hace pasar corriente por el agua y la sal: es una **electrolisis**. Salen burbujas en los dos polos.
+- **Polo negativo** (cátodo): el agua se reduce y sale **hidrógeno**. $2\,\mathrm{H_2O}+2\,e^-\to\mathrm{H_2}+2\,\mathrm{OH^-}$
+- **Polo positivo** (ánodo): se oxida el cloruro y sale **cloro**, con algo de oxígeno. $2\,\mathrm{Cl^-}\to\mathrm{Cl_2}+2\,e^-$
+No lo pruebes en casa: el **cloro** es tóxico, el hidrógeno arde y la pila se estropea.
+? Leyes de Faraday ; Diferencia entre pila y electrolisis
 # por que la sal conduce fundida; por que el cloruro de sodio conduce fundido y no solido; por que los solidos ionicos no conducen; por que los compuestos ionicos conducen fundidos; conductividad de los compuestos ionicos; conductividad del cloruro de sodio; por que conduce la sal disuelta | enlace fuerzas-solidos
 Para conducir hacen falta **cargas que se muevan**.
 - **Sólido**: los iones están fijos en la red. No conduce.
@@ -2921,6 +3030,37 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# por que los gemelos no son iguales; gemelos identicos; diferencia entre gemelos y mellizos; gemelos y mellizos; gemelos monocigoticos; por que dos gemelos no son identicos | ligada-sexo mutaciones-evolucion
+Los **gemelos** salen de un solo cigoto que se parte en dos: tienen el mismo ADN. Los **mellizos** salen de dos óvulos y dos espermatozoides: se parecen como dos hermanos cualesquiera.
+Aun así, dos gemelos no son idénticos:
+- **Ambiente**: comen, se mueven y enferman de manera distinta. El **fenotipo** es genotipo más ambiente.
+- **Epigenética**: con los años cambian las marcas que encienden y apagan genes, sin tocar la secuencia.
+- **Mutaciones** al copiar el ADN, pocas y al azar, después de separarse.
+Por eso ni las huellas dactilares coinciden: dependen de cómo se movió cada feto.
+? Qué es la epigenética ; Diferencia entre genotipo y fenotipo
+# que es el adn basura; adn basura; adn no codificante; que porcentaje del adn codifica proteinas; cuanto adn codifica proteinas; para que sirve el adn que no codifica | expresion genetica-molecular
+Así se llamó al ADN que **no lleva instrucciones para una proteína**. En las personas es casi todo: solo codifica entre un 1 y un 2 %.
+El nombre se quedó viejo, porque una parte sí hace cosas:
+- **promotores** y otras zonas que deciden cuándo se lee un gen;
+- **intrones**, que se quitan al madurar el ARN y permiten montar varias proteínas con un gen;
+- genes de **ARN** que no se traduce, como el ribosómico y el de transferencia;
+- **telómeros** y centrómeros, que protegen y reparten los cromosomas.
+De otra parte, llena de repeticiones, todavía se discute si sirve para algo.
+? Qué son los intrones ; Qué es la maduración del ARN
+# que es el covid; covid; covid 19; que es un coronavirus; coronavirus; sars cov 2; como es el virus del covid; como funciona la vacuna del covid; vacunas de arn mensajero; vacuna de arnm | microbiologia vacunas
+Una enfermedad respiratoria causada por un **coronavirus**, el SARS-CoV-2. Se detectó a finales de 2019 y la OMS la declaró **pandemia** en marzo de 2020.
+- **El virus**: ARN de una sola cadena, con envoltura. Sus espículas, la **proteína S**, encajan en un receptor de nuestras células, el ACE2.
+- **Las vacunas de ARN mensajero** no llevan virus: llevan la instrucción para que tus células hagan la proteína S. El sistema inmunitario la ve, fabrica anticuerpos y guarda **células de memoria**. Ese ARN se destruye en poco tiempo y no entra en el núcleo.
+- **Los antibióticos no sirven**, porque atacan a bacterias.
+? Tipos de vacunas ; Diferencia entre virus y bacteria
+# que es la diabetes; diabetes; diabetes tipo 1 y tipo 2; diferencia entre diabetes tipo 1 y tipo 2; tipos de diabetes | vacunas metabolismo
+Una enfermedad en la que hay **demasiada glucosa en la sangre**, porque falla la **insulina**, la hormona que la mete en las células.
+| Tipo 1 | Tipo 2 |
+| las defensas destruyen las células del páncreas que fabrican insulina: es **autoinmune** | hay insulina, pero las células le hacen poco caso |
+| suele empezar de niño o de joven | suele empezar de adulto; pesan los genes, el peso y la falta de ejercicio |
+| hay que **ponerse insulina** | dieta, ejercicio, pastillas y a veces insulina |
+La insulina se fabrica desde los años ochenta con **bacterias** que llevan el gen humano: es el ejemplo clásico de biotecnología.
+? Qué es la insulina ; Qué es una enfermedad autoinmune
 # diferencia entre mitosis y meiosis; mitosis y meiosis; comparar mitosis y meiosis; diferencias entre la mitosis y la meiosis; en que se diferencian la mitosis y la meiosis | division meiosis
 | | Mitosis | Meiosis |
 | Divisiones | Una | Dos seguidas |
@@ -3522,6 +3662,19 @@ La hace la **ARN polimerasa**. No necesita cebador.
 ? transcripción y traducción ; código genético
 
 @ generales
+# por que sudamos; para que sirve el sudor; por que se suda; como se regula la temperatura del cuerpo; regulacion de la temperatura corporal | evolucion-salud calor
+Para **enfriarnos**. El cuerpo necesita estar a unos **37 °C**. Si sube, saca agua a la piel, y esa agua, al **evaporarse**, se lleva calor.
+Un gramo de sudor que se evapora se lleva unos **2 400 julios**. Por eso con humedad se pasa peor: el aire ya va cargado de vapor y el sudor no se evapora.
+Mantener estable el interior aunque fuera cambie todo se llama **homeostasis**. Con frío, al revés: tiritas, y los vasos de la piel se cierran para no perder calor.
+? Qué es la homeostasis ; Qué es el calor latente
+# que pasaria sin abejas; que pasa si desaparecen las abejas; que es la polinizacion; polinizacion; por que son importantes las abejas; para que sirven las abejas; importancia de los polinizadores | relaciones-nicho ecosistemas
+Las abejas y otros insectos llevan el **polen** de una flor a otra: es la **polinización**. Sin ella, muchas plantas no dan fruto ni semilla.
+- Unas tres cuartas partes de los cultivos que comemos rinden más con insectos: almendra, manzana, calabaza, café, cacao.
+- Trigo, arroz y maíz no dependen de ellos: los poliniza el **viento** o ellos mismos.
+- No desaparecería la comida, pero sería menos variada y más cara, y con las plantas se irían los animales que viven de ellas.
+Entre la abeja y la flor hay **mutualismo**: una come néctar y la otra se reproduce.
+**Qué las amenaza**: pesticidas, falta de flores silvestres, parásitos como la varroa y especies invasoras como la avispa asiática.
+? Qué es el mutualismo ; Qué es la biodiversidad
 # circuito en serie; circuito en paralelo; que es un circuito en serie; que es un circuito en paralelo; diferencia entre serie y paralelo; diferencia entre circuito en serie y en paralelo; resistencias en serie; resistencias en paralelo; como se calcula la resistencia equivalente; resistencia equivalente | electricidad-casa
 | | En serie | En paralelo |
 | Caminos | Uno solo | Uno para cada aparato |
@@ -4053,6 +4206,54 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# que es la inflacion y por que sube todo; por que suben los precios; por que sube todo; que es la inflacion; causas de la inflacion; tipos de inflacion; ipc; que es el ipc; que es la deflacion; consecuencias de la inflacion | empresa-entorno
+La **inflación** es la subida general y continuada de los precios. Con los mismos euros compras menos.
+Se mide con el **IPC**: el precio de una cesta de cosas que gasta una familia media, comparado con el de un año antes.
+**Por qué suben**
+- **De demanda**: hay más ganas de comprar que cosas a la venta.
+- **De costes**: sube la energía, las materias primas o los salarios, y las empresas lo pasan al precio.
+- **Monetaria**: hay más dinero en circulación que producción.
+**A quién perjudica**: a quien tiene ahorros quietos o un sueldo que no sube. **A quién ayuda**: a quien debe dinero a interés fijo.
+El **Banco Central Europeo** la quiere cerca del **2 %**. Para bajarla, sube los tipos de interés: pedir prestado sale más caro y se compra menos. Si los precios bajan de forma general, es **deflación**.
+? Cómo afecta la inflación al VAN ; Qué es el euríbor
+# que es el euribor; euribor; que es una hipoteca; hipoteca; hipotecas; hipoteca fija o variable; diferencia entre hipoteca fija y variable; como funciona una hipoteca; como afecta el euribor | finanzas
+**Hipoteca**: préstamo largo para comprar una casa, con la propia casa como **garantía**. Si no se paga, el banco puede quedarse con ella.
+**Euríbor**: el interés medio al que los bancos de la zona euro se prestan dinero entre ellos. Se publica cada día.
+| Hipoteca fija | Hipoteca variable |
+| el interés no cambia nunca | euríbor más un diferencial, por ejemplo euríbor + 0,8 % |
+| sabes lo que pagas siempre | la cuota se revisa cada seis meses o cada año |
+| al principio suele ser algo más cara | más barata si el euríbor baja; más cara si sube |
+Para la empresa es una fuente de financiación **ajena y a largo plazo**: va en el pasivo no corriente.
+? Diferencia entre préstamo y crédito ; Fuentes de financiación
+# que es el salario minimo; salario minimo; smi; que es el smi; salario minimo interprofesional; quien fija el salario minimo | contratar
+El **SMI**, salario mínimo interprofesional, es lo menos que se puede pagar por una jornada completa. Lo aprueba el **Gobierno** cada año, después de consultar a sindicatos y patronal, y se da en **14 pagas**.
+La cifra cambia cada año: mírala en la página del Ministerio de Trabajo antes de citarla.
+**Bruto y neto**: el **bruto** es lo que pone el contrato. Se le quitan la cotización a la Seguridad Social y la retención del **IRPF**, y queda el **neto**, lo que llega al banco. A la empresa le cuesta más que el bruto, porque paga aparte su parte de Seguridad Social.
+? Tipos de contrato ; Qué es una nómina
+# como se crea una empresa; pasos para crear una empresa; como montar una empresa; tramites para crear una empresa; que hace falta para crear una empresa; como se monta un negocio; pasos para montar un negocio | formas-juridicas validar modelo-negocio
+1. **Idea y prueba**: qué problema resuelves y quién pagaría. Pregunta y vende algo pequeño antes de gastar.
+2. **Plan de empresa**: mercado, producto, precio, personas y cuentas. ¿Cuánto hay que vender para no perder? Es el umbral de rentabilidad.
+3. **Forma jurídica**: autónomo o sociedad. Decide si respondes con lo tuyo y cuánto capital pones.
+4. **Dinero**: tuyo, de socios, préstamo, subvención.
+5. **Papeles** de una S. L.: nombre en el Registro Mercantil, escritura ante notario, inscripción, NIF y alta en Hacienda.
+6. **Para trabajar**: alta en la Seguridad Social, licencia del local, contratos y seguro.
+En España hay ventanillas que lo hacen casi todo de una vez por internet, los **PAE**. Una S. L. se puede crear desde **1 euro** de capital.
+? Formas jurídicas de la empresa ; Qué es el umbral de rentabilidad
+# que es el bitcoin; bitcoin; que es una criptomoneda; criptomoneda; criptomonedas; que es blockchain; cadena de bloques; blockchain | entorno-innovacion
+Una **criptomoneda**: dinero digital sin banco central detrás. Bitcoin fue la primera, de 2009.
+Los pagos se apuntan en una **cadena de bloques** (*blockchain*): un libro de cuentas copiado en miles de ordenadores. Cada bloque lleva una huella del anterior, así que cambiar uno obliga a rehacer todos los siguientes.
+**Como inversión** es muy arriesgada: el precio sube y baja mucho en poco tiempo y no lo garantiza nadie. **Como dinero** se usa poco: casi nada tiene el precio puesto en bitcoins.
+La cadena de bloques también sirve para otras cosas, como seguir un producto desde su origen.
+? Qué es la innovación disruptiva ; Rentabilidad y riesgo
+# que es la deuda publica; deuda publica; que es el deficit publico; deficit publico; diferencia entre deficit y deuda; que es la prima de riesgo; prima de riesgo; letras del tesoro bonos y obligaciones | finanzas empresa-entorno
+**Déficit**: lo que un Estado gasta de más en **un año**. **Deuda pública**: todo lo que debe, **sumados los años** y sin devolver.
+Para cubrir el déficit, el Estado pide prestado vendiendo títulos:
+- **Letras del Tesoro**: hasta un año.
+- **Bonos**: de dos a cinco.
+- **Obligaciones**: más de cinco, hasta treinta o cincuenta.
+Se compara con el **PIB**: la Unión Europea pide un déficit de menos del 3 % y una deuda por debajo del 60 %, aunque muchos países la superan.
+**Prima de riesgo**: cuánto más interés paga un país que Alemania por lo mismo a diez años. Si sube, es que se fían menos.
+? Qué es el PIB ; Fuentes de financiación
 # ventajas e inconvenientes de externalizar; ventajas de externalizar; inconvenientes de externalizar; ventajas e inconvenientes del outsourcing; ventajas del outsourcing; por que externalizar | fabricar-comprar
 | A favor | En contra |
 | Lo hace alguien experto | Se depende de otra empresa |
@@ -6519,6 +6720,14 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# por que los polos se derriten mas rapido; por que el artico se calienta mas; por que se derriten los polos; amplificacion artica; que pasa cuando se derrite el hielo del polo; efecto albedo; realimentacion del albedo | capas-fluidas contaminacion
+Por el **albedo**. El hielo y la nieve devuelven casi toda la luz que les llega; el mar oscuro se la queda.
+1. Sube la temperatura y se derrite hielo.
+2. Donde había blanco ahora hay agua oscura, que absorbe más calor.
+3. Se calienta más, y se derrite más hielo.
+Es una **realimentación positiva**: el efecto alimenta su propia causa. El Ártico se ha calentado cerca de cuatro veces más deprisa que la media del planeta desde 1979.
+**Ojo con el nivel del mar**: el hielo que flota no lo sube al fundirse. Lo sube el que está sobre tierra, en Groenlandia y la Antártida, y el agua, que se dilata al calentarse.
+? Qué es el albedo ; Efecto invernadero
 # como se forma una estalactita; como se forman las estalactitas; diferencia entre estalactita y estalagmita; estalactitas y estalagmitas; como se forma una cueva; como se forman las cuevas | karst
 1. El agua de lluvia toma $\mathrm{CO_2}$ del aire y del suelo, y se vuelve algo ácida.
 2. Entra por las grietas de la **caliza** y la disuelve: se abre la cueva.
