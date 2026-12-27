@@ -3,6 +3,10 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# tengo que saberme todas las fechas; hay que saberse todas las fechas; hay que saberse las fechas de historia; tengo que saberme todas las fechas de historia; que fechas hay que saberse de historia; que fechas tengo que saberme | contexto-consecuencias
+No todas. Hacen falta las que **colocan** un tema: cuándo empieza, cuándo acaba y el hecho que lo cambia. Con el siglo y la década bien puestos, un año suelto pesa poco.
+Las que no pueden fallar: **711**, **1492**, **1808**, **1812**, **1833**, **1868**, **1874**, **1898**, **1923**, **1931**, **1936-1939**, **1975** y **1978**.
+? ¿Cómo me aprendo las fechas de Historia? ; ¿Qué pasó en 1868?
 # quien fue el ultimo de los austrias; ultimo austria; ultimo rey de los austrias; ultimo rey de la casa de austria; ultimo rey austria | austrias-menores borbones
 **Carlos II**, rey de 1665 a 1700. Murió sin hijos y dejó el trono a Felipe de Anjou, nieto de Luis XIV. Media Europa no lo aceptó, y empezó la Guerra de Sucesión.
 ? ¿Quién fue el primer Borbón? ; ¿Qué fue la Guerra de Sucesión?
@@ -861,12 +865,6 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 - **El independentismo** crece con José Martí. En 1895 empieza la última guerra.
 - **Estados Unidos** tiene dinero invertido en la isla. En 1898 explota el *Maine*, culpa a España y entra en guerra.
 La derrota se firma en el Tratado de París de 1898.
-# consecuencias del desastre del 98; efectos del 98; consecuencias de la perdida de cuba | nacionalismos-98
-- **Territorios**: se pierden Cuba, Puerto Rico, Filipinas y Guam.
-- **Humanas**: decenas de miles de soldados muertos, casi todos por enfermedad y casi todos pobres.
-- **Económicas**: menos daño del que se temía, porque volvieron capitales de América.
-- **Políticas**: el sistema de la Restauración aguanta, pero cobra fuerza el **regeneracionismo** de Joaquín Costa.
-- **Sociales y culturales**: crisis de conciencia, Generación del 98 y un ejército dolido que se vuelve hacia Marruecos.
 # crisis de 1917; causas de la crisis de 1917; que paso en la crisis de 1917 | alfonso-xiii
 Con la Primera Guerra Mundial, España vende mucho, pero los precios suben más que los sueldos. En el verano de 1917 estallan tres protestas a la vez:
 - **Militar**: las Juntas de Defensa piden mejores sueldos y ascensos por antigüedad.
@@ -1066,7 +1064,7 @@ El **23 de febrero de 1981**, mientras el Congreso votaba a Leopoldo Calvo-Sotel
 Consecuencia: la democracia salió reforzada, y en 1982 ganó el PSOE con mayoría absoluta.
 ? Etapas de la Transición ; Constitución de 1978
 
-# consecuencias del desastre del 98; consecuencias de la crisis de 1898; consecuencias de la crisis del 98; consecuencias del 98; consecuencias de 1898; consecuencias de la perdida de cuba | nacionalismos-98 restauracion
+# consecuencias del desastre del 98; consecuencias de la crisis de 1898; consecuencias de la crisis del 98; consecuencias del 98; consecuencias de 1898; consecuencias de la perdida de cuba; efectos del 98 | nacionalismos-98 restauracion
 - **Territorio**: España deja Cuba y pierde Puerto Rico, Filipinas y Guam. En 1899 vende a Alemania las Carolinas, las Marianas y las Palaos.
 - **Vidas**: decenas de miles de soldados muertos, casi todos por enfermedad. Van los que no pueden pagar para librarse.
 - **Economía**: se pierde un mercado protegido, y a la vez vuelven capitales de América.
@@ -1091,6 +1089,14 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# como escribo una opinion personal; como escribir una opinion personal; opinion personal en lengua; como escribo una opinion personal en lengua; valoracion personal de un texto; como se hace la valoracion personal; valoracion critica de un texto; como opinar en un comentario | texto-argumentativo comentario-texto
+Lo que pida el enunciado; si no lo dice, unas doce líneas. Con una idea tuya y razones: no vale repetir lo que dice el texto.
+1. **Tu postura**, en una frase: a favor, en contra o con matices.
+2. **Dos razones**, y cada una con algo concreto: un dato, un caso, algo que has vivido.
+3. **Lo que diría quien no piensa como tú**, y tu respuesta. Así se ve que has pensado en las dos partes.
+4. **Cierre**: la postura otra vez, con otras palabras.
+Se puede escribir en primera persona. Mejor «considero que» o «a mi juicio» que «yo creo que» tres veces.
+? Lista de conectores ; ¿Cómo hago un comentario de texto?
 # que es la literatura de posguerra; literatura de posguerra; la literatura de la posguerra; literatura espanola de posguerra | lit-posguerra poesia-posguerra teatro-posguerra
 La que se escribe en España tras la guerra, con censura y con muchos autores en el exilio.
 - **Años cuarenta, existencial**: la angustia de vivir. *La familia de Pascual Duarte*, de Cela; *Nada*, de Laforet; *Hijos de la ira*, de Dámaso Alonso; *Historia de una escalera*, de Buero Vallejo.
@@ -1409,7 +1415,7 @@ Las dos juntan dos cosas que se parecen.
 - **Comparación** o símil: lo dice, con «como», «igual que» o «parece». «Tus ojos brillan **como** luceros».
 - **Metáfora**: llama a una cosa con el nombre de la otra. «Tus ojos **son** dos luceros», o solo «esos dos luceros».
 En el examen no basta con el nombre: di qué se parece a qué y qué consigue el autor con eso.
-# caracteristicas de luces de bohemia; luces de bohemia; resumen de luces de bohemia; argumento de luces de bohemia; de que va luces de bohemia; temas de luces de bohemia | machado-valle
+# caracteristicas de luces de bohemia; luces de bohemia; resumen de luces de bohemia; argumento de luces de bohemia; de que va luces de bohemia | machado-valle
 De **Valle-Inclán**, 1920, con la versión completa en 1924. Es su primer **esperpento**.
 **Qué pasa**: la última noche de **Max Estrella**, poeta ciego y pobre, por Madrid con don Latino. Taberna, cárcel, ministerio y calle, hasta que muere en la puerta de su casa.
 - **Deforma para enseñar la verdad**: como los espejos cóncavos del callejón del Gato.
@@ -1458,7 +1464,7 @@ Que una historia **parezca posible** dentro de su propio mundo, aunque sea inven
 # isotopia; que es la isotopia; isotopia en un texto; campo semantico y isotopia | cohesion
 Es la **repetición de un mismo significado** a lo largo de un texto, con palabras distintas: *noche, sombra, luto, apagar* llevan todas a la muerte.
 En un comentario se dice qué palabras se unen, qué idea comparten y para qué le sirve al autor. En clase se llama a menudo **red de significado**. No es lo mismo que un campo semántico, que junta palabras de una misma clase: *silla, mesa, sofá*.
-# analiza me gusta el chocolate; analiza me gusta*; analiza sintacticamente me gusta*; analiza la oracion me gusta*; como se analiza me gusta; sujeto de me gusta; analisis de me gusta; analizar oraciones con gustar; verbo gustar en sintaxis | gramaticalidad complementos
+# analiza me gusta el chocolate; analiza me gusta*; analiza sintacticamente me gusta*; analiza la oracion me gusta*; como se analiza me gusta; analisis de me gusta; analizar oraciones con gustar; verbo gustar en sintaxis | gramaticalidad complementos
 En «Me gusta el chocolate» el **sujeto** es *el chocolate*: si lo pones en plural, el verbo cambia, «me gustan los chocolates».
 - **Predicado**: *me gusta*. *Me* es el **complemento indirecto**: «a ella *le* gusta».
 - No hay complemento directo.
@@ -1471,7 +1477,7 @@ Pasa igual con *encantar, doler, interesar, faltar* y *sobrar*.
 - **Impersonal**: verbo en singular y sin sujeto. *Se vive bien aquí.*
 - **Parte del verbo**: no hace ninguna función. *Ana se arrepintió*, que sin *se* no existe, o *Ana se fue*, que sin *se* cambia un poco.
 Para distinguirlos, prueba en este orden: ¿vale por «le»?, ¿puedo añadir «a sí mismo» o «el uno al otro»?, ¿el sujeto hace la acción y el *se* no se puede quitar sin más (parte del verbo)?, ¿hay algo con lo que concuerde el verbo? Si no hay nada, es impersonal.
-# diferencia entre tema y resumen; diferencia entre tema, tesis y resumen; diferencia entre tema y tesis | comentario-texto
+# diferencia entre tema y resumen; diferencia entre tema, tesis y resumen; diferencia entre tema y tesis; diferencia entre tema resumen y tesis; que es la tesis de un texto; tema y tesis | comentario-texto
 | | Qué es | Cómo se escribe |
 | Tema | De qué trata | Media línea que empieza por un nombre: «La crítica al turismo masivo» |
 | Tesis | Qué defiende quien escribe | Una frase con verbo: «El turismo masivo vacía los barrios» |
@@ -1678,11 +1684,6 @@ Buero escribía lo que la censura dejaba pasar; Sastre defendía escribir como s
 - Varias voces y narradores.
 - Un lector que tiene que montar la novela.
 Empieza en los años sesenta, con *La ciudad y los perros* (1963), *Rayuela* (1963) y *Cien años de soledad* (1967).
-# argumento de luces de bohemia; de que va luces de bohemia; resumen de luces de bohemia | machado-valle
-Max Estrella, un poeta ciego y pobre, pasa su última noche por Madrid con don Latino, que lo engaña. Entra en tabernas, en un calabozo y en un ministerio, y al amanecer muere en la puerta de su casa.
-- **Temas**: la España injusta y ridícula, el fracaso del artista y la muerte.
-- **Forma**: quince escenas y muchos lugares. Es el primer **esperpento**: los héroes, vistos en un espejo cóncavo.
-Valle-Inclán la publica en 1920 y la completa en 1924.
 # argumento de la casa de bernarda alba; de que va la casa de bernarda alba; resumen de la casa de bernarda alba; temas de la casa de bernarda alba | lit-teatro-xx
 Al morir su marido, Bernarda encierra a sus cinco hijas en un luto de ocho años. Pepe el Romano va a casarse con Angustias, la mayor y la rica, pero se ve de noche con Adela, la pequeña. Al descubrirse, Adela cree que lo han matado y se quita la vida. Bernarda manda callar.
 - **Temas**: autoridad contra libertad, el qué dirán, la envidia y la situación de las mujeres.
@@ -1702,8 +1703,6 @@ Tomás cree vivir en una residencia elegante para investigadores. Poco a poco lo
 La noche antes de su boda, Dionisio conoce en su hotel a Paula, una bailarina, y descubre que hay otra vida. A la mañana siguiente se casa igual. Risa absurda y final triste: la de Mihura es una comedia contra la vida que otros deciden por ti. Escrita en 1932 y estrenada en 1952.
 # argumento de la regenta; de que va la regenta; resumen de la regenta; temas de la regenta | la-regenta
 En Vetusta, una ciudad de provincias, Ana Ozores se aburre en un matrimonio sin amor con un hombre mayor. La quieren para sí el donjuán Álvaro Mesía y su confesor, Fermín de Pas. Cede ante Mesía; el marido muere en un duelo y toda la ciudad le da la espalda. **Temas**: la hipocresía, el aburrimiento, la Iglesia y el lugar de las mujeres. Clarín la publicó en 1884-1885.
-# argumento de fortunata y jacinta; de que va fortunata y jacinta; resumen de fortunata y jacinta | lit-realismo
-Dos mujeres unidas por un hombre, Juanito Santa Cruz, señorito de Madrid. Jacinta, su mujer, no puede tener hijos; Fortunata, su amante, del pueblo, sí. Al morir, Fortunata le entrega su hijo a Jacinta. Galdós la publicó en 1886-1887, y en ella cabe el Madrid entero de su tiempo.
 # argumento de los pazos de ulloa; de que va los pazos de ulloa; resumen de los pazos de ulloa | lit-realismo
 Julián, un cura joven y tímido, llega a un pazo gallego donde el señor vive a merced de Primitivo, su criado. Intenta poner orden y casa al marqués con su prima Nucha, que acaba maltratada y enferma. Emilia Pardo Bazán la publicó en 1886: naturaleza salvaje y un mundo noble que se pudre.
 # argumento de el arbol de la ciencia; de que va el arbol de la ciencia; resumen del arbol de la ciencia; temas de el arbol de la ciencia | lit-98-27
@@ -1819,10 +1818,6 @@ Con lista o sin ella, de cada obra que lleves prepara cinco cosas:
 6. En las subordinadas: ¿se cambian por *eso*, por un *adjetivo* o por un *adverbio*?
 # como se hace un resumen; como hacer un resumen; hacer un resumen en la pau; resumen de un texto como se hace | comentario-texto estructura-argumentos
 Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. Va la tesis y las ideas que la apoyan; fuera ejemplos, citas y datos sueltos. No empieces por «El texto trata de», ni opines. Al final, léelo sin el texto: tiene que entenderse solo.
-# diferencia entre tema y resumen; diferencia entre tema resumen y tesis; que es la tesis de un texto; tema y tesis | comentario-texto estructura-argumentos
-- **Tema**: de qué habla, en una frase con nombre abstracto: «El rechazo del autor a…».
-- **Tesis**: lo que defiende, en una frase con verbo.
-- **Resumen**: todas las ideas importantes, en un párrafo.
 # como se escribe un texto argumentativo; partes de una redaccion argumentativa; partes de un texto argumentativo; estructura de una redaccion argumentativa; redaccion argumentativa; como hacer un texto argumentativo; estructura de un texto argumentativo; como escribir un texto argumentativo | texto-argumentativo
 1. **Tesis** clara en el primer párrafo.
 2. **Dos o tres argumentos**, uno por párrafo, cada uno con su dato, ejemplo o autoridad.
@@ -2684,7 +2679,7 @@ Con una estatua:
 - **Formal**: qué es. La figura de Atenea.
 - **Eficiente**: quién la hace. La escultora.
 - **Final**: para qué. Honrar a la diosa.
-# diferencia entre marx y nietzsche; diferencia entre nietzsche y marx; comparar marx y nietzsche; filosofos de la sospecha; maestros de la sospecha | marx nietzsche
+# diferencia entre marx y nietzsche; diferencia entre nietzsche y marx; comparar marx y nietzsche | marx nietzsche
 | | Marx | Nietzsche |
 | Lo que denuncia | La explotación y la ideología que la tapa | La moral que niega la vida |
 | Quién engaña | La clase que domina | El resentimiento de los débiles |
@@ -2740,9 +2735,9 @@ La salida es crear valores propios: el superhombre.
 Se separan en que las Ideas de Platón existen fuera, y las de Descartes están en el que piensa.
 # en que se parecen platon y aristoteles; semejanzas entre platon y aristoteles; que tienen en comun platon y aristoteles | platon aristoteles
 Los dos buscan un saber **universal**, creen que la razón puede llegar a él, unen **virtud y felicidad**, ven a la persona como parte de la **ciudad** y desconfían de la democracia de su tiempo. Lo que los separa es dónde está lo real: fuera de las cosas, para Platón; en ellas, para Aristóteles.
-# en que se parecen kant y hume; semejanzas entre hume y kant; relacion entre hume y kant; kant y hume; hume y kant; diferencia entre hume y kant | hume kant
+# en que se parecen kant y hume; semejanzas entre hume y kant; relacion entre hume y kant; kant y hume; hume y kant | hume kant
 **Hume** despierta a Kant de su «sueño dogmático»: no vemos la causa, solo que una cosa sigue a otra. **Kant** acepta que todo saber empieza en la experiencia, pero la causalidad la pone **nuestro entendimiento**: por eso la ciencia es segura. En moral, Hume parte del **sentimiento** y Kant, de la **razón** y el deber.
-# en que se parecen marx y nietzsche; marx y nietzsche; diferencia entre marx y nietzsche; filosofos de la sospecha; maestros de la sospecha | marx nietzsche
+# en que se parecen marx y nietzsche; marx y nietzsche; filosofos de la sospecha; maestros de la sospecha | marx nietzsche
 Son, con **Freud**, los **maestros de la sospecha**: detrás de lo que creemos hay algo que no se ve. Para Marx, la economía y la clase; para Nietzsche, una vida que se niega; para Freud, el inconsciente. Marx quiere una sociedad sin clases; Nietzsche ve en la igualdad otra moral de rebaño.
 # como se comenta un texto de filosofia; como hacer un comentario de texto de filosofia; comentario de texto filosofico; comentario de filosofia; como se hace un comentario filosofico | platon
 1. **Tema y tesis**: qué problema trata y qué responde.
@@ -3466,10 +3461,6 @@ $v_e=\sqrt{\dfrac{2\,G\,M}{R}}$: la que hace falta para llegar al infinito con v
 Desde la superficie de la Tierra son unos 11,2 km/s. Es $\sqrt2$ veces la orbital a la misma distancia.
 # periodo de un satelite; periodo orbital; tercera ley de kepler formula | orbitas
 $T^2=\dfrac{4\pi^2}{G\,M}\,r^3$. Para comparar dos satélites del mismo planeta: $\dfrac{T_1^2}{T_2^2}=\dfrac{r_1^3}{r_2^3}$.
-# leyes de kepler; cuales son las leyes de kepler; tres leyes de kepler | orbitas
-1. Los planetas giran en elipses, con el Sol en uno de los focos.
-2. La línea que une planeta y Sol barre áreas iguales en tiempos iguales: cerca del Sol, va más deprisa.
-3. El cuadrado del periodo es proporcional al cubo del semieje mayor: $T^2=k\,a^3$.
 # campo gravitatorio; intensidad del campo gravitatorio; gravedad de un planeta | campo-gravitatorio
 $g=\dfrac{G\,M}{r^2}$, hacia el centro del planeta. Se mide en N/kg, que es lo mismo que m/s².
 Con varias masas se suman los vectores, no los números.
@@ -3604,7 +3595,7 @@ La $A$ se va de arriba y de abajo. Un terrón de azúcar hecho de materia nuclea
 | Se usa en | Centrales nucleares | Todavía en pruebas |
 | Residuos | Radiactivos durante mucho tiempo | Muchos menos |
 En las dos sobra energía porque falta masa: $E=\Delta m\,c^2$.
-# leyes de kepler; que dicen las leyes de kepler; las tres leyes de kepler; kepler leyes | orbitas
+# leyes de kepler; que dicen las leyes de kepler; las tres leyes de kepler; kepler leyes; cuales son las leyes de kepler; tres leyes de kepler | orbitas
 1. **Primera**: cada planeta da vueltas en una **elipse**, con el Sol en un foco.
 2. **Segunda**: la línea del Sol al planeta barre **áreas iguales en tiempos iguales**. Cerca del Sol va más deprisa.
 3. **Tercera**: $T^2=\dfrac{4\pi^2}{GM}\,r^3$. Cuanto más lejos, más tarda.
@@ -3659,6 +3650,14 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# como formulo un hidrocarburo; como se formula un hidrocarburo; formular hidrocarburos; como formular alcanos alquenos y alquinos; como se nombran los hidrocarburos; como nombrar un hidrocarburo | organica
+El nombre dice los pasos. Con el **but-2-eno**:
+1. **Cuántos carbonos**: met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6. Aquí, cuatro en fila.
+2. **Qué enlaces**: -ano, todos simples; -eno, uno doble; -ino, uno triple. El número dice dónde: entre el carbono 2 y el 3.
+3. **Hidrógenos**: los que falten para que cada carbono tenga **cuatro enlaces**.
+Sale $\mathrm{CH_3{-}CH{=}CH{-}CH_3}$.
+Si hay ramas, van delante con su número: 2-metilpropano, $\mathrm{CH_3{-}CH(CH_3){-}CH_3}$.
+? ¿Cuál es la fórmula del 2-metilbutano? ; Grupos funcionales
 # atmosfera de presion; atmosfera como unidad; cuantos pascales es una atmosfera; una atmosfera en pascales; atm; que es atm; 1 atm; pasar atmosferas a pascales; atmosferas a mmhg; unidades de presion | equilibrio
 **1 atm** es la presión del aire a nivel del mar.
 | Unidad | Equivale a 1 atm |
@@ -3863,10 +3862,11 @@ El permanganato es violeta y muy oxidante: en medio ácido pasa a $\mathrm{Mn^{2
 4. Vuelve a contar.
 $\mathrm{C_3H_8+5\,O_2\to3\,CO_2+4\,H_2O}$: tres C, ocho H y diez O a cada lado.
 Si hay cambio de números de oxidación, usa el método del **ion-electrón**.
-# como nombrar compuestos organicos; como se nombran los compuestos organicos; nomenclatura organica; formulacion organica; como formular organica; terminaciones de los grupos funcionales | organica
+# como nombrar compuestos organicos; como se nombran los compuestos organicos; nomenclatura organica; formulacion organica; como formular organica; terminaciones de los grupos funcionales; como se nombra un compuesto organico; como se formula en organica; pasos para nombrar un compuesto organico | organica
 1. Busca el **grupo principal**: da la terminación.
 2. Elige la cadena más larga que lo contenga y numera desde el extremo más cercano a él.
 3. Pon delante las ramas, con su número y en orden alfabético.
+Prefijos: met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6.
 | Grupo | Acaba en | Ejemplo |
 | Ácido | -oico | ácido etanoico |
 | Éster | ‑oato de ‑ilo | etanoato de metilo |
@@ -3919,14 +3919,6 @@ Dos electrones de un átomo no pueden tener los cuatro iguales: es el principio 
 - **Concentración o presión**: más partículas juntas, más choques.
 - **Superficie**: en polvo reacciona antes que en bloque.
 - **Catalizador**: abre un camino con menos energía de activación. No cambia $\Delta H$ ni el equilibrio.
-# factores que afectan al equilibrio; factores que influyen en el equilibrio; principio de le chatelier ejemplos | le-chatelier
-| Si… | El equilibrio va hacia |
-| Añades un reactivo | Los productos |
-| Quitas un producto | Los productos |
-| Subes la presión (menos volumen) | El lado con menos moles de gas |
-| Subes la temperatura | El lado que absorbe calor |
-| Pones un catalizador | Ninguno: solo llega antes |
-Solo la temperatura cambia el valor de la constante.
 # acidos fuertes; acidos fuertes y debiles; bases fuertes; lista de acidos fuertes; diferencia entre acido fuerte y debil | acido-base acidos-debiles
 - **Ácidos fuertes**: HCl, HBr, HI, $\mathrm{HNO_3}$, $\mathrm{HClO_4}$ y $\mathrm{H_2SO_4}$ en su primer protón.
 - **Bases fuertes**: NaOH, KOH, LiOH, $\mathrm{Ca(OH)_2}$ y $\mathrm{Ba(OH)_2}$.
@@ -3944,7 +3936,7 @@ $\mathrm{pH}=-\log[\mathrm{H_3O^+}]$, $\mathrm{pOH}=-\log[\mathrm{OH^-}]$ y, a 2
 | Los dos débiles | Depende de $K_a$ y $K_b$ | Acetato de amonio |
 # relacion entre kp y kc; kp y kc; formula de kp | equilibrio
 $K_p=K_c\,(RT)^{\Delta n}$, donde $\Delta n$ son los moles de gas de los productos menos los de los reactivos. Con $R=0,082$ si las presiones van en atmósferas.
-# espontaneidad de una reaccion; cuando es espontanea una reaccion; energia libre de gibbs formula; energia de gibbs | espontaneidad
+# espontaneidad de una reaccion; energia libre de gibbs formula; energia de gibbs | espontaneidad
 $\Delta G=\Delta H-T\,\Delta S$. Si es negativa, la reacción es espontánea.
 | $\Delta H$ | $\Delta S$ | ¿Espontánea? |
 | − | + | Siempre |
@@ -3981,7 +3973,7 @@ Cuidado con las unidades: $\Delta S$ suele venir en J y $\Delta H$, en kJ.
 En adición a dobles enlaces, el H va al carbono que ya tiene más H: regla de Markovnikov.
 # leyes de faraday de la electrolisis; formula de la electrolisis; masa depositada en una electrolisis | electrolisis
 $m=\dfrac{M\,I\,t}{n\,F}$, con $n$ los electrones que gana cada ion y $F=96\,500$ C/mol. El tiempo, en segundos.
-# potencial de una pila; formula de la fem de una pila; anodo y catodo; diferencia entre anodo y catodo; diferencia entre pila y electrolisis | pilas electrolisis
+# potencial de una pila; formula de la fem de una pila; diferencia entre pila y electrolisis | pilas electrolisis
 $E^0_{\text{pila}}=E^0_{\text{cátodo}}-E^0_{\text{ánodo}}$. Si es positivo, funciona sola.
 | | Ánodo | Cátodo |
 | Ocurre | Oxidación | Reducción |
@@ -4016,7 +4008,7 @@ Porque sus electrones de valencia no son de ningún átomo: forman un **mar de e
 En sólido, los iones están clavados en la red. Al disolverla o fundirla, **pueden moverse** y llevan la corriente.
 # por que la sal se disuelve en agua; por que se disuelve la sal; por que el aceite no se mezcla con el agua; semejante disuelve a semejante; por que no se mezclan agua y aceite | intermoleculares
 El agua es polar: rodea a cada ion y lo arranca. El aceite es apolar, y al agua le sale más a cuenta seguir unida a sí misma. **Semejante disuelve a semejante**.
-# como varia el radio atomico; por que disminuye el radio atomico; propiedades periodicas; como varian las propiedades periodicas; tendencias de la tabla periodica | tabla-periodica
+# como varia el radio atomico; por que disminuye el radio atomico | tabla-periodica
 | Propiedad | Hacia la derecha | Hacia abajo |
 | Radio atómico | Baja | Sube |
 | Energía de ionización | Sube | Baja |
@@ -4025,7 +4017,7 @@ El agua es polar: rodea a cada ion y lo arranca. El aceite es apolar, y al agua 
 Hacia la derecha hay más protones tirando de la misma capa. Hacia abajo, una capa más, más lejos.
 # por que un catalizador acelera la reaccion; como actua un catalizador; que hace un catalizador; que es un catalizador y para que sirve; para que sirve un catalizador | cinetica
 Abre **otro camino** con menos energía de activación. Más moléculas pueden saltar, y va más rápido. No cambia $\Delta H$ ni la constante de equilibrio, y al final sigue ahí.
-# que pasa si aumenta la temperatura en un equilibrio; que le pasa al equilibrio si subo la temperatura; como afecta la temperatura al equilibrio; como afecta la presion al equilibrio; que pasa si aumenta la presion en un equilibrio; factores que afectan al equilibrio; factores que desplazan el equilibrio | le-chatelier
+# que pasa si aumenta la temperatura en un equilibrio; que le pasa al equilibrio si subo la temperatura; como afecta la temperatura al equilibrio; como afecta la presion al equilibrio; que pasa si aumenta la presion en un equilibrio; factores que afectan al equilibrio; factores que desplazan el equilibrio; factores que influyen en el equilibrio; principio de le chatelier ejemplos | le-chatelier
 | Si… | …va hacia |
 | Subes la temperatura | El lado que **absorbe** calor. Es lo único que cambia $K$ |
 | Subes la presión | Donde hay **menos moles de gas** |
@@ -4040,12 +4032,6 @@ Calcula $\Delta G=\Delta H-T\,\Delta S$. Si es negativo, sí.
 | − | − | A temperatura baja |
 | + | + | A temperatura alta |
 La temperatura de cambio es $T=\Delta H/\Delta S$. Pasa $\Delta S$ a kJ.
-# como se nombra un compuesto organico; como se formula en organica; formulacion organica; nomenclatura organica; pasos para nombrar un compuesto organico; como nombrar compuestos organicos | organica
-1. Busca el **grupo que manda**: ácido, éster, amida, nitrilo, aldehído, cetona, alcohol, amina, doble o triple enlace.
-2. La **cadena más larga** que lo lleve.
-3. Numera desde el extremo que le dé el número **más bajo** al grupo que manda.
-4. Ramas delante, por **orden alfabético**, cada una con su número.
-Prefijos: met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6.
 # por que se oxida el hierro; como se evita la corrosion; como se protege el hierro; por que se oxida un metal | pilas
 El hierro da electrones y el oxígeno, con agua, los coge: sale óxido. Se evita **tapándolo** (pintura, estaño), **galvanizándolo** con cinc o uniéndolo a un metal que se oxide antes, el **ánodo de sacrificio**.
 # como se distingue el anodo del catodo; donde es la oxidacion; en el anodo se oxida; anodo y catodo; diferencia entre anodo y catodo | pilas electrolisis
@@ -4336,8 +4322,8 @@ Aa × aa da la mitad de cada tipo.
 En la fase S se copia el ADN: en G2 hay **el doble** que en G1, pero los mismos cromosomas, cada uno con dos cromátidas.
 ? Una célula en G1 tiene 6 pg de ADN, cuánto en un gameto
 
-# cómo se resuelve un problema de genética; pasos para resolver un problema de genética; cómo hacer problemas de genética; truco para problemas de genética | herencia herencia-especial ligada-sexo
-1. Decide qué alelo **domina** y ponle letras: mayúscula el dominante.
+# cómo se resuelve un problema de genética; pasos para resolver un problema de genética; cómo hacer problemas de genética; truco para problemas de genética; como hacer un problema de genetica; problemas de genetica | herencia herencia-especial ligada-sexo
+1. Decide qué alelo **domina** y ponle letras: mayúscula el dominante. Si dos padres iguales tienen un hijo distinto, lo suyo domina y los dos son heterocigotos.
 2. Escribe el genotipo de los padres. Quien muestra el recesivo es **aa** seguro.
 3. Si no sabes el de alguno, mira a sus hijos: un hijo aa dice que los dos padres llevan una **a**.
 4. Escribe los **gametos** de cada uno.
@@ -4598,13 +4584,6 @@ La propuso **Lynn Margulis**.
 - **AUG** empieza; **UAA, UAG y UGA** paran.
 # por que la grasa da mas energia; por que las grasas tienen mas energia que los azucares; por que se guarda energia en grasa | glucidos-lipidos respiracion
 Sus carbonos están **más reducidos**: llevan más hidrógenos y sueltan más electrones al oxidarse. Unas 9 kcal por gramo, frente a 4 del azúcar. Y no se guardan con agua, así que pesan menos.
-# como se resuelve un problema de genetica; como hacer un problema de genetica; pasos para resolver un problema de genetica; problemas de genetica | herencia herencia-especial
-1. Decide qué alelo es **dominante**. Si dos padres iguales tienen un hijo distinto, lo suyo es dominante y los dos son heterocigotos.
-2. Pon **letras**: mayúscula y minúscula.
-3. Escribe los **genotipos** de los padres con lo que sabes de los hijos.
-4. Saca los **gametos** y haz el cuadro.
-5. Da las proporciones de **genotipo y fenotipo**, por separado.
-Si en hombres y mujeres sale distinto, piensa en el **X**.
 # funcion de sales minerales; para que sirve sales minerales; tipos de sales minerales; clases de sales minerales | biomoleculas
 - **Precipitadas**, sólidas: dan dureza. Fosfato y carbonato de calcio en huesos, dientes y conchas.
 - **Disueltas**, en forma de iones: regulan la **ósmosis** y el **pH**, y hacen posibles el impulso nervioso (Na⁺ y K⁺) y la contracción del músculo (Ca²⁺).
@@ -4848,7 +4827,7 @@ Las que causan enfermedades son pocas. La mayoría son útiles:
 - La parte exacta donde encaja el anticuerpo se llama **epítopo**.
 - Los hay **de fuera** (virus, bacterias, polen, otro grupo sanguíneo) y **propios**, que en las enfermedades autoinmunes se atacan por error.
 
-# diferencia entre inmunidad innata y adquirida; diferencias entre inmunidad innata y adquirida; diferencia entre inmunidad innata y adaptativa; inmunidad innata y adquirida; inmunidad innata y adaptativa; inmunidad adquirida; inmunidad adaptativa; respuesta innata y adaptativa; respuesta inespecifica y especifica; diferencia entre respuesta inespecifica y especifica; tipos de inmunidad | inmunologia anticuerpos
+# diferencia entre inmunidad innata y adquirida; diferencias entre inmunidad innata y adquirida; diferencia entre inmunidad innata y adaptativa; inmunidad innata y adquirida; inmunidad innata y adaptativa; inmunidad adquirida; inmunidad adaptativa; respuesta innata y adaptativa; respuesta inespecifica y especifica; diferencia entre respuesta inespecifica y especifica | inmunologia anticuerpos
 | | Innata | Adquirida o adaptativa |
 | Contra quién | Igual contra todos | Contra ese antígeno |
 | Cuándo actúa | Minutos u horas | Días, la primera vez |
@@ -4987,7 +4966,7 @@ La **Luna** tira del agua, más del lado que tiene cerca. Se forman dos abultami
 Tarda lo mismo en girar sobre sí misma que en dar la vuelta a la Tierra: unos 27 días. La otra cara existe y le da el Sol igual; solo que no la vemos desde aquí.
 # por que es de noche; por que hay dia y noche; por que existe el dia y la noche; causa del dia y la noche | dia-estaciones
 La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol le toca el día; a la otra, la noche.
-# por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
+# por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
 # industria punta; que es la industria punta; que es la industria de punta; industria de punta; industrias de alta tecnologia; que son los parques tecnologicos; parques tecnologicos; que es un parque tecnologico; sectores punta | areas-industriales industria-energia
@@ -5098,7 +5077,7 @@ Por habitantes del municipio: Madrid (unos 3,4 millones), Barcelona (1,7), Valen
 Dos ideas para el examen: hay un **centro**, Madrid, rodeado de poca población, y una **periferia** con muchas ciudades en la costa.
 La clasificación cambia un poco según el libro.
 ? Qué es la jerarquía urbana ; Qué es la España vaciada
-# tasa de natalidad de espana; natalidad en espana; cuantos hijos por mujer en espana; tasa de fecundidad de espana; datos de poblacion de espana; cuantos habitantes tiene espana; cuanta gente vive en espana; habitantes de espana | envejecimiento poblacion
+# tasa de natalidad de espana; natalidad en espana; cuantos hijos por mujer en espana; tasa de fecundidad de espana; datos de poblacion de espana; cuantos habitantes tiene espana; cuanta gente vive en espana; habitantes de espana; cuantos habitantes tiene españa ahora; cuantos habitantes tiene españa hoy; poblacion actual de españa; que poblacion tiene españa; cuantos somos en españa | envejecimiento poblacion
 - **Habitantes**: 49,9 millones en octubre de 2026, el máximo de su historia.
 - **Natalidad**: 6,5 nacimientos por cada mil personas (2024). En 1975 eran casi 19.
 - **Hijos por mujer**: 1,11 en 2025. Para mantener la población hacen falta 2,1.
@@ -5245,7 +5224,7 @@ En el climograma, las barras no quedan nunca por debajo de la línea.
 - **Lluvia**: más de 1000 mm al año, y una parte cae en forma de nieve.
 - **Temperatura**: inviernos fríos y veranos frescos. Baja unos 0,6 °C por cada 100 metros que subes.
 - **Dónde**: Pirineos, cordillera Cantábrica, Sistema Central, Sistema Ibérico, Sierra Nevada y las cumbres de Canarias.
-# evolucion de la poblacion española; evolucion de la poblacion de españa; como ha cambiado la poblacion española; crecimiento de la poblacion española; cuanta gente vive en españa; cuantos habitantes tiene españa ahora; cuantos habitantes tiene españa hoy; poblacion actual de españa; que poblacion tiene españa; cuantos somos en españa; cuantos habitantes tiene españa | poblacion envejecimiento migraciones
+# evolucion de la poblacion española; evolucion de la poblacion de españa; como ha cambiado la poblacion española; crecimiento de la poblacion española | poblacion envejecimiento migraciones
 1. **Hasta 1900, despacio**: nacen muchos y mueren muchos. De 10,5 millones en 1797 a 18,6 en 1900.
 2. **Siglo XX, deprisa**: la mortalidad cae antes que la natalidad. El *baby boom* llega entre finales de los cincuenta y mediados de los setenta.
 3. **Desde finales de los setenta**: cada vez nacen menos y la población envejece.
@@ -5939,7 +5918,7 @@ Hoy casi todo es dinero **bancario**: apuntes en cuentas, no billetes.
 - **Por propiedad**: privada, pública o mixta.
 - **Por ámbito**: local, nacional o multinacional.
 - **Por forma jurídica**: autónomo, sociedad limitada, anónima, cooperativa…
-# formas juridicas; tipos de sociedades; formas juridicas de la empresa; diferencia entre sociedad anonima y limitada; diferencia entre sl y sa; tabla de formas juridicas | formas-juridicas
+# formas juridicas; tipos de sociedades; formas juridicas de la empresa; tabla de formas juridicas | formas-juridicas
 | | Capital mínimo | Socios | Responde |
 | Autónomo | Nada | 1 | Con todo lo suyo |
 | Sociedad limitada | 1 € | 1 o más | Solo con lo aportado |
@@ -5947,7 +5926,7 @@ Hoy casi todo es dinero **bancario**: apuntes en cuentas, no billetes.
 | Cooperativa | Según sus estatutos | Suelen pedir 3 o más | Normalmente, con lo aportado |
 La limitada se divide en **participaciones**, que no se venden libremente; la anónima, en **acciones**.
 Mientras una limitada tenga menos de 3000 €, debe guardar al menos el 20 % del beneficio y los socios responden de lo que falte hasta esa cifra.
-# formula del van; van y tir; formula de la tir; diferencia entre van y tir; como se calcula el van; criterios de seleccion de inversiones; cuando interesa una inversion; cuando conviene una inversion; cuando es rentable una inversion; cuando interesa una inversion segun la tir; cuando interesa una inversion segun el van | inversion
+# formula del van; van y tir; formula de la tir; diferencia entre van y tir; como se calcula el van; criterios de seleccion de inversiones; cuando interesa una inversion; cuando conviene una inversion; cuando interesa una inversion segun la tir; cuando interesa una inversion segun el van | inversion
 - **VAN** $=-D_0+\dfrac{F_1}{1+k}+\dfrac{F_2}{(1+k)^2}+\dots$ Si es positivo, interesa. Entre varias, la de mayor VAN.
 - **TIR**: el tipo de interés que hace que el VAN valga 0. Interesa si es mayor que $k$.
 - **Plazo de recuperación**: cuánto se tarda en recuperar lo invertido. Fácil, pero olvida lo que llega después.
@@ -6068,7 +6047,7 @@ El **modelo Canvas** es lo mismo en una hoja.
 # ventajas de una sociedad limitada; que ventajas tiene una sociedad limitada; ventajas e inconvenientes de la sociedad limitada; ventajas y desventajas de una sociedad limitada; ventajas de la sl | formas-juridicas
 - **A favor**: respondes solo con lo que has puesto; basta un socio; se puede crear con 1 €; es más sencilla que la anónima.
 - **En contra**: las participaciones no se venden libremente, no cotiza en bolsa, y los bancos suelen pedir aval personal. Hasta llegar a 3000 € de capital, hay que guardar parte del beneficio.
-# ventajas de una sociedad anonima; ventajas e inconvenientes de una sociedad anonima; ventajas y desventajas de una sociedad anonima; diferencia entre sociedad anonima y limitada; diferencia entre sa y sl | formas-juridicas
+# ventajas de una sociedad anonima; ventajas e inconvenientes de una sociedad anonima; ventajas y desventajas de una sociedad anonima; diferencia entre sociedad anonima y limitada; diferencia entre sa y sl; diferencia entre sl y sa | formas-juridicas
 | | Anónima | Limitada |
 | Capital | 60 000 €, un 25 % pagado al crearla | Desde 1 € |
 | Partes | Acciones, se venden libremente | Participaciones, con límites |
@@ -6078,7 +6057,7 @@ En las dos, los socios responden solo con lo que han puesto.
 # ventajas de ser autonomo; ventajas e inconvenientes del empresario individual; ventajas y desventajas de ser autonomo; ventajas del empresario individual | formas-juridicas
 - **A favor**: decides tú, pocos trámites, sin capital mínimo.
 - **En contra**: respondes de las deudas **con todo lo tuyo**, te cuesta más conseguir dinero y, si ganas mucho, el IRPF puede ser mayor que el impuesto de sociedades.
-# cuando es rentable una inversion; como se decide una inversion; como se elige una inversion; que inversion es mejor; como se si una inversion es rentable; criterios para elegir una inversion | inversion
+# cuando es rentable una inversion; como se decide una inversion; como se elige una inversion; como se si una inversion es rentable; criterios para elegir una inversion | inversion
 - **VAN** mayor que 0: gana más de lo que pides. Entre varias, la de mayor VAN.
 - **TIR** mayor que el tipo de interés: conviene.
 - **Payback**: la que se recupera antes. No mira lo que pasa después ni, en su versión simple, el valor del dinero en el tiempo.
@@ -6738,6 +6717,16 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# frases hechas para el writing; expresiones para el writing; frases para el writing; expresiones para un essay; frases utiles para el writing; useful phrases; expresiones para opinar en ingles; dar la opinion en ingles | writing emails-letters
+| Para | Inglés |
+| Empezar | *Nowadays, more and more people…* ; *It is often said that…* |
+| Opinar | *In my opinion,…* ; *As far as I am concerned,…* ; *I strongly believe that…* |
+| Dar razones | *The main reason is that…* ; *This is because…* |
+| Poner un ejemplo | *For instance,…* ; *A good example of this is…* |
+| La otra parte | *On the other hand,…* ; *Some people argue that…, but…* |
+| Terminar | *All in all,…* ; *To sum up,…* |
+Apréndete una de cada y úsala siempre: así piensas en las ideas y no en cómo arrancar.
+? Conectores en inglés ; ¿Cómo se hace un essay?
 # verbos reflexivos en ingles; que son los verbos reflexivos en ingles; pronombres reflexivos en ingles; reflexive pronouns; que son los reflexive pronouns | confusing-words
 Se hacen con un pronombre detrás del verbo: *myself, yourself, himself, herself, itself, ourselves, yourselves, themselves*.
 - «Me corté»: *I cut **myself***. «Se divirtieron»: *They enjoyed **themselves***.
@@ -7223,6 +7212,14 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# que hizo gaudi; obras de gaudi; que construyo gaudi; edificios de gaudi; por que es importante gaudi; obras de antoni gaudi | gaudi
+Es el arquitecto principal del **Modernismo catalán**, casi todo en Barcelona:
+- **Sagrada Familia**: la dirige desde 1883 y queda sin acabar a su muerte, en 1926.
+- **Parque Güell**: 1900-1914, con su banco ondulado de *trencadís*, azulejo roto.
+- **Casa Batlló**: 1904-1906. Reforma de una casa: balcones como huesos y tejado como un lomo.
+- **Casa Milà**, *la Pedrera*: 1906-1912. Una fachada de piedra que ondula y casi no carga peso.
+Las formas salen de la naturaleza, y los arcos, de la **catenaria**: la curva de una cadena colgada, puesta del revés.
+? ¿Qué es el Modernismo? ; ¿Qué es un arco parabólico?
 # diferencia entre el david de donatello y el de miguel angel; david de donatello y david de miguel angel; comparar los david; los tres david; diferencia entre los david; david de miguel angel y de bernini; diferencia entre el david de miguel angel y el de bernini; comparacion de los david | escultura-renacentista bernini
 | | Donatello | Miguel Ángel | Bernini |
 | Cuándo | Hacia 1440 | 1501-1504 | 1623-1624 |
@@ -7379,13 +7376,6 @@ En escultura, el **retrato** realista y el **relieve histórico**, como el de la
 - Emoción: busca conmover, no solo gustar.
 - Se mezclan arquitectura, escultura y pintura, como en un teatro.
 - Sirve a la Iglesia de la Contrarreforma y a los reyes absolutos; en Holanda, a la burguesía.
-# diferencia entre renacimiento y barroco; comparar renacimiento y barroco | renacimiento-barroco barroco
-| | Renacimiento | Barroco |
-| Busca | Equilibrio | Emoción |
-| Líneas | Rectas y horizontales | Curvas y diagonales |
-| Momento | Antes o después de la acción | El instante justo |
-| Luz | Repartida | Foco y oscuridad |
-| David | Miguel Ángel: piensa | Bernini: lanza |
 # caracteristicas del neoclasicismo; caracteristicas del romanticismo en el arte; diferencia entre neoclasicismo y romanticismo; caracteristicas del romanticismo artistico | rococo-neoclasicismo siglo-xix
 | | Neoclasicismo | Romanticismo |
 | Manda | La razón y la línea | El sentimiento y el color |
@@ -7432,11 +7422,6 @@ Era la casa de la estatua: los ritos se hacían fuera.
 - **Lobulado y polilobulado**: islámico.
 - **Conopial, carpanel y escarzano**: gótico final.
 - **Parabólico**: Gaudí.
-# tipos de bovedas; tipos de boveda; clases de bovedas | vocabulario-arte
-- **De cañón**: un arco de medio punto que se alarga.
-- **De arista**: dos de cañón que se cruzan.
-- **De crucería**: con nervios que llevan el peso. Gótica.
-- **Cúpula**: media esfera, sobre pechinas o trompas.
 # partes de una iglesia; planta de una iglesia; partes de la planta de una iglesia; partes de una catedral | romanico vocabulario-arte
 - **Naves**: la central y las laterales.
 - **Crucero**: la nave que cruza; encima, el cimborrio.
@@ -7451,7 +7436,7 @@ Era la casa de la estatua: los ritos se hacían fuera.
 - Encuadres **cortados**, como una foto.
 # como distinguir romanico y gotico; como se si una iglesia es romanica o gotica; como reconocer una iglesia romanica; como reconocer una iglesia gotica; como distingo el romanico del gotico | romanico gotico
 Mira **arriba** y mira las **ventanas**. Arco redondo, muro gordo y poca luz: **románico**. Arco en punta, vidrieras grandes y arbotantes por fuera: **gótico**.
-# como distinguir renacimiento y barroco; diferencia entre renacimiento y barroco; diferencias entre el renacimiento y el barroco; renacimiento y barroco | renacimiento-barroco
+# como distinguir renacimiento y barroco; diferencia entre renacimiento y barroco; diferencias entre el renacimiento y el barroco; renacimiento y barroco; comparar renacimiento y barroco | renacimiento-barroco
 | | Renacimiento | Barroco |
 | Cuándo | XV y XVI | XVII |
 | Composición | Cerrada, triángulo, equilibrio | Abierta, diagonales |
@@ -7459,6 +7444,7 @@ Mira **arriba** y mira las **ventanas**. Arco redondo, muro gordo y poca luz: **
 | Movimiento | Calma | El instante de más acción |
 | Busca | La belleza ideal | Emocionar y convencer |
 | Quién | Leonardo, Rafael, Miguel Ángel | Caravaggio, Bernini, Velázquez |
+| El *David* | Miguel Ángel: piensa, antes de actuar | Bernini: lanza la piedra |
 # caracteristicas de fidias; etapas de fidias; estilo de fidias; rasgos de fidias; caracteristicas de la obra de fidias; obras de fidias | escultura-griega escultores-clave
 Escultor griego del **siglo V a. C.**, la época clásica de Atenas.
 - **Rasgos**: serenidad, belleza ideal y **paños mojados**, telas tan finas que dejan ver el cuerpo.
@@ -7628,7 +7614,7 @@ Salvador Dalí (1904-1989), de Figueres, del **Surrealismo**.
 Joan Miró (1893-1983), de Barcelona, del **Surrealismo**, cerca de la abstracción.
 - **Rasgos**: **signos** propios (estrellas, ojos, pájaros), colores primarios, línea negra y aire infantil.
 - **Obras**: *La masía*, *El carnaval del arlequín* (1925) y la serie de las *Constelaciones*.
-# caracteristicas de gaudi; etapas de gaudi; estilo de gaudi; rasgos de gaudi; caracteristicas de la obra de gaudi; caracteristicas de antoni gaudi; etapas de antoni gaudi; estilo de antoni gaudi; rasgos de antoni gaudi; caracteristicas de la obra de antoni gaudi; obras de gaudi; obras de antoni gaudi | gaudi
+# caracteristicas de gaudi; etapas de gaudi; estilo de gaudi; rasgos de gaudi; caracteristicas de la obra de gaudi; caracteristicas de antoni gaudi; etapas de antoni gaudi; estilo de antoni gaudi; rasgos de antoni gaudi; caracteristicas de la obra de antoni gaudi | gaudi
 Antoni Gaudí (1852-1926), arquitecto del **Modernismo** catalán.
 - **Rasgos**: formas de la **naturaleza**, arcos **parabólicos**, columnas inclinadas como árboles, casi nada recto y mucha artesanía: hierro, vidrio y ***trencadís***, mosaico de trozos.
 - **Obras**, en Barcelona: la **Sagrada Familia**, la **Casa Batlló**, la **Casa Milà** (La Pedrera) y el **Park Güell**.
@@ -7665,12 +7651,13 @@ Arquitecto estadounidense (1867-1959), de la **arquitectura orgánica**: el edif
 - **Rasgos**: líneas horizontales, terrazas voladas, materiales del lugar y espacios que se comunican.
 - **Obras**: la **Casa de la Cascada** (1935-1939), la casa Robie y el museo **Guggenheim** de Nueva York, una rampa en espiral.
 
-# boveda de crucero; boveda de arista; boveda de cruceria; diferencia entre boveda de arista y de cruceria; tipos de bovedas; bovedas; boveda de canon | vocabulario-arte romanico gotico
+# boveda de crucero; boveda de arista; boveda de cruceria; diferencia entre boveda de arista y de cruceria; tipos de bovedas; bovedas; boveda de canon; tipos de boveda; clases de bovedas | vocabulario-arte romanico gotico
 | Bóveda | Cómo es | Dónde |
 | De **cañón** | Un arco de medio punto alargado. Pesa en todo el muro | Roma, románico |
 | De **arista** | Dos de cañón que se cruzan. El peso va a las cuatro esquinas | Roma, criptas y naves laterales románicas |
 | De **crucería** | Arcos apuntados y nervios que se cruzan en diagonal | Gótico |
 | **Estrellada** | Muchos nervios más, en forma de estrella | Gótico final |
+| **Cúpula** | Media esfera, sobre pechinas o trompas si la base es cuadrada | Roma, Bizancio, Renacimiento |
 Lo de «bóveda de crucero» se usa a veces para la de arista. No la confundas con el **crucero**, que es el sitio donde se cruzan dos naves.
 ? qué es un arbotante ; diferencia entre románico y gótico
 
@@ -8096,7 +8083,7 @@ Se escriben **intervalos de $x$**, no valores de $f$. Y si $f'$ solo se anula en
 **Inversa**: si una se dobla, la otra queda en la mitad. Tres personas tardan 12 días; ¿cuánto tardan 6? $x=\frac{3\cdot12}{6}=6$ días.
 Antes de hacer la cuenta, pregúntate si la respuesta tiene que salir **mayor o menor**. Así se ve cuál de las dos es.
 No sirve si la relación no es proporcional: el área de un cuadrado de lado doble es cuatro veces mayor.
-# como se si una integral es por partes o por cambio; como se si es por partes o por cambio de variable; que metodo uso para integrar; como elegir el metodo de integracion; por partes o cambio de variable; diferencia entre integral por partes y por cambio; cuando se usa cambio de variable; cuando se usa la integral por partes; que metodo de integracion uso | tecnicas-integracion integrales
+# como se si una integral es por partes o por cambio; cuando uso integracion por partes y cuando cambio de variable; cuando se usa por partes y cuando cambio de variable; como se si es por partes o por cambio de variable; que metodo uso para integrar; como elegir el metodo de integracion; por partes o cambio de variable; diferencia entre integral por partes y por cambio; cuando se usa cambio de variable; cuando se usa la integral por partes; que metodo de integracion uso | tecnicas-integracion integrales
 Mira en este orden:
 1. **¿Es inmediata**, o lo es si la preparas? Potencias, $e^x$, $\frac1x$, senos.
 2. **¿Está la derivada de lo de dentro** multiplicando? Entonces, **cambio de variable**: en $\int 2x\,e^{x^2}dx$, la derivada de $x^2$ está ahí.
@@ -8292,12 +8279,6 @@ Falta siempre el $+C$ del final.
 4. Simplifica, y saca factor común si después vas a igualar a cero.
 Con $f(x)=e^{x^2}$: $f'(x)=e^{x^2}\cdot2x$.
 ? derivada de e^(x^2) ; derivada de x*ln(x)
-# metodos de integracion; tecnicas de integracion; trucos para integrales; consejos para integrales; como resolver integrales; tipos de integrales; como se hace una integral | tecnicas-integracion integrales
-1. **¿Es inmediata?** Prueba a ver si tienes la derivada de lo de dentro.
-2. **¿Es un cociente de polinomios?** Divide si el grado de arriba es mayor o igual, y luego fracciones simples.
-3. **¿Es un producto de cosas distintas?** Por partes, eligiendo $u$ con ALPES.
-4. **¿Hay una raíz o una expresión que se repite?** Cambio de variable.
-Deriva el resultado: tiene que salir lo de dentro.
 # teorema de rouche; teorema de rouche frobenius; tipos de sistemas; clasificacion de sistemas; rouche frobenius; tipos de sistemas de ecuaciones | discusion sistemas
 | Rangos | Sistema | Soluciones |
 | $\text{rg}(A)=\text{rg}(A^*)=$ número de incógnitas | Compatible determinado | Una |
@@ -8309,7 +8290,7 @@ Deriva el resultado: tiene que salir lo de dentro.
 - Un número que multiplica a una fila sale fuera; si multiplica a toda la matriz, $|kA|=k^n|A|$.
 - Sumar a una fila un múltiplo de otra no lo cambia.
 - $|A\cdot B|=|A|\cdot|B|$, $|A^t|=|A|$ y $|A^{-1}|=\dfrac{1}{|A|}$.
-# posiciones relativas de dos rectas; posicion relativa de dos rectas; posicion relativa de recta y plano; posiciones relativas | posiciones
+# posiciones relativas de dos rectas; posicion relativa de dos rectas; posiciones relativas | posiciones
 **Dos rectas**: compara los vectores directores.
 - Proporcionales: *coincidentes* si un punto de una está en la otra; si no, *paralelas*.
 - No proporcionales: $[\vec u,\vec v,\vec{PQ}]=0$, *se cortan*; si no, *se cruzan*.
@@ -8414,22 +8395,22 @@ $P(A|B)=\dfrac{P(A\cap B)}{P(B)}$: la probabilidad de $A$ cuando ya se sabe que 
 El de debajo es siempre lo que ya se sabe. «De los que aprueban, ¿cuántos estudian?» divide entre los que aprueban.
 Casi nunca es igual $P(A|B)$ que $P(B|A)$. Para pasar de una a otra está Bayes.
 ? Teorema de Bayes
-# que es una derivada y para que sirve; para que sirve una derivada; para que sirven las derivadas; para que sirve derivar | derivadas optimizacion
+# que es una derivada y para que sirve; para que sirve una derivada | derivadas optimizacion
 Dice **lo deprisa que cambia** algo en un punto: es la pendiente de la tangente. Sirve para saber dónde una función sube o baja, encontrar máximos y mínimos, optimizar y dibujarla.
-# para que sirve una integral; que es una integral y para que sirve; para que sirven las integrales; para que sirve integrar | integrales areas
+# para que sirve una integral; que es una integral y para que sirve | integrales areas
 Suma infinitos trozos muy pequeños. Sirve para calcular **áreas y volúmenes**, y para volver de la velocidad al camino recorrido. Es la operación contraria a derivar.
 # para que sirve una matriz; para que sirven las matrices; para que sirven los determinantes; para que sirve un determinante | matrices determinantes
 Las **matrices** guardan y mueven muchos números a la vez: sistemas, giros de una imagen, redes. El **determinante** dice si una matriz tiene inversa, si un sistema tiene solución única, y mide áreas y volúmenes.
-# cuando un sistema es compatible indeterminado; cuando un sistema tiene infinitas soluciones; cuando un sistema no tiene solucion; cuando un sistema es incompatible; como se si un sistema es compatible; teorema de rouche | discusion sistemas
+# cuando un sistema es compatible indeterminado; cuando un sistema tiene infinitas soluciones; cuando un sistema no tiene solucion; cuando un sistema es incompatible; como se si un sistema es compatible | discusion sistemas
 Compara el rango de la matriz de coeficientes, $A$, con el de la ampliada, $A^*$, y con el número de incógnitas, $n$.
 | Rangos | Sistema |
 | $\operatorname{rg}A=\operatorname{rg}A^*=n$ | Compatible determinado: una solución |
 | $\operatorname{rg}A=\operatorname{rg}A^*<n$ | Compatible indeterminado: infinitas |
 | $\operatorname{rg}A<\operatorname{rg}A^*$ | Incompatible: ninguna |
-# que metodo uso para una integral; que metodo usar en una integral; como se que metodo usar en una integral; metodos de integracion; tecnicas de integracion | tecnicas-integracion integrales
+# que metodo uso para una integral; que metodo usar en una integral; como se que metodo usar en una integral; metodos de integracion; tecnicas de integracion; trucos para integrales; consejos para integrales; como resolver integrales; tipos de integrales; como se hace una integral | tecnicas-integracion integrales
 1. ¿Está en la **tabla**, o casi? Ajusta constantes.
 2. ¿Ves una función y **su derivada**? Cambio de variable.
-3. ¿**Producto** de polinomio por $e^x$, seno, coseno o logaritmo? Por partes.
+3. ¿**Producto** de polinomio por $e^x$, seno, coseno o logaritmo? Por partes, eligiendo $u$ con ALPES.
 4. ¿**Cociente de polinomios**? Si arriba el grado es igual o mayor, divide; después, fracciones simples.
 5. ¿**Raíces**? El cambio que las quite.
 Deriva el resultado: tiene que salir lo de dentro.
@@ -8685,19 +8666,13 @@ Dos cosas distintas:
 | XVIII | Reglas y enseñanza | Moratín |
 | XIX | Romanticismo y realismo | Zorrilla, Ibsen, Chéjov |
 | XX | Ruptura | Brecht, Artaud, Lorca, Beckett |
-# oficios del teatro; profesiones del teatro; equipo de un montaje; quien hace que en un montaje | montaje escenografia-luces
-- **Dirección**: decide el sentido y coordina.
-- **Dramaturgia**: el texto.
-- **Reparto**: actores y actrices.
-- **Escenografía**, **vestuario**, **caracterización**, **iluminación** y **sonido**.
-- **Regiduría**: que cada función salga igual.
-- **Producción**: dinero, permisos, calendario y venta.
-# que hace un director de escena; funciones del director de escena; oficios del teatro; quien trabaja en un teatro; profesiones del teatro; funciones de un regidor | montaje
+# que hace un director de escena; funciones del director de escena; oficios del teatro; quien trabaja en un teatro; profesiones del teatro; funciones de un regidor; equipo de un montaje; quien hace que en un montaje | montaje
 | Oficio | Qué hace |
 | Dirección | Decide qué cuenta el montaje y une a todos |
 | Dramaturgia | Escribe o adapta el texto |
+| Reparto | Interpreta a los personajes |
 | Escenografía | El espacio y lo que hay en él |
-| Iluminación | Qué se ve, cómo y cuándo |
+| Iluminación y sonido | Qué se ve y qué se oye, cómo y cuándo |
 | Vestuario y caracterización | Ropa, maquillaje y peluquería |
 | Regiduría | Da las señales durante la función: entradas, luces, telón |
 | Producción | Dinero, permisos, calendario |
@@ -8860,7 +8835,7 @@ Para que sea falla, los bloques tienen que haberse movido. Una grieta sin movimi
 # diferencia entre magma y lava; que es el magma; magma y lava | igneas terremotos-volcanes
 - **Magma**: roca fundida bajo la superficie, con gases disueltos y cristales. Si se enfría dentro, despacio, da rocas **plutónicas**, como el granito.
 - **Lava**: el mismo material cuando sale fuera, ya sin buena parte de los gases. Se enfría deprisa y da rocas **volcánicas**, como el basalto.
-# como se forma una montana; formacion de montanas; orogenia; que es una orogenia; tipos de orogenos; como se forma una cordillera | bordes pliegues-fallas
+# como se forma una montana; formacion de montanas; orogenia; que es una orogenia | bordes pliegues-fallas
 Cuando dos placas chocan, las rocas se pliegan, se rompen y se amontonan: eso es una **orogenia**.
 - **Una placa se hunde bajo un continente**: cordillera con volcanes. Los Andes.
 - **Chocan dos continentes**: se arrugan los sedimentos que había entre ellos. El Himalaya, los Alpes, los Pirineos.
@@ -9054,7 +9029,7 @@ Situar en el papel el tamaño, la inclinación y las proporciones antes de dibuj
 - El rayado sigue la forma: curvo en una esfera, recto en un cubo.
 - Cambia el grosor de la línea: más gruesa donde hay peso o sombra.
 - Añade la sombra que el objeto arroja sobre la mesa.
-# proporciones del cuerpo; canon del cuerpo humano; canon de ocho cabezas; proporciones de la figura humana; proporciones de la cara; como se dibuja un rostro; como dibujar una cara | figura-espacio retrato-escorzo
+# proporciones del cuerpo; canon del cuerpo humano; canon de ocho cabezas; proporciones de la figura humana; como se dibuja un rostro | figura-espacio retrato-escorzo
 **Cuerpo** de un adulto, en cabezas: de siete y media a ocho. La mitad cae en el pubis. Con los brazos abiertos, mide de ancho lo mismo que de alto.
 **Cara**, de frente:
 - Los ojos, a la mitad de la cabeza.
@@ -9324,6 +9299,14 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# como se abate un plano; como abatir un plano; como se abate un punto; como se hace un abatimiento; que es un abatimiento; abatimiento de un plano; abatir un plano; como se abate una figura | medir-diedrico secciones
+Abatir es girar un plano alrededor de una de sus rectas, la **charnela**, hasta tumbarlo sobre el papel. Así la figura se ve con su tamaño de verdad.
+Para llevar un punto $A$ al suelo, con la traza horizontal como charnela:
+1. Desde la planta $a_1$, una **perpendicular** a la charnela. La corta en $M$.
+2. Desde $a_1$, una **paralela** a la charnela, y en ella la **cota** de $A$. Une el final con $M$: esa hipotenusa es la distancia de verdad.
+3. Con centro $M$ y ese radio, un arco hasta la perpendicular del paso 1. Ahí está $A$ abatido.
+Los demás puntos salen por **afinidad**: los de la charnela no se mueven, y cada recta corta a la suya en ella.
+? verdadera magnitud ; ¿Qué es la afinidad?
 # como hallo la mediatriz; como se dibuja la mediatriz; como hacer una mediatriz; mediatriz de un segmento; trazar la mediatriz; mediatriz con compas; que es la mediatriz | tangencias
 La mediatriz de $AB$ es la perpendicular por su punto medio. Todos sus puntos están a la misma distancia de $A$ que de $B$.
 1. Abre el compás **más de la mitad** de $AB$.
@@ -9483,7 +9466,7 @@ Los casos difíciles, con **potencia** o **inversión**.
 Si no te dan el radio, el centro está siempre en la **bisectriz**.
 # circunferencia que pasa por tres puntos; como se traza una circunferencia por tres puntos; circunferencia por tres puntos; como se halla el centro de una circunferencia | tangencias
 Traza la **mediatriz** entre dos de los puntos, y otra entre otros dos. Se cortan en el centro. Es también el circuncentro del triángulo que forman.
-# como se dibuja un pentagono; como se construye un pentagono; pentagono regular; como se dibuja un poligono regular; como se construye un hexagono; poligonos regulares construccion | tangencias
+# como se construye un pentagono; como se dibuja un poligono regular; como se construye un hexagono; poligonos regulares construccion | tangencias
 - **Hexágono**: lleva el radio seis veces sobre la circunferencia.
 - **Cuadrado**: dos diámetros perpendiculares.
 - **Pentágono**, dada la circunferencia: con dos diámetros perpendiculares, halla el punto medio M de un radio. Con centro en M y abertura hasta el extremo A del otro diámetro, corta el primer diámetro en P. **AP** es el lado.
@@ -9510,7 +9493,7 @@ Con los dos ejes, **por puntos**:
 Marca siempre los puntos de tangencia: en el examen cuentan.
 ? arco capaz ; potencia de un punto
 
-# como hacer un pentagono; como se dibuja un pentagono; como se dibuja un pentagono regular; dibujar un pentagono regular; como se hace un pentagono regular; pentagono regular; construir un pentagono; pentagono inscrito en una circunferencia; pentagono dado el lado; pentagono conocido el lado | tangencias
+# como hacer un pentagono; como se hace un pentagono; como se dibuja un pentagono; como se dibuja un pentagono regular; dibujar un pentagono regular; como se hace un pentagono regular; pentagono regular; construir un pentagono; pentagono inscrito en una circunferencia; pentagono dado el lado; pentagono conocido el lado | tangencias
 **Dentro de una circunferencia**:
 1. Dos diámetros perpendiculares, $AB$ y $CD$. El centro es $O$.
 2. Punto medio de $OB$: $M$.
@@ -9788,7 +9771,7 @@ Se usa cuando el infinitivo tiene su propio sujeto.
 3. **Segunda idea o la contraria**: *Além disso… / Por outro lado…*
 4. **Opinión y cierre**: *Na minha opinião… Em conclusão…*
 
-# ser y estar en portugues; ser e estar; diferencia entre ser y estar en portugues; ser, estar e ficar; verbo ficar; ser estar ficar; quando se usa ficar | tempos
+# ser y estar en portugues; ser e estar; diferencia entre ser y estar en portugues; ser, estar e ficar; verbo ficar; ser estar ficar; quando se usa ficar; ser estar y ficar; cuando se usa ser y estar en portugues; cuando se usa ficar; que significa ficar; ficar en portugues; diferencia entre estar y ficar | tempos
 - **ser**: lo que define, y también la hora y el sitio de algo que no se mueve: *a escola é ali*, *são três horas*.
 - **estar**: cómo está ahora algo o dónde está una persona: *estou cansada*, *ele está em casa*.
 - **ficar**: quedar, quedarse o ponerse: *Lisboa fica longe*, *fiquei em casa*, *ficou contente*.

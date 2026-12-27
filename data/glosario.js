@@ -2228,6 +2228,8 @@ arbotante; contrafuerte | gotico | El arbotante es un arco que lleva por el aire
 arco ojival; arco de medio punto; arco de herradura | vocabulario-arte | De medio punto: medio círculo, romano y románico. Apuntado: en punta, gótico. De herradura: más de medio círculo, visigodo y andalusí.
 arco apuntado | vocabulario-arte | El que acaba en punta, propio del gótico. Empuja menos hacia los lados y permite subir más.
 dovela; clave de un arco | vocabulario-arte | Dovelas son las piedras en cuña de un arco. La del centro, que lo cierra, es la clave.
+cariátide; cariátides; atlante | antigua | Columna con forma de **mujer** vestida, que sostiene el techo con la cabeza. Las más conocidas son las seis del Erecteion, en la Acrópolis de Atenas. Si la figura es de hombre, se llama atlante o telamón.
+Erecteion; Erecteón | antigua | Templo jónico de la Acrópolis de Atenas, de finales del siglo V a. C. Su planta es irregular porque el terreno tiene dos alturas. Lo más famoso es la tribuna de las **cariátides**.
 orden dórico; órdenes clásicos | antigua | Dórico: sin basa y capitel sencillo. Jónico: capitel con volutas. Corintio: con hojas de acanto.
 orden corintio | antigua | Columna con basa y capitel de **hojas de acanto**, como en el Olimpeion de Atenas.
 orden jónico | antigua | Columna fina, con basa y capitel de dos **volutas**, como en el templo de Atenea Niké.
@@ -3269,7 +3271,8 @@ homofonía; monodia | polifonia-partitura | Monodia: una melodía sola. Polifon�
 polifonía | polifonia-partitura | Varias melodías distintas que suenan a la vez.
 contrapunto | polifonia-partitura | El arte de juntar varias melodías distintas que suenan bien a la vez. Bach es su maestro, y la fuga, su forma más trabajada.
 bajo continuo | barroco-clasicismo | La línea grave del Barroco sobre la que se improvisan los acordes, con clave u órgano y un instrumento grave.
-forma sonata; sonata | clasicismo-musical | Exposición de dos temas, desarrollo que los mueve de tono y reexposición en el tono principal.
+forma sonata | clasicismo-musical | Exposición de dos temas, desarrollo que los mueve de tono y reexposición en el tono principal.
+sonata | clasicismo-musical | Obra para un instrumento solo, casi siempre el piano, o para dos, en tres o cuatro movimientos. El primero suele ir en **forma sonata**. En el Barroco la palabra solo decía «para tocar», frente a la *cantata*, «para cantar».
 sinfonía; concierto; cuarteto de cuerda | clasicismo-musical | Sinfonía: para orquesta, casi siempre en cuatro movimientos. Concierto: solista y orquesta. Cuarteto: dos violines, viola y violonchelo.
 aria; recitativo; ópera | opera-ballet | En una ópera, el recitativo cuenta la acción casi hablando y el aria se para a sentir.
 leitmotiv | opera-nacionalismos | Melodía corta unida a un personaje, un objeto o una idea. La usó Wagner, y hoy el cine.
@@ -3964,6 +3967,10 @@ modos | escalas-acordes | Escalas de siete notas con distinto orden de tonos: d�
 tonalidad | escalas-acordes | La nota y la escala en torno a las que gira una pieza. En do mayor, todo descansa en do.
 acorde mayor; acorde menor; inversiones de un acorde; inversión de un acorde; cifrado americano | escalas-acordes | Tres o más notas a la vez, puestas por terceras. **Mayor**: tercera mayor y quinta justa; **menor**, tercera menor. **Inversión**: cambia la nota del bajo; do-mi-sol en primera inversión lleva mi abajo. **Cifrado**: C es do, Am es la menor.
 acorde de séptima | escalas-acordes | Tríada más una tercera encima: cuatro notas. El de dominante (sol-si-re-fa) pide resolver.
+sensible | escalas-acordes | El séptimo grado, cuando está a un semitono de la tónica. Tira hacia ella: en do mayor, si. En la menor hay que subirlo, sol♯.
+tonos relativos; tono relativo | escalas-acordes | Un tono mayor y otro menor con la misma armadura. El menor está una tercera menor por debajo: do mayor y la menor.
+tonos vecinos | cadencias | Los que se llevan, como mucho, una alteración con el tono principal. Para do mayor: la menor, sol mayor, mi menor, fa mayor y re menor.
+instrumento transpositor; instrumentos transpositores | instrumentos | El que suena distinto de lo que lee. Un clarinete en si♭ lee do y suena si♭; una trompa en fa lee do y suena fa.
 tríada | escalas-acordes | Acorde de tres notas: fundamental, tercera y quinta.
 acorde | escalas-acordes | Tres o más notas a la vez.
 cadencia; cadencia perfecta; cadencia plagal; semicadencia; cadencia rota; tónica; dominante | cadencias | Cómo termina una frase. **Perfecta**: V-I, punto final. **Plagal**: IV-I, el «amén». **Semicadencia**: para en V, como una coma. **Rota**: V-VI, engaña. La **tónica** es el reposo y la **dominante**, la tensión.

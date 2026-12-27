@@ -62,7 +62,7 @@
   }
   // el dibujo de lo que se ha preguntado, debajo de la primera línea: { e: escena, m, t: la lección que trae sus archivos, h: alto }
   async function dibuja(el, d) {
-    const c = document.createElement('div'); c.className = 'asis-d'; c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<div class="esc-d"></div>'; c.style.setProperty('--k', PIEZAS.color(d.m)); c.firstChild.style.height = d.h + 'px'; $('p', el).after(c);
+    const c = document.createElement('div'); c.className = 'asis-d'; if (!d.oye) c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<div class="esc-d"></div>'; c.style.setProperty('--k', PIEZAS.color(d.m)); c.firstChild.style.height = d.h + 'px'; $('p', el).after(c);
     try { await cargar(`lec:${d.m}:${d.t}`); if (!c.isConnected) return; const S = ESC.monta(c.firstChild, d.e, d.m); S.empieza(S.K - 1); } catch (e) { console.error(e); c.remove(); }
   }
   // la fórmula de la respuesta se puede tocar: despejar otra letra y cambiar los datos
