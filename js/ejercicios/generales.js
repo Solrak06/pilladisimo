@@ -215,6 +215,8 @@ caza: Las cuentas salen | Mientras el hielo se funde, la temperatura [[sube => n
 dib: Ajustar: que salgan las cuentas
 
 # mol
+gen: masa-masa
+gen: reactivo-limitante
 caso: Quemas 32 g de metano, CH₄. La reacción es $\text{CH}_4+2\,\text{O}_2\to\text{CO}_2+2\,\text{H}_2\text{O}$. Masas: C, 12; H, 1; O, 16.
 r num: ¿Cuántos gramos de CO₂ salen? | 88 | g
 s: Masa molar del metano: $12+4=16$ g/mol.

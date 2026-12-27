@@ -12,6 +12,8 @@ function caso(k, E) {
   if (!E.P.o) { if (E.P.h ? !E.P.h[0] : !isFinite(E.P.n)) no(k, `respuesta rota: ${plano(E.P.q).slice(0, 50)}`); return; }
   E.P.o.forEach(o => { pinta(k, o.t); pinta(k, o.f); }); if (E.P.o.length < 2) no(k, 'pregunta sin opciones'); if (E.P.o.slice(1).some(o => !o.f)) no(k, `opción sin explicar: ${plano(E.P.q).slice(0, 50)}`); const l = E.P.o.map(o => plano(o.t).length), mx = Math.max(...l.slice(1)); if (l[0] > mx * 1.4 && l[0] - mx > 9) no(k, `la correcta se delata por larga: ${plano(E.P.q).slice(0, 50)}`);
 }
+function nuevo(k, E) { F.gen++; if (!w.GEN[E.g]) { no(k, `no existe el problema ${E.g}`); return; } const V = new Set(); for (let i = 0; i < 200; i++) { let o; try { o = w.EJER.genera(E.g, i * 7919 + 13); } catch (e) { no(k, `${E.g}: ${e.message}`); break; } const antes = mal.length; V.add(o.e + o.P.q); if (i < 12) caso(k, o); else { [o.e, ...o.s].forEach(s => { if (/NaN|undefined|Infinity/.test(s)) no(k, `${E.g}: cuenta rota`); }); if (!o.P.o && !isFinite(o.P.n)) no(k, `${E.g}: resultado roto`); } if (!o.P.o) { const fin = o.s.join(' ').replace(/\{,\}/g, ',').replace(/\\,/g, ''); if (!fin.includes(o.P.nt.replace(/^-/, ''))) no(k, `${E.g}: el resultado ${o.P.nt} no sale en la solución`); } if (mal.length > antes + 3) break; } if (V.size < 8) no(k, `${E.g}: solo da ${V.size} enunciados distintos`); }
+if (!solo || solo === 'quimica') w.EJER.SUELTOS.forEach(g => nuevo('sueltos', { g }));
 for (const m of M) {
   const D = w.EJER.datos[m], ids = m === 'mates' ? Object.keys(w.TOPICS || {}).length ? Object.keys(w.TOPICS) : Object.keys(D) : w.TEMAS[m].map(t => t.id);
   Object.keys(D).forEach(id => { if (!ids.includes(id)) no(m, `lección que no existe: ${id}`); });
@@ -22,7 +24,7 @@ for (const m of M) {
       if (E.k === 'caso') { F.casos++; caso(k, E); }
       if (E.k === 'caza') { F.cazas++; const x = E.t.filter(t => t.m), ok = E.t.filter(t => t.ok); if (x.length < 2 || x.length > 5) no(k, `caza con ${x.length} errores`); if (ok.length < 2) no(k, 'caza con menos de dos trozos buenos'); x.forEach(t => { if (!t.b || !t.p) no(k, `error sin corrección o sin porqué: ${t.m}`); [t.m, t.b, t.p].forEach(s => pinta(k, s)); }); E.t.filter(t => typeof t === 'string').forEach(s => { pinta(k, s); if (/\[\[|\]\]|\(\(|\)\)/.test(s)) no(k, `trozo mal cerrado: ${s.slice(0, 60)}`); }); }
       if (E.k === 'vf') { F.vf++; if (E.f.length < 3) no(k, 'verdadero o falso con menos de tres frases'); if (new Set(E.f.map(f => f.v)).size < 2) no(k, 'todas las frases dicen lo mismo'); E.f.forEach(f => { pinta(k, f.t); pinta(k, f.p); }); }
-      if (E.k === 'gen') { F.gen++; if (!w.GEN[E.g]) { no(k, `no existe el problema ${E.g}`); continue; } const V = new Set(); for (let i = 0; i < 200; i++) { let o; try { o = w.EJER.genera(E.g, i * 7919 + 13); } catch (e) { no(k, `${E.g}: ${e.message}`); break; } const antes = mal.length; V.add(o.e + o.P.q); if (i < 12) caso(k, o); else { [o.e, ...o.s].forEach(s => { if (/NaN|undefined|Infinity/.test(s)) no(k, `${E.g}: cuenta rota`); }); if (!o.P.o && !isFinite(o.P.n)) no(k, `${E.g}: resultado roto`); } if (!o.P.o) { const fin = o.s.join(' ').replace(/\{,\}/g, ',').replace(/\\,/g, ''); if (!fin.includes(o.P.nt.replace(/^-/, ''))) no(k, `${E.g}: el resultado ${o.P.nt} no sale en la solución`); } if (mal.length > antes + 3) break; } if (V.size < 8) no(k, `${E.g}: solo da ${V.size} enunciados distintos`); }
+      if (E.k === 'gen') nuevo(k, E);
     }
   }
 }
