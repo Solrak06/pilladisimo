@@ -1518,7 +1518,7 @@ idea: Un guardia civil con pistola en la tribuna. Y, al año siguiente, un cambi
 - En 1996 llega el PP con **Aznar**. ^2
 - En 2004 vuelve el PSOE con **Zapatero**. ^3
 - En 2011, el PP con **Rajoy**. ^4
-- Desde 2018 gobierna **Sánchez** (PSOE). En 2020 forma la primera coalición desde la República. ^5
+- En 2018 vuelve el PSOE con **Sánchez**, por una moción de censura. En 2020 forma la primera coalición desde la República. ^5
 pre: ¿Por qué se dice que en 1982 la democracia ya está asentada? | Porque quien pierde lo acepta => El gobierno cambia de partido con normalidad. | Porque se vota la Constitución => Es de 1978. | Porque España entra en Europa => Es de 1986.
 ## Lo que vino después
 % tiempo 1982 [shield] OTAN ; 1986 [globe] CEE ; 2002 [coins] Billetes de euro ; 2004 [skull] Atentados del 11-M ; 2011 [check] ETA deja la violencia

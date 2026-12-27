@@ -511,7 +511,7 @@ ej: Hoy las diferencias son pequeñas: casi todas gestionan sanidad y educación
 Contexto: crisis económica, muchos atentados de ETA y dimisión de Suárez en enero. Votaban al nuevo presidente, Calvo-Sotelo, cuando entró Tejero con unos doscientos guardias civiles.
 ej: Los tres que no se tiraron al suelo: Suárez, Gutiérrez Mellado y Carrillo.
 ## Los gobiernos
-González (1982-1996), Aznar (1996-2004), Zapatero (2004-2011), Rajoy (2011-2018), Sánchez (desde 2018). Con la victoria socialista de 1982 suele darse por cerrada la Transición.
+González (1982-1996), Aznar (1996-2004), Zapatero (2004-2011), Rajoy (2011-2018), Sánchez (desde 2018; en funciones tras las elecciones de noviembre de 2026). Con la victoria socialista de 1982 suele darse por cerrada la Transición.
 ej: Desde 2015 hay más partidos en el Congreso y mayorías más difíciles. En 2020 se forma el primer gobierno de coalición desde la República.
 ## Lo que vino después
 Otros hitos: OTAN (1982 y referéndum de 1986), euro (2002), atentados de 2004, crisis de 2008, movimiento del 15-M (2011), abdicación de Juan Carlos I (2014) y consulta en Cataluña (2017).

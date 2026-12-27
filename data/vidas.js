@@ -736,7 +736,7 @@ Felipe González | presidente del Gobierno | 1982 | 1996 | Con el PSOE. | e
 José María Aznar | presidente del Gobierno | 1996 | 2004 | Con el PP. | e
 José Luis Rodríguez Zapatero | presidente del Gobierno | 2004 | 2011 | Con el PSOE. | e
 Mariano Rajoy | presidente del Gobierno | 2011 | 2018 | Con el PP. Cae por una moción de censura. | e
-Pedro Sánchez | presidente del Gobierno | 2018 |  | Con el PSOE. | e
+Pedro Sánchez | presidente del Gobierno | 2018 |  | Con el PSOE. En funciones desde las elecciones del 29 de noviembre de 2026. | e
 Alfonso X | rey de Castilla | 1252 | 1284 |  |
 Jaime I | rey de Aragón | 1213 | 1276 |  |
 Boabdil | rey de Granada | 1482 | 1492 | Con interrupciones: perdió el trono de 1483 a 1487. |

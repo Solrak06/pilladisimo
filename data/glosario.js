@@ -650,7 +650,7 @@ UCD; Partido Comunista; legalización del PCE | transicion | **Juan Carlos I**, 
 Juan Carlos I | transicion | Rey de 1975 a 2014. Franco lo nombró sucesor en 1969, pero impulsó la democracia. El 23-F defendió la Constitución por televisión. Dejó el trono a su hijo, Felipe VI.
 Santiago Carrillo | transicion | Secretario general del PCE de 1960 a 1982. Su partido fue legal desde el 9 de abril de 1977, aceptó la monarquía y apoyó los Pactos de la Moncloa y la Constitución.
 Torcuato Fernández-Miranda | transicion | Jurista y profesor del rey Juan Carlos. Como presidente de las Cortes ideó la **Ley para la Reforma Política**, que pasó «de la ley a la ley».
-presidentes de la democracia; presidentes del Gobierno | democracia | Presidentes desde 1977: **Suárez**, **Calvo-Sotelo** (1981), **Felipe González** (PSOE, 1982-1996), **Aznar** (PP, 1996-2004), **Zapatero** (PSOE, 2004-2011), **Rajoy** (PP, 2011-2018) y **Pedro Sánchez** (PSOE, desde 2018).
+presidentes de la democracia; presidentes del Gobierno | democracia | Presidentes desde 1977: **Suárez**, **Calvo-Sotelo** (1981), **Felipe González** (PSOE, 1982-1996), **Aznar** (PP, 1996-2004), **Zapatero** (PSOE, 2004-2011), **Rajoy** (PP, 2011-2018) y **Pedro Sánchez** (PSOE, desde 2018; en funciones tras las elecciones de noviembre de 2026).
 Rajoy; Mariano Rajoy | democracia | Presidente del Gobierno de 2011 a 2018, con el Partido Popular. Recortes por la crisis y conflicto en Cataluña, con el 155 en 2017. Lo sacó una moción de censura.
 Zapatero; José Luis Rodríguez Zapatero | democracia | Presidente del Gobierno de 2004 a 2011, con el PSOE. Matrimonio entre personas del mismo sexo, Ley de Igualdad, Ley de Memoria Histórica, y la crisis de 2008.
 Aznar; José María Aznar | democracia | Presidente del Gobierno de 1996 a 2004, con el Partido Popular. Con él llegó el euro. Apoyó la guerra de Irak y acabó tras los atentados del 11-M.
@@ -1346,7 +1346,7 @@ entalpía | termoquimica | El calor de una reacción a presión constante. Si $\
 entalpía de formación; entalpía estándar de formación | hess | El calor de formar un mol de compuesto desde sus elementos en su estado normal. La de un elemento es cero.
 ley de Hess | hess | La entalpía de una reacción es la misma se haga en una etapa o en varias. Permite sumar reacciones.
 entropía | espontaneidad | Medida del desorden de un sistema. Sube si se forma gas o aumenta el número de moles gaseosos.
-energía libre de Gibbs; energía de Gibbs | espontaneidad | $\Delta G=\Delta H-T\Delta S$. Si es negativa, la reacción es espontánea.
+energía libre de Gibbs; energía de Gibbs; delta G; ΔG; variación de energía libre | espontaneidad | $\Delta G=\Delta H-T\Delta S$. Si es negativa, la reacción es espontánea.
 energía de activación | cinetica | La barrera que hay que superar para que una reacción ocurra. Un catalizador la baja.
 complejo activado; estado de transición | cinetica | El momento de mayor energía de la reacción, con unos enlaces rompiéndose y otros formándose.
 catalizador | cinetica | Sustancia que acelera la reacción bajando la energía de activación. No se gasta ni cambia el equilibrio.

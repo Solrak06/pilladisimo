@@ -336,13 +336,13 @@ España es una **monarquía parlamentaria** y un Estado de las autonomías. Nadi
 - **Tribunal Constitucional**: aparte de los tres, dice si una ley cabe en la Constitución.
 Además, cada **comunidad autónoma** tiene su parlamento y su gobierno, y encima están las leyes de la **Unión Europea**.
 ? Qué es el Congreso y el Senado ; Qué es la monarquía parlamentaria
-# cuantos articulos tiene la constitucion espanola; cuantos articulos tiene la constitucion; partes de la constitucion espanola; estructura de la constitucion espanola; estructura de la constitucion de 1978; como se reforma la constitucion; reformas de la constitucion; cuantas veces se ha reformado la constitucion | constitucion-1978
+# cuantos articulos tiene la constitucion espanola; cuantos articulos tiene la constitucion; partes de la constitucion espanola; estructura de la constitucion espanola; estructura de la constitucion de 1978; como se reforma la constitucion; constitucion de 1978 titulos; titulos de la constitucion; titulos de la constitucion de 1978; que titulos tiene la constitucion; reformas de la constitucion; ultima reforma de la constitucion; cuando se reformo la constitucion; cuantas veces se ha reformado la constitucion | constitucion-1978
 **169 artículos**: un título preliminar y diez más, con un preámbulo delante y unas disposiciones detrás.
 - **Preliminar**: España es un Estado social y democrático de derecho; monarquía parlamentaria; unidad y autonomía.
 - **Título I**: derechos y deberes.
 - **II**: la Corona. **III**: las Cortes. **IV y V**: el Gobierno y su relación con las Cortes. **VI**: los jueces.
 - **VII**: economía. **VIII**: comunidades autónomas. **IX**: Tribunal Constitucional. **X**: cómo se reforma.
-Se votó en referéndum el **6 de diciembre de 1978**. Se ha reformado en **1992** (que los europeos puedan presentarse a las municipales), en **2011** (estabilidad presupuestaria, artículo 135) y en **2024** (artículo 49, sobre las personas con discapacidad).
+Se votó en referéndum el **6 de diciembre de 1978**. Se ha reformado cuatro veces: en **1992** (que los europeos puedan presentarse a las municipales), en **2011** (estabilidad presupuestaria, artículo 135), en **2024** (artículo 49, sobre las personas con discapacidad) y en **2026** (artículo 69, para que Formentera elija su propio senador).
 ? Qué es el Título VIII ; Qué es el consenso de 1978
 # que es el estado de alarma; estado de alarma; estado de excepcion; estado de sitio; diferencia entre estado de alarma y de excepcion; estados de alarma excepcion y sitio | constitucion-1978 retos-actuales
 Tres situaciones del **artículo 116** de la Constitución, de menos a más grave:
@@ -749,7 +749,7 @@ Francia y Reino Unido optaron por la no intervención.
 - **Laboral**: Largo Caballero impulsa jurados mixtos, jornada de ocho horas en el campo y seguros.
 - **Territorial**: Estatuto de Cataluña en 1932.
 - **Voto de las mujeres**: aprobado en 1931, se usa por primera vez en unas generales en 1933.
-# presidentes de la democracia; presidentes del gobierno de espana; gobiernos de la democracia | democracia
+# presidentes de la democracia; presidentes del gobierno de espana; gobiernos de la democracia; presidentes de la democracia en orden; presidentes del gobierno; presidentes de espana; presidentes de espana en orden; presidentes de espana desde 1977; que presidentes ha tenido la democracia; lista de presidentes del gobierno; cuantos presidentes ha tenido la democracia; quien es el presidente de espana; quien es el presidente del gobierno; quien es el presidente del gobierno de espana; presidente de espana | democracia
 | Presidente | Partido | Años |
 | Adolfo Suárez | UCD | 1976-1981 |
 | Leopoldo Calvo-Sotelo | UCD | 1981-1982 |
@@ -758,7 +758,7 @@ Francia y Reino Unido optaron por la no intervención.
 | José Luis Rodríguez Zapatero | PSOE | 2004-2011 |
 | Mariano Rajoy | PP | 2011-2018 |
 | Pedro Sánchez | PSOE | desde 2018 |
-A Suárez lo nombró el rey en 1976; ganó sus primeras elecciones en 1977.
+A Suárez lo nombró el rey en 1976; ganó sus primeras elecciones en 1977. Tras las elecciones del 29 de noviembre de 2026, Sánchez sigue **en funciones** hasta que el Congreso elija presidente.
 # reyes de espana en orden; lista de reyes de espana; reyes de espana; jefes del estado de espana | austrias-mayores borbones
 **Austrias**: Carlos I (1516-1556), Felipe II (1556-1598), Felipe III (1598-1621), Felipe IV (1621-1665) y Carlos II (1665-1700).
 **Borbones**: Felipe V (1700-1746, con unos meses de Luis I en 1724), Fernando VI (1746-1759), Carlos III (1759-1788) y Carlos IV (1788-1808).
@@ -847,6 +847,14 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 | Quieren | Monarquía absoluta, religión y fueros | Monarquía liberal |
 | Apoyos | Campesinos, bajo clero y parte de la nobleza rural | Ciudades, burguesía y la mayor parte del ejército |
 | Fuertes en | País Vasco, Navarra, el interior de Cataluña y el Maestrazgo | El resto y casi todas las ciudades |
+# diferencia entre la desamortizacion de mendizabal y la de madoz; diferencias entre mendizabal y madoz; mendizabal y madoz; desamortizacion de madoz y mendizabal diferencias; desamortizacion de mendizabal y madoz; desamortizaciones de mendizabal y madoz; las desamortizaciones; comparar las desamortizaciones | constituciones-desamortizacion
+| | Mendizábal | Madoz |
+| Cuándo | 1836, en plena guerra carlista | 1855, en el Bienio Progresista |
+| Qué se vende | Conventos y tierras del clero regular | Lo que quedaba de la Iglesia y las tierras de los ayuntamientos |
+| Para qué | Pagar la guerra y la deuda, y ganar apoyos para Isabel II | Pagar la deuda y construir el ferrocarril |
+| Quién pierde | Las órdenes religiosas | Los vecinos que usaban las tierras comunes |
+En las dos se vende en **subasta** y compra quien ya tenía dinero: la tierra cambia de dueño, pero no se reparte.
+? Consecuencias de las desamortizaciones
 # consecuencias de las desamortizaciones; consecuencias de la desamortizacion; causas y consecuencias de la desamortizacion; causas de la desamortizacion; causas de las desamortizaciones; por que se hicieron las desamortizaciones; efectos de la desamortizacion; objetivos de la desamortizacion | constituciones-desamortizacion
 **Para qué se hicieron**: pagar la deuda, ganar apoyos para los liberales y poner en cultivo tierras paradas.
 - La tierra acabó en manos de quien ya tenía dinero: hubo más grandes propietarios, no más campesinos con tierra.
@@ -1283,6 +1291,22 @@ Una oración que complementa a un nombre, como haría un adjetivo: «El libro **
 | Ejemplo | Los alumnos **que estudiaron** aprobaron: solo esos | Los alumnos, **que estudiaron**, aprobaron: todos |
 Sin antecedente es una relativa **libre**: «**Quien estudia** aprueba». Hace de sujeto.
 ? Cómo diferencio el que relativo del que conjunción ; Qué función hace el relativo
+# como se escribe el tema de un texto; que es el tema de un texto y como lo escribo; como saco el tema de un texto; como se saca el tema de un texto; como enuncio el tema; como se enuncia el tema; como pongo el tema de un texto; como redactar el tema | comentario-texto
+El tema es **de qué trata**, en una línea. El resumen es **lo que cuenta**, en cuatro o cinco.
+1. Pregúntate de qué habla el texto y **qué dice de eso**: no «las redes», sino «el daño que hacen las redes al sueño de los jóvenes».
+2. Escríbelo empezando por un **nombre abstracto**: *crítica, defensa, reivindicación, elogio, denuncia, nostalgia, reflexión sobre*.
+3. Quita los detalles: ni nombres, ni fechas, ni ejemplos.
+4. Compruébalo: si vale para cualquier texto, es demasiado amplio; si solo vale para un párrafo, es demasiado estrecho.
+Por ejemplo: «Crítica al turismo masivo y a lo que cuesta a los vecinos».
+? Cómo hago un resumen de un texto
+# autores de la generacion del 50; poetas de la generacion del 50; poetas del 50; grupo del 50; quienes son los del 50; caracteristicas de la generacion del 50; poetas del medio siglo | poesia-posguerra
+- **Jaime Gil de Biedma**: *Las personas del verbo*. El paso del tiempo, con ironía.
+- **Ángel González**: *Palabra sobre palabra*. Desengaño y humor.
+- **Claudio Rodríguez**: *Don de la ebriedad*. El campo y el asombro.
+- **José Ángel Valente**: *A modo de esperanza*. El poema como manera de conocer.
+- **Gloria Fuertes**: lenguaje de la calle y ternura.
+Tienen en común la vida diaria convertida en poema, el tono de conversación y la ironía. Vienen después de la poesía social y ya no creen que un poema cambie el mundo.
+? Poesía de posguerra
 # metrica de un soneto; que metrica tiene un soneto; que es un soneto; estructura del soneto; estructura de un soneto; como es un soneto; rima de un soneto; esquema de un soneto | generacion-27
 **Catorce endecasílabos** (versos de once sílabas) con rima consonante:
 - Dos **cuartetos**: ABBA ABBA.
@@ -1392,7 +1416,7 @@ Di qué defiende y con qué se nota:
 - **Marcas de opinión**: «creo que», adjetivos valorativos, primera persona, preguntas retóricas.
 Frase para empezar: «Es un texto argumentativo porque el autor defiende que… y lo apoya con…».
 ? tipos de argumentos ; estructura de un texto argumentativo
-# simbolos de lorca; simbolos en lorca; simbologia de lorca; simbolos en la poesia de lorca; que significa la luna en lorca; que significa el caballo en lorca; simbolos del romancero gitano; el simbolismo de lorca; que es el simbolismo de lorca; simbolismo en lorca; que simboliza la luna en lorca | generacion-27 lit-teatro-xx
+# simbolos de lorca; simbolos en lorca; simbologia de lorca; simbolos en la poesia de lorca; que significa la luna en lorca; que significa el caballo en lorca; simbolos del romancero gitano; el simbolismo de lorca; que es el simbolismo de lorca; simbolismo en lorca; que simboliza la luna en lorca; que significa el verde en lorca; que simboliza el verde en lorca; que significa el agua en lorca; que simboliza el caballo en lorca; que significa el toro en lorca; que significa el color verde en lorca | generacion-27 lit-teatro-xx
 - **La luna**: la muerte, y a veces también la belleza y la fecundidad.
 - **El caballo**: la pasión sin freno, que suele acabar mal.
 - **El agua**: si corre, vida y deseo; si está quieta, en un pozo o un aljibe, muerte.
@@ -1417,7 +1441,7 @@ Un símbolo cambia según el poema: di siempre qué verso te lo hace pensar.
 La forma dice lo mismo que el tema: el **esperpento** deforma, como los espejos del callejón del Gato.
 ? personajes de Luces de bohemia ; qué es el esperpento
 # argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
-De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
+De **Galdós**, 1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
 Fortunata se casa sin amor con Maximiliano Rubín, pero vuelve con Juanito una y otra vez. Tiene un hijo de él y, antes de morir, se lo entrega a Jacinta.
 - **Temas**: las clases sociales, el matrimonio por conveniencia y el Madrid de 1869 a 1876.
 # diferencia entre metafora y metonimia; diferencia entre metonimia y metafora; diferencia entre metafora y sinecdoque | origen-palabras
@@ -1689,12 +1713,12 @@ En España las divulga Ramón Gómez de la Serna, con sus greguerías.
 1. **Años cuarenta, existencial**: angustia y vidas rotas. *La familia de Pascual Duarte* (1942) y *Nada* (1945).
 2. **Años cincuenta, social**: personaje colectivo, diálogo y denuncia. *La colmena* (1951) y *El Jarama* (1956).
 3. **Años sesenta, experimental**: monólogo interior, saltos de tiempo y varias voces. *Tiempo de silencio* (1962), *Cinco horas con Mario* (1966) y *Señas de identidad* (1966).
-# poesia de 1939 a finales del siglo xx; poesia desde 1939; poesia de 1939 a 1975; poesia espanola desde 1939; caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada | poesia-posguerra
+# poesia de 1939 a finales del siglo xx; poesia desde 1939; poesia de 1939 a 1975; poesia de los 40 a los 70; poesia desde los 40 a los 70; poesia de 1940 a los anos 70; poesia desde 1940 a los anos 70; poesia desde los anos 40 a los 70; poesia espanola desde 1939; caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada | poesia-posguerra
 1. **Años cuarenta**: la *arraigada*, serena y religiosa (Rosales), frente a la *desarraigada*, que grita (*Hijos de la ira*, de Dámaso Alonso).
 2. **Años cincuenta, social**: «la poesía es un arma cargada de futuro». Celaya y Blas de Otero.
 3. **Grupo del 50**: vuelve lo íntimo, con ironía. Gil de Biedma, Ángel González, Gloria Fuertes y José Ángel Valente.
 4. **Desde 1970, los novísimos**: cine, cultura y juego. Gimferrer, Ana María Moix.
-# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro posterior a 1936; teatro despues de 1936; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra; el teatro despues de la guerra; teatro despues de la guerra civil; el teatro de posguerra; teatro tras la guerra | teatro-posguerra
+# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro posterior a 1936; teatro despues de 1936; teatro de 1939 a 1975; teatro de los 50; teatro de los anos 50; teatro de los 40; teatro de 1940 a los anos 70; teatro desde 1940; teatro social de los 50; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra; el teatro despues de la guerra; teatro despues de la guerra civil; el teatro de posguerra; teatro tras la guerra | teatro-posguerra
 - **Comedia burguesa**: matrimonios, enredos y buen final. Benavente y sus seguidores.
 - **Humor**: Jardiel Poncela y Mihura, con *Tres sombreros de copa*, escrita en 1932 y estrenada en 1952.
 - **Realista y social**: Buero Vallejo con *Historia de una escalera* (1949) y Alfonso Sastre con *Escuadra hacia la muerte* (1953).
@@ -1748,6 +1772,12 @@ Pedro, un médico que investiga con ratones, acude a una chabola a salvar a una 
 Paco el Bajo y Régula sirven con su familia en un cortijo de Extremadura en los años sesenta. El señorito Iván los trata como a animales. Cuando mata por capricho a la milana de Azarías, el cuñado con discapacidad, este lo ahorca. **Temas**: la injusticia, la humillación y la naturaleza. Delibes la publicó en 1981, casi sin puntos.
 # argumento de cinco horas con mario; de que va cinco horas con mario; resumen de cinco horas con mario; temas de cinco horas con mario | novela-experimental
 Carmen vela a su marido muerto y le habla durante cinco horas: reproches, dinero, un coche que nunca llegó. Al defenderse, se retrata ella y retrata a media España. Es un monólogo casi entero. Delibes, 1966.
+# quien es el narrador de cronica de una muerte anunciada; narrador de cronica de una muerte anunciada; que tipo de narrador tiene cronica de una muerte anunciada; estructura de cronica de una muerte anunciada | boom
+Un **amigo de Santiago Nasar**, sin nombre, que vuelve al pueblo veintisiete años después para entender lo que pasó.
+- Cuenta en **primera persona**, pero trabaja como un periodista: pregunta a testigos, lee el sumario y junta versiones que no siempre encajan.
+- Por eso el libro es una **crónica**: da la hora, el sitio y quién lo dijo.
+- El tiempo va **a saltos**: el crimen se anuncia en la primera línea y se ve entero en la última parte.
+? Argumento de cronica de una muerte anunciada ; Personajes de cronica de una muerte anunciada
 # argumento de cronica de una muerte anunciada; de que va cronica de una muerte anunciada; resumen de cronica de una muerte anunciada; temas de cronica de una muerte anunciada | boom
 Ángela Vicario es devuelta a su casa la noche de bodas porque no es virgen, y da el nombre de Santiago Nasar. Sus hermanos lo buscan para matarlo y lo dicen por todo el pueblo; nadie lo impide. **Temas**: el honor, el destino y la culpa de todos. García Márquez la publicó en 1981 y cuenta el final en la primera línea.
 # argumento de cien anos de soledad; de que va cien anos de soledad; resumen de cien anos de soledad | boom
@@ -1861,7 +1891,7 @@ Juan Ramón Jiménez (1881-1958), Nobel en 1956, dividió él mismo su obra en t
 3. **Suficiente** o verdadera, en el exilio, desde 1937: busca la belleza absoluta, casi un dios. *Animal de fondo* (1949).
 Fue el maestro de la generación del 27.
 ? Qué es el novecentismo ; Características de la generación del 27
-# etapas de lorca; caracteristicas de lorca; estilo de lorca; temas de lorca; rasgos de lorca; trayectoria de lorca; poesia de lorca; teatro de lorca; etapas de garcia lorca; caracteristicas de garcia lorca; estilo de garcia lorca; temas de garcia lorca; rasgos de garcia lorca; trayectoria de garcia lorca; poesia de garcia lorca; teatro de garcia lorca; etapas de federico garcia lorca; caracteristicas de federico garcia lorca; estilo de federico garcia lorca; temas de federico garcia lorca; rasgos de federico garcia lorca; trayectoria de federico garcia lorca; poesia de federico garcia lorca; teatro de federico garcia lorca | generacion-27 lit-teatro-xx
+# etapas de lorca; etapas de la poesia de lorca; etapas poeticas de lorca; caracteristicas de lorca; estilo de lorca; temas de lorca; rasgos de lorca; trayectoria de lorca; poesia de lorca; teatro de lorca; etapas de garcia lorca; caracteristicas de garcia lorca; estilo de garcia lorca; temas de garcia lorca; rasgos de garcia lorca; trayectoria de garcia lorca; poesia de garcia lorca; teatro de garcia lorca; etapas de federico garcia lorca; caracteristicas de federico garcia lorca; estilo de federico garcia lorca; temas de federico garcia lorca; rasgos de federico garcia lorca; trayectoria de federico garcia lorca; poesia de federico garcia lorca; teatro de federico garcia lorca | generacion-27 lit-teatro-xx
 Federico García Lorca (1898-1936). En **poesía**:
 1. **Neopopular**: *Poema del cante jondo* y *Romancero gitano* (1928). Junta la canción popular y la metáfora de vanguardia.
 2. **Surrealista**: *Poeta en Nueva York*, escrito en 1929 y 1930. La ciudad, la injusticia y la soledad.
@@ -2125,6 +2155,14 @@ Son también **las dos Españas**: la cerrada y la abierta.
 - **Amaranta Úrsula** y **Aureliano Babilonia**: los últimos.
 Los nombres se repiten a propósito: el tiempo da vueltas.
 ? Argumento de cien anos de soledad
+# simbolos en bodas de sangre; simbolos de bodas de sangre; simbologia de bodas de sangre; que simboliza la luna en bodas de sangre; que simboliza el caballo en bodas de sangre | lit-teatro-xx
+- **La luna**: un leñador joven con la cara blanca que alumbra a los que huyen para que los encuentren. Pide sangre.
+- **La Mendiga**: la Muerte.
+- **El cuchillo**: la violencia entre las dos familias. Abre la obra en boca de la Madre y la cierra.
+- **El caballo**: la pasión de Leonardo, que lo agota por ir a ver a la Novia.
+- **La corona de azahar**: la pureza que se espera de la Novia. Ella la tira.
+- **El bosque**: el sitio de lo prohibido, donde acaba la huida.
+? Personajes de bodas de sangre ; Símbolos de Lorca
 # personajes de bodas de sangre; quienes son los personajes de bodas de sangre; protagonistas de bodas de sangre | lit-teatro-xx
 - **La Novia**: se casa con uno y huye con otro.
 - **Leonardo**: su antiguo amor, ya casado. Es el único con nombre propio.
@@ -5292,7 +5330,7 @@ En el climograma, las barras no quedan nunca por debajo de la línea.
 3. **Por qué**: las causas, con el vocabulario del tema.
 4. **Qué consecuencias tiene** y una frase de cierre.
 Dos muy frecuentes tienen su propio método: el **climograma** (temperatura, lluvia, meses secos y qué clima es) y la **pirámide de población** (forma, base, cima, entrantes y salientes).
-# climas de espana; tipos de clima; tipos de climas de espana; climas; tabla de climas | clima climas-peninsula climas-extremos
+# climas de espana; climas de espana y sus caracteristicas; caracteristicas de los climas de espana; que climas hay en espana; tipos de clima; tipos de climas de espana; climas; tabla de climas | clima climas-peninsula climas-extremos
 | Clima | Lluvia al año | Temperatura | Dónde |
 | Oceánico | Más de 800 mm, todo el año | Suave, poca amplitud | Norte, de Galicia a los Pirineos |
 | Mediterráneo de costa | 300 a 800 mm, verano seco | Inviernos suaves | Costa mediterránea, Baleares, sur |
@@ -5343,6 +5381,15 @@ El más alto de España es el **Teide**; el de la Península, el **Mulhacén**.
 | Mediterráneo | Encina, alcornoque, pino | Maquia, garriga y estepa |
 | De montaña | En pisos: encina, roble, haya, abeto, pasto y roca | Piornos |
 | Canario | En pisos: cardonal, laurisilva, pino canario, matorral del Teide | Tabaibas |
+# problemas de la agricultura espanola; problemas del campo espanol; problemas del sector primario; problemas de la agricultura; retos de la agricultura espanola; problemas del sector agrario; problemas del campo | paisajes-agrarios pac-pesca
+- **Envejecimiento**: muchos agricultores están cerca de jubilarse y faltan jóvenes que sigan.
+- **Tamaño**: explotaciones muy pequeñas en el norte y muy grandes en el sur.
+- **Agua**: sequías, regadíos que gastan mucho y acuíferos que se agotan.
+- **Suelo**: erosión y contaminación por abonos y pesticidas.
+- **Precios**: lo que gastan sube y lo que cobran depende de las grandes distribuidoras y de lo que llega de fuera.
+- **Dependencia de la PAC**: sin sus ayudas, muchas explotaciones no serían rentables.
+**Lo que se intenta**: regadío por goteo, agricultura ecológica, cooperativas, denominaciones de origen y ayudas a los jóvenes.
+? Qué es la PAC ; Tipos de paisajes agrarios
 # tipos de paisajes agrarios; paisajes agrarios de espana | paisajes-agrarios
 - **Oceánico**: prados, vacas y maíz. Parcelas pequeñas y cerradas, casas dispersas.
 - **Mediterráneo de interior**: trigo, vid y olivo, ovejas y dehesa. Pueblos grandes y campos abiertos.
