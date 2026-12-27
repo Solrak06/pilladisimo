@@ -35,6 +35,9 @@ charla('quién es platón', ['qué escribió', /república/i], 'y aristóteles',
 charla('qué es una metáfora', ['y una metonimia', /en contacto/], ['diferencia', /parecen/]);
 charla('ph de una disolución 0,1 M de HCl', ['y de 0,01 M', /pH = 2/]);
 charla('pasa 45 a binario', ['y 100', /1100100/], ['y a hexadecimal', /64/]);
+charla('qué viene después del románico', ['y después', /el Renacimiento/], ['y luego', /el Barroco/], ['y antes', /el Renacimiento/]);
+charla('quién viene después de Kant', ['y después', /Nietzsche/]);
+charla('qué viene después de la profase', ['y después', /la anafase/], ['y después', /la telofase/]);
 charla('qué es la fotosíntesis', ['fases', /Tilacoides/], ['qué productos tiene', /oxígeno/]);
 charla('qué es un volcán', ['partes', /Chimenea/], ['tipos', /hawaiana/]);
 charla('quién escribió la casa de bernarda alba', ['de qué va', /luto/], ['personajes', /Angustias/], ['cuándo se escribió', /1936/], ['otras obras', /Bodas de sangre/]);

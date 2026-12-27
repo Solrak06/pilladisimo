@@ -22,6 +22,7 @@ preposición | morfologia | Una palabra que no cambia y que enlaza un término c
 conjunción | morfologia | La palabra que une palabras u oraciones: *y, o, pero, que, porque, si, aunque*.
 prefijo | formar-palabras | La pieza que se pone delante de la raíz y forma otra palabra: **in**útil, **re**hacer, **des**orden.
 sufijo | formar-palabras | La pieza que se pone detrás de la raíz y forma otra palabra: pan**adero**, nacion**al**, bell**eza**.
+sílaba; sílabas | tildes | Cada golpe de voz en que se parte una palabra al decirla: *ca-sa* y *ár-bol* tienen dos. Siempre lleva una vocal, y la que suena más fuerte es la **tónica**.
 hiato | tildes | Dos vocales seguidas que están en sílabas distintas: *te-a-tro*, *pa-ís*. Si la *i* o la *u* llevan la fuerza junto a una abierta, siempre van con tilde.
 diptongo | tildes | Dos vocales que se dicen en la misma sílaba: *cie-lo*, *cau-sa*, *ciu-dad*.
 sinónimo; sinónimos | lexico | Palabras distintas con un significado igual o muy parecido: «empezar» y «comenzar».
@@ -991,6 +992,7 @@ sociedad | politica-moderna | Personas que viven juntas con unas reglas. Para **
 Estado | politica-moderna | La organización que manda en un territorio: hace leyes, juzga y es la única que puede usar la fuerza de forma legal. El **Gobierno** es solo quien lo dirige durante un tiempo.
 derecho; derechos | politica-moderna | Lo que puedes hacer o exigir porque una norma lo protege. En Filosofía, los **naturales** se tienen por ser persona; los **positivos**, porque lo dice una ley.
 @ ingles
+genitivo sajón; saxon genitive; posesivo sajón | confusing-words | La manera inglesa de decir de quién es algo: *Ana's book*, «el libro de Ana». Si el nombre es plural y acaba en *-s*, solo se pone el apóstrofo: *my parents' house*. Con cosas se usa más *of*: *the end of the film*.
 present perfect | tenses | *have* + participio. Une pasado y ahora: algo que empezó y sigue («I have lived here for years») o cuyo momento no se dice.
 past simple | tenses | Acción terminada en un momento que se sabe: «I saw her yesterday».
 past perfect | past-stories | *had* + participio. Lo que pasó antes de otra cosa del pasado: «When I arrived, they had left».
@@ -1027,6 +1029,7 @@ inversion; inversión en inglés; never have I | rephrasing | Si la frase empiez
 be used to; diferencia entre used to y be used to | past-stories | ***Used to* + infinitivo**: antes sí, ya no (*I used to smoke*). ***Be used to* + *-ing***: estar acostumbrado (*I'm used to getting up early*). ***Get used to***: acostumbrarse.
 get used to | past-stories | «Acostumbrarse a». Detrás va un nombre o *-ing*: *I'm getting used to living here.*
 @ fisica
+luz | optica-fisica | Una onda electromagnética que el ojo ve, con longitud de onda de unos 380 nm (violeta) a 750 nm (rojo). No necesita medio, y en el vacío va a $3\cdot10^8$ m/s. También se comporta como partículas: los **fotones**.
 energía nuclear; central nuclear | desintegracion | La que sale del núcleo de los átomos. Las centrales rompen uranio en una reacción controlada, el calor hierve agua y el vapor mueve una turbina. Casi no emite CO₂, pero deja residuos peligrosos durante miles de años y gasta un recurso que se agota.
 campo gravitatorio; intensidad del campo gravitatorio | campo-gravitatorio | La fuerza que sentiría cada kilo puesto en un punto. Se mide en N/kg, que es lo mismo que m/s².
 ley de gravitación universal; gravitación universal; ley de gravitación; ley de la gravitación; ley de la gravitación universal; ley de la gravedad; ley de gravedad | campo-gravitatorio | Dos masas se atraen con una fuerza proporcional a su producto e inversa al cuadrado de la distancia: $F=G\frac{Mm}{r^2}$.
@@ -1224,6 +1227,7 @@ energía de ionización; potencial de ionización | tabla-periodica | La energí
 afinidad electrónica | iones | La energía que se intercambia cuando un átomo gaseoso gana un electrón. En los halógenos se desprende mucha.
 electronegatividad | iones | La fuerza con que un átomo atrae los electrones de un enlace. La mayor es la del flúor.
 isoelectrónico; especies isoelectrónicas | iones | Que tienen los mismos electrones, como Na⁺, Ne y F⁻. Es menor el que tiene más protones.
+enlace; enlace químico | enlace | La unión entre átomos. Se juntan porque así tienen menos energía que por separado. Puede ser **iónico**, **covalente** o **metálico**, según qué hagan con sus electrones.
 enlace iónico | enlace | La atracción entre iones de signo contrario, formados porque un átomo cede electrones a otro. Metal con no metal.
 enlace covalente | enlace | Dos átomos que comparten electrones. No metal con no metal.
 enlace metálico | enlace | Iones positivos de un metal rodeados de electrones que se mueven libres. Por eso conduce.
@@ -1416,7 +1420,7 @@ haploide; diploide | meiosis | Haploide (n): una copia de cada cromosoma, como l
 catabolismo; anabolismo; metabolismo | metabolismo | Catabolismo: romper moléculas y sacar energía. Anabolismo: construirlas y gastarla. Juntos, el metabolismo.
 ATP | metabolismo | La moneda de energía de la célula. La suelta al perder un fosfato y quedarse en ADP.
 glucólisis | metabolismo | La ruptura de una glucosa en dos piruvatos, en el citosol y sin oxígeno. Deja 2 ATP y 2 NADH.
-ciclo de Krebs | metabolismo | La rueda de reacciones de la matriz mitocondrial que acaba de oxidar el acetil-CoA. Da CO₂, NADH, FADH₂ y algo de GTP o ATP.
+ciclo de Krebs; Krebs | metabolismo | La rueda de reacciones de la matriz mitocondrial que acaba de oxidar el acetil-CoA. Da CO₂, NADH, FADH₂ y algo de GTP o ATP.
 cadena respiratoria; cadena de transporte de electrones | respiracion | Proteínas de la membrana interna mitocondrial que se pasan electrones hasta el oxígeno y bombean protones.
 fosforilación oxidativa; quimiosmosis; ATP sintasa | respiracion | Fabricar ATP con la energía de los electrones: los protones bombeados vuelven por la ATP sintasa y la hacen girar.
 fermentación | respiracion | Sacar energía de la glucosa sin cadena respiratoria. Da solo 2 ATP y deja lactato o etanol y CO₂.
@@ -1624,7 +1628,7 @@ zoonosis | microbiologia | Una enfermedad que pasa de los animales a las persona
 reservorio; vector de una enfermedad | microbiologia | **Reservorio**: el ser vivo o el lugar donde el microbio se mantiene. **Vector**: el animal que lo lleva de uno a otro, como el mosquito de la malaria.
 célula plasmática; células plasmáticas | anticuerpos | El linfocito B que ya fabrica anticuerpos. Suelta miles por segundo durante unos días.
 linfocito T citotóxico; linfocito T CD8; linfocito T CD4; linfocito T colaborador; linfocito T cooperador | anticuerpos | Los **citotóxicos** (CD8) matan células infectadas o tumorales. Los **colaboradores** (CD4) dan la orden a los demás; son los que destruye el VIH.
-memoria inmunológica; linfocito de memoria; respuesta primaria y secundaria | vacunas | Tras el primer contacto quedan linfocitos que recuerdan al microbio. Si vuelve, la respuesta es más **rápida**, más **fuerte** y más larga. En eso se basan las vacunas.
+memoria inmunológica; linfocito de memoria; respuesta primaria y secundaria; respuesta secundaria; respuesta inmune secundaria; respuesta inmunitaria secundaria | vacunas | Tras el primer contacto quedan linfocitos que recuerdan al microbio. Si vuelve, la respuesta es más **rápida**, más **fuerte** y más larga. En eso se basan las vacunas.
 epítopo; determinante antigénico; paratopo | anticuerpos | El trozo concreto del antígeno que reconoce un anticuerpo. El hueco del anticuerpo donde encaja es el **paratopo**.
 IgG; IgM; IgA; IgE; IgD; clases de anticuerpos; tipos de inmunoglobulinas | anticuerpos | **IgM**: la primera que sale, con forma de estrella. **IgG**: la más abundante; atraviesa la placenta. **IgA**: en la saliva, las lágrimas y la leche. **IgE**: alergias y gusanos parásitos. **IgD**: en la superficie de los linfocitos B.
 opsonización; aglutinación; neutralización; precipitación de antígenos | anticuerpos | Lo que hace un anticuerpo al unirse. **Neutraliza**: tapa el virus o la toxina. **Aglutina**: junta microbios. **Precipita**: hace caer las moléculas sueltas. **Opsoniza**: marca para que los fagocitos coman mejor.
@@ -1836,7 +1840,7 @@ vertiente hidrográfica | agua-vegetacion | Todas las cuencas cuyos ríos acaban
 caudal | agua-vegetacion | El agua que lleva un río por un punto cada segundo, en m³/s.
 estiaje | agua-vegetacion | El caudal más bajo de un río, casi siempre en verano.
 régimen fluvial | agua-vegetacion | Cómo cambia el caudal de un río a lo largo del año, según la lluvia y la nieve.
-río más caudaloso; río con más caudal; río más largo; río más caudaloso de España; río con más caudal de España; río más largo de España | agua-vegetacion | El Ebro es el más caudaloso de los que acaban en España; en toda la Península le gana el Duero, que acaba en Oporto. El más largo de la Península es el Tajo, que acaba en Lisboa.
+río más caudaloso; río con más caudal; río más largo; río más caudaloso de España; río con más caudal de España; río más largo de España | agua-vegetacion | **Más largo**: el Tajo, unos 1000 km, que acaba en Lisboa. De los que acaban en España, el Ebro, unos 930. **Más caudaloso**: el Duero, que acaba en Oporto. De los que acaban en España, otra vez el Ebro.
 trasvase | agua-guardada | Llevar agua de una cuenca a otra, como el del Tajo al Segura.
 isla de calor; isla de calor urbana; clima urbano; microclima urbano | vivir-ciudad | La ciudad está más caliente que el campo de alrededor, sobre todo de noche: el asfalto guarda el calor del día, hay menos árboles y salen calor y humo de coches y edificios.
 fordismo; modelo fordista; postfordismo; producción en cadena | areas-industriales | **Fordismo**: hacer mucho, igual y barato en una cadena de montaje, donde cada persona repite una tarea. Viene de Henry Ford, que la puso en marcha en 1913. **Postfordismo**: desde los setenta, series cortas, robots y partes del trabajo encargadas a otras empresas.
@@ -2235,7 +2239,7 @@ Futurismo | vanguardias-clave | Vanguardia italiana que pinta la velocidad y la 
 abstracción; arte abstracto | abstraccion | Arte que no representa cosas: solo formas, líneas y colores. Kandinsky, Mondrian, Malévich.
 Neoplasticismo | abstraccion | La abstracción de Mondrian: líneas negras rectas y colores primarios.
 suprematismo; constructivismo | abstraccion | Dos vanguardias rusas. Suprematismo: formas puras, como el *Cuadrado negro* de Malévich. Constructivismo: arte útil, con materiales industriales.
-Dadaísmo; Dada; ready-made | dada-surrealismo | La protesta absurda contra la guerra y el arte serio, desde 1916. El *ready-made* es un objeto corriente presentado como arte: Duchamp.
+Dadaísmo; Dada; ready-made; readymade | dada-surrealismo | La protesta absurda contra la guerra y el arte serio, desde 1916. El *ready-made* es un objeto corriente presentado como arte: Duchamp.
 collage; frottage | dada-surrealismo | *Collage*: pegar papeles u objetos. *Frottage*: frotar un lápiz sobre una textura. Fotomontaje: unir trozos de fotos.
 fotomontaje | dada-surrealismo | Unir trozos de fotos distintas en una imagen nueva. Lo usaron los dadaístas de Berlín.
 Modernismo en arquitectura; Art Nouveau; modernismo catalán | gaudi | Arquitectura y diseño de hacia 1900 con curvas y formas de la naturaleza. En Barcelona, Gaudí y Domènech i Montaner.
@@ -2998,6 +3002,8 @@ jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En �
 Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
 Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
+potencia | energia-trabajo | La energía que se da o se gasta en cada segundo: $P=\dfrac{W}{t}$. Se mide en vatios. Una bombilla de 10 W gasta 10 julios cada segundo.
+materia | materia-reacciones | Todo lo que tiene masa y ocupa un sitio. Está hecha de átomos, y puede ser sólida, líquida o gas.
 molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que forman la parte más pequeña de una sustancia: dos de hidrógeno y uno de oxígeno, una de agua.
 átomo | materia-reacciones | La parte más pequeña de un elemento. Tiene un núcleo con protones y neutrones, y electrones alrededor. Está casi vacío: si el núcleo fuera una canica, los electrones estarían a cientos de metros.
 electrón; electrones | materia-reacciones | La partícula de carga negativa que rodea el núcleo del átomo. Los de la última capa son los que hacen los enlaces y la corriente eléctrica.
@@ -3111,6 +3117,11 @@ producto vectorial | productos | Vector perpendicular a otros dos. Su módulo es
 producto mixto | productos | Número que sale de tres vectores. En valor absoluto, el volumen del paralelepípedo; si es cero, están en un plano.
 asíntota; asíntota vertical; asíntota horizontal; asíntota oblicua | representacion | Recta a la que se acerca la curva sin fin. Vertical, donde la función se dispara; horizontal u oblicua, muy lejos.
 continuidad; función continua | continuidad | Que el límite en un punto exista y valga lo mismo que la función: se dibuja sin levantar el lápiz.
+polinomio; polinomios | funciones | Una suma de potencias de $x$ con exponente natural, cada una por un número: $3x^2-5x+1$. Su **grado** es el exponente más alto. Es continuo y derivable en todas partes.
+trigonometría | derivadas | La parte de las Matemáticas que relaciona ángulos y lados. Sus razones son el **seno**, el **coseno** y la **tangente**. Se da en 1.º; en 2.º se usa en límites, derivadas e integrales.
+seno; coseno; seno y coseno | derivadas | En un triángulo rectángulo, el **seno** de un ángulo es el cateto de enfrente entre la hipotenusa; el **coseno**, el cateto de al lado entre la hipotenusa. Van de −1 a 1, y siempre $\operatorname{sen}^2x+\cos^2x=1$.
+número complejo; números complejos; número imaginario; números imaginarios | funciones | El que lleva $i$, la raíz cuadrada de −1: por ejemplo, $3+2i$. Se da en 1.º de Bachillerato y no entra en el examen de 2.º: si sale la raíz de un negativo, se dice que no hay solución real.
+número real; números reales; número irracional; número racional | funciones | **Real**: cualquiera que tenga sitio en la recta. **Racional**: el que se puede escribir como fracción de enteros, como $\frac34$ o $-2$. **Irracional**: el que no, como $\sqrt2$ o $\pi$, con infinitos decimales que no se repiten.
 derivada | derivadas | La pendiente de la recta tangente en un punto. Dice a qué ritmo cambia la función.
 regla de la cadena | derivadas | Para derivar una función dentro de otra: la de fuera, sin tocar lo de dentro, por la derivada de dentro.
 regla de L'Hôpital; L'Hôpital; L'Hopital | limites | Si un límite da 0/0 o ∞/∞, se pueden derivar por separado numerador y denominador.
@@ -3216,6 +3227,7 @@ error máximo; amplitud del intervalo; tamaño de la muestra | tamano | $E=z_{\a
 grafo; vértice; arista; matriz de adyacencia; grafos | matrices | Puntos (**vértices**) unidos por líneas (**aristas**). La **matriz de adyacencia** pone 1 donde hay unión. Sus potencias cuentan caminos: la de $A^2$, los de dos pasos.
 estadística | muestreo | La parte de las Matemáticas que recoge datos, los resume y saca conclusiones de un grupo grande mirando solo una muestra.
 @ musica
+nota; nota musical; notas musicales | contestar-musica | Un sonido con una altura fija. Tienen nombre siete, de do a si, y se repiten más agudas o más graves. Entre algunas cabe otra: la que se escribe con sostenido o bemol.
 fuga; fuga en música; fuga musical; sujeto de una fuga | barroco-clasicismo | Una pieza a varias voces con un solo tema, el **sujeto**. Entra una voz sola; luego otra lo repite más agudo o más grave, y otra después, mientras las primeras siguen con otra melodía. El maestro es **Bach**.
 zarzuela | opera-nacionalismos | Teatro musical español en el que se canta y también se habla. En el siglo XIX la escriben Barbieri y Chapí.
 escala musical; escala mayor | contestar-musica | Una serie de notas ordenadas de grave a aguda. La mayor sigue siempre los mismos pasos: tono, tono, semitono, tono, tono, tono, semitono.
@@ -3335,7 +3347,7 @@ romanticismo; lo sublime | del-romanticismo | Movimiento de finales del XVIII y 
 impresionismo | impresionismo | Pintar la luz de un momento, al aire libre y con manchas sueltas. Nace en París, con la exposición de 1874. Monet, Renoir, Degas, Morisot. En música se suele asociar con Debussy.
 modernismo; art nouveau | modernismo | Hacia 1900: curvas, plantas y oficios unidos en edificios, carteles y joyas. *Art Nouveau* en Francia y Bélgica, *Jugendstil* en Alemania, Modernismo en Cataluña, con Gaudí.
 vanguardias; vanguardia; vanguardias históricas | vanguardias-hoy | Los movimientos de principios del XX que rompen con lo anterior, casi siempre con un manifiesto: fauvismo, cubismo, futurismo, dadaísmo, constructivismo, surrealismo.
-dadaísmo; dadá; ready-made; Duchamp; Marcel Duchamp | dada-montaje | **Dadá** nace en Zúrich en 1916, contra la guerra y contra el arte serio: azar, burla y collage. **Marcel Duchamp** (1887-1968) inventa el *ready-made*: un objeto corriente que es arte porque alguien lo elige, como el urinario de *Fuente* (1917).
+dadaísmo; dadá; ready-made; readymade; Duchamp; Marcel Duchamp | dada-montaje | **Dadá** nace en Zúrich en 1916, contra la guerra y contra el arte serio: azar, burla y collage. **Marcel Duchamp** (1887-1968) inventa el *ready-made*: un objeto corriente que es arte porque alguien lo elige, como el urinario de *Fuente* (1917).
 fotomontaje; montaje; Hannah Höch | dada-montaje | Unir trozos de fotos para decir algo que ninguna decía sola. Lo usaron las dadaístas de Berlín, como **Hannah Höch**, contra la política de su tiempo. En cine, el montaje de Eisenstein hace lo mismo con planos.
 arte pop; pop art; Andy Warhol; Warhol | pop-conceptual | Años cincuenta y sesenta: arte hecho con anuncios, cómics y famosos. **Andy Warhol** repite latas de sopa y a Marilyn en serigrafía; **Lichtenstein** agranda viñetas.
 Roy Lichtenstein | pop-conceptual | Artista pop (1923-1997). Agrandaba **viñetas** de cómic, con sus puntos de imprenta: *Whaam!*.

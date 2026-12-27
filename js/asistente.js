@@ -4,7 +4,7 @@
   'use strict';
   const { $, $$, esc, aj, cargar, temasDe, tema, ruta, tarjetasDe, store, hoy, misMaterias, formulas, esMates } = N;
   const caja = $('#asis'), fab = $('#fab'), log = $('.asis-c', caja), form = $('form', caja), q = $('#asis-q'), sel = $('[data-am]', caja), env = $('button', form);
-  let m = '', t = '', ult = null, listo = null, ocupado = null, hist = [];
+  let m = '', t = '', ult = null, listo = null, ocupado = null, hist = []; const contadas = new Set(); // las curiosidades ya contadas
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
 
   sel.innerHTML = `<option value="">Todas</option>${MATERIAS.map(x => `<option value="${x.id}">${esc(x.corto)}</option>`).join('')}`; sel.onchange = () => { m = sel.value; t = ''; ult = null; if (!hist.length) saluda(); };
@@ -46,6 +46,7 @@
     // «ponme un ejemplo»: el del apartado del que se habla; a la siguiente, el de otro
     if (r.ejem && r.sec) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); const E = APUNTES.ejemplos(r.sec.m, r.sec.t); if (r.de) { const P = E.map(x => CEREBRO.plano(x[0] + ' ' + x[1]).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')), k = P.map(x => r.de.filter(w => x.includes(w)).length), i = k.indexOf(Math.max(...k)); if (k[i] > 0) { r.h += E[i][1]; r.sec.s = CEREBRO.plano(E[i][0]); r.sec.e = i; E.length = 0; } } const i = c0.t === r.sec.t && c0.e >= 0 ? (c0.e + 1) % E.length : Math.max(0, E.findIndex(x => CEREBRO.plano(x[0]) === CEREBRO.plano(r.sec.s))); if (E.length) { r.h = `<p>${E[i][0]}</p>${E[i][1]}`; r.sec.e = i; r.sigue = ['Otro ejemplo', ...(r.sigue || []).slice(1)]; } } catch (e) { }
     else if (r.sec && r.sec.s) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); r.h += APUNTES.fondo(r.sec.m, r.sec.t, CEREBRO.plano(r.sec.s)); } catch (e) { }
+    if (r.curio) try { await cargar('cur-' + (esMates(r.curio.m) ? 'mates' : r.curio.m)); const x = CEREBRO.curiosa(r.curio, contadas); if (x) Object.assign(r, x); } catch (e) { }
     if (r.ejer) try { const g = 'ej-' + (esMates(r.ejer.m) ? 'mates' : r.ejer.m); await cargar('estudio', g); const h = window.EJER ? EJER.uno(esMates(r.ejer.m) ? 'mates' : r.ejer.m, r.ejer.t, r.ejer.g) : ''; if (h) { r.h = h; r.sigue = ['Otro ejercicio']; } } catch (e) { }
     if (!el.isConnected) { PIEZAS.pose(pz, ''); return; } // la conversación se ha vaciado mientras se buscaba
     PIEZAS.pose(pz, ''); PIEZAS.gesto(pz, r.nose ? 'no' : 'asiente', r.nose ? 'triste' : 'contenta');

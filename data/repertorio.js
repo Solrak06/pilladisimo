@@ -6868,7 +6868,7 @@ Pídeme los de un verbo: «phrasal verbs con get».
 # phrasal verbs break; phrasal verb con break | phrasal-verbs
 - **break down**: averiarse; echarse a llorar. **break up**: romper una relación. **break into**: entrar a robar.
 - **break out**: estallar una guerra o un fuego. **break in**: entrar por la fuerza.
-# linkers; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; linking words; linking words of contrast; linking words for contrast; words of contrast; connectors; connectors para el writing; conectores para el writing | writing
+# linkers; palabras para conectar ideas en ingles; palabras para unir ideas en ingles; palabras de enlace en ingles; linkers en ingles; linkers in english; conectores en ingles; lista de linkers; linkers for contrast; linkers of contrast; linking words; linking words of contrast; linking words for contrast; words of contrast; connectors; connectors para el writing; conectores para el writing | writing
 | Para | Linkers | Detrás |
 | Añadir | moreover, in addition, besides | Coma |
 | Oponer | however, nevertheless, on the other hand | Coma |
@@ -6992,7 +6992,7 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
-# avoir o etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances | verbes
+# avoir o etre; diferencia entre etre y avoir; diferencia entre avoir y etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances | verbes
 En el *passé composé*, casi todos con **avoir**: *j'ai mangé*. Con **être**, solo estos:
 1. **Ir, venir y cambiar de estado**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir…*
 2. **Los pronominales**: *je me suis levé*.
@@ -7054,7 +7054,7 @@ Detrás de *si* no va nunca futuro ni condicional.
 | Causa | parce que, car, puisque, à cause de, grâce à |
 | Consecuencia | donc, alors, c'est pourquoi |
 | Cerrar | enfin, en conclusion, pour conclure |
-# subjonctif; cuando se usa el subjuntivo en frances; subjuntivo en frances; verbos con subjonctif | futur-condition
+# subjonctif; quand on utilise le subjonctif; quand utiliser le subjonctif; quand utilise-t-on le subjonctif; cuando se usa el subjuntivo en frances; subjuntivo en frances; verbos con subjonctif | futur-condition
 - Obligación: *il faut que tu **viennes***.
 - Deseo y sentimiento: *je veux que, je suis content que*.
 - Duda: *je doute que*. Con *je pense que*, en afirmativa, va indicativo.
@@ -7921,6 +7921,26 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# para que sirve la derivada; para que sirven las derivadas; para que sirve derivar; para que se usan las derivadas; utilidad de la derivada | derivadas monotonia optimizacion
+Dice **a qué ritmo cambia** algo. Con ella se sabe:
+- **Si sube o baja**: positiva, crece; negativa, decrece.
+- **Dónde está el máximo o el mínimo**: donde vale cero y cambia de signo. Por eso sirve para optimizar.
+- **La recta tangente** en un punto: su pendiente es la derivada.
+- **Cómo se curva**, con la segunda derivada.
+En Física, la velocidad es la derivada de la posición, y la aceleración, la de la velocidad.
+? Ponme un ejercicio de optimización ; Tabla de derivadas
+# para que sirve la integral; para que sirven las integrales; para que sirve integrar; para que se usan las integrales; utilidad de la integral | definida areas
+Para **sumar trocitos** de algo que cambia todo el rato.
+- **Áreas**: la que queda entre una curva y el eje, o entre dos curvas.
+- **Deshacer una derivada**: si sabes el ritmo al que cambia algo, recuperas la cantidad.
+- **En Física**: el trabajo de una fuerza que cambia, o la distancia recorrida con la velocidad.
+? Área entre dos curvas ; Tabla de integrales
+# diferencia entre asintota horizontal y oblicua; diferencia entre asintota oblicua y horizontal; diferencia entre asintota horizontal, vertical y oblicua | limites representacion
+| | Horizontal | Oblicua |
+| Cómo es | $y=L$, una recta tumbada | $y=mx+n$, una recta inclinada |
+| Cómo se halla | $L=\lim f(x)$ cuando $x\to\pm\infty$ | $m=\lim\dfrac{f(x)}{x}$ y $n=\lim(f(x)-mx)$ |
+| En un cociente de polinomios | Grado de arriba menor o igual | Grado de arriba, uno más |
+Por un mismo lado no puede haber las dos: si hay horizontal, no busques oblicua.
 # ecuacion diferencial; que es una ecuacion diferencial; ecuaciones diferenciales | integrales
 Una ecuación en la que la incógnita es una **función** y aparece su derivada, como $y'=2y$. **No entra en Bachillerato**: es de primero de carrera.
 Lo que sí te piden es más corto: dar $f'(x)$ y un punto por el que pasa la función, integrar y ajustar la constante $C$.
@@ -7964,8 +7984,8 @@ Que en ese punto la tangente es **horizontal**: la función ni sube ni baja just
 - **ninguno de los dos**, si sigue igual: en $x^3$, con $x=0$, hay una inflexión.
 Para decidir, mira el signo de $f'$ a los dos lados, o el de $f''$ en el punto: positiva, mínimo; negativa, máximo.
 ? Cómo se hallan los máximos y mínimos ; Puntos de inflexión
-# como se si dos rectas se cruzan; como saber si dos rectas se cruzan; cuando se cruzan dos rectas; rectas que se cruzan; como saber si dos rectas se cortan | posiciones
-Coge los vectores directores, $\vec u$ y $\vec v$, y un punto de cada recta, $P$ y $Q$.
+# como se si dos rectas se cruzan; que significa que dos rectas se crucen; que es que dos rectas se cruzan; como saber si dos rectas se cruzan; cuando se cruzan dos rectas; rectas que se cruzan; como saber si dos rectas se cortan | posiciones
+Dos rectas **se cruzan** si ni se cortan ni son paralelas: están en planos distintos, como un puente y la carretera que pasa por debajo. Para saberlo, coge sus vectores directores, $\vec u$ y $\vec v$, y un punto de cada una, $P$ y $Q$.
 1. **¿Son proporcionales** $\vec u$ y $\vec v$? Si lo son, van en la misma dirección. Mete $P$ en la otra recta: si está, son la **misma**; si no, **paralelas**.
 2. **Si no lo son**, haz el determinante de $\vec u$, $\vec v$ y $\overrightarrow{PQ}$. Si da **0**, se **cortan**. Si no da 0, se **cruzan**: ni se tocan ni son paralelas.
 ? Distancia entre dos rectas que se cruzan ; Posiciones relativas de recta y plano
