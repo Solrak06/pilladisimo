@@ -2035,6 +2035,7 @@ arte gótico; gótico | gotico | El de las catedrales, de los siglos XII al XV: 
 arte románico; románico | romanico | El de los siglos XI y XII: muros gruesos, arco de medio punto, bóveda de cañón y pocas ventanas. Esculturas y pinturas que enseñan la fe.
 Renacimiento; arte renacentista | renacimiento-barroco | El arte de los siglos XV y XVI que nace en Florencia: vuelve a Grecia y Roma, mide las proporciones y pinta el espacio con perspectiva.
 cúpula | vocabulario-arte | Una bóveda en forma de media esfera. Para apoyarla en una planta cuadrada se usan pechinas o trompas; muchas se levantan sobre un tambor.
+crucería; nervios de una bóveda | gotico | Los nervios de piedra que se cruzan en diagonal bajo una bóveda gótica. Llevan el peso a los pilares, y el muro puede abrirse en vidrieras.
 bóveda de cañón; bóveda de crucería | vocabulario-arte | De cañón: un arco alargado. De arista: dos cañones que se cruzan. De crucería: lleva nervios que reparten el peso; es la gótica.
 bóveda de arista | vocabulario-arte | Dos bóvedas de cañón que se cruzan. El peso va a las cuatro esquinas, no a todo el muro.
 arbotante; contrafuerte | gotico | El arbotante es un arco que lleva por el aire el empuje de la bóveda hasta un contrafuerte, un pilar macizo de fuera.

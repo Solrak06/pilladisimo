@@ -245,7 +245,7 @@ El franquismo lo anula casi todo: la casada necesita permiso del marido para tra
 1. **Directorio militar, 1923-1925**: gobiernan generales. Suspende la Constitución de 1876 y prohíbe la actividad de los partidos. En 1925, el desembarco de Alhucemas decide la guerra de Marruecos.
 2. **Directorio civil, 1925-1930**: entran también civiles. Obras públicas y monopolios como CAMPSA, con mucha deuda.
 Cae en enero de 1930, sin apoyo del rey, del ejército ni de los estudiantes. Quince meses después llega la República.
-# que paso en 1898; que ocurrio en 1898; 1898; desastre del 98; el desastre del 98; crisis del 98; perdida de cuba | nacionalismos-98 restauracion
+# que paso en 1898; que paso en la crisis de 1898; crisis de 1898; que fue la crisis del 98; que ocurrio en 1898; 1898; desastre del 98; el desastre del 98; crisis del 98; perdida de cuba | nacionalismos-98 restauracion
 **España pierde sus últimas colonias en América y Asia.**
 - Cuba llevaba en guerra desde 1895. Estados Unidos entra en 1898, tras la explosión del *Maine*, y vence en el mar en pocos meses.
 - Por el **Tratado de París**, España deja Cuba y cede Puerto Rico, Filipinas y Guam a Estados Unidos.
@@ -413,7 +413,7 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 | Quieren | Monarquía absoluta, religión y fueros | Monarquía liberal |
 | Apoyos | Campesinos, bajo clero y parte de la nobleza rural | Ciudades, burguesía y la mayor parte del ejército |
 | Fuertes en | País Vasco, Navarra, el interior de Cataluña y el Maestrazgo | El resto y casi todas las ciudades |
-# consecuencias de las desamortizaciones; efectos de la desamortizacion; objetivos de la desamortizacion | constituciones-desamortizacion
+# consecuencias de las desamortizaciones; consecuencias de la desamortizacion; causas y consecuencias de la desamortizacion; causas de la desamortizacion; causas de las desamortizaciones; por que se hicieron las desamortizaciones; efectos de la desamortizacion; objetivos de la desamortizacion | constituciones-desamortizacion
 **Para qué se hicieron**: pagar la deuda, ganar apoyos para los liberales y poner en cultivo tierras paradas.
 - La tierra acabó en manos de quien ya tenía dinero: hubo más grandes propietarios, no más campesinos con tierra.
 - Los pueblos perdieron los bienes comunales de los que vivían muchas familias.
@@ -425,7 +425,7 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 3. El ministro de la Gobernación reparte los escaños de antemano: el **encasillado**.
 4. Los gobernadores civiles pasan la lista a los **caciques**, que consiguen los votos con favores, amenazas o pucherazo.
 5. Gana siempre quien convoca. Así se turnan conservadores (Cánovas) y liberales (Sagasta).
-# causas del desastre del 98; por que se perdio cuba; causas de la guerra de cuba | nacionalismos-98
+# causas del desastre del 98; causas de la crisis de 1898; causas de la crisis del 98; causas del 98; causas de la perdida de cuba; por que se perdio cuba; causas de la guerra de cuba | nacionalismos-98
 - **La isla pide autonomía** y España la niega o la da tarde, en 1897.
 - **Los aranceles** obligan a Cuba a comprar caro a España y le complican vender azúcar a Estados Unidos.
 - **El independentismo** crece con José Martí. En 1895 empieza la última guerra.
@@ -635,6 +635,31 @@ El **23 de febrero de 1981**, mientras el Congreso votaba a Leopoldo Calvo-Sotel
 - Al día siguiente los diputados salieron libres. El golpe había **fracasado**.
 Consecuencia: la democracia salió reforzada, y en 1982 ganó el PSOE con mayoría absoluta.
 ? Etapas de la Transición ; Constitución de 1978
+
+# consecuencias del desastre del 98; consecuencias de la crisis de 1898; consecuencias de la crisis del 98; consecuencias del 98; consecuencias de 1898; consecuencias de la perdida de cuba | nacionalismos-98 restauracion
+- **Territorio**: España deja Cuba y pierde Puerto Rico, Filipinas y Guam. En 1899 vende a Alemania las Carolinas, las Marianas y las Palaos.
+- **Vidas**: decenas de miles de soldados muertos, casi todos por enfermedad. Van los que no pueden pagar para librarse.
+- **Economía**: se pierde un mercado protegido, y a la vez vuelven capitales de América.
+- **Política**: el turno sigue, pero desprestigiado. Nace el **regeneracionismo**, con Joaquín Costa: contra el caciquismo, escuela y despensa.
+- **Ejército**: se siente culpado y mira a Marruecos.
+- **Nacionalismos**: el catalán y el vasco ganan fuerza.
+- **Cultura**: la **Generación del 98** se pregunta qué es España.
+? causas del desastre del 98 ; el sistema de la Restauración
+
+# semana tragica; que fue la semana tragica; causas de la semana tragica; consecuencias de la semana tragica; causas y consecuencias de la semana tragica; semana tragica de barcelona | alfonso-xiii
+Barcelona, julio de **1909**. Una semana de barricadas y conventos quemados.
+- **Causas**: el gobierno de **Maura** llama a los reservistas para la guerra de Marruecos. Van los obreros con familia, porque los ricos pagaban para librarse. Se suman la miseria de las fábricas y el rechazo al clero.
+- **Qué pasa**: una huelga general acaba en revuelta. El ejército la aplasta, con decenas de muertos.
+- **Consecuencias**: fusilan a **Francisco Ferrer Guardia**, pedagogo anarquista, sin pruebas claras. Protesta media Europa y Maura cae. El turno de partidos queda tocado y en 1910 nace la **CNT**.
+? desastre de Annual ; crisis de 1917
+
+# consecuencias de la gloriosa; consecuencias de la revolucion de 1868; causas y consecuencias de la gloriosa; causas y consecuencias de la revolucion de 1868; causas y consecuencias de la revolucion gloriosa; la gloriosa; revolucion gloriosa; que fue la gloriosa | sexenio isabel-ii
+Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serrano, y la reina **Isabel II** se va a Francia.
+- **Causas**: crisis económica desde 1866, malas cosechas, un gobierno cada vez más autoritario y el **Pacto de Ostende**, que une a progresistas y demócratas.
+- **Consecuencias**: empieza el **Sexenio Democrático**. Constitución de 1869 con sufragio universal masculino, un rey elegido, Amadeo I, y la Primera República.
+- **A la vez** estallan la guerra de Cuba y otra guerra carlista. En 1874 vuelven los Borbones.
+? etapas del Sexenio Democrático ; Constitución de 1869
+
 @ lengua
 # argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
 De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
@@ -897,16 +922,16 @@ Quieren romper con todo lo anterior: sin sentimentalismo, sin anécdota y con mu
 - **Creacionismo**: el poema crea su propio mundo. Huidobro y Gerardo Diego.
 - **Surrealismo**: los sueños y lo que no se controla. El que más huella deja en el 27.
 En España las divulga Ramón Gómez de la Serna, con sus greguerías.
-# caracteristicas de la novela de posguerra; etapas de la novela de posguerra; novela de posguerra | lit-posguerra novela-experimental
+# novela de 1939 a 1975; novela desde 1939; novela espanola de 1939 a 1975; novela de 1939 a los anos 70; caracteristicas de la novela de posguerra; etapas de la novela de posguerra; novela de posguerra | lit-posguerra novela-experimental
 1. **Años cuarenta, existencial**: angustia y vidas rotas. *La familia de Pascual Duarte* (1942) y *Nada* (1945).
 2. **Años cincuenta, social**: personaje colectivo, diálogo y denuncia. *La colmena* (1951) y *El Jarama* (1956).
 3. **Años sesenta, experimental**: monólogo interior, saltos de tiempo y varias voces. *Tiempo de silencio* (1962), *Cinco horas con Mario* (1966) y *Señas de identidad* (1966).
-# caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada | poesia-posguerra
+# poesia de 1939 a finales del siglo xx; poesia desde 1939; poesia de 1939 a 1975; poesia espanola desde 1939; caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada | poesia-posguerra
 1. **Años cuarenta**: la *arraigada*, serena y religiosa (Rosales), frente a la *desarraigada*, que grita (*Hijos de la ira*, de Dámaso Alonso).
 2. **Años cincuenta, social**: «la poesía es un arma cargada de futuro». Celaya y Blas de Otero.
 3. **Grupo del 50**: vuelve lo íntimo, con ironía. Gil de Biedma, Ángel González, Gloria Fuertes y José Ángel Valente.
 4. **Desde 1970, los novísimos**: cine, cultura y juego. Gimferrer, Ana María Moix.
-# caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra | teatro-posguerra
+# teatro de 1939 a finales del siglo xx; teatro desde 1939; teatro de 1939 a 1975; teatro posterior a 1939; caracteristicas del teatro de posguerra; etapas del teatro de posguerra; teatro de posguerra | teatro-posguerra
 - **Comedia burguesa**: matrimonios, enredos y buen final. Benavente y sus seguidores.
 - **Humor**: Jardiel Poncela y Mihura, con *Tres sombreros de copa*, escrita en 1932 y estrenada en 1952.
 - **Realista y social**: Buero Vallejo con *Historia de una escalera* (1949) y Alfonso Sastre con *Escuadra hacia la muerte* (1953).
@@ -1056,7 +1081,7 @@ Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. 
 - **Tema**: de qué habla, en una frase con nombre abstracto: «El rechazo del autor a…».
 - **Tesis**: lo que defiende, en una frase con verbo.
 - **Resumen**: todas las ideas importantes, en un párrafo.
-# como se escribe un texto argumentativo; como hacer un texto argumentativo; estructura de un texto argumentativo; como escribir un texto argumentativo | texto-argumentativo
+# como se escribe un texto argumentativo; partes de una redaccion argumentativa; partes de un texto argumentativo; estructura de una redaccion argumentativa; redaccion argumentativa; como hacer un texto argumentativo; estructura de un texto argumentativo; como escribir un texto argumentativo | texto-argumentativo
 1. **Tesis** clara en el primer párrafo.
 2. **Dos o tres argumentos**, uno por párrafo, cada uno con su dato, ejemplo o autoridad.
 3. **Un contraargumento** y tu respuesta: demuestra que has pensado lo contrario.
@@ -1377,6 +1402,119 @@ No tengo un diccionario de sinónimos. El de la RAE, en dle.rae.es, los da debaj
 En el examen, para cambiar una palabra por otra: prueba la nueva **dentro de la frase**. «Alegre» puede ser «contento», pero un color alegre es «vivo».
 ? relaciones semánticas ; polisemia y homonimia
 
+# diferencia entre complemento directo y sujeto; diferencia entre sujeto y complemento directo; diferencia entre sujeto y cd; sujeto o complemento directo; como distinguir el sujeto del complemento directo | sintaxis
+| | Sujeto | Complemento directo |
+| ¿Cambia con el verbo? | Sí: si uno va en plural, el otro también | No |
+| Se cambia por | *él, ella, ellos* o *eso* | *lo, la, los, las* |
+| En la pasiva | Pasa a llevar «por» | Pasa a ser el sujeto |
+| Con «a» delante | Nunca | Si es una persona: *Vi **a** Ana* |
+Con *gustar*, *doler* o *faltar*, lo que gusta, duele o falta es el **sujeto**: «Les gust**a** el cine», «Les gust**an** las películas». *Les* es indirecto.
+? Cómo se busca el sujeto ; Diferencia entre CD y CI
+
+# mecanismos de cohesion; mecanismos de cohesion de un texto; mecanismos de cohesion textual; recursos de cohesion; recursos de cohesion de un texto; elementos de cohesion; mecanismos de cohesion con ejemplos | cohesion conectores
+| Mecanismo | Ejemplo |
+| Repetir una palabra clave | *el agua… el agua* |
+| Sinónimo | *el coche… el automóvil* |
+| Hiperónimo, más general | *el perro… el animal* |
+| Campo semántico | *hocico, cola, ladrar* |
+| Anáfora: señala lo ya dicho | *Marta… **ella*** |
+| Catáfora: anuncia lo que viene | *Te diré **esto**: vete* |
+| Elipsis: calla lo que se entiende | *Yo pido sopa y tú, ensalada* |
+| Conectores | *sin embargo, además, por eso* |
+En el examen, nombra tres, copia el ejemplo del texto y di qué une con qué.
+? diferencia entre coherencia y cohesión ; conectores
+
+# caracteristicas de los textos periodisticos; caracteristicas del texto periodistico; caracteristicas del lenguaje periodistico; textos periodisticos; rasgos de un texto periodistico; lenguaje periodistico; caracteristicas de un texto periodistico | medios
+- **Para qué**: informar, opinar o las dos cosas a la vez.
+- **Para quién**: para cualquiera. Por eso usa una lengua estándar y clara.
+- **Cómo se ordena**: titular, entradilla y cuerpo, de lo más importante a lo menos. Los de opinión, como un texto argumentativo: tesis, razones y cierre.
+- **Cómo está escrita la noticia**: tercera persona, indicativo, datos y citas. Manda la función referencial.
+- **Cómo está escrita la opinión**: primera persona, adjetivos que valoran, preguntas y figuras. Se suman la expresiva y la apelativa.
+- **Señas de fuera**: sección, fecha y firma. Un editorial no lleva firma.
+? géneros periodísticos ; cómo se comenta un texto periodístico
+
+# palabras compuestas; palabras compuestas ejemplos; ejemplos de palabras compuestas; tipos de palabras compuestas; ejemplos de composicion | formar-palabras
+| Se unen | Ejemplos |
+| Verbo + nombre | sacacorchos, paraguas, rompecabezas, rascacielos |
+| Nombre + nombre | bocacalle, telaraña, baloncesto |
+| Nombre + adjetivo | hierbabuena, Nochebuena, pelirrojo |
+| Adjetivo + nombre | mediodía, altavoz |
+| Adjetivo + adjetivo | agridulce, sordomudo |
+| Con *bien* o *mal* | bienestar, malgastar |
+| Raíces griegas o latinas | biología, democracia, televisión |
+Si a la vez que se unen las dos raíces entra un sufijo, es **parasintética**: *quinceañero*, *pordiosero*.
+? palabras derivadas ejemplos ; palabras parasintéticas ejemplos
+
+# palabras derivadas; palabras derivadas ejemplos; ejemplos de palabras derivadas; ejemplos de derivacion; prefijacion y sufijacion | formar-palabras morfologia
+| Con | Ejemplos |
+| Prefijo | **in**útil, **des**hacer, **re**leer, **sub**marino |
+| Sufijo que hace nombres | bell**eza**, human**idad**, educa**ción**, zapat**ero** |
+| Sufijo que hace adjetivos | cultur**al**, peligr**oso**, lav**able** |
+| Sufijo que hace verbos | real**izar**, golp**ear**, simpl**ificar** |
+| Sufijo que hace adverbios | rápida**mente** |
+| Prefijo y sufijo, en dos pasos | igual → **des**igual → desigual**dad** |
+La última no es parasintética: *desigual* existe. Pídeme una palabra y la separo: «analiza desafortunadamente».
+? palabras parasintéticas ejemplos ; procesos de formación de palabras
+
+# palabras parasinteticas; palabras parasinteticas ejemplos; ejemplos de palabras parasinteticas; ejemplos de parasintesis; parasintesis ejemplos | formar-palabras
+| Palabra | Lo que no se usa |
+| enrojecer | *rojecer*, *enrojo* |
+| envejecer | *vejecer*, *enviejo* |
+| aterrizar | *terrizar* |
+| encarcelar | *carcelar* |
+| desalmado | *almado*, *desalma* |
+| anaranjado | *naranjado* |
+| quinceañero | *añero*, *quinceaño* |
+| pordiosero | *diosero*, *pordiós* |
+**No lo son**, aunque lleven prefijo y sufijo: *desigualdad*, *inmovilizar*, *deshumanización*. Se hicieron paso a paso y cada paso existe.
+? palabras derivadas ejemplos ; palabras compuestas ejemplos
+
+# sinonimos contextuales; sinonimos y antonimos contextuales; antonimos contextuales; sinonimia contextual; antonimia contextual | lexico cohesion
+Dos palabras que se parecen o se oponen **solo en ese texto**, no en el diccionario.
+- **Sinónimos contextuales**: «Cervantes luchó en Lepanto. El **manco** presumía de aquella batalla». Ahí, *el manco* es *Cervantes*.
+- **Antónimos contextuales**: «Unos traen **ruido** y otros, **ideas**». Fuera de la frase, *ruido* e *ideas* no son contrarios.
+Prueba: saca las dos palabras del texto. Si dejan de parecerse o de oponerse, son contextuales.
+En un comentario valen como mecanismo de cohesión: evitan repetir.
+? relaciones semánticas ; mecanismos de cohesión
+
+# subordinadas sustantivas ejemplos; oraciones subordinadas sustantivas ejemplos; ejemplos de subordinadas sustantivas; ejemplos de oraciones subordinadas sustantivas; funciones de las subordinadas sustantivas; tipos de subordinadas sustantivas; subordinadas sustantivas de sujeto | compuesta
+La subordinada entera se cambia por *eso*. Lo que haga *eso* es su función.
+| Función | Ejemplo | Prueba |
+| Sujeto | Me gusta **que vengas** | Me gusta *eso* |
+| Directo | Quiero **que vengas** | *Lo* quiero |
+| Directo, pregunta indirecta | No sé **si vendrá** | No *lo* sé |
+| De régimen | Confío **en que vengas** | Confío *en eso* |
+| Atributo | Mi idea es **que vengas** | Mi idea *lo* es |
+| De un nombre | La idea **de que vengas** | La idea *de eso* |
+| De un adjetivo | Estoy seguro **de que vendrá** | Seguro *de eso* |
+? tipos de subordinadas ; valores de que
+
+# teatro anterior a 1939; caracteristicas del teatro anterior a 1939; teatro hasta 1939; teatro de principios del siglo xx; teatro espanol anterior a 1939; teatro antes de la guerra; teatro de antes de la guerra civil; teatro del siglo xx hasta 1939; teatro desde principios de siglo hasta 1939 | lit-teatro-xx machado-valle
+Hay dos teatros a la vez: el que llena las salas y el que quiere cambiarlo.
+- **El que triunfa**: la comedia burguesa de **Benavente** (*Los intereses creados*, 1907), el teatro en verso de **Marquina** y el humor de **Arniches** y de los hermanos **Álvarez Quintero**.
+- **El que renueva**: **Unamuno**, de ideas y casi sin decorado; **Valle-Inclán**, que llega al **esperpento** con *Luces de bohemia* (1920); y **Lorca**, que une poesía y tragedia.
+- **Lorca**: farsas, teatro imposible (*El público*) y dramas rurales: *Bodas de sangre*, *Yerma* y *La casa de Bernarda Alba* (1936).
+**Para el examen**: abre con los dos teatros, da un autor y una obra de cada lado y cierra con Valle-Inclán y Lorca.
+? características de Valle-Inclán ; características de Lorca
+
+# funcion del lenguaje en un texto publicitario; funcion del lenguaje predominante en un texto publicitario; funcion del lenguaje en la publicidad; funciones del lenguaje en la publicidad; funciones del lenguaje en un anuncio; funcion apelativa ejemplos; caracteristicas de los textos publicitarios; textos publicitarios; caracteristicas del lenguaje publicitario | generos-discursivos medios
+Manda la **apelativa**: el texto quiere que hagas algo, casi siempre comprar.
+- **Se ve en** los imperativos (*prueba, ven*), el tuteo, las preguntas y las promesas.
+- **También está la poética**: rimas, juegos de palabras y eslóganes que se pegan.
+- **Y la referencial**, cuando da un dato: precio, fecha, composición.
+En el examen, nombra la que manda, copia dos palabras del texto que lo prueben y añade una segunda función.
+? funciones del lenguaje ; géneros discursivos
+
+# caracteristicas de la literatura del barroco; literatura del barroco; literatura barroca; caracteristicas de la literatura barroca; culteranismo y conceptismo; diferencia entre culteranismo y conceptismo | comentario-texto
+Siglo XVII. Una época de crisis que mira la vida con desengaño.
+- **Temas**: el tiempo que pasa, la muerte, las apariencias, el honor. También la burla.
+- **Estilo**: contrastes, hipérbaton, metáforas difíciles. Quieren sorprender.
+- **Culteranismo**, Góngora: palabras cultas, orden latino, belleza.
+- **Conceptismo**, Quevedo: pocas palabras y mucho ingenio.
+- **Teatro**: Lope de Vega mezcla lo trágico y lo cómico; Calderón escribe *La vida es sueño*.
+Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX, así que en la PAU te sirve sobre todo para reconocer ecos.
+? figuras literarias ; el Realismo
+
 @ filosofia
 # diferencia entre inductivo y deductivo; diferencia entre deductivo e inductivo; diferencia entre metodo inductivo y deductivo; diferencia entre induccion y deduccion; diferencia entre deduccion e induccion; metodo inductivo y deductivo; induccion y deduccion | revolucion-cientifica hume
 | | Inductivo | Deductivo |
@@ -1442,7 +1580,7 @@ Todas parten de algo que se ve y llegan a su causa:
 | La metafísica | Palabras sin impresión detrás | Imposible como ciencia, inevitable como pregunta |
 | La moral | Nace del sentimiento | Nace de la razón: el imperativo categórico |
 Kant dijo que Hume lo despertó de su «sueño dogmático».
-# diferencia entre hobbes, locke y rousseau; contractualismo; teorias del contrato social; comparar hobbes locke rousseau; diferencia entre hobbes y locke; diferencia entre hobbes y rousseau; diferencia entre locke y rousseau | politica-moderna poderes
+# diferencia entre hobbes, locke y rousseau; pensamiento politico de hobbes, locke y rousseau; hobbes, locke y rousseau; diferencia entre el pensamiento politico de hobbes locke y rousseau; contractualismo; teorias del contrato social; comparar hobbes locke rousseau; diferencia entre hobbes y locke; diferencia entre hobbes y rousseau; diferencia entre locke y rousseau | politica-moderna poderes
 | | Hobbes | Locke | Rousseau |
 | Sin Estado | Guerra de todos contra todos | Hay derechos, pero nadie que los garantice | Personas libres y buenas; la propiedad lo estropea |
 | Se pacta para | Tener seguridad | Proteger vida, libertad y propiedad | Ser libres obedeciendo leyes propias |
@@ -1992,6 +2130,49 @@ Para comparar: los estoicos buscan la virtud, no el placer.
 - La **virtud** basta para ser feliz, seas esclavo, como Epicteto, o emperador, como Marco Aurelio.
 Para comparar: Epicuro busca el placer tranquilo.
 ? Diferencia entre estoicos y epicúreos ; La ética de Epicuro
+
+# argumentos de la existencia de dios de santo tomas y descartes; dios en santo tomas y descartes; existencia de dios en santo tomas y descartes; dios en tomas de aquino y descartes; diferencia entre santo tomas y descartes; diferencia entre tomas de aquino y descartes; comparar tomas de aquino y descartes; comparar santo tomas y descartes; en que se parecen tomas de aquino y descartes | tomas-aquino descartes
+| | Tomás de Aquino | Descartes |
+| De dónde parte | Del mundo: hay movimiento, causas y orden | De una idea: la de un ser perfecto e infinito |
+| Qué usa | La experiencia, y después la razón | La razón sola |
+| Cómo llega | La cadena tiene que empezar en algo: un primer motor, una primera causa, un ser necesario | Yo no soy perfecto, así que esa idea la ha puesto Dios. Y a un ser perfecto no le puede faltar existir |
+| Para qué le sirve | Para mostrar que la razón llega a la puerta de la fe | Para fiarse del mundo: Dios no engaña |
+| Lo que se le critica | Hume: decir que todo tiene causa es costumbre | El círculo: la claridad prueba a Dios, y Dios asegura la claridad |
+**Se parecen** en que los dos creen que la razón puede demostrar que Dios existe. Kant dirá que no puede.
+? Cinco vías de Tomás de Aquino ; Dios en Kant
+
+# que diria nietzsche de platon; critica de nietzsche a platon; diferencia entre platon y nietzsche; diferencia entre nietzsche y platon; nietzsche y platon; platon y nietzsche; comparar platon y nietzsche; nietzsche contra platon; en que se parecen platon y nietzsche; que opina nietzsche de platon; que piensa nietzsche de platon | nietzsche platon
+| | Platón | Nietzsche |
+| El mundo de verdad | El de las Ideas, que no cambia | Este, que cambia. El otro es un invento |
+| Los sentidos | Engañan | No mienten: engaña la razón cuando inventa algo fijo |
+| El cuerpo | La cárcel del alma | Lo que somos |
+| El bien | Una Idea igual para todos | Un valor que alguien creó. Pregunta quién y para qué |
+**Qué le diría**: que se inventó otro mundo por no aceptar este. Y que el cristianismo lo repartió entre la gente: «platonismo para el pueblo».
+**Se parecen** en que los dos ponen la vida buena en el centro y escriben con imágenes: la caverna, el camello y el león.
+? comparar Platón con otro autor ; Dios en Nietzsche
+
+# mito de la caverna; el mito de la caverna; mito de la caverna y su significado; mito de la caverna significado; significado del mito de la caverna; alegoria de la caverna; que representa la caverna de platon; caverna de platon; explicacion del mito de la caverna; que cuenta el mito de la caverna; simbolos del mito de la caverna | platon alma-ciudad
+Unos presos viven atados mirando una pared. Solo ven sombras, y creen que son la realidad. Uno se suelta, sale y ve las cosas a la luz del sol. Vuelve a contarlo y nadie le cree.
+| En el mito | Lo que significa |
+| La caverna | El mundo sensible, el que vemos |
+| Las sombras | Las cosas que cambian: de ellas solo hay opinión |
+| Soltarse y subir | Educarse. Cuesta y duele |
+| Lo de fuera | El mundo inteligible: las Ideas |
+| El sol | La Idea del Bien, que hace posible conocer las demás |
+| Volver a bajar | El deber del filósofo: gobernar |
+Está en el libro VII de la *República*.
+? conocimiento en Platón ; la ciudad en Platón
+
+# diferencia entre la etica de kant y la de aristoteles; diferencia entre la etica de aristoteles y la de kant; comparar la etica de kant y la de aristoteles; etica de kant y aristoteles; etica de aristoteles y kant; kant y aristoteles; diferencia entre kant y aristoteles; diferencia entre aristoteles y kant | etica-kant etica-aristoteles
+| | Aristóteles | Kant |
+| Qué se busca | La **felicidad**, el fin de toda vida | Cumplir el **deber** por respeto a la ley |
+| Qué hace buena una acción | Que venga de una virtud, elegida en su término medio | Que su regla pueda valer para todos |
+| De dónde sale | De la experiencia y la costumbre | De la razón sola, sin mirar las consecuencias |
+| Cómo se aprende | Practicando, hasta que es un hábito | No se aprende: la razón la manda |
+| Tipo | Material: dice qué bien hay que buscar | Formal: dice cómo hay que querer |
+**Se parecen** en que los dos ponen la razón al mando y no el capricho.
+? ética de Kant ; ética de Aristóteles
+
 @ fisica
 # como se corrige la miopia; correccion de la miopia; que es la miopia; miopia; lente para la miopia; que lente corrige la miopia | ojo-espejos
 La **miopía** es ver mal **de lejos**: el ojo es demasiado largo o converge demasiado, y la imagen se forma **delante** de la retina.
@@ -2505,6 +2686,14 @@ Otros que salen mucho: $\mathrm{H_2CO_3}$, carbónico; $\mathrm{H_3PO_4}$, fosf�
 **Al perder los H**, *-ico* pasa a *-ato* y *-oso* a *-ito*: $\mathrm{SO_4^{2-}}$, sulfato; $\mathrm{NO_2^-}$, nitrito.
 ? qué es un ácido fuerte ; número de oxidación
 
+# por que el agua hierve a menor temperatura en la montana; por que el agua hierve antes en la montana; agua hierve a menor temperatura en la montana; por que en la montana el agua hierve a menos grados; por que hierve antes el agua en altura; por que tardan mas en cocerse las cosas en la montana; olla a presion por que cocina antes; como funciona una olla a presion | intermoleculares
+Un líquido hierve cuando la presión de su vapor iguala a la presión del aire.
+- En la montaña hay menos aire encima: la presión baja y se iguala antes. A 3000 m, el agua hierve a unos 90 °C.
+- Por eso la pasta tarda más en hacerse: el agua está hirviendo, pero más fría.
+- En una **olla a presión** pasa lo contrario: el vapor no sale, la presión sube y el agua llega a unos 120 °C.
+Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de fuera.
+? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
+
 @ biologia
 # glóbulo rojo en agua destilada; hematíe en agua destilada; glóbulo rojo en agua salada; hematíe en agua con sal; célula animal en medio hipotónico; célula vegetal en medio hipotónico; célula en medio hipertónico; célula en agua con mucha sal; célula vegetal en agua con mucha sal | biomoleculas membrana
 | Medio | Qué hace el agua | Célula animal | Célula vegetal |
@@ -2560,7 +2749,7 @@ Se cuentan los **centrómeros**: hay tantos cromosomas como centrómeros.
 
 # organulos de la celula; funciones de los organulos; organulos celulares; tabla de organulos; partes de la celula | celula
 | Orgánulo | Qué hace |
-| Núcleo | Guarda el DNA y dirige |
+| Núcleo | Guarda el ADN y dirige |
 | Ribosomas | Fabrican proteínas |
 | Retículo rugoso | Pliega y transporta proteínas |
 | Retículo liso | Hace lípidos y elimina tóxicos |
@@ -2570,19 +2759,19 @@ Se cuentan los **centrómeros**: hay tantos cromosomas como centrómeros.
 | Cloroplasto | Hace la fotosíntesis (plantas y algas) |
 | Vacuola | Almacena agua y sustancias |
 | Citoesqueleto | Da forma y mueve |
-# funcion de los ribosomas; que hace el ribosoma; ribosoma | celula expresion
-Lee el RNA mensajero y une aminoácidos para fabricar una proteína: es la **traducción**.
-Tiene dos subunidades de RNA y proteínas. Es 70S en bacterias, mitocondrias y cloroplastos, y 80S en el citoplasma de las eucariotas.
+# funcion de los ribosomas; composicion quimica y funcion de los ribosomas; composicion de los ribosomas; de que estan hechos los ribosomas; composicion quimica de los ribosomas; que hace el ribosoma; ribosoma | celula expresion
+Lee el ARN mensajero y une aminoácidos para fabricar una proteína: es la **traducción**.
+Tiene dos subunidades de ARN y proteínas. Es 70S en bacterias, mitocondrias y cloroplastos, y 80S en el citoplasma de las eucariotas.
 # funcion de la mitocondria; que hace la mitocondria; mitocondria | respiracion celula
 Saca energía de los alimentos con oxígeno y la guarda en ATP. En la matriz ocurre el ciclo de Krebs; en las crestas de la membrana interna, la cadena de electrones.
-Tiene DNA y ribosomas propios: viene de una bacteria que otra célula se quedó dentro.
+Tiene ADN y ribosomas propios: viene de una bacteria que otra célula se quedó dentro.
 # funcion de la hemoglobina; hemoglobina | proteinas
 Es la proteína de los glóbulos rojos que lleva el oxígeno. Tiene cuatro cadenas (estructura cuaternaria), cada una con un grupo hemo y un átomo de hierro.
 En los pulmones lo coge y en los tejidos lo suelta. Un solo aminoácido cambiado causa la anemia falciforme.
 # diferencia entre celula procariota y eucariota; diferencia entre procariota y eucariota; diferencia entre celula animal y vegetal; tipos de celulas | tipos-celula
 | | Procariota | Eucariota animal | Eucariota vegetal |
 | Núcleo | No | Sí | Sí |
-| DNA | Circular, en el citoplasma | Lineal, con histonas | Lineal, con histonas |
+| ADN | Circular, en el citoplasma | Lineal, con histonas | Lineal, con histonas |
 | Ribosomas | 70S | 80S | 80S |
 | Pared | Casi siempre, de mureína | No | De celulosa |
 | Propio | Plásmidos | Centriolos | Cloroplastos y gran vacuola |
@@ -2611,7 +2800,7 @@ Sirven de reserva, de estructura en las membranas y de mensajeros.
 **Con vesículas**: endocitosis para entrar y exocitosis para salir.
 # fases del ciclo celular; ciclo celular; etapas del ciclo celular | division
 1. **G₁**: la célula crece y hace su trabajo.
-2. **S**: copia el DNA.
+2. **S**: copia el ADN.
 3. **G₂**: prepara la división.
 4. **M**: mitosis y citocinesis.
 Las células que no se dividen, como casi todas las neuronas, están en **G₀**.
@@ -2678,18 +2867,18 @@ Solo se heredan las que ocurren en las células de los gametos.
 | Tipos | Plasmáticas y de memoria | Colaboradores (CD4), citotóxicos (CD8) y de memoria |
 # diferencia entre ciclo litico y lisogenico; ciclo litico y lisogenico; ciclos de un virus; ciclo de un bacteriofago | microbiologia
 - **Lítico**: el virus entra, usa la célula para copiarse y la revienta al salir.
-- **Lisogénico**: mete su DNA en el de la bacteria y se copia con ella sin hacer daño. Si algo lo despierta, pasa al lítico.
+- **Lisogénico**: mete su ADN en el de la bacteria y se copia con ella sin hacer daño. Si algo lo despierta, pasa al lítico.
 # diferencia entre gram positivas y gram negativas; bacterias gram positivas y negativas; tincion de gram | bacterias
 | | Gram positivas | Gram negativas |
 | Pared | Gruesa, de mureína | Fina, con una membrana externa |
 | Se tiñen de | Violeta | Rosa |
 # tecnicas de biotecnologia; tecnicas de ingenieria genetica; pcr, crispr; herramientas de la ingenieria genetica | biotecnologia
-- **Enzimas de restricción**: cortan el DNA en un sitio concreto.
+- **Enzimas de restricción**: cortan el ADN en un sitio concreto.
 - **Ligasas**: lo pegan.
 - **Plásmidos**: llevan el gen dentro de la bacteria.
 - **PCR**: hace millones de copias de un trozo, con ciclos de calor.
 - **Electroforesis**: separa trozos por tamaño.
-- **CRISPR**: una guía de RNA lleva la enzima hasta el punto que se quiere editar.
+- **CRISPR**: una guía de ARN lleva la enzima hasta el punto que se quiere editar.
 # enzimas de la replicacion; que enzimas intervienen en la replicacion; enzimas que intervienen en la replicacion del adn; enzimas de la replicacion del adn | genetica-molecular
 | Enzima | Qué hace |
 | Topoisomerasa | Quita la tensión que se crea al abrir la hélice |
@@ -2705,15 +2894,15 @@ Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas
 - **Inhibidores**: el *competitivo* ocupa el centro activo y se vence con más sustrato; el *no competitivo* se une en otro sitio y no se vence así.
 # etapas de la expresion genica; transcripcion y traduccion; diferencia entre transcripcion y traduccion; diferencia entre replicacion, transcripcion y traduccion | expresion genetica-molecular
 | | Replicación | Transcripción | Traducción |
-| De… a… | DNA a DNA | DNA a RNA | RNA a proteína |
+| De… a… | ADN a ADN | ADN a ARN | ARN a proteína |
 | Dónde (eucariotas) | Núcleo | Núcleo | Ribosomas del citoplasma |
-| Trabaja | DNA polimerasa | RNA polimerasa | Ribosoma y RNA de transferencia |
+| Trabaja | ADN polimerasa | ARN polimerasa | Ribosoma y ARN de transferencia |
 | Sentido | 5' a 3' | 5' a 3' | Lee de 5' a 3' |
 # pruebas de la evolucion; evidencias de la evolucion; teorias de la evolucion; diferencia entre lamarck y darwin | evolucion mutaciones-evolucion
 - **Fósiles**: muestran formas intermedias.
 - **Anatomía**: órganos homólogos, como el ala y el brazo, con los mismos huesos.
 - **Embriones** que se parecen al principio.
-- **Moléculas**: cuanto más parecido el DNA, más cercano el parentesco.
+- **Moléculas**: cuanto más parecido el ADN, más cercano el parentesco.
 **Lamarck**: el uso cambia el cuerpo y eso se hereda. **Darwin**: nacen distintos y quien encaja mejor deja más descendencia.
 # fases de la meiosis; etapas de la meiosis; que pasa en la meiosis; meiosis 1 y meiosis 2; meiosis i y meiosis ii; diferencia entre la primera y la segunda division de la meiosis | meiosis
 **Meiosis I**: se separan los cromosomas homólogos.
@@ -3042,6 +3231,26 @@ Las que causan enfermedades son pocas. La mayoría son útiles:
 - **Qué son**: moléculas que el sistema inmunitario reconoce como **extrañas**. Suelen ser proteínas o azúcares de la superficie de un microbio.
 - La parte exacta donde encaja el anticuerpo se llama **epítopo**.
 - Los hay **de fuera** (virus, bacterias, polen, otro grupo sanguíneo) y **propios**, que en las enfermedades autoinmunes se atacan por error.
+
+# diferencia entre inmunidad innata y adquirida; diferencias entre inmunidad innata y adquirida; diferencia entre inmunidad innata y adaptativa; inmunidad innata y adquirida; inmunidad innata y adaptativa; inmunidad adquirida; inmunidad adaptativa; respuesta innata y adaptativa; respuesta inespecifica y especifica; diferencia entre respuesta inespecifica y especifica; tipos de inmunidad | inmunologia anticuerpos
+| | Innata | Adquirida o adaptativa |
+| Contra quién | Igual contra todos | Contra ese antígeno |
+| Cuándo actúa | Minutos u horas | Días, la primera vez |
+| Memoria | No | Sí: la segunda vez es más rápida y fuerte |
+| Quién | Piel, mucosas, fagocitos, interferón, complemento | Linfocitos B, que dan anticuerpos, y linfocitos T |
+| Se nota en | Inflamación y fiebre | Anticuerpos en la sangre |
+Trabajan juntas: los fagocitos enseñan el antígeno a los linfocitos T y así empieza la segunda.
+? cómo funciona una vacuna ; tipos de anticuerpos
+
+# transcripcion; proceso de transcripcion; que es la transcripcion; como es la transcripcion; fases de la transcripcion; etapas de la transcripcion; transcripcion del adn; enzima de la transcripcion; que enzima cataliza la transcripcion | expresion genetica-molecular
+Copiar un gen del ADN en una molécula de **ARN**. En los eucariotas ocurre en el núcleo; en las bacterias, en el citoplasma.
+La hace la **ARN polimerasa**. No necesita cebador.
+1. **Iniciación**: la enzima se une al **promotor** y separa las dos hebras.
+2. **Elongación**: lee la hebra molde de 3′ a 5′ y fabrica el ARN de 5′ a 3′. Frente a A pone **U**; frente a T, A; frente a C, G; frente a G, C.
+3. **Terminación**: llega a una señal, suelta el ARN y el ADN se cierra.
+4. **Maduración**, solo en eucariotas: caperuza en 5′, cola de poli-A en 3′ y se quitan los **intrones**.
+? transcripción y traducción ; código genético
+
 @ generales
 # circuito en serie; circuito en paralelo; que es un circuito en serie; que es un circuito en paralelo; diferencia entre serie y paralelo; diferencia entre circuito en serie y en paralelo; resistencias en serie; resistencias en paralelo; como se calcula la resistencia equivalente; resistencia equivalente | electricidad-casa
 | | En serie | En paralelo |
@@ -3253,7 +3462,7 @@ España entró en 1986.
 - **Mediterránea**: baja en el golfo de Valencia, con **albuferas** y el **delta del Ebro**; alta donde llegan las montañas, como la Costa Brava o Almería.
 - **Baleares y Canarias**: calas y acantilados; en Canarias, volcánicos.
 ? ¿Qué es una ría? ; ¿Qué es un delta?
-# turismo en espana; caracteristicas del turismo en espana; problemas del turismo; consecuencias del turismo | turismo-transporte
+# turismo en espana; el turismo en espana evolucion y consecuencias; evolucion del turismo en espana; turismo en espana evolucion; caracteristicas del turismo en espana; problemas del turismo; consecuencias del turismo | turismo-transporte
 Es uno de los motores de la economía desde los años sesenta.
 - **Rasgos**: de sol y playa, en verano, y muy repartido por la costa, Baleares, Canarias, Madrid y Barcelona.
 - **A favor**: empleo, dinero de fuera e infraestructuras.
@@ -3465,6 +3674,42 @@ Lo que se mide: **temperatura**, **precipitaciones**, **presión**, **viento**, 
 No son lo mismo que los **factores**, que son las causas: latitud, altitud, distancia al mar y relieve.
 ? factores del clima ; diferencia entre tiempo y clima
 
+# paisaje agrario de la espana humeda; caracteristicas del paisaje agrario de la espana humeda; paisaje agrario del norte; paisaje agrario atlantico; paisaje agrario oceanico; espana humeda; paisaje agrario de galicia; paisaje agrario del norte de espana | paisajes-agrarios
+- **Dónde**: Galicia, la cornisa cantábrica y el Pirineo occidental, con lluvia todo el año.
+- **Relieve**: montaña y valles estrechos. Poco suelo llano.
+- **Parcelas**: pequeñas, irregulares y cercadas con setos o muros: *bocage*. Manda el **minifundio**.
+- **Pueblos**: población dispersa o en aldeas pequeñas.
+- **Uso**: prados y vacas para leche y carne, bosque para madera, maíz, patata y huerta.
+- **Hoy**: menos explotaciones y más grandes, abandono de aldeas y eucalipto.
+? tipos de paisajes agrarios ; cómo se comenta un paisaje agrario
+
+# relieve de la meseta; caracteristicas del relieve de la meseta; origen de la meseta; formacion de la meseta; la meseta; relieve de la meseta y su origen; como se formo la meseta; unidades de la meseta; la meseta central | relieve formacion-relieve
+Una llanura alta y antigua que ocupa el centro de la península y se inclina hacia el Atlántico.
+- **Submeseta norte**: unos 800 m. La cuenca del Duero.
+- **Submeseta sur**: algo más baja. Tajo y Guadiana.
+- **Por dentro**: el **Sistema Central** las separa y los **Montes de Toledo** parten la del sur.
+- **Alrededor**: Cordillera Cantábrica, Sistema Ibérico y Sierra Morena.
+**Origen**:
+1. Primario: la orogenia **herciniana** levanta montañas y la erosión las deja planas.
+2. Terciario: la orogenia **alpina** la rompe y la inclina. Se levantan sus montañas interiores y sus bordes.
+3. Después, el hundimiento se rellena de sedimentos: páramos y campiñas.
+? unidades del relieve de España ; tipos de rocas de España
+
+# causas del exodo rural; consecuencias del exodo rural; causas y consecuencias del exodo rural; por que hubo exodo rural; efectos del exodo rural | migraciones territorio
+**Entre 1950 y 1975** millones de personas dejan el campo por la ciudad.
+- **Causas en el campo**: el tractor hace el trabajo de muchos, los salarios son bajos y faltan escuelas y médicos.
+- **Causas en la ciudad**: la industria y la construcción piden gente, y con ellas llegan los servicios.
+- **Consecuencias en el campo**: pueblos vacíos, población vieja y tierras sin cultivar. Es el origen de la **España vaciada**.
+- **Consecuencias en la ciudad**: barrios de bloques hechos deprisa, chabolas, falta de servicios y vivienda cara.
+? etapas de las migraciones ; envejecimiento de la población
+
+# causas y consecuencias del desempleo; causas del desempleo; consecuencias del desempleo; causas del paro; consecuencias del paro; causas y consecuencias del paro; desempleo; por que hay paro | conceptos-poblacion-ciudad
+**Hay paro** cuando quien puede y quiere trabajar no encuentra dónde.
+- **Causas**: una crisis que baja las ventas, empleos de temporada, como el turismo, y gente formada en algo que ya no se pide.
+- **Consecuencias**: menos ingresos y consumo, más gasto en prestaciones, más desigualdad y jóvenes que emigran.
+- **Cómo se mide**: tasa de paro = personas paradas entre personas **activas**, por cien. El dato lo da la **EPA**.
+? cómo se calcula la tasa de paro ; población activa
+
 @ empresa
 # activo corriente menor que el pasivo corriente; activo corriente es menor que el pasivo corriente; pasivo corriente mayor que el activo corriente; fondo de maniobra negativo; que pasa si el fondo de maniobra es negativo; suspension de pagos; diferencia entre suspension de pagos y quiebra; suspension de pagos y quiebra; como se arregla un fondo de maniobra negativo; desequilibrio financiero | liquidez
 Si el activo corriente es menor que el pasivo corriente, el **fondo de maniobra es negativo**: lo que la empresa cobrará pronto no llega para lo que debe pagar pronto. Corre riesgo de **suspensión de pagos** (hoy, concurso de acreedores).
@@ -3596,7 +3841,7 @@ Por debajo se pierde; por encima se gana. Redondea siempre **hacia arriba**.
 | Garantía o solvencia | Activo / pasivo | 1,5 a 2,5 |
 | Endeudamiento | Pasivo / total del patrimonio neto y pasivo | 0,4 a 0,6 |
 Son orientativos: un supermercado cobra al momento y puede vivir con menos liquidez. Usa los límites que dé tu examen.
-# fuentes de financiacion; tipos de fuentes de financiacion; financiacion propia y ajena; tipos de financiacion | finanzas
+# fuentes de financiacion; financiacion externa; fuentes de financiacion externa; fuentes de financiacion ajena; financiacion externa e interna; diferencia entre financiacion externa e interna; financiacion interna; tipos de fuentes de financiacion; financiacion propia y ajena; tipos de financiacion | finanzas
 | | Propias | Ajenas |
 | A corto plazo | | Proveedores, descuento de efectos, póliza de crédito, *factoring* |
 | A largo plazo | Capital, reservas, amortización y provisiones | Préstamo, *leasing*, obligaciones |
@@ -3731,6 +3976,26 @@ Ejemplo: 1500 € brutos, 6,5 % de Seguridad Social (97,50 €) y 10 % de IRPF (
 Además, la empresa paga por ti a la Seguridad Social alrededor de un 30 % más, que no sale de tu sueldo.
 En el examen, los porcentajes los da el enunciado.
 
+# funciones del departamento de recursos humanos; funciones de recursos humanos; que hace el departamento de recursos humanos; departamento de recursos humanos; funciones del area de recursos humanos; gestion de recursos humanos; recursos humanos | direccion-organizacion motivacion
+1. **Planificar**: cuánta gente hace falta y con qué perfil.
+2. **Reclutar**: atraer candidatos, de dentro o de fuera.
+3. **Seleccionar**: currículum, pruebas y entrevista.
+4. **Acoger y formar**.
+5. **Contratar y pagar**: contratos, nóminas y seguridad social.
+6. **Motivar y evaluar**: que quiera quedarse y mejore.
+7. **Cuidar las relaciones**: convenios, conflictos y prevención de riesgos.
+? teorías de la motivación ; áreas de la empresa
+
+# division del trabajo de taylor; taylorismo; organizacion cientifica del trabajo; teoria de taylor; que propuso taylor; division del trabajo en taylor; taylor y fayol; diferencia entre taylor y fayol | direccion-organizacion motivacion
+**Taylor** mira el taller y quiere que cada tarea se haga de la mejor manera.
+- **Medir**: cronometra cada movimiento y quita los que sobran.
+- **Dividir**: unos piensan y organizan, otros ejecutan. Cada obrero repite una tarea.
+- **Elegir y formar** al más apto para cada puesto.
+- **Pagar por piezas**: quien más produce, más cobra.
+**Lo que se le critica**: trabajo repetitivo y sin decisión, y la idea de que solo mueve el dinero.
+**Fayol** mira desde arriba: cómo dirigir toda la empresa. Funciones de la dirección, autoridad y un solo jefe por persona.
+? teorías de la motivación ; funciones de la dirección
+
 @ latin
 # tabla de declinaciones; declinaciones latinas; declinaciones en latin; las cinco declinaciones; declinaciones del latin; primera declinacion; segunda declinacion; tercera declinacion; cuarta declinacion; quinta declinacion | declinaciones segunda-cuarta tercera-latina
 | | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
@@ -3844,7 +4109,7 @@ Marco Tulio Cicerón (106-43 a. C.), abogado, político y el gran modelo de la p
 - **Filosofía**: *De amicitia*, *De senectute*, *De re publica*.
 - **Cartas** a su amigo Ático y a su familia.
 Murió asesinado por orden de Marco Antonio.
-# derecho romano; que es el derecho romano; legado del derecho romano | sociedad-romana hispania
+# derecho romano; influencia del derecho romano; influencia del derecho romano en la actualidad; importancia del derecho romano; que es el derecho romano; legado del derecho romano | sociedad-romana hispania
 Las leyes con las que Roma ordenó la vida de sus ciudadanos. Empieza por escrito en las **Doce Tablas**, del siglo V a. C., y lo reúne **Justiniano** en el siglo VI.
 Es la base del derecho civil de media Europa: la propiedad, el contrato, la herencia, el testamento. Siguen vivas fórmulas como *in dubio pro reo*: en la duda, a favor del acusado.
 # partes de un teatro romano; teatro romano; partes del teatro romano | edificios-romanos
@@ -4069,6 +4334,19 @@ Murió en la peste de Atenas, en 429 a. C., al empezar la guerra del Peloponeso.
 - **Arte**: columnas, frontones, el cuerpo en equilibrio.
 - **Palabras**: casi todo el vocabulario de la medicina y la ciencia.
 - **Mitos** que se siguen contando.
+
+# polis griega; la polis griega; que es una polis; polis; instituciones de la polis; instituciones de atenas; instituciones atenienses; instituciones de la polis griega; instituciones de la democracia ateniense; instituciones de la grecia antigua; como funcionaba la democracia ateniense; ecclesia boule y heliea | grecia
+Una **polis** es una ciudad independiente con sus campos, sus leyes y sus dioses. En lo alto suele tener la acrópolis; en el centro, el ágora.
+**En Atenas**, desde Clístenes:
+| Institución | Quién | Qué hace |
+| Ecclesía | Todos los ciudadanos varones adultos | Discute y vota las leyes y la guerra |
+| Bulé | 500, por sorteo | Prepara lo que se va a votar |
+| Heliea | 6000 jurados, por sorteo | Juzga |
+| Magistrados | Arcontes, por sorteo; diez estrategos, elegidos | Cultos y justicia; ejército |
+**En Esparta** mandan dos reyes, cinco éforos y la gerusía, un consejo de ancianos.
+Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
+? diferencia entre Atenas y Esparta ; la democracia ateniense
+
 @ ingles
 # condicionales en ingles; tabla de condicionales; tipos de condicionales; conditionals; condicionales ingles; first second third conditional | conditionals-passive unless-wish
 | Tipo | Forma | Para |
@@ -4365,7 +4643,7 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
-# las meninas analisis; analisis de las meninas; comentario de las meninas; comentar las meninas; las meninas; que se ve en las meninas; las meninas de velazquez | velazquez
+# las meninas analisis; autor de las meninas y significado; significado de las meninas; autor de las meninas; analisis de las meninas; comentario de las meninas; comentar las meninas; las meninas; que se ve en las meninas; las meninas de velazquez | velazquez
 **Diego Velázquez, 1656**, óleo sobre lienzo, Museo del Prado. Barroco español.
 - **Qué se ve**: la infanta Margarita y sus damas en un cuarto del palacio. Velázquez pinta un lienzo del que solo vemos el revés, y un espejo refleja a los reyes.
 - **Cómo está hecho**: la luz entra por dos sitios; la perspectiva es lineal en el techo y las paredes, y aérea en el fondo, donde todo pierde color y contorno. De cerca son manchas; de lejos, figuras.
@@ -4750,6 +5028,31 @@ Arquitecto estadounidense (1867-1959), de la **arquitectura orgánica**: el edif
 | **Estrellada** | Muchos nervios más, en forma de estrella | Gótico final |
 Lo de «bóveda de crucero» se usa a veces para la de arista. No la confundas con el **crucero**, que es el sitio donde se cruzan dos naves.
 ? qué es un arbotante ; diferencia entre románico y gótico
+
+# en que se parecen goya y picasso; goya y picasso; picasso y goya; diferencia entre goya y picasso; comparar goya y picasso; el 3 de mayo y el guernica; comparar el 3 de mayo y el guernica | goya guernica
+- **Contra la guerra**: *El 3 de mayo en Madrid* (1814) y el *Guernica* (1937) enseñan a las víctimas, no a los héroes.
+- **También en grabado**: *Los desastres de la guerra*, de Goya, y *Sueño y mentira de Franco*, de Picasso.
+- **Los dos miraron a Velázquez**: Goya copió *Las meninas* en un grabado y Picasso les dedicó 58 cuadros.
+- **Abren camino**: Goya anuncia el Romanticismo y el Expresionismo; Picasso empieza el Cubismo con Braque.
+**En qué no se parecen**: Goya trabaja con la luz y la pincelada suelta. Picasso rompe la figura en planos y, en el *Guernica*, quita el color.
+? comentario del Guernica ; características de Goya
+
+# que obras caen en historia del arte; obras que caen en historia del arte; que obras entran en historia del arte; obras que entran en arte; lista de obras de historia del arte; que obras me estudio de arte; obras de arte para selectividad; obras del examen de arte | comentar-obra
+Depende de tu comunidad. Míralo en las **orientaciones de la materia**, en la página de la PAU de tu universidad: algunas publican una lista de obras.
+El modelo de Madrid para 2027 pide:
+1. Cuatro términos, cada uno con su imagen.
+2. Un tema, a elegir entre dos.
+3. Tres artistas de cinco, hasta diez líneas cada uno.
+4. Comentar una obra, a elegir entre dos.
+Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una de escultura o pintura. Te sirven para el tema, para el artista y para comparar.
+? cómo se comenta una obra ; características del gótico
+
+# caracteristicas de la pintura romanica; pintura romanica; rasgos de la pintura romanica; caracteristicas de la escultura romanica; escultura romanica; rasgos de la escultura romanica; escultura y pintura romanicas; pintura y escultura romanicas; caracteristicas de la pintura y escultura romanicas | romanico imagen-medieval
+**En las dos**: enseñan la Biblia a quien no sabe leer. Figuras rígidas, de frente y sin volumen real. Quien importa más es más grande.
+- **Pintura**: frescos en el ábside y sobre tabla. Contorno negro, colores planos, fondo en franjas y sin profundidad. Ejemplo: el ábside de **San Clemente de Tahull**.
+- **Escultura**: en portadas y capiteles, pegada al muro. Se adapta al hueco que le dejan. Ejemplo: el **Pórtico de la Gloria**, de Mateo, que ya anuncia el Gótico.
+- **Temas**: el **Pantocrátor** en su almendra, rodeado de los cuatro evangelistas, y el Juicio Final.
+? características del Románico ; cómo distinguir Románico y Gótico
 
 @ musica
 # etapas de la historia de la musica; periodos de la musica; historia de la musica en orden; epocas de la musica; estilos musicales en orden | historia-musica
@@ -5448,7 +5751,7 @@ Las **P** son las más rápidas: unos 6 km/s en la corteza y casi 14 km/s al fon
 - Van más deprisa cuanto más **rígida** es la roca. Por eso cambian de golpe en las discontinuidades, y así se conoce el interior de la Tierra.
 - El **retraso** entre P y S da la distancia al terremoto: cuanto mayor, más lejos está.
 ? distancia al epicentro si la S llega 30 s después que la P ; ¿Cómo se sabe que el núcleo externo es líquido?
-# tipos de fallas; clases de fallas; falla normal e inversa; diferencia entre falla normal e inversa; que es una falla | pliegues-fallas
+# tipos de fallas; clases de fallas; falla inversa; como se forma una falla inversa; formacion de una falla inversa; proceso de formacion de una falla inversa; como se forma una falla normal; como se forma una falla; falla normal e inversa; diferencia entre falla normal e inversa; que es una falla | pliegues-fallas
 | | Esfuerzo | Qué hace el bloque de encima |
 | Normal | Se estira | Baja |
 | Inversa | Se comprime | Sube |
@@ -5534,7 +5837,7 @@ Con capas, **foliada** (pizarra); sin ellas, **no foliada** (mármol).
 - **Geológicas**: cordilleras que siguen al otro lado.
 - **Climáticas**: huellas de glaciares en la India o Brasil.
 Después llegó la decisiva: las **bandas magnéticas** del fondo del océano.
-# por que hay terremotos; por que se producen los terremotos; causas de los terremotos; como se produce un terremoto | terremotos-volcanes
+# por que hay terremotos; por que se producen los terremotos; causas de los terremotos; causas y consecuencias de los terremotos; como se produce un terremoto | terremotos-volcanes
 Las placas se mueven unos centímetros al año, pero las rocas de una falla se enganchan. Se va guardando energía hasta que **rompen de golpe**, y sale en forma de ondas. Por eso casi todos están en los bordes de las placas.
 # como se forman las montanas; como se forma una cordillera; por que hay montanas; formacion de las montanas; tipos de orogenos; orogenos | bordes
 - **Dos continentes chocan**: ninguno se hunde, se arrugan y se apilan. Himalaya, Pirineos, Béticas.
@@ -5644,7 +5947,7 @@ Al calentarse, un material se estira: $\Delta L=\alpha\,L_0\,\Delta T$.
 - $\alpha$ es el coeficiente de dilatación lineal, en 1/°C. El del acero es de unos $12\cdot10^{-6}$; el del aluminio, casi el doble.
 - $L_0$ es la longitud del principio y $\Delta T$, los grados que sube la temperatura.
 Una vía de acero de 100 m que se calienta 40 °C se alarga $12\cdot10^{-6}\cdot100\cdot40=0{,}048$ m, casi 5 cm. Por eso los puentes llevan **juntas de dilatación**.
-# tipos de motores termicos; motor de cuatro tiempos; ciclo otto; ciclo diesel; diferencia entre motor otto y diesel; tiempos de un motor | termicas
+# tipos de motores termicos; motor de combustion interna de cuatro tiempos; motor de combustion interna; como funciona un motor de cuatro tiempos; como funciona un motor de combustion interna; motor de cuatro tiempos; ciclo otto; ciclo diesel; diferencia entre motor otto y diesel; tiempos de un motor | termicas
 **Cuatro tiempos**: admisión, compresión, explosión (el único que da trabajo) y escape.
 | | Otto | Diésel |
 | Combustible | Gasolina | Gasóleo |
@@ -5684,7 +5987,7 @@ Tensión, $\sigma=F/S_0$, frente a alargamiento, $\varepsilon=\Delta L/L_0$.
 | Recocido | Calentar y enfriar muy despacio | Blando, fácil de trabajar |
 | Normalizado | Enfriar al aire | Grano fino e igual |
 **De superficie**: cementación y nitruración endurecen solo la capa de fuera.
-# lazo abierto y lazo cerrado; diferencia entre lazo abierto y lazo cerrado; tipos de sistemas de control; sistemas de control | automaticos
+# sistema de control en lazo cerrado; control en lazo cerrado; sistema de lazo cerrado; sistema en lazo cerrado; diagrama de bloques de un lazo cerrado; sistema de control en lazo abierto; lazo abierto y lazo cerrado; diferencia entre lazo abierto y lazo cerrado; tipos de sistemas de control; sistemas de control | automaticos
 | | Lazo abierto | Lazo cerrado |
 | ¿Mira el resultado? | No | Sí, con un sensor |
 | Si algo cambia | No se entera | Corrige |

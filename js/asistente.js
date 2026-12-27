@@ -14,7 +14,7 @@
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
   fab.onclick = abre; $('[data-ac]', caja).onclick = () => cierra(); document.addEventListener('keydown', e => { if (e.key === 'Escape' && !caja.hidden) cierra(); }); // en el documento: al borrar un botón pulsado, el foco se va del panel
   const quimica = t => t.replace(/\b(?:[A-Z][a-z]?\d*){2,}\b/g, f => f.replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[d]));   // CH3COOH se lee CH₃COOH
-  const sugiere = l => `<div class="sigue">${l.map(x => `<button data-q="${esc(x)}">${esc(quimica(x))}</button>`).join('')}</div>`;
+  const sugiere = l => `<div class="sigue">${l.map(x => x.replace(/^[¿]?\p{Ll}/u, c => c.toUpperCase())).map(x => `<button data-q="${esc(x)}">${esc(quimica(x))}</button>`).join('')}</div>`;
   // saluda la pieza de la materia, y propone los apartados de la lección que está abierta
   const quien = $('.quien-a', caja), cabeza = () => { const p = m || 'lengua'; if (quien.dataset.p !== p) { quien.dataset.p = p; quien.innerHTML = PIEZAS.pieza(p); } caja.style.setProperty('--k', PIEZAS.color(p)); return $('.pz', quien); };
   // salen de la lección, que ya está cargada: no hay que esperar al resto del temario
