@@ -99,10 +99,10 @@ FORMULAS('lengua', String.raw`
 ## Escribir bien
 # tildes | Reglas de acentuación; reglas de las tildes; cuando se pone tilde; agudas llanas esdrujulas | tildes
 || palabra | lleva tilde si acaba en
-|| aguda | vocal, o *n* o *s* detrás de vocal: *robots* no lleva
+|| aguda | vocal, *n* o *s*
 || llana | otra consonante, o *s* tras consonante: *bíceps*
 || esdrújula y sobresdrújula | siempre
-> Hiato de vocal cerrada tónica con abierta, siempre: *país, río*. Los adverbios en *-mente*, si la llevaba el adjetivo.
+> Hiato de vocal cerrada tónica con abierta, siempre: *país, río*. Una aguda en consonante + *s* no la lleva: *robots*. Los adverbios en *-mente*, si la llevaba el adjetivo.
 # diacritica | Tilde diacrítica; monosilabos con tilde; mas tu el si te de se mi | tildes
 | *él* / *el* · *tú* / *tu* · *mí* / *mi* · *sí* / *si* · *té* / *te* · *dé* / *de* · *sé* / *se* · *más* / *mas*
 | *qué, quién, cómo, cuándo, dónde, cuánto, cuál*, si preguntan o exclaman, también dentro de otra frase

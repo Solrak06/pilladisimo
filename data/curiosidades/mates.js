@@ -31,5 +31,5 @@ Thomas Bayes era un pastor protestante. Su teorema se publicó en 1763, dos año
 La campana de Gauss salía en un billete: el de diez marcos alemanes, al lado de la cara de Gauss. Circuló hasta que llegó el euro.
 # muestreo
 ## Una muestra grande no arregla una mala
-En 1936 una revista preguntó a más de dos millones de personas y falló quién ganaría en Estados Unidos. George Gallup acertó con unas 50 000, porque las eligió mejor.
+En 1936 una revista reunió más de dos millones de respuestas y falló quién ganaría en Estados Unidos. George Gallup acertó con unas 50 000, porque las eligió mejor.
 `);

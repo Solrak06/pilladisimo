@@ -9,7 +9,7 @@ B. B. King llamaba Lucille a todas sus guitarras. Era el nombre de la mujer por 
 El último acorde de *A Day in the Life*, de los Beatles, dura unos cuarenta segundos. Lo tocaron a la vez en varios pianos y fueron subiendo el volumen de grabación según se apagaba.
 # derechos-musica
 ## Cuándo queda libre
-*Cumpleaños feliz* tuvo dueño: una discográfica cobraba por usarla en el cine. En 2015 un juez de Estados Unidos dijo que no tenía derechos sobre la letra.
+*Cumpleaños feliz* tuvo dueño: una editorial musical cobraba por usarla en el cine. En 2015 un juez de Estados Unidos dijo que no tenía derechos sobre la letra.
 # instrumentos
 ## Cuándo pudo sonar
 El saxofón se llama así por su inventor, el belga Adolphe Sax. Es de metal, pero va con los de viento madera, porque suena gracias a una caña.

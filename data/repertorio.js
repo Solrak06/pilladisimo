@@ -8101,7 +8101,7 @@ Si $|A|=0$, no sirve: el sistema no tiene solución o tiene infinitas. Mira los 
 - **Inyectiva**: dos $x$ distintos nunca dan el mismo $y$. Cualquier recta horizontal corta la gráfica una vez como mucho. $x^3$ lo es; $x^2$, no, porque $2$ y $-2$ dan $4$.
 - **Sobreyectiva**: todos los valores del conjunto de llegada salen alguna vez.
 - **Biyectiva**: las dos cosas a la vez. Solo entonces hay **función inversa** en todo el conjunto.
-Para demostrar que es inyectiva: supón $f(a)=f(b)$ y llega a $a=b$. Si la derivada no cambia de signo en un intervalo, ahí también lo es.
+Para demostrar que es inyectiva: supón $f(a)=f(b)$ y llega a $a=b$. Si en un intervalo la derivada es siempre positiva, o siempre negativa, ahí también lo es.
 ? Cómo se calcula la función inversa ; Qué es el recorrido de una función
 # que es una matriz triangular; matriz triangular; matriz triangular superior; matriz triangular inferior; matriz diagonal; que es una matriz diagonal; matriz escalar | matrices determinantes
 - **Triangular superior**: todo ceros por debajo de la diagonal. **Inferior**: todo ceros por encima.
@@ -9023,7 +9023,7 @@ Son proporciones medias: lo que hace que se parezca es en qué se aparta esa car
 # tipos de muestreo; clases de muestreo; muestreo aleatorio simple; muestreo sistematico; muestreo estratificado; muestreo por conglomerados; diferencia entre estratos y conglomerados | muestreo
 | Tipo | Qué se hace | Ejemplo en un instituto |
 | **Aleatorio simple** | se sortean personas de la lista entera | 60 números al azar |
-| **Sistemático** | una de cada $k$, empezando en una al azar | de 1.200, una cada 20 |
+| **Sistemático** | una de cada $k$, empezando en una al azar | de 1200, una cada 20 |
 | **Estratificado** | se divide en grupos parecidos por dentro y se sortea en todos | tantos de cada curso |
 | **Por conglomerados** | se sortean grupos enteros y se pregunta a todo el grupo | tres clases completas |
 En el estratificado, el reparto suele ser **proporcional**: $n_i=n\cdot\dfrac{N_i}{N}$.

@@ -97,7 +97,7 @@ window.APUESTAS = {
   verso: ['Un verso acaba en palabra aguda. ¿Cómo se cuenta?', ['Una sílaba más', 'Una sílaba menos', 'Igual'], 0, { f: 'aguda' }, 'Se suma una: mira el total. Con esdrújula se resta y con llana se queda igual.'],
   pruebas: ['«Marta regaló un libro». ¿Cómo demuestras que Marta es el sujeto?', ['Va delante del verbo', 'En plural, cambia el verbo', 'Es una persona'], 1, { g: 0, p: 'plural' }, 'Marta y Ana regalaron: el verbo se entera. Ir delante no prueba nada.', { p: 'lo' }],
   fonetica: ['«Noctem» en latín, «noche» hoy. ¿Qué perdió primero?', ['La -m del final', 'La n del principio', 'La e'], 0, (s, o) => o.m[0].f(s), 'La -m: ya en la época de Roma casi no se pronunciaba.'],
-  fabrica: ['¿Existe el verbo «tristecer», sin nada delante?', ['Sí, se usa poco', 'No existe', 'Solo en América'], 1, { r2: 2 }, 'No: necesita también una pieza delante. Ahora la vas a buscar.'],
+  fabrica: ['¿Se dice hoy «tristecer», sin nada delante?', ['Sí, es normal', 'No, no se usa', 'Solo en América'], 1, { r2: 2 }, 'No se usa: hace falta también una pieza delante. Ahora la vas a buscar.'],
   giro: ['«El piso es pequeño. Sin embargo, me encanta». ¿Qué hace «sin embargo»?', ['Suma otra pega', 'Lleva la contraria', 'Saca una consecuencia'], 1, { r0: 1 }, 'Lleva la contraria: siendo pequeño, lo normal sería que no gustara.'],
   constituciones: ['¿Qué texto fue el primero en dar el voto a las mujeres en España?', ['El de 1869', 'El de 1931', 'El de 1978'], 1, { v: 'm' }, 'El de 1931. Votaron por primera vez en unas generales en 1933.'],
   turno: ['Los caciques pierden casi todo su poder. ¿Qué le pasa a la mayoría del gobierno?', ['Crece', 'Se deshace', 'Sigue igual'], 1, { c: 15 }, 'Se deshace: no salía de las urnas, la fabricaban ellos.'],
@@ -118,5 +118,5 @@ window.APUESTAS = {
   distancia: ['Dicen la misma frase a seis metros. ¿Qué parece?', ['Una confidencia', 'Un duelo', 'Un abrazo'], 1, { m: 6 }, 'Un duelo, o un discurso. La distancia también habla.'],
   compas: ['En 3/4 hay seis casillas. ¿Cuántas hay en 6/8?', ['Seis', 'Doce', 'Ocho'], 0, { k: '6/8' }, 'Las mismas seis, pero agrupadas de tres en tres: suena a dos, no a tres.'],
   textura: ['Dos voces se mueven a la vez con notas distintas. ¿Cómo se llama?', ['Monodia', 'Homofonía', 'Canon'], 1, { x: 'homo', n: 2 }, 'Homofonía: van en bloque, una encima de otra.'],
-  coro4: ['Subes al do agudo, una octava sobre el central. ¿Qué voces quedan?', ['Soprano y contralto', 'Las cuatro voces', 'Solo la soprano'], 0, { n: 72 }, 'Soprano y contralto. Los hombres de un coro ya no llegan.', { n: 60 }],
+  coro4: ['Subes al do agudo, una octava sobre el central. ¿Qué voces quedan?', ['Soprano y contralto', 'Las cuatro voces', 'Solo la soprano'], 0, { n: 72 }, 'Soprano y contralto. Los hombres de un coro casi nunca llegan.', { n: 60 }],
 };
