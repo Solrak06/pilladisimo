@@ -88,7 +88,7 @@
   function abre(v = '') { if (!caja) crea(); if (caja.open) return q.focus(); foco = document.activeElement; q.value = v; pinta(); caja.showModal(); q.focus(); q.select(); if (!window.BUSCAR) cargar('buscar').then(() => { F = null; if (caja.open && q.value) pinta(); }).catch(() => { }); }
   function cierra(vuelve = true) { if (!caja || !caja.open) return; caja.close(); if (vuelve && foco && foco.isConnected) foco.focus({ preventScroll: true }); }
 
-  const recientes = () => store.get('reciente', []).filter(r => materia(r.m) && tema(r.m, r.t)); const reciente = (m, t) => { store.set('reciente', [{ m, t }, ...recientes().filter(r => r.m !== m || r.t !== t)].slice(0, 8)); };
+  const recientes = () => store.get('reciente', []).filter(r => r && materia(r.m) && tema(r.m, r.t)); const reciente = (m, t) => { store.set('reciente', [{ m, t }, ...recientes().filter(r => r.m !== m || r.t !== t)].slice(0, 8)); };
   document.addEventListener('keydown', e => { const esc_ = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable; if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !esc_ && !e.ctrlKey && !document.querySelector('dialog[open]'))) { e.preventDefault(); abre(); } });
   document.addEventListener('click', e => { const b = e.target.closest('[data-buscar]'); if (b) abre(); });
   window.BUSCA = { abre, cierra, encuentra, examenes, reciente, recientes, refresca: () => { F = null; } };

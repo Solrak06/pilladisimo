@@ -30,12 +30,12 @@
     const cuenta = () => { visto_ = true; if (QUIETO()) { S.fijo(k = S.K - 1); return pinta(); } k = 0; S.empieza(0); pinta(); const sig = () => { if (!S || k >= S.K - 1) return; tm = setTimeout(() => { if (!S) return; k++; S.ir(k); pinta(); sig(); }, Math.max(900, S.ms(k, k) + 350)); }; sig(); };
     const pon = () => { if (S) return; S = ESC.monta(D, e, m); ks = pisa(frases, S.K); if (ol.children.length !== S.K) ol.innerHTML = '<li></li>'.repeat(S.K); caja.classList.toggle('uno', S.K < 2); if (visto_) S.fijo(k = S.K - 1); else S.fijo(k = 0); pinta(); };
     const quita = () => { if (!S) return; clearTimeout(tm); S.quita(); S = null; D.innerHTML = ''; frases.forEach(f => f.classList.remove('toca')); };
-    const listo = () => S || (window.ESC && pon(), S); A.onclick = () => { if (listo()) va(k - 1); }; B.onclick = () => { if (listo()) k === S.K - 1 ? cuenta() : va(k + 1); }; // el dibujo se quita lejos de la vista: si se pulsa entonces, vuelve
+    let llego = false; const listo = () => S || (llego && pon(), S); A.onclick = () => { if (listo()) va(k - 1); }; B.onclick = () => { if (listo()) k === S.K - 1 ? cuenta() : va(k + 1); }; // el dibujo se quita lejos de la vista: si se pulsa entonces, vuelve
     frases.forEach((f, i) => { f.classList.add('fr'); f.onclick = ev => { if (S && !ev.target.closest('a,button,summary')) va(ks[i]); }; });
     const cerca = new IntersectionObserver(x => x[x.length - 1].isIntersecting ? pon() : quita(), { rootMargin: '700px 0px' }), dentro = new IntersectionObserver(x => { if (x[x.length - 1].isIntersecting && !visto_) { pon(); cuenta(); } }, { threshold: .55 });
     const imprime = () => { if (!window.ESC) return; pon(); clearTimeout(tm); visto_ = true; S.fijo(k = S.K - 1); }; addEventListener('beforeprint', imprime);
     ios.push(() => { cerca.disconnect(); dentro.disconnect(); quita(); removeEventListener('beforeprint', imprime); });
-    return () => { cerca.observe(caja); dentro.observe(D); };
+    return () => { llego = true; cerca.observe(caja); dentro.observe(D); };
   }
 
   /* ---------- la vista ---------- */

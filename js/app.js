@@ -169,7 +169,7 @@
 
   /* ---------- Nota: el personaje camina por una regla de 0 a 14 ---------- */
   function vNota() {
-    const g = store.get('nota', { b: '', f: ['', '', '', ''], c: '', e: [['', '0.2'], ['', '0.2']], o: '' }), co = ['catalunya', 'baleares', 'comunidad-valenciana', 'galicia', 'pais-vasco', 'navarra'].includes(aj.comunidad), F4 = ['Lengua', 'Historia o Filosofía', 'Lengua extranjera', 'Modalidad'];
+    const g = N.junta({ b: '', f: ['', '', '', ''], c: '', e: [['', '0.2'], ['', '0.2']], o: '' }, store.get('nota', {})), co = ['catalunya', 'baleares', 'comunidad-valenciana', 'galicia', 'pais-vasco', 'navarra'].includes(aj.comunidad), F4 = ['Lengua', 'Historia o Filosofía', 'Lengua extranjera', 'Modalidad'];
     const inp = (k, v) => `<input type="text" inputmode="decimal" data-k="${k}" value="${esc(v)}" size="5" autocomplete="off">`, PARTES = [['Bachillerato', '#2e6aff'], ['PAU', '#ffc629'], ['Específicas', '#12a66a']];
     app.innerHTML = `<h1>¿Qué nota me sale?</h1><div class="nota-v"><form><h2>Acceso</h2><label class="ln"><span>Media de Bachillerato</span>${inp('b', g.b)}</label>${F4.map((t, i) => `<label class="ln"><span>${t}</span>${inp('f' + i, g.f[i])}</label>`).join('')}${co ? `<label class="ln"><span>Lengua cooficial</span>${inp('c', g.c)}</label>` : ''}
       <h2>Para subir hasta 14</h2>${g.e.map((e, i) => `<div class="ln"><label><span>Materia ${i + 1}</span>${inp('e' + i, e[0])}</label><label>Pondera <select data-w="${i}">${['0.1', '0.15', '0.2'].map(p => `<option value="${p}" ${p === e[1] ? 'selected' : ''}>${p.replace('.', ',')}</option>`).join('')}</select></label></div>`).join('')}<label class="ln"><span>Nota que buscas</span>${inp('o', g.o)}</label></form>
@@ -301,7 +301,7 @@
     if (viaja) { const z = en('.cabm .pz'); if (z) z.style.viewTransitionName = 'pieza'; }
     const h = $('h1', app); document.title = `${TIT[a] !== undefined ? TIT[a] : h ? h.textContent.trim() : 'Selectividad'} | Selectividad`; scrollTo(0, 0); ctx = [mat, a === 'm' ? c : '']; if (window.ASIS) ASIS.contexto(...ctx); BUSCA.cierra(false); if (ve.ya && h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } ve.ya = 1; if (a === 'm' && c && !pb && materia(b) && tema(b, c)) BUSCA.reciente(b, c); if (a === 'm' && d === 'apuntes' && r[4] > 0) APUNTES.salta(r[4] - 1, false); };
     const viaja = a === 'm' && !c && sale && document.startViewTransition && !QUIETO(), z0 = sale; sale = null;
-    if (!viaja) return pinta(); z0.style.viewTransitionName = 'pieza'; document.startViewTransition(pinta);
+    if (!viaja) return pinta(); z0.style.viewTransitionName = 'pieza'; const v = document.startViewTransition(pinta); [v.ready, v.finished].forEach(p => p.catch(() => { })); // si se pulsa otra cosa a media animación, se corta
   }
   // el panel «Preguntar» llega al pulsarlo o en el primer rato libre, y entonces se le dice dónde estamos
   // en un ordenador o con wifi se trae además, en un rato libre, todo lo que necesita para contestar (3,5 MB); con datos móviles, solo al abrirlo

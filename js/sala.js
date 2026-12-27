@@ -141,6 +141,6 @@
       for (const r of l) { const s = r.s.replace(/\s+/g, ' ').trim(); if (ant && (ant.y - r.y > n * 1.35 || ant.y < r.y || /^(\d+[.)]|[a-hA-H][.)]|[-•–●▪]|OPCI|PREGUNTA|BLOQUE|TEXTO)/.test(s) || ant.f < l.reduce((m, q) => Math.max(m, q.f), 0) * .72 && /[.:?!]$/.test(ant.s.trim()))) cierra(); par += /-$/.test(par) && /^[a-záéíóúñü]/.test(s) ? s.replace(/^/, '\u0000') : (par ? ' ' : '') + s; par = par.replace(/-\u0000/, ''); ant = r; } cierra(); }
     return h;
   }
-  function cierra() { if (!S) return; clearInterval(S.h); if (S.seg) store.set('sala', { id: S.id, seg: S.seg }); $$('.doc,.doc-i', S.E).forEach(d => d.fin && d.fin()); S = null; }
+  function cierra() { if (!S) return; clearInterval(S.h); if (S.seg) store.set('sala', { id: S.id, seg: S.seg }); $$('.doc,.doc-i', S.E).forEach(d => d.fin && d.fin()); S.E.inert = true; S = null; }
   window.SALA = { abre, cierra, url, nota, zip, texto };
 })();

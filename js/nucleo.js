@@ -6,16 +6,18 @@
   const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
   /* ---------- almacenamiento (prefijo sm:, el mismo que tenía la web de mates) ---------- */
+  const clase = (v, d) => d === null || d === undefined || (v !== null && typeof v === typeof d && Array.isArray(v) === Array.isArray(d)), junta = (d, v) => { const o = { ...d, ...v }; for (const k in d) if (!clase(o[k], d[k])) o[k] = d[k]; return o; };
   const store = {
-    get(k, d) { try { const v = localStorage.getItem('sm:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    // lo guardado puede venir de una copia estropeada: si no es de la misma clase que lo que se espera, no vale
+    get(k, d) { try { const v = JSON.parse(localStorage.getItem('sm:' + k)); return v === null || !clase(v, d) ? d : v; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem('sm:' + k, JSON.stringify(v)); return true; } catch (e) { return false; } },
     borra() { try { Object.keys(localStorage).filter(k => k.startsWith('sm:')).forEach(k => localStorage.removeItem(k)); } catch (e) { } },
   };
   const DEF = { tema: 'claro', comunidad: 'madrid', materias: [], ia: { tipo: 'no', url: '', clave: '', modelo: '' } };
-  const aj = Object.assign({}, DEF, store.get('ajustes', {}));
+  const aj = junta(DEF, store.get('ajustes', {}));
   aj.materias = aj.materias.filter(id => materia(id)); if (!COMUNIDADES.some(c => c.id === aj.comunidad)) aj.comunidad = 'madrid';
   const guardaAj = () => store.set('ajustes', aj);
-  const prog = Object.assign({ grades: {}, exams: {}, seen: {}, test: {} }, store.get('progress', {}));
+  const prog = junta({ grades: {}, exams: {}, seen: {}, test: {} }, store.get('progress', {}));
   const guardaProg = () => store.set('progress', prog);
   // los temas largos se partieron en lecciones: quien ya había visto uno conserva vistas todas sus partes
   { const P = Object.assign({}, prog.partido); let n = 0; for (const m in window.PARTIDO || {}) if (!P[m]) { P[m] = n = 1; for (const t in PARTIDO[m]) if (prog.seen[`${m}:${t}`]) PARTIDO[m][t].forEach(h => { prog.seen[`${m}:${h}`] = prog.seen[`${m}:${t}`]; }); } if (n) { prog.partido = P; guardaProg(); } }
@@ -103,5 +105,5 @@
 
   const TIC = '<svg class="tic" viewBox="0 0 20 16" aria-hidden="true"><path d="M2,9C5,11 6,13 7,14C9,9 13,4 18,1.5" pathLength="1"/></svg>';
 
-  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, cargar, porte, archivos, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC, nombreForm, conExamen, conFormulas: Object.keys(FORM) };
+  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, junta, cargar, porte, archivos, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC, nombreForm, conExamen, conFormulas: Object.keys(FORM) };
 })();
