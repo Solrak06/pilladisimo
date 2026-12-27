@@ -62,7 +62,7 @@
         else throw new Error('atlas: no existe ' + k);
       }); EST.push(act); z.ms[i] = Math.max(d + 700, nz + 700);
     });
-    if (ap) { const t = z.t(Math.min(X1, z.W) - 8, Y0 + 12, 'fronteras aproximadas, por provincias', { f: 14, b: 500, w: 300, al: 'd', c: C.t2, cl: 'mpt' }); z.en(t, 0, 0, 'ver'); }
+    if (ap) { const t = z.t(Math.min(X1, z.W) - 8, Y0 + 12, 'fronteras aproximadas, por provincias', { f: 15.5, b: 500, w: 300, al: 'd', c: C.t2, cl: 'mpt' }); z.en(t, 0, 0, 'ver'); }
     z.cada((k, t) => { const A = EST[k], B = k ? EST[k - 1] : {}; for (const n in R) { const a = A[n], v = a ? a.i < k || t >= a.d ? a.c : B[n] ? B[n].c : LISO : fis && n === 'Portugal' ? C.ca : LISO, p = R[n]; if (p._c !== v) { p._c = v; p.setAttribute('fill', v); if (fis) p.setAttribute('stroke', v); } } });
     if (hay) notas(z, P.map(p => p[1])); return K;
   };

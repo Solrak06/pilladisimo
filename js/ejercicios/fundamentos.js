@@ -178,7 +178,7 @@ caza: Nombres y objetos | La silla de tubo de acero es de ((Marcel Breuer)). Se 
 # movimiento-moderno
 caso: Una casa sale de una roca y pasa por encima de una cascada. Usa piedra del mismo lugar.
 r: ¿De qué arquitectura es ejemplo? | Orgánica | Estilo internacional => Sería igual en cualquier parte del mundo. | Art Déco => Sería geométrica y lujosa.
-s: Es la casa de la cascada, de Frank Lloyd Wright, de 1935.
+s: Es la Casa de la Cascada, de Frank Lloyd Wright, proyectada en 1935.
 s: No mira el paisaje: está dentro de él.
 s: El estilo internacional busca una solución que valga para todos los sitios.
 s: Alvar Aalto hace algo parecido con madera, en Finlandia.

@@ -63,7 +63,10 @@
   // un dibujo que va enseñando casos (evitable, salto finito, salto infinito) se para en el del ejercicio, no en el último
   const rasa = s => ' ' + N.norm(String(s).replace(/\$[^$]*\$/g, ' ').replace(/\*/g, '')).replace(/[^a-z0-9ñ]+/g, ' ').trim() + ' ';
   function casoDe(V, E) {
-    const e = V.split(' | '), c = e.map(x => x.split(' :: ')[1] || ''), T = c.map(x => { const m = x.match(/^\*\*([^*]+)\*\*/) || x.match(/^([^:$]{4,40}): /) || x.match(/: \*\*([^*]+)\*\*/); return m ? rasa(m[1]) : ''; }), n = e.length - 1; if (!T[n] || T.filter(Boolean).length < 2 || !e.some(x => /^! /.test(x))) return -1;
+    const e = V.split(' | ');
+    // estos dibujos enseñan un caso en cada paso y lo nombran en su propia línea: «capiteles dorico | jonico | corintio»
+    if (E.k === 'caso' && /^(tectonica|capiteles|estructura|enzima|logos|sala|vida|trazo) /.test(V)) { const raiz = x => (N.norm(x).match(/[a-zñ]{5,}/g) || []).map(w => w.slice(0, 5)), Q = raiz((E.P.o || []).filter(x => x.ok).map(x => x.t).join(' ')), R = e.map((x, i) => raiz((i ? x : x.slice(x.indexOf(' '))).split(' :: ')[0])), h = R.map((r, i) => r.some(w => Q.includes(w) && R.every((o, j) => j === i || !o.includes(w))) ? i : -1).filter(i => i >= 0); return h.length === 1 && h[0] < e.length - 1 ? h[0] : -1; }
+    const c = e.map(x => x.split(' :: ')[1] || ''), T = c.map(x => { const m = x.match(/^\*\*([^*]+)\*\*/) || x.match(/^([^:$]{4,40}): /) || x.match(/: \*\*([^*]+)\*\*/); return m ? rasa(m[1]) : ''; }), n = e.length - 1; if (!T[n] || T.filter(Boolean).length < 2 || !e.some(x => /^! /.test(x))) return -1;
     const buena = E.k === 'caso' ? (E.P.o || []).filter(x => x.ok).map(x => x.t).join(' ') : E.k === 'caza' ? E.t.map(x => x.b || '').join(' · ') : '', dice = x => T.map((t, i) => t && x.includes(t) ? i : -1).filter(i => i >= 0);
     for (const x of [rasa(buena), rasa(E.clave || ''), rasa(E.k === 'caso' ? E.s[E.s.length - 1] : '')]) { const h = dice(x); if (h.length) return h.length === 1 && h[0] < n ? h[0] : -1; } return -1;
   }
