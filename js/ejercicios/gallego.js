@@ -123,6 +123,7 @@ s: Os dous son propios do bloque occidental.
 s: Non son faltas: son variedades.
 clave: Un trazo dialectal non é un erro.
 caza: Mapa e prexuízos | Os bloques son occidental, ((central)) e oriental. *Cans* é típico do [[oriental => occidental => No central, *cas*; no oriental, *cais*.]]. «O galego non vale para a ciencia» é ((un prexuízo)). Falar castelán porque o outro o fala é [[normalización => converxencia => Cara á lingua dominante.]].
+dib: Tres bloques e dous trazos
 
 # literatura-gal
 caso: «Cando penso que te fuches, / negra sombra que me asombras».
@@ -143,6 +144,7 @@ s: Verso libre e imaxes novas: vangarda.
 s: O mar non é decorado: é a soidade.
 clave: De catro a catro é unha garda no barco.
 caza: Mirar para Europa | *Cousas* e *Sempre en Galiza* son de ((Castelao)). *Arredor de si* é de [[Vicente Risco => Otero Pedrayo => Risco é o teórico do grupo.]]. *Longa noite de pedra* é de ((Celso Emilio Ferreiro)), de 1962. A pedra é símbolo [[do mar => da ditadura => O teito é de pedra, os muros, as tebras.]].
+dib: Grupo Nós: ollar para Europa
 
 # narrativa-actual
 caso: Un poema dálle a volta á *Odisea*: Penélope cansa de esperar e quere marchar ela tamén ao mar.
@@ -153,4 +155,5 @@ s: Dálle a volta ao mito: ela deixa de esperar.
 s: Converteuse nun lema do feminismo galego.
 clave: Reescribir un mito é cambiar quen decide.
 caza: Tres camiños | *Merlín e familia* é de ((Álvaro Cunqueiro)). *A esmorga* é de [[Cunqueiro => Eduardo Blanco Amor => Vinte e catro horas en Ourense.]]. *O lapis do carpinteiro* é de ((Manuel Rivas)). O Día das Letras Galegas é o [[25 de xullo => 17 de maio => Pola publicación de *Cantares gallegos*.]].
+dib: Posguerra: tres camiños
 `);

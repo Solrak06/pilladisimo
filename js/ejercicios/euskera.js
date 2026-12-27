@@ -49,6 +49,7 @@ s: *Mikel* acaba en consonante: se añade *-ek*.
 s: *Ane* acaba en vocal: *Anek*. En *Mikel etorri da* no hay *-k*: nadie hace nada a nada.
 clave: Si hay un qué, quien actúa lleva *-k*.
 caza: Con *-k* o sin ella | [[Ane => Anek => Come algo.]] sagarra jan du. ((Ane)) etorri da. [[Mutilak => Mutilek => Varios que hacen algo: *-ek*.]] pilota ekarri dute. ((Mutilak)) etorri dira. En *Mutilak pilota ekarri du*, quien la trae es ((uno solo)).
+dib: Con la -k, alguien hace algo a algo
 
 # aditza
 caso: *Nik liburuak ___ (erosi).* Yo he comprado los libros.
@@ -128,6 +129,7 @@ s: La del euskera no tiene parientes conocidos.
 s: Se cree que es la continuación de la lengua de los aquitanos.
 clave: Para saber de dónde viene una lengua se mira la gramática.
 caza: Una isla | El castellano es una lengua ((indoeuropea)). El euskera es [[romance => una lengua aislada => Sin familia conocida.]]. El primer libro impreso en euskera es de ((Bernat Etxepare)), de [[1968 => 1545 => En 1968 nace el batua.]].
+dib: Una isla entre familias
 
 # batua
 caso: En 1968 un grupo se reúne en Arantzazu y acuerda una forma común para escribir.
@@ -148,6 +150,7 @@ s: Pierde las armas, las manos, los brazos: gradación.
 s: El final: él morirá y la casa seguirá en pie.
 clave: Cada pérdida hace más fuerte la casa.
 caza: De Etxepare a Aresti | *Linguae Vasconum Primitiae* es de ((Etxepare)). *Gero*, de 1643, es de [[Lizardi => Axular => Contra dejarlo todo para luego.]]. Lizardi y Lauaxeta escriben ((poesía lírica)) antes de la guerra. Aresti es [[un autor religioso => un poeta social => De los años sesenta.]].
+dib: Línea del tiempo
 
 # narrativa-eus
 caso: Una persona sube a un escenario. Le dan un tema y una melodía. Segundos después canta unos versos rimados que nadie había oído.

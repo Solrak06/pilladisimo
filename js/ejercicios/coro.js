@@ -73,6 +73,7 @@ s: Ritmo con palmas y voces que improvisan.
 s: Se canta con el cuerpo, no quieto como en la polifonía sacra.
 clave: Llamada y respuesta: la pista más clara.
 caza: SATB | De aguda a grave: soprano, ((contralto)), tenor y bajo. En el latín de los coros, la pronunciación habitual es ((la italiana)). Una frase musical se canta [[con la misma fuerza siempre => hacia un punto de tensión => Si no, suena plana.]]. Un coro mixto junta ((voces de mujer y de hombre)). El canto gregoriano es [[a cuatro voces => a una sola voz => Es monódico.]].
+dib: Cuatro voces: SATB
 
 # silabico-melismatico
 caso: En un aleluya gregoriano, la última *a* dura unas treinta notas.

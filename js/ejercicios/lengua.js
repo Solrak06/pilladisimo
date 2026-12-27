@@ -195,6 +195,7 @@ s: Hay dos verbos: *preocupa* y *llegues*. Son dos oraciones.
 s: Cambia la segunda por *eso*: «me preocupa eso». Es sustantiva.
 s: Pon *eso* en plural: «me preocupan esas cosas». El verbo cambia: es el sujeto.
 clave: Primero sustituye por *eso*. Después analiza *eso* como si fuera un nombre.
+dib: Cuando una vive dentro de otra
 caza: Dos verbos, dos oraciones | «Salió pero volvió» es una coordinada [[copulativa => adversativa => *Pero* opone. *Y* y *ni* suman.]]. «¿Vienes o te quedas?» es ((disyuntiva)). «Llegué, vi, vencí» son [[subordinadas => yuxtapuestas => Van juntas sin nexo.]]. En «Dijo que vendría», la subordinada es ((sustantiva de complemento directo)). En «Tengo ganas de que llegue el verano», completa a [[un verbo => un nombre => Depende de *ganas*.]].
 
 # relativas
@@ -294,6 +295,7 @@ s: Pocos días y un espacio cerrado: condensación.
 s: Es *La colmena*, de Cela, publicada en Buenos Aires por la censura.
 s: Abre el camino al realismo social de los años cincuenta.
 clave: Del yo de los cuarenta al nosotros de los cincuenta.
+dib: Años 50: la ciudad entera
 caza: Tras la guerra | *La familia de Pascual Duarte* inicia ((el tremendismo)). *Nada* es de ((Carmen Laforet)) y pasa en [[Madrid => Barcelona => En la calle de Aribau.]]. *El Jarama*, de Sánchez Ferlosio, es un ejemplo de [[realismo mágico => objetivismo => El narrador graba lo que se dice, como una cámara.]]. En los sesenta lo que más importa es [[qué se cuenta => cómo se cuenta => Es la novela experimental.]]. Desde 1975 la novela ((vuelve a contar historias)).
 
 # novela-experimental

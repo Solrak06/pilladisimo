@@ -98,6 +98,7 @@ s: Con uno: *mi piace il film*.
 s: Funciona como gustar en español.
 clave: Cuenta lo que gusta, no a quién le gusta.
 caza: Confronti | Marco è più alto [[che => di => Se comparan dos personas.]] Luca. È più bello ((che)) utile. [[C'è => Ci sono => Son varios.]] tre gatti. ((C'è)) un gatto. Il giornale viene [[leggere => letto => *Venire* y participio: pasiva.]] da molti. Aspetto [[a l'autobus => l'autobus => *Aspettare* va sin preposición: *aspetto Marco*.]].
+dib: Più di o più che
 
 # connettivi
 caso: *Sebbene ___ (essere) tardi, usciamo.*
@@ -128,6 +129,7 @@ s: Se contesta *crepi*, que muera el lobo.
 s: Otra: *acqua in bocca*, guarda el secreto.
 clave: Cada expresión tiene su respuesta: apréndelas juntas.
 caza: Parole | *Nonno* es ((abuelo)) y *nono* es ((noveno)). El contrario de *fortunato* es ((sfortunato)). *La felicità* es [[masculino => femenino => Las acabadas en -ità.]]. *Avere le mani bucate* es [[ser tacaño => gastar sin medida => Manos con agujeros.]]. *Non vedo l'ora di* quiere decir [[no veo la hora => tengo muchas ganas de => Aunque se parezca, es positivo.]].
+dib: Una raíz, muchas palabras
 
 # temi
 caso: *Alla maturità è stato promosso.*

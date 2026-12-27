@@ -19,6 +19,7 @@ s: Con calor se compran helados y también se baña más gente.
 s: Para hablar de causa hace falta un experimento o descartar las demás explicaciones.
 clave: Juntos no quiere decir por culpa de.
 caza: Ley y teoría | Una ley ((describe)) lo que pasa. Una teoría [[es una suposición sin pruebas => explica por qué pasa => Con muchas pruebas detrás.]]. La fuente más fiable de estas es [[un vídeo con muchas visitas => un artículo revisado => Las visitas no comprueban nada.]]. Marie Curie ganó ((dos premios Nobel)). La foto de ADN que usaron Watson y Crick era del equipo de ((Rosalind Franklin)).
+dib: Hipótesis, ley y teoría
 
 # universo-tierra
 caso: Las galaxias lejanas se alejan de nosotros, y cuanto más lejos están, más deprisa.
@@ -81,6 +82,7 @@ s: El hielo ocupa todo el valle y raspa el fondo y los lados: una U.
 s: Si ves una U sin hielo, hubo un glaciar.
 clave: La forma cuenta quién estuvo allí.
 caza: Romper, llevar, dejar | Romper la roca sin moverla es ((meteorización)). Arrancar los trozos es ((erosión)); llevarlos a otro sitio, ((transporte)). La materia orgánica oscura del suelo es [[la arcilla => el humus => Resto de hojas y animales deshechos.]]. Formar un centímetro de suelo tarda [[una semana => cientos de años => Perderlo, una tormenta.]]. La capa de agua del planeta es la [[atmósfera => hidrosfera => La atmósfera es la de gas.]].
+dib: Por fuera: romper, llevar y dejar
 
 # ecosistemas
 caso: En una pradera, la hierba guarda 50 000 kJ. La comen los conejos y a los conejos, los zorros.
@@ -177,6 +179,7 @@ s: Energía: $2\cdot90=180$ kWh.
 s: Precio: $180\cdot0{,}20=36$ €.
 clave: La factura cobra energía: potencia por tiempo.
 caza: Corriente | El voltaje es [[la cantidad de corriente => el empuje => La cantidad es la intensidad.]] que da la pila. La ley de Ohm dice $V=$ ((I · R)). Con el mismo voltaje y el doble de resistencia, la intensidad es [[el doble => la mitad => Pasa menos corriente.]]. Los enchufes de casa están ((en paralelo)): si apagas uno, [[se apagan todos => los demás siguen => Cada uno tiene su camino.]].
+dib: La ley de Ohm
 
 # calor
 caso: Una cuchara de metal en la sopa quema. El aire caliente del radiador sube al techo. Notas el calor de una hoguera a dos metros.
@@ -199,6 +202,7 @@ s: Es $\text{Na}^+$: ha perdido un electrón.
 s: Los neutrones no cambian el elemento ni la carga: solo la masa.
 clave: Protones, quién es. Electrones, qué carga tiene.
 caza: Unirse | La tabla periódica ordena por ((número de protones)). La primera la hizo ((Mendeléiev)). La sal común tiene enlace [[covalente => iónico => El sodio cede un electrón al cloro.]]. El agua, enlace ((covalente)). Los metales conducen porque sus electrones [[están fijos => se mueven libres => Van de un átomo a otro.]]. El aire es [[un compuesto => una mezcla => De nitrógeno, oxígeno y otros gases.]].
+dib: Tres maneras de unirse
 
 # cambios-reacciones
 caso: El agua hierve en una olla. Un papel arde. El azúcar se disuelve en el café. Un clavo se oxida.
@@ -208,6 +212,7 @@ s: Papel: aparecen ceniza, dióxido de carbono y vapor. Clavo: aparece óxido.
 s: Vapor de agua y azúcar disuelto son las mismas sustancias.
 clave: Si aparece algo que no estaba, es químico.
 caza: Las cuentas salen | Mientras el hielo se funde, la temperatura [[sube => no sube => El calor se gasta en soltar las partículas.]]. En una reacción, la masa ((se conserva)). Lo demostró [[Newton => Lavoisier => Pesó todo antes y después.]]. Al ajustar se cambian [[los números pequeños de la fórmula => los números de delante => Los de la fórmula cambiarían la sustancia.]]. En $2\text{H}_2+\text{O}_2\to$ ((2 H₂O)) hay los mismos átomos a los dos lados.
+dib: Ajustar: que salgan las cuentas
 
 # mol
 caso: Quemas 32 g de metano, CH₄. La reacción es $\text{CH}_4+2\,\text{O}_2\to\text{CO}_2+2\,\text{H}_2\text{O}$. Masas: C, 12; H, 1; O, 16.
@@ -219,4 +224,5 @@ s: Masa molar del CO₂: $12+32=44$ g/mol. $2\cdot44=88$ g.
 s: Salen más gramos de los que quemaste porque se suma el oxígeno del aire.
 clave: Gramos a moles, moles a moles, moles a gramos.
 caza: Contar a peso | Un mol son ((6,022·10²³)) partículas. Un mol de agua pesa [[1 g => 18 g => 2 del hidrógeno y 16 del oxígeno.]]. Un mol de hierro y uno de agua tienen [[la misma masa => el mismo número de partículas => Como una docena de huevos y una de melones.]]. El que se acaba primero en una reacción es ((el reactivo limitante)). HCl es [[ácido sulfúrico => ácido clorhídrico => El sulfúrico es H₂SO₄.]].
+dib: El mol: contar átomos a peso
 `);

@@ -18,6 +18,7 @@ s: Mucha gente, contrastes y tiempo flexible: Romanticismo.
 s: Sin centro tonal: siglo XX.
 clave: Equilibrio, exceso, ruptura. En ese orden.
 caza: Más y más gente | La orquesta de Mozart era [[mayor => menor => Entre treinta y cuarenta músicos.]] que la de Mahler. El Romanticismo busca ((expresar emociones)). En el siglo XX ((se rompen las reglas)) de la tonalidad. El Clasicismo va más o menos de 1750 a [[1900 => 1810 o 1820 => Después empieza el Romanticismo.]].
+dib: Más gente en el escenario
 
 # edad-media-renacimiento
 caso: Una melodía en latín tiene una sola nota por sílaba. Otra se queda veinte notas en la última «a» de «aleluya».
@@ -28,6 +29,7 @@ s: En medio está el neumático, con dos o tres.
 s: En los tres casos el texto manda.
 clave: Cuenta notas por sílaba.
 caza: Fuera y dentro de la iglesia | Hildegarda de Bingen fue ((abadesa y compositora)). Los trovadores cantaban en [[latín => su propia lengua => En el sur de Francia, en occitano.]]. Las *Cantigas de Santa María* son de la corte de ((Alfonso X)). Están escritas en [[castellano => gallegoportugués => La lengua de la poesía en ese momento.]]. La pieza completa más antigua que se conserva es ((el Epitafio de Seikilos)). El aulos griego es de [[cuerda => viento => De cuerda es la lira.]].
+dib: Fuera de la iglesia también se canta
 
 # polifonia-partitura
 caso: En el año 900 un cantor añade a la melodía de siempre otra igual, una cuarta más abajo, moviéndose a la vez.
@@ -58,6 +60,7 @@ s: Entre medias, el solista se luce.
 s: Vivaldi lo usa en *Las cuatro estaciones*.
 clave: Uno frente a todos, y un tema que siempre vuelve.
 caza: Un tema que se persigue | En una fuga, la primera entrada es ((el sujeto)) y la segunda, [[el estribillo => la respuesta => Es el mismo tema en otra altura.]]. El maestro de la fuga es ((Bach)). El que toca el clave en el bajo continuo [[lee todas las notas => improvisa los acordes => Solo tiene el bajo y unos números.]]. Una suite es una serie de ((danzas)).
+dib: Un tema que se persigue: la fuga
 
 # opera-ballet
 caso: Dos obras de 1740, con solistas, coro y orquesta. En la primera los cantantes van vestidos y actúan. En la segunda están quietos y cantan una historia de la Biblia.
@@ -108,6 +111,7 @@ s: Si ninguna nota se repite, ninguna manda: no hay tonalidad.
 s: Libre de la escala, pero con una regla estricta.
 clave: Doce notas iguales: nadie es el jefe.
 caza: Niebla y escándalo | *Preludio a la siesta de un fauno* es de ((Debussy)). *La consagración de la primavera* se estrenó en París en ((1913)) y fue [[un éxito tranquilo => un escándalo => Hubo gritos en la sala.]]. La música es de Stravinsky y la coreografía, de [[Petipa => Nijinsky => Petipa es del siglo XIX.]]. El empresario era ((Diáguilev)). El neoclasicismo [[rechaza => recupera => Stravinsky en *Pulcinella*, por ejemplo.]] formas antiguas.
+dib: La consagración, 1913
 
 # ruido-repeticion
 caso: Un pianista se sienta ante el piano y no toca nada durante cuatro minutos y medio.

@@ -48,6 +48,7 @@ s: Pregunta si mandan igual: no, una acompaña.
 s: Es melodía acompañada, la más común en la canción.
 s: Si la voz cantara sola, monofonía.
 clave: Cuenta planos y mira quién manda.
+dib: Melodía acompañada
 caza: Cuántas y cómo | El gregoriano es ((monofónico)). Un coral donde todas las voces cambian de nota a la vez es [[contrapuntístico => homofónico => Mismo ritmo.]]. Una fuga es ((contrapuntística)). Mil personas cantando lo mismo hacen [[polifonía => monofonía => Muchas voces, una sola línea.]].
 
 # escalas-acordes

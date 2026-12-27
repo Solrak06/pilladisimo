@@ -19,6 +19,7 @@ s: Se llama contraste simultáneo.
 s: Por eso un color se decide siempre sobre su fondo.
 clave: Un color nunca está solo.
 caza: Tres mandos | El nombre del color es ((el tono)). Lo puro o apagado que es se llama [[luminosidad => saturación => La luminosidad es lo claro u oscuro.]]. El complementario del rojo es ((el verde)). El del azul es [[el violeta => el naranja => Están enfrente en el círculo.]]. Pintar un caballo de azul para expresar algo es usar el color de forma [[descriptiva => expresiva => Descriptivo sería marrón.]].
+dib: Tres mandos para un color
 
 # comentario-obra
 caso: Un cuadro muestra a una mujer con una balanza y los ojos vendados.
@@ -121,6 +122,7 @@ s: El público decide hasta dónde llega. Y lo que hace lo retrata.
 s: Habla de violencia, confianza y del cuerpo de las mujeres.
 clave: En Fluxus no miras la obra: la haces.
 caza: Contra la guerra | Käthe Kollwitz perdió a ((un hijo)) en la Primera Guerra Mundial. Trabajó sobre todo con [[óleo => grabado y dibujo => En blanco y negro.]]. Dadá nació en [[París => Zúrich => En 1916, en el Cabaret Voltaire.]]. Hannah Höch hacía ((fotomontajes)). El fundador de Fluxus fue ((George Maciunas)). Francis Bacon pinta [[paisajes serenos => cuerpos que se deforman => Encerrados en jaulas de líneas.]].
+dib: Dadá: contra la razón
 
 # real-surreal
 caso: Antonio López tarda años en pintar la Gran Vía. Solo trabaja unos minutos al día.
@@ -184,6 +186,7 @@ s: El estilo internacional busca una solución que valga para todos los sitios.
 s: Alvar Aalto hace algo parecido con madera, en Finlandia.
 clave: Orgánica: solo podría estar ahí.
 caza: Cinco puntos y una frase | «Menos es más» es de ((Mies van der Rohe)). Los pilotis son [[ventanas => pilares => Levantan la casa del suelo.]]. La cubierta de Le Corbusier es ((un jardín)). El Art Déco toma su nombre de una exposición de [[1889 => 1925 => En París. En 1889 fue la de la Torre Eiffel.]]. El edificio Chrysler es de estilo [[orgánico => Art Déco => Con su corona de metal.]].
+dib: Cinco puntos para una casa
 
 # arte-comunicacion
 caso: Un cartel de 1891 tiene pocos colores planos, una silueta gris en primer plano, el público en negro y una bailarina recortada.

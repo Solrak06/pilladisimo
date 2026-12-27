@@ -29,6 +29,7 @@ s: A quién: *Mann*. Dativ.
 s: Dativ masculino: *der* pasa a *dem*.
 clave: Quién, *der*. Qué, *den*. A quién, *dem*.
 caza: Wer, wen, wem | Ich sehe [[der => den => Acusativo masculino.]] Mann. Die Frau ((ist)) nett. Ich helfe [[die => der => *Helfen* pide dativo: *der Frau*.]] Frau. Ich kaufe ((das)) Buch. Das ist das Auto ((des)) Vaters. Ich habe [[ein => einen => *Hund* es masculino y va en acusativo.]] Hund.
+dib: Doy el balón al niño
 
 # praepositionen
 caso: *Die Lampe hängt über ___ Tisch.* La lámpara está ahí, quieta.
@@ -39,6 +40,7 @@ s: *Der Tisch*, en dativo, *dem Tisch*.
 s: Si la cuelgas tú: *Ich hänge die Lampe über den Tisch*.
 clave: Hacia un sitio, acusativo. Dentro de él, dativo.
 caza: Immer ein Kasus | Das Geschenk ist für [[dir => dich => *Für* pide acusativo.]]. Ich fahre mit [[den => dem => *Mit* pide dativo.]] Bus. Er kommt aus ((der)) Schweiz. Ich gehe in ((die)) Schule. Das ist ein [[gut => guter => Con *ein* el adjetivo enseña el género: *der Film*.]] Film.
+dib: Cada preposición manda un caso
 
 # vergleichen
 caso: *Mein Bruder ist ___ (alt) ___ ich.* Tiene 20 y tú 17.
@@ -98,6 +100,7 @@ s: *Sich freuen über*: algo que ya tienes. *Ich freue mich über das Geschenk*.
 s: La preposición se aprende pegada al verbo.
 clave: *Auf* mira hacia delante; *über*, a lo que ya está aquí.
 caza: Verb und Präposition | Ich warte [[für => auf => No es como en inglés.]] den Bus. Ich denke ((an)) dich. Ich träume [[mit => von => Soñar con.]] der Reise. Er wäscht ((sich)). Ich wasche [[mich => mir => Hay otro objeto, las manos: dativo.]] die Hände.
+dib: Verbos con su preposición
 
 # schreiben
 caso: Une con *weil*: *Ich bleibe zu Hause. Ich bin krank.*
@@ -126,6 +129,7 @@ s: Es una frase hecha.
 s: Otras: *Schwein haben*, tener suerte; *die Daumen drücken*, cruzar los dedos.
 clave: Si no tiene sentido literal, es una expresión.
 caza: Wörter bauen | Quien enseña, de *lehren*, es ((der Lehrer)). Lo que se puede leer es [[lesung => lesbar => -bar es que se puede.]]. De *wohnen* sale ((die Wohnung)). Lo contrario de *glücklich* es ((unglücklich)). *Wer* quiere decir [[dónde => quién => Dónde es *wo*.]]. *Also* quiere decir [[también => así que => También es *auch*.]].
+dib: De un verbo salen tres palabras
 
 # themen
 caso: *Sie hat das Abitur bestanden.*

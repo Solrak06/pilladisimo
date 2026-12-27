@@ -19,6 +19,7 @@ s: Obliga a trabajar sin decorados altos, que taparían.
 s: La luz tiene que venir de arriba.
 clave: El espacio decide la relación con el público.
 caza: Mirar lo que toca | La luz sirve para ((elegir qué se mira)). Un foco desde abajo hace una cara [[más joven => inquietante => Invierte las sombras normales.]]. El vestuario cuenta ((época, oficio y estado)). En el escenario a la italiana el público está [[alrededor => delante => Alrededor es el circular.]].
+dib: La luz elige qué miras
 
 # preparar-personaje
 caso: Interpretas a alguien que entra a robar pan. La directora te pregunta: «¿Qué quieres en esta escena?».
@@ -89,6 +90,7 @@ s: Es el distanciamiento de Brecht: teatro épico.
 s: Compara: el teatro dramático te lleva dentro; el épico te deja fuera, despierto.
 clave: Saber el final cambia la pregunta: de qué pasa a por qué.
 caza: Una pregunta para cada uno | ¿Qué siente el personaje?: ((Stanislavski)). ¿Quién tiene la culpa y qué se puede cambiar?: ((Brecht)). ¿Y si subes tú?: [[Artaud => Boal => Artaud quiere sacudirte.]]. *Hamletmaschine* es de ((Heiner Müller)) y es teatro [[épico => posdramático => Ya casi no hay historia ni personajes.]].
+dib: Una pregunta y muchas respuestas
 
 # politico-crueldad
 caso: Una obra reproduce en escena las declaraciones reales de un juicio, sin añadir una palabra inventada.

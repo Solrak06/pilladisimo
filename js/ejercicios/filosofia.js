@@ -199,6 +199,7 @@ s: El valor moral está en la intención, no en lo que se consigue.
 s: Lo tendría si devolviera el cambio porque es lo correcto, aunque nadie fuera a enterarse.
 clave: Conforme al deber no es lo mismo que por deber.
 caza: El imperativo | «Si quieres aprobar, estudia» es un imperativo [[categórico => hipotético => Depende de una condición: querer aprobar.]]. El categórico manda ((sin condiciones)). Pide actuar de forma que tu regla pueda ser ((ley para todos)). A una persona no se la puede tratar [[nunca como medio => solo como medio => Usamos a otros a diario, como al panadero. Lo que no vale es tratarlos solo así.]]. Para Bentham y Mill lo que cuenta son [[las intenciones => las consecuencias => Es el utilitarismo: la mayor felicidad para el mayor número.]]. La moral de Kant supone que ((somos libres)).
+dib: ¿Y si lo hace todo el mundo?
 
 # politica-moderna
 caso: Tres personas naufragan en una isla sin leyes. Una propone dar todo el poder a un jefe para que nadie se mate. Otra, un gobierno que proteja lo que cada uno ya tiene y al que se pueda echar. La tercera, decidir entre todos.
@@ -308,7 +309,9 @@ s: Aplicada a la cultura, produce entretenimiento como produce coches: probado y
 s: Parece que eliges, pero las opciones están decididas.
 s: El efecto es un público conforme, que no echa de menos otra cosa.
 clave: El problema no es la canción: es que nadie pregunte para qué.
+dib: La fábrica de entretenimiento
 caza: Salvar la razón | La Escuela de Fráncfort nace en ((Alemania)). La razón instrumental se ocupa de [[los fines => los medios => Dice cómo, no para qué.]]. Horkheimer y Adorno se preguntan cómo la Ilustración pudo acabar en ((Auschwitz)). Habermas propone [[abandonar la razón => una razón basada en el diálogo => Es la razón comunicativa.]]. En un diálogo justo gana [[quien tiene más poder => el mejor argumento => Todos pueden hablar y nadie está obligado.]]. Marcuse describe al hombre ((unidimensional)), que ya no imagina otra forma de vivir.
+dib: Habermas: salvar la razón hablando
 
 # arendt
 caso: En su juicio, un funcionario que organizó trenes hacia los campos repite: «Yo solo cumplía órdenes. Nunca odié a nadie».

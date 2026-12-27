@@ -9,7 +9,9 @@ s: Sigue con cómo está hecho: forma de pirámide, luz detrás de ella, colores
 s: Después, qué significa: la Libertad guía al pueblo en la revolución de 1830.
 s: Y al final, título, autor, fecha y estilo.
 clave: Mirar, componer, luz y color, significado y nombre. En ese orden.
+dib: Paso 1: mira sin adivinar
 caza: Un comentario con prisa | En la *Libertad guiando al pueblo* las figuras forman ((una pirámide)). La mujer es una persona real [[de la época => que representa una idea => Eso es una alegoría.]]. El cuadro recuerda la revolución de [[1789 => 1830 => La de 1789 es la Revolución francesa. Esta es la de julio.]]. El autor es ((Eugène Delacroix)) y el estilo, [[Neoclasicismo => Romanticismo => Hay movimiento, emoción y color por encima de la línea.]].
+dib: Los cinco pasos
 
 # palabras-mirar
 caso: Una figura de mármol se puede rodear. Apoya el peso en una pierna, la otra está doblada y los hombros se inclinan al contrario que la cadera.
@@ -156,6 +158,7 @@ s: El arbotante lo recoge por fuera y lo lleva al contrafuerte.
 s: El muro ya no sujeta nada: se puede abrir y llenar de vidrio.
 clave: Nervio, pilar, arbotante, contrafuerte: el camino del peso.
 caza: Paredes de luz | El arco gótico es ((apuntado)). Empuja [[más => menos => Por eso puede subir más alto.]] hacia los lados que el de medio punto. La gran ventana redonda es ((el rosetón)). La catedral de España con más vidriera medieval es la de [[Burgos => León => Tiene unos 1800 m².]]. La luz de colores representaba [[la riqueza del rey => a Dios => La luz era una imagen de lo divino.]].
+dib: Paredes de cristal
 
 # imagen-medieval
 caso: Compara dos obras. El Cristo de Tahull mira fijo, enorme, con ojos muy abiertos y líneas negras. En el Pórtico de la Gloria, un profeta sonríe a su vecino.
@@ -392,6 +395,7 @@ s: Es el camino del Expresionismo: deformar para que se vea lo que se siente.
 s: El Fauvismo también usa colores imposibles, pero por placer.
 clave: Color irreal y dolor, Expresionismo. Color irreal y alegría, Fauvismo.
 caza: Grupos y fechas | Las vanguardias quieren ((romper con lo anterior)). Fauves significa [[locos => fieras => Lo dijo un crítico en 1905.]]. Su gran pintor es ((Matisse)). Die Brücke, *El puente*, es el grupo de [[Kandinsky => Kirchner => Kandinsky y Franz Marc fundaron Der Blaue Reiter.]]. Los caballos azules son de ((Franz Marc)).
+dib: ¿Qué rompe cada uno?
 
 # vanguardias-clave
 caso: Un cuadro muestra una guitarra a trozos: la boca de frente, el mástil de lado y un pedazo de periódico pegado.

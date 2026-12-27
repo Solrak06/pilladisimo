@@ -28,6 +28,7 @@ s: Amb un exemple: «el meu germà estudia al bar».
 s: Amb una veu experta o amb causa i conseqüència també val.
 clave: Una raó es pot comprovar. Una opinió, només repetir.
 caza: Contestar abans | L'objecció és el que diria ((qui no pensa com tu)). Primer s'admet i després ((es contesta)). «És cert que costa diners; [[per tant => ara bé => Cal un contrast.]], és una inversió». Una tesi ha de tindre ((un verb conjugat)). «Els mòbils a classe» és [[una tesi => un tema => No diu què en penses.]].
+dib: Contestar abans que t'ho diguen
 
 # text-revisio
 caso: «Hi ha moltes coses i problemes importants en este tema tan important».
@@ -61,6 +62,7 @@ s: Possessiu: *meua, teua, seua*.
 s: Totes són formes correctes i normatives.
 clave: No són faltes: són les formes pròpies.
 caza: Normatives | Si jo ((cantara)). *Vesprada* és ((correcta)). *Aquest* en valencià [[és incorrecte => també és correcte => *Este* i *aquest* són normatius.]]. *Xiquet* és [[un castellanisme => una paraula pròpia => Equival a nen.]]. *Eixe* està a prop [[de mi => de tu => De mi és *este*.]].
+dib: Les formes pròpies
 
 # verbs-val
 caso: *Vol que jo ___ (vindre) demà.*
@@ -81,6 +83,7 @@ s: En valencià, primer a qui: *li* i després *els*.
 s: Junts: *li'ls compre*. Amb un llibre, *li'l compre*.
 clave: Primer la persona, després la cosa.
 caza: Quatre preguntes | Vols pa? Sí, ((en vull)). Vols el pa? Sí, [[en => el => Porta article.]] vull. Vas a Alcoi? Sí, ((hi vaig)). Vens d'Alcoi? Sí, [[hi => en => D'on: *en*.]] vinc. Saps que plourà? Sí, [[el => ho => Substituïx una idea sencera.]] sé.
+dib: Quatre preguntes al verb
 
 # societat-val
 caso: «M'he begut dos gots».
@@ -144,4 +147,5 @@ s: Pregunta on acaba el teatre i on comença la vida.
 s: També parla del poder: qui mana i qui obeïx.
 clave: Qui paga vol que l'actor deixe de fingir.
 caza: Del foc al llibre | Les *Rondalles valencianes* són d'((Enric Valor)). Les va [[inventar del tot => recollir i reescriure => De la gent dels pobles.]]. *Matèria de Bretanya* és de ((Carmelina Sánchez-Cutillas)). La Colometa es diu en realitat [[Mercè => Natàlia => Mercè és l'autora.]].
+dib: Enric Valor: del foc al llibre
 `);

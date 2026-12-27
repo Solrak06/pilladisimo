@@ -13,6 +13,7 @@ caza: Reglas de tangencia | El radio en el punto de tangencia es ((perpendicular
 
 # potencia
 gen: potencia-punto
+dib: Potencia: un producto que no cambia
 caza: Potencia y eje radical | La potencia de un punto que está en la circunferencia vale ((cero)). Si el punto está dentro, es [[positiva => negativa => Las dos distancias se miden en sentidos opuestos.]]. El eje radical es el lugar de los puntos con ((la misma potencia)) respecto a dos circunferencias. Es [[paralelo => perpendicular => Corta en ángulo recto a la recta que une los centros.]] a la línea de los centros. Si las circunferencias se cortan, el eje radical pasa por ((los dos puntos de corte)). El centro radical es de [[dos => tres => Es donde se cortan sus tres ejes radicales.]] circunferencias.
 
 # conicas
@@ -58,6 +59,7 @@ s: B′ tiene que estar en línea con O y B. Traza OB.
 s: Donde OB corta a MA′ está B′.
 clave: Un punto homólogo sale de dos rectas: una que viene del eje y otra que pasa por el centro.
 caza: Las dos reglas | Un punto y su homólogo están alineados con ((el centro)). Dos rectas homólogas se cortan en [[el centro => el eje => O son las dos paralelas a él.]]. Los puntos del eje son ((dobles)). Una recta que pasa por el centro se transforma en [[su perpendicular => ella misma => Aunque sus puntos cambian de sitio.]]. La homología aparece al cortar ((una pirámide)) por dos planos.
+dib: Una figura entera
 
 # afinidad
 caso: Abates un plano para ver un triángulo en verdadera magnitud. Los vértices se mueven en líneas perpendiculares a la charnela.
@@ -67,10 +69,12 @@ s: Eso es una homología con el centro en el infinito: una afinidad.
 s: El eje es la charnela, porque sus puntos no se mueven.
 s: Sirve para ahorrar trabajo: abates un vértice y sacas los demás con la afinidad.
 clave: Rectas de unión paralelas, afinidad. Que se juntan en un punto, homología.
+dib: Donde aparece sin avisar: abatir
 vf: Homología o afinidad
 + En una afinidad, dos rectas paralelas siguen siendo paralelas => El infinito no se mueve de sitio.
 - En una homología, las paralelas siguen siempre paralelas => Suelen acabar cortándose en un punto de la recta límite.
 - La afinidad no tiene eje => Lo tiene. Lo que está en el infinito es el centro.
+dib: Las dos, frente a frente
 
 # casos-limite
 caso: Una circunferencia no toca la recta límite de su figura.
@@ -100,6 +104,7 @@ s: r e i están en el mismo plano auxiliar y no son paralelas, así que se corta
 s: Falta decidir qué parte de r se ve y qué parte queda tapada.
 clave: Plano que contiene, recta de corte, punto. Siempre los mismos tres pasos.
 caza: Trazas | La traza de un plano es donde corta ((a los planos de proyección)). Las dos trazas de un plano oblicuo se juntan en [[el infinito => la línea de tierra => Salvo que el plano sea paralelo a ella.]]. Una recta perpendicular a un plano tiene sus proyecciones ((perpendiculares a las trazas)). Un plano de perfil tiene las dos trazas [[paralelas => perpendiculares => Se ven como una sola línea vertical.]] a la línea de tierra.
+dib: Un plano, por sus trazas
 
 # medir-diedrico
 gen: verdadera-magnitud
@@ -179,6 +184,7 @@ caza: Medir en perspectiva | Una altura solo se mide de verdad en ((el plano del
 
 # acotados
 gen: pendiente-intervalo
+dib: Pendiente
 caza: Un dibujo y un número | En el sistema acotado se usa ((una proyección)) y las cotas. Una recta con todos sus puntos en la misma cota es ((horizontal)). Graduar una recta es marcar los puntos de cota [[media => entera => Quedan separados siempre lo mismo.]]. Un plano se representa por su ((línea de máxima pendiente)). Esa línea es [[paralela => perpendicular => En planta forman ángulo recto.]] a las horizontales del plano. Con más pendiente, el intervalo es [[mayor => menor => Se sube un metro en menos espacio.]].
 
 # cubiertas
@@ -247,6 +253,7 @@ s: Para tener 16 cambias un número. Eso es diseño paramétrico.
 s: Si cambias el diámetro del primero, cambian todos.
 clave: Guarda la regla, no el resultado.
 caza: Dibujar con precisión | Para que dos líneas se toquen de verdad se usan ((las referencias a objetos)). En el ordenador se dibuja a escala [[1:100 => 1:1 => La escala se decide al imprimir.]]. Las capas sirven para ((agrupar y ocultar partes)). Una curva de Bézier se mueve con ((puntos de control)), y la curva [[pasa por todos => solo pasa por el primero y el último => Los demás tiran de ella sin tocarla.]].
+dib: Que de verdad se toquen
 
 # del-boceto
 caso: En el plano de una mesa, cada pieza lleva un número con un globo y al lado hay una tabla.

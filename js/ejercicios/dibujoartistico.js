@@ -49,6 +49,7 @@ s: Nunca tanto como el medio tono.
 s: Orden: luz, medio tono, sombra propia, luz reflejada, sombra proyectada.
 clave: La sombra más oscura no está en el borde.
 caza: Grises | Una escala tonal de ((cinco grises)) basta para empezar. La clave alta usa sobre todo tonos [[oscuros => claros => Los oscuros son la clave baja.]]. Si la lámpara baja, la sombra proyectada se hace ((más larga)). La sombra propia está [[en la mesa => en el objeto => En la mesa está la proyectada.]].
+dib: Cinco grises bastan
 
 # color-ojo
 caso: Pintas tres montañas del mismo verde. La del fondo parece pegada a la de delante.

@@ -18,6 +18,7 @@ s: Genitivo: de. Del hombre.
 s: Aunque no supieras declinar el nombre, el artículo te lo habría dicho.
 clave: Mira el artículo antes que el nombre.
 caza: Cuatro trabajos | El griego [[tiene => no tiene => Su trabajo lo hacen el genitivo y el dativo.]] ablativo. τόν es ((acusativo)) singular masculino. τῶν es [[acusativo => genitivo => De los, de las.]] plural en los tres géneros. ἡ es el artículo ((femenino)). τοῖς es [[genitivo => dativo => A los, para los.]] plural.
+dib: Cuatro trabajos y medio
 
 # primera-segunda
 caso: τὰ ζῷα τρέχει.
@@ -140,6 +141,7 @@ s: Se monta como un tren: rápido y corazón.
 s: Con la misma pieza: taquigrafía, escribir deprisa; taquímetro.
 clave: Parte la palabra en piezas y traduce cada una.
 caza: Cómo cambian las letras | La φ pasa a ((f)). La θ, a ((t)). El diptongo αι pasa a [[ai => e => παιδαγωγός, pedagogo.]]. La υ pasa a [[u => i => μῦθος es mito.]]. La χ pasa a [[x => c o qu => χρόνος, cronómetro.]]. φῶς, φωτός da ((fotografía)).
+dib: Cómo llegan las letras
 
 # raices-griegas
 caso: Te piden una palabra castellana con χείρ y otra con πούς, ποδός.

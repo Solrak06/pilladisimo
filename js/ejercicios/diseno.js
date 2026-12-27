@@ -42,6 +42,7 @@ s: Diseño industrial: se proyecta una vez y se fabrica muchas.
 s: La frontera se cruza: hay sillas en los museos.
 clave: Pregunta cuántas se hacen, quién las hace y para qué.
 caza: Ramas | Los libros y revistas son diseño ((editorial)). Las flechas de un aeropuerto son [[publicitario => señalética => Orientan, no venden.]]. Los envases son ((packaging)). Un escaparate es [[interiorismo => escaparatismo => El interiorismo es el espacio por dentro.]]. El telar de Jacquard usaba ((tarjetas perforadas)). El ecodiseño piensa en [[el reciclaje solo => toda la vida del producto => Desde el material hasta el final.]].
+dib: Las ramas del gráfico
 
 # historia-diseno
 caso: Hacia 1870 un inglés ve muebles de fábrica feos y mal hechos. Propone volver al taller y diseña papeles pintados con pájaros y hojas.

@@ -69,6 +69,7 @@ s: *Compres el pa?* seria *Sí, el compro*.
 s: *Compres això?* seria *Sí, ho compro*.
 clave: Amb article, *el*. Sense article, *en*. Una idea, *ho*.
 caza: Quatre preguntes | Veus la Laura? Sí, ((la veig)). Has dit que vindries? Sí, [[el => ho => Substitueix tota una oració.]] he dit. Dones el llibre a en Pau? Sí, [[el => li => A qui: complement indirecte.]] dono el llibre. És cansat? Sí que [[el => ho => És l'atribut.]] és. Vols tres pomes? Sí, ((en vull tres)).
+dib: Quatre preguntes al verb
 
 # hi-en-combinacions
 caso: *Dono el llibre a la Marta.* Substitueix-ho tot.
@@ -149,4 +150,5 @@ s: Els coloms envaeixen la casa, com en Quimet la seva vida.
 s: El crit final és quan torna a ser ella.
 clave: Un símbol es llegeix pel que fa a la història, no pel que vol dir sempre.
 caza: El poema es mira | Un poema que dibuixa una forma és ((un cal·ligrama)). *El poema de la rosa als llavis* és de ((Salvat-Papasseit)). J. V. Foix escriu entre la tradició i [[el Modernisme => l'avantguarda => «M'exalta el nou i m'enamora el vell».]]. *La pell de brau* és de ((Salvador Espriu)). Sepharad hi representa [[Catalunya => Espanya => I demana diàleg entre els pobles.]].
+dib: Avantguarda: el poema es mira
 `);

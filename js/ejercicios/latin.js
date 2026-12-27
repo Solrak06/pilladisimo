@@ -39,6 +39,7 @@ s: *Sapiens, sapientis*, también tercera: *sapientes*.
 s: Con *bonus* sería *homines bonos*: mismo caso, distinto final.
 clave: El adjetivo copia caso, número y género, no las letras.
 caza: Este y el más alto | *Hic, haec, hoc* quiere decir ((este, esta, esto)). El que está lejos de los dos es [[iste => ille => *Iste* está cerca de quien escucha.]]. De *ille* viene nuestro ((el)). *Altior* quiere decir [[altísimo => más alto => Altísimo es *altissimus*.]]. *Altior quam arbor* es ((más alto que el árbol)). En *nauta bonus*, los finales son distintos porque [[está mal escrito => *nauta* es masculino de la primera => Concuerdan en caso, número y género.]].
+dib: Alto, más alto, altísimo
 
 # verbos-latin
 caso: Tienes tres formas: *amat*, *amabat*, *amabit*.
@@ -58,6 +59,7 @@ s: *-t*: él o ella. Había enviado.
 s: *Missum* da el participio: *missus*, enviado.
 clave: Primero el tema, después el trozo de en medio y al final la persona.
 caza: El verbo ser | *Sum* quiere decir ((soy o estoy)). *Est* es ((es)). *Erat* es [[será => era => Será es *erit*.]]. *Fuit* es ((fue)). *Possum* es [[pongo => puedo => Pongo es *pono*.]]. *Amaverunt* quiere decir [[amaban => amaron => Amaban es *amabant*, con el tema de presente.]].
+dib: Sum, el imprescindible
 
 # pasiva-latina
 caso: *Epistula a puero scribitur.*
@@ -98,6 +100,7 @@ s: Es un ablativo absoluto: después de tomada la ciudad, cuando tomaron la ciud
 s: *Urbe* no hace ningún papel en la frase de *fugerunt*: ni sujeto ni complemento. Por eso va aparte.
 clave: Dos ablativos sueltos, uno de ellos participio: ablativo absoluto.
 caza: Dicen que | En *dicunt Marcum venire*, el sujeto de *venire* es ((*Marcum*)). Está en [[nominativo => acusativo => El sujeto del infinitivo va en acusativo.]]. Se traduce con ((que)): dicen que Marco viene. Con *venisse* sería dicen que Marco [[vendrá => ha venido => Es infinitivo de perfecto. El de futuro es *venturum esse*.]]. Un participio que concuerda con el sujeto es [[absoluto => concertado => El absoluto va por libre, en ablativo.]].
+dib: Dicen que…
 
 # nexos-latinos
 caso: Tres frases: *cum amicis venit*; *cum Caesar venit, omnes tacent*; *cum id audivisset, discessit*.
@@ -171,6 +174,7 @@ s: Ulises es astuto y Aquiles, fuerte. Eneas es, sobre todo, cumplidor.
 s: Augusto quería ese modelo: su familia decía venir de Eneas.
 clave: Con Virgilio el héroe no elige lo que quiere, sino lo que debe.
 caza: Géneros y siglos | La *Eneida* tiene ((doce)) libros. Los seis primeros se parecen a la [[*Ilíada* => *Odisea* => Son viajes. Los seis últimos son guerra, como en la *Ilíada*.]]. El único género que los romanos decían suyo es ((la sátira)). La edad de oro es la de [[Nerón => Augusto => Y Cicerón, un poco antes. Con Nerón estamos en la de plata.]]. El sacerdote que avisa del caballo es ((Laocoonte)).
+dib: Tres siglos de libros
 
 # lirica-latina
 caso: Un anuncio dice: «Vive hoy. Mañana ya se verá».
@@ -231,6 +235,7 @@ s: Resultado: Trajano y Adriano nacieron o venían de Itálica, junto a Sevilla.
 s: El euskera es la única lengua anterior que ha sobrevivido.
 clave: Conquistar lleva doscientos años; romanizar es lo que dura.
 caza: Tres provincias | Con Augusto las provincias fueron Bética, ((Lusitania)) y Tarraconense. La capital de la Lusitania era [[Córdoba => Mérida => Córdoba era la de la Bética.]]. La Tarraconense tenía su capital en ((Tarragona)). La gran rival de Roma en el Mediterráneo fue [[Atenas => Cartago => Con Aníbal.]]. El Imperio alcanzó su mayor tamaño con [[Augusto => Trajano => En 117.]].
+dib: Hispania se hace romana
 
 # sociedad-romana
 caso: Un hombre se llama Marco Tulio Cicerón.

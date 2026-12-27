@@ -125,6 +125,7 @@ s: También vale *suggested that we should go*.
 s: Comprueba: mismo sentido y una sola pieza cambiada.
 clave: Cada verbo de decir trae su propia construcción: apréndela pegada a él.
 caza: Six families | I started playing the piano six years ago: I [[play => have played => Sigue: *present perfect*.]] the piano for six years. People say he is rich: he ((is said to be)) rich. I didn't bring an umbrella, so I got wet: if I ((had brought)) one, I [[wouldn't get => wouldn't have got => Los dos pasados: *third conditional*.]] wet. «Sorry I'm late»: she apologised [[to be => for being => *Apologise for* más -ing.]] late.
+dib: Las seis familias
 
 # relative-modals
 caso: Une: *That's the girl. Her brother plays in our team.*
