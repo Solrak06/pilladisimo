@@ -3,6 +3,104 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# introduccion de historia; como hago una introduccion de historia; como se hace una introduccion de historia; como empezar un tema de historia; como empiezo un tema de historia; introduccion de un tema de historia | contexto-consecuencias
+Tres frases, sin contar todavía el tema:
+1. **Cuándo y dónde**: las fechas de principio y fin.
+2. **De dónde viene**: qué había justo antes.
+3. **Qué vas a contar**: la idea que une todo el tema.
+Ejemplo, para la Segunda República: «La Segunda República se proclamó el 14 de abril de 1931, tras caer la monarquía de Alfonso XIII, señalada por la dictadura de Primo de Rivera. Hasta julio de 1936 intentó modernizar el país con reformas que dividieron a la sociedad».
+Para cerrar, lo mismo al revés: qué cambió y qué vino después.
+? Cómo se comenta un texto histórico ; Resumen de la Segunda República
+# por que cayo primo de rivera; por que cayo la dictadura de primo de rivera; caida de primo de rivera; causas de la caida de primo de rivera; por que dimitio primo de rivera; dimision de primo de rivera; fin de la dictadura de primo de rivera | primo-de-rivera
+Porque se quedó **solo**. En enero de 1930 preguntó a los altos mandos militares si lo apoyaban, la respuesta fue tibia, y dimitió. Lo habían dejado antes:
+- **Intelectuales y estudiantes**, con Unamuno desterrado y las universidades en protesta.
+- **Militares**, sobre todo los artilleros, por el sistema de ascensos.
+- **Republicanos, nacionalistas y sindicatos** prohibidos.
+- **La economía**: la peseta baja y crece la deuda.
+- **El rey**, que quería salvarse. No le sirvió: la República llegó en abril de 1931.
+? Pacto de San Sebastián ; Resumen de la dictadura de Primo de Rivera
+# plan marshall; que fue el plan marshall; el plan marshall; plan marshall y espana; por que no llego el plan marshall a espana; que fue el plan marshall y por que no llego a espana; por que espana no recibio el plan marshall | espana-europa-mundo economia-franquismo
+Dinero de Estados Unidos para **reconstruir Europa occidental** desde 1948, y para frenar al comunismo.
+**España se quedó fuera**: Franco había simpatizado con Hitler y Mussolini, y la ONU lo tenía aislado. El hambre y el racionamiento duraron más aquí.
+La ayuda llegó después y por otro lado: con los **pactos de 1953**, a cambio de bases militares. Es el fondo de la película *Bienvenido, Mister Marshall* (1953).
+? Pactos con Estados Unidos ; Qué es la autarquía
+# iglesia en el franquismo; el papel de la iglesia en el franquismo; papel de la iglesia en el franquismo; la iglesia durante el franquismo; relacion de la iglesia con el franquismo; iglesia y franquismo; nacionalcatolicismo; que es el nacionalcatolicismo | franquismo oposicion-franquismo
+De bendecir la dictadura a separarse de ella.
+1. **En la guerra**: los obispos apoyan a Franco en una carta de 1937 y hablan de **cruzada**.
+2. **Nacionalcatolicismo**: España es católica por ley. La Iglesia controla buena parte de la enseñanza, la censura y la moral, y solo vale el matrimonio religioso para los católicos.
+3. **Concordato de 1953**: la Santa Sede reconoce al régimen, y Franco interviene en la elección de los obispos.
+4. **Desde los sesenta**: tras el **Concilio Vaticano II**, curas obreros y parte de los obispos, con **Tarancón**, se alejan y ayudan a la oposición.
+? Oposición al franquismo ; Etapas del franquismo
+# colectivizaciones; las colectivizaciones; las colectivizaciones en la guerra civil; colectivizaciones en la guerra civil; que fueron las colectivizaciones; revolucion social en la guerra civil; la revolucion social de 1936 | retaguardias guerra-civil
+En la zona republicana, tras el golpe de julio de 1936, obreros y campesinos se hacen con **fábricas, transportes y tierras** y los gestionan ellos.
+- **Dónde**: sobre todo en **Cataluña, Aragón** y Valencia.
+- **Quién**: la **CNT** y parte de la **UGT**. El **POUM** también las defiende.
+- **Quién se opone**: comunistas, republicanos y parte de los socialistas. Para ellos, primero hay que **ganar la guerra**.
+El choque llega a las armas en Barcelona, en **mayo de 1937**, y el gobierno de Negrín va recuperando el control.
+? Resumen de la guerra civil ; Hechos de mayo de 1937
+# brigadas internacionales; las brigadas internacionales; que fueron las brigadas internacionales; brigadistas; quienes eran los brigadistas | guerra-civil fases-guerra
+Voluntarios de unos **cincuenta países** que vinieron a luchar por la República. Fueron más de **35 000** en total, aunque nunca todos a la vez.
+- Los organizó la **Internacional Comunista** desde el otoño de 1936, con base en **Albacete**.
+- Pelearon en la defensa de **Madrid**, el Jarama, Guadalajara, Brunete, Teruel y el **Ebro**.
+- La República los retiró en otoño de **1938**, esperando que Alemania e Italia hicieran lo mismo. No lo hicieron.
+? Ayuda internacional en la guerra civil ; Comité de No Intervención
+# ley de asociaciones de 1964; la ley de asociaciones de 1964; ley de asociaciones | mujeres-movimientos oposicion-franquismo
+Permitía crear **asociaciones** legales, siempre vigiladas y sin nada de política. La oposición la aprovechó: desde finales de los sesenta nacen muchas **asociaciones de vecinos**, que piden agua, colegios o autobuses y acaban pidiendo también democracia.
+? Oposición al franquismo ; El movimiento vecinal
+# platajunta; que es la platajunta; junta democratica; que fue la junta democratica; plataforma de convergencia democratica; plataforma de convergencia; coordinacion democratica | oposicion-franquismo transicion
+La unión de la oposición antes de las elecciones.
+- **Junta Democrática**, 1974: alrededor del **PCE**.
+- **Plataforma de Convergencia Democrática**, 1975: alrededor del **PSOE**.
+- En marzo de **1976** se juntan en **Coordinación Democrática**, la «Platajunta». Piden amnistía, libertades y **ruptura** con la dictadura.
+Al final se llega a un acuerdo con Suárez: una **reforma** desde dentro, pero hasta el fondo.
+? Diferencia entre reforma y ruptura ; Resumen de la transición
+# sindicatos en el franquismo; los sindicatos en el franquismo; sindicato vertical; que es el sindicato vertical; organizacion sindical espanola; sindicalismo en el franquismo | franquismo oposicion-franquismo
+Los sindicatos libres, prohibidos: **UGT** y **CNT** pasan a la clandestinidad.
+- **Sindicato vertical**: el único legal. Metía juntos a **empresarios y trabajadores**, y lo mandaba el régimen. La **huelga** era delito.
+- **Comisiones Obreras** nace a comienzos de los sesenta y usa un truco: presenta a los suyos a las elecciones del sindicato oficial y lo trabaja **desde dentro**.
+- En 1972 detienen a sus dirigentes, juzgados en el **proceso 1001**.
+Los sindicatos vuelven a ser legales en abril de **1977**.
+? Proceso 1001 ; Oposición al franquismo
+# resumen de la restauracion; la restauracion resumen; restauracion borbonica; resumen de la restauracion borbonica; resume la restauracion | restauracion nacionalismos-98
+De 1874 a 1923: calma por arriba y trampas por debajo.
+1. **Vuelven los Borbones**: el golpe de Martínez Campos, en diciembre de 1874, trae a **Alfonso XII**. Cánovas prepara el sistema y la **Constitución de 1876**.
+2. **Turno pacífico**: conservadores, con **Cánovas**, y liberales, con **Sagasta**, se reparten el poder. Primero se elige al gobierno; después se amañan las elecciones, con **caciques** y **pucherazo**.
+3. **Fuera del turno**: republicanos, carlistas, nacionalistas y el movimiento obrero.
+4. **1898**: se pierden Cuba, Puerto Rico y Filipinas. Nace el **regeneracionismo**.
+5. **Alfonso XIII**, desde 1902: Semana Trágica, crisis de 1917 y Annual. En 1923, el golpe de **Primo de Rivera** cierra las Cortes.
+? Causas del desastre del 98 ; Constitución de 1876
+# resumen de la dictadura de primo de rivera; resumen de primo de rivera; primo de rivera resumen; resume la dictadura de primo de rivera | primo-de-rivera
+Siete años, de septiembre de 1923 a enero de 1930, con permiso de Alfonso XIII.
+1. **Por qué**: Annual y sus responsables, huelgas, atentados y miedo de la burguesía.
+2. **Directorio militar**, 1923-1925: cierra las Cortes, censura la prensa y disuelve la Mancomunitat. El desembarco de **Alhucemas**, en 1925, encarrila la guerra de Marruecos.
+3. **Directorio civil**, 1925-1930: obras públicas y monopolios, como el del petróleo.
+4. **Caída**: se le ponen en contra intelectuales, estudiantes, militares y republicanos, y la peseta baja. Dimite en enero de 1930.
+5. **Después**: el rey queda señalado. El **Pacto de San Sebastián** prepara la República, que llega el 14 de abril de 1931.
+? Pacto de San Sebastián ; Resumen de la Segunda República
+# resumen del reinado de fernando vii; reinado de fernando vii; etapas de fernando vii; resume el reinado de fernando vii | fernando-vii
+De 1814 a 1833, un pulso entre absolutismo y liberalismo.
+1. **Sexenio absolutista**, 1814-1820: vuelve de Francia, anula la Constitución de Cádiz y persigue a los liberales.
+2. **Trienio Liberal**, 1820-1823: el pronunciamiento de **Riego** lo obliga a jurarla. Lo acaban los **Cien Mil Hijos de San Luis**.
+3. **Década Ominosa**, 1823-1833: otra vez absoluto, con represión y algunas reformas económicas.
+4. **América**: casi todas las colonias se independizan entre 1810 y 1824.
+5. **Sucesión**: la **Pragmática Sanción** permite reinar a su hija **Isabel**. Su hermano Carlos no lo acepta: de ahí, la primera guerra carlista.
+? Causas de la independencia de América ; Resumen de Isabel II
+# resumen de la guerra de la independencia; guerra de la independencia resumen; resume la guerra de la independencia; fases de la guerra de independencia; etapas de la guerra de la independencia | crisis-antiguo-regimen cadiz-1812
+De mayo de 1808 a 1814, contra Napoleón.
+1. **Origen**: las tropas francesas entran con la excusa de ir a Portugal, y en **Bayona** Carlos IV y Fernando VII ceden la corona, que acaba en **José I**.
+2. **2 de mayo de 1808**: Madrid se levanta. Se forman **juntas**, y en julio se gana en **Bailén**.
+3. **Dominio francés**, 1808-1812: Napoleón viene en persona. **Zaragoza** y **Gerona** aguantan asedios durísimos antes de caer, **Cádiz** no cae y la **guerrilla** no da descanso.
+4. **Victoria**, 1812-1814: Wellington vence en **Arapiles** y **Vitoria**, con Napoleón gastado en Rusia.
+5. **Mientras tanto**, las Cortes de **Cádiz** aprueban la Constitución de 1812.
+? Constitución de 1812 ; Quiénes eran los afrancesados
+# resumen de la revolucion industrial en espana; revolucion industrial en espana; la revolucion industrial en espana; industrializacion en espana; la industrializacion en espana; retraso de la industrializacion en espana | industria economia-sociedad-xix
+Llegó **tarde** y a **pocas zonas**.
+- **Textil**: Cataluña, con algodón y máquinas de vapor.
+- **Hierro**: primero Málaga, luego Asturias y, desde finales de siglo, **Vizcaya**, que vende mineral a Gran Bretaña y vuelve con carbón.
+- **Ferrocarril**: la ley de **1855** lo dispara, con capital y material extranjeros.
+- **Minas**: la ley de 1868 las abre a compañías de fuera, como en Riotinto.
+**Por qué se retrasa**: campo pobre que compra poco, poco carbón y caro, malos transportes, falta de capital y guerras.
+? Consecuencias de las desamortizaciones ; El ferrocarril en España
 # por que invadio napoleon españa; por que invade napoleon españa; por que entro napoleon en españa; causas de la invasion francesa; tratado de fontainebleau | crisis-antiguo-regimen
 Napoleón quería cerrar el continente al comercio británico, y **Portugal** no obedecía.
 1. **1807**: el Tratado de Fontainebleau deja pasar por España a las tropas francesas, camino de Portugal.
@@ -383,7 +481,7 @@ Pactada entre partidos muy distintos y aprobada en referéndum el **6 de diciemb
 - **Foral**: el País Vasco y Navarra temen perder sus fueros.
 - **Religiosa y campesina**: la Iglesia y muchos campesinos ven en el liberalismo una amenaza.
 Lema carlista: «Dios, Patria, Rey y Fueros».
-# ayuda internacional en la guerra civil; ayuda extranjera en la guerra civil; intervencion extranjera en la guerra civil; dimension internacional de la guerra civil; paises que intervinieron en la guerra civil; que paises ayudaron en la guerra civil; brigadas internacionales; comite de no intervencion | guerra-civil
+# ayuda internacional en la guerra civil; ayuda extranjera en la guerra civil; intervencion extranjera en la guerra civil; dimension internacional de la guerra civil; paises que intervinieron en la guerra civil; que paises ayudaron en la guerra civil; comite de no intervencion | guerra-civil
 | Bando | Quién ayuda | Con qué |
 | Sublevados | Alemania | La **Legión Cóndor**, su aviación |
 | | Italia | Decenas de miles de soldados y aviones |
@@ -622,7 +720,7 @@ Francia y Reino Unido optaron por la no intervención.
 2. **1951-1959, apertura al exterior.** En 1953, Concordato con la Santa Sede y pactos con Estados Unidos. En 1955, entrada en la ONU.
 3. **1959-1973, desarrollismo.** El Plan de Estabilización de 1959 abre la economía. Industria, turismo y emigración a Europa. La Ley Orgánica es de 1967.
 4. **1973-1975, crisis final.** ETA mata a Carrero Blanco, llega la crisis del petróleo y crece la oposición. Franco muere el 20 de noviembre de 1975.
-# etapas de la segunda republica; fases de la segunda republica; bienios de la republica; resumen de la segunda republica | segunda-republica reformas-republica bienio-frente-popular
+# etapas de la segunda republica; fases de la segunda republica; bienios de la republica; resumen de la segunda republica; resumen de la republica; resume la republica; la segunda republica resumen | segunda-republica reformas-republica bienio-frente-popular
 1. **Gobierno provisional, abril a diciembre de 1931.** Elecciones a Cortes y Constitución de 1931.
 2. **Bienio reformista, 1931-1933.** Azaña: reforma agraria, militar, educativa y laboral, y Estatuto de Cataluña de 1932.
 3. **Bienio radical-cedista, 1933-1936.** Lerroux y la CEDA frenan las reformas. En octubre de 1934, revolución en Asturias y proclamación en Cataluña.
@@ -981,6 +1079,44 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# que relativo o que conjuncion; como saber si un que es relativo; como se si un que es relativo; cuando es relativo un que; diferencia entre que relativo y que conjuncion; como saber si que es relativo o conjuncion; como diferencio el que relativo del que conjuncion; diferencia entre el que relativo y el que conjuncion; diferencia entre pronombre relativo y conjuncion | relativas compuesta
+Prueba a cambiarlo por **el cual, la cual, los cuales…**
+| | Relativo | Conjunción |
+| Se cambia por *el cual* | **Sí** | No |
+| Tiene un nombre delante, su antecedente | Sí | No, o es casualidad |
+| Función dentro de su oración | Sujeto, CD… | Ninguna: solo une |
+| Tipo de subordinada | **Adjetiva** | **Sustantiva** |
+| Ejemplo | «El libro **que** leo» = «el libro el cual leo» | «Creo **que** lloverá» |
+Cuidado con «la idea **que** tuviste» y «la idea **de que** vengas»: la primera es relativa; la segunda, no.
+? Oración adjetiva ; Valores de «que»
+# sinonimos; que son los sinonimos; que es un sinonimo; que son los antonimos; que es un antonimo; antonimos; diferencia entre sinonimos y antonimos; sinonimia; antonimia; que es la sinonimia; que es la antonimia | lexico
+- **Sinónimos**: palabras distintas que significan lo mismo, o casi: *empezar* y *comenzar*.
+- **Antónimos**: significan lo contrario: *alto* y *bajo*.
+- **Contextuales**: solo se parecen, o se oponen, en ese texto. Si alguien escribe «no quiero limosna, quiero justicia», ahí *limosna* y *justicia* funcionan como contrarios.
+En un comentario, sirven para explicar la **cohesión**: con ellos el autor repite la idea sin repetir la palabra.
+? Sinónimos contextuales ; Mecanismos de cohesión
+# para que sirve la sintaxis; para que sirve analizar oraciones; por que se estudia sintaxis; utilidad de la sintaxis | sintaxis
+Para ver **quién hace qué** en una frase, aunque sea larga o esté desordenada.
+- **Al leer**: encuentras el verbo principal y sabes qué es lo importante y qué es un añadido.
+- **Al escribir**: evitas errores de concordancia, frases sin verbo y comas entre sujeto y verbo.
+- **Con otras lenguas**: en inglés, alemán o latín hace falta saber qué es sujeto y qué es complemento.
+- **En el examen**: es una pregunta fija de Lengua.
+? Cómo se analiza una oración ; Diferencia entre complemento directo e indirecto
+# por que se llama generacion del 98; por que se llama asi la generacion del 98; de donde viene el nombre de generacion del 98 | lit-98-27
+Por **1898**, el año en que España perdió Cuba, Puerto Rico y Filipinas. A Unamuno, Baroja, Azorín o Machado los une la pregunta por lo que le pasa a España. El nombre lo hizo popular **Azorín** en unos artículos de 1913.
+? Características de la generación del 98 ; Diferencia entre modernismo y generación del 98
+# hiperbaton; que es un hiperbaton; ejemplo de hiperbaton; hiperbaton ejemplo; ejemplos de hiperbaton | comentario-texto
+Cambiar el orden normal de las palabras. Sirve para destacar una, o para que salgan la rima y la medida.
+- Garcilaso: «Escrito está en mi alma vuestro gesto». En orden: «Vuestro gesto está escrito en mi alma».
+- Bécquer: «Del salón en el ángulo oscuro… veíase el arpa». En orden: «El arpa se veía en el ángulo oscuro del salón».
+? Qué es un encabalgamiento ; Figuras literarias
+# oracion adjetiva; que es una oracion adjetiva; oraciones adjetivas; oracion subordinada adjetiva; oraciones de relativo; subordinada de relativo | relativas
+Una oración que hace de **adjetivo**: dice algo de un nombre, el **antecedente**. La une un relativo: *que, quien, cuyo, donde…*
+- «El libro **que me dejaste** es largo» = «el libro prestado».
+- **Especificativa**, sin comas: elige de cuáles se habla. «Los alumnos que estudiaron aprobaron»: solo esos.
+- **Explicativa**, entre comas: añade algo de todos. «Los alumnos, que estudiaron, aprobaron».
+El relativo tiene también su función **dentro** de la subordinada: aquí, *que* es complemento directo de *dejaste*.
+? Cómo saber si un «que» es relativo ; Diferencia entre especificativa y explicativa
 # variedades del espanol; variedades del castellano; dialectos del espanol; dialectos del castellano; variedades de la lengua espanola; variedades geograficas del espanol; variedades dialectales; variedades septentrionales y meridionales; espanol de america; rasgos del espanol de america | variedades acentos
 | Variedad | Dónde | Rasgos |
 | **Del norte** | Castilla y León, Cantabria, La Rioja, Aragón | Distingue s y z; *le* y *la* mal usados en parte de la zona |
@@ -2089,6 +2225,246 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# resumen de platon; platon resumen; filosofia de platon; pensamiento de platon; resumen de la filosofia de platon; que decia platon; que pensaba platon; ideas principales de platon | platon alma-ciudad
+Platón (h. 427-347 a. C.), discípulo de Sócrates, contesta a los sofistas: sí hay verdades iguales para todos.
+1. **Realidad**: hay dos mundos. El **sensible**, que cambia, copia al de las **Ideas**, perfectas y eternas. Arriba del todo, la Idea de **Bien**.
+2. **Conocimiento**: los sentidos solo dan **opinión**; la razón da **ciencia**. Aprender es **recordar** lo que el alma ya vio.
+3. **Ser humano**: un alma inmortal encerrada en un cuerpo. Tiene tres partes: **razón, ánimo y deseo**.
+4. **Ética**: es justa el alma en la que cada parte cumple su papel y manda la razón.
+5. **Política**: igual en la ciudad. Productores, guardianes y **gobernantes filósofos**.
+? Teoría de las Ideas ; Mito de la caverna ; Diferencia entre Platón y Aristóteles
+# resumen de aristoteles; aristoteles resumen; filosofia de aristoteles; pensamiento de aristoteles; resumen de la filosofia de aristoteles; que decia aristoteles; que pensaba aristoteles; ideas principales de aristoteles | aristoteles etica-aristoteles
+Aristóteles (384-322 a. C.) estudia veinte años con Platón y le lleva la contraria: lo real son **las cosas**, no unas Ideas aparte.
+1. **Realidad**: cada cosa es una **sustancia**, hecha de **materia y forma**. Cambiar es pasar de la **potencia al acto**.
+2. **Conocimiento**: empieza en los sentidos. El entendimiento **abstrae** lo que muchas cosas tienen en común.
+3. **Causas**: explicar algo es decir de qué está hecho, qué es, quién lo hizo y **para qué**.
+4. **Ética**: el fin de la vida es la **felicidad**. Se llega con la **virtud**, un hábito en el punto medio entre dos excesos.
+5. **Política**: somos animales sociales. Es bueno el gobierno que busca el bien de todos.
+? Causas según Aristóteles ; Ética de Aristóteles ; Diferencia entre Platón y Aristóteles
+# resumen de san agustin; resumen de agustin de hipona; san agustin resumen; filosofia de san agustin; pensamiento de san agustin; que decia san agustin; ideas principales de san agustin; resumen de agustin | medieval
+Agustín de Hipona (354-430) une el **cristianismo** con Platón.
+1. **Fe y razón**: se ayudan. «Cree para entender y entiende para creer».
+2. **Conocimiento**: la verdad no está fuera, sino **dentro** del alma, y Dios la **ilumina**.
+3. **Realidad**: las Ideas de Platón pasan a la mente de Dios, que crea el mundo de la nada.
+4. **El mal**: no es una cosa, sino **falta de bien**. Lo trae el ser humano al usar mal su **libertad**.
+5. **Política**: dos ciudades mezcladas en la historia, la de Dios y la terrenal.
+? El problema del mal en San Agustín ; Diferencia entre San Agustín y Santo Tomás
+# resumen de tomas de aquino; resumen de santo tomas; santo tomas resumen; filosofia de santo tomas; filosofia de tomas de aquino; pensamiento de santo tomas; pensamiento de tomas de aquino; que decia santo tomas; ideas principales de santo tomas; ideas principales de tomas de aquino | tomas-aquino ley-navaja
+Tomás de Aquino (1225-1274) une el cristianismo con **Aristóteles**.
+1. **Fe y razón**: dos caminos distintos que no pueden contradecirse, porque los dos vienen de Dios. Algunas verdades, como que Dios existe, se alcanzan por los dos.
+2. **Dios**: su existencia se demuestra desde lo que vemos, con las **cinco vías**.
+3. **Realidad**: las criaturas tienen **esencia** y reciben la **existencia**. Solo en Dios son lo mismo.
+4. **Conocimiento**: parte de los sentidos y abstrae, como en Aristóteles.
+5. **Ética y política**: la **ley natural**, que la razón descubre, manda hacer el bien y evitar el mal. Una ley injusta no obliga en conciencia.
+? Cinco vías de Tomás de Aquino ; Fe y razón en la Edad Media
+# resumen de descartes; descartes resumen; filosofia de descartes; pensamiento de descartes; resumen de la filosofia de descartes; que decia descartes; que pensaba descartes; ideas principales de descartes | descartes mente-cuerpo
+Descartes (1596-1650) busca un saber tan seguro como las matemáticas. Es el padre del **racionalismo**.
+1. **Método**: evidencia, análisis, síntesis y repaso.
+2. **Duda**: rechaza todo lo que pueda ser falso, desde los sentidos hasta las matemáticas, si un genio maligno me engañara.
+3. **Primera verdad**: mientras dudo, pienso; «**pienso, luego existo**».
+4. **Dios**: tengo la idea de un ser perfecto, y solo él pudo ponerla en mí. Como no engaña, puedo fiarme de lo que veo **claro y distinto**.
+5. **Realidad**: tres sustancias. **Dios**, el **pensamiento** y la **extensión**. En el ser humano se juntan mente y cuerpo, y explicar cómo es su gran problema.
+? El genio maligno ; Diferencia entre Descartes y Hume ; Dios en Descartes
+# resumen de hume; hume resumen; filosofia de hume; pensamiento de hume; resumen de la filosofia de hume; que decia hume; que pensaba hume; ideas principales de hume | hume causa-yo-moral
+Hume (1711-1776) lleva el **empirismo** hasta el final: todo lo que sabemos viene de la experiencia.
+1. **Impresiones e ideas**: lo que siento ahora y su copia más débil en la memoria. Una idea sin impresión detrás no vale.
+2. **Causa**: veo que una cosa sigue a otra, nunca que tenga que seguirla. Espero que se repita por **costumbre**.
+3. **Yo**: por dentro solo encuentro percepciones que pasan. No hay impresión de un yo que dure.
+4. **Dios**: tampoco hay impresión de él. No se puede demostrar.
+5. **Moral**: bueno y malo no los dice la razón, sino un **sentimiento**. De lo que **es** no se saca lo que **debe ser**.
+? Causa en Hume ; Diferencia entre Hume y Kant ; Diferencia entre racionalismo y empirismo
+# resumen de locke; locke resumen; filosofia de locke; pensamiento de locke; que decia locke; ideas principales de locke | politica-moderna hume
+Locke (1632-1704), empirista y padre del **liberalismo**.
+1. **Conocimiento**: la mente nace como una **hoja en blanco**. No hay ideas innatas: todo entra por la experiencia.
+2. **Estado de naturaleza**: hay ley natural y derechos, a la **vida, la libertad y la propiedad**, pero falta un juez.
+3. **Contrato**: se pacta un gobierno para **proteger** esos derechos, no para darlos.
+4. **Límites**: el poder se reparte, y si el gobernante no cumple, el pueblo puede **rebelarse**.
+? Diferencia entre Hobbes, Locke y Rousseau ; Política de Locke
+# resumen de hobbes; hobbes resumen; filosofia de hobbes; pensamiento de hobbes; que decia hobbes; ideas principales de hobbes | politica-moderna
+Hobbes (1588-1679) escribe en plena guerra civil inglesa, y eso marca su idea.
+1. **Ser humano**: busca lo que le conviene y teme la muerte.
+2. **Estado de naturaleza**: sin nadie que mande, **guerra de todos contra todos**. «El hombre es un lobo para el hombre».
+3. **Contrato**: todos ceden su poder a la vez a un soberano, el **Leviatán**, a cambio de **seguridad**.
+4. **Poder**: tiene que ser **absoluto**. Partirlo sería volver a la guerra. Solo se le puede desobedecer si no protege la vida.
+? Diferencia entre Hobbes, Locke y Rousseau ; Política de Hobbes
+# resumen de rousseau; rousseau resumen; filosofia de rousseau; pensamiento de rousseau; que decia rousseau; ideas principales de rousseau | politica-moderna poderes
+Rousseau (1712-1778), ilustrado que desconfía del progreso.
+1. **Ser humano**: por naturaleza es bueno y libre. Lo estropean la **propiedad** y la sociedad desigual.
+2. **Contrato social**: cada uno se entrega a todos, y así no obedece a nadie en particular.
+3. **Voluntad general**: lo que conviene a todos, que no es la suma de lo que quiere cada uno.
+4. **Soberanía**: es del **pueblo**, y no se puede ceder. Ser libre es obedecer la ley que uno mismo se ha dado.
+? Diferencia entre Hobbes, Locke y Rousseau ; Libertad e igualdad en Rousseau
+# resumen de kant; kant resumen; filosofia de kant; pensamiento de kant; resumen de la filosofia de kant; que decia kant; que pensaba kant; ideas principales de kant | kant etica-kant
+Kant (1724-1804) junta racionalismo y empirismo, y pregunta qué puedo saber, qué debo hacer y qué puedo esperar.
+1. **Conocimiento**: los datos entran por los sentidos, y el sujeto los ordena con sus formas: **espacio, tiempo y categorías**. Es el **giro copernicano**.
+2. **Límite**: conocemos el **fenómeno**, lo que se nos aparece. La **cosa en sí** no se puede conocer.
+3. **Metafísica**: del alma, el mundo como un todo y Dios no puede haber ciencia.
+4. **Ética**: formal y autónoma. Obra **por deber**, con el **imperativo categórico**: haz solo lo que puedas querer como ley para todos, y no uses a nadie solo como medio.
+5. **Dios, libertad y alma** vuelven aquí, como **postulados** que la moral necesita.
+? Diferencia entre imperativo hipotético y categórico ; Diferencia entre Hume y Kant ; Dios en Kant
+# resumen de marx; marx resumen; filosofia de marx; pensamiento de marx; resumen de la filosofia de marx; que decia marx; que pensaba marx; ideas principales de marx | marx ideologia
+Marx (1818-1883): los filósofos han interpretado el mundo; se trata de **cambiarlo**.
+1. **Materialismo histórico**: la manera de producir, la **base** económica, condiciona el derecho, la política y las ideas, que son la **superestructura**.
+2. **Lucha de clases**: es el motor de la historia. Hoy, **burguesía** contra **proletariado**.
+3. **Plusvalía**: el trabajador produce más valor del que le pagan, y la diferencia se la queda el dueño.
+4. **Alienación**: lo que hace no es suyo, ni el trabajo tampoco. Acaba siendo una cosa más.
+5. **Ideología**: ideas que hacen pasar por natural el poder de unos. La **revolución** llevaría a una sociedad sin clases.
+? Alienación en Marx ; Diferencia entre Marx y Nietzsche ; Qué es la plusvalía
+# resumen de nietzsche; nietzsche resumen; filosofia de nietzsche; pensamiento de nietzsche; resumen de la filosofia de nietzsche; que decia nietzsche; que pensaba nietzsche; ideas principales de nietzsche | nietzsche superhombre
+Nietzsche (1844-1900) critica toda la cultura occidental por ir **contra la vida**.
+1. **Contra Platón**: inventó otro mundo «verdadero» para despreciar este. Solo hay este, que cambia.
+2. **Moral de esclavos**: el cristianismo llamó buenos a los débiles y malos a los fuertes. Nace del **resentimiento**.
+3. **Dios ha muerto**: ya nadie cree de verdad en lo que sostenía los valores. Llega el **nihilismo**.
+4. **Superhombre**: quien crea valores nuevos y dice sí a la vida. Antes hay que ser camello, león y **niño**.
+5. **Voluntad de poder**, el impulso de crecer, y **eterno retorno**: vive de manera que quisieras repetirlo siempre.
+? Crítica de Nietzsche a la moral ; Transformaciones del espíritu ; Diferencia entre Marx y Nietzsche
+# resumen de ortega; resumen de ortega y gasset; ortega resumen; ortega y gasset resumen; filosofia de ortega; filosofia de ortega y gasset; pensamiento de ortega y gasset; pensamiento de ortega; que decia ortega; que decia ortega y gasset; ideas principales de ortega y gasset | siglo-xx ortega-zambrano
+Ortega y Gasset (1883-1955) busca un camino entre el racionalismo y el puro vivir.
+1. **Realidad**: lo primero no son las cosas ni el yo, sino **mi vida**: el yo con lo que lo rodea. «Yo soy yo y mi circunstancia».
+2. **Perspectiva**: cada uno ve la realidad desde un sitio. Ninguna mirada es falsa, y ninguna es completa.
+3. **Razón vital**: pensar está al servicio de vivir. Como la vida es historia, es también **razón histórica**.
+4. **Ser humano**: no tiene una naturaleza fija; se **hace** eligiendo su proyecto.
+5. **Sociedad**: avisa del **hombre-masa**, que cree tener derecho a todo y no se exige nada.
+? Qué es la razón vital ; Conocimiento en Ortega ; Política de Ortega
+# resumen de hannah arendt; resumen de arendt; hannah arendt resumen; arendt resumen; filosofia de arendt; filosofia de hannah arendt; pensamiento de arendt; pensamiento de hannah arendt; que decia hannah arendt; ideas principales de hannah arendt; ideas principales de arendt | frankfurt-arendt arendt
+Hannah Arendt (1906-1975), judía alemana, huye del nazismo y quiere entender cómo fue posible.
+1. **Totalitarismo**: usa el **terror** y una **ideología** que lo explica todo. Aísla a la gente y hace que sobren personas.
+2. **Banalidad del mal**: Eichmann no era un monstruo. Obedecía **sin pararse a pensar**.
+3. **Vida activa**: **labor**, para seguir vivos; **trabajo**, que fabrica cosas que duran, y **acción**, con los demás.
+4. **Política**: actuar y hablar en un espacio común. Es donde somos **libres**, porque podemos empezar algo nuevo.
+? Banalidad del mal ; Política de Arendt ; Diferencia entre Arendt y Beauvoir
+# resumen de simone de beauvoir; resumen de beauvoir; beauvoir resumen; simone de beauvoir resumen; filosofia de beauvoir; filosofia de simone de beauvoir; pensamiento de simone de beauvoir; que decia simone de beauvoir; ideas principales de simone de beauvoir | libertad-beauvoir
+Simone de Beauvoir (1908-1986), existencialista y feminista.
+1. **Libertad**: no hay una esencia que nos diga qué ser. Cada uno se hace, pero siempre en una **situación** que abre o cierra puertas.
+2. «**No se nace mujer: se llega a serlo**»: lo femenino no lo da la biología, sino la educación y la cultura.
+3. **La Otra**: el hombre se ha puesto como la medida de lo humano, y ella queda definida por él.
+4. **Salida**: trabajo propio, independencia económica y lucha de todas. Ser libre pide querer también la libertad de los demás.
+? Diferencia entre Arendt y Beauvoir ; Ser humano en Beauvoir
+# resumen de sartre; sartre resumen; filosofia de sartre; pensamiento de sartre; que decia sartre; ideas principales de sartre | existencialismo libertad-beauvoir
+Sartre (1905-1980), el existencialista más conocido.
+1. «**La existencia precede a la esencia**»: primero existimos, y luego decidimos qué somos.
+2. **Libertad**: estamos **condenados a ser libres**. No elegir también es elegir.
+3. **Angustia**: elijo solo y respondo de ello, y con cada elección digo cómo creo que debe ser una persona.
+4. **Mala fe**: engañarse diciendo «no tenía más remedio».
+5. **Dios**: no existe, y por eso nadie nos ha pensado de antemano.
+? Ser humano en Sartre ; Ética de Sartre
+# resumen de wittgenstein; wittgenstein resumen; filosofia de wittgenstein; pensamiento de wittgenstein; que decia wittgenstein; ideas principales de wittgenstein | wittgenstein juegos-lenguaje
+Wittgenstein (1889-1951) tuvo dos filosofías, y la segunda corrige a la primera.
+1. **Primera**, el *Tractatus*: el lenguaje es un **dibujo** de los hechos. Solo tiene sentido lo que se puede comprobar; de lo demás, la ética o Dios, «hay que callar».
+2. **Segunda**, las *Investigaciones filosóficas*: el significado de una palabra es su **uso**. Hablamos en muchos **juegos de lenguaje**, cada uno con sus reglas.
+3. **La filosofía** no da teorías: aclara los líos que arma el lenguaje.
+? Diferencia entre primer y segundo Wittgenstein
+# relaciona a platon con la actualidad; platon en la actualidad; platon hoy; actualidad de platon; vigencia de platon; relacion de platon con la actualidad | platon alma-ciudad
+- **La caverna y las pantallas**: las redes enseñan una parte elegida de la realidad. Salir es buscar otras fuentes, aunque moleste.
+- **Quién debe mandar**: ¿los que más saben o los que más votos tienen? Se discute con los comités de expertos y los tecnócratas.
+- **Verdad u opinión**: contra el «todo es relativo» y las noticias falsas.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Mito de la caverna ; Resumen de Platón
+# relaciona a aristoteles con la actualidad; aristoteles en la actualidad; aristoteles hoy; actualidad de aristoteles; vigencia de aristoteles | etica-aristoteles aristoteles
+- **Hábitos**: uno se hace valiente, o constante, practicando. Es lo que dice hoy la psicología de los hábitos.
+- **El punto medio**: ni vivir pegado al móvil ni renunciar a él.
+- **La vida en común**: somos seres sociales, y la soledad es ya un problema de salud pública.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Ética de Aristóteles ; Resumen de Aristóteles
+# relaciona a descartes con la actualidad; descartes en la actualidad; descartes hoy; actualidad de descartes; vigencia de descartes | descartes mente-cuerpo
+- **Dudar antes de creer**: comprobar una noticia es aplicar su primera regla.
+- **Mente y cuerpo**: ¿puede pensar una máquina? ¿Es la mente solo el cerebro? El problema que él abrió sigue en la inteligencia artificial y la neurociencia.
+- **¿Y si todo fuera falso?**: el genio maligno es hoy la película *Matrix* o un vídeo falsificado.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? El genio maligno ; Resumen de Descartes
+# relaciona a hume con la actualidad; hume en la actualidad; hume hoy; actualidad de hume; vigencia de hume | hume causa-yo-moral
+- **Causa o coincidencia**: que dos cosas vayan juntas no prueba que una cause la otra. Es lo primero que se mira en un estudio médico.
+- **Predecir por costumbre**: una inteligencia artificial también espera que lo próximo se parezca a lo que ya ha visto.
+- **Emociones y moral**: muchas veces sentimos que algo está mal antes de saber explicarlo.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Causa en Hume ; Resumen de Hume
+# relaciona a kant con la actualidad; kant en la actualidad; kant hoy; actualidad de kant; vigencia de kant | etica-kant ilustracion-feminismo
+- **Dignidad**: las personas no son medios. Es la base de los derechos humanos y de la bioética: nadie participa en un ensayo clínico sin su permiso.
+- **Pensar por uno mismo**: «atrévete a saber» frente a dejar que decida por ti un algoritmo.
+- **Paz perpetua**: su federación de Estados libres recuerda a la ONU y a la Unión Europea.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Resumen de Kant ; Diferencia entre imperativo hipotético y categórico
+# relaciona a marx con la actualidad; marx en la actualidad; marx hoy; actualidad de marx; vigencia de marx | marx ideologia
+- **Trabajo**: repartidores que dependen de una aplicación, contratos cortos, trabajadores pobres.
+- **Alienación**: trabajos en los que no decides nada de lo que haces.
+- **Ideología**: anuncios y redes que presentan como natural una forma de vivir.
+- **En contra**: muchos países tienen hoy sindicatos, sanidad y pensiones, y la revolución que esperaba no llegó donde él decía.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Resumen de Marx ; Alienación en Marx
+# relaciona a nietzsche con la actualidad; nietzsche en la actualidad; nietzsche hoy; actualidad de nietzsche; vigencia de nietzsche | nietzsche superhombre
+- **Nihilismo**: nada parece importar del todo, y se tapa con consumo y distracciones.
+- **Rebaño**: hacer lo que hacen todos, ahora contando los «me gusta».
+- **Crear valores propios**: elegir cómo vivir cuando ya no lo dicta la tradición.
+- **Cuidado**: el nazismo usó sus textos, manipulados. Él despreciaba el nacionalismo y el antisemitismo.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Resumen de Nietzsche ; Transformaciones del espíritu
+# relaciona a ortega con la actualidad; ortega en la actualidad; ortega hoy; actualidad de ortega; vigencia de ortega; relaciona a ortega y gasset con la actualidad | siglo-xx ortega-zambrano
+- **Hombre-masa**: opinar de todo sin haberlo estudiado, algo que las redes ponen fácil.
+- **Perspectiva**: un conflicto se entiende mejor con las miradas de todas las partes, y eso no quiere decir que todo valga.
+- **Circunstancia**: no elegimos dónde nacemos, pero sí qué hacemos con ello.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Resumen de Ortega ; Qué es la razón vital
+# relaciona a arendt con la actualidad; arendt en la actualidad; arendt hoy; actualidad de arendt; vigencia de arendt; relaciona a hannah arendt con la actualidad | arendt frankfurt-arendt
+- **Obedecer sin pensar**: funcionarios o empleados que cumplen órdenes injustas «porque es su trabajo».
+- **Refugiados**: quien pierde su país pierde también el derecho a tener derechos. Ella fue apátrida.
+- **Mentira en política**: si se miente tanto que ya nadie cree nada, es más fácil manipular.
+Escríbelo así: la idea del autor, un caso concreto de hoy y en qué se parecen o se diferencian.
+? Resumen de Hannah Arendt ; Banalidad del mal
+# relaciona a aristoteles con otro autor; aristoteles y otro autor; comparar a aristoteles con otro autor; relacion de aristoteles con otros autores; aristoteles y otro filosofo | aristoteles tomas-aquino
+| Con | Parecido o distinto |
+| **Platón** | Los dos buscan lo que no cambia. Para Platón está en otro mundo; para Aristóteles, **en las cosas** |
+| **Tomás de Aquino** | Toma de él la materia y la forma, el acto y la potencia, y les añade un Dios creador |
+| **Kant** | Aristóteles pregunta cómo ser feliz; Kant, cuál es mi deber |
+| **Epicuro** | Los dos buscan la felicidad: uno en la virtud y otro en el placer tranquilo |
+? Diferencia entre Platón y Aristóteles ; Diferencia entre la ética de Kant y la de Aristóteles
+# relaciona a descartes con otro autor; descartes y otro autor; comparar a descartes con otro autor; relacion de descartes con otros autores; descartes y otro filosofo | descartes hume
+| Con | Parecido o distinto |
+| **Platón** | Los dos se fían de la razón y no de los sentidos, y separan alma y cuerpo |
+| **Hume** | Para Descartes hay ideas innatas; para Hume, todo viene de la experiencia |
+| **Tomás de Aquino** | Los dos prueban a Dios: Tomás desde el mundo, Descartes **desde la idea** que tengo de él |
+| **Kant** | Le da la razón en que el sujeto cuenta, y le quita la ciencia sobre el alma y Dios |
+? En qué se parecen Platón y Descartes ; Diferencia entre Descartes y Hume
+# relaciona a hume con otro autor; hume y otro autor; comparar a hume con otro autor; relacion de hume con otros autores; hume y otro filosofo | hume kant
+| Con | Parecido o distinto |
+| **Descartes** | Contrarios: razón e ideas innatas frente a experiencia |
+| **Kant** | Dice que Hume lo despertó de su «sueño dogmático». Le contesta que la causa la pone el sujeto, y por eso es necesaria |
+| **Aristóteles** | Los dos empiezan en los sentidos, pero Aristóteles sí cree que se conocen las causas |
+| **Nietzsche** | Los dos sacan la moral de fuera de la razón: del sentimiento o de la vida |
+? Diferencia entre Hume y Kant ; Diferencia entre racionalismo y empirismo
+# relaciona a kant con otro autor; kant y otro autor; comparar a kant con otro autor; relacion de kant con otros autores; kant y otro filosofo | kant etica-kant
+| Con | Parecido o distinto |
+| **Hume** | Le da la razón en que todo empieza en la experiencia, y le contesta que no todo sale de ella |
+| **Descartes** | Los dos ponen al sujeto en el centro. Kant niega que se pueda demostrar a Dios |
+| **Aristóteles** | Ética del deber frente a ética de la felicidad |
+| **Nietzsche** | Kant da una ley moral igual para todos; Nietzsche cree que cada uno debe crear sus valores |
+? Diferencia entre Hume y Kant ; Diferencia entre la ética de Kant y la de Aristóteles
+# relaciona a marx con otro autor; marx y otro autor; comparar a marx con otro autor; relacion de marx con otros autores; marx y otro filosofo | marx ideologia
+| Con | Parecido o distinto |
+| **Hegel** | Le toma la **dialéctica**, y le da la vuelta: no mueven la historia las ideas, sino la economía |
+| **Nietzsche** | Los dos sospechan de la moral y la religión. Marx quiere igualdad; Nietzsche la ve como cosa de débiles |
+| **Rousseau** | Los dos culpan a la propiedad de la desigualdad |
+| **Platón** | Los dos imaginan una sociedad justa, y en los dos hay grupos sin propiedad: los guardianes o todos |
+? Diferencia entre Marx y Nietzsche ; Resumen de Marx
+# relaciona a nietzsche con otro autor; nietzsche y otro autor; comparar a nietzsche con otro autor; relacion de nietzsche con otros autores; nietzsche y otro filosofo | nietzsche marx
+| Con | Parecido o distinto |
+| **Platón** | Su gran rival: inventó otro mundo para despreciar este |
+| **Marx** | Los dos ven la religión como un engaño. Marx mira la economía; Nietzsche, la vida |
+| **Kant** | Contra una ley moral igual para todos |
+| **Ortega** | Los dos parten de la vida. Ortega no renuncia a la razón: la pone a su servicio |
+? Qué diría Nietzsche de Platón ; Diferencia entre Marx y Nietzsche
+# relaciona a ortega con otro autor; ortega y otro autor; comparar a ortega con otro autor; relacion de ortega con otros autores; ortega y otro filosofo; relaciona a ortega y gasset con otro autor | siglo-xx nietzsche
+| Con | Parecido o distinto |
+| **Descartes** | Él parte del yo que piensa; Ortega, del yo **con su circunstancia** |
+| **Nietzsche** | Los dos parten de la vida y de la perspectiva. Ortega no renuncia a la razón ni a la verdad |
+| **Kant** | Estudió en Alemania con sus seguidores. Después le reprocha una razón sin vida ni historia |
+| **María Zambrano** | Su discípula: a la razón vital le añade la poesía, la **razón poética** |
+? Resumen de Ortega ; Qué es la razón poética
+# john rawls; rawls; teoria de la justicia de rawls; justicia segun rawls; la justicia segun rawls; velo de ignorancia; que es el velo de ignorancia; posicion original | politica-moderna
+John Rawls (1921-2002) pone al día la idea del **contrato social** en *Teoría de la justicia* (1971).
+1. Imagina que hay que elegir las reglas de la sociedad sin saber si vas a ser rico o pobre, sano o enfermo. Es el **velo de ignorancia**.
+2. Así, dice, elegiríamos dos principios: las **mismas libertades** para todos, y desigualdades solo si hay **igualdad de oportunidades** y mejoran a **quienes están peor**.
+No es de los autores que se preguntan en Madrid, pero sirve para relacionar a Hobbes, Locke, Rousseau o Kant con hoy.
+? Diferencia entre Hobbes, Locke y Rousseau
 # relacion entre fe y razon; fe y razon; fe y razon en tomas de aquino; fe y razon en santo tomas; fe y razon en san agustin; fe y razon en ockham; fe y razon en la edad media; diferencia entre fe y razon | medieval tomas-aquino
 | Autor | Fe y razón |
 | **Agustín**, s. IV-V | Van unidas: cree para entender y entiende para creer. Manda la fe |
@@ -2641,7 +3017,7 @@ Para comparar: Ortega también habla de perspectivas, pero las suma para llegar 
 - La prueba es el **eterno retorno**: querer vivir esta misma vida otra vez, con sus dolores.
 Para comparar: Platón pide dominar el cuerpo; Nietzsche, afirmarlo.
 ? La ética de Nietzsche ; Dios en Nietzsche
-# etica de nietzsche; moral de nietzsche; problema de la etica en nietzsche; problema de la moral en nietzsche; problema de la etica y la moral en nietzsche; etica y moral en nietzsche; virtud de nietzsche | nietzsche superhombre
+# etica de nietzsche; moral de nietzsche; problema de la etica en nietzsche; problema de la moral en nietzsche; problema de la etica y la moral en nietzsche; etica y moral en nietzsche; virtud de nietzsche; critica de nietzsche a la moral; la critica de nietzsche a la moral; critica a la moral en nietzsche; moral de esclavos; moral de senores; moral de senores y esclavos; genealogia de la moral | nietzsche superhombre
 - Su método es la **genealogía**: preguntar quién inventó un valor y para qué.
 - La moral de **señores** llama bueno a lo que hace crecer. La de **esclavos** nace del **resentimiento** y llama malo a ser fuerte.
 - Con el cristianismo, dice, ha ganado la segunda, que niega la vida.
@@ -2835,6 +3211,20 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# diferencia entre velocidad y rapidez; que diferencia hay entre velocidad y rapidez; velocidad y rapidez; rapidez; que es la rapidez | campo-magnetico
+La **velocidad** es un **vector**: dice cuánto y **hacia dónde**. La **rapidez** es solo el cuánto, su módulo.
+Un coche que toma una curva marcando siempre 50 km/h mantiene la rapidez y cambia la velocidad: hay aceleración, la **centrípeta**. Pasa igual con un satélite o con una carga que gira en un campo magnético.
+? Qué es la aceleración centrípeta ; Radio de giro de una carga
+# que es un newton; un newton; unidad de fuerza; en que se mide la fuerza; cuanto es un newton | campo-gravitatorio
+La unidad de **fuerza**: la que hace falta para que 1 kg gane 1 m/s cada segundo. $1\ \text{N}=1\ \text{kg}\cdot\text{m/s}^2$.
+Para hacerte una idea: una manzana de unos 100 g **pesa** más o menos 1 N, y 1 kg, 9,8 N.
+Lleva el nombre de Isaac **Newton** (1643-1727).
+? Diferencia entre masa y peso ; Quién fue Newton
+# por que los planetas no se caen al sol; por que la tierra no se cae al sol; por que los planetas no caen al sol; por que la tierra no cae al sol | orbitas
+Porque van **de lado** muy deprisa. La Tierra, a unos 30 km/s. El Sol tira de ella todo el rato, y ese tirón no la acerca: le **dobla el camino**. La gravedad hace de fuerza centrípeta:
+$$G\frac{Mm}{r^2}=m\frac{v^2}{r}$$
+Si se parase, sí caería.
+? Por qué no se cae la Luna ; Tercera ley de Kepler
 # onda armonica; que es una onda armonica; ondas armonicas; ecuacion de una onda armonica; que es una onda armonica simple | movimiento-ondulatorio
 La onda más sencilla: cada punto del medio vibra con un **movimiento armónico simple**, así que su dibujo es un seno.
 $$y(x,t)=A\,\text{sen}(\omega t-kx+\varphi_0)$$
@@ -3214,6 +3604,34 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# ph del agua; que es el ph del agua; cual es el ph del agua; cuanto es el ph del agua; que ph tiene el agua; ph del agua pura; por que el ph del agua es 7 | acido-base
+**7**, si es pura y está a 25 °C. Unas pocas moléculas se pasan un protón entre ellas y quedan $[\mathrm{H_3O^+}]=[\mathrm{OH^-}]=10^{-7}$ M. Por eso es **neutra**.
+Su producto es siempre $K_w=10^{-14}$ a 25 °C, y de ahí sale $\text{pH}+\text{pOH}=14$. El agua del grifo suele andar entre 6,5 y 9,5, porque lleva sales y gases disueltos.
+? Cómo se calcula el pH ; Diferencia entre ácido fuerte y débil
+# nombrar alcanos; como se nombran los alcanos; como se nombra un alcano; nomenclatura de alcanos; nomenclatura de los alcanos; formulacion de alcanos; nombres de los alcanos; prefijos de los alcanos; met et prop but | organica
+1. Busca la cadena **más larga**: da el nombre, acabado en **-ano**.
+2. **Numérala** por el lado que da los números más bajos a las ramas.
+3. Di las ramas, en orden **alfabético**, con su número y acabadas en **-il**.
+| Carbonos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Prefijo | met | et | prop | but | pent | hex | hept | oct |
+Ejemplo: $\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_3}$ tiene cuatro carbonos seguidos y un metil en el 2: **2-metilbutano**.
+Si me das un nombre, te escribo la fórmula; y al revés, también.
+? Fórmula del 2,3-dimetilpentano ; Grupos funcionales
+# cuantos electrones caben en cada subnivel; cuantos electrones caben en la capa d; cuantos electrones caben en el subnivel d; cuantos electrones caben en los orbitales d; cuantos electrones caben en d; cuantos electrones caben en p; cuantos electrones caben en f; cuantos electrones caben en s; cuantos orbitales d hay; electrones por subnivel; capacidad de los orbitales | configuracion
+| Subnivel | Orbitales | Electrones |
+| s | 1 | **2** |
+| p | 3 | **6** |
+| d | 5 | **10** |
+| f | 7 | **14** |
+En cada orbital caben 2, con espines contrarios. En el nivel $n$ caben en total $2n^2$.
+? Configuración electrónica del hierro ; Qué son los números cuánticos
+# excepciones de la configuracion electronica; excepcion del cobre; por que el cobre es excepcion; por que el cobre es una excepcion; por que el cromo es una excepcion; excepcion del cromo; excepciones del cromo y el cobre; configuracion del cromo y el cobre; por que el cobre no sigue la regla; excepciones al diagrama de moeller | configuracion
+Porque un subnivel d **medio lleno** o **lleno** es más estable, y un electrón del 4s se pasa al 3d.
+| Elemento | Lo que esperas | Lo que hay |
+| Cromo, Z = 24 | $[\mathrm{Ar}]\,4s^2\,3d^4$ | $[\mathrm{Ar}]\,4s^1\,3d^5$ |
+| Cobre, Z = 29 | $[\mathrm{Ar}]\,4s^2\,3d^9$ | $[\mathrm{Ar}]\,4s^1\,3d^{10}$ |
+Les pasa lo mismo al molibdeno, la plata y el oro, que están debajo.
+? Configuración electrónica del cobre
 # por que el nacl conduce fundido y no solido; por que el nacl conduce fundido; por que una sal conduce fundida; por que la sal disuelta conduce la electricidad; cuando conduce un compuesto ionico | fuerzas-solidos
 Para conducir hacen falta **cargas que se puedan mover**.
 - **Sólido**: los iones están fijos en la red. No conduce.
@@ -3597,6 +4015,79 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# quien descubrio el adn; quien descubrio la estructura del adn; quien descubrio la doble helice; descubrimiento del adn; descubrimiento de la estructura del adn; historia del adn; watson y crick | genetica-molecular
+Depende de qué parte:
+- **Friedrich Miescher**, 1869: lo saca del núcleo de unos glóbulos blancos. Lo llama «nucleína».
+- **Avery, MacLeod y McCarty**, 1944: es el ADN, y no las proteínas, el que lleva la herencia.
+- **Chargaff**: hay tanta A como T, y tanta G como C.
+- **Rosalind Franklin**, 1952: con rayos X consigue la imagen que delata una hélice.
+- **Watson y Crick**, 1953: proponen la **doble hélice**, con aquella imagen que vieron sin que ella lo supiera. Reciben el Nobel en 1962 con Wilkins; Franklin había muerto en 1958.
+? Estructura del ADN ; Reglas de Chargaff
+# cuantos cromosomas tiene un ovulo; cuantos cromosomas tiene un espermatozoide; cromosomas de un gameto; cuantos cromosomas tiene un gameto; cuantos cromosomas tiene una celula humana; cuantos cromosomas tenemos | meiosis division
+| Célula humana | Cromosomas |
+| Casi todas (piel, músculo…) | **46**: 23 parejas, 2n |
+| Óvulo o espermatozoide | **23**: uno de cada pareja, n |
+| Cigoto | 23 + 23 = **46** |
+La **meiosis** los reduce a la mitad para que al juntarse vuelvan a ser 46. El óvulo lleva siempre un X; el espermatozoide, un X o un Y.
+? Diferencia entre mitosis y meiosis ; Qué es un cariotipo
+# de que esta hecha la membrana; de que esta hecha la membrana plasmatica; de que esta formada la membrana; composicion de la membrana; composicion de la membrana plasmatica; componentes de la membrana; estructura de la membrana plasmatica | membrana
+- **Fosfolípidos**, en doble capa: las cabezas, que quieren agua, hacia fuera; las colas, hacia dentro.
+- **Proteínas**: unas la cruzan enteras y hacen de puerta, bomba o receptor; otras van pegadas a un lado.
+- **Colesterol**, en las células animales: ni muy fluida ni muy rígida.
+- **Azúcares**, por la cara de fuera: el **glucocálix**, con el que se reconocen las células.
+Todo eso se mueve: es el modelo del **mosaico fluido**, de Singer y Nicolson (1972).
+? Tipos de transporte a través de la membrana
+# que es mas grande un atomo o una celula; tamano de una celula; cuanto mide una celula; cuanto mide un atomo; que es mas grande una celula o un atomo; que es mas grande un virus o una bacteria; cuanto mide un virus; cuanto mide una bacteria; tamano de un virus; ordena por tamano atomo molecula virus bacteria celula | celula microbiologia
+De menor a mayor, con tamaños aproximados:
+| Qué | Mide |
+| Átomo | 0,1 nm |
+| Molécula de glucosa | 1 nm |
+| Virus | de 20 a 300 nm |
+| Bacteria | de 1 a 5 µm |
+| Célula animal | de 10 a 30 µm |
+| Óvulo humano | 0,1 mm: casi se ve |
+En un milímetro caben mil micrómetros (µm), y en cada micrómetro, mil nanómetros (nm).
+? Diferencia entre célula procariota y eucariota ; Diferencia entre virus y bacteria
+# que pasa si falta el oxigeno en la celula; que pasa si falta oxigeno; que pasa sin oxigeno; una celula sin oxigeno; que hace una celula sin oxigeno; respiracion sin oxigeno; que pasa en el musculo sin oxigeno | respiracion metabolismo
+Sin oxígeno nadie recoge los electrones al final de la cadena respiratoria. La cadena **se para**, y con ella el ciclo de Krebs.
+1. El NADH se acumula y falta **NAD⁺**.
+2. La célula lo recupera con una **fermentación**: el piruvato pasa a lactato en el músculo, o a etanol y CO₂ en la levadura.
+3. La glucólisis puede seguir, pero solo da **2 ATP** por glucosa, y no unos 30.
+? Diferencia entre respiración y fermentación ; Tipos de fermentación
+# diferencia entre ribosoma 70s y 80s; ribosomas 70s y 80s; ribosoma 70s; ribosoma 80s; ribosomas procariotas y eucariotas; diferencia entre ribosomas procariotas y eucariotas | tipos-celula microbiologia
+| | 70S | 80S |
+| Dónde | Bacterias, mitocondrias y cloroplastos | Citosol y retículo de las eucariotas |
+| Subunidades | 50S y 30S | 60S y 40S |
+| Tamaño | Más pequeño | Más grande |
+La **S** mide lo deprisa que caen al centrifugar, y por eso no se suman. Muchos antibióticos atacan solo los 70S: dañan a la bacteria y no a ti. Que las mitocondrias los tengan 70S apoya la **endosimbiosis**.
+? Pruebas de la endosimbiosis ; Diferencia entre célula procariota y eucariota
+# punto isoelectrico; que es el punto isoelectrico; ph isoelectrico; que es el ph isoelectrico | proteinas
+El **pH** en el que un aminoácido o una proteína tiene **carga total cero**: tantas cargas positivas como negativas.
+- A un pH **más bajo** que ese, gana H⁺ y queda con carga **positiva**.
+- A un pH **más alto**, los pierde y queda con carga **negativa**.
+- Justo en él, las proteínas no se repelen: se juntan y **precipitan** con facilidad.
+Sirve para separarlas con electricidad: en ese pH no se mueven.
+? Propiedades de los aminoácidos ; Qué es la desnaturalización
+# epimero; que es un epimero; epimeros; que son los epimeros; anomero; que es un anomero; anomeros; que son los anomeros; diferencia entre epimero y anomero; enantiomeros de la glucosa; estereoisomeros de la glucosa | glucidos-lipidos
+Son azúcares con la misma fórmula y los átomos colocados de otra manera.
+| Nombre | En qué se diferencian | Ejemplo |
+| **Epímeros** | En la posición de **un solo** OH | Glucosa y galactosa |
+| **Enantiómeros** | En todos: uno es el **espejo** del otro | D-glucosa y L-glucosa |
+| **Anómeros** | En el carbono que se forma **al cerrar el anillo** | α-glucosa y β-glucosa |
+? Enlace glucosídico alfa y beta ; Diferencia entre almidón y celulosa
+# azucares reductores; que es un azucar reductor; el almidon es reductor; la sacarosa es reductora; la glucosa es reductora; la lactosa es reductora; la maltosa es reductora; es reductor el almidon; es reductora la sacarosa; por que la sacarosa no es reductora; que glucidos son reductores; prueba de fehling; poder reductor | glucidos-lipidos
+Un azúcar es **reductor** si le queda libre el carbono del grupo aldehído o cetona.
+| Glúcido | ¿Reductor? |
+| Glucosa, fructosa y los demás monosacáridos | Sí |
+| Maltosa y lactosa | Sí: les queda uno libre |
+| Sacarosa | **No**: el enlace ocupa los dos |
+| Almidón, glucógeno y celulosa | En la práctica, no: un extremo libre por molécula enorme |
+Se ve con la **prueba de Fehling**: con un reductor, el azul pasa a **rojo ladrillo**.
+? Diferencia entre almidón y celulosa ; Qué es la sacarosa
+# cruce dihibrido; que es un cruce dihibrido; que es un dihibrido; dihibridismo; herencia de dos caracteres | herencia-especial
+Un cruce en el que se siguen **dos caracteres a la vez**: por ejemplo, el color y la forma del guisante. Los dos padres son heterocigotos para los dos: **AaBb × AaBb**.
+Cada uno da cuatro gametos: AB, Ab, aB y ab. Si los genes van en cromosomas distintos, los hijos salen en la proporción **9 : 3 : 3 : 1**.
+? Leyes de Mendel ; Cruce AaBb x AaBb
 # por que la meiosis da variabilidad; por que la meiosis produce variabilidad; meiosis y variabilidad; de donde sale la variabilidad genetica; fuentes de variabilidad genetica; causas de la variabilidad genetica; variabilidad genetica; importancia de la meiosis | meiosis mutaciones-evolucion
 Porque ningún gameto sale igual a otro. Hay tres momentos de mezcla:
 1. **Sobrecruzamiento**, en la profase I: los homólogos se cambian trozos.
@@ -4429,6 +4920,12 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# presion atmosferica; que es la presion atmosferica; que es la presion del aire; que son las altas presiones; que son las bajas presiones | conceptos-clima-agua clima
+El peso del aire que tienes encima. A nivel del mar es de unos **1013 hPa**, y baja al subir a una montaña.
+- **Alta presión**, más de 1013: **anticiclón**. El aire baja y trae tiempo estable.
+- **Baja presión**, menos de 1013: **borrasca**. El aire sube, se enfría y trae nubes y lluvia.
+El viento va de las altas a las bajas. En el mapa, las **isobaras** unen puntos con la misma presión: cuanto más juntas, más viento.
+? Diferencia entre anticiclón y borrasca ; Cómo se comenta un mapa del tiempo
 # parques nacionales por comunidades; que parques nacionales hay en*; que parque nacional hay en*; que parque nacional esta en*; en que comunidad esta doñana; donde esta doñana; donde esta el parque nacional*; en que comunidad esta el parque nacional*; en que provincia esta doñana; parque nacional de*; parques nacionales de*; donde esta monfrague; donde esta garajonay; donde esta timanfaya | proteger-medio
 | Comunidad | Parques nacionales |
 | Andalucía | **Doñana** (Huelva y Sevilla), **Sierra Nevada** (Granada y Almería), **Sierra de las Nieves** (Málaga) |
@@ -6123,6 +6620,32 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# inversion en ingles; inversion after never; inversion con never; inversion with negative adverbs; inversion after negative adverbs; never have i; hardly had; not only but also inversion; inversion con adverbios negativos; que es la inversion en ingles | rephrasing
+Si una palabra **negativa** abre la frase, el auxiliar pasa **delante del sujeto**, como en una pregunta. Suena formal.
+| Normal | Con inversión |
+| I have **never** seen it. | **Never have I** seen it. |
+| She **rarely** goes out. | **Rarely does she** go out. |
+| They **not only** won, they broke the record. | **Not only did they** win, but they also broke the record. |
+| We had **hardly** left when it rained. | **Hardly had we** left when it rained. |
+Si no hay auxiliar, se pone *do, does* o *did*, y el verbo vuelve a la forma base.
+? Not only but also ; Question tags
+# sinonimos en ingles; synonyms; sinonimos para el writing; sinonimos para un essay en ingles; sinonimo de important; sinonimo de good en ingles; sinonimo de bad en ingles; sinonimo de big en ingles; sinonimo de think en ingles; sinonimo de say en ingles; sinonimos para no repetir palabras en ingles; vocabulario para no repetir en ingles; como evitar repetir palabras en ingles | writing vocabulary
+Para no repetir siempre la misma en el *writing*:
+| En vez de | Prueba |
+| important | *significant, crucial, essential, key* |
+| good | *positive, beneficial, valuable, excellent* |
+| bad | *negative, harmful, poor, serious* |
+| big | *large, huge, major, considerable* |
+| a lot of | *plenty of, a great deal of, many* |
+| think | *believe, consider, feel, reckon* |
+| say | *state, claim, argue, point out* |
+| get | *obtain, receive, become, achieve* |
+| show | *reveal, demonstrate, indicate* |
+| problem | *issue, difficulty, challenge* |
+| help | *support, assist, encourage* |
+| very + adjetivo | *extremely*, o uno más fuerte: *very tired → exhausted* |
+Cambia solo los que conozcas bien: una palabra sencilla bien usada vale más que una rara mal puesta.
+? Conectores para un essay ; Falsos amigos en inglés
 # cuando se pone -es en tercera persona; cuando se pone es en tercera persona; tercera persona del singular en ingles; tercera persona en ingles; reglas de la tercera persona; s o es en tercera persona; third person singular; plural de los nombres en ingles; reglas del plural en ingles | tenses
 | Acaba en | Añade | Ejemplos |
 | casi todo | -s | *work, works* |
@@ -7277,6 +7800,76 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# ecuacion diferencial; que es una ecuacion diferencial; ecuaciones diferenciales | integrales
+Una ecuación en la que la incógnita es una **función** y aparece su derivada, como $y'=2y$. **No entra en Bachillerato**: es de primero de carrera.
+Lo que sí te piden es más corto: dar $f'(x)$ y un punto por el que pasa la función, integrar y ajustar la constante $C$.
+? Qué es una primitiva
+# factorizar un polinomio; como se factoriza un polinomio; como factorizo un polinomio; factorizar polinomios; factorizar; descomponer un polinomio; descomponer en factores un polinomio; ruffini; como se hace ruffini; regla de ruffini; que es ruffini; raices de un polinomio | funciones limites
+Escribirlo como un producto. Prueba en este orden:
+1. **Factor común**: $x^3-4x=x(x^2-4)$.
+2. **Productos notables**: $x^2-4=(x+2)(x-2)$.
+3. **Segundo grado**: con la fórmula. Si las raíces son 2 y 3, $x^2-5x+6=(x-2)(x-3)$. Si hay un número delante de $x^2$, va también delante del producto.
+4. **Grado 3 o más**: **Ruffini**. Busca una raíz entera entre los divisores del término independiente. En $x^3-6x^2+11x-6$ vale 1, y al dividir entre $x-1$ queda $x^2-5x+6$: sale $(x-1)(x-2)(x-3)$.
+Sirve para límites $\frac00$, para resolver ecuaciones y para integrar fracciones.
+? Productos notables ; Indeterminaciones
+# traza de una matriz; que es la traza; que es la traza de una matriz; traza | matrices
+La suma de los números de la **diagonal principal**. Solo la tienen las matrices **cuadradas**.
+Para $A=\begin{pmatrix}2&5\\1&-3\end{pmatrix}$, la traza es $2+(-3)=-1$.
+En Dibujo Técnico es otra cosa: la **recta** por la que un plano corta al suelo o a la pared.
+? Tipos de matrices
+# producto de dos numeros negativos; cuanto es el producto de dos numeros negativos; menos por menos; por que menos por menos es mas; regla de los signos; ley de signos | funciones
+| Signos | Resultado |
+| + por + | **+** |
+| − por − | **+** |
+| + por − | **−** |
+| − por + | **−** |
+Vale igual para dividir. Por ejemplo, $(-3)\cdot(-4)=12$ y $(-3)\cdot4=-12$. Ojo: al **sumar** no se usa: $-3-4=-7$.
+? Orden de las operaciones ; Productos notables
+# dividir entre cero; que pasa si divido entre cero; se puede dividir entre cero; por que no se puede dividir entre cero; division entre cero; cuanto es un numero entre cero; dividir por cero | limites
+**No se puede.** $6/2=3$ porque $3\cdot2=6$. Para $6/0$ haría falta un número que por 0 diera 6, y no lo hay.
+Lo que sí se mira es el **límite**: si el denominador se acerca a 0 y el numerador no, el cociente crece sin parar, hacia $+\infty$ o $-\infty$. Por eso ahí hay una **asíntota vertical**. Si los dos van a 0, es una indeterminación, $\frac00$, y hay que hacer cuentas.
+? Indeterminaciones ; Cómo se hallan las asíntotas
+# determinante cero; que significa que el determinante sea cero; que significa que un determinante sea cero; que significa que el determinante valga cero; determinante igual a cero; determinante nulo; que pasa si el determinante es cero | determinantes inversa
+Que alguna fila **sobra**: es combinación de las otras. De ahí sale todo lo demás:
+- La matriz **no tiene inversa**.
+- Su **rango** es menor que el tamaño de la matriz.
+- Un sistema con esa matriz no tiene solución **única**: o tiene infinitas, o ninguna.
+- Con tres vectores: están en el **mismo plano**, y el volumen que forman es 0.
+? Cuándo tiene inversa una matriz ; Cómo se discute un sistema
+# derivada cero; que significa que la derivada sea cero; que significa que la derivada valga cero; derivada igual a cero; que pasa si la derivada es cero; que significa f'(x)=0 | monotonia
+Que en ese punto la tangente es **horizontal**: la función ni sube ni baja justo ahí. Puede ser:
+- un **máximo**, si antes subía y después baja;
+- un **mínimo**, si antes bajaba y después sube;
+- **ninguno de los dos**, si sigue igual: en $x^3$, con $x=0$, hay una inflexión.
+Para decidir, mira el signo de $f'$ a los dos lados, o el de $f''$ en el punto: positiva, mínimo; negativa, máximo.
+? Cómo se hallan los máximos y mínimos ; Puntos de inflexión
+# como se si dos rectas se cruzan; como saber si dos rectas se cruzan; cuando se cruzan dos rectas; rectas que se cruzan; como saber si dos rectas se cortan | posiciones
+Coge los vectores directores, $\vec u$ y $\vec v$, y un punto de cada recta, $P$ y $Q$.
+1. **¿Son proporcionales** $\vec u$ y $\vec v$? Si lo son, van en la misma dirección. Mete $P$ en la otra recta: si está, son la **misma**; si no, **paralelas**.
+2. **Si no lo son**, haz el determinante de $\vec u$, $\vec v$ y $\overrightarrow{PQ}$. Si da **0**, se **cortan**. Si no da 0, se **cruzan**: ni se tocan ni son paralelas.
+? Distancia entre dos rectas que se cruzan ; Posiciones relativas de recta y plano
+# rango de a menor que el de la ampliada; que pasa si el rango de a es menor que el de la ampliada; rango de a distinto del de la ampliada; rangos distintos; que pasa si los rangos son distintos; interpretar los rangos | discusion
+Que el sistema **no tiene solución**: es incompatible. Es el teorema de **Rouché-Frobenius**. Con $n$ incógnitas:
+| Rangos | Sistema |
+| $\operatorname{rg}A\neq\operatorname{rg}A^*$ | **Incompatible**: ninguna solución |
+| $\operatorname{rg}A=\operatorname{rg}A^*=n$ | **Compatible determinado**: una |
+| $\operatorname{rg}A=\operatorname{rg}A^*\lt n$ | **Compatible indeterminado**: infinitas, con $n-\operatorname{rg}A$ parámetros |
+? Cómo se discute un sistema ; Qué es un sistema homogéneo
+# grados a radianes; como paso de grados a radianes; pasar de grados a radianes; pasar grados a radianes; radianes a grados; como paso de radianes a grados; pasar de radianes a grados; cuanto es un radian; que es un radian | derivadas
+$180^\circ=\pi$ radianes. Con eso basta:
+- **De grados a radianes**: por $\pi$ y entre 180. $60^\circ=\frac{60\pi}{180}=\frac{\pi}{3}$.
+- **De radianes a grados**: por 180 y entre $\pi$. $\frac{\pi}{4}=45^\circ$.
+| Grados | 30 | 45 | 60 | 90 | 180 | 360 |
+| Radianes | $\pi/6$ | $\pi/4$ | $\pi/3$ | $\pi/2$ | $\pi$ | $2\pi$ |
+Al derivar, integrar o hacer límites, siempre en **radianes**: pon la calculadora en RAD.
+? Cuánto vale el seno de 30
+# como se despeja una exponencial; despejar una exponencial; como se resuelve una ecuacion exponencial; ecuacion exponencial; ecuaciones exponenciales; como quito una exponencial; como se quita el numero e; como despejo el exponente; despejar el exponente; como se despeja un exponente | funciones
+Con el **logaritmo**, que es su contraria.
+1. Deja la exponencial sola: $3e^{2x}=12$ pasa a $e^{2x}=4$.
+2. Toma logaritmos en los dos lados: $2x=\ln4$.
+3. Despeja: $x=\frac{\ln4}{2}\approx0{,}69$.
+Con otra base, igual: si $5^x=20$, entonces $x=\frac{\ln20}{\ln5}\approx1{,}86$. Y al revés, para quitar un logaritmo se usa la exponencial: si $\ln x=3$, $x=e^3$.
+? Propiedades de los logaritmos ; Qué es un logaritmo
 # como se si una funcion es creciente; como se si una funcion crece o decrece; como saber si una funcion es creciente; como saber si una funcion crece; intervalos de crecimiento; como se estudia el crecimiento; como estudiar el crecimiento; crecimiento y decrecimiento; cuando es creciente una funcion; cuando crece una funcion; como se estudia la monotonia | monotonia
 Mirando el **signo de la derivada**: donde $f'$ es positiva, crece; donde es negativa, decrece.
 1. Deriva y resuelve $f'(x)=0$.
@@ -7438,7 +8031,7 @@ Ejemplo: $\left(1+\dfrac{2}{x}\right)^{3x}\to e^{6}$.
 - **Evitable**: hay límite, pero no vale lo mismo que la función o la función no está.
 - **De salto finito**: los límites laterales existen y son distintos.
 - **De salto infinito** (asintótica): alguno se va a infinito.
-# tipos de asintotas; como se calculan las asintotas; asintotas; asintotas de una funcion; como hallo las asintotas de una funcion; como hallar las asintotas; como saco las asintotas; hallar las asintotas de una funcion | limites representacion
+# tipos de asintotas; como se calculan las asintotas; asintotas; asintotas de una funcion; como hallo las asintotas de una funcion; como hallar las asintotas; como saco las asintotas; hallar las asintotas de una funcion; como se hallan las asintotas; como hallar asintotas; como se sacan las asintotas; como encontrar las asintotas; calcular asintotas | limites representacion
 - **Vertical** $x=a$: el límite en $a$ es infinito. Mira dónde se anula el denominador.
 - **Horizontal** $y=L$: el límite en $\pm\infty$ es $L$.
 - **Oblicua** $y=mx+n$: $m=\lim\dfrac{f(x)}{x}$ y $n=\lim\,(f(x)-mx)$. Solo si por ese lado no hay horizontal.

@@ -1274,7 +1274,7 @@ reacción de sustitución | reacciones-organicas | Un átomo o grupo ocupa el si
 esterificación; éster | oxidacion-esteres | Ácido más alcohol dan éster y agua. Es un equilibrio.
 saponificación | oxidacion-esteres | Un éster o una grasa con una base fuerte da la sal del ácido (jabón) y el alcohol.
 polímero; monómero | polimeros | Molécula muy larga hecha al repetir una pequeña, el monómero: el polietileno repite el eteno.
-polimerización por adición; polimerización por condensación | polimeros | Adición: los monómeros se abren y se unen sin perder nada. Condensación: al unirse sueltan una molécula pequeña, como agua.
+polimerización por adición; polimerización por condensación; polímero de adición; polímero de condensación; polímeros de adición; polímeros de condensación | polimeros | Adición: los monómeros se abren y se unen sin perder nada. Condensación: al unirse sueltan una molécula pequeña, como agua.
 isótopo; isótopos | estructura-atomica | **Atómico**, Z: protones; dice qué elemento es. **Másico**, A: protones más neutrones. **Isótopos**: mismo Z y distinto A. **Ion**: átomo que ha ganado o perdido electrones.
 número másico | estructura-atomica | Protones más neutrones. Se escribe A. Los neutrones son A − Z.
 número atómico | estructura-atomica | Cuántos protones tiene el núcleo. Se escribe Z y dice qué elemento es.
@@ -2603,7 +2603,7 @@ croquis; boceto | del-boceto | **Boceto**: la primera idea, rápida y libre. **C
 
 cicloide | tangentes-conicas | La curva que dibuja un punto de una rueda que gira sin resbalar sobre una recta: la huella del reflector de una bici. Si rueda por fuera de otra circunferencia, **epicicloide**; por dentro, **hipocicloide**.
 foco; focos | conicas | Punto fijo que define una cónica. En la elipse, las distancias de cualquier punto a los dos focos suman siempre lo mismo; en la hipérbola, se restan; la parábola tiene uno y una recta, la directriz.
-asíntotas; asíntota | hiperbola-parabola | Las dos rectas que pasan por el centro de la hipérbola y a las que sus ramas se acercan sin tocarlas.
+asíntotas de la hipérbola; asíntotas de una hipérbola | hiperbola-parabola | Las dos rectas que pasan por el centro de la hipérbola y a las que sus ramas se acercan sin tocarlas.
 perpendicular; perpendicularidad | tangencias | Que forma un ángulo recto. En una tangencia, el radio que va al punto de contacto es perpendicular a la recta tangente.
 isométrica | axonometrico | La axonometría con los tres ejes a 120°: las tres caras de un cubo se ven igual y las tres direcciones se reducen lo mismo.
 cajetín; cuadro de rotulación | acotar | El recuadro de una esquina del plano con el título, la escala, la fecha y quién lo ha dibujado.
