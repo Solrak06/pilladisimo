@@ -20,7 +20,7 @@ ej: Enlace de radio 15 en una esquina de 90°: el centro queda a 15 mm de cada l
 ## Potencia: un producto que no cambia
 Lo útil de la potencia es que permite cambiar una circunferencia por un número. Si dos rectas salen de $P$ y las dos cortan la circunferencia, los productos coinciden, así que una medida desconocida se despeja con las otras tres.
 ej: Con $PA=4$ y $PB=9$, la tangente desde $P$ mide 6, porque $6^2=4\cdot9$. Con regla y compás es la media proporcional.
-## Eje radical: igual de lejos de las dos
+## Eje radical: la misma potencia
 Cuando las circunferencias no se cortan, el eje radical se halla con una auxiliar que corte a las dos. Los dos ejes que forma con ellas se cruzan en un punto del eje buscado; desde ahí, la perpendicular a la línea de centros.
 ej: Si son tangentes entre sí, no hace falta auxiliar: el eje radical es la tangente común en el punto de contacto.
 ## Centro radical: con tres
@@ -99,7 +99,7 @@ ej: En una perspectiva cónica, la línea de horizonte es la recta límite del s
 Si la circunferencia no toca la recta límite, elipse; si la toca en un punto, parábola; si la corta en dos, hipérbola. Cada punto que se va al infinito abre la curva por un sitio.
 ej: Es lo mismo que cortar un cono: la recta límite hace el papel del plano paralelo al que corta y que pasa por el vértice.
 ## Homotecia: el eje, en el infinito
-La razón de homotecia es el cociente entre distancias al centro. Si es negativa, la figura sale al otro lado del centro y del revés. Las áreas se multiplican por el cuadrado de la razón.
+La razón de homotecia, sin mirar el signo, es el cociente entre distancias al centro. Si es negativa, la figura sale al otro lado del centro y del revés. Las áreas se multiplican por el cuadrado de la razón.
 ej: Razón 2: un lado de 15 mm pasa a 30 mm y el área se multiplica por 4.
 
 # diedrico
@@ -119,9 +119,9 @@ Las trazas son solo una forma de dibujar un plano. También valen tres puntos, d
 ej: Plano horizontal: no tiene traza con el suelo, y la del alzado es paralela a la línea de tierra.
 ## Dónde corta una recta a un plano
 El plano auxiliar conviene que sea proyectante, porque se ve de canto y la intersección se lee sin esfuerzo. Después queda decidir qué parte de la recta se ve: la que está por delante o por encima del plano.
-ej: Si el plano es una cara de un triángulo, la recta se dibuja continua hasta el punto y de trazos por detrás de él.
+ej: Si el plano es una placa triangular, la recta se ve hasta el punto, y va de trazos mientras la placa la tapa.
 ## Perpendicular a un plano
-La regla no vale entre dos rectas cualesquiera: dos rectas perpendiculares en el espacio casi nunca se ven a 90°, salvo que una sea paralela al plano de proyección. Entre recta y plano sí funciona siempre, y por eso muchos problemas se resuelven pasando por un plano.
+La regla no vale entre dos rectas cualesquiera: dos rectas perpendiculares en el espacio casi nunca se ven a 90°, salvo que una sea paralela al plano de proyección. Entre recta y plano sí funciona, salvo si el plano es paralelo a la línea de tierra, que pide la tercera vista. Por eso muchos problemas se resuelven pasando por un plano.
 ej: Para trazar una perpendicular a una recta desde un punto, se dibuja por el punto el plano perpendicular a ella y se busca el corte.
 
 # medir-diedrico
@@ -143,19 +143,19 @@ ej: Verdadera forma de una sección: abatir. Altura de un tetraedro apoyado en u
 Los cinco poliedros regulares son estos tres más el dodecaedro, de 12 pentágonos, y el icosaedro, de 20 triángulos. En la PAU el diédrico trabaja sobre todo con el tetraedro, el cubo y el octaedro.
 ej: Cubo: 6 caras y 8 vértices suman 14, y $14-2=12$ aristas.
 ## Prismas, pirámides, cilindros y conos
-Que un sólido sea recto u oblicuo depende de si la línea que une los centros de las bases es perpendicular a ellas. En los oblicuos las caras laterales dejan de ser rectángulos y el desarrollo se complica.
+Que un sólido sea recto u oblicuo depende de si el eje es perpendicular a la base. En prismas y cilindros une los centros de las dos bases; en pirámides y conos, el vértice con el centro de la base. En los prismas oblicuos hay caras laterales que dejan de ser rectángulos y el desarrollo se complica.
 ej: Un prisma hexagonal recto tiene ocho caras: dos hexágonos y seis rectángulos.
 ## La altura del tetraedro
 El pie de la altura está en el centro del triángulo de la base. Dibuja la planta: el triángulo y uno de sus radios. Ese radio es un cateto y la arista, la hipotenusa. El otro cateto es la altura.
 ej: Con arista de 50 mm, la altura es de unos 40,8 mm.
 ## La diagonal del cubo
-Es dos veces Pitágoras: primero en la cara y luego en el rectángulo. Un cubo apoyado en un vértice tiene esa diagonal en vertical, y su planta es un hexágono regular.
+Es dos veces Pitágoras: primero en la cara y luego en el rectángulo. Si apoyas un cubo en un vértice con esa diagonal en vertical, su planta es un hexágono regular.
 ej: Cubo de 40 mm de arista: diagonal de cara, 56,6 mm; diagonal del cubo, 69,3 mm.
 
 # secciones
 ## Cortar y mirar de frente
 La sección tiene tantos lados como caras corta el plano, así que se puede saber de antemano cuántos vértices buscar. En una pirámide, si el plano corta también la base, uno de los lados de la sección está en ella.
-ej: Un plano que corta las cuatro caras laterales de una pirámide cuadrada da un cuadrilátero.
+ej: Un plano que corta las cuatro caras laterales de una pirámide cuadrada, sin tocar la base, da un cuadrilátero.
 ## En el papel: el plano, de canto
 Un plano de canto se ve como una recta: todo lo que contiene está sobre ella. Eso convierte un problema de espacio en leer cruces. El cambio de plano para ponerlo de canto se hace con la nueva línea de tierra perpendicular a la traza horizontal del plano.
 ej: En el alzado, la recta del plano cruza las aristas en 1″, 2″ y 3″. Bajas cada una a la planta de su arista y tienes 1′, 2′ y 3′.

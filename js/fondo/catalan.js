@@ -45,7 +45,7 @@ L'alfabet té cinc lletres per a vocals i el català central en fa vuit sons. Pe
 La vocal neutra és la més freqüent de totes. És un so relaxat, amb la boca mig oberta, i per escrit pot ser una *a* o una *e*: aquí neixen la majoria de dubtes d'ortografia.
 ej: *Déu* sona diferent de *deu* i de *peu*, i *món*, de *dona*: la lletra és la mateixa, el so no.
 ## Sense força, la vocal canvia
-En català oriental, quan una síl·laba perd la força, la seva vocal es redueix. La *a* i la *e* es tornen neutres, i la *o* passa a *u*. Per això *cantar* i *senyor* no sonen com s'escriuen.
+En català oriental, quan una síl·laba perd la força, la seva vocal es redueix. La *a* i la *e* es tornen neutres i, en central, la *o* passa a *u*. Per això *cantar* i *senyor* no sonen com s'escriuen.
 La conseqüència pràctica és per a l'ortografia: no et pots refiar de l'orella. Has de buscar una paraula de la família on aquella vocal porti la força.
 ej: *Portar* sona amb *u*, però ve de *porta*, on la *o* se sent clara. Per tant, *o*.
 ## On cau la força?
@@ -72,11 +72,11 @@ En masculí no hi ha excepcions amb vocal: *l'institut, l'humor*. Només es mant
 ej: *L'illa* i *l'ungla* s'apostrofen, perquè la *i* i la *u* són tòniques. *La il·lusió*, no.
 ## Dos punts que separen
 La dièresi fa dues feines diferents. Damunt de la *i* o la *u*, trenca un diftong: *raïm, diürn*. A *güe, güi, qüe, qüi*, fa sonar la *u*: *pingüí, qüestió*.
-No se'n posa en els casos en què la terminació ja avisa: infinitius (*agrair*), gerundis (*agraint*), futurs (*agrairé*) i condicionals, ni en els sufixos *-isme* i *-ista* (*egoisme*).
+No se'n posa en els casos en què la terminació ja avisa: infinitius (*agrair*), gerundis (*agraint*), futurs (*agrairé*) i condicionals, ni en els sufixos *-isme* i *-ista* (*egoisme*). La que fa sonar la *u* es queda sempre: *argüir*.
 ej: *Agraït* porta dièresi i *agrair* no: el participi la necessita i l'infinitiu n'està dispensat.
 ## Escrius una cosa i en sona una altra
 La fonètica del català es fixa en el que passa entre paraules. Una *s* final, davant de vocal o de consonant sonora, vibra: *els amics* sona com una sola paraula amb *z*.
-El fenomen contrari és l'ensordiment: a final de mot, les consonants sonores perden la vibració. *Fred* acaba en *t* i *verd*, també. I la *r* de molts infinitius no sona: *cantar*.
+El fenomen contrari és l'ensordiment: a final de mot, *b*, *d*, *g* i *z* perden la vibració. *Fred* acaba en *t* i *verd*, també. I la *r* de molts infinitius no sona: *cantar*.
 ej: *Els avis* té una essa sonora; *els pares*, una essa sorda. L'ortografia no canvia.
 
 # verbs-cat
@@ -96,7 +96,7 @@ ej: *Les claus **són** a la taula. El vidre **està** trencat.*
 # subjuntiu-participi
 ## Que vingui: el subjuntiu
 L'imperatiu negatiu sempre és subjuntiu: *canta*, però *no **cantis***. I després de *que* amb verbs de voluntat o necessitat, també: *cal que **vinguis***.
-L'imperfet acaba en *-és*, i s'usa en les condicions: *si **tingués** temps*. El condicional va a l'altra meitat: *hi **aniria***. En català occidental i en valencià hi ha també *tinguera*.
+L'imperfet acaba en *-és* o *-ís*, i s'usa en les condicions: *si **tingués** temps*. El condicional va a l'altra meitat: *hi **aniria***. En català occidental i en valencià hi ha també *tinguera*.
 ej: *Si **fossis** més puntual, no **hauríem** d'esperar-te.*
 ## Què ha vist: el participi
 La concordança és recomanable, sobretot en femení i en registres formals, i és un tret viu a moltes zones. No fer-la no es considera incorrecte.
@@ -115,7 +115,7 @@ ej: *He vist la pel·lícula i **la** trobo avorrida.* Sense el pronom, la frase
 ## Quatre preguntes al verb
 El mètode no falla si es fa per ordre. Primer, treu del verb el complement que vols substituir. Després, fes la pregunta. Finalment, mira si porta article, preposició o res.
 La pregunta importa més que l'aparença. *A la Maria* pot ser indirecte (*parlo a la Maria*) o directe en alguns casos (*l'he vista*), i el pronom canvia.
-ej: *Envio una carta al director.* Què? una carta: *l'envio*. A qui? al director: *li envio una carta*.
+ej: *Envio la carta al director.* Què? la carta: *l'envio*. A qui? al director: *li envio la carta*.
 ## El pa o pa
 L'article és el semàfor. Si el nom va determinat (*el, la, aquest, el meu*), el pronom és *el, la, els, les*. Si va sol, amb un numeral o amb un quantitatiu (*pa, tres, molts*), el pronom és *en*, i el número es queda.
 Quan el nom porta un adjectiu, *en* el substitueix i l'adjectiu es conserva amb *de* si cal: *Tinc una camisa vermella: en tinc una de vermella*.
@@ -136,12 +136,12 @@ Amb *haver-hi* el pronom forma part del verb: *hi ha*. I pot conviure amb *en*: 
 ej: *Vas al cinema? No, ara **en** torno.* No cal repetir *del cinema*.
 ## La preposició decideix
 Quan el verb demana una preposició, el pronom depèn d'ella. *De* dona *en*: *parlo de política, en parlo*. Qualsevol altra (*a, en, amb, per*) dona *hi*: *penso en tu, hi penso; compto amb tu, hi compto*.
-També el complement de mode es fa amb *hi*: *Treballa bé: hi treballa*. En canvi, si la manera comença amb *de*, torna a ser *en*.
+També el complement de mode es fa amb *hi*: *Treballa bé: hi treballa*. I també si comença amb *de*: *Camina de pressa: hi camina*.
 ej: *S'ha oblidat de les claus: se **n'**ha oblidat.* *S'ha acostumat al fred: s'**hi** ha acostumat.*
 ## Dos pronoms es fonen
-En ajuntar-se, els pronoms es deformen, i cada varietat ho resol a la seva manera. En central, *li + el* fa *l'hi*, *li + la* fa *la hi* i *li + en* fa *n'hi*. En plural, la llengua formal diu *els el* i *els la*; la col·loquial, *els hi*.
+En ajuntar-se, els pronoms es deformen, i cada varietat ho resol a la seva manera. En central, *li + el* fa *l'hi*, *li + la* fa *la hi* i *li + en* fa *li'n*, que parlant sovint és *n'hi*. En plural, la llengua formal diu *els el* i *els la*; la col·loquial, *els hi*.
 Com a regla d'ordre, *es* va primer, després els de segona i de primera persona, després els de tercera, i al final *en, ho, hi*.
-ej: *Dono el llibre a l'Anna: **l'hi** dono.* *Dono pomes a l'Anna: **n'hi** dono.*
+ej: *Dono el llibre a l'Anna: **l'hi** dono.* *Dono pomes a l'Anna: **li'n** dono.*
 ## Davant o darrere
 El verb conjugat porta el pronom davant; l'infinitiu, el gerundi i l'imperatiu, darrere i units amb guionet o apòstrof: *comprar-lo, comprant-ne, compra'l*.
 En una perífrasi hi ha dues possibilitats i totes dues són bones: *el vull comprar* o *vull comprar-lo*. El que no es pot fer és posar-lo al mig separat.
@@ -161,8 +161,8 @@ ej: *No sé **per què** ha marxat.* És una pregunta indirecta, i per això va 
 La preposició que sí que es manté és la que va davant d'un infinitiu, tot i que *en* i *amb* s'hi converteixen en *a* o *de*: *confio a arribar-hi*.
 ej: *M'adono **de** l'error*, però *M'adono **que** m'he equivocat*.
 ## Qui, què, on
-El relatiu *que* àtonic, sense accent, serveix per a persones i coses si no hi ha preposició. Amb preposició apareixen les formes tòniques: *qui* per a persones, *què* per a coses.
-*El qual, la qual* funcionen sempre i sonen més formals: són una bona sortida quan es dubta. El que no existeix és *lo que*: es diu *el que* o *allò que*.
+El relatiu *que* àton, sense accent, serveix per a persones i coses si no hi ha preposició. Amb preposició apareixen les formes tòniques: *qui* per a persones, *què* per a coses.
+*El qual, la qual* sonen més formals i van darrere d'una preposició o entre comes: són una bona sortida quan es dubta. El que no existeix és *lo que*: es diu *el que* o *allò que*.
 ej: *L'amiga amb **qui** visc.* *El tema de **què** parlem*, o *del qual parlem*.
 
 # sintaxi-cat
@@ -211,7 +211,7 @@ ej: *Entonces*, *bueno* i *vale* es diuen *aleshores*, *bé* i *d'acord*.
 
 # dialectes-societat
 ## Un mapa de parlars
-La divisió principal és entre dos grans blocs, i el criteri és el vocalisme àton. A l'oriental, *a* i *e* àtones es confonen en una neutra, i *o* i *u*, en *u*. A l'occidental se senten diferents.
+La divisió principal és entre dos grans blocs, i el criteri és el vocalisme àton. A l'oriental, *a* i *e* àtones es confonen en una neutra, i en gran part també *o* i *u*, en *u*. A l'occidental se senten diferents.
 Hi ha també trets morfològics: *parlo* (central), *parle* (valencià), *parl* (balear), *parli* (rossellonès). Cap varietat és més correcta que una altra.
 ej: *Noi* a Barcelona, *al·lot* a Mallorca, *xiquet* a Tortosa i València, *xic* a Lleida: tots són catalans.
 ## Sa lluna i es gat

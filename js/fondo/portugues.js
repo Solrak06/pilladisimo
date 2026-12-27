@@ -33,7 +33,7 @@ El pasado que en español tiene dos formas («estudié», «he estudiado») en p
 La forma con *ter* y participio existe, pero dice otra cosa: algo que se repite desde hace un tiempo y sigue. Por eso pide palabras como *ultimamente*.
 ej: *Já **almocei*** (ya he comido). *Ultimamente **tenho almoçado** em casa* (últimamente como en casa).
 ## Ser, estar, ficar
-*Ficar* es uno de los verbos más usados del portugués. Significa quedarse, estar situado (*O museu fica no centro*), ponerse de un estado (*ficou doente*) y quedar bien una prenda (*fica-te bem*).
+*Ficar* es uno de los verbos más usados del portugués. Significa quedarse, estar situado (*O museu fica no centro*), pasar a un estado (*ficou doente*) y quedar bien una prenda (*fica-te bem*).
 *Andar* también se usa para estados que duran: *Ando cansado*. Y con *estar a* y infinitivo se dice lo que está pasando: *Estou a ler*, que en Brasil es *estou lendo*.
 ej: *Quando soube a notícia, **ficou** muito contente.*
 ## Verbos con su preposición
@@ -97,7 +97,7 @@ Las contracciones son obligatorias: *em o carro* es un error. Se sueldan *de, em
 Al leer, el riesgo es confundir *no, na* con una negación, que es *não*. Y *pelo*, por el, no tiene que ver con el cabello.
 ej: *Passei **pela** praça e deixei o livro **na** mesa **dele**.*
 ## Este, esse, aquele
-Los tres se corresponden con «este, ese, aquel» y se sueldan con *de*, *em* y *a*: *deste, nesse, àquele*. Los neutros *isto, isso, aquilo* se usan sin nombre detrás.
+Los tres se corresponden con «este, ese, aquel» y se sueldan con *de* y *em*: *deste, nesse*. Con *a*, solo *aquele*: *àquele*. Los neutros *isto, isso, aquilo* se usan sin nombre detrás.
 En un texto, *isto* anuncia lo que viene y *isso* recoge lo que se acaba de decir. Por eso existe *por isso* (por eso), que es un conector estupendo.
 ej: ***Este** livro é meu; **esse** que tens na mão é da Ana; **aquele** ali não sei de quem é.*
 ## O meu irmão: con artículo
@@ -133,7 +133,7 @@ ej: *A **mensagem** da **publicidade** chega a toda a **população**.* Tres reg
 Los nombres de acción acaban en *-ção* o *-mento*: *poluir, a poluição; crescer, o crescimento*. Las personas, en *-or*, *-ista* o *-eiro*: *leitor, jornalista, padeiro*.
 ej: *A **poluição** aumenta porque **poluímos** mais do que há vinte anos.*
 ## Expressões do dia a dia
-*Saudade* no tiene traducción de una palabra: es la mezcla de cariño y pena por algo o alguien que no está. Se usa a diario y sirve para cerrar una carta: *Já tenho saudades tuas*.
+*Saudade* se queda corta traducida por «añoranza»: es la mezcla de cariño y pena por algo o alguien que no está. Se usa a diario y sirve para cerrar una carta: *Já tenho saudades tuas*.
 Otras: *dar um jeito* (apañárselas), *ficar de boca aberta* (quedarse pasmado), *custar os olhos da cara* (costar un ojo de la cara), *puxar conversa* (dar palique).
 ej: *O exame não é **um bicho de sete cabeças**.* No es para tanto.
 
@@ -148,7 +148,7 @@ Para opinar: *partilhar* (compartir), *manter-se em contacto, perder tempo, not�
 ej: *Muitos jovens estão **viciados no** telemóvel, mas também o usam para estudar.*
 ## A escola e o trabalho
 *Passar* es aquí un amigo de verdad: en portugués sí significa aprobar. *Tirar uma boa nota* es sacar buena nota y *faltar às aulas*, faltar a clase.
-Para el futuro: *candidatar-se a* (solicitar), *a entrevista, o desemprego* (el paro), *ganhar a vida, trabalhar a tempo parcial* (media jornada), *o sonho* (el sueño, lo que deseas).
+Para el futuro: *candidatar-se a* (solicitar), *a entrevista, o desemprego* (el paro), *ganhar a vida, trabalhar a tempo parcial* (a tiempo parcial), *o sonho* (el sueño, lo que deseas).
 ej: *Quando acabar o secundário, gostaria de **me candidatar a** Medicina.*
 
 # escrita
@@ -158,11 +158,11 @@ Una comprobación: si puedes poner *porém*, es *mas*. Si puedes poner *menos*, 
 ej: *Tenho **mais** tempo, **mas** menos dinheiro.*
 ## Tres signos que no tenemos
 El *til* marca que la vocal sale por la nariz, y a menudo está donde el español tiene una *n*: *pão* es pan; *irmã*, hermana; *manhã*, mañana. La cedilla suena como *s* y no se pone delante de *e* ni de *i*.
-El acento grave marca una fusión: la preposición *a* con el artículo *a*, o con *aquele* (*àquele*). Prueba con una palabra masculina: si diría *ao*, en femenino va *à*.
+El acento grave marca una fusión: la preposición *a* con el artículo *a*, o con *aquele* (*àquele*). Prueba con una palabra masculina: si con ella dices *ao*, en femenino va *à*.
 ej: *Vou **à** praia*, porque se dice *vou **ao** cinema*. *Vou **a** Lisboa*, porque *Lisboa* no lleva artículo.
 ## Los plurales de -ão
 Hay tres salidas para *-ão* y el español las chiva: «-ones» es *-ões* (*leões, corações*), «-anos» es *-ãos* (*mãos, cidadãos*) y «-anes» es *-ães* (*cães, capitães*).
-En los demás plurales, *-l* se convierte en *-is* (*animal, animais; hotel, hotéis; azul, azuis*) y *-m* en *-ns* (*homem, homens; jardim, jardins*).
+En los demás plurales, *-l* se convierte en *-is* (*animal, animais; hotel, hotéis; azul, azuis*), *-il* en *-is* o *-eis* (*funil, funis; fácil, fáceis*) y *-m* en *-ns* (*homem, homens; jardim, jardins*).
 ej: *Os **cães** dos meus **irmãos** têm medo dos **aviões**.*
 ## Mais… do que
 *Mais bom* y *mais grande* no se usan: son *melhor* y *maior*. Con cantidades, la igualdad es *tanto… como*, que concuerda: *tantas pessoas como ontem*.

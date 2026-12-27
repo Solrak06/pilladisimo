@@ -179,7 +179,7 @@ pre: Una amiga de València diu *cantar*. Què sentiràs al final? | La *-r* => 
 clasifica: Accent obert o tancat, en valencià? | Obert: què, perquè, València ; Tancat: café, francés, anglés
 escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *Café, anglés, interés*: e tancada, forma pròpia valenciana ; *Arròs*: aguda acabada en vocal més s, o oberta ; *Camió*: aguda acabada en vocal, o tancada ; *Telèfon*: plana que no acaba en vocal, en vocal més *s*, en *-en* ni en *-in*
 * Quina paraula manté l'accent obert en valencià? | perquè => Com *què* i *València*. | café => En valencià, tancat. | francés => En valencià, tancat.
-* Què distinguix el valencià quan la vocal no té força? | la *a* de la *e* => No hi ha vocal neutra. | la *è* de la *é* => Només es distingixen amb força. | res de res => Això passa en l'oriental.
+* Què distingix el valencià quan la vocal no té força? | la *a* de la *e* => No hi ha vocal neutra. | la *è* de la *é* => Només es distingixen amb força. | res de res => Encara en queden cinc de distintes.
 * Com s'escriu en valencià? | anglés => L'*e* és tancada. | anglès => És la forma del català oriental. | angles => Li falta l'accent.
 * Quantes vocals amb força té el valencià? | set => La *e* i la *o* en són dos cada una. | cinc => Són les que queden sense força. | huit => Hi hauria la neutra.
 ? Quantes vocals sense força té el valencià? :: Cinc: *a, e, i, o, u*. No té vocal neutra.
@@ -211,7 +211,7 @@ pre: Assenyales una muntanya molt lluny dels dos. Com la nomenes? | *aquella mun
 nombra: Este, eixe, aquell | 2 | este ; eixe ; aquell
 clasifica: Formes valencianes o d'altres varietats? | Valencianes: este, huit, vindre, jo cante ; D'altres varietats: aquest, vuit, venir, jo canto
 escribe: Passa a formes valencianes: «Jo canto aquesta cançó, tu tens la teva i ells serveixen aquell plat». | *Jo cante esta cançó* ; *Tu tens la teua* ; *Ells servixen aquell plat* ; Este, eixe i aquell: a prop, a prop de tu i lluny
-* Quina redacció manté un sol model? | *este matí cante amb ma germana* => *Este* i *cante* van junts. | *aquest matí cante amb ma germana* => *Aquest* és d'un altre model. | *este matí canto amb ma germana* => *Canto* és d'un altre model.
+* Quina redacció manté un sol model? | *este matí cante amb ma germana* => *Este* i *cante* van junts. | *este matí cante amb la meva germana* => *Meva* és d'un altre model. | *este matí canto amb ma germana* => *Canto* és d'un altre model.
 hueco: Present de *cantar*, model valencià: jo [cante] => La primera persona fa *-e*.
 * El llibre el tens tu a la mà. Com el nomenes? | eixe llibre => Prop de qui escolta. | este llibre => Prop de qui parla. | aquell llibre => Lluny de tots dos.
 * Quina és la forma valenciana de *si jo cantés*? | si jo cantara => L'imperfet acaba en *-ara*. | si jo cantaria => És un condicional. | si jo cante => És present.
@@ -296,7 +296,7 @@ idea: Què, quants, a qui, on: quatre preguntes i un mot petit per a cada respos
 % dib 100 56 | fig p 22 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & flecha 34 30 64 30 verde & t 49 22 vaig a Alcoi: hi vaig | ! fig p 62 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & mueve p 22 30 & flecha 64 30 36 30 rojo & t 49 22 vinc d'Alcoi: en vinc
 - Cap a un lloc: ***hi***. ^0
 - Des d'un lloc: ***en***. ^1
-pre: «Vas a Alcoi? No, ara ___ torne.» Quin pronom hi va? | *en* => Es torna des d'un lloc. | *hi* => Serviria per a anar cap allà. | *ho* => No substituïx llocs.
+pre: «Has estat a Alcoi? Sí, ara ___ torne.» Quin pronom hi va? | *en* => Es torna des d'un lloc. | *hi* => Serviria per a anar cap allà. | *ho* => No substituïx llocs.
 ## Dos pronoms: primer a qui
 % cambia a Compre / b els llibres / c a ma mare => b Els / a compre / c a ma mare => c Li / b 'ls / a compre :: primer a qui, després què
 - *Els llibres*, ***els***. ^1
@@ -355,7 +355,7 @@ ver: dib 100 56 | ico 26 24 10 gris rat & t 26 42 ratolí | flecha 40 24 60 24 r
 * *Fraula* i *maduixa* són… | sinònims geogràfics => La mateixa fruita en dos territoris. | hipònim i hiperònim => Cap inclou l'altra. | antònims graduals => No són contràries.
 * «M'he llegit tot Estellés.» Què és? | una metonímia => L'autor per la seua obra. | una metàfora => No hi ha semblança. | un eufemisme => No suavitza res.
 * «Persona de la tercera edat.» Què és? | un eufemisme => Suavitza *vell*. | un sinònim geogràfic => No canvia segons el lloc. | un hiperònim => No n'inclou d'altres.
-* Quina parella té relació de semblança? | *ratolí*: animal i aparell => Per la forma. | *got*: vidre i beguda => Són contingent i contingut. | *València*: ciutat i equip => És el lloc pel club.
+* Quina parella té relació de semblança? | *ratolí*: animal i aparell => Per la forma. | *got*: vidre i beguda => Són el recipient i el que porta dins. | *València*: ciutat i equip => És el lloc pel club.
 ? Què és una metonímia? :: Dir una cosa pel nom d'una altra que hi està en contacte: *beure un got*.
 ? Què és un eufemisme? :: Una paraula que en suavitza una altra: *traspassar* per *morir*.
 ? Què és una metàfora en el lèxic? :: Donar a una cosa el nom d'una altra que s'hi assembla: la *fulla* de paper.
@@ -452,7 +452,7 @@ pre: El cavaller Tirant menja, dorm i cau malalt. Què té de nou? | Que és hum
 orden: Una mirada llarga | Ausiàs March: segle XV > Renaixença: Teodor Llorente > Postguerra: Estellés i Fuster > Democràcia: Sirera, Simó
 parejas: De qui és? | Llibre de meravelles = Vicent Andrés Estellés ; Nosaltres, els valencians = Joan Fuster ; Vita Christi = Isabel de Villena ; Tirant lo Blanc = Joanot Martorell ; El verí del teatre = Rodolf Sirera
 escribe: Explica què va ser el Segle d'Or valencià i quines veus hi ha després de la guerra. | Segle XV: Ausiàs March, Joanot Martorell, Jaume Roig i sor Isabel de Villena ; *Tirant lo Blanc*, 1490: cavaller creïble i amb humor ; Postguerra: Estellés, Fuster i Valor ; Democràcia: més autors i autores, i teatre
-* Què fa diferent el *Tirant lo Blanc* d'altres llibres de cavalleries? | un cavaller humà i creïble => Menja, dorm, dubta i fa testament. | dracs i mags a cada pàgina => És el que evita. | versos dedicats a Déu => És prosa, i de cavalleries.
+* Què fa diferent el *Tirant lo Blanc* d'altres llibres de cavalleries? | un cavaller humà i creïble => Menja, dorm, dubta i fa testament. | dracs i mags a cada pàgina => És el que evita. | versos dedicats a Déu => És una novel·la, en prosa.
 * Qui escriu una *Vita Christi* on les dones tenen un paper central? | Isabel de Villena => Era abadessa a València. | Maria Beneyto => És del segle XX. | Carmelina Sánchez-Cutillas => És del segle XX.
 * Quina novetat porta Ausiàs March? | deixa el provençal => Escriu en la llengua del carrer. | inventa la novel·la => Escriu poesia. | escriu en castellà => Escriu en valencià.
 * De quin segle és el *Tirant lo Blanc*? | del XV => S'imprimix a València el 1490. | del XIII => Encara no hi ha impremta. | del XIX => És el de la Renaixença.

@@ -37,7 +37,7 @@ s: *Über* puede llevar acusativo o dativo.
 s: Pregunta: ¿se mueve hacia allí o está? Está: dativo.
 s: *Der Tisch*, en dativo, *dem Tisch*.
 s: Si la cuelgas tú: *Ich hänge die Lampe über den Tisch*.
-clave: Movimiento, acusativo. Quieto, dativo.
+clave: Hacia un sitio, acusativo. Dentro de él, dativo.
 caza: Immer ein Kasus | Das Geschenk ist für [[dir => dich => *Für* pide acusativo.]]. Ich fahre mit [[den => dem => *Mit* pide dativo.]] Bus. Er kommt aus ((der)) Schweiz. Ich gehe in ((die)) Schule. Das ist ein [[gut => guter => Con *ein* el adjetivo enseña el género: *der Film*.]] Film.
 
 # vergleichen
@@ -105,7 +105,7 @@ r hueco: Ich bleibe zu Hause, weil [ich krank bin].
 s: *Weil* manda el verbo al final.
 s: *Bin* viaja desde el segundo sitio hasta el último.
 s: Con *denn* no se movería: *denn ich bin krank*.
-s: Delante de *weil* va siempre una coma.
+s: La parte con *weil* se separa siempre con una coma.
 clave: *Weil, dass, obwohl, wenn, ob*: el verbo, al fondo.
 caza: Wo steht das Verb? | Ich glaube, dass er [[kommt morgen => morgen kommt => Con *dass*, al final.]]. Es regnet, deshalb [[ich bleibe => bleibe ich => *Deshalb* ocupa el primer sitio.]] hier. Ich weiß nicht, ((ob)) sie Zeit hat. Er ist müde, ((aber)) er arbeitet. Er fragt, wo [[wohne ich => ich wohne => Es una pregunta contada.]].
 

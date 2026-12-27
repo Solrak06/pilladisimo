@@ -96,7 +96,7 @@ caso: Buscas dónde corta una recta r a un plano oblicuo α.
 r: ¿Cuál es el primer paso? | Meter r en un plano auxiliar | Abatir el plano α => Serviría para medir en él, no para hallar el corte. | Hallar las trazas de r => Ayuda poco: no dice dónde toca a α.
 s: Se usa un plano que contenga a r y sea fácil: uno proyectante, de canto.
 s: Se halla la recta i donde se cortan ese plano y α.
-s: r e i están en el mismo plano auxiliar, así que se cortan. Ese punto es el que buscas.
+s: r e i están en el mismo plano auxiliar y no son paralelas, así que se cortan. Ese punto es el que buscas.
 s: Falta decidir qué parte de r se ve y qué parte queda tapada.
 clave: Plano que contiene, recta de corte, punto. Siempre los mismos tres pasos.
 caza: Trazas | La traza de un plano es donde corta ((a los planos de proyección)). Las dos trazas de un plano oblicuo se juntan en [[el infinito => la línea de tierra => Salvo que el plano sea paralelo a ella.]]. Una recta perpendicular a un plano tiene sus proyecciones ((perpendiculares a las trazas)). Un plano de perfil tiene las dos trazas [[paralelas => perpendiculares => Se ven como una sola línea vertical.]] a la línea de tierra.

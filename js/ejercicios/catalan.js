@@ -28,7 +28,7 @@ s: Les agudes porten accent si acaben en vocal, vocal i s, *-en* o *-in*.
 s: Acaba en vocal: sí.
 s: La o és tancada: accent agut, *ó*.
 clave: Primer la força, després el final i per últim obert o tancat.
-caza: Accents | *Música* és ((esdrúixola)). Les esdrúixoles porten accent [[a vegades => sempre => Sense excepció.]]. La a sempre porta accent [[agut => greu => *Català*, *germà*.]]. La i i la u, sempre ((agut)). *Pares* no porta accent perquè és plana acabada en ((vocal i s)). *Exàmens* és [[aguda => esdrúixola => La força és a l'antepenúltima.]].
+caza: Accents | *Música* és ((esdrúixola)). Les esdrúixoles porten accent [[a vegades => sempre => Sense excepció.]]. La a sempre porta accent [[agut => greu => *Català*, *germà*.]]. La i i la u, sempre ((agut)). *Pares* no porta accent perquè és plana acabada en ((vocal i s)). *Exàmens* és [[aguda => plana => La força és a la penúltima: *e-xà-mens*.]].
 
 # apostrof-dieresi
 caso: Escriu bé: *la història, la universitat, la hora*.
@@ -46,7 +46,7 @@ r: Com ho dius? | Avui he esmorzat fora; ahir vaig esmorzar fora | Avui vaig esm
 s: El dia encara no s'ha acabat: *he esmorzat*.
 s: *Ahir* ja és tancat: *vaig esmorzar*.
 s: *Vaig* no vol dir que hi vagis: és l'auxiliar del passat.
-s: Per dir el futur: *esmorzaré* o *he d'esmorzar*.
+s: Per dir el futur: *esmorzaré*. *He d'esmorzar* és una obligació.
 clave: Avui, *he*. Ahir, *vaig*.
 caza: Ser o estar | La Maria [[està => és => On és una persona: *ser*.]] a casa. La Maria ((està cansada)). El llibre ((és)) damunt la taula. [[Estic => Soc => Professió: *ser*.]] metge. [[Vaig a comprar => Compraré => En futur no es fa servir *vaig a*.]] el pa demà.
 
@@ -57,7 +57,7 @@ s: *Vull que* demana subjuntiu.
 s: *Venir* fa la primera persona *vinc*: el subjuntiu porta g.
 s: *Vingui, vinguis, vingui, vinguem, vingueu, vinguin.*
 s: Igual: *tingui, pugui, vulgui*.
-clave: Si la primera persona acaba en -c, el subjuntiu porta g.
+clave: Si la primera persona acaba en -c, el subjuntiu gairebé sempre porta g.
 caza: Participi i gerundi | He ((escrit)) la carta. He [[venut => vingut => *Venut* és de vendre.]] caminant. Les cartes, les he ((escrites)) jo. El lladre va fugir, [[sent detingut => i va ser detingut => El gerundi no pot dir el que passa després.]] l'endemà. Va arribar ((corrent)). He [[obrit => obert => Participi irregular.]] la porta.
 
 # pronoms-cat
@@ -112,12 +112,12 @@ caza: Peces i castellanismes | *Paraigua* és una paraula ((composta)). *Florist
 
 # dialectes-societat
 caso: En un poble tothom sap dues llengües. Una serveix per parlar a casa, i l'altra, per al banc, el jutge i la televisió.
-r: Com es diu això? | Diglòssia | Bilingüisme => Diu que saben dues llengües, no com es reparteixen. | Normalització => Seria fer-la servir en tots els àmbits.
+r: Com es diu aquest repartiment? | Diglòssia | Bilingüisme => Diu que saben dues llengües, no com es reparteixen. | Normalització => Seria fer-la servir en tots els àmbits.
 s: *Bilingüisme*: el que saps.
 s: *Diglòssia*: una llengua té els usos de prestigi i l'altra, els de casa.
-s: Si dura, els pares deixen de transmetre-la: substitució.
+s: Si els pares deixen de transmetre-la, hi ha substitució.
 s: La normalització intenta que torni a servir per a tot.
-clave: Bilingüe és la persona. Diglòssica, la societat.
+clave: Saber dues llengües és bilingüisme. Repartir-les en alta i baixa, diglòssia.
 caza: Un mapa de parlars | El català central és un dialecte ((oriental)). El valencià és [[oriental => occidental => Com el nord-occidental.]]. La vocal neutra és pròpia dels ((orientals)). *Sa casa* és article [[personal => salat => Propi de les Balears.]]. Les *Normes ortogràfiques* són de [[1859 => 1913 => El 1859 es restauren els Jocs Florals.]]. La gramàtica la va fer ((Pompeu Fabra)).
 
 # literatura-cat
@@ -141,7 +141,7 @@ clave: Modernisme, muntanya. Noucentisme, jardí.
 caza: Noms | El terme Noucentisme és d'((Eugeni d'Ors)). El poeta noucentista més conegut és ((Josep Carner)). Joan Maragall és [[noucentista => modernista => *La vaca cega*.]]. El Modernisme va contra [[la natura => la vida grisa i burgesa => La natura és el seu refugi.]].
 
 # avantguarda-postguerra
-caso: Una dona perd el nom quan es casa: el marit li diu Colometa. Omple la casa de coloms. Anys després crida a la plaça.
+caso: Una dona perd el nom quan coneix el que serà el seu marit: ell li diu Colometa. Omple la casa de coloms. Anys després crida a la plaça.
 r: Què representen els coloms? | La vida que l'ofega | La llibertat de volar => Aquí són una feina que no ha triat i que ho omple tot. | La pau després de la guerra => Els coloms són d'abans.
 s: És *La plaça del Diamant*, de Mercè Rodoreda, de 1962.
 s: Es diu Natàlia. El nom que li posen li treu la identitat.

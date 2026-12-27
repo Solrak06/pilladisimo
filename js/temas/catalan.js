@@ -206,19 +206,19 @@ pre: Són les vuit del vespre i expliques el dinar d'avui. Com ho dius? | He din
 clasifica: Perfet o perifràstic | He…: avui, aquesta setmana, enguany ; Vaig…: ahir, l'any passat, el 1999
 escribe: Escriu què has fet avui i què vas fer ahir, i tres frases amb *ser* o *estar*. | Avui: *he esmorzat, he anat* ; Ahir: *vaig anar, vam veure*; no és un futur ; *Soc a casa*: per dir on ets, ser ; *Estic cansat* i *estic assegut*: estats i posicions
 * *L'any passat ___ a Londres.* Què hi va? | vaig viure => L'any passat ja és tancat. | he viscut => És per a períodes oberts. | visc => És present.
-* *Aquest matí ___ un cafè.* Què hi va? | he pres => Encara som dins d'avui. | vaig prendre => És per a ahir o abans. | prendré => És futur.
+* *Aquest matí ja ___ un cafè.* Què hi va? | he pres => Encara som dins d'avui. | vaig prendre => És per a ahir o abans. | prendré => És futur.
 * On és la Marta? | És al jardí. => Per dir on, *ser*. | Està al jardí. => És un calc del castellà. | Hi ha al jardí. => *Haver-hi* no localitza la Marta.
 * Què vol dir *va arribar tard*? | que ja va arribar => És passat. | que arribarà => El futur és *arribarà*. | que està arribant => Seria *està arribant*.
 ? Què vol dir *va marxar* en català? :: Que ja se'n va anar: és passat, i equival a *marxà*.
 ? Quin temps va amb «avui»: *he esmorzat* o *vaig esmorzar*? :: *He esmorzat*, perquè el dia encara no s'ha acabat.
 ? Com es diu en català «está en casa»? :: *És a casa*: la localització es fa amb *ser*.
 ? Com es diu en català que algú està cansat, amb *ser* o amb *estar*? :: Amb *estar*: *està cansat*, perquè és un estat.
-guia: Corregeix: *« Ahir he anat al metge, dient-me que estava a la consulta fins les vuit. »*
-ver: tabla Tros ; Pista / ahir he anat ; ahir és tancat / dient-me ; passa després / estava a la consulta ; és un lloc | fila 1 | fila 2 | fila 3 ^0
+guia: Corregeix: *« Ahir he anat al metge, dient-me que la consulta estava al segon pis. »*
+ver: tabla Tros ; Pista / ahir he anat ; ahir és tancat / dient-me ; passa després / estava al segon pis ; és un lloc | fila 1 | fila 2 | fila 3 ^0
 paso: Quin temps demana *ahir*? | vaig anar => El dia ja s'ha tancat. | he anat => És per a avui. | aniré => És futur.
 paso: Com s'arregla *dient-me*? | i em va dir => L'acció és posterior. | que dient-me => Continua sent gerundi. | per dir-me => Canvia el sentit: seria finalitat.
-paso: Quin verb diu on és algú? | ser => *Que era a la consulta*. | estar => És un calc del castellà. | haver => Només amb *hi ha*.
-fin: Ahir vaig anar al metge i em va dir que era a la consulta fins a les vuit.
+paso: Quin verb diu on és una cosa? | ser => *Que era al segon pis*. | estar => És un calc del castellà. | haver => Només amb *hi ha*.
+fin: Ahir vaig anar al metge i em va dir que la consulta era al segon pis.
 
 # subjuntiu-participi | Subjuntiu, participi i gerundi | El verb
 idea: Desigs amb *g*, participis que concorden i un gerundi que no mira endavant.
@@ -282,7 +282,7 @@ clasifica: Quin pronom? | en: vull pa, tinc tres gats ; ho: no sé què farà, �
 escribe: Substitueix: «Compro el pa», «Compro pa», «Compro això» i «Dono el llibre a la Maria» (només a la Maria). | *El compro*: determinat ; *En compro*: sense article ; *Ho compro*: neutre ; *Li dono el llibre*
 * «No sé què farà.» Com queda amb pronom? | no ho sé => *Què farà* és tota una idea. | no el sé => No és un nom masculí. | no en sé => No hi ha quantitat ni *de*.
 ver: cambia a No / b sé / c què farà => a No / c ho / b sé ^0
-hueco: «Compro tres llibres» amb pronom: [En/N'] compro tres => Hi ha un número: és quantitat.
+hueco: «Compro tres llibres» amb pronom: [En] compro tres => Hi ha un número: és quantitat.
 * «Compro el diari.» Com queda amb pronom? | el compro => Porta l'article *el*. | en compro => Seria *compro diaris*. | ho compro => *Ho* és per a idees.
 * «Escric a les amigues.» Com queda amb pronom? | els escric => Més d'una persona: *els*. | les escric => Seria complement directe. | li escric => És per a una sola persona.
 ? Què pot substituir el pronom «ho»? :: Una idea sencera (*això*, una oració) o un atribut.
@@ -407,11 +407,11 @@ escribe: Analitza: «Quan va arribar, la Marta va dir que tenia gana». | Tres v
 ? Quina diferència hi ha entre *sinó* i *si no*? :: *Sinó* corregeix una negació; *si no* és una condició negativa.
 ? Què canvia si poses comes a *els alumnes que estudien aproven*? :: Amb comes, tots estudien i tots aproven; sense, només els que estudien.
 ? Com comproves el subjecte d'una oració catalana? :: Canviant-ne el nombre: el verb ha de concordar.
-? Quin pronom substitueix un complement directe determinat i femení en català? :: *La*, o *l'* davant de vocal.
+? Quin pronom substitueix un complement directe determinat i femení en català? :: *La*, o *l'* davant de vocal: *l'agafo*. Amb *i* o *u* àtones es manté: *la imagino*.
 guia: Analitza el *que* de *« La pel·lícula **que** vam veure era llarga »*.
 ver: oracion La pel·lícula que vam_veure era llarga | v 5 | v 4 | n 3 | b 3-4 azul explica «pel·lícula» ^0
 paso: Quants verbs conjugats hi ha? | dos => *Vam veure* i *era*. | tres => El perifràstic compta com un. | un => N'hi ha un a cada oració.
-paso: Què és *que*, si es pot canviar per *la qual*? | un pronom relatiu => Es refereix a la pel·lícula. | una conjunció => No tindria antecedent. | un adverbi => No diu com ni quan.
+paso: Què és *que*, si es refereix a la pel·lícula? | un pronom relatiu => Té antecedent i fa de complement. | una conjunció => No tindria antecedent. | un adverbi => No diu com ni quan.
 paso: Quina funció fa *que* dins la seva oració? | complement directe => Vam veure la pel·lícula. | subjecte => El subjecte és *nosaltres*. | circumstancial => No diu on ni quan.
 fin: És un pronom relatiu, complement directe d'una subordinada adjectiva.
 

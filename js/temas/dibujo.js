@@ -60,7 +60,7 @@ idea: Hay un producto que no cambia aunque gires la recta. Con él se resuelven 
 - $PA$ y $PB$ cambian, pero su **producto** es siempre el mismo: la **potencia** de $P$. ^0
 - Con la tangente, $A$ y $B$ se juntan en $T$: la potencia es $PT^2$. ^1
 = Potencia: $P=PA\cdot PB=d^2-r^2=PT^2$
-## Eje radical: igual de lejos de las dos
+## Eje radical: la misma potencia
 % traza p A 30 28 s & c A 14 azul & p B 70 28 s & c B 11 ambar & r A B :: Dos circunferencias | e=rad cA cB rojo :: Una recta perpendicular a la que une los centros | va P e 1 & tg _s P cA 1 & tg _u P cB 1 & r P _s verde & r P _u verde & t 84 7 {P-_s} = {P-_u} :: Desde cualquiera de sus puntos, las dos tangentes miden igual
 - El **eje radical** son los puntos con la misma potencia respecto a las dos. ^2
 - Es una recta **perpendicular** a la que une los centros. ^1
@@ -69,11 +69,11 @@ pre: Dos circunferencias se tocan en un solo punto. ¿Cuál es su eje radical? |
 ## Centro radical: con tres
 % traza p A 28 38 s & c A 11 azul & p B 72 38 s & c B 13 ambar & p C 50 13 n & c C 9 verde :: Tres circunferencias | f=rad cA cB rojo fina & g=rad cA cC rojo fina & h=rad cB cC rojo fina :: Tres ejes radicales | x R f g e & tg _s R cA 1 & tg _u R cB 1 & tg _w R cC 1 & r R _s verde & r R _u verde & r R _w verde :: Se cruzan en un punto: el centro radical
 - Cada pareja tiene su eje. Los tres se cruzan en un punto: el **centro radical**. ^2
-- Desde él, las tres tangentes miden igual. ^2
+- Si está fuera de las tres, desde él las tangentes miden igual. ^2
 - Los centros no pueden estar en línea: entonces los ejes serían paralelos. ^1
 ! Tomar la potencia como una distancia: es un producto de dos, y se mide en cm².
 > Suele ir dentro de un problema de tangencias: circunferencias que pasan por dos puntos y tocan una recta, o tangentes a otras dos.
-escribe: Explica qué es la potencia de un punto y dibuja el eje radical de dos circunferencias que no se cortan. | $PA\cdot PB$ da lo mismo para cualquier secante por $P$, y es $d^2-r^2$ ; El eje radical son los puntos con la misma potencia respecto a las dos ; Se dibuja una circunferencia auxiliar que corta a ambas: las cuerdas se cruzan en un punto del eje ; El eje es perpendicular a la línea de centros
+escribe: Explica qué es la potencia de un punto y dibuja el eje radical de dos circunferencias que no se cortan. | $PA\cdot PB$ da lo mismo para cualquier secante por $P$, y es $d^2-r^2$ ; El eje radical son los puntos con la misma potencia respecto a las dos ; Se dibuja una circunferencia auxiliar que corta a ambas: las cuerdas, prolongadas, se cruzan en un punto del eje ; El eje es perpendicular a la línea de centros
 * Dos circunferencias se cortan en dos puntos. ¿Por dónde pasa su eje radical? | Por los dos puntos de corte => En ellos, las dos potencias valen cero. | Por los dos centros => Es perpendicular a esa recta. | Por fuera de las dos => Eso pasa si no se tocan.
 ver: traza p A 40 28 s & c A 17 azul & p B 62 28 s & c B 14 ambar & x M cA cB 1 n & x N cA cB 2 s | rad cA cB rojo ^0
 num: Desde P, una recta corta la circunferencia en A y B, con PA = 4 cm y PB = 9 cm. ¿Cuánto mide la tangente desde P? | 6 | cm => La potencia es 4 · 9 = 36, y la tangente es su raíz.
@@ -130,7 +130,7 @@ ver: dib 100 56 | linea 50 6 28 48 azul & linea 50 6 72 48 azul & curva azul 28,
 * ¿Dónde se pincha el compás para hallar los focos, con radio $a$? | En un extremo del eje menor => De ahí a cada foco hay justo la mitad del eje mayor. | En un extremo del eje mayor => Con radio a caerías en el centro. | En el centro de la elipse => Con radio a caerías en los extremos del eje mayor.
 * Los focos de una elipse se acercan hasta juntarse. ¿En qué se convierte? | En una circunferencia => Con un solo foco, todos los puntos están a la misma distancia. | En una parábola => Para eso un foco tiene que irse al infinito. | En un segmento => Eso pasa si los focos se van a los extremos.
 ? ¿Qué es la circunferencia principal de una cónica? :: La de diámetro el eje mayor o real: contiene los pies de las perpendiculares trazadas desde los focos a las tangentes.
-? ¿Cuánto vale la excentricidad de una cónica? :: $e=c/a$: menor que 1 en la elipse, 1 en la parábola y mayor que 1 en la hipérbola.
+? ¿Cuánto vale la excentricidad de una cónica? :: En la elipse, $e=c/a$, menor que 1. En la hipérbola, $e=c/a$, mayor que 1. En la parábola, siempre 1.
 ? ¿Qué cumplen todos los puntos de una elipse? :: La suma de sus distancias a los dos focos es constante, igual al eje mayor.
 guia: Elipse con eje mayor de 100 mm y menor de 60 mm. Halla los focos con el compás.
 ver: traza p A 28 28 o & p A' 72 28 e & p B 50 14.8 n & p C 50 41.2 s & r A A' & r B C & p _o 50 28 & t 38 32 100 mm & t 44 21 60 mm :: Los dos ejes | c B 22 rojo fina & x F cB A-A' 1 so & x F' cB A-A' 2 se :: Radio 50 mm: marca los focos | r B F' rojo & t 60 33 40 mm :: $\sqrt{50^2-30^2}$ | elipse F F' 44 azul & c F 15.4 verde fina & c F' 28.6 ambar fina & x P cF cF' 1 n :: 35 y 65 suman 100 ^0
@@ -171,7 +171,7 @@ ver: traza p F 34 28 o & p F' 66 28 e & hiperbola F F' 22 azul & p _o 50 28 & p 
 ver: dib 100 56 | flecha 34 4 34 24 ambar & flecha 44 4 44 24 ambar & flecha 56 4 56 24 ambar & flecha 66 4 66 24 ambar & bola f 50 38 3 rojo & t 50 48 aquí se juntan ^0
 * En una hipérbola, a = 3 y c = 5. ¿Cuánto vale b? | 4 => En la hipérbola, b² = c² − a² = 25 − 9. | 2 => No se restan las medidas, sino sus cuadrados. | 8 => No se suman.
 * El foco de una parábola está a 30 mm de la directriz. ¿A qué distancia de la directriz está el vértice? | 15 mm => El vértice está a mitad de camino. | 30 mm => Ahí está el foco. | 60 mm => El vértice está entre el foco y la directriz.
-* Un punto está a 25 mm del foco de una parábola. ¿Qué más sabes de él? | Que está a 25 mm de la directriz => Es la definición: las dos distancias son iguales. | Que está a 25 mm del vértice => El vértice no entra en la definición. | Que está en el eje de la curva => Casi ningún punto está en el eje.
+* Un punto de una parábola está a 25 mm del foco. ¿Qué más sabes de él? | Que está a 25 mm de la directriz => Es la definición: las dos distancias son iguales. | Que está a 25 mm del vértice => El vértice no entra en la definición. | Que está en el eje de la curva => Casi ningún punto está en el eje.
 ? ¿Qué cumplen todos los puntos de una parábola? :: Están a la misma distancia del foco que de la directriz.
 ? ¿Qué cumplen todos los puntos de una hipérbola? :: La diferencia de sus distancias a los dos focos es constante.
 ? ¿Dónde están los focos de una hipérbola respecto a los vértices? :: Más lejos del centro que ellos: $c$ es mayor que $a$.
@@ -238,7 +238,7 @@ ver: corta cilindro | corte 0.5 0 1 0.1 | quita ^1
 * Conoces el centro O y un punto A. ¿Qué sabes de su homólogo? | Que está en la recta OA => La primera regla da la recta; falta la segunda para fijar el punto. | Que está en el eje => En el eje solo están los puntos dobles. | Que está a la misma distancia de O => La distancia cambia.
 * En la sección de una pirámide, ¿quién hace de centro de la homología? | El vértice de la pirámide => Todas las aristas pasan por él. | El centro de la base => De ahí no salen las aristas. | Un punto de la sección => El centro no depende del plano de corte.
 ? ¿Qué dos reglas cumple una homología? :: Cada punto y su homólogo están alineados con el centro, y cada recta y su homóloga se cortan en el eje.
-? ¿Qué son los puntos dobles de una homología? :: Los del eje: coinciden con su homólogo.
+? ¿Qué son los puntos dobles de una homología? :: Los que coinciden con su homólogo: todos los del eje, y también el centro.
 ? ¿Qué relación tienen la base de una pirámide y su sección por un plano? :: Son homólogas: el centro es el vértice, y el eje, la recta donde se cortan los dos planos.
 guia: Tienes el eje, el centro $O$ y una pareja, $A$ y $A'$. Halla el homólogo de $B$.
 ver: traza e=hz 40 naranja & t 90 45 eje & p O 50 4 n & p A 34 16 o & p B 52 25 e & en A' O A 1.62 o :: Los datos | R A B azul fina & x D A-B e ne :: El punto D es doble | R D A' rojo fina :: La recta homóloga | R O B trazos & x B' D-A' O-B e :: Las dos reglas a la vez ^0
@@ -257,7 +257,7 @@ idea: Si el centro se aleja sin fin, las rectas que salían de él se vuelven pa
 ## Las dos, frente a frente
 % dib 100 56 | bola v 24 6 3.2 rojo V & linea 24 6 8 38 gris & linea 24 6 20 42 gris & linea 24 6 40 38 gris & linea 24 6 30 34 gris & +poli #ffb8a8 8,38 20,42 40,38 30,34 & +poli #ff5533 15.4,23 21.9,24.9 32.5,22 27.2,20 & t 24 47 homología & t 24 53 todo va a un punto :: En pirámides y conos, las aristas se juntan en el vértice | linea 60 38 60 8 gris & linea 72 42 72 12 gris & linea 92 38 92 8 gris & linea 82 34 82 4 gris & +poli #b8ccff 60,38 72,42 92,38 82,34 & +poli #2e6aff 60,20 72,22 92,14 82,12 & flecha 97 34 97 12 rojo & t 76 47 afinidad & t 76 53 siempre en paralelo :: En prismas y cilindros, el centro está en el infinito: es una dirección
 - Pirámide y cono: las aristas van a un vértice. **Homología**. ^0
-- Prisma y cilindro: las aristas son paralelas. **Afinidad**. ^1
+- Prisma y cilindro: las aristas laterales, o las generatrices, son paralelas. **Afinidad**. ^1
 pre: Cortas una columna redonda con un plano inclinado. ¿Qué une la base con el corte? | Una afinidad => Las líneas del cilindro son paralelas. | Una homología con centro => Necesitaría un vértice, como el cono. | Una simetría => El corte es una elipse, no otro círculo.
 ## Donde aparece sin avisar: abatir
 % abate triangulo | planta | gira | arriba
@@ -271,7 +271,7 @@ escribe: Compara la homología y la afinidad y di dónde aparece la afinidad en 
 * ¿Qué puntos no se mueven en una afinidad? | Los del eje => Son dobles. | Los del centro => El centro está en el infinito. | Los más altos => La altura da igual.
 ver: traza e=hz 30 naranja & p A 34 10 o & p B 60 8 e & r A B azul & p A' 44 46 so & j=par B A-A' trazos & R A A' trazos & x _d A-B e & x B' j _d-A' se & r A' B' rojo ^0
 * Una figura abatida y su planta son afines. ¿Cuál es el eje? | La charnela => Los puntos de la charnela no se mueven al girar el plano. | La línea de tierra => Solo si el plano gira alrededor de ella. | La recta de los centros => En una afinidad no hay centro.
-* ¿Qué se conserva en una afinidad? | Los puntos medios => El punto medio de un lado va al punto medio de su afín. | Los ángulos => Un cuadrado puede dar un romboide. | Las longitudes => Solo se conservan sobre el eje y sus paralelas.
+* ¿Qué se conserva en una afinidad? | Los puntos medios => El punto medio de un lado va al punto medio de su afín. | Los ángulos => Un cuadrado puede dar un romboide. | Las longitudes => En general cambian; las paralelas al eje se conservan.
 * ¿En qué dirección van los puntos al abatir, vistos desde arriba? | En perpendicular a la charnela => Cada punto gira en un arco que, visto desde arriba, es una perpendicular al eje. | En paralelo a la charnela => Entonces la distancia al eje no cambiaría. | Hacia un punto fijo => Eso sería una homología.
 ? ¿Qué diferencia la afinidad de la homología? :: En la afinidad el centro está en el infinito: los puntos se unen con rectas paralelas.
 ? ¿En qué se convierte una circunferencia en una afinidad? :: En una elipse.
@@ -282,7 +282,7 @@ idea: Qué pasa cuando un punto, una recta o el eje se van al infinito.
 ## Rectas límite: hasta dónde llega el infinito
 % traza e=hz 28.65 naranja & t 92 33 eje & p O 75.4 7.8 n & p A 59.6 24.7 s & p B 83.8 19.3 n & R A B azul & x D A-B e ne & en A' O A 2.4 o & R D A' rojo :: Una recta y su homóloga | j=par O A-B trazos :: Desde el centro, paralela a la primera | x L j D-A' no & l=par L e verde :: Su corte es el homólogo del infinito
 - Una recta no acaba nunca, pero su homóloga pasa por un punto concreto: el homólogo del **infinito**. ^2
-- Todos esos puntos forman la **recta límite**, paralela al eje. ^2
+- Todos esos puntos forman una **recta límite**, paralela al eje. Hay otra: la de los puntos que se van al infinito. ^2
 ## Qué le pasa a una circunferencia
 % dib 100 56 | arco 20 23 11 0 360 azul & linea 38 4 38 42 rojo & t 36 48 recta límite & flecha 43 23 54 23 gris & curva azul 87,23 86.6,25.2 85.3,27.2 83.2,29 80.5,30.4 77.4,31.2 74,31.5 70.6,31.2 67.5,30.4 64.8,29 62.7,27.2 61.4,25.2 61,23 61.4,20.8 62.7,18.8 64.8,17 67.5,15.6 70.6,14.8 74,14.5 77.4,14.8 80.5,15.6 83.2,17 85.3,18.7 86.6,20.8 87,23 & T 74 48 elipse :: No la toca: ningún punto se va al infinito | ! arco 27 23 11 0 360 azul & linea 38 4 38 42 rojo & +bola p1 38 23 1.6 ambar & t 36 48 recta límite & flecha 43 23 54 23 gris & curva azul 87.5,5 78.5,8 71.1,11 65.4,14 61.3,17 58.8,20 58,23 58.8,26 61.3,29 65.4,32 71.1,35 78.5,38 87.5,41 & flecha 86 6.5 92 3 azul & flecha 86 39.5 92 43 azul & T 74 49 parábola :: La toca en uno: ese punto se va al infinito y la curva se abre | ! arco 33 23 11 0 360 azul & linea 38 4 38 42 rojo & +bola p2 38 13.2 1.6 ambar & +bola p3 38 32.8 1.6 ambar & t 36 48 recta límite & flecha 46 23 55 23 gris & curva azul 87.3,6.4 84.7,11.4 83,15.2 81.8,18.2 81.2,20.7 81,23 81.2,25.3 81.8,27.8 83,30.8 84.7,34.6 87.3,39.6 & curva azul 62.7,6.4 65.3,11.4 67,15.2 68.2,18.2 68.8,20.7 69,23 68.8,25.3 68.2,27.8 67,30.8 65.3,34.6 62.7,39.6 & T 75 48 hipérbola :: La corta en dos: dos puntos se van y salen dos ramas
 - Depende de cuántos de sus puntos se van al infinito. Si la recta límite no la toca, sale una **elipse**. ^0
@@ -306,7 +306,7 @@ ver: traza p O 14 28 o & p A 32 20 n & p B 44 30 s & p C 30 34 s & poli A B C az
 * ¿Cómo es la recta límite respecto al eje? | Paralela => Siempre es paralela al eje de la homología. | Perpendicular => Perpendicular al eje es la dirección de algunas afinidades. | Secante => Si lo cortara, ese punto sería doble y del infinito a la vez.
 ? ¿Qué es una homotecia? :: Una homología con el eje en el infinito: figuras semejantes y lados paralelos.
 ? ¿Cuándo dos rectas homólogas son paralelas al eje? :: Cuando la recta de partida ya lo es: se cortan con él en el infinito.
-? ¿Qué es la recta límite de una homología? :: La formada por los homólogos de los puntos del infinito. Es paralela al eje.
+? ¿Qué es la recta límite de una homología? :: La de los puntos cuyo homólogo está en el infinito. Es paralela al eje. Hay otra en la figura transformada.
 
 # diedrico | Punto y recta en diédrico | Sistema diédrico
 idea: Dos vistas de la misma cosa, desde arriba y de frente, bastan para saber dónde está en el espacio.
@@ -340,7 +340,7 @@ ver: diedro A 30 30 30 | espacio :: Otro punto, con cota 30 ^0
 ? ¿Qué es la línea de tierra? :: La intersección de los planos horizontal y vertical de proyección.
 ? En diédrico, ¿qué es la cota de un punto? :: Su altura sobre el plano horizontal. Se ve en el alzado.
 ? En diédrico, ¿qué es el alejamiento de un punto? :: Su distancia al plano vertical. Se ve en la planta.
-? ¿Cuándo está un punto en una recta, en diédrico? :: Cuando sus dos proyecciones están en las proyecciones de la recta.
+? ¿Cuándo está un punto en una recta, en diédrico? :: Cuando sus dos proyecciones están en las proyecciones de la recta. Si la recta es de perfil, no basta: se mira en la tercera vista.
 
 # plano-diedrico | El plano: trazas, cortes y perpendiculares | Sistema diédrico
 idea: Un plano se dibuja por donde corta al suelo y a la pared. Con eso se halla dónde lo atraviesa una recta.
@@ -370,7 +370,7 @@ ver: traza LT=hz 28 & p N 14 28 o & p _v 80 4 & p _h 86 50 & a2=r N _v rosa & a1
 ver: dib 100 56 | poli suave 20,4 80,4 80,46 20,46 & linea 26 42 74 10 rojo & t 50 52 el alzado ^0
 * Para cortar una recta con un plano, ¿qué plano auxiliar conviene? | Uno proyectante que la contenga => Se ve de canto y la intersección se lee directa. | Uno paralelo al plano dado => No lo cortaría. | Uno perpendicular a la recta => No contiene a la recta.
 * Un plano horizontal, ¿qué traza no tiene? | La horizontal => Es paralelo al suelo y no lo corta. | La vertical => Sí la tiene: una paralela a la línea de tierra. | Ninguna de las dos => A la pared sí la corta.
-* ¿Dónde se cortan las dos trazas de un plano oblicuo? | En la línea de tierra => Es el punto común a los dos planos de proyección y al tuyo. | En el origen de coordenadas => Solo por casualidad. | En el infinito => Eso pasa si son paralelas a la línea de tierra.
+* ¿Dónde se cortan las dos trazas de un plano que no es paralelo a la línea de tierra? | En la línea de tierra => Es el punto común a los dos planos de proyección y al tuyo. | En el origen de coordenadas => Solo por casualidad. | En el infinito => Eso pasa si son paralelas a la línea de tierra.
 ? ¿Qué son las trazas de un plano? :: Las rectas donde corta a los planos horizontal y vertical de proyección.
 ? ¿Qué es un plano proyectante? :: El que es perpendicular a uno de los planos de proyección: en esa vista se ve de canto, como una recta.
 ? ¿Qué forma tiene un plano de perfil en diédrico? :: Es perpendicular a la línea de tierra: sus dos trazas forman una sola recta vertical.
@@ -398,7 +398,7 @@ pre: Abates un triángulo y mides sus lados. ¿Qué puntos no se han movido? | L
 - **Abatimiento**: para figuras dentro de un plano. Gira sobre su traza. ^0
 - **Cambio de plano**: para poner un plano de canto. ^1
 - **Giro**: para medir un segmento. ^2
-- Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^2
+- Los tres buscan lo mismo: que la figura acabe **paralela** a una pared. ^2
 ! Medir longitudes sobre una proyección oblicua: solo son reales si la recta es paralela al plano.
 > Sección de un sólido por un plano y su verdadera magnitud.
 nombra: Medir en diédrico | 2 | vertical ; horizontal ; en planta ; desnivel ; distancia real
@@ -519,7 +519,7 @@ escribe: Explica cómo dibujas el desarrollo de un cono de radio 30 mm y generat
 ver: desarrolla cilindro | cerrado | abre ^0
 num: Un cono tiene 3 cm de radio y 5 cm de generatriz. ¿Cuántos grados tiene el sector de su desarrollo? | 216 | ° => 360 por 3 entre 5.
 * ¿Qué radio tiene el sector que sale al desarrollar un cono? | La generatriz del cono => Es la distancia del vértice al borde. | El radio de la base => Ese da el largo del arco. | La altura del cono => La altura va por dentro, no por la superficie.
-* Un prisma recto de base cuadrada de 3 cm y 8 cm de alto. ¿Qué mide su cara lateral desarrollada? | 12 × 8 cm => El largo es el perímetro de la base: cuatro veces 3. | 9 × 8 cm => 9 es el área de la base. | 3 × 8 cm => Eso es una sola cara.
+* Un prisma recto de base cuadrada de 3 cm y 8 cm de alto. ¿Qué mide el desarrollo de toda su parte lateral? | 12 × 8 cm => El largo es el perímetro de la base: cuatro veces 3. | 9 × 8 cm => 9 es el área de la base. | 3 × 8 cm => Eso es una sola cara.
 ? ¿Qué forma tiene el desarrollo lateral de un cono recto? :: Un sector circular con radio igual a la generatriz.
 ? ¿Cuánto mide de largo el desarrollo lateral de un cilindro de radio $r$? :: $2\pi r$, la vuelta entera de la base.
 ? ¿Cómo se halla el ángulo del desarrollo de un cono? :: 360° por el radio de la base entre la generatriz.
@@ -535,7 +535,7 @@ idea: La perspectiva enseña el volumen de un vistazo; las vistas, las medidas e
 ## Tres caras a la vez
 % pieza 1 1 3 / 1 2 3 / 2 2 3 | caja | iso | alzado | planta | perfil
 - Una **axonometría** enseña tres caras a la vez: se entiende el volumen. ^1
-- Las **vistas** enseñan una cara cada vez, pero sin deformar. ^4
+- Las **vistas** enseñan un lado cada vez, y sin deformar las caras que están de frente. ^4
 - En el examen se pasa de una a otras. ^4
 ## Tres ejes a 120°
 % axo iso
@@ -634,7 +634,7 @@ idea: Lo que ve un ojo quieto a través de un cristal: lo lejano se hace pequeñ
 - Las farolas miden lo mismo y sus pies van en líneas paralelas. ^0
 - En el dibujo, esas líneas se juntan en un punto del horizonte: el **punto de fuga**. ^0
 - Todas las rectas paralelas entre sí comparten **la misma** fuga. ^0
-- Las horizontales fugan siempre en el horizonte. ^0
+- Las horizontales que se alejan fugan en el horizonte. ^0
 pre: Una calle recta y llana. ¿A qué altura se juntan los bordillos en tu dibujo? | A la de tus ojos => Las horizontales fugan en el horizonte. | A la del suelo => Los bordillos suben hacia el horizonte. | A la de los tejados => También bajan hacia el mismo punto.
 ## Subir y bajar el ojo
 % fuga ojos | alto | bajo

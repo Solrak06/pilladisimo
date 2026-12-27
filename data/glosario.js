@@ -2160,7 +2160,7 @@ sección plana; sección de una pirámide | secciones | La figura que sale al co
 punto de fuga | conica-perspectiva | En perspectiva cónica, el punto en el que parecen juntarse las rectas paralelas que se alejan. Si son horizontales, está en la línea del horizonte.
 sistema axonométrico; perspectiva trimétrica | axonometrico | Dibujar en una sola vista sobre tres ejes. **Isométrica**: los tres ángulos iguales. **Dimétrica**: dos iguales. **Trimétrica**: los tres distintos.
 perspectiva dimétrica | axonometrico | Axonométrica con **dos** ejes que se reducen igual y otro distinto. Si los tres son iguales, es isométrica; si ninguno, trimétrica.
-excentricidad | conicas | Dice cuánto se aleja una cónica de ser circunferencia: $e=c/a$. En la elipse es menor que 1; en la parábola, 1; en la hipérbola, mayor que 1.
+excentricidad | conicas | Dice cuánto se aleja una cónica de ser circunferencia. En la elipse y la hipérbola es $e=c/a$: menor que 1 en la elipse y mayor en la hipérbola. En la parábola es siempre 1.
 cónicas; curvas cónicas | conicas | Las curvas que salen al cortar un cono con un plano: **circunferencia** (corte perpendicular al eje), **elipse** (inclinado), **parábola** (paralelo a una generatriz) e **hipérbola** (paralelo a dos generatrices).
 CAD | cad | Dibujo asistido por ordenador. En 2D se dibuja con coordenadas y capas; en 3D se modela la pieza y el programa saca sus vistas.
 croquis; boceto | del-boceto | **Boceto**: la primera idea, rápida y libre. **Croquis**: a mano alzada pero ya con vistas, proporciones y cotas, para poder pasarlo a limpio.

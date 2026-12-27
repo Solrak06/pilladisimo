@@ -21,7 +21,7 @@ caza: Senyals | «No obstant això» indica ((un xoc d'idees)). «Com que» indi
 
 # escriure-val
 caso: Tesi: «Cal ampliar l'horari de la biblioteca». Raó: «Perquè és important».
-r: Què li falta a la raó? | Una dada o un exemple | Més adjectius => «Molt important» tampoc demostra res. | Una altra tesi => Una n'hi ha prou.
+r: Què li falta a la raó? | Una dada o un exemple | Més adjectius => «Molt important» tampoc demostra res. | Una altra tesi => Amb una n'hi ha prou.
 s: «Important» no explica per què.
 s: Amb una dada: «en època d'exàmens es queden fora més de cent estudiants».
 s: Amb un exemple: «el meu germà estudia al bar».

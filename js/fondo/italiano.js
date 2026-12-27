@@ -25,7 +25,7 @@ ej: *Non mi disturbi, **anzi**, mi fa piacere.* No me molestas; al contrario, me
 ## Dilo con otras palabras
 Decir lo mismo de otra manera se entrena con tres movimientos: sinónimo, contrario en negativo y cambio de clase de palabra. Con dos por frase es suficiente para que no parezca copiada.
 Hay que vigilar que el sentido no se mueva. *Alcuni* (algunos) no es *molti*, y *spesso* (a menudo) no es *sempre*.
-ej: *I giovani leggono poco* se puede decir *I ragazzi non amano molto la lettura*.
+ej: *I giovani leggono poco* se puede decir *I ragazzi dedicano poco tempo alla lettura*.
 
 # grammatica
 ## La escena y el golpe
@@ -33,7 +33,7 @@ Son los mismos dos papeles que en español tienen «llovía» y «ha salido», c
 El *passato remoto* (*vidi, andai*) se reserva para la literatura, la historia y el habla de algunas zonas. En el examen se reconoce, pero no hace falta usarlo.
 ej: *Mentre **studiavo**, **è arrivata** mia sorella.* El fondo en imperfetto, la llegada en passato prossimo.
 ## Essere o avere
-Llevan *essere* los verbos sin complemento directo que indican movimiento con destino, estado o cambio, los reflexivos y algunos impersonales: *piacere, sembrare, costare, succedere*.
+Llevan *essere* los verbos sin complemento directo que indican movimiento con destino, estado o cambio, los reflexivos y otros como *piacere, sembrare, costare, succedere*.
 *Volere, potere* y *dovere* toman en principio el auxiliar del verbo que acompañan: *sono dovuto partire*, *ho dovuto studiare*.
 ej: *Il film mi **è piaciuto** molto*, y no *ha piaciuto*: el error más repetido por quien habla español.
 ## Con essere, el participio mira al sujeto
@@ -48,7 +48,7 @@ Las terminaciones son las mismas para *io, tu* y *lui*, y por eso se suele poner
 ej: *Spero che tu **stia** bene.* Espero que estés bien.
 ## Se avessi…
 La hipótesis posible va toda en indicativo: *Se piove, resto a casa*. La imaginaria combina *congiuntivo imperfetto* y *condizionale*. La que ya no tiene remedio, *congiuntivo trapassato* y *condizionale passato*.
-La regla de oro es la misma que en español bien hablado: detrás de *se* no va nunca un condicional.
+La regla de oro es la misma que en español bien hablado: detrás del *se* de condición no va nunca un condicional.
 ej: *Se **fossi venuto**, ti **saresti divertito**.* Si hubieras venido, te habrías divertido.
 ## Congiuntivo o indicativo
 Hay conectores que obligan a un modo sin que importe el sentido. Con *congiuntivo*: *sebbene, benché, nonostante, affinché, prima che, a meno che, purché*. Con indicativo: *anche se, perché* (causa), *dopo che, mentre*.
@@ -83,13 +83,13 @@ Solo afecta al masculino. El femenino es más sencillo: *la* con consonante, *l'
 El indefinido sigue la misma lógica: *un libro, un amico*, pero *uno studente, uno zaino*. En femenino, *una casa* y *un'amica*, con apóstrofo. *Un amico* no lo lleva.
 ej: *Lo **sp**ettacolo, gli **sc**ogli, lo **ps**icologo, l'**o**ro.*
 ## Mia madre, la mia casa
-La excepción es muy concreta: familia, en singular y sin adornos. Si añades algo, vuelve el artículo: *la mia sorella minore*, *il mio papà*, *la mia mamma*.
+La excepción es muy concreta: familia, en singular y sin adornos. Si añades algo, suele volver el artículo: *la mia sorella minore*, *il mio papà*, *la mia mamma*.
 *Loro* lo lleva siempre y no cambia nunca: *il loro padre, la loro casa*. Y *suo* vale para «de él», «de ella» y, con mayúscula, «de usted».
 ej: ***Mio** zio vive con **i suoi** figli nella **loro** vecchia casa.*
 
 # ci-ne-cui
 ## Ci y ne
-*Ci* y *ne* recogen algo ya dicho y no se pueden omitir. *Ci* sustituye a un lugar o a una cosa con *a, in, su*: *Ci penso io*. *Ne* sustituye a una cosa con *di* o a una parte de una cantidad.
+*Ci* y *ne* recogen algo ya dicho, y casi nunca se pueden omitir. *Ci* sustituye a un lugar o a una cosa con *a, in, su*: *Ci penso io*. *Ne* sustituye a una cosa con *di* o a una parte de una cantidad.
 Con *ne* y un tiempo compuesto, el participio concuerda con la cantidad: *Quante mele hai mangiato? Ne ho mangiat**e** due*.
 ej: *Vai a Roma? Sì, **ci** vado domani.* *Hai fratelli? Sì, **ne** ho uno.*
 ## Il ragazzo che, il ragazzo con cui
@@ -123,7 +123,7 @@ ej: *Marco è **più** alto **di** Luca, ma Luca gioca **meglio**.*
 ## Pasiva: el periódico delante
 En italiano hay tres pasivas y cada una tiene un matiz. *È scritto* puede ser el estado; *viene scritto* es la acción en marcha; *va scritto* es la obligación. Las dos últimas solo existen en tiempos simples.
 La cuarta manera es *si* con el verbo: *Qui si parla italiano*, *Si vendono libri*. El verbo concuerda con la cosa.
-ej: *I documenti **vanno consegnati** entro venerdì.* Hay que entregarlos antes del viernes.
+ej: *I documenti **vanno consegnati** entro venerdì.* Hay que entregarlos el viernes como muy tarde.
 ## Me gusta, me gustan
 El verbo concuerda con lo que gusta, no con la persona. A la persona se le pone pronombre (*mi, ti, gli, le, ci, vi*) o *a*: *A Luca piace il calcio*.
 En pasado lleva *essere* y concuerda también: *Mi **sono piaciute** le canzoni*. Funcionan igual *mancare* (echar de menos), *servire* (hacer falta) y *interessare*.
@@ -147,7 +147,7 @@ Los ejercicios de transformación consisten en cambiar una llave por otra. Si te
 *Malgrado* funciona como *nonostante*. Entre dos frases separadas se usan *tuttavia* o *eppure*, que no cambian el modo.
 ej: *Anche se **aveva** la febbre, è uscito* equivale a *Sebbene **avesse** la febbre, è uscito*.
 ## Para que y para
-*Perché* con *congiuntivo* significa «para que», y con indicativo, «porque». El verbo es la única pista, así que hay que mirarlo.
+*Perché* con *congiuntivo* significa «para que», y con indicativo, «porque». El verbo es la mejor pista, así que hay que mirarlo.
 *Affinché* no deja dudas y es más formal. *In modo da* con infinitivo y *in modo che* con *congiuntivo* significan «de manera que».
 ej: *Parlo piano **perché** tutti **capiscano**.* Hablo despacio para que todos entiendan.
 
@@ -167,7 +167,7 @@ ej: ***Viaggiando** si conoscono altre culture.* Viajando se conocen otras cultu
 
 # lessico
 ## Una raíz, muchas palabras
-Los sufijos italianos se parecen a los españoles y se traducen casi solos: *-zione* es «-ción» (*soluzione*), *-ità* es «-dad» (*città, libertà*), *-mento* es «-miento», *-mente* es «-mente», *-tore* es «-tor» o «-dor» (*scrittore*, *giocatore*).
+Los sufijos italianos se parecen a los españoles y se traducen casi solos: *-zione* es «-ción» (*soluzione*), *-tà* es «-dad» (*libertà, felicità*), *-mento* es «-miento», *-mente* es «-mente», *-tore* es «-tor» o «-dor» (*scrittore*, *giocatore*).
 También hay sufijos que dan tamaño o cariño: *-ino* (pequeño), *-one* (grande), *-accio* (malo). *Un libretto* es un libro pequeño; *una parolaccia*, una palabrota.
 ej: *inquinare* da *l'inquinamento* (la contaminación) y *inquinato* (contaminado).
 ## Contrarios
@@ -179,7 +179,7 @@ ej: *I prezzi sono aumentati* tiene como contrario *I prezzi sono **diminuiti***
 Otras muy vivas: *essere al verde* (no tener dinero), *costare un occhio della testa* (costar un ojo de la cara), *prendere in giro* (tomar el pelo), *fare una bella figura* (quedar bien).
 ej: *Domani ho l'esame. — **In bocca al lupo.** — **Crepi.***
 ## Una letra doble, otra palabra
-Las consonantes dobles no son un adorno: distinguen palabras y se pronuncian con una pausa breve. Si al dictarte la palabra notas que la vocal de delante es corta y la consonante pesa, es doble.
+Las consonantes dobles no son un adorno: distinguen palabras y se pronuncian más largas. Si al dictarte la palabra notas que la vocal de delante es corta y la consonante pesa, es doble.
 Parejas que cambian el sentido: *pala* y *palla* (pelota), *sete* (sed) y *sette* (siete), *casa* y *cassa* (caja), *ano* y *anno* (año).
 ej: *Ho diciotto **anni*** : con una sola *n* se diría algo muy distinto.
 
@@ -193,7 +193,7 @@ El italiano toma del inglés más palabras que el español y no las cambia en pl
 Verbos útiles: *cliccare, condividere* (compartir), *cancellare* (borrar), *spegnere* (apagar) y *accendere* (encender). Los dos últimos son irregulares: *spento, acceso*.
 ej: *Prima di dormire bisognerebbe **spegnere** il cellulare.*
 ## Scuola e lavoro
-*Promosso* no es «promocionado» en una empresa, sino aprobado. El aprobado de un examen se dice *superare un esame*, y suspender un examen, *non passarlo*.
+En clase, *promosso* es aprobado; en una empresa, ascendido. El aprobado de un examen se dice *superare un esame*, y suspender un examen, *non passarlo*.
 Para el trabajo: *assumere* (contratar), *licenziare* (despedir), *lo stipendio* (el sueldo), *il colloquio* (la entrevista), *la disoccupazione* (el paro), *fare domanda* (solicitar).
 ej: *Dopo la maturità vorrei **iscrivermi** all'università e cercare un lavoro estivo.*
 

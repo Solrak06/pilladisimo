@@ -97,7 +97,7 @@ clasifica: ¿Essere o avere? | Essere: andare, nascere, piacere, alzarsi ; Avere
 escribe: Racconta la tua ultima vacanza in 60 parole. | *Passato prossimo* para los hechos: *sono andato/a, ho visto* ; *Imperfetto* para la escena: *faceva caldo* ; Con *essere*, el participio concuerda ; *Prima, poi, alla fine*
 * *Da bambino ___ sempre a calcio.* | giocavo => Una costumbre: imperfetto. | ho giocato => Sería un hecho concreto. | gioco => Es presente.
 * *Maria è ___ a casa tardi.* | tornata => Con *essere*, concuerda con Maria. | tornato => Es masculino. | tornate => Es plural.
-* *Ieri ___ una pizza.* | ho mangiato => *Mangiare* va con *avere*. | sono mangiato => *Essere* no va con este verbo. | mangiavo => Sería una escena de fondo.
+* *Ieri ___ una pizza.* | ho mangiato => *Mangiare* va con *avere*. | sono mangiato => *Essere* no va con este verbo. | mangiai => Es el pasado de los relatos escritos.
 * *Giulia si è ___ alle sette.* (alzare) | alzata => Los pronominales van con *essere* y concuerdan. | alzato => Es masculino. | alzate => Es plural.
 ? ¿Qué auxiliar italiano lleva *andare*? :: *Essere*: *sono andato*, *sono andata*.
 ? ¿Qué auxiliar italiano lleva *camminare*? :: *Avere*: *ho camminato*, aunque sea movimiento.
@@ -137,7 +137,7 @@ pre: *Se avrei fame, mangerei.* ¿Qué corriges? | *Se avessi fame* => Detrás d
 clasifica: ¿Indicativo o congiuntivo? | Congiuntivo: sebbene, prima che, affinché, penso che ; Indicativo: perché de causa, mentre, dopo che, so che
 clasifica: ¿Qué modo piden? | Congiuntivo: penso che, credo che, voglio che ; Indicativo: so che, è certo che, vedo che
 escribe: Scrivi tre frasi con *penso che*, *se avessi* e *sono sicuro che*. | *Penso che sia vero*: congiuntivo, opinión ; *Se avessi tempo, verrei*: congiuntivo imperfetto y condicional ; *Sono sicuro che è vero*: indicativo, certeza ; Nunca condicional detrás de *se*
-* *Penso che Marco ___ ragione.* | abbia => *Penso che* pide congiuntivo. | ha => Iría con *so che*. | avrebbe => Es condicional.
+* «Pienso que Marco tiene razón»: *Penso che Marco ___ ragione.* | abbia => *Penso che* pide congiuntivo. | ha => Iría con *so che*. | avrebbe => Sería «tendría».
 ver: balanza [help-circle] Congiuntivo: penso che ; credo che | [check] Indicativo: so che ; dico che ^1
 * *Se ___ tempo, verrei.* | avessi => Congiuntivo detrás de *se*. | avrei => El condicional va en la otra mitad. | ho => Iría con *vengo*.
 * *Sebbene ___ tardi, usciamo.* | sia => *Sebbene* pide congiuntivo. | è => Iría con *anche se*. | sarà => Es futuro.
@@ -490,7 +490,7 @@ pre: *Ha una dipendenza dal cellulare.* ¿Qué le pasa? | Está enganchado al m�
 ## Scuola e lavoro
 % dib 100 56 | poli azul 2,42 20,42 20,50 2,50 & ico a 11 35 5.4 azul school & t 11 26 il liceo :: El instituto | poli verde 21.5,36 39.5,36 39.5,50 21.5,50 & ico b 30.5 29 5.4 verde graduation-cap & t 30.5 20 la maturità :: El examen final | poli ambar 41,30 59,30 59,50 41,50 & ico c 50 23 5.4 ambar book-open & t 50 14 l'università :: La universidad | poli naranja 60.5,24 78.5,24 78.5,50 60.5,50 & ico d 69.5 17 5.4 naranja briefcase & t 69.5 8 il tirocinio :: Las prácticas | poli rojo 80,18 98,18 98,50 80,50 & ico e 89 11 5.4 rojo handshake & t 89 3 il lavoro :: El trabajo
 - ***Il liceo***: el instituto. ***Essere promosso*** es pasar de curso; ***essere bocciato***, repetir. ^0
-- ***La maturità***: la Selectividad italiana. ^1
+- ***La maturità***: el examen de fin de instituto. ^1
 - ***L'università***: la universidad. ^2
 - ***Il tirocinio***: las prácticas. ^3
 - ***Il lavoro***: el trabajo. ^4
@@ -519,7 +519,7 @@ idea: De un párrafo a una línea: sustituir en vez de recortar.
 % dib 100 56 | poli azul 30,26 70,26 66,52 34,52 & +t 50 40 riassunto :: El resumen es una maleta pequeña | ico a 40 12 6 verde lightbulb & t 40 21.5 la idea & ico b 60 12 6 verde circle-help & t 60 21.5 la razón :: Dentro: qué defiende y por qué | ico c 12 16 5.4 gris eye & t 12 25.5 ejemplos & +linea 6 22 18 10 rojo & ico d 12 38 5.4 gris hash & t 12 47.5 cifras & +linea 6 44 18 32 rojo & ico e 88 26 5.4 gris message-circle & t 88 35.5 tu opinión & +linea 82 32 94 20 rojo :: Fuera: todo lo demás
 - El resumen es una maleta pequeña. ^0
 - Dentro: qué defiende y por qué. ^1
-- Fuera: ejemplos, cifras y lo que piensas tú. ^2
+- Fuera: ejemplos, cifras sueltas y lo que piensas tú. ^2
 pre: El texto dice: «Sube un 12 % el uso de la bici, por ejemplo en Bolonia». ¿Qué pasa a tu resumen? | Que se usa más la bici => Es la idea. | Que sube un 12 % => La cifra se queda fuera. | Que pasa en Bolonia => El ejemplo se queda fuera.
 ## Sustituye, no recortes
 % cambia a Internet, la televisione e i giornali / b influenzano / c ragazzi e ragazze => a I mezzi di comunicazione / b influenzano / c i giovani
@@ -529,7 +529,7 @@ pre: El texto dice: «Sube un 12 % el uso de la bici, por ejemplo en Bolonia». 
 > Un resumen de las ideas del texto (2 puntos) y una redacción de 140 a 180 palabras (3 puntos).
 clasifica: ¿Entra en un resumen? | Entra: la idea principal, la razón, la conclusión del autor ; No entra: un ejemplo, una cifra exacta, tu opinión
 escribe: Riassumi in 30 parole un articolo che hai letto questa settimana. | Una idea por párrafo, sin ejemplos ni cifras secundarias ; Tercera persona y presente ; Palabras tuyas: sustituyes, no recortas ; Sin opinión
-* Te faltan veinte palabras. ¿Qué añades? | un ejemplo a un argumento => Desarrolla lo que ya hay. | una tercera idea suelta => Queda sin explicar. | la introducción repetida => No aporta.
+* En tu redacción faltan veinte palabras. ¿Qué añades? | un ejemplo a un argumento => Desarrolla lo que ya hay. | una tercera idea suelta => Queda sin explicar. | la introducción repetida => No aporta.
 * ¿Qué se queda fuera de un resumen? | los ejemplos => Y también las cifras. | la idea principal => Es lo primero que entra. | las razones => Son lo que sostiene la idea.
 * ¿Qué frase abre mejor un resumen? | L'autore sostiene che… => Dice qué hace el autor. | Secondo me… => El resumen no lleva tu opinión. | C'era una volta… => Es de los cuentos.
 * ¿Qué palabra resume *treni, autobus e metro*? | i trasporti => Una palabra para los tres. | i viaggi => Son los desplazamientos. | le strade => Son las calles.
@@ -589,7 +589,7 @@ escribe: Scrivi un testo di 160 parole: «È meglio vivere in città o in campag
 ? ¿Qué verbo resume mejor que *Il testo parla di…*? :: Uno que diga la actitud: *l'autore critica, difende, propone*.
 guia: Resume: *« Ogni mattina Anna prende il treno, poi l'autobus e infine cammina venti minuti per arrivare al lavoro. »*
 ver: cambia a treno, autobus e venti minuti a piedi => a un lungo viaggio ^0
-paso: ¿Cuál es la idea principal? | que tarda mucho en llegar => Todos los datos apuntan ahí. | que va en tren => Es solo un detalle. | que le gusta caminar => El texto no lo dice.
+paso: ¿Cuál es la idea principal? | que hace un viaje largo => Son tres trayectos seguidos. | que va en tren => Es solo un detalle. | que le gusta caminar => El texto no lo dice.
 paso: ¿Qué palabra recoge los tres trayectos? | un viaggio => Los abarca a todos. | un treno => Solo es el primero. | una macchina => No aparece.
 paso: ¿Qué dato sobra en el resumen? | los veinte minutos => Es una cifra. | que va a trabajar => Es el destino. | que ocurre cada día => Dice que es habitual.
 fin: Anna fa ogni giorno un lungo viaggio per andare al lavoro.

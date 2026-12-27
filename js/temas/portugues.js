@@ -36,7 +36,7 @@ escribe: Lê: «O museu está fechado à segunda-feira; nos outros dias, a entra
 ? ¿Qué significa «largo» en portugués? :: Ancho. «Largo» es *comprido* o *longo*.
 guia: «O prato era esquisito, mas o João comeu tudo.» Verdadeiro ou falso: o João achou o prato estranho, mas acabou-o.
 ver: hoja {a:O prato era esquisito}, {b:mas} {c:o João comeu tudo}. / ~ Verdadeiro ou falso: o João acabou o prato. | m a ambar raro | m b verde pero & m c azul lo comió todo ^0
-paso: ¿Qué significa *esquisito*? | raro => Tenía mala pinta. | exquisito => Es el falso amigo. | pequeño => Sería *pequeno*.
+paso: ¿Qué significa *esquisito*? | raro => Algo no le cuadraba. | exquisito => Es el falso amigo. | pequeño => Sería *pequeno*.
 paso: ¿Qué anuncia *mas*? | un contraste => Es «pero». | una suma => «Más» es *mais*. | una causa => Sería *porque*.
 paso: ¿Acabó João el plato? | sim, comeu tudo => *Tudo* es «todo». | não comeu nada => El texto dice lo contrario. | não se sabe => Está escrito.
 fin: Mas es «pero»; mais, «más». Una letra cambia el sentido.
@@ -105,7 +105,7 @@ escribe: Escreve cinco frases com *ser*, *estar*, *ficar*, *tenho estudado* e um
 * *Preciso ___ falar contigo.* ¿Qué falta? | de => *Precisar de*. | a => No es su preposición. | que => Pediría otro sujeto.
 * *Tenho lido muito.* ¿Qué quiere decir? | que llevo un tiempo leyendo => Algo que se repite hasta hoy. | que he leído hoy => Eso es *hoje li*. | que tengo que leer => Eso es *tenho de ler*.
 * *Ela ___ triste com a notícia.* | ficou => Se puso triste. | foi => *Ser* no dice un cambio. | esteve de => Le sobra *de*.
-* *« Vou amanhã », disse a Ana.* ¿Cómo lo cuentas? | Disse que ia no dia seguinte => El verbo y el día dan un paso atrás. | Disse que vai amanhã => Falta el paso atrás. | Disse que foi ontem => Cambia el momento.
+* *« Vou amanhã », disse a Ana.* ¿Cómo lo cuentas un mes después? | Disse que ia no dia seguinte => El verbo y el día dan un paso atrás. | Disse que vai amanhã => Falta el paso atrás. | Disse que foi ontem => Cambia el momento.
 ? ¿Qué significa *tenho estudado muito*? :: Que llevo un tiempo estudiando mucho, de forma repetida.
 ? ¿Qué preposición lleva *gostar* en portugués? :: *De*: *gosto de ler*.
 ? ¿Qué significa *assistir a um jogo* en portugués? :: Ver un partido.
@@ -114,7 +114,7 @@ guia: Cuéntalo: *« Gosto desta cidade », disse o Pedro.*
 ver: cambia a Gosto / b desta / c cidade => a O Pedro disse que gostava / b daquela / c cidade ^0
 paso: ¿Qué une las dos partes? | que => Es una afirmación. | se => Es para preguntas. | de => Va con *gostar*, no aquí.
 paso: ¿En qué tiempo queda *gosto*? | gostava => Presente a imperfecto. | gosta => Falta el paso atrás. | gostou => Sería un hecho cerrado.
-paso: ¿En qué se convierte *desta*? | daquela => *De* y *aquela*, soldadas. | desta => Ya no está cerca. | nesta => Lleva *em*, no *de*.
+paso: ¿En qué se convierte *desta*? | daquela => *De* y *aquela*, soldadas. | desta => Cuando se cuenta, ya se ve de lejos. | nesta => Lleva *em*, no *de*.
 fin: O Pedro disse que gostava daquela cidade.
 
 # futuro-conjuntivo | O futuro do conjuntivo | Verbos
@@ -183,7 +183,7 @@ idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
 - Parte del pasado de *eles*: *tiveram*. ^1
 - Quita *-ram* y añade ***-sse***. ^2
 - *Fizeram, fizesse. Foram, fosse.* ^3
-pre: Sabes *eles disseram*. ¿Cómo dices «si yo dijera»? | *se eu dissesse* => Quitas *-ram* y añades *-sse*. | *se eu dissera* => Es la forma del español. | *se eu dizer* => Es el infinitivo.
+pre: Sabes *eles disseram*. ¿Cómo dices «si yo dijera»? | *se eu dissesse* => Quitas *-ram* y añades *-sse*. | *se eu dissera* => Se parece al español, pero aquí no vale. | *se eu dizer* => Es el infinitivo.
 ## Pedir y mandar
 % dib 100 56 | fig a 12 26 20 azul persona & fig b 28 26 20 verde persona & ico m 20 10 5 verde volume-2 & t 17 42 Fala mais alto. & t 17 48.5 a un amigo, sí :: tu, afirmativo: igual que ele fala | punt 34 6 34 50 gris & fig c 44 26 20 azul persona & fig d 58 26 20 verde persona & ico n 51 10 5 rojo volume-x & t 50 42 Não fales alto. & t 50 48.5 a un amigo, no :: tu, negativo: conjuntivo | punt 66 6 66 50 gris & fig e 74 26 20 azul persona & fig f 91 25 22 tinta persona & ico o 82 10 5 ambar briefcase & t 83 42 Fale mais alto. & t 83 48.5 de respeto :: Formal: conjuntivo siempre
 - A un amigo, afirmativo: ***fala***. ^0
@@ -215,7 +215,7 @@ idea: Un infinitivo que dice quién. En español no existe.
 % cambia a É melhor / b que vayamos / c já => a É melhor / b irmos / c já
 - Detrás de *é melhor, é importante, é preciso*. ^1
 - Detrás de preposición: *para eles **perceberem***, para que entiendan.
-- Si el sujeto es el mismo, infinitivo normal: *quero ir*.
+- Con el mismo sujeto y pegado al verbo, infinitivo normal: *quero ir*.
 pre: «Traigo pan para que comamos». ¿Cómo queda? | *para comermos* => Infinitivo con la marca de *nós*. | *para comer* => No dice quiénes. | *para que comer* => Mezcla dos construcciones.
 ## Pasiva
 % cambia a A Ana / b escreveu / c a carta => c A carta / b foi escrita / a pela Ana
@@ -318,7 +318,7 @@ escribe: Escreve: «Lo compro», «No lo compro», «Lo compraron» e «Quiero c
 ? ¿Qué palabras portuguesas ponen el pronombre delante del verbo? :: La negación, los interrogativos, *que* y adverbios como *já*, *também* y *sempre*.
 guia: Sustituye por un pronombre: *Vou fazer os exercícios.*
 ver: muda fazer os > fazê-los ^0
-paso: ¿Qué pronombre corresponde a *os exercícios*? | os => Complemento directo, masculino plural. | lhes => Es para personas, indirecto. | as => Es femenino.
+paso: ¿Qué pronombre corresponde a *os exercícios*? | os => Complemento directo, masculino plural. | lhes => Es el indirecto: a ellos. | as => Es femenino.
 paso: ¿Qué pasa al juntar *fazer* y *os*? | cae la -r y aparece una l- => *Fazê-los*, con acento. | se escriben seguidos => *Fazer-os* no existe. | aparece una n- => Eso es tras sonido nasal.
 fin: Vou fazê-los.
 
@@ -514,7 +514,7 @@ pre: Repasas y lees *Estou em o jardim*. ¿Qué corriges? | *no jardim* => *Em* 
 - *Gostar* lleva ***de***: *gosto **da** praia*. ^1
 - «Muy» y «mucho» son ***muito***. ^2
 - *Pessoa* es femenino. ^3
-- *A pé*: sin artículo, sin tilde. ^4
+- *A pé*: sin artículo, y la *a* sin tilde. ^4
 ## Carta y mensaje
 % hoja {a:Olá, Rita!} / Escrevo por causa do concerto. / {b:Podes enviar-me} o programa? / {c:Beijinhos,} / Ana | c a Exmo. Senhor Diretor, | c b Poderia enviar-me | c c Com os melhores cumprimentos,
 - Un mensaje a una amiga. Vamos a ponerle traje. ^0
@@ -530,7 +530,7 @@ escribe: Escreve um correio eletrónico formal a pedir informações sobre um cu
 * *Gostaria ___ saber o preço.* ¿Qué falta? | de => *Gostar de*, también en condicional. | a => No es su preposición. | que => Pediría otro verbo conjugado.
 * *Eu ___ muito desta cidade.* | gosto => *Gostar de*, y el sujeto soy yo. | me gusta => Es español. | gosta => Es de *ele* o *ela*.
 * *É um livro ___ bom.* | muito => «Muy» y «mucho» son *muito*. | muy => Es español. | mais => Es «más».
-* ¿Qué palabra no es portuguesa? | pero => Se dice *mas* o *porém*. | porém => Significa sin embargo. | porque => Se escribe igual y da la causa.
+* ¿Qué palabra se ha colado del español? | pero => Se dice *mas* o *porém*. | porém => Significa sin embargo. | porque => Se escribe igual y da la causa.
 ? ¿Cómo se despide una carta formal en portugués? :: *Com os melhores cumprimentos*.
 ? ¿Cómo se dice en portugués «me gusta la playa»? :: *Gosto da praia*: el verbo *gostar* lleva *de*.
 ? ¿Cómo se dice «muy» en portugués? :: *Muito*: *muito bonito*.
@@ -547,7 +547,7 @@ fin: Eu gosto mais do cinema do que da televisão.
 guia: Corrige: *« Yo gusto viajar en tren, pero es caro. »* Escríbela en portugués.
 ver: cambia a Yo gusto / b viajar / c en tren, / d pero es caro => a Eu gosto de / b viajar / c de comboio, / d mas é caro ^0
 paso: ¿Cómo se dice «me gusta viajar»? | gosto de viajar => *Gostar* lleva *de*. | gosto viajar => Falta la preposición. | me gusta viajar => Es español.
-paso: ¿Cómo se dice «en tren» en Portugal? | de comboio => Con *de*. | em tren => *Tren* no es portugués. | em comboio => El medio de transporte va con *de*.
+paso: ¿Cómo se dice «en tren» en Portugal? | de comboio => Con *de*. | em tren => *Tren* no es portugués. | a comboio => Con *a* van *a pé* y *a cavalo*.
 paso: ¿Cómo se dice «pero»? | mas => Sin *i*. | mais => Es «más». | pero => Es español.
 fin: Gosto de viajar de comboio, mas é caro.
 `);

@@ -9,7 +9,7 @@ s: *Largo* es ancho; largo se dice *lungo*.
 s: Las palabras más fáciles son las que más engañan.
 clave: Si una palabra es igual que en español, compruébala dos veces.
 vf: Rispondere
-+ Conviene contestar con tus palabras => Copiar la frase entera baja la nota.
++ Conviene contestar con tus palabras => En las respuestas abiertas, copiar la frase entera baja la nota.
 - «Guardare» quiere decir guardar => Es mirar. Guardar es *conservare* o *mettere via*.
 - Una respuesta es verdadera si repite palabras del texto => Es la trampa más habitual.
 

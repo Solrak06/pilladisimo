@@ -193,7 +193,7 @@ ej: Entre *Tirant lo Blanc* (1490) i *Nosaltres, els valencians* (1962) hi ha qu
 ## El segle d'or
 València va ser al segle XV una de les ciutats més riques de la Mediterrània, i la literatura ho reflectix. March parla d'un jo que patix i dubta; Martorell escriu una novel·la amb humor i detalls reals que Cervantes va elogiar en el *Quixot*.
 Isabel de Villena escriu una *Vita Christi* per a les monges del seu convent, en la qual les dones tenen veu pròpia. Jaume Roig, en *L'espill*, representa el contrari: la sàtira misògina.
-ej: March firma dins del poema: «jo só aquest que em dic Ausiàs March». El *jo* del poeta passa a primer pla, i això era nou.
+ej: March firma dins del poema: «jo só aquest que em dic Ausiàs March». El *jo* del poeta s'analitza per dins amb una sinceritat nova.
 ## Veus de la postguerra i la democràcia
 La postguerra va deixar la literatura en valencià quasi sense públic, i alguns autors van escriure en les dos llengües, com Maria Beneyto. La seua poesia parla de les dones i dels qui no tenen veu.
 Amb la democràcia arriben editorials, premis i lectors. Isabel-Clara Simó, Carme Miquel, Josep Lozano, Ferran Torrent o Manuel Baixauli obrin la narrativa a gèneres i mons nous.
@@ -201,7 +201,7 @@ ej: Ferran Torrent porta la novel·la negra i l'humor als carrers de València.
 
 # fuster-estelles
 ## Fuster: pensar és dubtar
-L'assaig és el gènere de Fuster: un text breu en primera persona que pensa en veu alta. Es pregunta per coses quotidianes i desconfia de les veritats solemnes.
+L'assaig és el gènere de Fuster: un text sovint breu i personal que pensa en veu alta. Es pregunta per coses quotidianes i desconfia de les veritats solemnes.
 *Nosaltres, els valencians* va canviar la manera d'explicar la història i la identitat del país, i va obrir un debat que encara dura. El seu estil, l'aforisme, busca la frase exacta.
 ej: Un aforisme és una idea sencera en una línia: diu poc i obliga a pensar molt.
 ## Estellés: l'amor en una ciutat trista

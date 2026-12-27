@@ -2,7 +2,7 @@ FONDO('aleman', String.raw`
 # lesen
 ## Busca el verbo, y mira el final
 En una frase alemana el significado puede estar partido en dos: la mitad en la segunda posición y la otra mitad al final. Por eso no se traduce de izquierda a derecha: primero se busca el verbo, después se mira la última palabra y solo entonces se decide qué significa.
-Si la frase tiene un modal (*kann, muss, will*), lo que hay al final es un infinitivo; si tiene *haben* o *sein*, un participio. El final de la frase siempre guarda algo.
+Si la frase tiene un modal (*kann, muss, will*), lo que hay al final es un infinitivo; si el pasado va con *haben* o *sein*, un participio. El final de la frase siempre guarda algo.
 ej: *Sie macht das Fenster auf* : *aufmachen*, abrir. *Sie macht das Fenster zu* : *zumachen*, cerrar. La diferencia está en la última palabra.
 ## Un prefijo cambia el verbo
 Los prefijos separables son casi siempre palabras que también existen solas: *an, auf, aus, mit, nach, vor, zurück*. Llevan el acento y se despegan en presente y en pasado simple. En el diccionario se buscan unidos.
@@ -80,7 +80,7 @@ Con *seit*, lo que todavía continúa va en presente: *Ich **wohne** seit drei J
 ej: *Ich habe **vor** zwei Jahren angefangen und lerne also **seit** zwei Jahren Deutsch.*
 ## Nicht o kein
 La prueba es rápida: si en la frase afirmativa pondrías *ein* o nada delante del nombre, la negativa lleva *kein*. Si pondrías *der, die, das* o *mein*, lleva *nicht*.
-*Nicht* se coloca delante de lo que niega, y al final si niega la frase entera: *Ich kaufe das Buch **nicht***. *Nicht rot* niega solo el color.
+*Nicht* se coloca delante de lo que niega, y hacia el final si niega la frase entera: *Ich kaufe das Buch **nicht***, pero *Ich kann **nicht** kommen*. *Nicht rot* niega solo el color.
 ej: *Das ist **kein** Problem. Das ist **nicht** mein Problem.*
 
 # verben
@@ -122,7 +122,7 @@ La negación guarda una trampa: *du **musst nicht*** no es «no debes», sino «
 ej: *Hier **darf** man nicht rauchen* (está prohibido). *Du **musst** nicht kommen* (no es necesario).
 ## Zu o sin zu
 La construcción con *zu* va al final y suele separarse con coma. En los separables, *zu* se mete entre el prefijo y el verbo: *Ich habe vergessen, dich an**zu**rufen*.
-Se usa sobre todo cuando las dos acciones son de la misma persona. Si cambia, hay que pasar a *dass*: *Ich hoffe, **dass du** kommst*.
+Se usa sobre todo cuando las dos acciones son de la misma persona. Si cambia, con *hoffen* o *glauben* hay que pasar a *dass*: *Ich hoffe, **dass du** kommst*.
 ej: *Es ist wichtig, jeden Tag ein bisschen **zu lesen**.* Una frase útil para cualquier redacción.
 ## El verbo se sienta en la segunda silla
 La regla del segundo lugar cuenta bloques, no palabras. *Am nächsten Montag* son tres palabras y un solo bloque: el verbo va justo detrás.
@@ -220,14 +220,14 @@ ej: *Meiner Meinung nach **sollten** alle Schüler eine zweite Sprache lernen.* 
 # korrigieren
 ## Fórmulas que ya vienen hechas
 Aprender ocho o diez fórmulas enteras, con su orden de palabras incluido, da seguridad y ahorra tiempo. Lo importante es saber qué viene detrás: con *dass*, verbo al final; con *außerdem* o *heutzutage*, verbo pegado.
-Otras que se pueden combinar: *Es ist klar, dass…*, *Zum Beispiel…*, *Auf der einen Seite…*, *Aus diesem Grund…*, *Ich würde vorschlagen, …zu*.
+Otras que se pueden combinar: *Es ist klar, dass…*, *Zum Beispiel…*, *Auf der einen Seite…*, *Aus diesem Grund…*, *Ich würde vorschlagen, … zu* e infinitivo.
 ej: ***Heutzutage** haben fast alle Schüler ein Handy. **Außerdem** benutzen sie es auch im Unterricht.*
 ## Un texto entero, desmontado
 En seis frases aparecen los tres órdenes del alemán: verbo segundo (*haben*), verbo tras conector (*deshalb sollte*) y verbo al final (*weil… findet*). Eso es lo que hace que un texto parezca de buen nivel.
 También hay un verbo separable en uso (*lenkt… ab*) y un comparativo con *als*. No hace falta más vocabulario difícil.
 ej: Para adaptar el modelo a otro tema solo cambian los nombres: *Sollte man Autos in der Stadt verbieten?*
 ## Corrige con cuatro lupas
-Cada pasada busca una sola cosa. La del verbo es la más rentable: subraya el verbo de cada frase y cuenta bloques delante. Si hay dos, algo está mal.
+Cada pasada busca una sola cosa. La del verbo es la más rentable: subraya el verbo de cada frase principal y cuenta bloques delante. Si hay dos, algo está mal. Con *weil*, *dass* o *wenn*, mira que esté al final.
 Las mayúsculas incluyen los infinitivos convertidos en nombre (*das Lesen*) y dejan fuera los adjetivos de nacionalidad (*ein **deutscher** Film*).
 ej: *Gestern ich bin ins kino gegangen* se corrige así: *Gestern **bin ich** ins **K**ino gegangen*.
 ## Lo que se mira al corregir
