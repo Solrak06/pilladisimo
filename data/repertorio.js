@@ -217,6 +217,19 @@ Yacimientos en la sierra de Burgos, con algunos de los restos humanos **más ant
 - **Homo antecessor**: unos 800 000 años o más, en la Gran Dolina.
 - **Sima de los Huesos**: restos de casi treinta individuos de hace unos 430 000 años, emparentados con los neandertales.
 Enseña cómo vivieron y cazaron los primeros pobladores de la Península, en el Paleolítico.
+# causas de la union de castilla y aragon; causas de la union de los reyes catolicos; causas de la unificacion de los reyes catolicos; por que se unieron castilla y aragon; causas de la union dinastica; causas de la unidad de los reyes catolicos | monarquia-hispanica
+- **Un matrimonio**: Isabel de Castilla y Fernando de Aragón se casan en 1469.
+- **Castilla necesitaba un aliado**: Isabel disputaba el trono a Juana la Beltraneja, a la que apoyaba Portugal.
+- **Aragón también**: Francia le amenazaba en la frontera y en Italia.
+- **Intereses comunes**: acabar con Granada, frenar a la nobleza y dar más poder a los reyes.
+? consecuencias de la unión de Castilla y Aragón ; qué fue la Concordia de Segovia
+# consecuencias de la union de castilla y aragon; consecuencias de la union de los reyes catolicos; consecuencias de la unificacion de los reyes catolicos; consecuencias de la union dinastica; consecuencias de la unidad de los reyes catolicos | monarquia-hispanica
+- **Una sola política hacia fuera**, con dos coronas: cada reino sigue con sus leyes, sus Cortes, su moneda y sus aduanas.
+- **Territorio**: toman Granada en 1492 y Fernando incorpora Navarra en 1512.
+- **Una sola religión**: Inquisición desde 1478, expulsión de los judíos en 1492 y conversión forzosa de los mudéjares.
+- **Reyes más fuertes**: Santa Hermandad, Consejo Real, corregidores y audiencias.
+- **Hacia fuera**: América, desde 1492, y bodas de sus hijos que traerán a los Habsburgo.
+? causas de la unión de Castilla y Aragón ; qué hicieron los Reyes Católicos
 # concordia de segovia; que fue la concordia de segovia; union de castilla y aragon; union dinastica; union de los reyes catolicos | monarquia-hispanica
 El acuerdo de **1475** entre Isabel y Fernando para gobernar juntos Castilla. Al heredar Fernando Aragón, en 1479, queda una **unión dinástica**: los mismos reyes, pero cada corona conserva sus leyes, sus Cortes, su moneda y sus fronteras.
 # guerra de las germanias; las germanias; que fueron las germanias; diferencia entre comunidades y germanias; comunidades y germanias | austrias-mayores
@@ -5854,6 +5867,28 @@ Riesgo = **peligrosidad** × **exposición** × **vulnerabilidad**.
 - Exposición: cuánta gente y bienes hay ahí.
 - Vulnerabilidad: cuánto daño les haría.
 El volcán no se puede apagar; lo que se puede bajar es la exposición y la vulnerabilidad.
+# causas de la contaminacion; causas de la contaminacion atmosferica; causas de la contaminacion del aire; de donde viene la contaminacion; que causa la contaminacion | contaminacion
+**Del aire**:
+- **Tráfico**: óxidos de nitrógeno y partículas.
+- **Calefacciones, industria y centrales térmicas**: CO₂, dióxido de azufre y partículas.
+- **Agricultura y ganadería**: metano y amoniaco.
+- **Naturales**: volcanes, incendios y polvo del desierto.
+**Del agua y del suelo**: vertidos sin depurar, abonos y pesticidas, minas, basura y plásticos.
+? consecuencias de la contaminación ; qué es la lluvia ácida
+# consecuencias de la contaminacion; consecuencias de la contaminacion atmosferica; consecuencias de la contaminacion del aire; efectos de la contaminacion; efectos de la contaminacion atmosferica | contaminacion capas-fluidas
+- **Salud**: asma, bronquitis y problemas de corazón. Las partículas más finas llegan a la sangre.
+- **Lluvia ácida**: los óxidos de azufre y de nitrógeno dan ácidos que dañan bosques, lagos y monumentos.
+- **Más efecto invernadero**: el CO₂ y el metano calientan el clima.
+- **Menos ozono arriba**: los CFC lo destruyen y llegan más rayos ultravioleta.
+- **En el agua**: los abonos hacen crecer algas que, al pudrirse, dejan al resto sin oxígeno. Es la eutrofización.
+? causas de la contaminación ; medidas contra la contaminación
+# medidas contra la contaminacion; soluciones a la contaminacion; como reducir la contaminacion; medidas contra la contaminacion atmosferica | contaminacion
+- **Gastar menos energía** y sacarla de fuentes renovables.
+- **Moverse de otra manera**: transporte público, bici, coche eléctrico y zonas de bajas emisiones.
+- **Filtros y catalizadores** en chimeneas y coches.
+- **Depurar el agua** antes de devolverla y usar menos abonos.
+- **Leyes y acuerdos**: límites de emisión, y el que contamina paga. El Protocolo de Montreal frenó los CFC.
+? causas de la contaminación ; consecuencias de la contaminación
 @ dibujoartistico
 # encaje; que es el encaje; como se encaja un dibujo; encajar un dibujo; encajar una figura | dibujar-examen interpretar-modelo
 Situar en el papel el tamaño, la inclinación y las proporciones antes de dibujar ningún detalle.

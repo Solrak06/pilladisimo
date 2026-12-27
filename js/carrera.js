@@ -1,5 +1,5 @@
 /* La carrera: un minuto de preguntas rápidas de una materia o de un bloque. Cada acierto salta una valla; tres seguidas, y corre más. También sin reloj.
-   Las preguntas no se escriben aquí: salen de los juegos y las pruebas de cada lección (parejas, cajas, orden y las de opciones cortas).
+   Las preguntas no se escriben aquí: salen de los juegos y las pruebas de cada lección (parejas, cajas, orden y las de opciones cortas) y de las frases de «verdadero o falso».
    CARRERA.preguntas(lecciones) las saca, sin tocar la página; CARRERA.vista(app, m, n) la pinta (n: el bloque, o nada para la materia entera). La mejor marca, en prog.car. */
 (function () {
   'use strict';
@@ -8,8 +8,8 @@
 
   /* ---------- de dónde salen ---------- */
   // cada una: { c: de qué va el juego, q: lo que se pregunta, o: [la buena, otras…], t: la lección, k: el tipo, f: por qué }
-  function preguntas(T) {
-    const R = [];
+  function preguntas(T, m) {
+    const R = []; if (m && window.AFIRMA) { const de = new Set(T.map(t => t.id)); AFIRMA.banco().forEach(b => { if (b.mano && b.m === (m === 'cs' ? 'mat' : m) && de.has(b.t) && corto(b.f[0], 96)) R.push({ c: 'Verdadero o falso', q: b.f[0], o: b.v ? ['Verdadero', 'Falso'] : ['Falso', 'Verdadero'], t: b.t, k: 'vf', de: 'Verdadero o falso', f: b.p }); }); } // las frases de «verdadero o falso» (data/afirma.js)
     T.forEach(({ id, X }) => {
       (X.juegos || []).forEach(J => {
         if (J.k === 'parejas' && J.pares.length > 2) J.pares.forEach(([a, b], i) => { if (corto(a, 60) && J.pares.every(p => corto(p[1], 62))) R.push({ c: J.n, q: a, o: [b, ...J.pares.filter((_, j) => j !== i).map(p => p[1])], t: id, k: 'par', de: J.n }); });
@@ -32,7 +32,7 @@
   const VALLA = '<svg viewBox="0 0 70 80" aria-hidden="true"><path d="M10,80V12M60,80V12" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/><rect x="2" y="14" width="66" height="20" rx="6" fill="#fff"/><path d="M4,34l14,-20h14l-14,20ZM34,34l14,-20h14l-14,20Z" fill="var(--k)"/><rect x="2" y="14" width="66" height="20" rx="6" fill="none" stroke="var(--ink)" stroke-width="4"/></svg>';
 
   function vista(app, m, n) {
-    limpia(); const B = [...new Set(temasDe(m).map(t => t.bloque))][n - 1], T = temasDe(m).filter(t => !B || t.bloque === B), P = preguntas(T.map(t => ({ id: t.id, X: SESION.contenido(m, t.id) }))), M = materia(m), clave = B ? `${m}:${n}` : m, mejor = () => (prog.car || {})[clave] || 0, K = PIEZAS.color(m);
+    limpia(); const B = [...new Set(temasDe(m).map(t => t.bloque))][n - 1], T = temasDe(m).filter(t => !B || t.bloque === B), P = preguntas(T.map(t => ({ id: t.id, X: SESION.contenido(m, t.id) })), m), M = materia(m), clave = B ? `${m}:${n}` : m, mejor = () => (prog.car || {})[clave] || 0, K = PIEZAS.color(m);
     app.innerHTML = `<div class="cr" style="--k:${K};--kt:${PIEZAS.sobre(K)}"><div class="cr-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">Carrera de ${esc(B || M.nombre)}</h1><p class="cr-m" aria-hidden="true"><b>0</b> m</p><p class="cr-r" aria-hidden="true"></p><p class="cr-t" role="timer" aria-label="Segundos que quedan"></p></div>
       <div class="cr-w" aria-hidden="true"><div class="cr-f">${DECO(m)}${DECO(m)}${DECO(m)}</div><div class="cr-s"></div><div class="cr-v">${VALLA}</div><div class="cr-y">${pieza(m)}</div></div><div class="cr-b"><i></i></div><div class="cr-p"></div></div>`;
     const W = $('.cr-w', app), Y = $('.cr-y', app), V = $('.cr-v', app), z = $('.pz', Y), Z = $('.cr-p', app), me = $('.cr-m b', app), ra = $('.cr-r', app), re = $('.cr-t', app), ba = $('.cr-b i', app); $$('.dp', W).forEach(x => { x.style.animation = 'none'; });
@@ -49,7 +49,7 @@
     const tic = () => { const t = performance.now(); if (!para && conReloj && !document.hidden) { queda -= t - ultimo; reloj(); if (queda <= 0) fin(); } ultimo = t; };
 
     function otra() {
-      if (!viva) return; if (!conReloj && hechas >= SIN) return fin(); if (!cola.length) cola = baraja(P); Q = cola.shift(); const o = al([Q.o[0], ...al(Q.o.slice(1)).slice(0, Q.k === 'caja' ? 3 : 2)]);
+      if (!viva) return; if (!conReloj && hechas >= SIN) return fin(); if (!cola.length) cola = baraja(P); Q = cola.shift(); const o = Q.k === 'vf' ? ['Verdadero', 'Falso'] : al([Q.o[0], ...al(Q.o.slice(1)).slice(0, Q.k === 'caja' ? 3 : 2)]);
       Z.innerHTML = `<p class="cr-d">${Q.k === 'test' ? L(Q.c) : L(Q.de)}</p><h2 aria-live="polite">${Q.k === 'orden' ? Q.q : L(may(Q.q, m))}</h2><div class="cr-o" data-n="${o.length}">${o.map((t, i) => `<button class="fic" data-i="${i}">${L(t)}</button>`).join('')}</div><p class="cr-x" role="status"></p>`; mates(Z); if (foco) $('.fic', Z).focus({ preventScroll: true }); foco = false;
       $$('.fic', Z).forEach((b, i) => { b.onclick = () => juzga(b, o[i] === Q.o[0], o); }); para = false; ultimo = performance.now(); reloj(); cara(z, seg > 2 ? 'abierta' : 'contenta'); ritmo(base()); V.style.rotate = ''; V.style.opacity = 1; mueve(ancho() + 40, yo() + Math.min(ancho() * .3, 330), 1500, 'cubic-bezier(.2,.7,.3,1)');
     }

@@ -14,13 +14,13 @@
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
   fab.onclick = abre; $('[data-ac]', caja).onclick = () => cierra(); document.addEventListener('keydown', e => { if (e.key === 'Escape' && !caja.hidden) cierra(); }); // en el documento: al borrar un botón pulsado, el foco se va del panel
   const quimica = t => t.replace(/\b(?:[A-Z][a-z]?\d*){2,}\b/g, f => f.replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[d]));   // CH3COOH se lee CH₃COOH
-  const sugiere = l => `<div class="sigue">${l.map(x => x.replace(/^[¿]?\p{Ll}/u, c => c.toUpperCase())).map(x => `<button data-q="${esc(x)}">${esc(quimica(x))}</button>`).join('')}</div>`;
+  const sugiere = l => `<div class="sigue${l.length > 1 && l.every(x => x.length < 13) ? ' junta' : ''}">${l.map(x => x.replace(/^[¿]?\p{Ll}/u, c => c.toUpperCase())).map(x => `<button data-q="${esc(x)}">${esc(quimica(x))}</button>`).join('')}</div>`;
   // saluda la pieza de la materia, y propone los apartados de la lección que está abierta
   const quien = $('.quien-a', caja), cabeza = () => { const p = m || 'lengua'; if (quien.dataset.p !== p) { quien.dataset.p = p; quien.innerHTML = PIEZAS.pieza(p); } caja.style.setProperty('--k', PIEZAS.color(p)); return $('.pz', quien); };
   // salen de la lección, que ya está cargada: no hay que esperar al resto del temario
   const apartados = () => { const X = (TEMAS[m] || []).find(x => x.id === t), H = window.TOPICS && TOPICS[t]; return [...new Set((X ? X.secciones.map(s => s.titulo || '') : H ? [...H.html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(x => x[1]) : []).map(s => s.replace(/<[^>]+>/g, '').trim()))].filter(s => s.length > 5 && s.length < 46 && !/[$&*]|^Autoeval/.test(s)); };
   function saluda() {
-    cabeza(); const T = t && tema(m, t), ap = T ? apartados().slice(0, 3) : [], L = !window.CEREBRO && !ap.length ? [] : ap.length ? [...ap, `Errores típicos: ${T.titulo}`] : CEREBRO.ejemplos(m).slice(0, 4);
+    cabeza(); const T = t && tema(m, t), ap = T ? apartados().slice(0, 3) : [], L = !window.CEREBRO && !ap.length ? [] : ap.length ? [...ap, `Errores típicos: ${T.titulo}`] : m && window.AFIRMA && AFIRMA.tiene(m) ? [...CEREBRO.ejemplos(m).slice(0, 3), 'Ponme una de verdadero o falso'] : CEREBRO.ejemplos(m).slice(0, 4);
     log.innerHTML = `<div class="hola"><p class="di">${T ? `¿Qué no te cuadra de «${esc(T.titulo)}»?` : m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o pega el enunciado de un examen.'}</p>${L.length ? sugiere(L) : ''}<p class="aut">${aj.ia.tipo === 'no' ? 'Contesta un programa automático, con lo que hay escrito en la web.' : 'Contesta la IA que has conectado, y puede equivocarse. No le des datos personales.'}</p><div class="pj" aria-hidden="true">${PIEZAS.pieza(m || 'lengua')}</div></div>`; if (L.length) PIEZAS.gesto($('.hola .pz', log), 'saluda', 'abierta');
   }
   log.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) pregunta(b.dataset.q); });
