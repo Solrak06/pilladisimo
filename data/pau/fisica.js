@@ -136,7 +136,7 @@ c) (1 punto) La actividad de la muestra al cabo de 1 año.
 - El exponente: $\lambda t=4.17*10^{-9}*3.15*10^7=0.131$. Vale lo mismo hacerlo en días: $\frac{\ln2}{1925.2}*365$.
 - $A=2.64*10^9*e^{-0.131}$. Solo ha bajado un 12 %, porque un año es mucho menos que el periodo.
 = $A=2.31*10^9$ Bq
-! En el exponente, $\lambda$ y $t$ van en la misma unidad: los dos en segundos o los dos en días.
+! En el exponente, $\lambda t$ no puede tener unidades: si $\lambda$ va en $\mathrm{s^{-1}}$, el tiempo va en segundos; si va en $\mathrm{d\'ias^{-1}}$, en días.
 # 4B | 2,5 | Física del siglo XX | Protones en el PS Booster
 Dentro del complejo de aceleradores que suministran protones al LHC (Large Hadron Collider) está el PS Booster, un acelerador circular capaz de acelerar protones hasta una energía cinética de 1,4 GeV. Determine:
 a) (1,5 puntos) La masa relativista de los protones cuando su energía cinética es de 1,4 GeV.
@@ -223,7 +223,7 @@ c) (1 punto) La velocidad de oscilación de la onda en el punto $x=2$ m y en el 
 ## c)
 - La velocidad de oscilación es la derivada respecto al tiempo: $v=-12\pi\sin\left(6\pi t-2\pi x+\frac\pi4\right)$ cm/s.
 - En $x=2$ y $t=3$: el ángulo es $18\pi-4\pi+\frac\pi4$, que equivale a $\frac\pi4$. $v=-12\pi\sin\frac\pi4=-26.7$ cm/s.
-- La máxima se alcanza cuando el seno vale 1: $v_{max}=A\omega=12\pi=37.7$ cm/s.
+- La rapidez es máxima cuando el seno vale 1 o −1: $v_{max}=A\omega=12\pi=37.7$ cm/s.
 = $v=-26.7$ cm/s y $v_{max}=37.7$ cm/s
 ! No es la velocidad de la onda, 3 m/s: esa es la del dibujo que avanza. Esta es la de un punto que sube y baja.
 # 3A | 2,5 | Campo electromagnético | Dos hilos paralelos al eje z
@@ -287,7 +287,7 @@ c) (0,5 puntos) La corriente de fotoelectrones del material 2 en amperios si la 
 - La energía del fotón: $E=hf=6.63*10^{-34}*5*10^{14}=3.32*10^{-19}$ J $=2.07$ eV. ^1
 - En el material 1 sobra un poco: $E_c=2.07-2=0.07$ eV.
 - En el material 2 no llega a los 3 eV: no sale ningún electrón, por mucha luz que haya.
-= $E_{c1}=0.072$ eV y $E_{c2}=0$ eV
+= $E_{c1}=0.072$ eV; en el material 2 no hay emisión
 ## c)
 - Con 4 eV sí hay efecto en el material 2. Si cada fotón saca un electrón, salen $2*10^{15}$ electrones por segundo. ^2
 - La corriente es carga por segundo: $I=2*10^{15}*1.6*10^{-19}$.

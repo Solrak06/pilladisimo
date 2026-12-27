@@ -449,6 +449,7 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;m
 @media (max-width:620px){.enu-p{font-size:18px}.enu-p .ap.sub{margin-left:12px}}
 @media (max-width:620px){.tabla-enu table{font-size:15px;hyphens:auto}.tabla-enu :is(th,td){padding-right:11px}.tabla-enu :is(th,td):last-child{padding-right:0}}
 .fechas th[scope=row]{font-weight:600;text-align:left}.fechas .mia>*{background:color-mix(in srgb,#ffc629 26%,transparent)}
+.tab-eq td,.tab-eq th{padding:5px 0;text-align:left;font-variant-numeric:tabular-nums}.tab-eq :is(td,th)+:is(td,th){padding-left:16px;white-space:nowrap}
 .asis-d{background:var(--t);border-radius:18px;margin:10px 0 14px;overflow:hidden}.asis-d .esc-d{min-height:0;max-height:none}
 .asis .ej-a.uno{list-style:none;padding-left:0}.asis>header{min-width:0}.asis>header label{min-width:0;flex:0 1 170px}.asis>header select{width:100%}.asis>header button{flex:none}
 @media (max-width:359px){h1{font-size:34px}h1.largo{font-size:31px}.esc-m.idea .esc-t h2{font-size:31px}.katex{font-size:.96em}.barra{gap:4px;padding:0 12px}.barra .fab,.barra #fab{padding:8px 10px}.barra nav a{font-size:11px;letter-spacing:-.02em}.labs .tramos button{flex-basis:46%!important}.indice a:not(.multi a){gap:10px}.indice em{max-width:48%;font-size:14px;hyphens:auto}.indice .corta,.universo .ex span{hyphens:auto}.cab-b{flex-wrap:wrap}.semana{gap:3px}.semana .ex span{font-size:11px;letter-spacing:-.03em}}

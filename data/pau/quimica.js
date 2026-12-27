@@ -968,7 +968,7 @@ d) (0,5 puntos) ¿Es posible la formación de los compuestos D₂ y BD? En caso 
 - (C) tiene 19 electrones y el último en $3d$, con el $4s$ vacío, que tiene menos energía: está **excitado**. En su estado fundamental: $1s^22s^22p^63s^23p^64s^1$ (potasio). ^0
 - (A) tiene 41 electrones y también se ha saltado el $4s$ y el $5s$: está **excitado**. Según el orden de llenado, su estado fundamental es $1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^3$ (niobio).
 - (B) y (D) siguen el orden: están en su estado fundamental.
-- El niobio real es una excepción, $[\text{Kr}]4d^45s^1$, pero lo que se pide es aplicar el orden.
+- El niobio es una de las excepciones al orden de llenado: su configuración real es $[\text{Kr}]4d^45s^1$. Aquí basta con ver que la que dan no es la de menor energía.
 = Sí: (A) y (C)
 + 0.5 | (C) está excitada: el fundamental acaba en $3p^6 4s^1$ | c, 4s
 + 0.5 | (A) está excitada: se ha saltado el $4s$ y el $5s$ | a, 5s
@@ -1026,7 +1026,7 @@ d) (0,5 puntos) Explique cuál/es conduce/n la corriente eléctrica a temperatur
 ## d)
 - Para conducir hacen falta cargas que se muevan.
 - El $\mathrm{Fe}$ tiene electrones libres: conduce.
-- El $\mathrm{NaBr}$ tiene iones, pero sólido están fijos en la red: no conduce hasta que se funde o se disuelve. Las moléculas no tienen cargas libres.
+- El $\mathrm{NaBr}$ tiene iones, pero en estado sólido están fijos en la red: no conduce hasta que se funde o se disuelve. Las moléculas no tienen cargas libres.
 = Solo el hierro
 + 0.25 | El hierro, porque sus electrones se mueven libremente | fe/hierro, electrones
 + 0.25 | El $\mathrm{NaBr}$ sólido no: sus iones están fijos | nabr, solido/fijos/red/fundido/disuelto
@@ -1088,7 +1088,7 @@ d) (0,5 puntos) El nombre correcto del compuesto del apartado anterior es *trans
 + 0.4 | Verdadera: son isómeros de función | verdader, funcion
 ## b)
 - $\mathrm{CH_{3}\text{–}CHCl\text{–}CH_{2}\text{–}CH_{3}}$: todos los enlaces son sencillos y giran libremente.
-- Para tener *cis* y *trans* hace falta un doble enlace. Lo que sí tiene es un carbono con cuatro grupos distintos: isomería óptica.
+- En una cadena abierta, para tener *cis* y *trans* hace falta un doble enlace. Lo que sí tiene es un carbono con cuatro grupos distintos: isomería óptica.
 = Falsa
 + 0.5 | Falsa: no tiene doble enlace | fals, doble
 ## c)
@@ -1188,7 +1188,7 @@ c) (0,75 puntos) El $\mathrm{Cr^{3+}}$ y otros cationes metálicos se pueden rec
 - $M=52+3*17=103$ g/mol. $s=\frac{1.3*10^{-6}}{103}=1.26*10^{-8}$ M.
 - $K_s=[\mathrm{Cr^{3+}}][\mathrm{OH^-}]^3=s*(3s)^3=27s^4$
 = $K_s=6.9*10^{-31}$
-! 0,0013 mg son $1.3*10^{-6}$ g. Un error de mil en la solubilidad se convierte en uno de $10^{12}$ en $K_s$.
+! 0,0013 mg son $1.3*10^{-6}$ g. Un error de mil en la solubilidad se convierte en uno de $10^{12}$ en $K_s$. La cuenta es la que se pide en el examen: supone que todo el $\mathrm{OH^-}$ sale del hidróxido y no cuenta el del agua.
 # 2A | 2,5 | Estructura de la materia | Sodio, carbono y cloro
 Considere los elementos X (el metal alcalino cuyo monocatión contiene 10 e⁻), Y (el elemento del grupo 14 del segundo periodo) y Z (el halógeno del tercer periodo). Responda a las siguientes cuestiones:
 a) (0,75 puntos) Identifique los elementos X, Y y Z con nombre y símbolo, y escriba la configuración electrónica de cada uno de ellos en su estado fundamental.

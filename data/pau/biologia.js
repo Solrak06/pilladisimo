@@ -81,7 +81,7 @@ b) (0,4 puntos) Indique qué molécula energética fundamental disminuye por la 
 c) (0,6 puntos) Nombre qué ruta metabólica anaerobia se activa en las células de la alpinista debido a una reducción de la concentración de oxígeno. Indique en qué compartimento celular se produce esta ruta anaerobia y nombre el producto final que se acumula.
 d) (0,6 puntos) Indique las diferencias entre el metabolismo anaerobio y el aerobio en animales, en cuanto a eficiencia energética y a los diferentes aceptores finales de electrones en ambos procesos.
 ~ Respiración y fermentación | respiracion metabolismo
-> El oxígeno solo hace una cosa en la célula: recoger los electrones al final de la cadena. Si falta, se atasca todo lo que va antes.
+> En la respiración, el oxígeno hace una sola cosa: recoger los electrones al final de la cadena. Si falta, se atasca todo lo que va antes.
 %s respira electrones | protones | atp | agua :: El oxígeno recoge los electrones: sin él, la cadena se para
 ## a)
 - La **respiración celular aerobia**, y dentro de ella la cadena de transporte de electrones y la fosforilación oxidativa, que necesita el oxígeno. ^3
@@ -252,7 +252,7 @@ e) (0,4 puntos) Algunas inmunodeficiencias congénitas impiden la producción de
 + 0.2 | Encajan por la forma: son complementarios, como llave y cerradura | complementari/llave/forma/encaja
 ## b)
 - La **fagocitosis**: el anticuerpo marca al antígeno (opsonización) y las células lo comen y lo destruyen.
-- Las hacen los **fagocitos**: macrófagos y neutrófilos. ^0
+- La hacen los **fagocitos**: macrófagos y neutrófilos. ^0
 + 0.2 | Fagocitosis | fagocitosis/fagocit
 + 0.2 | Macrófagos y neutrófilos | macrofago/neutrofilo
 ## c)
@@ -446,7 +446,7 @@ c) (0,4 puntos) Indique dos diferencias entre un microscopio óptico y un micros
 - También vale: con el óptico se pueden ver células vivas y en color; con el TEM no, porque la muestra va cortada y en el vacío.
 + 0.2 | Uno usa luz y el otro, electrones | luz, electrones
 + 0.2 | El TEM tiene más resolución y aumento; o solo el óptico permite ver células vivas | resolucion/aumento/vivas/color/vacio
-! «Hipertónico» se dice del medio de fuera. Si escribes «la célula es hipertónica», estás diciendo lo contrario.
+! «Hipertónico» compara dos medios. Aquí el concentrado es el de fuera: si escribes «la célula es hipertónica», estás diciendo lo contrario.
 # 4A | 2 | Genética | Okazaki, transiciones e intrones
 En relación con la genética molecular:
 a) (0,4 puntos) Defina brevemente qué es un fragmento de Okazaki en la replicación del ADN.
@@ -580,7 +580,7 @@ d) (0,4 puntos) Razone por qué si dejamos glucosa en un tarro abierto tarda añ
 - En la célula hay **enzimas**, que bajan esa barrera y aceleran la reacción millones de veces. Además la reparten en muchos pasos pequeños.
 + 0.2 | En la célula hay enzimas | enzima
 + 0.2 | Bajan la energía de activación y aceleran la reacción | activacion/acelera/velocidad
-! La reacción del enunciado oficial pone un solo $\mathrm{NAD^{+}}$ a la izquierda; ajustada, son dos, porque salen 2 NADH.
+! El enunciado oficial escribe un solo $\mathrm{NAD^{+}}$ a la izquierda. Aquí está ya corregido: son dos, porque salen 2 NADH.
 `);
 PAU.examen('biologia', '26e', 2026, 'Extraordinaria', 'https://www.ucm.es/file/biolog%C3%8Da-28', String.raw`
 # 1 | 2 | Genética | Insulina humana hecha por bacterias
@@ -595,7 +595,7 @@ d) (0,4 puntos) La producción de insulina recombinante implica la traducción d
 > Sigue el dibujo como una receta: consigue el gen, mételo en un anillo, mete el anillo en una bacteria, críala y recoge.
 %s plasmido corta :: La misma tijera corta el gen y el plásmido | pega :: La ligasa los une | entra :: El anillo entra en la bacteria | fabrica :: La bacteria se divide y fabrica insulina
 ## a)
-- **1.** Se **obtiene el gen** de la insulina, cortándolo del ADN humano. ^0
+- **1.** Se **obtiene el gen** de la insulina, cortado del ADN humano o, mejor, copiado de su ARN maduro, como se ve en el apartado c). ^0
 - **2.** Se **inserta** en un plásmido abierto con la misma enzima. Ya es ADN recombinante. ^1
 - **3.** El plásmido se **introduce** en una bacteria: es la transformación. ^2
 - **4.** Las bacterias se **cultivan** en un tanque. Se multiplican y expresan el gen. ^3
@@ -790,12 +790,12 @@ d) (0,4 puntos) Si las células de este organismo presentasen una pared celular 
 ## c)
 - **No.** Hay dos motivos para que salgan distintas.
 - En la profase I, los homólogos se intercambian trozos: es el **sobrecruzamiento**.
-- En la anafase I, cada pareja se reparte **al azar**: a una célula le toca el del padre y a la otra, el de la madre. Esto ocurre siempre, así que aunque no hubiera sobrecruzamiento serían diferentes. ^2
+- En la anafase I, cada pareja se reparte **al azar**: a una célula le toca el del padre y a la otra, el de la madre. Esto ocurre siempre, así que, aunque no hubiera sobrecruzamiento, saldrían dos clases de células y no cuatro iguales. ^2
 + 0.2 | Sobrecruzamiento (recombinación) | sobrecruzamiento/recombinacion/entrecruzamiento
 + 0.2 | Reparto al azar de los cromosomas homólogos | azar/segregacion/aleatoria/reparto/homologos
 ## d)
 - Con una pared rígida la célula **no puede estrangularse** por la mitad, como hace una animal.
-- Se levanta un tabique desde dentro: **vesículas del aparato de Golgi**, cargadas de material de pared, se juntan en el centro y se fusionan. Forman el **fragmoplasto** o placa celular, que crece hasta tocar los bordes.
+- Se levanta un tabique desde dentro: los microtúbulos del **fragmoplasto** llevan al centro **vesículas del aparato de Golgi**, cargadas de material de pared. Allí se fusionan y forman la **placa celular**, que crece hasta tocar los bordes.
 + 0.2 | Se forma un tabique: fragmoplasto o placa celular | fragmoplasto/placa/tabique
 + 0.2 | Con vesículas del aparato de Golgi | vesiculas/golgi
 ! Decir que en la anafase I hay 24. Se separan **cromosomas enteros**: el número no cambia hasta que se separan las cromátidas.
@@ -891,7 +891,7 @@ d) (0,2 puntos) Indique en qué orgánulo y, dentro del mismo, en qué compartim
 + 0.2 | Quimioheterótrofos: energía y carbono de compuestos orgánicos | organica/organicos/organicas/organico/oxidacion
 ## b)
 - Sin oxígeno, nadie recoge los electrones al final de la **cadena respiratoria**. Se para, y el NADH y el $\mathrm{FADH_{2}}$ se quedan cargados. ^1
-- **Glucosa:** no se oxida entera. Hace la glucólisis y después **fermenta**: el piruvato pasa a **lactato** y se recupera el $\mathrm{NAD^{+}}$. Da solo 2 ATP. ^2
+- **Glucosa:** no se oxida entera. Hace la glucólisis y después **fermenta**: el piruvato pasa a **lactato**, o a etanol en las levaduras, y se recupera el $\mathrm{NAD^{+}}$. Da solo 2 ATP. ^2
 - **Ácidos grasos:** la **β-oxidación** necesita $\mathrm{NAD^{+}}$ y FAD libres. Sin la cadena no se reponen, y no hay fermentación que los salve: **no se pueden usar**. ^3
 + 0.4 | La glucosa solo se oxida en parte, por fermentación | fermentacion/fermenta/fermentar/lactica/lactato/lactico
 + 0.4 | Los ácidos grasos no se oxidan, porque la cadena respiratoria no repone NAD⁺ y FAD | grasos, oxidacion/cadena/nad/fad/respiratoria

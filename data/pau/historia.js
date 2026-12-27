@@ -25,7 +25,7 @@ Los Reyes Católicos: unión dinástica e instituciones de gobierno. La guerra d
 > Son tres preguntas en una: unión, instituciones y Granada. Reparte las quince líneas en tres.
 - Isabel de Castilla y Fernando de Aragón se casaron en **1469**. Ella se proclamó reina en 1474 y tuvo que ganar una guerra a los partidarios de Juana la Beltraneja; él heredó Aragón en 1479. ^0
 - La unión fue **dinástica**: compartían los reyes, pero cada corona conservó sus leyes, sus Cortes, su moneda y sus aduanas. ^3
-- Reforzaron la autoridad real con instituciones nuevas: la **Santa Hermandad** (1476), para la seguridad; el **Consejo Real**, reformado en 1480 con letrados; las **Chancillerías**, para la justicia; los **corregidores**, que controlaban las ciudades; los virreyes en Aragón, y la **Inquisición** (1478), la única común a las dos coronas.
+- Reforzaron la autoridad real con instituciones nuevas o reformadas: la **Santa Hermandad** (1476), para la seguridad; el **Consejo Real**, reformado en 1480 con letrados; las **Chancillerías**, para la justicia; los **corregidores**, que controlaban las ciudades; los virreyes en Aragón, y la **Inquisición** (1478), la única común a las dos coronas.
 - La **guerra de Granada** duró de 1482 a 1492. Aprovechó las luchas internas de la familia nazarí, combinó asedios, artillería y pactos, y acabó con la rendición de **Boabdil** el 2 de enero de 1492.
 - Las capitulaciones respetaban la religión y las costumbres de los musulmanes, pero se incumplieron: en 1502 se obligó a los de Castilla a bautizarse o marcharse.
 + 0.3 | El matrimonio y el acceso al trono de los dos | 1469
@@ -129,7 +129,7 @@ c) (1,5 puntos) Las corrientes políticas citadas, ¿qué tipología de Constitu
 - **Moderados: la Constitución de 1845.** Soberanía compartida entre el rey y las Cortes, una Corona con mucho poder, un Senado nombrado por ella, sufragio censitario muy reducido, catolicismo oficial y derechos limitados.
 - **Progresistas: la Constitución de 1837 y la de 1856,** que no llegó a entrar en vigor (la *non nata*). Soberanía nacional, más derechos, una Corona con menos poder, más votantes, ayuntamientos elegidos y Milicia Nacional.
 - **Unión Liberal: el término medio.** Mantuvo la de 1845 con un acta adicional que añadía algunas ideas progresistas, como el jurado para los delitos de prensa. No tuvo una Constitución propia.
-- **En común:** las tres eran liberales y monárquicas, con división de poderes y voto **censitario**. Ninguna defendía el sufragio universal: eso lo pedían los demócratas y no llegó hasta 1869.
+- **En común:** las tres eran liberales y monárquicas, con división de poderes y voto **censitario**. Ninguna defendía el sufragio universal: eso lo pedían los demócratas y no llegó hasta la revolución de 1868.
 + 0.5 | Moderados: 1845 y soberanía compartida | 1845, compartida
 + 0.5 | Progresistas: 1837 o 1856 y soberanía nacional | 1837/1856, nacional
 + 0.2 | Unión Liberal: posición intermedia | intermedia/centro/medio/adicional
@@ -366,14 +366,14 @@ c) (2,5 puntos) Responda a la siguiente cuestión: La Guerra Civil: evolución p
 - **El mando único.** Los «mandos combinados» del principio ya no sirven: hay que «concentrar en un solo poder» para llegar «a la victoria final». Es una razón militar.
 - **Un poder total y sin plazo.** Franco «asumirá todos los poderes del nuevo Estado»: el político y, por el artículo segundo, el militar. No se pone límite ni fecha.
 - **Un Estado distinto.** No se habla de volver a la República ni a la monarquía, sino de un «nuevo Estado»: la guerra se presenta como el comienzo de otro régimen.
-- **La justificación.** Palabras como «liberación», «movimiento liberador» o «verdadero sentir nacional» presentan el golpe como la voluntad de España y dejan fuera a la otra mitad. Se pide además el **reconocimiento de otros gobiernos**.
+- **La justificación.** Palabras como «liberación», «movimiento liberador» o «verdadero sentir nacional» presentan el golpe como la voluntad de España y dejan fuera a la otra mitad. Se manda además **comunicarlo a los gobiernos extranjeros**: busca que otros países lo reconozcan.
 + 0.3 | Mando único para ganar la guerra | unico/concentrar/unificar/concentra
 + 0.3 | Todos los poderes, políticos y militares | poderes/militar/politico
 + 0.2 | Se anuncia un nuevo Estado | nuevo
 + 0.2 | Lenguaje que legitima el golpe | liberacion/legitimar/justificar/propaganda/justifica/legitima/nacional
 ## c)
 - El golpe de julio de 1936 partió España en dos zonas que evolucionaron al revés: en una el poder se dispersó y costó recuperarlo; en la otra se concentró enseguida. ^0
-- **Zona republicana, política.** El gobierno de **Giral** repartió armas a los sindicatos, y el poder pasó de hecho a comités y milicias: hubo una **revolución social**. **Largo Caballero** (septiembre de 1936) reunió a socialistas, comunistas, republicanos y anarquistas, y creó el Ejército Popular. ^1
+- **Zona republicana, política.** El gobierno de **Giral** repartió armas a los sindicatos, y el poder pasó de hecho a comités y milicias: hubo una **revolución social**. **Largo Caballero** (septiembre de 1936) reunió a socialistas, comunistas y republicanos y, desde noviembre, también a los anarquistas, y creó el Ejército Popular. ^1
 - Había dos proyectos. Anarquistas y POUM querían guerra y revolución a la vez; comunistas, republicanos y parte de los socialistas, primero ganar la guerra. Chocaron en Barcelona en los **sucesos de mayo de 1937**. **Negrín** gobernó desde entonces con el lema «resistir es vencer». En marzo de 1939 el golpe de Casado acabó con su Gobierno. ^2
 - **Zona republicana, economía.** Tenía la industria y las reservas de oro, que se usaron para pagar las armas soviéticas. Hubo **colectivizaciones** en fábricas y campos. Pero tenía las grandes ciudades y poco cereal: subieron los precios y hubo **hambre**. ^3
 - **Zona sublevada, política.** Tras la muerte de Sanjurjo, la Junta de Defensa eligió a Franco: es el texto. En abril de 1937 el **Decreto de Unificación** juntó a falangistas y carlistas en un partido único, FET y de las JONS. En enero de 1938 formó su primer Gobierno, y se aprobaron el Fuero del Trabajo y la censura. La **Iglesia** apoyó la guerra como una «cruzada». Se anularon las reformas de la República. ^4
@@ -438,9 +438,9 @@ La monarquía visigoda.
 - En **409** entraron en Hispania suevos, vándalos y alanos. Los **visigodos** llegaron como aliados de Roma y fundaron un reino con capital en Tolosa. Los francos los vencieron en **Vouillé (507)**, y se instalaron en la Península con capital en **Toledo**. ^0
 - Eran una minoría sobre unos hispanorromanos mucho más numerosos. Su historia es la de tres **unificaciones**. ^1
 - **Territorial:** **Leovigildo** conquistó el reino suevo en 585, y hacia 625 Suintila expulsó a los bizantinos del sureste. ^3
-- **Religiosa:** **Recaredo** dejó el arrianismo y se hizo católico en el **III Concilio de Toledo (589)**. **Jurídica:** Recesvinto publicó el ***Liber Iudiciorum*** (654), un código para todos.
+- **Religiosa:** **Recaredo** dejó el arrianismo por el catolicismo, y el reino con él en el **III Concilio de Toledo (589)**. **Jurídica:** Recesvinto publicó el ***Liber Iudiciorum*** (654), un código para todos.
 - El rey gobernaba con el **Aula Regia**, un consejo de nobles, y con los **Concilios de Toledo**. La economía era rural, con campesinos cada vez más atados a los grandes propietarios. En la cultura destacó **san Isidoro de Sevilla**.
-- Su punto débil era la corona **electiva**: cada sucesión traía una guerra entre nobles. En **711** los partidarios de los hijos de Witiza, enfrentados al rey **Rodrigo**, facilitaron la entrada de los musulmanes. ^4
+- Su punto débil era la corona **electiva**: muchas sucesiones acababan en lucha entre nobles. En **711** los partidarios de los hijos de Witiza, enfrentados al rey **Rodrigo**, facilitaron la entrada de los musulmanes. ^4
 + 0.2 | Llegada y capital en Toledo | toledo
 + 0.4 | Las tres unificaciones y sus reyes | leovigildo, recaredo, recesvinto/liber
 + 0.2 | Gobierno: Aula Regia y Concilios | aula/concilios/concilio
@@ -559,7 +559,7 @@ b) (2,5 puntos) Relacione esta fotografía con la Guerra Civil (1936-1939): Desa
 - **La batalla de Madrid (1936-1937).** El ejército de África avanzó desde el sur y unió sus dos zonas en Badajoz, pero Madrid resistió. Fracasaron también los intentos de rodearla en el Jarama y Guadalajara. ^1
 - **La caída del norte (1937).** Franco cambió de objetivo y tomó Vizcaya, Santander y Asturias, con su hierro y su industria. La Legión Cóndor bombardeó **Guernica**. ^2
 - **Aragón, Levante y el Ebro (1938).** Tras Teruel, los sublevados llegaron al Mediterráneo y partieron la zona republicana. En la **batalla del Ebro**, la más larga, la República agotó sus fuerzas. ^3
-- **Aquí entra la fotografía.** Sin ejército que la defendiera, Cataluña cayó en pocas semanas: **Barcelona**, el **26 de enero de 1939**. Unas **450.000 personas**, civiles y soldados, cruzaron los Pirineos a pie y en pleno invierno. ^4
+- **Aquí entra la fotografía.** Con el ejército deshecho en el Ebro, Cataluña cayó en pocas semanas: **Barcelona**, el **26 de enero de 1939**. Unas **450.000 personas**, civiles y soldados, cruzaron los Pirineos a pie y en pleno invierno. ^4
 - **El final.** En marzo el coronel **Casado** dio un golpe en Madrid contra el gobierno de Negrín para negociar la paz. Franco solo aceptó la rendición, y la guerra acabó el **1 de abril de 1939**. ^5
 - **Consecuencias humanas.** Cientos de miles de muertos, en el frente, por la represión y por el hambre. Francia encerró a los exiliados en **campos** como el de Argelès, en la playa. Muchos volvieron; otros se fueron a **México** o acabaron en campos nazis como Mauthausen. España perdió a buena parte de sus científicos, profesores y artistas.
 - **Consecuencias económicas, sociales y políticas.** Ciudades, puentes y fábricas destruidos, y años de hambre. Los vencedores siguieron con la **represión**: fusilamientos, cárcel, depuración de maestros y la **Ley de Responsabilidades Políticas** (1939). Empezó una **dictadura** de casi cuarenta años.
@@ -601,7 +601,7 @@ c) (2,5 puntos) Responda a la siguiente cuestión: El régimen de la Restauraci�
 - Lo sustituyó el general **Weyler**, que encerró a los campesinos en pueblos vigilados para dejar a los rebeldes sin apoyo: la **reconcentración** mató a miles de civiles. Tras el asesinato de Cánovas (1897), Sagasta volvió, relevó a Weyler y concedió la **autonomía**. Llegaba tarde.
 - **Estados Unidos.** Tenía intereses en el azúcar y en el Caribe, y su prensa pedía la guerra. En febrero de **1898** explotó en La Habana el acorazado **Maine**; culpó a España y le declaró la guerra. La flota española fue destruida en **Cavite** (Filipinas) y en **Santiago de Cuba**. ^3
 - **El final.** En el **Tratado de París** (diciembre de 1898) España renunció a Cuba y cedió Puerto Rico, Filipinas y Guam a Estados Unidos. En 1899 vendió a Alemania las islas que le quedaban en el Pacífico. ^4
-- **Consecuencias.** Murieron decenas de miles de soldados, la mayoría por enfermedades. No cayó el régimen, pero sí su prestigio: nació el **regeneracionismo** de Joaquín Costa, crecieron los nacionalismos catalán y vasco, y el ejército quedó resentido con los políticos.
+- **Consecuencias.** Murieron decenas de miles de soldados, la mayoría por enfermedades. No cayó el régimen, pero sí su prestigio: cobró fuerza el **regeneracionismo** de Joaquín Costa, crecieron los nacionalismos catalán y vasco, y el ejército quedó resentido con los políticos.
 - **Conclusión:** la frase «no hay peligro alguno» resume la ceguera de los dos partidos. Se negaron a dar a tiempo una autonomía que quizá habría evitado la guerra.
 + 0.4 | Situación de Cuba en la Restauración | restauracion/canovas/turno, azucar/aranceles/arancel/proteccionismo/esclavitud/esclavos/colonia/autonomia/reformas
 + 0.5 | Guerra de los Diez Años y Zanjón | zanjon/diez, 1868/1878/yara
@@ -617,15 +617,15 @@ Tema: Isabel II: el reinado efectivo. Los grupos políticos y las constituciones
 %s tiempo 1843 [crown] Isabel reina con trece años ; 1845 [scroll-text] Década Moderada y Constitución ; 1854 [flame] Vicalvarada: Bienio Progresista ; 1858 [handshake] Unión Liberal de O'Donnell ; 1866 [megaphone] Pacto de Ostende ; 1868 [door-open] La Gloriosa
 > «Reinado efectivo» significa desde 1843: las regencias se citan en una línea y no más. Estructura: etapas, grupos y constituciones.
 - **Introducción.** Isabel II era reina desde 1833, pero gobernaron en su nombre dos regentes, su madre **María Cristina** y el general **Espartero**. En **1843** las Cortes la declararon mayor de edad con trece años. Su reinado consolidó el **liberalismo** en España, con poca participación y mucho peso de los militares. ^0
-- **Década Moderada (1844-1854).** Gobernó el general **Narváez**. Creó la **Guardia Civil** (1844) para mantener el orden y proteger la propiedad, reformó los impuestos, puso los ayuntamientos bajo el control del Gobierno y firmó con el Papa el **Concordato de 1851**. ^1
+- **Década Moderada (1844-1854).** Mandó sobre todo el general **Narváez**. Se creó la **Guardia Civil** (1844) para mantener el orden y proteger la propiedad, se reformaron los impuestos, los ayuntamientos quedaron bajo el control del Gobierno y, ya con Bravo Murillo, se firmó con el Papa el **Concordato de 1851**. ^1
 - **Bienio Progresista (1854-1856).** La corrupción y el cierre del poder llevaron a la **Vicalvarada**, un pronunciamiento de O'Donnell. El **Manifiesto de Manzanares** le sumó a los progresistas. Con **Espartero** en el Gobierno se aprobaron la desamortización de **Madoz** (1855) y la **Ley de Ferrocarriles**. ^2
 - **Unión Liberal y vuelta de los moderados (1856-1868).** La **Ley Moyano** (1857) ordenó la enseñanza. **O'Donnell** dio unos años de estabilidad y buscó prestigio con guerras en el exterior, como la de **Marruecos** (1859-1860). ^3
-- **El final.** Narváez volvió con represión: la Noche de San Daniel (1865) y los fusilamientos del cuartel de San Gil (1866). A la crisis política se sumaron la de los bancos y la del pan. Progresistas y demócratas firmaron el **Pacto de Ostende** contra la reina. ^4
+- **El final.** Volvió la represión: la Noche de San Daniel (1865), con Narváez, y los fusilamientos del cuartel de San Gil (1866), con O'Donnell. A la crisis política se sumaron la de los bancos y la del pan. Progresistas y demócratas firmaron el **Pacto de Ostende** contra la reina. ^4
 - En septiembre de **1868**, **la Gloriosa** la mandó al exilio. ^5
 - **Los grupos políticos.** Los **moderados** eran grandes propietarios y clases altas: orden, soberanía compartida y muy pocos votantes. Los **progresistas**, clases medias y parte del ejército: soberanía nacional, ayuntamientos elegidos y Milicia Nacional. La **Unión Liberal** (O'Donnell) buscó el centro. Los **demócratas**, desde 1849, pedían sufragio universal masculino. Fuera del sistema seguían los **carlistas**, con otra guerra entre 1846 y 1849.
-- **Las constituciones.** Durante el reinado efectivo hubo una en vigor, la moderada de 1845, y un proyecto progresista que no llegó a aplicarse. La de 1837 venía de la regencia.
+- **Las constituciones.** El reinado efectivo empezó con la de 1837, que venía de la regencia. Desde 1845 rigió la moderada. La progresista de 1856 no llegó a aplicarse.
 [tabla ; 1837 ; 1845 ; 1856 (no aplicada) | Quién la hace ; progresistas ; moderados ; progresistas | Soberanía ; nacional ; rey y Cortes ; nacional | Senado ; lo elige el rey entre los votados ; lo nombra el rey ; lo eligen los votantes | Voto ; censitario ; censitario, muy reducido ; censitario, más amplio | Religión ; se mantiene la católica ; católica oficial ; tolerancia]
-- **Conclusión.** El régimen se apoyó en la Corona y en un solo partido. Como la reina no llamaba a los demás, los cambios llegaron por **pronunciamiento**, no por las urnas. Por eso su caída arrastró a la propia monarquía.
+- **Conclusión.** El régimen se apoyó en la Corona y casi siempre en un solo partido. Como la reina apenas llamaba a los demás, los cambios llegaron por **pronunciamiento**, no por las urnas. Por eso su caída arrastró a la propia monarquía.
 + 0.4 | Introducción: 1843, mayoría de edad y liberalismo | 1843, liberal/liberalismo
 + 1.4 | Las etapas: Década Moderada, Bienio y Unión Liberal | narvaez/decada, espartero/bienio, donnell/union, 1854/vicalvarada/manzanares
 + 0.9 | Los grupos políticos y sus ideas | moderados, progresistas, democratas/carlistas

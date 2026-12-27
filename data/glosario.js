@@ -405,7 +405,7 @@ encasillado | restauracion | La lista de quién iba a ganar en cada distrito, qu
 pucherazo | restauracion | Falsear unas elecciones: votos de difuntos, urnas cambiadas, actas inventadas.
 Constitución de 1876 | restauracion | La de la Restauración: soberanía compartida, rey con mucho poder y católica, pero con tolerancia. Estuvo en vigor hasta 1923.
 Desastre del 98; crisis del 98 | nacionalismos-98 | La derrota ante Estados Unidos en 1898, con la pérdida de Cuba, Puerto Rico y Filipinas.
-regeneracionismo | nacionalismos-98 | La corriente que, tras el 98, pide modernizar España: «escuela y despensa», decía Joaquín Costa.
+regeneracionismo | nacionalismos-98 | La corriente que pide modernizar España y cobra fuerza tras el 98: «escuela y despensa», decía Joaquín Costa.
 Bases de Manresa | nacionalismos-98 | El programa del catalanismo conservador de 1892, que pedía un poder propio para Cataluña.
 Sabino Arana | nacionalismos-98 | El fundador del Partido Nacionalista Vasco, en 1895.
 arancel; proteccionismo | industria | Poner impuestos a lo que viene de fuera para proteger lo de dentro. Es lo contrario del librecambio.
@@ -585,7 +585,7 @@ librecambismo; arancel Figuerola; arancel de 1891 | economia-sociedad-xix | **Li
 Ley de Ferrocarriles; Ley General de Ferrocarriles; ferrocarril en España | industria | La ley de 1855 que lanzó la red, en forma de estrella desde Madrid, con capital francés y un ancho de vía distinto al europeo. La primera línea peninsular, Barcelona-Mataró, es de 1848.
 tartesos; tartesios; Argantonio | raices | **Tartesos**: el Guadalquivir bajo, rico en metales, con el rey Argantonio. **Iberos**: sur y levante, ciudades y escritura, la Dama de Elche. **Celtas**: norte y oeste, castros. **Celtíberos**: en la Meseta, Numancia.
 Dama de Elche | raices | Busto ibero de piedra, de los siglos V o IV a. C., con grandes rodetes a los lados de la cara. Hallado en 1897 y hoy en el Museo Arqueológico Nacional.
-Recaredo; Recesvinto; III Concilio de Toledo; Liber Iudiciorum; reyes visigodos; Guadalete | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** se hace católico en 589, III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
+Recaredo; Recesvinto; III Concilio de Toledo; Liber Iudiciorum; reyes visigodos; Guadalete | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** hace católico al reino en 589, en el III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
 Leovigildo | roma-visigodos | Rey visigodo de 568 a 586. Unió casi toda la península desde Toledo.
 don Rodrigo | roma-visigodos | El último rey visigodo. Perdió la batalla de **Guadalete**, en 711, y los musulmanes ocuparon casi toda la península.
 emirato independiente; emirato dependiente; Medina Azahara; fitna | al-andalus | **Emirato dependiente** de Damasco, 711-756. **Independiente**, con Abderramán I, 756-929. **Califato**, con Abderramán III, que levanta **Medina Azahara**. **Almanzor** gobierna de hecho y arrasa Santiago en 997; tras él, guerra civil y taifas.

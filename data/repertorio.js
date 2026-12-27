@@ -435,7 +435,7 @@ La derrota se firma en el Tratado de París de 1898.
 - **Territorios**: se pierden Cuba, Puerto Rico, Filipinas y Guam.
 - **Humanas**: decenas de miles de soldados muertos, casi todos por enfermedad y casi todos pobres.
 - **Económicas**: menos daño del que se temía, porque volvieron capitales de América.
-- **Políticas**: el sistema de la Restauración aguanta, pero nace el **regeneracionismo** de Joaquín Costa.
+- **Políticas**: el sistema de la Restauración aguanta, pero cobra fuerza el **regeneracionismo** de Joaquín Costa.
 - **Sociales y culturales**: crisis de conciencia, Generación del 98 y un ejército dolido que se vuelve hacia Marruecos.
 # crisis de 1917; causas de la crisis de 1917; que paso en la crisis de 1917 | alfonso-xiii
 Con la Primera Guerra Mundial, España vende mucho, pero los precios suben más que los sueldos. En el verano de 1917 estallan tres protestas a la vez:
