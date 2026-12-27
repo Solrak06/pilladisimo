@@ -595,6 +595,57 @@ Wladimir Köppen | Köppen | 1846 | 1940 | 93 | San Petersburgo | Graz | geograf
 Wolfgang Amadeus Mozart | Mozart | 1756 | 1791 | 35 | Salzburgo | Viena | musica/opera-ballet
 Xabier de Lizardi | Lizardi | 1896 | 1933 | 36 | Zarauz | Tolosa | euskera/literatura-eus
 Zaha Hadid |  | 1950 | 2016 | 65 | Bagdad | Miami | movimientos/edificios-ciudad
+Abderramán I |  | 731 | 788 | 57 | Damasco | Córdoba | historia/al-andalus
+Abderramán III |  | 891 | 961 | 70 | Córdoba | Córdoba | historia/al-andalus
+Alfonso VI |  | h1040 | 1109 |  |  | Toledo | historia/reinos-cristianos
+Antonio de Nebrija | Nebrija | h1444 | 1522 |  | Lebrija, en Sevilla | Alcalá de Henares | historia/monarquia-hispanica
+Antonio Tejero | Tejero | 1932 | 2026 | 93 | Alhaurín el Grande, en Málaga | Alzira, en Valencia | historia/democracia
+Arsenio Martínez Campos | Martínez Campos | 1831 | 1900 | 68 | Segovia | Zarauz | historia/restauracion
+Atahualpa |  | h1500 | 1533 |  |  | Cajamarca, en Perú | historia/austrias-mayores
+Bartolomé de las Casas |  | h1484 | 1566 |  | Sevilla | Madrid | historia/austrias-mayores
+Carlos Arias Navarro | Arias Navarro | 1908 | 1989 | 80 | Madrid | Madrid | historia/transicion
+El cardenal Cisneros | Francisco Jiménez de Cisneros; Cisneros | h1436 | 1517 |  | Torrelaguna, en Madrid | Roa, en Burgos | historia/monarquia-hispanica
+El conde de Floridablanca | José Moñino; Floridablanca | 1728 | 1808 | 80 | Murcia | Sevilla | historia/reformismo-ilustrado
+El conde-duque de Olivares | Olivares; Gaspar de Guzmán | 1587 | 1645 | 58 | Roma | Toro, en Zamora | historia/austrias-menores
+El duque de Lerma | Lerma | 1553 | 1625 |  | Tordesillas | Valladolid | historia/austrias-menores
+El marqués de Esquilache | Esquilache; Leopoldo de Gregorio | 1699 | 1785 | 85 | Mesina, en Sicilia | Venecia | historia/reformismo-ilustrado
+El marqués de la Ensenada | Ensenada; Zenón de Somodevilla | 1702 | 1781 | 79 | Hervías, en La Rioja | Medina del Campo | historia/reformismo-ilustrado
+Enrique II |  | 1334 | 1379 | 45 | Sevilla | Santo Domingo de la Calzada | historia/reinos-cristianos
+Enrique IV |  | 1425 | 1474 | 49 | Valladolid | Madrid | historia/reinos-cristianos
+Fernando III | Fernando III el Santo | h1200 | 1252 |  |  | Sevilla | historia/reinos-cristianos
+Francesc Ferrer i Guàrdia | Francisco Ferrer Guardia; Ferrer Guardia | 1859 | 1909 | 50 | Alella, en Barcelona | Barcelona | historia/alfonso-xiii
+Francisco Espoz y Mina | Espoz y Mina | 1781 | 1836 | 55 | Idocin, en Navarra | Barcelona | historia/crisis-antiguo-regimen
+Francisco Pizarro | Pizarro | h1478 | 1541 |  | Trujillo, en Cáceres | Lima | historia/austrias-mayores
+Francisco Silvela | Silvela | 1843 | 1905 | 61 | Madrid | Madrid | historia/restauracion
+Gregorio Peces-Barba | Peces-Barba | 1938 | 2012 | 74 | Madrid | Oviedo | historia/constitucion-1978
+Hernán Cortés |  | h1485 | 1547 |  | Medellín, en Badajoz | Castilleja de la Cuesta, en Sevilla | historia/austrias-mayores
+Jaime Milans del Bosch | Milans del Bosch | 1915 | 1997 | 82 | Madrid | Madrid | historia/democracia
+Jordi Solé Tura | Solé Tura | 1930 | 2009 | 79 | Mollet del Vallès, en Barcelona | Barcelona | historia/constitucion-1978
+José de San Martín | San Martín | 1778 | 1850 | 72 | Yapeyú, en la actual Argentina | Boulogne-sur-Mer, en Francia | historia/fernando-vii
+José Martí |  | 1853 | 1895 | 42 | La Habana | Dos Ríos, en Cuba | historia/nacionalismos-98
+José Pedro Pérez-Llorca | Pérez-Llorca | 1940 | 2019 | 78 | Cádiz | Madrid | historia/constitucion-1978
+José Rizal | Rizal | 1861 | 1896 | 35 | Calamba, en Filipinas | Manila | historia/nacionalismos-98
+Josep Tarradellas | Tarradellas | 1899 | 1988 | 89 | Cervelló, en Barcelona | Barcelona | historia/transicion
+Juan de Padilla | Padilla | 1490 | 1521 | 30 | Toledo | Villalar | historia/austrias-mayores
+Juan Martín Díez, «el Empecinado» | el Empecinado; Juan Martín Díez | 1775 | 1825 | 49 | Castrillo de Duero, en Valladolid | Roa, en Burgos | historia/crisis-antiguo-regimen
+Juana I de Castilla | Juana la Loca; Juana de Castilla | 1479 | 1555 | 75 | Toledo | Tordesillas | historia/monarquia-hispanica
+Manuel Pavía | general Pavía | 1827 | 1895 | 67 | Cádiz | Madrid | historia/sexenio
+María Cristina de Borbón |  | 1806 | 1878 | 72 | Palermo | Sainte-Adresse, en Francia | historia/isabel-ii
+María Cristina de Habsburgo |  | 1858 | 1929 | 70 | Židlochovice, en la actual Chequia | Madrid | historia/restauracion
+María Pacheco |  | h1496 | 1531 |  | Granada | Oporto | historia/austrias-mayores
+Mariana Pineda |  | 1804 | 1831 | 26 | Granada | Granada | historia/fernando-vii
+Miguel Herrero y Rodríguez de Miñón | Herrero de Miñón | 1940 |  |  | Madrid |  | historia/constitucion-1978
+Miquel Roca | Miguel Roca; Miquel Roca i Junyent | 1940 |  |  | Cauderan, en Francia |  | historia/constitucion-1978
+Pascual Madoz | Madoz | 1806 | 1870 | 64 | Pamplona | Génova | historia/constituciones-desamortizacion
+Pedro Rodríguez de Campomanes | Campomanes | 1723 | 1802 | 78 | Sorriba, en Asturias | Madrid | historia/reformismo-ilustrado
+Pilar Primo de Rivera |  | 1907 | 1991 | 83 | Madrid | Madrid | historia/franquismo
+Rafael Maroto | Maroto | 1783 | 1853 | 69 | Lorca | Valparaíso, en Chile | historia/isabel-ii
+Recaredo |  |  | 601 |  |  | Toledo | historia/roma-visigodos
+Simón Bolívar | Bolívar | 1783 | 1830 | 47 | Caracas | Santa Marta, en la actual Colombia | historia/fernando-vii
+Torcuato Fernández-Miranda | Fernández-Miranda | 1915 | 1980 | 64 | Gijón | Londres | historia/transicion
+Valeriano Weyler | Weyler | 1838 | 1930 | 92 | Palma | Madrid | historia/nacionalismos-98
+Viriato |  |  | -139 |  |  |  | historia/raices
+Alfred Hitchcock | Hitchcock | 1899 | 1980 | 80 | Londres | Los Ángeles | movimientos/nuevos-lenguajes
 `;
 // Quién gobernó y cuándo: nombre (como arriba, o suelto) | cargo | desde | hasta | nota | e, si fue en España. Una persona puede tener varias líneas.
 window.GOBIERNOS = String.raw`

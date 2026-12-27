@@ -3,6 +3,32 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# por que invadio napoleon españa; por que invade napoleon españa; por que entro napoleon en españa; causas de la invasion francesa; tratado de fontainebleau | crisis-antiguo-regimen
+Napoleón quería cerrar el continente al comercio británico, y **Portugal** no obedecía.
+1. **1807**: el Tratado de Fontainebleau deja pasar por España a las tropas francesas, camino de Portugal.
+2. Entran muchas más de las pactadas y ocupan ciudades españolas.
+3. **Marzo de 1808**: el motín de Aranjuez tumba a Godoy y a Carlos IV.
+4. **Mayo de 1808**: en Bayona, Napoleón consigue que padre e hijo le cedan la corona, y se la da a su hermano **José**.
+El 2 de mayo Madrid se levanta y empieza la guerra de la Independencia.
+? Abdicaciones de Bayona ; Fases de la guerra de la Independencia ; Quién fue Godoy
+# quien bombardeo guernica; quien bombardeo gernika; bombardeo de guernica; bombardeo de gernika; cuando fue el bombardeo de guernica; por que bombardearon guernica | fases-guerra
+La **Legión Cóndor** alemana, con aviones italianos, el **26 de abril de 1937**, en apoyo de Franco. Era lunes, día de mercado, y ardió casi todo el pueblo.
+El bando franquista dijo que lo habían quemado los republicanos. Picasso lo pintó ese mismo año para el pabellón de la República en París.
+? Qué cuenta el Guernica de Picasso ; Qué fue la Legión Cóndor
+# tribunal de la inquisicion; que era el tribunal de la inquisicion; para que servia la inquisicion; quien creo la inquisicion; la inquisicion española; cuando se creo la inquisicion; cuando se abolio la inquisicion | monarquia-hispanica
+El tribunal que perseguía la **herejía**, lo que se apartaba de la fe católica. Los Reyes Católicos lo consiguieron del papa en **1478**.
+- **A quién juzgaba**: sobre todo a **judeoconversos** acusados de seguir siendo judíos; después, a moriscos, protestantes y lectores de libros prohibidos.
+- **Por qué importaba a los reyes**: era el único tribunal que mandaba igual en Castilla y en Aragón.
+- **Su final**: la suprimen las Cortes de Cádiz en 1813, vuelve con Fernando VII y desaparece del todo en **1834**.
+? Expulsión de los judíos ; Política religiosa de los Reyes Católicos
+# partido conservador y partido liberal; diferencia entre partido conservador y liberal; diferencia entre partido conservador y liberal en la restauracion; diferencias entre canovas y sagasta; partidos dinasticos; que son los partidos dinasticos; conservadores y liberales en la restauracion | restauracion
+| | Conservador | Liberal |
+| Jefe | Cánovas del Castillo | Sagasta |
+| Le apoyan | Terratenientes, alta burguesía, Iglesia | Burguesía de negocios y profesionales |
+| Voto | Solo quien paga impuestos o tiene estudios | Universal masculino, desde 1890 |
+| Religión | Más peso de la Iglesia | Más laico |
+Los dos aceptan la monarquía, la Constitución de 1876 y la propiedad privada: por eso se llaman **dinásticos** y se turnan en el poder.
+? Cómo funcionaba el turno pacífico ; Qué era el caciquismo
 # titulo viii; que es el titulo viii; titulo viii de la constitucion; titulo octavo; que dice el titulo viii; organizacion territorial del estado; estado de las autonomias; que es el estado de las autonomias; como se crearon las autonomias; cafe para todos | constitucion-1978 nacionalismos-memoria
 La parte de la Constitución que organiza el **territorio**: municipios, provincias y comunidades autónomas.
 - Abre dos caminos hacia la autonomía: uno **rápido**, el del artículo 151, y otro **lento**, el del 143.
@@ -10,7 +36,17 @@ La parte de la Constitución que organiza el **territorio**: municipios, provinc
 - El 155 permite al Gobierno, con permiso del Senado, obligar a una comunidad que incumple. Se usó en Cataluña en 2017.
 Entre **1979 y 1983** se aprueban los estatutos de las diecisiete comunidades. **Ceuta y Melilla** son ciudades autónomas desde 1995.
 ? Qué es el consenso de 1978 ; Partes de la Constitución de 1978
-# consenso de 1978; que es el consenso de 1978; el consenso; el consenso constitucional; consenso en la transicion; padres de la constitucion; quienes son los padres de la constitucion; ponentes de la constitucion | constitucion-1978 transicion
+# padres de la constitucion; quienes son los padres de la constitucion; ponentes de la constitucion; quien escribio la constitucion de 1978; quien redacto la constitucion; los siete ponentes; quien hizo la constitucion de 1978 | constitucion-1978
+Los siete diputados que la redactaron, entre 1977 y 1978:
+| Ponente | Partido |
+| Gabriel Cisneros, Miguel Herrero de Miñón y José Pedro Pérez-Llorca | UCD |
+| Gregorio Peces-Barba | PSOE |
+| Jordi Solé Tura | PCE y PSUC |
+| Miquel Roca | Minoría Catalana |
+| Manuel Fraga | Alianza Popular |
+Que fueran de ideas tan distintas es el ejemplo de siempre del **consenso**. El nacionalismo vasco no tuvo ponente.
+? Qué fue el consenso de 1978 ; Cómo se aprobó la Constitución de 1978
+# consenso de 1978; que es el consenso de 1978; el consenso; el consenso constitucional; consenso en la transicion | constitucion-1978 transicion
 Que casi todos los partidos escribieran juntos la Constitución, cediendo cada uno en algo, en vez de imponerla quien había ganado.
 - **La izquierda** acepta la monarquía y la bandera.
 - **La derecha** acepta las autonomías y los derechos sociales.
@@ -591,7 +627,7 @@ Francia y Reino Unido optaron por la no intervención.
 2. **Bienio reformista, 1931-1933.** Azaña: reforma agraria, militar, educativa y laboral, y Estatuto de Cataluña de 1932.
 3. **Bienio radical-cedista, 1933-1936.** Lerroux y la CEDA frenan las reformas. En octubre de 1934, revolución en Asturias y proclamación en Cataluña.
 4. **Frente Popular, de febrero a julio de 1936.** Vuelven las reformas, sube la violencia y se prepara el golpe.
-# reformas de la segunda republica; reformas del bienio reformista; que hizo la segunda republica; reformas de azana | reformas-republica
+# reformas de la segunda republica; reformas del bienio reformista; que hizo la segunda republica; reformas de azana; que reformas hizo azaña; que reformas hizo azana; reformas de manuel azaña; que hizo azaña | reformas-republica
 - **Agraria**: la ley de 1932 permite expropiar grandes fincas para asentar campesinos. Va lenta y defrauda a unos y otros.
 - **Militar**: menos oficiales y juramento de lealtad a la República.
 - **Religiosa**: Estado laico, divorcio y matrimonio civil, y límites a las órdenes religiosas.
@@ -634,7 +670,7 @@ A Suárez lo nombró el rey en 1976; ganó sus primeras elecciones en 1977.
 - **Económicas**: campos, talleres y puentes arrasados, y una Hacienda en quiebra.
 - **Humanas**: cientos de miles de muertos y el exilio de los afrancesados.
 - **Al volver Fernando VII**, en 1814, anula todo lo hecho en Cádiz.
-# causas de la independencia de america; causas de las independencias americanas; por que se independizo america | fernando-vii
+# causas de la independencia de america; causas de las independencias americanas; por que se independizo america; por que se independizaron las colonias americanas; por que se independizaron las colonias; independencia de las colonias americanas; por que se independizo la america española | fernando-vii
 - **Los criollos** tienen dinero y no mandan: los cargos son para los peninsulares.
 - **El comercio** está atado a España, y ellos quieren vender a quien les convenga.
 - **Las ideas**: la Ilustración y los ejemplos de Estados Unidos, Francia y Haití.
@@ -2789,6 +2825,12 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# como se forma una estrella; como nacen las estrellas; formacion de una estrella; por que brillan las estrellas | cosmologia universo
+1. Una nube de **gas y polvo**, casi todo hidrógeno, se encoge por su propia gravedad.
+2. Al encogerse se calienta.
+3. Cuando el centro pasa de unos 10 millones de grados, el hidrógeno se **fusiona** en helio y suelta energía: la estrella brilla.
+Desde entonces hay empate: la gravedad aprieta hacia dentro y la presión empuja hacia fuera. El Sol lleva así 4600 millones de años y le queda más o menos otro tanto.
+? Vida de una estrella ; Qué es la fusión nuclear
 # por que se transporta la electricidad a alto voltaje; transporte de la electricidad; transporte de energia electrica; por que se usa la corriente alterna; por que la electricidad se transporta a alta tension | alternador
 Para perder menos por el camino.
 La potencia que se lleva es $P=V\cdot I$. Si subes $V$, hace falta menos $I$. Y el calor que se pierde en el cable depende del **cuadrado** de la corriente:
@@ -3609,7 +3651,7 @@ El nombre se quedó viejo, porque una parte sí hace cosas:
 - **telómeros** y centrómeros, que protegen y reparten los cromosomas.
 De otra parte, llena de repeticiones, todavía se discute si sirve para algo.
 ? Qué son los intrones ; Qué es la maduración del ARN
-# que es el covid; covid; covid 19; que es un coronavirus; coronavirus; sars cov 2; como es el virus del covid; como funciona la vacuna del covid; vacunas de arn mensajero; vacuna de arnm | microbiologia vacunas
+# que es el covid; covid; covid 19; que es un coronavirus; coronavirus; sars cov 2; como es el virus del covid; como funciona la vacuna del covid | microbiologia vacunas
 Una enfermedad respiratoria causada por un **coronavirus**, el SARS-CoV-2. Se detectó a finales de 2019 y la OMS la declaró **pandemia** en marzo de 2020.
 - **El virus**: ARN de una sola cadena, con envoltura. Sus espículas, la **proteína S**, encajan en un receptor de nuestras células, el ACE2.
 - **Las vacunas de ARN mensajero** no llevan virus: llevan la instrucción para que tus células hagan la proteína S. El sistema inmunitario la ve, fabrica anticuerpos y guarda **células de memoria**. Ese ARN se destruye en poco tiempo y no entra en el núcleo.
@@ -4224,6 +4266,33 @@ La hace la **ARN polimerasa**. No necesita cebador.
 ? transcripción y traducción ; código genético
 
 @ generales
+# cuantos planetas hay en el sistema solar; cuantos planetas hay; planetas en orden; orden de los planetas; que planetas hay en el sistema solar; planetas rocosos y gaseosos | universo-tierra
+**Ocho**. Del Sol hacia fuera:
+1. Mercurio
+2. Venus
+3. Tierra
+4. Marte
+5. Júpiter
+6. Saturno
+7. Urano
+8. Neptuno
+Los cuatro primeros son de roca; los otros cuatro, gigantes de gas o hielo. Entre Marte y Júpiter está el cinturón de asteroides. **Plutón** es un planeta enano desde 2006.
+? Cómo se formó el sistema solar ; Por qué hay estaciones
+# como se separa una mezcla; como se separan las mezclas; separacion de mezclas; metodos de separacion de mezclas; tecnicas de separacion; como se separa el agua y la sal; como se separa el agua del aceite; filtracion; decantacion; destilacion; cristalizacion; cromatografia | materia-reacciones
+| Método | Separa por | Ejemplo |
+| Filtración | Tamaño | Agua y arena |
+| Decantación | Densidad | Agua y aceite |
+| Destilación | Temperatura a la que hierve | Agua y alcohol |
+| Evaporación o cristalización | El líquido se va y el sólido queda | Agua y sal |
+| Imán | Magnetismo | Hierro y azufre |
+| Cromatografía | Lo que avanza cada sustancia en un papel | Los colores de una tinta |
+Son cambios **físicos**: las sustancias siguen siendo las mismas. Para separar un **compuesto**, como el agua, hace falta una reacción.
+? Diferencia entre mezcla y compuesto ; Qué es una disolución
+# cuantas calorias tiene que comer una persona; cuantas calorias hay que comer al dia; calorias al dia; cuantas calorias necesita una persona; cuantas calorias tengo que comer | biologia-general
+Depende de la edad, el tamaño y lo que te muevas. La cifra que usan las etiquetas en Europa es de **2000 kcal al día** para una persona adulta media, y es solo una referencia: mientras se crece o se hace mucho deporte hace falta más.
+La energía sale de los glúcidos y las proteínas, unas 4 kcal por gramo, y de las grasas, unas 9.
+Si te preocupa lo que comes, no lo calcules por tu cuenta: habla con tu centro de salud.
+? Qué es el metabolismo ; Qué es la nutrición
 # variable independiente; que es una variable independiente; que es una variable dependiente; variable dependiente; diferencia entre variable dependiente e independiente; variables dependiente e independiente; variable independiente y dependiente; variable controlada; que es una variable controlada; tipos de variables en un experimento | metodo-cientifico
 | Variable | Qué es | Ejemplo: ¿crece más una planta con más luz? |
 | **Independiente** | la que cambias tú | las horas de luz |
@@ -6341,6 +6410,15 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# diferencia entre el david de donatello y el de miguel angel; david de donatello y david de miguel angel; comparar los david; los tres david; diferencia entre los david; david de miguel angel y de bernini; diferencia entre el david de miguel angel y el de bernini; comparacion de los david | escultura-renacentista bernini
+| | Donatello | Miguel Ángel | Bernini |
+| Cuándo | Hacia 1440 | 1501-1504 | 1623-1624 |
+| Material | Bronce | Mármol, más de 5 m | Mármol |
+| Momento | **Después**: pisa la cabeza de Goliat | **Antes**: mira y piensa | **Durante**: está lanzando la piedra |
+| Cuerpo | Adolescente, tranquilo | Atleta en tensión contenida | Gira en espiral, aprieta los labios |
+| Estilo | Primer Renacimiento | Alto Renacimiento | Barroco |
+Es la mejor comparación para explicar el paso del equilibrio al movimiento.
+? Características de la escultura barroca ; Características del Renacimiento
 # que es el pan de oro; pan de oro; dorado; estofado; que es el estofado; fondo dorado; fondos dorados; policromia de la escultura; que es el dorado en un retablo | vocabulario-imagen
 Láminas **finísimas de oro** que se pegan sobre una tabla o una talla preparada con yeso y una arcilla roja, el bol.
 - **En la pintura medieval**: los fondos dorados no son un paisaje, son la luz de Dios, fuera del tiempo.
@@ -6994,6 +7072,15 @@ Un coro mixto suele ir a cuatro: soprano, contralto, tenor y bajo.
 - Ojo con el **tabaco**, el humo y el aire seco.
 - Si te **duele**, para. Si la ronquera dura más de dos semanas, al médico.
 @ musical
+# cuanto dura una negra con puntillo; cuanto dura cada nota; cuanto dura una redonda; cuanto dura una blanca; cuanto dura una negra; cuanto dura una corchea; cuanto vale una negra con puntillo; cuanto vale cada nota; cuanto vale una redonda; cuanto vale una corchea; valor de las notas; valores de las notas musicales; para que sirve el puntillo | ritmo
+| Figura | Tiempos de negra | Con puntillo |
+| Redonda | 4 | 6 |
+| Blanca | 2 | 3 |
+| Negra | 1 | 1,5 |
+| Corchea | 0,5 | 0,75 |
+| Semicorchea | 0,25 | 0,375 |
+El **puntillo** suma la mitad de lo que vale la nota. Por eso en 6/8 cada una de las dos partes es una negra con puntillo: tres corcheas.
+? Qué es un tresillo ; Qué es una síncopa
 # como se el compas de una partitura; como saber el compas; como identificar el compas de oido; como reconocer el compas; como distinguir binario y ternario; como se si es binario o ternario; diferencia entre binario y ternario; como saber si es 6 8 o 3 4 | ritmo
 **Si tienes la partitura**: mira los dos números del principio. El de abajo dice qué figura es la unidad (4, negra; 8, corchea) y el de arriba, cuántas caben.
 **De oído**:
@@ -7074,7 +7161,23 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
-# como se resuelve 0/0; 0/0; cero partido por cero; cero entre cero; que es 0/0; cuanto es 0/0; indeterminacion 0/0; indeterminacion cero partido por cero; como quitar una indeterminacion 0/0; limite indeterminado; como se calcula un limite indeterminado; limites indeterminados | limites
+# como se si una integral es por partes o por cambio; como se si es por partes o por cambio de variable; que metodo uso para integrar; como elegir el metodo de integracion; por partes o cambio de variable; diferencia entre integral por partes y por cambio; cuando se usa cambio de variable; cuando se usa la integral por partes; que metodo de integracion uso | tecnicas-integracion integrales
+Mira en este orden:
+1. **¿Es inmediata**, o lo es si la preparas? Potencias, $e^x$, $\frac1x$, senos.
+2. **¿Está la derivada de lo de dentro** multiplicando? Entonces, **cambio de variable**: en $\int 2x\,e^{x^2}dx$, la derivada de $x^2$ está ahí.
+3. **¿Es un producto de dos cosas que no tienen que ver**, como $x\,e^x$, $x\,\text{sen}\,x$ o $x^2\ln x$? **Por partes**. También $\int\ln x\,dx$.
+4. **¿Es un cociente de polinomios?** Si el de arriba tiene igual o más grado, divide; después, fracciones simples.
+La prueba rápida: si al hacer el cambio queda alguna $x$ suelta que no se va, no era por cambio.
+? integral de x·e^x ; integral de 2x·e^(x^2) ; Integrales racionales
+# determinante 4x4; como se calcula un determinante 4x4; determinante de orden 4; como se hace un determinante de orden 4; determinante de una matriz 4x4; como se calcula un determinante de orden 4; determinantes de orden mayor que 3 | determinantes
+Sarrus **no vale** para un 4×4. Se hace por **adjuntos**, preparándolo antes:
+1. Elige la fila o la columna con más ceros.
+2. Haz más ceros en ella sumándole a unas filas múltiplos de otra: el determinante no cambia.
+3. Desarrolla por esa fila o columna: queda un solo número por su **adjunto**, que es un determinante 3×3 con su signo.
+4. Ese 3×3, por Sarrus.
+El signo de cada sitio va como un tablero de ajedrez y empieza por + arriba a la izquierda.
+? Regla de Sarrus ; Propiedades de los determinantes
+# como se resuelve 0/0; 0/0; cero partido por cero; cero entre cero; que es 0/0; cuanto es 0/0; indeterminacion 0/0; indeterminacion cero partido por cero; como quitar una indeterminacion 0/0; limite indeterminado; como se calcula un limite indeterminado; limites indeterminados; que hago si me da 0 partido 0; me da 0 partido 0; si me sale 0/0; me sale 0 partido 0; que hago si sale 0/0; me da 0/0; 0 partido 0; 0 partido por 0 | limites
 No vale 0 ni 1: es una **indeterminación**. El límite puede ser cualquier número y hay que trabajarlo.
 1. **Factoriza** si son polinomios: $\dfrac{x^2-4}{x-2}=\dfrac{(x-2)(x+2)}{x-2}=x+2$. En $x=2$ sale **4**.
 2. **Conjugado** si hay raíces: $\dfrac{\sqrt{x+1}-1}{x}\cdot\dfrac{\sqrt{x+1}+1}{\sqrt{x+1}+1}=\dfrac{1}{\sqrt{x+1}+1}$. En $x=0$ sale $\frac12$.
@@ -7451,7 +7554,7 @@ $CV=\dfrac{\sigma}{\bar x}$: la desviación típica entre la media.
 Sirve para comparar grupos distintos: 5 cm de desviación es poco en la altura de una persona y mucho en el largo de un lápiz. Cuanto más pequeño, más parecidos son los datos y mejor los representa la media.
 ? fórmula de la desviación típica ; qué es la media
 
-# como representar una funcion; pasos para representar una funcion; como se dibuja una funcion; representar una funcion pasos; estudio completo de una funcion; como estudiar una funcion | representacion monotonia
+# como representar una funcion; pasos para representar una funcion; como se dibuja una funcion; representar una funcion pasos; estudio completo de una funcion; como estudiar una funcion; como se hace el estudio de una funcion; estudio de una funcion; estudiar una funcion; pasos para estudiar una funcion; como se estudia una funcion | representacion monotonia
 1. **Dominio**: dónde existe.
 2. **Cortes con los ejes**: $x=0$ da el corte con el vertical; $f(x)=0$, los del horizontal.
 3. **Simetría**: par si $f(-x)=f(x)$; impar si $f(-x)=-f(x)$.
@@ -7510,6 +7613,15 @@ Ejemplo: $(1+\lambda,\,2,\,\lambda)$ y $x+y+z=7$. Queda $3+2\lambda=7$, $\lambda
 ? distancia de un punto a un plano ; ángulo entre recta y plano
 
 @ diseno
+# diseño centrado en el usuario; que es el diseño centrado en el usuario; diseño centrado en las personas; diseño para todos; diseño universal | proceso-diseno probar-justificar
+Diseñar empezando por **quien lo va a usar**, y no por el objeto.
+1. **Observar** cómo vive y qué le cuesta.
+2. **Definir** el problema en una frase.
+3. **Idear** muchas soluciones.
+4. **Prototipar** una, barata y rápida.
+5. **Probarla** con esa gente, y volver atrás si falla.
+El **diseño universal** va más allá: que sirva para todo el mundo sin adaptarlo, como una rampa o un grifo de palanca.
+? Qué es un prototipo ; Qué es la ergonomía
 # partes de una letra; anatomia de una letra; anatomia de la letra; anatomia tipografica; que es el asta de una letra; que es el ojo de una letra; ascendente y descendente | diseno-grafico
 - **Asta**: el trazo principal, casi siempre vertical.
 - **Barra** o travesaño: el trazo horizontal de la A o la H.
@@ -7707,6 +7819,41 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# por que hay terremotos en japon; por que hay tantos terremotos en japon; por que japon tiene terremotos; terremotos en japon; volcanes en japon | bordes
+Porque Japón está donde se juntan **cuatro placas**. La del Pacífico y la de Filipinas se hunden bajo las otras dos: es **subducción**.
+- **Terremotos**: las placas se atascan, acumulan tensión y la sueltan de golpe. El de 2011, de magnitud 9, levantó un gran tsunami.
+- **Volcanes**: la placa que baja suelta agua, y el manto de encima se funde.
+? Qué es la subducción ; Por qué no hay casi volcanes en el Himalaya
+# como se formo el himalaya; formacion del himalaya; origen del himalaya; por que existe el himalaya; choque de la india con asia | bordes
+La **India** viajó hacia el norte y chocó con Asia hace unos **50 millones de años**. Las dos llevan corteza continental, que es ligera y no se hunde: se arrugó y se amontonó.
+Por eso hay **fósiles marinos** en lo alto: antes había un mar en medio, el Tetis. El choque sigue, y la cordillera todavía crece unos milímetros al año.
+Casi no hay volcanes, porque no se hunde corteza oceánica.
+? Tipos de bordes de placa ; Por qué hay terremotos en Japón
+# como se formaron las canarias; formacion de las islas canarias; origen de canarias; por que canarias es volcanica | terremotos-volcanes pruebas-placas
+Son **volcanes** que crecieron desde el fondo del Atlántico, sobre la placa africana, durante más de 20 millones de años.
+- Las más viejas están al este: **Fuerteventura** tiene más de 20 millones de años. Las más jóvenes, al oeste: **El Hierro**, poco más de uno.
+- La explicación más repetida es un **punto caliente** bajo una placa que se mueve muy despacio, aunque se discute.
+La última erupción fue la de La Palma, en 2021.
+? Qué es un punto caliente ; Tipos de volcanes
+# como se forma el granito; formacion del granito; que es el granito; de que esta hecho el granito; minerales del granito | igneas
+El granito es un **magma** con mucha sílice que se enfría **despacio**, a kilómetros de profundidad. Como tiene tiempo, los cristales crecen y se ven a simple vista: **cuarzo**, **feldespato** y **mica**.
+Sale a la superficie millones de años después, cuando la erosión se lleva lo que tenía encima. En España abunda en Galicia y en el Sistema Central.
+Si ese mismo magma se enfría fuera, deprisa, da **riolita**.
+? Diferencia entre rocas plutónicas y volcánicas ; Por qué el basalto tiene los cristales tan pequeños
+# por que se extinguieron los dinosaurios; cuando se extinguieron los dinosaurios; extincion de los dinosaurios; que acabo con los dinosaurios; extincion del cretacico; limite k pg; como se extinguieron los dinosaurios; extincion masiva del cretacico | eras
+Hace **66 millones de años**, al final del Cretácico. La causa principal fue el choque de un **asteroide** de unos 10 km en **Chicxulub**, en México. El polvo tapó el Sol, se paró la fotosíntesis y cayeron las cadenas de alimento.
+- **La prueba**: en todo el mundo hay una capa fina de esa edad con mucho **iridio**, raro en la Tierra y frecuente en los asteroides.
+- A la vez había erupciones enormes en la India, que pudieron ayudar.
+Desaparecieron unas tres cuartas partes de las especies. Las **aves** son los dinosaurios que quedaron.
+? Eras geológicas ; Qué es un fósil guía
+# riesgos geologicos en españa; que riesgo geologico hay en españa; que riesgos geologicos hay en españa; riesgos naturales en españa; que riesgos naturales hay en españa | riesgos-ambiente terremotos-volcanes
+- **Inundaciones**: las que más daño hacen, sobre todo en el Mediterráneo, con lluvias torrenciales de otoño.
+- **Terremotos**: en el sureste, de Granada a Murcia, y en el Pirineo. El de Lorca, en 2011, fue de magnitud 5,1.
+- **Volcanes**: solo en Canarias. La Palma, en 2021.
+- **Deslizamientos y desprendimientos**: en montañas y taludes, sobre todo después de llover.
+- **Hundimientos**: donde hay yeso o caliza, como en Zaragoza.
+Riesgo = peligrosidad × exposición × vulnerabilidad.
+? Cómo se previenen las inundaciones ; Diferencia entre magnitud e intensidad
 # que es el albedo; albedo; por que el hielo refleja la luz; albedo del hielo | capas-fluidas
 La parte de la luz del Sol que una superficie **devuelve** sin calentarse. Va de 0 a 1, o de 0 a 100 %.
 - **Nieve reciente**: devuelve más del 80 %.
@@ -7886,6 +8033,17 @@ El volcán no se puede apagar; lo que se puede bajar es la exposición y la vuln
 - **Leyes y acuerdos**: límites de emisión, y el que contamina paga. El Protocolo de Montreal frenó los CFC.
 ? causas de la contaminación ; consecuencias de la contaminación
 @ dibujoartistico
+# canon humano; que es el canon humano; el canon de belleza; canon de policleto; canon griego; canon de lisipo; que es el canon | figura-espacio
+La medida ideal del cuerpo, contada en **cabezas**.
+- **Policleto**, siglo V a. C.: siete cabezas, en el *Doríforo*.
+- **Lisipo**, siglo IV a. C.: ocho, con figuras más esbeltas.
+- **Una persona adulta real**: unas siete y media. Un bebé, unas cuatro.
+Para dibujar: la mitad del cuerpo cae en el pubis, y la mano abierta mide como la cara.
+? Cómo se dibuja un escorzo ; Qué es el encaje
+# la mancha en dibujo; que es la mancha en dibujo; la mancha; diferencia entre linea y mancha; linea y mancha | luz-color boceto-final
+Una zona de tono sin contorno. Donde la **línea** dice dónde acaba una forma, la **mancha** dice cuánta luz tiene.
+Se hace con carboncillo, grafito tumbado, tinta aguada o pastel. Sirve para el **volumen** y para la atmósfera, y se empieza por las sombras grandes, con los ojos entornados.
+? Qué es el claroscuro ; Qué es el encaje
 # colores analogos; que son los colores analogos; que es un color analogo; armonia de analogos; gama de analogos | color-ojo luz-color
 Los que están **al lado** en el círculo cromático: amarillo, amarillo verdoso y verde.
 Comparten un color, así que juntos nunca chocan: dan calma y unidad. El riesgo es que todo quede plano. Se arregla con más diferencia de claro a oscuro, o con un toque pequeño del **complementario**.
@@ -8036,6 +8194,13 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# como se hace el ensayo brinell; ensayo brinell paso a paso; en que consiste el ensayo brinell; que es el ensayo brinell; formula de la dureza brinell; como se calcula la dureza brinell; dureza brinell | dureza-choque-fatiga
+1. Se apoya una **bola** dura, de diámetro $D$, sobre la pieza.
+2. Se aprieta con una fuerza $F$ durante unos segundos.
+3. Se mide el diámetro $d$ de la huella con una lupa.
+4. La dureza es la fuerza entre la superficie de la huella: $$HB=\frac{2F}{\pi D\left(D-\sqrt{D^2-d^2}\right)}$$ con $F$ en kilopondios y los diámetros en mm.
+Huella pequeña, material duro. Para materiales muy duros se usa **Vickers**, con una punta de diamante.
+? Ensayos de materiales ; Diferencia entre dureza y tenacidad
 # ventajas e inconvenientes de la neumatica; ventajas de la neumatica; inconvenientes de la neumatica; ventajas del aire comprimido; diferencia entre neumatica e hidraulica; neumatica o hidraulica; ventajas e inconvenientes de la hidraulica | neumatica hidraulica
 | | Neumática: aire | Hidráulica: aceite |
 | Se comprime | sí | casi nada |
@@ -8179,7 +8344,7 @@ Los aceros **aleados** llevan otros metales. El **inoxidable** tiene al menos un
 **Resonancia**: cuando $X_L=X_C$. Entonces $Z=R$, la corriente es la mayor posible y $f_0=\dfrac{1}{2\pi\sqrt{LC}}$.
 ? factor de potencia ; qué es la impedancia
 
-# como se simplifica por karnaugh; como se simplifica una funcion con karnaugh; simplificar una funcion con karnaugh; mapa de karnaugh; karnaugh; simplificar una funcion logica con karnaugh; simplificar por karnaugh; pasos para hacer un karnaugh | karnaugh
+# como se simplifica por karnaugh; como se simplifica una funcion con karnaugh; simplificar una funcion con karnaugh; mapa de karnaugh; karnaugh; simplificar una funcion logica con karnaugh; simplificar por karnaugh; pasos para hacer un karnaugh; como se hace un mapa de karnaugh; como hacer un mapa de karnaugh; como se hace un karnaugh; mapas de karnaugh paso a paso | karnaugh
 1. Haz la tabla de verdad y marca las filas que valen 1.
 2. Pasa los unos al mapa. Las filas y columnas van en orden 00, 01, 11, 10.
 3. Agrupa unos vecinos de 1, 2, 4, 8 o 16. Los grupos, cuanto más grandes, mejor.
