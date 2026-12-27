@@ -1,4 +1,4 @@
-// Vidas (window.VIDA): «¿cuándo nació Lorca?», «¿a qué edad murió Bécquer?», «¿de qué siglo es Molière?», «¿de dónde era Séneca?». Datos: data/vidas.js
+// Vidas (window.VIDA): «¿cuándo nació Lorca?», «¿a qué edad murió Bécquer?», «¿de qué siglo es Molière?», «¿de dónde era Séneca?», «¿cuándo se aprobó el divorcio?». Datos: data/vidas.js
 (raiz => {
   const norm = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[«»"“”¿?¡!.,;:]/g, ' ').replace(/[’']/g, '\'').replace(/\s+/g, ' ').trim();
   let V = null, POR = null;
@@ -57,5 +57,14 @@
     }
     return null;
   }
-  const API = { responde, quien, lee, gob, norm }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.VIDA = API;
+  // «¿cuándo se aprobó el divorcio?»: el hecho que cubre todo lo que dice la pregunta. Si sobra una palabra que no se reconoce, se habla de otra cosa y no se contesta
+  let HI = null; const alt = y => { const e = y.trim(); return e[0] === '=' ? `${e.slice(1)}(?![a-z0-9])` : `${e}[a-z0-9]*`; };
+  const hitos = () => HI || (HI = (raiz.HITOS || '').split('\n').map(l => l.split(' | ').map(x => x.trim())).filter(c => c.length > 3).map(c => ({ g: c[0].split('+').map(x => new RegExp(`(?<![a-z0-9])(?:${x.split('/').map(alt).join('|')})`, 'g')), k: c[0], f: c[1], t: c[2], u: c[3] })));
+  const DATE = /^(?:y |oye |dime |sabes )*(?:cuando|en que (?:ano|anos|fecha|dia|mes|siglo|epoca)|que (?:ano|dia)|(?:ano|fecha|dia) (?:de|del|en que)|hace cuanto|desde cuando)(?![a-z])/, HUECA = /^(?:y|en|que|es|se|la|el|los|las|lo|le|un|una|de|del|a|al|por|con|para|fue|fueron|era|son|ha|han|hay|hubo|vez|exactamente|oficialmente|definitivamente|espana|espanol(?:a|es|as)?|ley|tratado|batalla|guerra|firmo|firma|firmaron|aprobo|aprobaron|publico|descubrio|descubrieron|invento|inventaron|formulo|propuso|hizo|hicieron|creo|dio|tuvo|lugar|ocurrio|paso|produjo|celebro|mayo|plan|premio|gano|ganaron|literatura|medicina|historia|tiempo|poder|primera|primer|torre|museo|capilla|gran|nuevo|nueva|homo|union|rico|legalizo|legalizaron|legal|partido|sindicato|madrid|dia|mundo|humano|humana|antigua|antiguo|sucedio|acontecio|fecha|ano|mundial|democracia|dictadura|republica|franco|paris|berlin|reyes)$/;
+  function hito(q) {
+    const n = norm(q).replace(/\b(\d+)-?([a-z])\b/g, '$1 $2').replace(/ (?:por favor|porfa)$/, ''), m = n.match(DATE); if (!m || n.length > 90) return null; const z = n.slice(m[0].length).trim(); if (!z || /\b(?:no|si|usa|usan|usamos|utiliz\w+|pon\w*|lleva\w*)\b/.test(z)) return null; let b = null;
+    for (const x of hitos()) { if (b && x.g.length <= b.g.length || !x.g.every(r => { r.lastIndex = 0; return r.test(z); })) continue; const queda = x.g.reduce((s, r) => s.replace(r, ' '), z).split(/[^a-z0-9ñ]+/).filter(w => w && !HUECA.test(w)); if (!queda.length) b = x; }
+    return b && { h: `<p><b>${b.f}</b></p><p>${b.t}</p>`, u: b.u };
+  }
+  const API = { responde, quien, lee, gob, norm, hito, hitos }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.VIDA = API;
 })(typeof window !== 'undefined' ? window : globalThis);

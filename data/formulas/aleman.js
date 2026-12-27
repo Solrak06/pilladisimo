@@ -134,7 +134,7 @@ FORMULAS('aleman', String.raw`
 || dos lados | *Einerseits… , andererseits…*
 || ejemplo | *Zum Beispiel…*
 || acabar | *Zusammenfassend kann man sagen, dass…*
-# brief | Carta formal en alemán; brief; correo formal en aleman | schreiben
+# brief | Carta formal en alemán; brief; correo formal en aleman; formeller brief; brief schreiben; wie schreibe ich einen brief; einen formellen brief schreiben | schreiben
 | ***Sehr geehrte Damen und Herren,*** … ***Mit freundlichen Grüßen***
 | a un amigo: ***Liebe Anna, / Lieber Tom,*** … ***Viele Grüße***
 `);

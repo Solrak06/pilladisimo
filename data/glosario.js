@@ -448,6 +448,7 @@ Casas Viejas | reformas-republica | El pueblo de Cádiz donde, en enero de 1933,
 CEDA | bienio-frente-popular | La gran coalición católica de derechas, dirigida por Gil-Robles, que ganó más escaños que nadie en 1933.
 revolución de Asturias; octubre de 1934 | bienio-frente-popular | La insurrección minera de octubre de 1934, tras la entrada de la CEDA en el Gobierno. La sofocó el Ejército.
 Frente Popular | bienio-frente-popular | La coalición de izquierdas que ganó las elecciones de febrero de 1936.
+División Azul | economia-franquismo | Los más de 40 000 españoles que Franco envió a Rusia, de 1941 a 1943, a luchar con Alemania contra la Unión Soviética. España no entró de manera oficial en la guerra.
 Guerra Civil | guerra-civil | La guerra de 1936 a 1939 entre la República y los militares sublevados, que ganó Franco.
 Brigadas Internacionales | guerra-civil | Los voluntarios de muchos países, unos treinta y cinco mil, que lucharon por la República.
 Legión Cóndor | guerra-civil | La unidad de aviación alemana que ayudó a Franco. Bombardeó Gernika en abril de 1937.
@@ -902,7 +903,10 @@ El sometimiento de la mujer | primer-feminismo | Libro de Mill (1869), muy influ
 principio del daño | primer-feminismo | De Mill: solo se puede limitar la libertad de alguien para evitar que dañe a otros. Su propio bien no es motivo.
 Wittgenstein; Ludwig Wittgenstein; Tractatus; Investigaciones filosóficas; juegos del lenguaje; segundo Wittgenstein | wittgenstein | Vienés (1889-1951) con dos filosofías. ***Tractatus***: el lenguaje es un dibujo del mundo; de lo que no se puede hablar, hay que callar. ***Investigaciones***: el significado es el **uso**, en **juegos** distintos con sus reglas.
 teoría de la figura | wittgenstein | Del primer Wittgenstein: una frase tiene sentido si dibuja un hecho posible del mundo, como un mapa.
-Heidegger; Dasein; Husserl | existencialismo | **Husserl**: describir lo que aparece a la conciencia, que siempre es conciencia de algo. **Heidegger** (1889-1976): el ser humano es ***Dasein***, «ser ahí», arrojado al mundo, abierto al futuro y consciente de que va a morir.
+Husserl; Edmund Husserl | existencialismo | Edmund Husserl fundó la **fenomenología**: dejar a un lado lo que se da por sabido y describir lo que aparece a la conciencia, que siempre es conciencia **de** algo.
+Heidegger; Martin Heidegger | existencialismo | Filósofo alemán (1889-1976). En *Ser y tiempo* (1927) pregunta qué es ser a través de quien se lo pregunta: nosotros. Estamos **arrojados** a un mundo que no elegimos, y sabemos que vamos a morir.
+Dasein; ser-ahí; ser ahí; estar arrojado | existencialismo | El nombre que da Heidegger al ser humano: «ser ahí». No somos una cosa acabada, sino alguien que está en un mundo, con otros, y tiene que decidir qué hace con su vida.
+patriarcado | libertad-beauvoir | Organización de la sociedad en la que los hombres tienen la mayor parte del poder: en la casa, en el trabajo, en la política y en las ideas. Es una palabra clave del feminismo del siglo XX.
 ser y tiempo | existencialismo | La obra de **Heidegger**, de 1927. Pregunta qué es ser, y empieza por nosotros: un ser que está en el mundo, con otros, y que sabe que va a morir.
 ser para la muerte | existencialismo | De Heidegger: el ser humano sabe que va a morir, y asumirlo le permite vivir de verdad su propia vida.
 intencionalidad | existencialismo | Que la conciencia siempre lo es de algo: no se puede pensar, desear o recordar sin pensar, desear o recordar algo.
@@ -1706,8 +1710,18 @@ inconformidad | tiempo-geologico | Estratos que descansan sobre rocas **ígneas 
 disconformidad | tiempo-geologico | Una superficie de erosión entre dos series de estratos **paralelos**: falta tiempo, pero no ha habido plegamiento.
 laguna estratigráfica; hiato | tiempo-geologico | Un tramo de tiempo del que no quedan rocas, porque no se depositaron o porque se erosionaron.
 periodo de semidesintegración; carbono 14; datación radiométrica | datacion | Un elemento radiactivo se convierte en otro a un ritmo fijo; midiendo cuánto queda se sabe la edad. El **carbono 14** pierde la mitad en 5730 años: sirve para restos de vida de hasta unos 50 000. Para rocas viejas, uranio y plomo, o potasio y argón.
-Precámbrico; eras geológicas; Cámbrico; Jurásico; Cretácico | eras | **Precámbrico**, de 4600 a unos 540 millones de años: aparece la vida. **Paleozoico**, hasta 252: trilobites, peces, Pangea. **Mesozoico**, hasta 66: dinosaurios y ammonites. **Cenozoico**: mamíferos y, al final, nosotros.
+Precámbrico; eras geológicas | eras | **Precámbrico**, de 4600 a unos 540 millones de años: aparece la vida. **Paleozoico**, hasta 252: trilobites, peces, Pangea. **Mesozoico**, hasta 66: dinosaurios y ammonites. **Cenozoico**: mamíferos y, al final, nosotros.
 Cenozoico | eras | La era actual, desde hace 66 millones de años: la de los mamíferos y la orogenia alpina.
+Cámbrico | eras | Primer período del Paleozoico, de unos 540 a 485 millones de años. En poco tiempo aparecen casi todos los grandes grupos de animales: es la **explosión cámbrica**. Mandan los trilobites.
+Ordovícico; Silúrico | eras | Períodos del Paleozoico, de unos 485 a 419 millones de años. **Ordovícico**: mucha vida en el mar y, al final, una gran extinción. **Silúrico**: las primeras plantas se asientan en tierra.
+Devónico | eras | Período del Paleozoico, de unos 419 a 359 millones de años. La edad de los peces; al final, los primeros anfibios salen a tierra.
+Carbonífero | eras | Período del Paleozoico, de unos 359 a 299 millones de años. Grandes bosques de helechos que, enterrados, dieron el **carbón**. Primeros reptiles.
+Pérmico | eras | Último período del Paleozoico, de unos 299 a 252 millones de años. Pangea ya está formada. Acaba con la mayor extinción de la historia: desaparecen los trilobites y casi todas las especies marinas.
+Triásico | eras | Primer período del Mesozoico, de unos 252 a 201 millones de años. Primeros dinosaurios y primeros mamíferos. Pangea empieza a romperse.
+Jurásico | eras | Período central del Mesozoico, de unos 201 a 145 millones de años. Grandes dinosaurios, primeras aves y mares llenos de ammonites. Se abre el Atlántico.
+Cretácico | eras | Último período del Mesozoico, de unos 145 a 66 millones de años. Aparecen las plantas con flores. Acaba con el choque de un gran meteorito y la extinción de los dinosaurios, salvo las aves.
+Cuaternario; Holoceno; Pleistoceno | eras | El período actual, desde hace 2,6 millones de años. **Pleistoceno**: glaciaciones y primeros humanos del género *Homo*. **Holoceno**: los últimos 11 700 años, con clima suave.
+geoparque; geoparques; patrimonio geológico | riesgos-ambiente | Territorio con rocas y paisajes de valor mundial, reconocido por la UNESCO, que los protege y los enseña. En España hay varios, como la Costa Vasca, Sobrarbe-Pirineos o el Cabo de Gata.
 Mesozoico | eras | La era de los dinosaurios y los ammonites, de 252 a 66 millones de años. Pangea se rompe y se abre el Atlántico.
 Paleozoico | eras | La era que va de unos 540 a 252 millones de años: trilobites, peces, primeras plantas y animales de tierra. Acaba con Pangea y la mayor extinción.
 extinción masiva; extinción del Cretácico; extinción del Pérmico | eras | Cuando desaparecen muchísimas especies en poco tiempo. La mayor, a finales del **Pérmico**, hace unos 252 millones de años; la más famosa, la del **Cretácico**, hace 66, con un meteorito y sin dinosaurios.
@@ -1784,7 +1798,14 @@ estiaje | agua-vegetacion | El caudal más bajo de un río, casi siempre en vera
 régimen fluvial | agua-vegetacion | Cómo cambia el caudal de un río a lo largo del año, según la lluvia y la nieve.
 río más caudaloso; río con más caudal; río más largo; río más caudaloso de España; río con más caudal de España; río más largo de España | agua-vegetacion | El Ebro es el más caudaloso de los que acaban en España; en toda la Península le gana el Duero, que acaba en Oporto. El más largo de la Península es el Tajo, que acaba en Lisboa.
 trasvase | agua-guardada | Llevar agua de una cuenca a otra, como el del Tajo al Segura.
-maquis; maquia | vegetacion | Maquia: matorral alto y espeso que sustituye al encinar. Garriga: más bajo y con claros.
+isla de calor; isla de calor urbana; clima urbano; microclima urbano | vivir-ciudad | La ciudad está más caliente que el campo de alrededor, sobre todo de noche: el asfalto guarda el calor del día, hay menos árboles y salen calor y humo de coches y edificios.
+fordismo; modelo fordista; postfordismo; producción en cadena | areas-industriales | **Fordismo**: hacer mucho, igual y barato en una cadena de montaje, donde cada persona repite una tarea. Viene de Henry Ford, que la puso en marcha en 1913. **Postfordismo**: desde los setenta, series cortas, robots y partes del trabajo encargadas a otras empresas.
+hub; aeropuerto de conexión; nodo de transporte | transporte | Aeropuerto o puerto donde se cruzan viajes de muchos sitios y se cambia de uno a otro. Madrid-Barajas lo es entre Europa y América.
+zona económica exclusiva; ZEE; 200 millas; aguas territoriales | pac-pesca | **Zona económica exclusiva**: franja de mar, hasta 200 millas de la costa, cuyos recursos son del país. **Aguas territoriales**: las 12 primeras millas, que son como su territorio.
+Ley de Costas | proteger-medio | Ley de 1988, suavizada en 2013. Dice que la orilla del mar es de todos y protege una franja de tierra junto a ella, donde no se pueden hacer casas nuevas.
+mancomunidad; mancomunidad de municipios | territorio | Municipios que se juntan para dar un servicio que a cada uno le saldría caro solo, como la basura, el agua o los bomberos.
+ruta de la Plata; vía de la Plata | transporte | Calzada romana que unía Mérida con Astorga. Hoy ese eje del oeste lo sigue la autovía A-66, de Gijón a Sevilla.
+maquia; maquis mediterráneo | vegetacion | Maquia: matorral alto y espeso que sustituye al encinar. Garriga: más bajo y con claros.
 garriga | vegetacion | Matorral mediterráneo bajo y con claros: tomillo, romero, espliego. Es más pobre que la maquia.
 matorral mediterráneo | vegetacion | El que ocupa el sitio del encinar degradado. **Maquia**: alto y espeso, con jara y brezo. **Garriga**: bajo y con claros, con romero y tomillo. **Estepa**: ralo, en lo más seco.
 bosque caducifolio; bosque perennifolio | vegetacion | Caducifolio: pierde la hoja en otoño (haya, roble), en clima oceánico. Perennifolio: la conserva (encina, alcornoque), en el mediterráneo.
@@ -1839,7 +1860,7 @@ sima | paisajes-roca | Pozo natural, casi vertical, abierto por el agua en la ca
 polje | paisajes-roca | Valle cerrado de fondo plano en una zona de caliza.
 dolina | paisajes-roca | Hoyo redondo que deja el agua al disolver la caliza. También se llama torca.
 lapiaz | paisajes-roca | Surcos y crestas que el agua abre al disolver la caliza en la superficie.
-relieve calizo; relieve cárstico | paisajes-roca | El que el agua dibuja al disolver la caliza: lapiaces, dolinas, poljés, cuevas y hoces.
+relieve calizo; relieve cárstico; modelado cárstico; modelado kárstico; relieve kárstico | paisajes-roca | El que el agua dibuja al disolver la caliza: lapiaces, dolinas, poljés, cuevas y hoces.
 cárcavas; badlands | paisajes-roca | **Granito** (oeste): el agua entra por las grietas y deja bolas, los **berrocales**. **Arcilla** (cuencas): colinas suaves; con lluvias fuertes y sin plantas, **cárcavas** y *badlands*.
 relieve arcilloso | paisajes-roca | El de las zonas blandas y llanas. La lluvia abre cárcavas y barrancos, los badlands, como en las Bardenas Reales.
 relieve granítico; bolos | paisajes-roca | El de la roca antigua del oeste. El agua entra por las grietas y deja bolas de granito sueltas o apiladas, los bolos, como en La Pedriza.
@@ -2124,6 +2145,7 @@ Renacimiento; arte renacentista | renacimiento-barroco | El arte de los siglos X
 cúpula | vocabulario-arte | Una bóveda en forma de media esfera. Para apoyarla en una planta cuadrada se usan pechinas o trompas; muchas se levantan sobre un tambor.
 crucería; nervios de una bóveda | gotico | Los nervios de piedra que se cruzan en diagonal bajo una bóveda gótica. Llevan el peso a los pilares, y el muro puede abrirse en vidrieras.
 bóveda de cañón; bóveda de crucería | vocabulario-arte | De cañón: un arco alargado. De arista: dos cañones que se cruzan. De crucería: lleva nervios que reparten el peso; es la gótica.
+mosaico bizantino; mosaicos bizantinos; arte bizantino | medieval | Imágenes hechas con piezas pequeñas de vidrio y pan de oro, las teselas. Figuras de frente, alargadas y sin peso, sobre un fondo dorado que no es un lugar de este mundo. Los de San Vital de Rávena, con Justiniano y Teodora, son los más famosos.
 bóveda de arista | vocabulario-arte | Dos bóvedas de cañón que se cruzan. El peso va a las cuatro esquinas, no a todo el muro.
 arbotante; contrafuerte | gotico | El arbotante es un arco que lleva por el aire el empuje de la bóveda hasta un contrafuerte, un pilar macizo de fuera.
 arco ojival; arco de medio punto; arco de herradura | vocabulario-arte | De medio punto: medio círculo, romano y románico. Apuntado: en punta, gótico. De herradura: más de medio círculo, visigodo y andalusí.

@@ -700,3 +700,164 @@ Constantino | emperador de Roma | 306 | 337 | Único emperador desde el 324. |
 Cleopatra | reina de Egipto | -51 | -30 |  |
 Napoleón Bonaparte | emperador de los franceses | 1804 | 1815 | Con la interrupción de Elba, de 1814 a 1815. Antes, primer cónsul, desde 1799. |
 `;
+// Hitos: «¿cuándo se aprobó el divorcio?», «¿en qué año entró España en la OTAN?». Una línea por hecho: lo que tiene que decir la pregunta (grupos unidos con +, y dentro de cada uno, comienzos de palabra separados con /; con = delante, la palabra entera) | la fecha | la frase | materia/lección
+window.HITOS = String.raw`
+funda/nace/nacio/cre/surg/aparec/empez+=eta | 1959 | Nace durante la dictadura de Franco, de un grupo de jóvenes nacionalistas vascos. | historia/memoria
+disolv/disuelv/desapar/acab/termin+=eta | 3 de mayo de 2018 | Había dejado las armas antes: anunció el fin definitivo de la violencia el 20 de octubre de 2011. | historia/memoria
+dej/abandon/cese/alto+=eta | 20 de octubre de 2011 | Ese día anuncia el fin definitivo de la violencia. Se disolvió en mayo de 2018. | historia/memoria
+vot/sufragio+mujer/femenin | 1 de octubre de 1931 | Las Cortes de la Segunda República lo aprueban, con Clara Campoamor al frente. Las mujeres votaron por primera vez en unas generales en noviembre de 1933. | historia/segunda-republica
+sufragio+universal/masculin | 1890 | El masculino, definitivo, llega en 1890; antes lo hubo en el Sexenio, desde 1868. El de verdad universal, con las mujeres, es de 1931. | historia/segunda-republica
+divorci | 1932 y 1981 | La primera ley es de la Segunda República, en 1932. Franco la quitó. La actual llega en democracia, en julio de 1981. | historia/mujeres-dictadura-democracia
+abort+despenaliz/permit/abort | 1985 y 2010 | En 1985 deja de ser delito en tres casos. Desde la ley de 2010 se puede decidir dentro de un plazo, las primeras 14 semanas. | historia/mujeres-dictadura-democracia
+matrimonio/bod/cas+homosexual/igualitari/=gay/mismo | 2005 | España fue de los primeros países del mundo en aprobarlo. | historia/democracia
+legaliz+comunista/=pce | 9 de abril de 1977 | Fue en plena Semana Santa, dos meses antes de las primeras elecciones: el Sábado Santo rojo. | historia/transicion
+fund/cre/nac+comunista/=pce | 1921 | Se unen los dos grupos que se habían separado del PSOE por seguir a la Revolución rusa. | historia/alfonso-xiii
+fund/cre/nac+=psoe/socialista | 2 de mayo de 1879 | Lo funda Pablo Iglesias, en Madrid. | historia/movimiento-obrero
+fund/cre/nac+=ugt | 1888 | El sindicato socialista, fundado en Barcelona. | historia/movimiento-obrero
+fund/cre/nac+=cnt | 1910 | El sindicato anarquista, fundado en Barcelona. | historia/movimiento-obrero
+abol/quit/elimin/prohib+pena+muerte | 1978 | La Constitución la prohíbe, salvo en las leyes militares de tiempo de guerra. De ahí desaparece en 1995. | historia/constitucion-1978
+abol/prohib/acab/termin+esclavitud+cuba/puerto/peninsula/esclavitud | 1837, 1873 y 1886 | En la Península, en 1837. En Puerto Rico, en 1873. En Cuba, la última, en 1886. | historia/economia-sociedad-xix
+cre/fund/empez/establec/instaur+inquisicion | 1478 | La piden los Reyes Católicos al papa. Empieza a actuar en Sevilla, en 1480. | historia/monarquia-hispanica
+abol/acab/termin/desapar/elimin/suprim+inquisicion | 1834 | Las Cortes de Cádiz ya la quitaron en 1813, pero Fernando VII la devolvió. Desaparece del todo en 1834. | historia/cadiz-1812
+perd/perdio/independ+cuba/filipinas/puerto | 10 de diciembre de 1898 | Se pierden con el Tratado de París, que cierra la guerra con Estados Unidos. Es el desastre del 98. | historia/nacionalismos-98
+independ/perd/perdio+america/colonias/americanas | 1810-1824 | Las rebeliones empiezan en 1810 y la derrota de Ayacucho, en 1824, las cierra. Cuba y Puerto Rico siguieron siendo españolas hasta 1898. | historia/fernando-vii
+descubr/lleg+america/colon | 12 de octubre de 1492 | Colón llega a una isla de las Bahamas. Había salido de Palos el 3 de agosto. | historia/monarquia-hispanica
+conquist/tom/rend/cay/perd/acab+granada | 2 de enero de 1492 | Boabdil entrega la ciudad a los Reyes Católicos. Es el final de al-Ándalus. | historia/monarquia-hispanica
+expuls/ech+judi | 31 de marzo de 1492 | Es la fecha del decreto de los Reyes Católicos: o se bautizaban o se iban. | historia/monarquia-hispanica
+expuls/ech+morisc | 1609-1614 | Los expulsa Felipe III. Se van unas 300 000 personas, muchas de Valencia y Aragón. | historia/austrias-menores
+expuls/ech+jesuita | 1767 | Los expulsa Carlos III, que los culpa del motín de Esquilache. | historia/reformismo-ilustrado
+aprob/vot/firm/public/hizo/hici/refrend/promulg/entr/escrib+constitucion+=1978/actual/vigente | 6 de diciembre de 1978 | Ese día se vota en referéndum. Las Cortes la habían aprobado el 31 de octubre, y entra en vigor el 29 de diciembre. | historia/constitucion-1978
+aprob/vot/firm/hizo/hici/refrend/promulg/entr/escrib+constitucion | 6 de diciembre de 1978 | Es el día del referéndum de la actual. Las anteriores: 1812, 1837, 1845, 1869, 1876 y 1931. | historia/constitucion-1978
+entr/ingres/adhir/incorpor+=otan | 30 de mayo de 1982 | Con Calvo-Sotelo de presidente. En el referéndum de marzo de 1986 ganó seguir dentro. | historia/democracia
+referendum/vot+=otan | 12 de marzo de 1986 | Ganó el sí a seguir dentro, con Felipe González. España había entrado en 1982. | historia/democracia
+cre/fund/nac/firm/surg+=otan | 4 de abril de 1949 | Doce países firman en Washington una alianza militar frente a la Unión Soviética. | historia/espana-europa-mundo
+entr/ingres/adhir/admit+=onu | 14 de diciembre de 1955 | La dictadura de Franco sale del aislamiento gracias a la Guerra Fría. | historia/espana-europa-mundo
+cre/fund/nac/surg+=onu | 24 de octubre de 1945 | Nace al acabar la Segunda Guerra Mundial, para que no hubiera otra. | historia/espana-europa-mundo
+entr/ingres/adhir/incorpor+=ue/=cee/europea/europa | 1 de enero de 1986 | España y Portugal entran a la vez. El tratado se había firmado el 12 de junio de 1985. | historia/espana-europa-mundo
+cre/fund/nac/surg+=ue/=cee/europea | 25 de marzo de 1957 | El Tratado de Roma crea la Comunidad Económica Europea, con seis países. Se llama Unión Europea desde el Tratado de Maastricht, en vigor en 1993. | geografia/union-europea
+tratado+roma | 25 de marzo de 1957 | Crea la Comunidad Económica Europea, con seis países: Francia, Alemania, Italia, Bélgica, Países Bajos y Luxemburgo. | geografia/union-europea
+maastricht | 7 de febrero de 1992 | Se firma ese día y entra en vigor en noviembre de 1993. Crea la Unión Europea y prepara el euro. | geografia/union-europea
+euro/=euros+entr/empez/lleg/cre/adopt/circul/usar | 1999 y 2002 | En 1999 se usa en los bancos. Las monedas y los billetes llegan el 1 de enero de 2002. | geografia/union-europea
+brexit/reino+unido/sal/brexit | 31 de enero de 2020 | El Reino Unido deja la Unión Europea. Lo había votado en junio de 2016. | geografia/union-europea
+estabilizacion | Julio de 1959 | El Plan de Estabilización abre la economía al exterior y acaba con la autarquía. | historia/economia-franquismo
+bombard+guernica | 26 de abril de 1937 | La Legión Cóndor alemana y aviones italianos destruyen la ciudad. | historia/fases-guerra
+golpe/intento+tejero/23/=1981/congreso | 23 de febrero de 1981 | Tejero entra en el Congreso con guardias civiles. El rey se pronuncia en contra y el golpe fracasa. | historia/democracia
+primeras/primera+elecciones+democratic/democracia/libres | 15 de junio de 1977 | Las primeras libres desde 1936. Las gana la UCD de Adolfo Suárez. | historia/transicion
+reforma+politica | 1976 | Las Cortes de Franco la aprueban en noviembre, y se vota en referéndum el 15 de diciembre. | historia/transicion
+atentad+atocha/=11/madrid/trenes | 11 de marzo de 2004 | Terroristas yihadistas ponen bombas en trenes de cercanías de Madrid. Mueren 193 personas. | historia/democracia
+levant/constru+muro+berlin | 13 de agosto de 1961 | Lo levanta Alemania del Este para que su gente no se fuera. Cae el 9 de noviembre de 1989. | historia/espana-europa-mundo
+disolv/disuelv/desapar/cay/cayo/acab/fin/termin/hund+=urss/sovietic | Diciembre de 1991 | Deja de existir a finales de ese mes, y se queda en quince países. | historia/espana-europa-mundo
+cre/fund/nac/form+=urss/sovietic | 30 de diciembre de 1922 | Nace tras la Revolución rusa de 1917 y la guerra civil que vino después. | historia/espana-europa-mundo
+revolucion+rusa | 1917 | En febrero cae el zar y en octubre toman el poder los bolcheviques de Lenin. | historia/alfonso-xiii
+revolucion+francesa | 1789 | Empieza ese año; la toma de la Bastilla es del 14 de julio. Se suele cerrar en 1799, con el golpe de Napoleón. | historia/crisis-antiguo-regimen
+bastilla+tom/asalt/bastilla | 14 de julio de 1789 | Es el día que marca el comienzo de la Revolución francesa. | historia/crisis-antiguo-regimen
+independ+estados/=eeuu/unidos | 4 de julio de 1776 | Es la fecha de la Declaración de Independencia. La guerra acaba en 1783. | historia/reformismo-ilustrado
+hitler+poder/lleg/canciller/sub | 30 de enero de 1933 | Lo nombran canciller. En pocos meses se queda con todo el poder. | filosofia/arendt
+bomb+atomica/hiroshima/nagasaki | 6 y 9 de agosto de 1945 | Hiroshima, el 6; Nagasaki, el 9. Japón se rinde pocos días después. | fisica/masa-energia
+crac/crack/crisis+=29/=1929/bolsa | Octubre de 1929 | Se hunde la Bolsa de Nueva York y empieza la Gran Depresión. | historia/primo-de-rivera
+unific/unid/unio+italia | 1861 | Ese año se proclama el Reino de Italia. Roma se incorpora en 1870. | italiano/temi
+unific/unid/unio/reunific+alemania | 1871 y 1990 | En enero de 1871 nace el Imperio alemán. Tras la guerra quedó dividida, y se reunifica el 3 de octubre de 1990. | aleman/themen
+fund+roma | 753 a. C. | Es la fecha de la leyenda de Rómulo y Remo. La República empieza en el 509 a. C. y el Imperio, en el 27 a. C. | latin/roma
+cay/cayo/caida/acab/fin/termin+imperio/roma/romano | 476 | Ese año deponen al último emperador de Occidente, Rómulo Augústulo. El de Oriente dura hasta 1453. | latin/roma
+constantinopla+cay/cayo/caida/tom/conquist/constantinopla | 29 de mayo de 1453 | La toman los turcos otomanos. Es el final del Imperio romano de Oriente. | latin/roma
+cristian+oficial/legal/roma/permit | 313 y 380 | En 313, el Edicto de Milán lo permite. En 380, el de Tesalónica lo hace religión oficial del Imperio. | latin/roma
+concilio+trento | 1545-1563 | La Iglesia católica responde a la Reforma de Lutero. | historia/austrias-mayores
+luter/reforma+protestant/luter/tesis/=95 | 31 de octubre de 1517 | Lutero publica sus 95 tesis contra la venta de indulgencias. | historia/austrias-mayores
+imprenta+aparec/nac/lleg/imprenta | Hacia 1450 | Gutenberg la pone en marcha en Maguncia con letras sueltas de metal. En China y Corea ya se imprimía antes. | diseno/historia-diseno
+descubr/estructura/helice+=adn | 1953 | Watson y Crick proponen la doble hélice, con la fotografía de Rosalind Franklin. La molécula se conocía desde 1869, cuando la aisló Miescher. | biologia/genetica-molecular
+penicilina/antibiotic+descubr/invent/penicilina/primer | 1928 | Alexander Fleming ve que un hongo mata las bacterias de una placa. Se usa en enfermos desde los años cuarenta. | biologia/bacterias
+hombre/lleg/pis+luna | 20 de julio de 1969 | Neil Armstrong y Buzz Aldrin, de la misión Apolo 11. | generales/luna
+tabla+periodica+mendele/orden/tabla | 1869 | Mendeléyev la ordena por masa atómica y deja huecos para elementos sin descubrir. Hoy va por número atómico. | quimica/tabla-periodica
+relatividad+einstein/teoria/relatividad+general/especial/relatividad | 1905 y 1915 | La especial, en 1905. La general, que explica la gravedad, en 1915. | fisica/relatividad
+descubr+radiactividad | 1896 | La descubre Becquerel, por casualidad. Marie y Pierre Curie encuentran el polonio y el radio en 1898. | fisica/desintegracion
+descubr+electron | 1897 | Lo descubre J. J. Thomson con los rayos catódicos. | quimica/estructura-atomica
+descubr+neutron | 1932 | Lo descubre James Chadwick. | quimica/estructura-atomica
+descubr+nucleo | 1911 | Rutherford lo deduce al ver rebotar partículas alfa en una lámina de oro. | quimica/estructura-atomica
+descubr+proton | 1919 | Lo identifica Rutherford, que le da el nombre poco después. | quimica/estructura-atomica
+genoma+secuenci/complet/le/genoma | 2003 | Ese año se da por acabada la lectura del genoma humano. Los huecos que quedaban se cierran en 2022. | biologia/biotecnologia
+vacuna+primera/invent/descubr/viruela | 1796 | Edward Jenner protege de la viruela con la de las vacas, y de ahí viene el nombre. | biologia/vacunas
+=crispr+tecnica/cas/crispr | 2012 | Charpentier y Doudna publican cómo usarlo para cortar el ADN donde se quiera. Ganaron el Nobel en 2020. | biologia/biotecnologia
+oveja/=dolly | 1996 | Dolly fue el primer mamífero clonado a partir de una célula adulta. | biologia/biotecnologia
+cine/cinematograf+invent/nac/empez/primer/cre | 28 de diciembre de 1895 | Es el día de la primera sesión de pago de los hermanos Lumière, en París. | arte/cine
+fotografia+invent/nac/empez/primer | 1826-1839 | Niépce hace la primera que se conserva hacia 1826. En 1839 se presenta el daguerrotipo, la primera técnica que se extendió. | arte/foto-cine-urbanismo
+primer+ferrocarril/tren | 1848 | El primero de la Península une Barcelona y Mataró. En Cuba, entonces española, había otro desde 1837. | historia/industria
+lleg/entr/invad/conquist+musulman/arabe | 711 | Ese año vencen al rey Rodrigo en Guadalete. En pocos años dominan casi toda la Península. | historia/al-andalus
+batalla+covadonga | Hacia 722 | Se suele poner como comienzo de los reinos cristianos del norte. | historia/reinos-cristianos
+conquist/tom+toledo | 1085 | La conquista Alfonso VI de León y Castilla. | historia/reinos-cristianos
+navas+tolosa | 16 de julio de 1212 | Los reyes cristianos vencen a los almohades y se abre el camino del Guadalquivir. | historia/reinos-cristianos
+cas/boda/matrimonio+catolicos/isabel | 1469 | Se casan en Valladolid. Isabel es reina de Castilla desde 1474 y Fernando, rey de Aragón desde 1479. | historia/monarquia-hispanica
+conquist/incorpor/anex/uni+navarra | 1512 | La conquista Fernando el Católico. Se une a Castilla en 1515 y conserva sus leyes. | historia/tres-culturas-navarra
+uni/incorpor/anex+portugal | 1580 | Felipe II se hace rey de Portugal, que se rebela en 1640 y vuelve a ser independiente. | historia/austrias-mayores
+batalla+lepanto | 7 de octubre de 1571 | La Liga Santa, con España, Venecia y el papa, vence a la flota turca. | historia/austrias-mayores
+invencible+armada/invencible+derrot/fracas/hund/invencible | 1588 | La flota que Felipe II manda contra Inglaterra fracasa. | historia/austrias-mayores
+westfalia+paz/westfalia | 1648 | Pone fin a la guerra de los Treinta Años. España reconoce la independencia de las Provincias Unidas. | historia/austrias-menores
+pirineos+paz/tratado/firm | 1659 | España cede a Francia el Rosellón y parte de la Cerdaña. | historia/austrias-menores
+utrecht+paz/utrecht | 1713 | Reconoce a Felipe V como rey, y España pierde sus tierras de Europa, Gibraltar y Menorca. | historia/borbones
+perd/perdio/pas+gibraltar | 1704 | La toma una flota inglesa y holandesa en la guerra de Sucesión. España la cede en el Tratado de Utrecht, en 1713. | historia/borbones
+nueva+planta | 1707-1716 | Valencia y Aragón, en 1707; Mallorca, en 1715; Cataluña, en 1716. | historia/borbones
+trafalgar | 21 de octubre de 1805 | La flota inglesa de Nelson vence a la francesa y la española. | historia/crisis-antiguo-regimen
+bailen | 19 de julio de 1808 | Primera gran derrota de un ejército de Napoleón en campo abierto. | historia/crisis-antiguo-regimen
+levant/dos+mayo | 2 de mayo de 1808 | Madrid se levanta contra las tropas francesas, y empieza la guerra de la Independencia. | historia/crisis-antiguo-regimen
+desamortizacion+mendizabal | 1836 | Vende los bienes de las órdenes religiosas. La de Madoz, con los de los pueblos, es de 1855. | historia/constituciones-desamortizacion
+desamortizacion+madoz | 1855 | Vende sobre todo tierras de los ayuntamientos. | historia/constituciones-desamortizacion
+desamortizacion | 1836 y 1855 | La de Mendizábal, en 1836. La de Madoz, en 1855. | historia/constituciones-desamortizacion
+guardia+civil+cre/fund/nac | 1844 | La crean los moderados para vigilar el campo y los caminos. | historia/isabel-ii
+peseta+cre/nac/empez/adopt/primer | 1868 | Se usa hasta que llegan los billetes de euro, en 2002. | historia/sexenio
+moyano | 1857 | Es la primera gran ley de educación, y duró más de cien años. | historia/isabel-ii
+exil/march/fue/fug/abandon+alfonso+xiii | 14 de abril de 1931 | Se va el mismo día en que se proclama la República, tras las elecciones municipales del 12. | historia/segunda-republica
+estatuto+catal | 1932, 1979 y 2006 | El de la República, en 1932. El de la democracia, en 1979, reformado en 2006. | historia/nacionalismos-memoria
+estatuto+vasco/euskadi | 1936 y 1979 | El primero llega ya empezada la guerra. El de Gernika es de 1979. | historia/nacionalismos-memoria
+estatuto+galleg/galicia | 1936 y 1981 | Se votó en junio de 1936, pero la guerra impidió aplicarlo. El vigente es de 1981. | historia/nacionalismos-memoria
+estatuto+andalu | 1981 y 2007 | El referéndum de iniciativa fue el 28 de febrero de 1980. El Estatuto actual es de 2007. | historia/nacionalismos-memoria
+movida+empez/fue/hubo/nac/surg/movida+madrilen/movida | Hacia 1978-1985 | Música, cine y noche de Madrid tras la dictadura, con Almodóvar y Alaska. | historia/democracia
+memoria+historica/democratica+ley | 2007 y 2022 | La de Memoria Histórica, en 2007. La de Memoria Democrática, que la sustituye, en 2022. | historia/memoria
+exhum/sac/desenterr+franco | 24 de octubre de 2019 | Sus restos salen del Valle de los Caídos y pasan al cementerio de Mingorrubio. | historia/memoria
+olimpi/olimpiad+barcelona/=92 | Verano de 1992 | El mismo año de la Expo de Sevilla y del primer AVE. | historia/democracia
+primer+=ave/velocidad | 1992 | Une Madrid y Sevilla, el año de la Expo. | geografia/transporte
+provincias+divi/cre/hici/hizo | 1833 | Las traza Javier de Burgos. Hoy son 50. | geografia/territorio
+comunidades/autonomias+cre/form/nac/hici/divi | 1979-1983 | Los primeros estatutos son los del País Vasco y Cataluña. Ceuta y Melilla son ciudades autónomas desde 1995. | geografia/territorio
+fund/cre/nac+=rae/academia | 1713 | La funda el marqués de Villena. Su primer diccionario sale de 1726 a 1739. | lengua/variedades
+primera+gramatica | 1492 | La de Antonio de Nebrija, la primera impresa de una lengua moderna de Europa. | lengua/origen-palabras
+nobel+echegaray | 1904 | Fue el primer premio Nobel español. | lengua/lit-teatro-xx
+nobel+cajal | 1906 | El de Medicina, por descubrir que las neuronas son células separadas. | biologia/celula
+nobel+benavente | 1922 | El de Literatura. | lengua/lit-teatro-xx
+nobel+jimenez/juan | 1956 | El de Literatura, pocos días antes de morir Zenobia Camprubí. | lengua/vanguardias
+nobel+ochoa | 1959 | El de Medicina, por sus trabajos sobre el ARN. | biologia/expresion
+nobel+neruda | 1971 | El de Literatura. | lengua/lit-actual-hispanoamerica
+nobel+aleixandre | 1977 | El de Literatura, como reconocimiento a toda la generación del 27. | lengua/generacion-27
+nobel+marquez | 1982 | El de Literatura. | lengua/boom
+nobel+cela | 1989 | El de Literatura. | lengua/lit-posguerra
+nobel+llosa | 2010 | El de Literatura. | lengua/boom
+homenaje+gongora | Diciembre de 1927 | En Sevilla, a los trescientos años de su muerte. Da nombre a la generación del 27. | lengua/generacion-27
+museo/=prado+prado+abr/inaugur/cre/fund | 1819 | Se abre con las colecciones de los reyes. | arte/velazquez
+eiffel+constru/levant/inaugur/eiffel | 1889 | Se levanta para la Exposición Universal de París. | arte/hierro
+guggenheim+constru/abr/inaugur/guggenheim+bilbao/guggenheim | 1997 | El de Bilbao, de Frank Gehry. El de Nueva York, de Wright, es de 1959. | arte/arquitectura-xx
+sixtina+pint/miguel/sixtina+angel/sixtina | 1508-1512 y 1536-1541 | Primero la bóveda; el Juicio Final, en la pared del altar, después. | arte/gran-pintura
+primera+exposicion+impresionist | 1874 | En París, en el estudio del fotógrafo Nadar. De un cuadro de Monet sale el nombre. | arte/impresionismo
+calculo+invent/descubr/infinitesimal | Finales del siglo XVII | Newton y Leibniz lo inventan cada uno por su lado. | mat/derivadas
+reichstag+incend/quem/ardi | 27 de febrero de 1933 | Hitler, canciller desde hacía un mes, lo usa de excusa para quitar derechos y perseguir a los comunistas. | filosofia/arendt
+revolucion+industrial | Desde 1760, más o menos | Empieza en Inglaterra, con la máquina de vapor y el textil. A España llega ya en el siglo XIX, sobre todo a Cataluña y al País Vasco. | historia/industria
+telefono+invent/patent/cre/primer | 1876 | Es el año de la patente de Alexander Graham Bell. Antonio Meucci tenía aparatos parecidos desde antes. | tecnologia/electricidad
+institucion/=ile+libre/=ile+fund/cre/nac/ense | 1876 | La fundan Giner de los Ríos y otros profesores apartados de la universidad. Duró hasta la Guerra Civil. | historia/restauracion
+falange+fund/cre/nac | 29 de octubre de 1933 | La funda José Antonio Primo de Rivera, en Madrid. En 1937 Franco la une a los carlistas en un partido único. | historia/bienio-frente-popular
+abdic+juan/carlos+=i/carlos | 2 de junio de 2014 | Ese día anuncia que deja la corona. Felipe VI es rey desde el 19 de junio. | historia/democracia
+abdic+=v/quinto/carlos | 1556 | Carlos I deja España e Indias a su hijo Felipe II. El Imperio pasa a su hermano Fernando. | historia/austrias-mayores
+form/nac/apareci/origin/cre+tierra | Hace unos 4600 millones de años | Se forma a la vez que el resto del sistema solar, de la misma nube de gas y polvo. | geologia/eras
+form/nac/apareci/origin+sistema+solar | Hace unos 4600 millones de años | Sale de una nube de gas y polvo que se encoge por su propia gravedad. | generales/universo-tierra
+form/nac/apareci/origin/empez/cre+universo/=bang | Hace unos 13 800 millones de años | Es la edad que sale al medir la radiación de fondo y cómo se alejan las galaxias. | fisica/cosmologia
+form/nac/apareci/origin/empez+vida/seres | Hace más de 3500 millones de años | Las primeras células eran parecidas a las bacterias. | generales/evolucion-salud
+apareci/surg/nac+sapiens/humano/hombre | Hace unos 300 000 años | Los fósiles más antiguos de *Homo sapiens* están en África, en Jebel Irhoud (Marruecos). | generales/evolucion-salud
+descubr+oxigeno | Hacia 1774 | Lo aíslan por separado Scheele y Priestley. Lavoisier explica su papel en la combustión y le pone nombre. | quimica/redox
+origen+especies+darwin/especies | 1859 | Es el libro en el que Darwin explica la selección natural. | biologia/evolucion
+bosson/boson+higgs | 4 de julio de 2012 | Lo anuncia el CERN, con el acelerador LHC. Peter Higgs y otros lo habían propuesto en 1964. | fisica/particulas
+ondas+gravitacionales | 14 de septiembre de 2015 | Los detectores LIGO las captan por primera vez. Se anunció en febrero de 2016. Einstein las había previsto en 1916. | fisica/relatividad
+chernobil/chernobyl | 26 de abril de 1986 | Revienta un reactor en Ucrania, entonces parte de la Unión Soviética. | fisica/fisica-nuclear
+fukushima | 11 de marzo de 2011 | Un terremoto y un tsunami dejan sin refrigeración los reactores. | fisica/fisica-nuclear
+constitucion+=1812/=pepa/cadiz | 19 de marzo de 1812 | Es el día de San José: por eso la llaman la Pepa. | historia/cadiz-1812
+constitucion+=1931/republica | 9 de diciembre de 1931 | Es la de la Segunda República. | historia/segunda-republica
+constitucion+=1876/canovas/restauracion | 30 de junio de 1876 | Es la de la Restauración. Estuvo en uso 47 años, hasta el golpe de Primo de Rivera, en 1923. | historia/restauracion
+constitucion+=1869/sexenio | 6 de junio de 1869 | Es la del Sexenio, la primera democrática. | historia/sexenio
+semana+tragica | 26 de julio a 2 de agosto de 1909 | Barcelona protesta contra el envío de reservistas a Marruecos. | historia/alfonso-xiii
+annual | Julio de 1921 | Los rifeños de Abd el-Krim derrotan al ejército español. Mueren unos 10 000 soldados. | historia/alfonso-xiii
+pactos+moncloa | 25 de octubre de 1977 | Gobierno, partidos y sindicatos acuerdan cómo frenar la crisis económica. | historia/transicion
+`;

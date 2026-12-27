@@ -981,6 +981,16 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# variedades del espanol; variedades del castellano; dialectos del espanol; dialectos del castellano; variedades de la lengua espanola; variedades geograficas del espanol; variedades dialectales; variedades septentrionales y meridionales; espanol de america; rasgos del espanol de america | variedades acentos
+| Variedad | Dónde | Rasgos |
+| **Del norte** | Castilla y León, Cantabria, La Rioja, Aragón | Distingue s y z; *le* y *la* mal usados en parte de la zona |
+| **Andaluz** | Andalucía | Seseo o ceceo según la zona; se aspira o cae la -s final: *loh niño* |
+| **Extremeño y murciano** | Extremadura y Murcia | De paso entre el norte y el sur: se aspira la -s |
+| **Canario** | Canarias | Seseo, *ustedes* en vez de *vosotros*, palabras como *guagua* |
+| **De América** | De México a Argentina | Seseo, *ustedes*, y en muchos sitios **voseo**: *vos tenés* |
+Ninguna es mejor que otra: todas siguen la misma norma escrita, que fijan juntas las academias.
+Además de estas, que dependen del **lugar**, la lengua cambia con el **grupo social** (nivel culto, medio o vulgar) y con la **situación** (registro formal o coloquial).
+? Rasgos del andaluz ; Lenguas de España
 # estructura de luces de bohemia; como esta organizada luces de bohemia; cuantas escenas tiene luces de bohemia; escenas de luces de bohemia; partes de luces de bohemia; espacio y tiempo en luces de bohemia | machado-valle
 **Quince escenas**, sin actos: cambia de sitio como una película.
 1. **Escenas I a XII**: la noche de Max. De su buhardilla a la librería de Zaratustra, la taberna, el calabozo, el ministerio, el paseo y, al amanecer, su puerta, donde muere. En la XII explica el esperpento.
@@ -4419,6 +4429,28 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# parques nacionales por comunidades; que parques nacionales hay en*; que parque nacional hay en*; que parque nacional esta en*; en que comunidad esta doñana; donde esta doñana; donde esta el parque nacional*; en que comunidad esta el parque nacional*; en que provincia esta doñana; parque nacional de*; parques nacionales de*; donde esta monfrague; donde esta garajonay; donde esta timanfaya | proteger-medio
+| Comunidad | Parques nacionales |
+| Andalucía | **Doñana** (Huelva y Sevilla), **Sierra Nevada** (Granada y Almería), **Sierra de las Nieves** (Málaga) |
+| Aragón | **Ordesa y Monte Perdido** (Huesca) |
+| Asturias, Cantabria y Castilla y León | **Picos de Europa** |
+| Baleares | **Archipiélago de Cabrera** |
+| Canarias | **Teide** (Tenerife), **Timanfaya** (Lanzarote), **Garajonay** (La Gomera), **Caldera de Taburiente** (La Palma) |
+| Castilla-La Mancha | **Cabañeros** y **Tablas de Daimiel** |
+| Cataluña | **Aigüestortes** (Lleida) |
+| Extremadura | **Monfragüe** (Cáceres) |
+| Galicia | **Islas Atlánticas** |
+| Madrid y Castilla y León | **Sierra de Guadarrama** |
+Las demás comunidades no tienen ninguno; tienen parques naturales, que declara cada una.
+? Cuántos parques nacionales hay en España ; Qué es la Red Natura 2000
+# trasvase tajo segura; el trasvase tajo segura; trasvase tajo-segura; trasvase del tajo al segura; a favor y en contra del trasvase; problema de los trasvases; conflicto del agua; guerra del agua | agua-guardada
+Un canal lleva agua desde la cabecera del **Tajo**, en los embalses de Entrepeñas y Buendía, hasta la cuenca del **Segura**. Funciona desde **1979**.
+| A favor | En contra |
+| Riega la huerta de Murcia, Alicante y Almería, que exporta mucho | El Tajo baja con menos agua |
+| Da agua a ciudades y al turismo | En los años secos no sobra agua en la cabecera |
+| Allí el sol permite varias cosechas | Anima a regar más de lo que hay |
+**Otras salidas**: desalar agua del mar, reutilizar la depurada y regar por goteo.
+? Qué es un trasvase ; Problemas del agua en España
 # que clima tiene madrid; clima de madrid; que clima hay en madrid; clima de sevilla; clima de valencia; clima de santander; clima de almeria; clima de malaga; clima de a coruna; que clima tiene sevilla; que clima tiene valencia; que clima tiene mi ciudad; clima de las ciudades de espana | climas-peninsula climas-extremos
 | Ciudad | Media | Amplitud | Lluvia al año | Clima |
 | Santander | 14,5 °C | 10,6 °C | 1127 mm | oceánico |
@@ -6328,6 +6360,26 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
+# plural en frances; plurales en frances; como se forma el plural en frances; plural de los sustantivos en frances; pluriel; pluriel des noms; le pluriel | accords
+Se añade una **-s** que no se pronuncia: *le livre, les livres*. Se oye en el artículo.
+| Termina en | Plural | Ejemplo |
+| -s, -x, -z | No cambia | un bras, des bras; un prix, des prix |
+| -eau, -au, -eu | **-x** | un bateau, des bateau**x**; un jeu, des jeu**x** |
+| -al | **-aux** | un cheval, des chev**aux**; un journal, des journ**aux** |
+| -ou | -s, y siete con -x | un trou, des trous; un bijou, des bijou**x** |
+**Excepciones**: *un bal, des bals; un festival, des festivals; un pneu, des pneus; un œil, des yeux; un travail, des travaux*.
+? Femenino en francés ; Concordancia del participio en francés
+# femenino en frances; como se forma el femenino en frances; femeninos en frances; feminin en frances; le feminin; formation du feminin; femenino de los adjetivos en frances; adjetivos en frances | accords
+La regla es añadir una **-e**: *grand, grand**e***. Al ponerla, la consonante de antes se pronuncia.
+| Masculino | Femenino | Ejemplo |
+| -e | No cambia | jeune, jeune |
+| -er | **-ère** | premier, premi**ère** |
+| -f | **-ve** | actif, acti**ve** |
+| -eux | **-euse** | heureux, heur**euse** |
+| -eur | **-euse** o **-rice** | vendeur, vend**euse**; acteur, act**rice** |
+| -en, -on, -el, -eil | Doblan la consonante | italien, italien**ne**; bon, bon**ne**; pareil, pareil**le** |
+**Irregulares**: *beau, belle; nouveau, nouvelle; vieux, vieille; gentil, gentille; blanc, blanche; long, longue; doux, douce; fou, folle*.
+? Plural en francés ; Concordancia del participio en francés
 # pronoms cod et coi; cod et coi; pronoms cod; pronoms coi; cod y coi; pronombres cod y coi en frances; complement d'objet direct et indirect; pronombres de complemento en frances; le la les lui leur | pronoms-ecrit
 | | Sustituye a | Pronombres | Ejemplo |
 | **COD** | algo sin preposición | *me, te, le, la, nous, vous, les* | *Je vois Paul* → *je **le** vois* |
@@ -6408,6 +6460,25 @@ Choisis **tu** ou **vous** à la première ligne et n'en change plus.
 ? connecteurs logiques ; texte d'opinion
 
 @ aleman
+# plural en aleman; plurales en aleman; plural aleman; como se forma el plural en aleman; plural de los sustantivos en aleman; plural de haus en aleman; plural de kind en aleman; plural de buch en aleman; plural de mann en aleman; plural de frau en aleman; plural de stadt en aleman; plural de auto en aleman; pluralbildung; plural bilden | wortschatz kasus
+No hay una sola regla: el plural se aprende con la palabra, junto a su artículo. El artículo, en cambio, es fácil: **die** para todos.
+| Termina en | Quién lo hace | Ejemplos |
+| **-e**, a veces con diéresis | Muchos masculinos y neutros | der Tag, die Tag**e**; die Stadt, die St**ä**dt**e** |
+| **-er**, con diéresis si se puede | Neutros cortos y algún masculino | das Kind, die Kind**er**; das Haus, die H**ä**us**er**; der Mann, die M**ä**nn**er** |
+| **-(e)n** | Casi todos los femeninos | die Frau, die Frau**en**; die Schule, die Schule**n** |
+| **-s** | Palabras de otras lenguas | das Auto, die Auto**s** |
+| Nada, a veces diéresis | Muchos en -er, -el y -en | der Lehrer, die Lehrer; der Apfel, die **Ä**pfel |
+**Truco**: los femeninos en -ung, -heit y -keit hacen siempre **-en**; los que acaban en -in, **-innen**.
+En **dativo plural** se añade una -n si no la hay ni acaba en -s: mit den Kinder**n**.
+? Artículos en alemán ; Género de los sustantivos en alemán
+# genero de los sustantivos en aleman; genero en aleman; como saber el genero en aleman; der die o das; cuando se usa der die das; genero de las palabras en aleman; articulo de los sustantivos en aleman | wortschatz kasus
+Se aprende con cada palabra, pero la **terminación** ayuda:
+| Artículo | Suelen serlo |
+| **der** | Personas en -er (der Lehrer), días, meses y estaciones (der Montag), -ling, -ismus |
+| **die** | -ung, -heit, -keit, -schaft, -tion, -tät, -in, y la mayoría en -e (die Schule) |
+| **das** | -chen y -lein (das Mädchen), infinitivos usados como nombre (das Essen), -ment, -um |
+En una palabra compuesta manda la **última**: der Kinder**garten**, porque es der Garten.
+? Plural en alemán ; Artículos en alemán
 # casos del aleman; articulos en aleman; tabla de articulos en aleman; articulos alemanes; der die das; declinacion en aleman | kasus
 | | Masc. | Fem. | Neutro | Plural |
 | Nominativ | der, ein | die, eine | das, ein | die |

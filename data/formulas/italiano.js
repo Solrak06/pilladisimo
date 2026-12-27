@@ -81,7 +81,7 @@ FORMULAS('italiano', String.raw`
 | ***affinché, perché*** (para que) + congiuntivo · ***per*** + infinitivo
 | ***prima che, a meno che, purché*** + congiuntivo
 ## Palabras pequeñas
-# articoli | Articoli; articulos en italiano; il lo la | articoli-plurali
+# articoli | Articoli; articulos en italiano; il lo la; articoli italiani; gli articoli | articoli-plurali
 || | singular | plural
 || masc. | ***il*** *libro* | ***i*** *libri*
 || masc. + *s* y consonante, *z, gn, ps, y* | ***lo*** *studente* | ***gli*** *studenti*
