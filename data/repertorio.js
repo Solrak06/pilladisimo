@@ -2043,6 +2043,47 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# relacion entre fe y razon; fe y razon; fe y razon en tomas de aquino; fe y razon en santo tomas; fe y razon en san agustin; fe y razon en ockham; fe y razon en la edad media; diferencia entre fe y razon | medieval tomas-aquino
+| Autor | Fe y razón |
+| **Agustín**, s. IV-V | Van unidas: cree para entender y entiende para creer. Manda la fe |
+| **Averroes**, s. XII | No se contradicen: la verdad es una, y se llega por dos caminos |
+| **Tomás de Aquino**, s. XIII | Son distintas, pero comparten verdades, como que Dios existe: los *preámbulos de la fe* |
+| **Ockham**, s. XIV | Se separan: de Dios no se puede demostrar nada. Solo cabe creer |
+La historia es una separación poco a poco. Al soltarse de la fe, la razón se dedica a estudiar la naturaleza: se prepara la ciencia moderna.
+Si para Tomás chocan, se ha equivocado la razón: la verdad no puede contradecirse.
+? Cinco vías de santo Tomás ; Navaja de Ockham
+# que es el innatismo; innatismo; ideas innatas; que son las ideas innatas; ideas innatas en descartes; que piensa locke de las ideas innatas | descartes hume
+La teoría de que nacemos con algunas ideas: no vienen de la experiencia.
+- **A favor**: Platón, que lo explica como un recuerdo del alma, y Descartes. Para él son innatas la idea de Dios, la del yo o las de las matemáticas.
+- **En contra**: Locke. La mente nace como una **hoja en blanco**, y todo lo escribe la experiencia. Hume lo sigue: cada idea copia una impresión.
+Descartes distingue tres clases de ideas: **innatas**, **adventicias** (de fuera) y **facticias** (inventadas).
+? Diferencia entre racionalismo y empirismo ; Teoría de las ideas de Platón
+# que es el panteismo de spinoza; panteismo; dios en spinoza; dios o la naturaleza; que piensa spinoza de dios; filosofia de spinoza; spinoza | mente-cuerpo
+Para Spinoza (1632-1677) solo hay una sustancia, y la llama **«Dios o la Naturaleza»**. Dios no está fuera del mundo: es todo lo que hay.
+- **Mente y cuerpo** son la misma cosa vista de dos maneras. Así evita el problema de Descartes: cómo se comunican.
+- Todo ocurre por **necesidad**. Creemos ser libres porque no conocemos las causas.
+- **Ser libre** es entenderlas, y dejar de ser arrastrados por las pasiones.
+Lo expulsaron de la comunidad judía de Ámsterdam a los 23 años. Su gran libro es la *Ética*, publicada después de morir.
+? Qué es la res extensa ; Qué es el racionalismo
+# que diria kant de mentir; se puede mentir segun kant; kant y la mentira; ejemplo del imperativo categorico; mentir segun kant; ejemplo de imperativo categorico | etica-kant
+Que está mal **siempre**, aunque salga bien.
+1. Tu norma sería: «miento cuando me conviene».
+2. Hazla ley para todos: todo el mundo miente cuando le conviene.
+3. Entonces nadie creería a nadie, y mentir no serviría de nada. La norma **se destruye sola**.
+Además, usas al otro **como un medio**: decides por él lo que puede saber.
+Lo más discutido: Kant dijo que ni siquiera se puede mentir a un asesino que pregunta dónde está tu amigo. Un **utilitarista** diría lo contrario, porque mira las consecuencias.
+? Qué es el imperativo categórico ; Qué es el utilitarismo
+# teoria de las ideas de platon; teoria de las ideas; que es la teoria de las ideas; las ideas de platon; dualismo de platon; mundo sensible y mundo inteligible | platon
+Lo que vemos cambia y se estropea. Lo que de verdad es no cambia: las **Ideas**.
+| | Mundo sensible | Mundo inteligible |
+| Qué hay | cosas, sombras, copias | Ideas |
+| Cómo es | cambia, nace y muere | eterno y perfecto |
+| Se conoce con | los sentidos: **opinión** | la razón: **ciencia** |
+- Un caballo es caballo porque **participa** de la Idea de caballo, o la **imita**.
+- Las Ideas tienen orden. Arriba está la del **Bien**, que es como el sol: hace que las demás se vean.
+- El alma las vio antes de nacer. Conocer es **recordar**.
+**Crítica de Aristóteles**: separa las Ideas de las cosas y así no explica por qué las cosas cambian.
+? Qué es el mito de la caverna ; Diferencia entre Platón y Aristóteles
 # que autores entran en filosofia; autores que entran en filosofia; que autores entran en filosofia en madrid; que filosofos entran en selectividad; que filosofos entran en la pau; que autores caen en filosofia; que filosofos caen; autores de filosofia para selectividad; que autores entran en historia de la filosofia | platon kant nietzsche
 Depende de tu comunidad: algunas dan una lista cerrada de autores y de textos. Mírala en las orientaciones de la materia, en la página de la PAU de tu universidad.
 **En Madrid** no se dice de antemano de quién será el texto. En el modelo de 2027 son Aristóteles y Hannah Arendt; en 2026 salieron Platón, Hume, Descartes y Marx.
@@ -3107,6 +3148,59 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que el nacl conduce fundido y no solido; por que el nacl conduce fundido; por que una sal conduce fundida; por que la sal disuelta conduce la electricidad; cuando conduce un compuesto ionico | fuerzas-solidos
+Para conducir hacen falta **cargas que se puedan mover**.
+- **Sólido**: los iones están fijos en la red. No conduce.
+- **Fundido o disuelto en agua**: la red se rompe y los iones se mueven. Conduce.
+Un metal conduce también en sólido, porque lo que se mueve son sus electrones, no los iones.
+? Propiedades de los compuestos iónicos ; Por qué conducen los metales
+# que pasa con el equilibrio si aumento la presion; que pasa con el equilibrio si aumenta la presion; efecto de la presion en el equilibrio; que pasa si disminuye el volumen en un equilibrio; que pasa con el equilibrio si disminuyo el volumen; que pasa si aumenta la presion | le-chatelier
+Va hacia donde hay **menos moles de gas**, para ocupar menos.
+- $\mathrm{N_2+3\,H_2\rightleftharpoons 2\,NH_3}$: 4 moles a la izquierda y 2 a la derecha. Al apretar, se forma más amoniaco.
+- $\mathrm{H_2+I_2\rightleftharpoons 2\,HI}$: 2 y 2. La presión no lo mueve.
+Solo cuentan los gases: los sólidos y los líquidos, no. $K$ no cambia: solo cambia con la temperatura.
+Reducir el volumen es lo mismo que subir la presión.
+? Qué pasa con el equilibrio si subo la temperatura ; Qué pasa con el equilibrio si añado un catalizador
+# que pasa con el equilibrio si anado un catalizador; un catalizador desplaza el equilibrio; efecto del catalizador en el equilibrio; un catalizador cambia la constante de equilibrio; que le hace un catalizador al equilibrio | le-chatelier cinetica
+**Nada**: no lo desplaza ni cambia $K$. Acelera igual la reacción directa y la inversa.
+Lo que cambia es el **tiempo**: se llega antes al mismo equilibrio.
+Tampoco cambia $\Delta H$ ni $\Delta G$. Solo baja la energía de activación.
+? Qué es la energía de activación ; Factores que afectan al equilibrio
+# que se oxida en una pila; que se oxida y que se reduce en una pila; donde se oxida en una pila; que electrodo se oxida; donde ocurre la oxidacion; donde ocurre la reduccion | pilas
+Se oxida el electrodo con el **potencial de reducción más bajo**, y ese es el **ánodo**. En la pila Daniell, el cinc.
+| | Ánodo | Cátodo |
+| Ocurre | oxidación | reducción |
+| Potencial | el menor | el mayor |
+| En una pila, signo | − | + |
+| La placa | pierde masa | gana masa |
+Truco: **á**nodo y **o**xidación empiezan por vocal; **c**átodo y **r**educción, por consonante. Vale también en la electrólisis, aunque allí los signos se cambian.
+? Cómo se calcula el potencial de una pila ; Diferencia entre pila y electrólisis
+# que es el oxidante y el reductor; diferencia entre oxidante y reductor; quien es el oxidante; como se sabe cual es el oxidante; oxidante y reductor | redox
+| | Oxidante | Reductor |
+| Electrones | los gana | los cede |
+| Qué le pasa | se **reduce** | se **oxida** |
+| Número de oxidación | baja | sube |
+En $\mathrm{Zn+Cu^{2+}\to Zn^{2+}+Cu}$, el oxidante es $\mathrm{Cu^{2+}}$ y el reductor es el $\mathrm{Zn}$.
+El nombre dice lo que le hace **al otro**: el oxidante oxida al reductor.
+? Cómo se ajusta una redox ; Qué se oxida en una pila
+# como se si un metal se disuelve en acido; que metales se disuelven en acido; que metales reaccionan con hcl; por que el cobre no se disuelve en hcl; que metales desprenden hidrogeno con acido; se disuelve el cobre en acido clorhidrico | pilas
+Mira su potencial de reducción. El del hidrógeno es **0 V**.
+- **Negativo** (Zn, −0,76; Fe, −0,44; Al, −1,66): el ácido lo oxida y sale hidrógeno. $\mathrm{Zn+2\,H^+\to Zn^{2+}+H_2}$.
+- **Positivo** (Cu, +0,34; Ag, +0,80; Au, +1,50): el $\mathrm{HCl}$ no lo ataca.
+El **ácido nítrico** sí disuelve el cobre y la plata: allí el que oxida es el ion $\mathrm{NO_3^-}$, con $+0{,}96$ V, y no el $\mathrm{H^+}$.
+? Cómo saber si una redox es espontánea ; Qué se oxida en una pila
+# por que el hf es un acido debil; por que el hf es debil; acido fluorhidrico es fuerte o debil; por que el acido fluorhidrico es debil; fuerza de los acidos hidracidos; orden de acidez hf hcl hbr hi | acidos-debiles
+Porque el enlace **H–F es muy fuerte**: el flúor es pequeño y sujeta bien al hidrógeno, y cuesta soltar el protón.
+Al bajar por el grupo, el halógeno es mayor, el enlace es más largo y más flojo, y el ácido, más fuerte: **HF < HCl < HBr < HI**.
+Solo el HF es débil ($K_a\approx7\cdot10^{-4}$). Los otros tres se disocian del todo en agua.
+No confundas débil con inofensivo: el HF quema la piel y ataca al vidrio.
+? Qué es un ácido débil ; Ácidos fuertes
+# que es un electrolito; electrolito; electrolitos; electrolito fuerte y debil; diferencia entre electrolito fuerte y debil | acidos-debiles
+Sustancia que, disuelta o fundida, da **iones** y conduce la corriente.
+- **Fuerte**: se separa del todo. $\mathrm{NaCl}$, $\mathrm{HCl}$, $\mathrm{NaOH}$.
+- **Débil**: solo una parte. Ácido acético, amoniaco.
+- **No electrolito**: no da iones. Azúcar, etanol.
+? Por qué el NaCl conduce fundido y no sólido ; Qué es la electrólisis
 # tipos de pilas; clases de pilas; diferencia entre pila y bateria; pila recargable; pila de combustible; pila daniell; que es la pila daniell; como funciona una pila de combustible; bateria de litio; tipos de baterias | pilas
 | | Primaria | Secundaria | De combustible |
 | Se recarga | no | sí, con una electrólisis | no hace falta: se le echa más combustible |
@@ -4218,6 +4312,88 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# que clima tiene madrid; clima de madrid; que clima hay en madrid; clima de sevilla; clima de valencia; clima de santander; clima de almeria; clima de malaga; clima de a coruna; que clima tiene sevilla; que clima tiene valencia; que clima tiene mi ciudad; clima de las ciudades de espana | climas-peninsula climas-extremos
+| Ciudad | Media | Amplitud | Lluvia al año | Clima |
+| Santander | 14,5 °C | 10,6 °C | 1127 mm | oceánico |
+| A Coruña | 14,8 °C | 8,8 °C | 1013 mm | oceánico |
+| Madrid | 15,1 °C | 19,3 °C | 421 mm | mediterráneo de interior |
+| Sevilla | 19,2 °C | 17,3 °C | 538 mm | mediterráneo de interior, cálido |
+| Valencia | 18,3 °C | 14,3 °C | 475 mm | mediterráneo de costa |
+| Málaga | 18,5 °C | 13,9 °C | 534 mm | mediterráneo de costa |
+| Almería | 19,1 °C | 14,1 °C | 200 mm | semiárido |
+| Santa Cruz de Tenerife | 21,6 °C | 7,3 °C | 227 mm | subtropical |
+| Puerto de Navacerrada | 6,9 °C | 17,4 °C | 1223 mm | de montaña |
+Son medias de AEMET, de 1981 a 2010. **Amplitud**: el mes más cálido menos el más frío; cuanto más lejos del mar, mayor.
+? Cómo se comenta un climograma ; Qué es la amplitud térmica
+# paro estructural; que es el paro estructural; tipos de paro; tipos de desempleo; paro estacional; paro ciclico; paro friccional | conceptos-poblacion-ciudad
+- **Estructural**: sigue aunque la economía vaya bien. Lo que saben hacer los parados no es lo que piden las empresas, o su sector ha desaparecido. Pasó con la reconversión industrial.
+- **Cíclico**: sube en las crisis y baja al salir. En 2013 pasó del 26 %.
+- **Estacional**: depende de la época. Hostelería en verano, aceituna en invierno.
+- **Friccional**: el rato entre un empleo y otro. Siempre hay algo.
+? Cómo se calcula la tasa de paro ; Qué es la población activa
+# porcentaje del sector servicios; cuanta gente trabaja en cada sector; peso de los sectores economicos; que sector da mas trabajo; reparto de los sectores en espana; porcentaje de cada sector economico; terciarizacion | conceptos-economia
+De cada 100 personas que trabajan en España, más o menos:
+- **76** en servicios.
+- **13 o 14** en industria.
+- **6 o 7** en construcción.
+- **4** en agricultura, ganadería y pesca.
+A mediados del siglo XX el campo ocupaba a casi la mitad. Ese paso a los servicios se llama **terciarización**.
+Son cifras redondeadas y cambian un poco cada año.
+? Sectores económicos ; Consecuencias del turismo
+# que energias hay en espana; fuentes de energia en espana; energia en espana; de donde sale la electricidad en espana; que energias renovables hay en espana; mix energetico de espana | industria-energia
+| Fuente | Tipo | Dónde |
+| Eólica | renovable | Castilla y León, Aragón, Galicia |
+| Solar | renovable | Extremadura, Andalucía, Castilla-La Mancha |
+| Hidráulica | renovable | Duero, Tajo, Pirineos, Galicia |
+| Nuclear | no renovable | Almaraz, Ascó, Cofrentes, Vandellós, Trillo |
+| Gas | no renovable, importado | Argelia, Estados Unidos |
+| Petróleo | no renovable, importado | casi todo el transporte |
+En 2025, algo más de la mitad de la **electricidad**, el 55,5 %, fue renovable, y la primera fuente fue la eólica. De **toda** la energía, contando coches y calefacción, manda todavía el petróleo: por eso España depende del exterior.
+? Ventajas e inconvenientes de la energía nuclear ; Qué es la deslocalización
+# puertos mas importantes de espana; principales puertos de espana; puertos de espana; que puerto es el mas importante de espana; mayor puerto de espana | turismo-transporte
+- **Algeciras**: el que más toneladas mueve, unos 100 millones al año. Está en el Estrecho, y muchos contenedores cambian allí de barco.
+- **Valencia**: el otro gran puerto de contenedores. Es la salida al mar de Madrid.
+- **Barcelona**: contenedores y cruceros.
+- **Cartagena, Tarragona, Huelva y Bilbao**: petróleo, gas y química.
+- **Las Palmas** y **Santa Cruz de Tenerife**: escala entre Europa, África y América.
+? Principales ciudades de España ; Qué es una red radial
+# principales ciudades de espana; ciudades mas grandes de espana; ciudades mas pobladas de espana; jerarquia urbana de espana; red urbana de espana; metropolis de espana | red-urbana
+| Nivel | Ciudades |
+| Metrópolis nacionales | Madrid y Barcelona |
+| Metrópolis regionales | Valencia, Sevilla, Bilbao, Zaragoza, Málaga |
+| Ciudades medias | Murcia, Valladolid, Granada, Vigo, Oviedo |
+Por habitantes del municipio: Madrid (unos 3,4 millones), Barcelona (1,7), Valencia (0,8), Zaragoza y Sevilla (0,7) y Málaga (0,6).
+Dos ideas para el examen: hay un **centro**, Madrid, rodeado de poca población, y una **periferia** con muchas ciudades en la costa.
+La clasificación cambia un poco según el libro.
+? Qué es la jerarquía urbana ; Qué es la España vaciada
+# tasa de natalidad de espana; natalidad en espana; cuantos hijos por mujer en espana; tasa de fecundidad de espana; datos de poblacion de espana; cuantos habitantes tiene espana; cuanta gente vive en espana; habitantes de espana | envejecimiento poblacion
+- **Habitantes**: 49,9 millones en octubre de 2026, el máximo de su historia.
+- **Natalidad**: 6,5 nacimientos por cada mil personas (2024). En 1975 eran casi 19.
+- **Hijos por mujer**: 1,11 en 2025. Para mantener la población hacen falta 2,1.
+- **Saldo natural**: negativo todos los años desde 2017. Muere más gente de la que nace.
+La población crece por la **inmigración**: una de cada cinco personas ha nacido fuera. Son datos del INE.
+? Por qué hay pocos nacimientos ; Consecuencias del envejecimiento
+# comunidades uniprovinciales; que comunidades son uniprovinciales; comunidades autonomas con una sola provincia; comunidades de una sola provincia | territorio
+Son **siete**: Asturias, Cantabria, La Rioja, Navarra, Madrid, Murcia e Illes Balears.
+En ellas el gobierno autonómico hace también de diputación.
+España tiene 17 comunidades, 50 provincias y dos ciudades autónomas, Ceuta y Melilla.
+? Cuántas provincias tiene España ; Qué es el Estado de las autonomías
+# que montanas hay en andalucia; montanas de andalucia; sistemas montanosos de andalucia; relieve de andalucia; cordilleras beticas; las beticas | relieve
+De norte a sur:
+1. **Sierra Morena**: el escalón que baja de la Meseta.
+2. **Depresión del Guadalquivir**: llana, abierta al Atlántico.
+3. **Cordilleras Béticas**, dos filas: la **Subbética**, con Cazorla, y la **Penibética**, con Sierra Nevada. Allí está el **Mulhacén**, de 3479 m, el pico más alto de la Península. El más alto de España es el Teide.
+Las Béticas nacieron en la orogenia alpina, al chocar África con Europa.
+? Montañas de España ; Unidades del relieve
+# parques nacionales de espana; que parques nacionales hay en espana; cuantos parques nacionales hay en espana; lista de parques nacionales; parques nacionales | proteger-medio
+Son **16**:
+- **Montaña**: Picos de Europa, Ordesa y Monte Perdido, Aigüestortes, Guadarrama, Sierra Nevada, Sierra de las Nieves.
+- **Bosque mediterráneo**: Monfragüe, Cabañeros.
+- **Humedales**: Doñana, Tablas de Daimiel.
+- **Islas y mar**: Islas Atlánticas de Galicia, Cabrera.
+- **Canarias**: Teide, Timanfaya, Garajonay, Caldera de Taburiente.
+Los primeros fueron Picos de Europa (como Covadonga) y Ordesa, en **1918**.
+? Qué es la Red Natura 2000 ; Problemas ambientales de España
 # vegetacion del clima oceanico; bosque atlantico; bosque caducifolio; bosque oceanico; vegetacion atlantica; vegetacion oceanica; que vegetacion tiene el clima oceanico | vegetacion climas-peninsula
 **Bosque caducifolio**: pierde la hoja en otoño. Necesita lluvia todo el año.
 - **Árboles**: roble, en las zonas bajas; haya, más arriba, porque aguanta mejor el frío y pide más humedad; castaño.
@@ -4713,6 +4889,26 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# que es amortizar; que es la amortizacion; amortizacion; amortizacion de una maquina; como se calcula la amortizacion; amortizar | contabilidad resultados
+Repartir lo que cuesta una máquina entre los años que va a durar.
+**Ejemplo**: una furgoneta de 20 000 €, con 5 años de vida y sin valor al final. $\dfrac{20000}{5}=4000$ € al año.
+- En la **cuenta de resultados**, esos 4000 € son un gasto de cada año, aunque no salga dinero.
+- En el **balance**, la furgoneta va perdiendo valor: el segundo año figura por 16 000 €.
+**Con valor residual**, se resta antes: $\dfrac{\text{precio}-\text{valor residual}}{\text{años}}$.
+**Otro uso**: amortizar un préstamo es ir devolviéndolo.
+? Qué es el EBITDA ; Diferencia entre activo y pasivo
+# que es el organigrama matricial; estructura matricial; organizacion matricial; modelo matricial; organigrama matricial | organigrama
+Cada persona tiene **dos jefes**: el de su departamento y el de su proyecto.
+- **A favor**: se aprovecha a los especialistas y los proyectos avanzan con gente de todas las áreas.
+- **En contra**: pueden llegar órdenes contradictorias, y hay que coordinarse mucho.
+Se usa en ingeniería, consultoría y videojuegos: sitios que trabajan por proyectos.
+? Tipos de organigrama ; Tipos de liderazgo
+# que es el branding; branding; que es la marca; imagen de marca; gestion de la marca; valor de marca | cuatro-p
+Construir una **marca**: que la gente la reconozca y sienta algo al verla.
+Incluye el nombre, el logotipo, los colores, el tono y lo que promete.
+Sirve para **diferenciarse** y poder cobrar más por un producto parecido: dos camisetas iguales no valen lo mismo si una lleva un logo conocido.
+No es publicidad: la publicidad enseña la marca; el branding decide qué es.
+? Las 4 P del marketing ; Qué es el posicionamiento
 # ventajas e inconvenientes del pay-back; ventajas e inconvenientes del payback; ventajas del payback; inconvenientes del payback; criticas al payback; que defectos tiene el payback; diferencia entre payback y van; van o payback | inversion
 **A favor**: se entiende al momento, se calcula en un minuto y premia recuperar pronto el dinero. Sirve si tienes poca liquidez o el negocio es arriesgado.
 **En contra**
@@ -5177,6 +5373,58 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# partes de una casa romana; la casa romana; partes de la domus; domus; tipos de casas romanas; vivienda romana; que es una insula; que es una domus; como eran las casas romanas | sociedad-romana
+**Domus**, la casa de los ricos, de una planta y cerrada a la calle:
+- **Atrium**: el patio de entrada. El tejado deja un hueco, el *compluvium*, y la lluvia cae a un estanque, el *impluvium*.
+- **Tablinum**: el despacho del *pater familias*.
+- **Triclinium**: el comedor. Se comía recostado en tres lechos.
+- **Cubicula**: los dormitorios, pequeños y sin ventanas.
+- **Culina**: la cocina.
+- **Peristylum**: el jardín con columnas del fondo. Lo copiaron de los griegos.
+**Insula**: bloque de pisos de alquiler, de varias plantas. Allí vivía casi toda Roma, con mucho riesgo de incendio.
+**Villa**: la casa de campo, con sus tierras.
+? Clases sociales en Roma ; Qué fue la romanización
+# la mujer en roma; condicion de la mujer en roma; la mujer romana; papel de la mujer en roma; situacion de la mujer en roma; matrona romana | sociedad-romana
+No votaba ni podía ser magistrada, y toda la vida dependía de un hombre: el **padre**, el **marido** o un **tutor**.
+- La **matrona**, casada con un ciudadano, dirigía la casa y la educación de los hijos. Era respetada y salía a la calle, a los banquetes y al teatro: tenía más libertad que la griega.
+- Podía heredar, tener bienes y divorciarse.
+- Las **vestales**, sacerdotisas de Vesta, no dependían de ningún hombre.
+- Las **esclavas** no tenían derechos. Las mujeres pobres trabajaban en tiendas, talleres y tabernas.
+Con el tiempo ganaron libertad: con Augusto, una mujer con tres hijos ya no necesitaba tutor.
+? Partes de una casa romana ; La condición de la mujer en Grecia
+# generos literarios latinos; generos literarios de roma; literatura latina generos; autores latinos por generos | literatura-latina literatura-latina-examen
+| Género | Autores | Obra para citar |
+| Épica | Virgilio, Lucano | *Eneida* |
+| Lírica | Catulo, Horacio | *Odas* |
+| Elegía | Tibulo, Propercio, Ovidio | *Amores* |
+| Comedia | Plauto, Terencio | *Aulularia* |
+| Tragedia | Séneca | *Medea* |
+| Historia | César, Salustio, Tito Livio, Tácito | *La guerra de las Galias* |
+| Oratoria | Cicerón | *Catilinarias* |
+| Filosofía | Cicerón, Séneca | *Cartas a Lucilio* |
+| Fábula | Fedro | *Fábulas* |
+| Sátira | Horacio, Juvenal | *Sátiras* |
+| Epigrama | Marcial | *Epigramas* |
+Casi todos los tomó Roma de Grecia. La **sátira** es la que los romanos sentían como suya.
+? Diferencia entre Plauto y Terencio ; Quién fue Virgilio
+# participio de perfecto latino; que es un participio de perfecto latino; participio perfecto latin; participios latinos; tipos de participio en latin; como se traduce un participio latino; participio de presente y de perfecto | infinitivo-participio
+| Participio | Forma | Se traduce |
+| Presente, activo | *amans, amantis* | «que ama», «amando» |
+| Perfecto, pasivo | *amatus, -a, -um* | «amado», «que ha sido amado» |
+| Futuro, activo | *amaturus, -a, -um* | «que va a amar» |
+El de perfecto sale del cuarto tiempo del enunciado, el **supino**: *amo, amare, amavi, **amatum***.
+Concuerda con un nombre en género, número y caso. Dos usos que caen:
+- **Con *sum***, forma la voz pasiva: *amatus est*, «fue amado».
+- **En ablativo absoluto**: *urbe capta*, «tomada la ciudad».
+? Qué es el ablativo absoluto ; Oraciones de infinitivo en latín
+# cuando se usa el acusativo en latin; funciones del acusativo; valores del acusativo | declinaciones
+- **Complemento directo**: *puella rosam videt*, «la niña ve la rosa».
+- **Lugar adonde**, con *ad* o *in*: *in urbem venit*, «viene a la ciudad».
+- **Con otras preposiciones**: *ante, post, per, propter, trans*…
+- **Duración o distancia**, sin preposición: *decem annos vixit*, «vivió diez años».
+- **Sujeto de un infinitivo**: *dico te venire*, «digo que tú vienes».
+Con *in*, fíjate en el caso: acusativo es **movimiento** (*in silvam*, «al bosque») y ablativo es **sitio** (*in silva*, «en el bosque»).
+? Qué es el ablativo ; Oraciones de infinitivo en latín
 # causas de la caida del imperio romano; por que cayo el imperio romano; por que cae roma; causas de la caida de roma; fin del imperio romano; crisis del siglo iii en roma; decadencia del imperio romano | roma
 No hay una sola causa: se juntan varias desde el **siglo III**.
 - **Política**: en cincuenta años hay más de veinte emperadores, casi todos puestos y matados por el ejército.
@@ -5410,6 +5658,22 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# condicion de la mujer en grecia; la mujer en grecia; la mujer en atenas; la mujer griega; papel de la mujer en grecia; la mujer en la grecia antigua; la mujer en esparta; que es el gineceo | grecia
+**En Atenas** no era ciudadana: no votaba, no hablaba en los juicios y dependía siempre de un hombre, el ***kýrios***: su padre, su marido o su hijo.
+- La casaban hacia los 15 años, con un marido que elegía el padre.
+- Vivía sobre todo en casa, en el **gineceo**: hilaba, tejía y mandaba a los esclavos.
+- Salía en las fiestas religiosas, donde sí tenía un papel. Había fiestas solo suyas, como las Tesmoforias.
+- Las pobres trabajaban fuera, en el mercado o en el campo.
+**En Esparta** hacían deporte, podían tener tierras y llevaban la casa solas, porque los hombres vivían en el cuartel. No votaban tampoco.
+Quien se sale del papel llama la atención: **Safo**, poeta; **Aspasia**, compañera de Pericles; y en el teatro, **Medea**, **Antígona** y **Lisístrata**.
+? Quién fue Safo ; Qué es la democracia ateniense
+# quien fue safo; safo; safo de lesbos; poesia de safo; por que es importante safo | odisea-lirica
+Poeta de la isla de **Lesbos**, hacia el 600 a. C. Es la primera gran voz de mujer de la literatura europea.
+- Escribía **lírica monódica**: la cantaba una sola persona con la lira.
+- Su tema es el **amor**, contado desde dentro y con el cuerpo: se queda sin voz, le zumban los oídos, tiembla.
+- Reunía a un grupo de chicas que se formaban en música y poesía antes de casarse.
+Casi todo se ha perdido: queda entero un poema, el **himno a Afrodita**, y muchos trozos. De ella vienen «sáfico» y «lésbico». Catulo tradujo uno de sus poemas al latín.
+? La condición de la mujer en Grecia ; La Odisea, resumen
 # los doce trabajos de heracles; doce trabajos de heracles; trabajos de heracles; los doce trabajos de hercules; doce trabajos de hercules; trabajos de hercules; cuales son los trabajos de hercules; cuales son los doce trabajos | mitos-griegos
 Se los manda el rey **Euristeo**. Son su castigo por haber matado a sus hijos en un ataque de locura enviado por Hera.
 1. Matar al **león de Nemea**. Su piel no se podía herir: la lleva puesta desde entonces.

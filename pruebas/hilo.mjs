@@ -13,7 +13,7 @@ charla('qué es la mitosis', ['y la meiosis', /cuatro células/], ['en qué se d
 charla('explícame la guerra civil', ['y las causas', /golpe militar/], ['quién la ganó', /bando sublevado/], ['y las consecuencias', /Exilio|muertos/], ['hazme un resumen', /Jarama|Madrid/], ['cuánto duró', /1936-1939/]);
 charla('derivada de x^2*sin(x)', ['y la integral', /por partes/], ['y la segunda derivada', /f''/]);
 charla('derivada de ln(x)', ['y de e^x', /inmediata/], ['y la integral', /e\^\{?x/]);
-charla('qué es el imperativo categórico', ['quién lo dijo', /Kant/], ['ponme un ejemplo', /No mientas/]);
+charla('qué es el imperativo categórico', ['quién lo dijo', /Kant/], ['ponme un ejemplo', /miento cuando me conviene/]);
 charla('quién es antonio machado', ['qué escribió', /Campos de Castilla/], ['a qué generación pertenece', /Generación del 98/], ['características', /Intimista/]);
 charla('ley de coulomb', ['cuándo se usa', /puntuales/], ['qué es k', /constante de Coulomb/i], ['despeja r', /r\^\{?2/], ['unidades', /N·m²/]);
 charla('qué es un ácido', ['y una base', /acepta protones/], ['ejemplos', /lejía|sosa/]);
