@@ -3,6 +3,29 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# que cambio con los borbones; que cambiaron los borbones; cambios con los borbones; que hizo felipe v; reinado de felipe v; quien fue felipe v; decretos de nueva planta; que fueron los decretos de nueva planta; centralismo borbonico | borbones reformismo-ilustrado
+Llegan en 1700 con **Felipe V** y copian el modelo francés: un solo rey y las mismas leyes en casi todas partes.
+- **Decretos de Nueva Planta**, de 1707 a 1716: Valencia, Aragón, Mallorca y Cataluña pierden sus leyes y sus Cortes. Navarra y las provincias vascas las conservan, porque apoyaron a Felipe.
+- **Secretarios** en vez de Consejos: deciden antes y responden ante el rey.
+- **Capitanes generales, audiencias e intendentes** gobiernan cada territorio.
+- **Impuestos** más parecidos entre reinos.
+? causas de la guerra de Sucesión ; reformas de los Borbones
+# gobierno de burgos; que fue el gobierno de burgos; junta de defensa nacional; que fue la junta de defensa nacional; primer gobierno de franco; junta tecnica del estado; como llego franco al poder; como llego franco a jefe del estado | guerra-civil fases-guerra
+El del bando sublevado durante la guerra, con sede en **Burgos**.
+1. **Julio de 1936**: la **Junta de Defensa Nacional**, formada por militares.
+2. **1 de octubre de 1936**: Franco es jefe del Estado y generalísimo. Le ayuda una **Junta Técnica**.
+3. **Abril de 1937**: Decreto de Unificación. Falange y carlistas quedan en un partido único.
+4. **Enero de 1938**: primer gobierno con ministros. En marzo sale el **Fuero del Trabajo**, y en abril, una ley de prensa con censura.
+? fases de la guerra civil ; qué fue el Decreto de Unificación
+# economia del franquismo; politica economica del franquismo; politica economica de franco; que hizo franco con la economia; economia de franco; economia durante el franquismo; etapas de la economia franquista; economia franquista | economia-franquismo franquismo
+| Etapa | Qué pasa |
+| **Autarquía**, 1939-1951 | España intenta bastarse sola. Precios fijados, INI, cartillas de racionamiento, estraperlo y hambre |
+| **Apertura**, años cincuenta | Fin del racionamiento en 1952 y ayuda de Estados Unidos desde 1953. Suben los precios y falta dinero para importar |
+| **Plan de Estabilización**, 1959 | Se devalúa la peseta y se abre la puerta a la inversión de fuera |
+| **Desarrollismo**, años sesenta | Crece deprisa gracias al turismo, la inversión extranjera y el dinero de los emigrantes. Polos y planes de desarrollo |
+| **Crisis**, desde 1973 | Sube el petróleo y para el crecimiento |
+Millones de personas se van del campo a la ciudad o a Europa.
+? qué fue el Plan de Estabilización ; qué fue el estraperlo
 # guerra de africa; que fue la guerra de africa; guerra de africa de 1859; guerra de marruecos de 1859; batalla de wad ras; expediciones de la union liberal | isabel-ii
 La guerra contra Marruecos de **1859 y 1860**, en el gobierno de la **Unión Liberal** de O'Donnell. Empieza por ataques cerca de Ceuta y acaba con la victoria de **Wad-Ras**. España gana poco territorio, pero mucho entusiasmo patriótico: es la política de prestigio de O'Donnell. Prim se hizo famoso allí.
 No la confundas con la **guerra de Marruecos** del siglo XX, la del Rif, con Annual (1921) y Alhucemas (1925).
@@ -641,7 +664,7 @@ Acaba con el golpe de Primo de Rivera, en 1923.
 4. **Qué pasó después**.
 5. **Qué vale**: intención de quien lo escribe y por qué importa.
 Cita entre comillas dos o tres palabras del texto en cada idea. No cuentes el tema entero sin mirarlo.
-# que paso el 23f; que paso el 23 f; 23f; 23 f; que fue el 23f; golpe del 23 de febrero; golpe de tejero; intento de golpe de estado de 1981 | democracia
+# que paso el 23f; que paso el 23 f; 23f; 23 f; que fue el 23f; golpe del 23 de febrero; golpe de tejero; tejerazo; que fue el tejerazo; intento de golpe de estado de 1981 | democracia
 El **23 de febrero de 1981**, mientras el Congreso votaba a Leopoldo Calvo-Sotelo como presidente, el teniente coronel **Tejero** entró con guardias civiles y retuvo a los diputados.
 - En Valencia, el general **Milans del Bosch** sacó los tanques a la calle. El general **Armada** era el otro nombre clave.
 - De madrugada, el **rey** habló por televisión, con uniforme, en defensa de la Constitución.
@@ -674,6 +697,75 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# deber y deber de; diferencia entre deber y deber de; diferencia entre perifrasis de obligacion y probabilidad; perifrasis de obligacion y de probabilidad; diferencia entre perifrasis de obligacion y de probabilidad; tipos de perifrasis verbales; clases de perifrasis verbales; perifrasis verbales; perifrasis modales y aspectuales; diferencia entre perifrasis modales y aspectuales | sintaxis errores-frecuentes
+**Modales**, dicen la actitud de quien habla:
+- **Obligación**: «debe estudiar», «tiene que venir», «hay que salir».
+- **Probabilidad**: «debe de tener veinte años», «puede llover», «viene a costar cien euros».
+- **Posibilidad**: «puedes pasar».
+**Aspectuales**, dicen en qué momento está la acción:
+- **A punto de empezar**: «va a salir», «está a punto de caer».
+- **Empieza**: «se puso a llorar», «echó a correr».
+- **En marcha**: «está leyendo», «sigue lloviendo».
+- **Se repite**: «vuelve a llamar», «suele madrugar».
+- **Termina**: «dejó de fumar», «acaba de llegar».
+**Deber** + infinitivo es obligación; **deber de** + infinitivo, probabilidad.
+? cómo reconocer una perífrasis verbal ; diferencia entre atributo y predicativo
+# como reconocer una perifrasis; como reconocer una perifrasis verbal; como se si es una perifrasis; como saber si es una perifrasis verbal; como distinguir una perifrasis verbal | sintaxis
+Prueba a sacar el segundo verbo:
+- **No es perífrasis** si se puede cambiar por «eso» o «lo»: «Quiero salir» → «Lo quiero». Son dos verbos.
+- **Es perífrasis** si no se puede: «Tengo que salir» no pasa a «Lo tengo que». Los dos juntos son un solo núcleo.
+Además, el sujeto y los complementos los elige el segundo verbo: «Va a llover» no tiene sujeto porque «llover» no lo tiene.
+? tipos de perífrasis verbales ; cómo se analiza una oración
+# novela de los sesenta; novela de los anos sesenta; novela de los 60; caracteristicas de la novela de los 60; caracteristicas de la novela de los sesenta; novela experimental; caracteristicas de la novela experimental; renovacion de la novela en los sesenta; novela de los anos 60; tiempo de silencio y la novela experimental | lit-posguerra
+Empieza con ***Tiempo de silencio***, de Luis Martín-Santos (1962). Ya no basta con contar la realidad: importa **cómo** se cuenta.
+- **Varias voces** y puntos de vista en la misma novela.
+- **Monólogo interior**: los pensamientos, sin ordenar.
+- **Tiempo roto**: saltos atrás y adelante.
+- **Lengua trabajada**: frases larguísimas, tecnicismos, ironía y a veces sin puntuación.
+- **Poca acción** y personajes en conflicto con su mundo.
+Para citar: *Señas de identidad*, de Juan Goytisolo; *Cinco horas con Mario*, de Delibes; *Últimas tardes con Teresa*, de Marsé; *Volverás a Región*, de Benet.
+? características de la novela de los 50 ; características de la novela de los 40
+# tono de un texto; que es el tono de un texto; como se dice el tono de un texto; que tono tiene un texto; tipos de tono; tonos de un texto | estructura-argumentos comentario-texto
+La **actitud** de quien escribe hacia lo que cuenta y hacia quien lee.
+- **Objetivo o neutro**: datos y tercera persona.
+- **Crítico o indignado**: adjetivos duros, preguntas retóricas.
+- **Irónico o humorístico**: dice lo contrario de lo que piensa, exagera.
+- **Emotivo o nostálgico**: primera persona, recuerdos.
+- **Coloquial** o **solemne**, según el registro.
+Dilo siempre con una prueba: «El tono es irónico: llama "brillante idea" a cerrar la biblioteca».
+? cómo se hace un comentario crítico ; cómo se justifica que un texto es argumentativo
+# como se justifica que un texto es argumentativo; por que es un texto argumentativo; rasgos de un texto argumentativo; caracteristicas de un texto argumentativo; como reconocer un texto argumentativo; caracteristicas de los textos argumentativos; como justificar que un texto es argumentativo | texto-argumentativo generos-discursivos
+Di qué defiende y con qué se nota:
+- **Tesis**: la idea que quiere que aceptes. Cítala.
+- **Argumentos**: datos, ejemplos, citas de personas expertas, experiencia propia, causas y efectos.
+- **Conectores** de causa, consecuencia y oposición: «porque», «por tanto», «sin embargo».
+- **Marcas de opinión**: «creo que», adjetivos valorativos, primera persona, preguntas retóricas.
+Frase para empezar: «Es un texto argumentativo porque el autor defiende que… y lo apoya con…».
+? tipos de argumentos ; estructura de un texto argumentativo
+# simbolos de lorca; simbolos en lorca; simbologia de lorca; simbolos en la poesia de lorca; que significa la luna en lorca; que significa el caballo en lorca; simbolos del romancero gitano | generacion-27 lit-teatro-xx
+- **La luna**: la muerte, y a veces también la belleza y la fecundidad.
+- **El caballo**: la pasión sin freno, que suele acabar mal.
+- **El agua**: si corre, vida y deseo; si está quieta, en un pozo o un aljibe, muerte.
+- **El metal**, cuchillos y navajas: muerte.
+- **Las hierbas y el verde**: deseo, rebeldía y muerte.
+- **El toro**: tragedia y fuerza.
+Un símbolo cambia según el poema: di siempre qué verso te lo hace pensar.
+? temas de Lorca ; símbolos de Machado
+# simbolos de machado; simbolos en machado; simbologia de machado; simbolos en la poesia de machado; que significa el camino en machado; que significa la tarde en machado; que significa la fuente en machado | machado-valle lit-98-27
+- **El camino**: la vida, que se hace al andar.
+- **El agua**: si corre, el tiempo que pasa; quieta, la muerte. El **mar** es también la muerte.
+- **La fuente**: la monotonía, el recuerdo y los sueños.
+- **La tarde**: la tristeza y el final.
+- **El jardín y la galería**: lo de dentro, los recuerdos.
+- **El olmo seco**: la esperanza que rebrota, con Leonor enferma.
+? temas de Machado ; símbolos de Lorca
+# temas de luces de bohemia; tema de luces de bohemia; critica social en luces de bohemia; que critica luces de bohemia | machado-valle
+- **Una España deformada**: políticos corruptos, policía brutal y una sociedad que no mira.
+- **La injusticia**: el preso catalán, al que matan, y la madre con el niño muerto.
+- **El artista sin sitio**: Max es brillante y muere pobre y ciego.
+- **La muerte**, tratada con burla: el velatorio de Max es casi una comedia.
+La forma dice lo mismo que el tema: el **esperpento** deforma, como los espejos del callejón del Gato.
+? personajes de Luces de bohemia ; qué es el esperpento
 # argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
 De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
 Fortunata se casa sin amor con Maximiliano Rubín, pero vuelve con Juanito una y otra vez. Tiene un hijo de él y, antes de morir, se lo entrega a Jacinta.
@@ -957,7 +1049,7 @@ Buero escribía lo que la censura dejaba pasar; Sastre defendía escribir como s
 - Varias voces y narradores.
 - Un lector que tiene que montar la novela.
 Empieza en los años sesenta, con *La ciudad y los perros* (1963), *Rayuela* (1963) y *Cien años de soledad* (1967).
-# argumento de luces de bohemia; de que va luces de bohemia; resumen de luces de bohemia; temas de luces de bohemia | machado-valle
+# argumento de luces de bohemia; de que va luces de bohemia; resumen de luces de bohemia | machado-valle
 Max Estrella, un poeta ciego y pobre, pasa su última noche por Madrid con don Latino, que lo engaña. Entra en tabernas, en un calabozo y en un ministerio, y al amanecer muere en la puerta de su casa.
 - **Temas**: la España injusta y ridícula, el fracaso del artista y la muerte.
 - **Forma**: quince escenas y muchos lugares. Es el primer **esperpento**: los héroes, vistos en un espejo cóncavo.
@@ -1529,6 +1621,44 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# paradigma segun kuhn; que es un paradigma segun kuhn; que es un paradigma; revoluciones cientificas de kuhn; revolucion cientifica segun kuhn; como avanza la ciencia segun kuhn; kuhn y la ciencia; diferencia entre popper y kuhn; popper y kuhn | wittgenstein
+Un **paradigma** es la manera de ver y de investigar que comparte una comunidad científica: teorías, métodos y ejemplos.
+1. **Ciencia normal**: se resuelven problemas dentro del paradigma.
+2. **Anomalías**: hay cosas que no encajan, y se acumulan.
+3. **Crisis**: se duda del paradigma.
+4. **Revolución**: otro ocupa su sitio, como cuando el Sol sustituyó a la Tierra en el centro.
+Para **Popper** la ciencia avanza intentando refutar sus teorías. Para **Kuhn**, casi siempre las defiende, y cambia de golpe.
+? qué es el falsacionismo ; qué dice Wittgenstein del lenguaje
+# hermeneutica; que es la hermeneutica; gadamer | juegos-lenguaje
+El arte de **interpretar**: un texto, una obra o una acción. Para Gadamer nadie lee desde cero: entendemos con las ideas previas de nuestra época, y al leer las corregimos.
+Se usa sobre todo para comentar textos. Si no aparece en tu programa, no te hace falta para el examen.
+# por que platon echa a los poetas; por que platon echa a los poetas de la ciudad; por que platon expulsa a los poetas; platon y los poetas; platon y el arte; que piensa platon del arte; que opina platon del arte; que opina platon de los poetas | alma-ciudad platon
+Por dos razones, que da en la *República*:
+- **Engañan**: una cama copia la Idea de cama, y el poema o el cuadro copian esa cama. Son **copia de una copia**, lejos de la verdad.
+- **Alimentan la parte peor del alma**: la tragedia hace llorar y reír, y enseña a dejarse llevar por las emociones en vez de por la razón.
+Sí admite himnos a los dioses y elogios de personas buenas, porque educan.
+? el alma en Platón ; la ciudad ideal de Platón
+# que opina nietzsche del cristianismo; nietzsche y el cristianismo; critica de nietzsche al cristianismo; critica de nietzsche a la religion; que piensa nietzsche del cristianismo; que critica nietzsche del cristianismo; nietzsche y la religion | nietzsche superhombre
+Lo ve como enemigo de la vida:
+- **Moral de esclavos**: llama bueno a lo débil, a la obediencia y a la compasión, por **resentimiento** hacia los fuertes.
+- **Platonismo para el pueblo**: desprecia este mundo, el cuerpo y los sentidos, y promete otro.
+- **La culpa**: convierte en pecado los instintos y vuelve a la persona contra sí misma.
+Por eso anuncia que **Dios ha muerto**: ya casi nadie vive de esa creencia, y toca crear valores nuevos.
+? qué significa Dios ha muerto en Nietzsche ; qué es el superhombre
+# alienacion en marx; que es la alienacion segun marx; alienacion segun marx; en que consiste la alienacion segun marx; tipos de alienacion en marx; tipos de alienacion; trabajo alienado; la alienacion del trabajador | marx
+Que quien trabaja no se reconozca en lo que hace. Le pasa con cuatro cosas:
+- **Con el producto**: lo hace, pero es de otro.
+- **Con la tarea**: repite lo que le mandan, y solo se siente libre al salir.
+- **Con lo que le hace humano**: crear pasa a ser una simple manera de no pasar hambre.
+- **Con los demás**: son rivales por el puesto, o quien manda.
+La causa es que los medios de producción son de otros: por eso Marx quiere acabar con esa propiedad privada. Hay también alienación **política** y **religiosa**: «la religión es el opio del pueblo».
+? qué es la plusvalía ; qué es la ideología en Marx
+# libertad e igualdad en rousseau; diferencia entre libertad e igualdad en rousseau; libertad en rousseau; igualdad en rousseau; que es la libertad para rousseau; que es la igualdad para rousseau | poderes politica-moderna
+Van juntas: **sin igualdad no dura la libertad**.
+- **Libertad**: obedecer la ley que uno mismo se ha dado con los demás, la **voluntad general**. No es hacer lo que a uno le apetezca.
+- **Igualdad**: todos bajo la misma ley, y sin diferencias de riqueza enormes. Que nadie sea tan rico que pueda comprar a otro, ni tan pobre que tenga que venderse.
+La desigualdad no es natural: nace con la propiedad y la sociedad.
+? qué es la voluntad general ; política de Rousseau
 # diferencia entre inductivo y deductivo; diferencia entre deductivo e inductivo; diferencia entre metodo inductivo y deductivo; diferencia entre induccion y deduccion; diferencia entre deduccion e induccion; metodo inductivo y deductivo; induccion y deduccion | revolucion-cientifica hume
 | | Inductivo | Deductivo |
 | Va de | Los casos a la regla | La regla a los casos |
@@ -2187,6 +2317,28 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# que pasa si meto un iman en una bobina; que pasa si se mete un iman en una bobina; que pasa al acercar un iman a una bobina; acercar un iman a una bobina; iman y bobina; mover un iman dentro de una bobina; por que se genera corriente al mover un iman | induccion
+Mientras el imán **se mueve**, cambia el flujo que atraviesa la bobina y aparece una corriente. Si lo dejas quieto, aunque esté dentro, no hay corriente.
+- **Al acercarlo**, la bobina crea un campo que lo rechaza. **Al alejarlo**, uno que lo atrae. Es la **ley de Lenz**: se opone al cambio.
+- Más corriente si lo mueves más deprisa, si el imán es más fuerte o si la bobina tiene más vueltas.
+? ley de Lenz ; cómo funciona un alternador
+# por que flota un barco; por que flotan los barcos; principio de arquimedes; que es el principio de arquimedes; empuje de arquimedes; por que flota un barco de hierro; por que un barco flota y una moneda no | campo-gravitatorio
+**Principio de Arquímedes**: el agua empuja hacia arriba con una fuerza igual al peso del agua que aparta el cuerpo.
+Un barco es hueco: aparta mucha agua y pesa poco para su tamaño. Se hunde hasta que el empuje iguala a su peso. Una moneda aparta muy poca y se va al fondo.
+No suele entrar en la PAU de Física: es de cursos anteriores.
+? qué es la densidad
+# energia de ligadura; que es la energia de ligadura; energia de enlace nuclear; energia de ligadura por nucleon; como se calcula la energia de enlace por nucleon; que es la energia de enlace por nucleon; que nucleo es mas estable | fisica-nuclear
+Es la **energía de enlace** de un núcleo: la que se soltó al unirse sus partículas, y la que hay que dar para separarlas.
+1. Halla el **defecto de masa**: $\Delta m=Z\,m_p+(A-Z)\,m_n-m_{\text{núcleo}}$.
+2. Pásalo a energía: $E=\Delta m\,c^2$. Si va en unidades de masa atómica, 1 u son 931,5 MeV.
+3. Divide entre $A$: es la energía **por nucleón**.
+Cuanto mayor es la energía por nucleón, más **estable** es el núcleo. El máximo está cerca del hierro.
+? diferencia entre fisión y fusión ; qué es el defecto de masa
+# para que se usa el carbono 14; por que se usa el carbono 14; como funciona el carbono 14; datacion por carbono 14; prueba del carbono 14; como se data con carbono 14; que es el carbono 14 | desintegracion
+Los seres vivos toman carbono-14 del aire o de la comida mientras viven. Al morir dejan de tomarlo, y el que tienen se va desintegrando: la mitad cada **5730 años**.
+Se mide cuánto queda y se despeja el tiempo de $N=N_0\,e^{-\lambda t}$, con $\lambda=\dfrac{\ln 2}{T_{1/2}}$.
+Sirve para restos que estuvieron vivos, hasta unos 50 000 años. Para rocas o dinosaurios se usan otros, como el uranio o el potasio.
+? ley de desintegración radiactiva ; qué es el periodo de semidesintegración
 # como se corrige la miopia; correccion de la miopia; que es la miopia; miopia; lente para la miopia; que lente corrige la miopia | ojo-espejos
 La **miopía** es ver mal **de lejos**: el ojo es demasiado largo o converge demasiado, y la imagen se forma **delante** de la retina.
 Se corrige con una lente **divergente** (potencia negativa), que separa un poco los rayos antes de entrar y lleva la imagen a la retina.
@@ -2428,6 +2580,21 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que la sal conduce fundida; por que el cloruro de sodio conduce fundido y no solido; por que los solidos ionicos no conducen; por que los compuestos ionicos conducen fundidos; conductividad de los compuestos ionicos; conductividad del cloruro de sodio; por que conduce la sal disuelta | enlace fuerzas-solidos
+Para conducir hacen falta **cargas que se muevan**.
+- **Sólido**: los iones están fijos en la red. No conduce.
+- **Fundido o disuelto en agua**: los iones quedan sueltos y se mueven. Conduce.
+En un metal es distinto: se mueven los electrones, y por eso conduce también en estado sólido.
+? propiedades de los compuestos iónicos ; propiedades de los metales
+# por que el agua hierve a 100 y el h2s a 60; por que el agua hierve a 100; punto de ebullicion del agua y del h2s; por que el h2o hierve a mas temperatura que el h2s; comparar puntos de ebullicion del agua y el sulfuro de hidrogeno | intermoleculares
+Entre las moléculas de agua hay **enlaces de hidrógeno**: el H va unido al oxígeno, pequeño y muy electronegativo. En el $\mathrm{H_2S}$ no los hay, porque el azufre es mayor y menos electronegativo: solo tiene fuerzas de Van der Waals.
+Los enlaces de hidrógeno son más fuertes, y cuesta más separar las moléculas. Por eso el agua hierve a 100 °C y el $\mathrm{H_2S}$, a unos −60 °C, aunque pesa casi el doble.
+? cómo comparar puntos de ebullición ; qué son las fuerzas de Van der Waals
+# efecto pantalla; que es el efecto pantalla; apantallamiento; carga nuclear efectiva; que es la carga nuclear efectiva; que es el apantallamiento | tabla-periodica
+Los electrones de dentro tapan en parte la carga del núcleo a los de fuera. Lo que nota un electrón de fuera es la **carga nuclear efectiva**: $Z_{ef}=Z-S$, con $S$ el apantallamiento.
+- **En un periodo**, hacia la derecha: suben los protones y el apantallamiento casi no cambia. $Z_{ef}$ crece, el átomo encoge y cuesta más quitarle un electrón.
+- **En un grupo**, hacia abajo: lo que manda es que hay más capas. El átomo es mayor y el electrón se va con menos energía.
+? cómo varía el radio atómico ; cómo varía la energía de ionización
 # propiedades de los compuestos ionicos; caracteristicas de los compuestos ionicos; propiedades del enlace ionico; propiedades de los solidos ionicos; caracteristicas del enlace ionico; propiedades de las sustancias ionicas | enlace fuerzas-solidos
 - **Funden a temperatura alta**: hay que separar iones que se atraen mucho.
 - **Duros pero frágiles**: un golpe desplaza una capa, quedan juntos iones del mismo signo y se repelen.
@@ -2708,6 +2875,50 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# diferencia entre mitosis y meiosis; mitosis y meiosis; comparar mitosis y meiosis; diferencias entre la mitosis y la meiosis; en que se diferencian la mitosis y la meiosis | division meiosis
+| | Mitosis | Meiosis |
+| Divisiones | Una | Dos seguidas |
+| Células que salen | 2 | 4 |
+| Cromosomas | Los mismos que la madre | La mitad |
+| Entre ellas | Iguales | Todas distintas |
+| Recombinación | No, salvo rarezas | Sí, en la profase I |
+| Qué se separa | Cromátidas | Homólogos en la I; cromátidas en la II |
+| Dónde | Células del cuerpo | Células que forman los gametos |
+| Para qué | Crecer, reparar y reproducción asexual | Reproducción sexual y variedad |
+? fases de la meiosis ; fases de la mitosis
+# diferencia entre grampositiva y gramnegativa; diferencia entre gram positiva y gram negativa; bacterias gram positivas y gram negativas; bacterias grampositivas; bacterias gramnegativas; gram positivas y negativas | bacterias tipos-celula
+| | Grampositiva | Gramnegativa |
+| Pared | Capa gruesa de peptidoglucano | Capa fina de peptidoglucano |
+| Membrana externa | No tiene | Sí, con lipopolisacáridos |
+| Con la tinción de Gram | Violeta | Rosa |
+| Penicilina | Suele afectarles más | Suelen resistirla mejor |
+| Ejemplo | *Staphylococcus* | *Escherichia coli* |
+? diferencia entre bacteria y virus ; diferencia entre célula procariota y eucariota
+# ventajas e inconvenientes de los transgenicos; ventajas de los transgenicos; inconvenientes de los transgenicos; alimentos transgenicos; a favor y en contra de los transgenicos; ventajas e inconvenientes de los alimentos transgenicos; organismos transgenicos ventajas | biotecnologia
+| A favor | En contra |
+| Cosechas que aguantan plagas, sequía o herbicidas | Sus genes pueden pasar a plantas silvestres |
+| Alimentos con más vitaminas | Las plagas acaban haciéndose resistentes |
+| Bacterias que fabrican insulina humana | Pocas empresas tienen las semillas y las patentes |
+| Menos insecticida en algunos cultivos | Menos variedad de cultivos |
+Los que se venden pasan antes un control de seguridad: hasta hoy no se ha demostrado que comerlos haga daño. En la Unión Europea tienen que ir etiquetados.
+? qué es CRISPR ; cómo se fabrica la insulina humana
+# celulas madre; diferencia entre celula madre y celula diferenciada; que es una celula madre; que son las celulas madre; tipos de celulas madre; para que sirven las celulas madre | biotecnologia expresion
+Una **célula madre** se divide y puede convertirse en otros tipos. Una **diferenciada** ya tiene su oficio, como una neurona o un glóbulo rojo. Las dos tienen los mismos genes: cambia cuáles están encendidos.
+- **Totipotente**: da un ser entero. El cigoto.
+- **Pluripotente**: da cualquier tejido. Las del embrión de pocos días.
+- **Multipotente**: da unos pocos tipos. Las de la médula ósea, que dan células de la sangre.
+Las de la médula ósea se trasplantan ya para tratar leucemias. Las **iPS** son células adultas a las que se hace volver atrás hasta ser pluripotentes, y se investiga con ellas para reparar otros tejidos.
+? qué es la clonación ; ventajas e inconvenientes de los transgénicos
+# enlaces del adn; que enlaces hay en el adn; que enlaces tiene el adn; que tipo de enlaces hay en el adn; enlaces en el adn | genetica-molecular enzimas
+- **N-glucosídico**: une la base con la desoxirribosa.
+- **Fosfodiéster**: une un nucleótido con el siguiente, del carbono 3′ de uno al 5′ del otro. Es fuerte y forma la cadena.
+- **Puentes de hidrógeno**: unen las dos cadenas. Dos entre A y T, y tres entre G y C. Son débiles: se abren para copiar el ADN.
+Cuantos más pares G-C tiene, más calor hace falta para separar las cadenas.
+? por qué el ADN es antiparalelo ; diferencia entre ADN y ARN
+# por que el adn es antiparalelo; por que las cadenas del adn son antiparalelas; que significa que el adn es antiparalelo; que quiere decir antiparalelo; cadenas antiparalelas; que significa antiparalelo | genetica-molecular
+Las dos cadenas van en **sentidos contrarios**: una de 5′ a 3′ y la otra de 3′ a 5′. Solo así quedan las bases frente a frente y pueden formar sus puentes de hidrógeno.
+Por eso, al copiarlo, una cadena sale **seguida** y la otra a trozos, los **fragmentos de Okazaki**: la ADN polimerasa solo sabe añadir en sentido 5′ → 3′.
+? enlaces del ADN ; enzimas de la replicación
 # glóbulo rojo en agua destilada; hematíe en agua destilada; glóbulo rojo en agua salada; hematíe en agua con sal; célula animal en medio hipotónico; célula vegetal en medio hipotónico; célula en medio hipertónico; célula en agua con mucha sal; célula vegetal en agua con mucha sal | biomoleculas membrana
 | Medio | Qué hace el agua | Célula animal | Célula vegetal |
 | Hipotónico, como el agua destilada | Entra | Se hincha y puede reventar | Se hincha y se queda firme: **turgencia**. La pared la sujeta |
@@ -3332,6 +3543,78 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# rios de espana de norte a sur; rios mas importantes de espana; donde desembocan los rios de espana; rios de espana y donde desembocan; rios que desembocan en el atlantico; rios que desembocan en el mediterraneo | agua-vegetacion agua-guardada
+| Vertiente | Ríos | Cómo son |
+| **Cantábrica** | Bidasoa, Nervión, Nalón, Navia, Eo | Cortos, con mucha agua todo el año |
+| **Atlántica** | Miño, Duero, Tajo, Guadiana y Guadalquivir | Largos y tranquilos; menos agua hacia el sur |
+| **Mediterránea** | Ter, Llobregat, **Ebro**, Turia, Júcar, Segura | Cortos y con crecidas en otoño, menos el Ebro |
+De norte a sur, los grandes son **Miño, Duero, Ebro, Tajo, Guadiana y Guadalquivir**. Solo el Ebro va al Mediterráneo: la Meseta está inclinada hacia el oeste.
+El más largo de la Península es el Tajo. El que más agua lleva dentro de España es el Ebro; el Duero lo pasa al llegar al mar, ya en Portugal.
+? qué es una cuenca hidrográfica ; qué es el régimen de un río
+# revoluciones industriales; las tres revoluciones industriales; que son las tres revoluciones industriales; que son las revoluciones industriales; primera segunda y tercera revolucion industrial; diferencia entre la primera y la segunda revolucion industrial; cuarta revolucion industrial; las cuatro revoluciones industriales | industria-energia
+| | Cuándo | Energía | Qué se fabrica |
+| **Primera** | Desde finales del siglo XVIII | Carbón y vapor | Tejidos y hierro |
+| **Segunda** | Desde 1870, más o menos | Electricidad y petróleo | Acero, química, coches; producción en cadena |
+| **Tercera** | Desde los años setenta del siglo XX | Las mismas, y nuclear y renovables | Electrónica, ordenadores y robots |
+| **Cuarta** | Hoy | Más renovables | Fábricas conectadas, datos e inteligencia artificial |
+España llegó tarde a la primera: solo Cataluña, con el textil, y el País Vasco, con el hierro.
+? por qué se retrasó la industria en España ; qué es la deslocalización industrial
+# ventajas e inconvenientes de la energia hidraulica; energia hidraulica; ventajas de la energia hidraulica; inconvenientes de la energia hidraulica; ventajas e inconvenientes de las centrales hidroelectricas; energia hidroelectrica; ventajas e inconvenientes de la energia hidroelectrica | energia-espana
+| A favor | En contra |
+| Renovable y sin humos | Depende de la lluvia: en un año seco baja mucho |
+| Se enciende y se apaga en minutos | El embalse inunda valles y pueblos |
+| Las centrales de bombeo guardan energía | La presa corta el paso a peces y sedimentos |
+| La presa sirve también para regar y frenar crecidas | Quedan pocos sitios buenos por aprovechar |
+? ventajas e inconvenientes de la energía eólica ; ventajas e inconvenientes de la energía solar
+# ventajas e inconvenientes de la energia eolica; energia eolica; ventajas de la energia eolica; inconvenientes de la energia eolica; ventajas e inconvenientes de los aerogeneradores | energia-espana
+| A favor | En contra |
+| Renovable y sin humos | Solo produce cuando hay viento |
+| Barata una vez montada | Cambia el paisaje y hace ruido cerca |
+| Se puede cultivar o pastar debajo | Algunas aves y murciélagos chocan con las palas |
+| Da dinero a pueblos con poca gente | Hace falta red para llevar la electricidad lejos |
+? ventajas e inconvenientes de la energía solar ; ventajas e inconvenientes de la energía nuclear
+# ventajas e inconvenientes de la energia solar; energia solar; ventajas de la energia solar; inconvenientes de la energia solar; energia fotovoltaica; ventajas e inconvenientes de la energia fotovoltaica; diferencia entre energia solar termica y fotovoltaica | energia-espana
+| A favor | En contra |
+| Renovable y sin humos | De noche no produce, y con nubes, poco |
+| España tiene mucho sol | Las plantas grandes ocupan mucho suelo |
+| Se puede poner en un tejado | Guardar lo que sobra pide baterías |
+| Dura décadas con poco cuidado | Fabricar y reciclar los paneles gasta materiales |
+La **fotovoltaica** pasa la luz a electricidad. La **térmica** calienta agua u otro líquido con el sol.
+? ventajas e inconvenientes de la energía eólica ; ventajas e inconvenientes de la energía hidráulica
+# ventajas e inconvenientes de la energia nuclear; energia nuclear; ventajas de la energia nuclear; inconvenientes de la energia nuclear; ventajas e inconvenientes de las centrales nucleares; centrales nucleares | energia-espana
+| A favor | En contra |
+| Al producir no suelta CO₂ | Deja residuos radiactivos, algunos durante miles de años |
+| Funciona día y noche, haga el tiempo que haga | Un accidente grave es raro, pero sus daños son enormes |
+| Con poco combustible da mucha energía | El uranio se importa y no es renovable |
+| Ocupa poco sitio | Construirla y desmontarla cuesta mucho |
+? cómo funciona una central nuclear ; ventajas e inconvenientes de la energía hidráulica
+# ventajas e inconvenientes de los combustibles fosiles; ventajas e inconvenientes del petroleo; ventajas e inconvenientes del carbon; ventajas e inconvenientes del gas natural; combustibles fosiles | energia-espana
+| A favor | En contra |
+| Mucha energía en poco sitio | Se agotan: tardaron millones de años en formarse |
+| Fáciles de guardar y transportar | Sueltan CO₂ y calientan el clima |
+| Producen cuando se quiere | Contaminan el aire, sobre todo el carbón |
+| Todo está montado para usarlos | España importa casi todos los que gasta |
+El **gas natural** contamina menos que el carbón y el petróleo, pero también suelta CO₂.
+? ventajas e inconvenientes de las energías renovables ; causas de la contaminación
+# ventajas e inconvenientes de las energias renovables; ventajas de las energias renovables; inconvenientes de las energias renovables; energias renovables; por que usar energias renovables; diferencia entre energias renovables y no renovables | energia-espana
+| A favor | En contra |
+| No se agotan | Sol, viento y lluvia no se pueden encargar |
+| Casi sin CO₂ al producir | Hace falta guardar energía o tener otras centrales listas |
+| Se producen aquí: menos importaciones | Ocupan suelo y cambian el paisaje |
+| Dan trabajo en el campo | Montarlas cuesta mucho al principio |
+Son **renovables** la solar, la eólica, la hidráulica, la biomasa, la geotérmica y la del mar. **No renovables**: carbón, petróleo, gas y uranio.
+? ventajas e inconvenientes de la energía solar ; ventajas e inconvenientes de la energía nuclear
+# ventajas e inconvenientes de la biomasa; biomasa como energia; energia de la biomasa; energia biomasa | energia-espana
+| A favor | En contra |
+| Aprovecha restos de poda, paja o purines | Al quemarla salen partículas y CO₂ |
+| El CO₂ que suelta lo tomó antes la planta | Eso solo compensa si se vuelve a plantar |
+| Se guarda y se usa cuando hace falta | Da menos calor por kilo que el gasóleo |
+| Limpia el monte y da trabajo en los pueblos | Cultivar solo para quemar quita suelo a la comida |
+? ventajas e inconvenientes de las energías renovables ; ventajas e inconvenientes de la energía solar
+# por que llueve mas en galicia; por que llueve mas en galicia que en almeria; diferencia de lluvia entre galicia y almeria; por que llueve mas en el norte que en el sur; por que llueve mas en el norte que en el sureste | climas-peninsula climas-extremos
+A **Galicia** llegan primero las borrascas del Atlántico. Chocan con las montañas, suben, se enfrían y sueltan el agua: más de 1000 mm al año en casi toda la comunidad.
+**Almería** queda al otro lado: las cordilleras Béticas las paran y llegan secas. Es la **sombra de lluvia**. En Cabo de Gata caen unos 200 mm.
+? por qué es seco el sureste ; cómo se comenta un climograma
 # densidad de poblacion de espana; densidad media de espana; cual es la densidad de poblacion espanola; provincias mas densas de espana; provincias menos densas de espana; donde vive mas gente en espana | desequilibrios conceptos-poblacion-ciudad
 La **media** ronda los 97 habitantes por km², pero casi ningún sitio se parece a la media.
 - **Por encima**: Madrid, que pasa de 800, y las costas, sobre todo Barcelona, el País Vasco, la costa mediterránea y las islas.
@@ -3724,6 +4007,94 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# ventajas e inconvenientes de externalizar; ventajas de externalizar; inconvenientes de externalizar; ventajas e inconvenientes del outsourcing; ventajas del outsourcing; por que externalizar | fabricar-comprar
+| A favor | En contra |
+| Lo hace alguien experto | Se depende de otra empresa |
+| No hace falta comprar máquinas ni contratar | Se controla menos la calidad y el plazo |
+| El gasto fijo pasa a variable | Se comparten datos e ideas |
+| La empresa se centra en lo que sabe hacer | Se pierde el saber hacer dentro |
+Suele externalizarse la limpieza, el transporte, la contabilidad o la informática, no lo que hace especial a la empresa.
+? ¿fabricar o comprar? ; ventajas e inconvenientes de la globalización
+# lean manufacturing; que es el lean manufacturing; produccion ajustada; que es la produccion ajustada; lean; metodo toyota; sistema toyota | productividad
+Producir **sin desperdicio**: quitar todo lo que cuesta dinero y no aporta nada al cliente. Nació en Toyota.
+- **Desperdicios**: producir de más, esperas, transportes, almacén lleno, pasos de sobra, movimientos y defectos.
+- **Just in time**: cada pieza llega cuando hace falta.
+- **Kaizen**: mejoras pequeñas y continuas, propuestas por quien hace el trabajo.
+- **Kanban**: tarjetas que avisan de qué hay que reponer.
+- **Calidad en cada paso**: si algo sale mal, se para y se arregla.
+? qué es el just in time ; qué es la productividad
+# diferencia entre financiacion propia y ajena; diferencia entre fuentes de financiacion propias y ajenas; fuentes de financiacion propias y ajenas; diferencia entre financiacion interna y externa; clasificacion de las fuentes de financiacion | finanzas
+| | Propia | Ajena |
+| ¿Se devuelve? | No | Sí, con intereses casi siempre |
+| De los socios | Capital, ampliaciones, subvenciones | |
+| De la propia empresa | Reservas y amortizaciones | |
+| De otros a largo plazo | | Préstamos, empréstitos, leasing |
+| De otros a corto plazo | | Crédito, descuento, factoring, proveedores |
+Hay otra división. **Interna**: la genera la empresa. **Externa**: viene de fuera. Una ampliación de capital es propia y externa a la vez.
+? diferencia entre leasing y renting ; qué es el apalancamiento
+# diferencia entre gasto y coste; diferencia entre gasto, coste y pago; diferencia entre gasto y pago; diferencia entre ingreso y cobro; diferencia entre ingresos y cobros; diferencia entre gastos y pagos; diferencia entre coste y gasto; diferencia entre beneficio y dinero en caja | resultados maduracion
+- **Gasto**: lo que la empresa compra o usa para funcionar, se pague ya o no. **Pago**: cuando sale el dinero.
+- **Ingreso**: lo que vende, se cobre ya o no. **Cobro**: cuando entra el dinero.
+- **Coste**: la parte del gasto que se ha usado para producir. Compras 100 kg de harina: es un gasto. Usas 60 en el pan: ese es el coste.
+Ejemplo: vendes 500 € en marzo y te pagan en mayo. El **ingreso** es de marzo; el **cobro**, de mayo. Por eso una empresa con beneficio puede quedarse sin dinero.
+? qué es el periodo medio de maduración ; estructura de la cuenta de resultados
+# como se interpreta la tir; interpretar la tir; que significa la tir; cuando conviene una inversion segun la tir; criterio de la tir; como se interpreta el van; interpretar el van; criterio del van; como se interpreta el van y la tir | inversion
+| | VAN | TIR |
+| Qué dice | Cuántos euros de hoy se ganan | Qué rentabilidad da, en % al año |
+| Conviene si | Es mayor que 0 | Es mayor que el coste del dinero, $k$ |
+| Da igual si | Es 0 | Es igual a $k$ |
+| No conviene si | Es menor que 0 | Es menor que $k$ |
+Con un solo proyecto dicen lo mismo. Entre dos, pueden no coincidir: el VAN dice cuál deja más dinero.
+? qué es el pay-back ; ventajas e inconvenientes del pay-back
+# absentismo laboral; que es el absentismo laboral; causas del absentismo laboral; rotacion de personal; conflictos laborales | motivacion contratar
+Faltar al trabajo cuando tocaba ir. Hay faltas **justificadas**, como una enfermedad, y **sin justificar**.
+- **Causas**: enfermedad, mal ambiente, trabajo aburrido o sin horario claro, y dificultad para cuidar de la familia.
+- **Consecuencias**: baja la productividad, hay retrasos y los demás se cargan.
+- **Qué hacer**: mejorar el puesto, dar flexibilidad, escuchar y reconocer el trabajo.
+? teoría de Herzberg ; qué es la productividad
+# diferencia entre erte y ere; diferencia entre ere y erte; que es un ere; que es un ere y un erte; expediente de regulacion de empleo; despido colectivo | contratar
+| | ERTE | ERE, despido colectivo |
+| Qué pasa | Se para el contrato o se recorta la jornada | Se acaba el contrato |
+| Cuánto | Un tiempo | Para siempre |
+| ¿Vuelve al puesto? | Sí | No |
+| Qué cobra | La prestación por desempleo | Indemnización, al menos 20 días por año con un máximo de 12 meses, y paro |
+| Causas | Económicas, técnicas, organizativas, de producción o fuerza mayor | Económicas, técnicas, organizativas, de producción o fuerza mayor |
+? tipos de despido ; tipos de contratos
+# ventajas e inconvenientes de la globalizacion; ventajas de la globalizacion; inconvenientes de la globalizacion; que es la globalizacion en economia; efectos de la globalizacion; consecuencias de la globalizacion | crecer-investigar entorno-innovacion
+| A favor | En contra |
+| Más clientes: se vende en todo el mundo | Más competencia, también de quien paga muy poco |
+| Materiales y piezas más baratos | Si se corta un envío, se para la fábrica |
+| Más variedad y mejores precios para quien compra | Fábricas que se marchan y empleo que se pierde |
+| Las ideas y la tecnología viajan deprisa | Productos iguales en todas partes y más transporte que contamina |
+? qué es una multinacional ; ventajas e inconvenientes de externalizar
+# ventajas e inconvenientes del teletrabajo; ventajas del teletrabajo; inconvenientes del teletrabajo; teletrabajo | contratar direccion-organizacion
+| A favor | En contra |
+| Sin desplazamientos y con horario más flexible | Cuesta separar el trabajo de la vida |
+| La empresa necesita menos oficina | Menos trato con los compañeros |
+| Se puede contratar a gente de cualquier sitio | Hace falta cuidar la seguridad de los datos |
+| Menos tráfico y contaminación | No todos los trabajos se pueden hacer así |
+En España lo regula una ley de 2021: es voluntario y se firma un acuerdo.
+? tipos de contratos ; qué motiva a una persona
+# ventajas e inconvenientes de una cooperativa; ventajas de una cooperativa; inconvenientes de una cooperativa; que ventajas tiene una cooperativa; ventajas de las cooperativas; ventajas e inconvenientes de las cooperativas | formas-juridicas
+| A favor | En contra |
+| Una persona, un voto: se decide entre todos | Decidir entre muchos es más lento |
+| Quien trabaja reparte el beneficio | Una parte tiene que guardarse por ley en fondos |
+| Se responde solo con lo aportado | Le cuesta más conseguir dinero de fuera |
+| Paga menos impuestos | Quien pone más dinero no manda más, y eso frena a inversores |
+? diferencia entre sociedad anónima y limitada ; ventajas de la sociedad limitada
+# ventajas e inconvenientes de la division del trabajo; ventajas de la division del trabajo; division del trabajo; especializacion del trabajo; ventajas de la especializacion; inconvenientes de la division del trabajo | empresa-entorno motivacion
+Cada persona hace solo una parte de la tarea. Adam Smith lo contó con una fábrica de alfileres: repartiendo los pasos salían miles más al día.
+- **A favor**: más rapidez, menos tiempo perdido al cambiar de tarea y máquinas para cada paso.
+- **En contra**: aburre y cansa, se pierde la visión de conjunto, y si falla una persona se para todo.
+Contra el aburrimiento se rota de puesto o se dan más tareas y más decisiones.
+? qué dice Taylor ; qué motiva a una persona
+# que es una start up; que es una startup; startup; start up; empresa emergente; que es una empresa emergente; diferencia entre startup y empresa tradicional | validar modelo-negocio
+Una empresa nueva que busca un negocio que pueda **crecer muy deprisa** sin que sus costes crezcan igual. Suele apoyarse en la tecnología.
+- **Empieza probando**: un producto mínimo, se mide qué pasa y se cambia.
+- **Se financia** con inversores que esperan ganar cuando crezca: *business angels* y capital riesgo.
+- **Mucho riesgo**: la mayoría cierra.
+Una peluquería nueva es una empresa, pero no una *start-up*: para atender al doble de gente necesita el doble de sillas.
+? qué es un producto mínimo viable ; qué es el capital riesgo
 # activo corriente menor que el pasivo corriente; activo corriente es menor que el pasivo corriente; pasivo corriente mayor que el activo corriente; fondo de maniobra negativo; que pasa si el fondo de maniobra es negativo; suspension de pagos; diferencia entre suspension de pagos y quiebra; suspension de pagos y quiebra; como se arregla un fondo de maniobra negativo; desequilibrio financiero | liquidez
 Si el activo corriente es menor que el pasivo corriente, el **fondo de maniobra es negativo**: lo que la empresa cobrará pronto no llega para lo que debe pagar pronto. Corre riesgo de **suspensión de pagos** (hoy, concurso de acreedores).
 | Situación | Cómo se ve |
@@ -4010,6 +4381,29 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# como se traduce un ablativo absoluto; traducir un ablativo absoluto; como se traduce el ablativo absoluto; como reconocer un ablativo absoluto; ablativo absoluto en latin | infinitivo-participio
+1. **Reconócelo**: un nombre y un participio en ablativo, entre comas y sin preposición: *urbe capta*.
+2. **Comprueba que va suelto**: ese nombre no es ni el sujeto ni otro complemento de la principal.
+3. **Tradúcelo tal cual**: «tomada la ciudad».
+4. **Si queda raro, pásalo a una oración**: «cuando tomaron la ciudad», «después de tomar la ciudad», «como habían tomado la ciudad».
+- Con participio de **perfecto**, pasó antes. Con el de **presente**, a la vez: *Caesare regnante*, «mientras reinaba César».
+- A veces no hay participio, porque el verbo *sum* no lo tiene: *Cicerone consule*, «siendo cónsul Cicerón».
+? participios en latín ; diferencia entre gerundio y gerundivo en latín
+# preposicion in en latin; que casos rige la preposicion in; que caso rige in; in con acusativo; in con ablativo; in con acusativo y ablativo; diferencia entre in con acusativo y con ablativo; con que caso va la preposicion in | nexos-latinos sintaxis-latin
+Dos, y cambia lo que significa:
+- **In + acusativo**: hacia dónde, con movimiento. *In urbem venit*, «viene a la ciudad». También «contra».
+- **In + ablativo**: dónde, sin moverse. *In urbe est*, «está en la ciudad».
+Con **sub** pasa lo mismo.
+? preposiciones en latín ; complementos de lugar en latín
+# diferencia entre gerundio y gerundivo; diferencia entre gerundio y gerundivo en latin; gerundio y gerundivo; gerundio en latin; gerundio latino; gerundivo en latin | subjuntivo-latino
+| | Gerundio | Gerundivo |
+| Qué es | Un **nombre** sacado del verbo | Un **adjetivo** sacado del verbo |
+| Voz | Activa | Pasiva |
+| Casos | Solo genitivo, dativo, acusativo y ablativo del singular | Todos, y concuerda con su nombre |
+| Ejemplo | *ars amandi*, «el arte de amar» | *amandus, -a, -um*, «que debe ser amado» |
+| Con *sum* | No | Obligación: *Carthago delenda est* |
+*Ad* + acusativo indica para qué, con los dos: *ad pugnandum*, «para luchar».
+? cómo se traduce un ablativo absoluto ; participios en latín
 # tabla de declinaciones; declinaciones latinas; declinaciones en latin; las cinco declinaciones; declinaciones del latin; primera declinacion; segunda declinacion; tercera declinacion; cuarta declinacion; quinta declinacion | declinaciones segunda-cuarta tercera-latina
 | | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
 | Nominativo | -a | -us, -er | -um | varía | -us | -es |
@@ -4361,6 +4755,21 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# cuando se usa have been; have been; diferencia entre have been y have gone; have been o have gone; have been y was; diferencia entre have been y was; como se usa have been | tenses
+- **He estado** o **llevo**, hasta ahora: *I have been here for two hours*.
+- **Have been + -ing**, algo que empezó antes y sigue: *I have been studying since nine*.
+- **Have been + participio**, pasiva: *Three houses have been sold*.
+- **Have been to**: has ido y has vuelto. *I have been to Rome*. **Have gone to**: te has ido y sigues allí. *She has gone to Rome*.
+Si dices cuándo pasó, va en pasado: *I was in Rome in 2024*.
+? diferencia entre since y for ; diferencia entre present perfect y past simple
+# como paso a estilo indirecto; como se pasa a estilo indirecto; pasar a estilo indirecto; pasar una frase a estilo indirecto; estilo indirecto; como se hace el estilo indirecto; como se hace el reported speech | reported-speech
+1. **El verbo da un paso atrás**: *is* → *was*, *has done* → *had done*, *did* → *had done*, *will* → *would*, *can* → *could*.
+2. **Cambian las personas**: *I* → *he* o *she*; *my* → *his* o *her*.
+3. **Y el tiempo y el lugar**: *today* → *that day*, *tomorrow* → *the next day*, *yesterday* → *the day before*, *here* → *there*.
+- **Afirmación**: *She said (that) she was tired*.
+- **Pregunta**: sin *do* y en orden normal. *He asked where I lived*. Si es de sí o no, con *if*: *She asked if I was ready*.
+- **Orden**: *to* + verbo. *He told me to sit down*. Negativa, *not to*: *He told me not to shout*.
+? diferencia entre say y tell ; cómo se hace la pasiva en inglés
 # condicionales en ingles; tabla de condicionales; tipos de condicionales; conditionals; condicionales ingles; first second third conditional | conditionals-passive unless-wish
 | Tipo | Forma | Para |
 | Zero | If + presente, presente | Lo que siempre pasa: *If you heat ice, it melts* |
@@ -4656,6 +5065,55 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# como se comenta un cuadro; como comentar un cuadro; comentario de un cuadro; comentar una pintura; como se comenta una pintura; pasos para comentar un cuadro; como se comenta un cuadro en el examen | comentar-obra vocabulario-imagen
+1. **Qué es**: título, autor, fecha, estilo y técnica, si es óleo, fresco o temple.
+2. **Qué se ve**: figuras, lugar y qué está pasando. Sin interpretar todavía.
+3. **Cómo está hecho**: composición, luz, color, dibujo o mancha, y cómo consigue la profundidad.
+4. **Qué quiere decir**: tema, símbolos y quién lo encargó.
+5. **Por qué importa**: qué tiene de su época y qué cambia.
+Si no reconoces el cuadro, di el estilo y por qué: «la luz de un lado y el fondo negro apuntan al Barroco».
+? cómo se comenta una escultura ; cómo se comenta un edificio
+# como se comenta una escultura; comentar una escultura; comentario de una escultura; como comentar una escultura; pasos para comentar una escultura | comentar-obra palabras-mirar
+1. **Qué es**: título, autor, fecha y estilo.
+2. **De qué**: mármol, bronce, madera policromada; bulto redondo o relieve.
+3. **Cómo está hecha**: postura, movimiento, peso del cuerpo, ropa, cara, luz y sombra, y si está pensada para verse de frente o alrededor.
+4. **Qué quiere decir**: tema, quién la encargó y dónde estaba.
+5. **Por qué importa**: qué tiene de su época y qué cambia.
+? cómo se comenta un cuadro ; qué es el contrapposto
+# como se comenta un edificio; comentar un edificio; comentario de un edificio; como se comenta una obra de arquitectura; comentar una obra de arquitectura; como comentar una obra arquitectonica; comentario de arquitectura; como se comenta una iglesia; comentar una catedral | comentar-obra vocabulario-arte
+1. **Qué es**: nombre, lugar, fecha, estilo y para qué servía.
+2. **Planta**: de cruz latina, basilical, central… Cuántas naves y cómo es la cabecera.
+3. **Qué sujeta el edificio**: muros, columnas o pilares, tipo de arco y tipo de bóveda o cubierta.
+4. **Por fuera y por dentro**: materiales, fachada, ventanas, luz y adornos.
+5. **Qué quiere decir y por qué importa**: quién lo encargó, qué mensaje da y qué tiene de su época.
+? cómo saber si una iglesia es románica o gótica ; cómo se comenta un cuadro
+# diferencia entre arco de herradura y arco apuntado; diferencia entre arco de herradura y apuntado; diferencia entre arco de medio punto y arco apuntado; arcos en arquitectura; arco de herradura; diferencia entre arco de medio punto y de herradura | vocabulario-arte al-andalus-arte
+| Arco | Forma | Dónde |
+| **De medio punto** | Media circunferencia | Roma, Románico, Renacimiento |
+| **De herradura** | Más de media circunferencia: se cierra por abajo | Visigodos y al-Ándalus: mezquita de Córdoba |
+| **Apuntado** | Dos trozos de círculo que acaban en punta | Gótico |
+| **Lobulado** | Varios lóbulos seguidos | Al-Ándalus |
+| **Adintelado** | Recto, hecho con dovelas | Desde Roma |
+El apuntado empuja menos hacia los lados: por eso el Gótico sube tanto.
+? cómo saber si una iglesia es románica o gótica ; tipos de bóvedas
+# torre de pisa; por que se inclina la torre de pisa; por que esta inclinada la torre de pisa; por que esta torcida la torre de pisa | romanico
+El suelo es de arena y arcilla blandas, y cede más por un lado. Empezó a torcerse mientras la construían, desde 1173, cuando iban por el tercer piso. Es el campanario de la catedral de Pisa y es **románica**: fíjate en sus filas de arcos de medio punto.
+Entre 1990 y 2001 sacaron tierra del lado contrario y la dejaron algo más derecha y segura.
+? cómo saber si una iglesia es románica o gótica
+# quien mando construir el escorial; quien encargo el escorial; por que se construyo el escorial; monasterio de el escorial; el escorial; quien construyo el escorial; quien hizo el escorial | arquitectura-clave
+Lo mandó construir **Felipe II**, para recordar la victoria de San Quintín y enterrar a su padre, Carlos I. Lo empezó **Juan Bautista de Toledo** en 1563 y lo acabó **Juan de Herrera** en 1584.
+- **Todo en uno**: palacio, monasterio, iglesia, biblioteca y panteón.
+- **Planta** en parrilla, con torres en las esquinas y la iglesia en el centro.
+- **Estilo herreriano**: granito, pizarra, líneas rectas y casi ningún adorno.
+? cómo se comenta un edificio ; política de Felipe II
+# por que no hay mujeres en la historia del arte; por que las mujeres no aparecen en la historia del arte; por que mujeres no aparecen en la historia del arte; por que hay pocas mujeres artistas; mujeres en la historia del arte; mujeres artistas; por que no se conocen mujeres artistas | mujeres-arte escultoras-impresionistas mirada
+Las hubo, pero lo tuvieron mucho más difícil:
+- **Formación**: casi ninguna academia las admitía ni les dejaba dibujar desnudos, y sin eso no se podían pintar los grandes temas.
+- **Oficio**: muchas aprendieron porque su padre era pintor, como Artemisia Gentileschi.
+- **Firma**: varias obras se atribuyeron a su padre, a su marido o a su maestro.
+- **Los libros**: durante siglos casi no las citaron, y sus cuadros acabaron en los almacenes.
+Para citar: **Sofonisba Anguissola**, **Artemisia Gentileschi**, **Clara Peeters**, **Luisa Roldán**, **Camille Claudel** y **Frida Kahlo**.
+? quién fue Artemisia Gentileschi ; quién fue Sofonisba Anguissola
 # las meninas analisis; autor de las meninas y significado; significado de las meninas; autor de las meninas; analisis de las meninas; comentario de las meninas; comentar las meninas; las meninas; que se ve en las meninas; las meninas de velazquez | velazquez
 **Diego Velázquez, 1656**, óleo sobre lienzo, Museo del Prado. Barroco español.
 - **Qué se ve**: la infanta Margarita y sus damas en un cuarto del palacio. Velázquez pinta un lienzo del que solo vemos el revés, y un espejo refleja a los reyes.
@@ -5068,6 +5526,22 @@ Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una 
 ? características del Románico ; cómo distinguir Románico y Gótico
 
 @ musica
+# diferencia entre fuga y canon; diferencia entre canon y fuga; que es una fuga y en que se diferencia de un canon; que es un canon y en que se diferencia de una fuga | barroco-clasicismo
+| | Canon | Fuga |
+| Qué se repite | La melodía entera, igual | Un tema corto, el **sujeto** |
+| Cómo entran las voces | La misma, un poco después | Cada una en otro tono: la segunda, una quinta más arriba o una cuarta más abajo |
+| Entre medias | Nada: imitación seguida | **Episodios** libres, y el tema vuelve |
+| Ejemplo | *Frère Jacques* | *El arte de la fuga*, de Bach |
+? características de la música barroca ; características de Bach
+# diferencia entre barroco y clasicismo musical; diferencia entre la musica barroca y la clasica; como distinguir barroco de clasicismo; como distingo barroco de clasicismo; como distingo barroco de clasicismo al escuchar; diferencia entre barroco y clasicismo en musica; como reconocer una obra barroca; como reconocer una obra del clasicismo; como distinguir barroco y clasicismo al escuchar | barroco-clasicismo clasicismo-musical
+| Escucha | Barroco | Clasicismo |
+| El teclado | **Clavecín** que suena casi siempre debajo | **Piano**, o ningún teclado |
+| La melodía | Larga, que no para, o varias a la vez | Una clara, en frases cortas de pregunta y respuesta |
+| El pulso | Seguido, como un motor | Con pausas y cambios |
+| El volumen | Cambia de golpe, por bloques | Crece y baja poco a poco |
+| La orquesta | Sobre todo cuerda | Cuerda con parejas de viento: ya hay clarinetes |
+| Autores | Bach, Vivaldi, Haendel | Haydn, Mozart, primer Beethoven |
+? características de la música barroca ; características de la música del Clasicismo
 # etapas de la historia de la musica; periodos de la musica; historia de la musica en orden; epocas de la musica; estilos musicales en orden | historia-musica
 | Época | Años, más o menos | Se reconoce por | Nombres |
 | Edad Media | Hasta 1450 | Gregoriano, primera polifonía | Hildegarda, Machaut |
@@ -5750,6 +6224,13 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# como se forma una estalactita; como se forman las estalactitas; diferencia entre estalactita y estalagmita; estalactitas y estalagmitas; como se forma una cueva; como se forman las cuevas | karst
+1. El agua de lluvia toma $\mathrm{CO_2}$ del aire y del suelo, y se vuelve algo ácida.
+2. Entra por las grietas de la **caliza** y la disuelve: se abre la cueva.
+3. Una gota asoma en el techo, pierde $\mathrm{CO_2}$ y deja un poco de calcita.
+4. Gota a gota crece la **estalactita**, que cuelga del techo. Donde cae, sube la **estalagmita**. Si se juntan, forman una **columna**.
+Crecen muy despacio: a menudo, menos de un milímetro al año.
+? qué es una dolina ; formas del karst
 # porosidad y permeabilidad; diferencia entre porosidad y permeabilidad; diferencia entre poroso y permeable; una roca porosa es permeable; que es la permeabilidad de una roca | acuiferos
 **Porosidad**: cuántos huecos tiene la roca, en tanto por ciento de su volumen. **Permeabilidad**: si el agua puede pasar de un hueco a otro.
 | Roca | Porosa | Permeable |
@@ -5977,6 +6458,24 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# por que se usa aire comprimido en los frenos de los camiones; por que el aire comprimido se usa en los frenos de camiones; frenos de aire comprimido; como funcionan los frenos de un camion; frenos neumaticos | neumatica
+- **Fuerza de sobra**: el motor mueve un compresor que llena unos depósitos. El pie solo abre la válvula; empuja el aire.
+- **El remolque se engancha rápido**: basta unir unas mangueras. Con aceite habría que llenar y vaciar el circuito.
+- **Una fuga pequeña no lo vacía**: el compresor repone el aire, que es gratis.
+- **Si se pierde la presión, frena**: unos muelles aprietan el freno de estacionamiento, y solo el aire los suelta.
+? ventajas e inconvenientes de la neumática ; diferencia entre neumática e hidráulica
+# para que sirve un rele; que es un rele; como funciona un rele; rele; reles | automaticos control-digital
+Un **interruptor que se mueve con electricidad**. Por una bobina pasa una corriente pequeña, se vuelve un imán y atrae una pieza que cierra o abre otro circuito, por el que puede pasar una corriente grande.
+Así un botón o un microcontrolador encienden un motor sin tocar su corriente.
+? qué es un actuador ; diferencia entre lazo abierto y lazo cerrado
+# diferencia entre motor de dos y cuatro tiempos; diferencia entre motor de dos tiempos y de cuatro tiempos; motor de dos tiempos; motor de 2 tiempos; diferencia entre motor de 2 y 4 tiempos; diferencia entre 2 tiempos y 4 tiempos; como funciona un motor de dos tiempos; ventajas e inconvenientes del motor de dos tiempos | termicas
+| | Dos tiempos | Cuatro tiempos |
+| Una explosión cada | 1 vuelta del cigüeñal | 2 vueltas del cigüeñal |
+| Entra y sale el gas por | Lumbreras, agujeros que tapa el pistón | Válvulas |
+| Engrase | Aceite mezclado con la gasolina | Aceite aparte, en el cárter |
+| A favor | Ligero, sencillo y con más potencia para su tamaño | Gasta y contamina menos, y dura más |
+| Ejemplo | Motosierra, ciclomotor antiguo | Casi todos los coches |
+? cómo funciona un motor de cuatro tiempos ; tipos de motores térmicos
 # dilatacion termica; dilatacion lineal; alargamiento termico; formula de la dilatacion; coeficiente de dilatacion | materiales
 Al calentarse, un material se estira: $\Delta L=\alpha\,L_0\,\Delta T$.
 - $\alpha$ es el coeficiente de dilatación lineal, en 1/°C. El del acero es de unos $12\cdot10^{-6}$; el del aluminio, casi el doble.
@@ -6077,7 +6576,7 @@ Los aceros **aleados** llevan otros metales. El **inoxidable** tiene al menos un
 **Resonancia**: cuando $X_L=X_C$. Entonces $Z=R$, la corriente es la mayor posible y $f_0=\dfrac{1}{2\pi\sqrt{LC}}$.
 ? factor de potencia ; qué es la impedancia
 
-# como se simplifica por karnaugh; mapa de karnaugh; karnaugh; simplificar una funcion logica con karnaugh; simplificar por karnaugh; pasos para hacer un karnaugh | karnaugh
+# como se simplifica por karnaugh; como se simplifica una funcion con karnaugh; simplificar una funcion con karnaugh; mapa de karnaugh; karnaugh; simplificar una funcion logica con karnaugh; simplificar por karnaugh; pasos para hacer un karnaugh | karnaugh
 1. Haz la tabla de verdad y marca las filas que valen 1.
 2. Pasa los unos al mapa. Las filas y columnas van en orden 00, 01, 11, 10.
 3. Agrupa unos vecinos de 1, 2, 4, 8 o 16. Los grupos, cuanto más grandes, mejor.
@@ -6113,6 +6612,25 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# tipos de triangulos; clases de triangulos; clasificacion de los triangulos; triangulos segun sus lados; triangulos segun sus angulos; puntos notables de un triangulo; baricentro ortocentro incentro y circuncentro; diferencia entre baricentro ortocentro incentro y circuncentro | tangencias
+| Por sus lados | Por sus ángulos |
+| **Equilátero**: tres iguales | **Acutángulo**: los tres agudos |
+| **Isósceles**: dos iguales | **Rectángulo**: uno recto |
+| **Escaleno**: ninguno igual | **Obtusángulo**: uno obtuso |
+Sus **puntos notables**:
+- **Circuncentro**: cortan las mediatrices. Centro de la circunferencia que pasa por los tres vértices.
+- **Incentro**: cortan las bisectrices. Centro de la que toca los tres lados.
+- **Baricentro**: cortan las medianas. Es el centro de gravedad.
+- **Ortocentro**: cortan las alturas.
+? cómo se dibuja una elipse ; qué es la potencia
+# como hacer una perspectiva isometrica; como se hace una isometrica; como dibujar en isometrica; como dibujar una pieza en isometrica; pasos para dibujar una isometrica; como se dibuja una perspectiva isometrica | pieza-isometrica axonometrico
+1. Dibuja los tres ejes a 120°: uno vertical y los otros dos a 30° de la horizontal.
+2. Dibuja la caja que envuelve la pieza, midiendo largo, ancho y alto sobre los ejes.
+3. Quita los trozos que faltan. Cada medida, sobre un eje o en paralelo a él.
+4. Una línea inclinada no se mide: marca sus dos extremos y únelos.
+5. Un círculo se ve como una elipse: hazla dentro de su cuadrado.
+6. Si piden **coeficiente de reducción**, multiplica cada medida por 0,816. Repasa lo que se ve y deja a trazos lo oculto, si lo piden.
+? coeficiente de reducción de la isométrica ; diferencia entre isométrica y caballera
 # tipos de tangencias; casos de tangencias; circunferencias tangentes; problemas de tangencias; como se resuelve una tangencia | tangencias potencia
 Dos reglas lo resuelven casi todo:
 1. Recta y circunferencia tangentes: el radio al punto de tangencia es **perpendicular** a la recta.

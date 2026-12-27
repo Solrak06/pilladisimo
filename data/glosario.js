@@ -76,6 +76,7 @@ interfijo | morfologia | Pieza sin significado que une la raíz y el sufijo: la 
 determinante | morfologia | Palabra que va delante del nombre y lo concreta: «esta», «mi», «algunos», «tres».
 pronombre | morfologia | Palabra que ocupa el sitio de un nombre: «ella», «eso», «alguien», «quien».
 locución | morfologia | Grupo de palabras que funciona como una sola: «a pesar de», «echar de menos», «de repente».
+sinalefa; sinalefas | generacion-27 | La vocal del final de una palabra y la del principio de la siguiente se cuentan como **una sola sílaba**: «la_aurora» son tres. Se usa al medir versos.
 perífrasis verbal | sintaxis | Dos o más verbos que forman un solo núcleo: «tengo que irme», «voy a leer», «sigue lloviendo».
 sujeto | sintaxis | Lo que concuerda con el verbo en número y persona. Prueba: cambia el número del verbo y mira qué cambia con él.
 complemento directo; cd | sintaxis | Lo que se puede cambiar por «lo, la, los, las» y pasa a sujeto en la pasiva: «Leí **el libro**», «Lo leí».
@@ -735,7 +736,7 @@ sapere aude; minoría de edad | ilustracion-feminismo | «Atrévete a saber»: e
 materialismo histórico | marx | La teoría de Marx: la manera de producir explica la política, el derecho y las ideas de cada época.
 infraestructura y superestructura; superestructura; infraestructura | marx | La infraestructura es la base económica; la superestructura, el derecho, la política, la religión y las ideas que se levantan sobre ella.
 plusvalía | marx | La parte del valor que crea el trabajador y no le pagan. Se la queda el dueño de los medios de producción.
-alienación; alienación en Marx; alienación del trabajador; trabajo alienado | marx | En Marx, que el trabajador no se reconozca en lo que hace: ni el producto, ni la tarea, ni los demás son suyos.
+alienación | marx | En Marx, que el trabajador no se reconozca en lo que hace: ni el producto, ni la tarea, ni los demás son suyos.
 lucha de clases | marx | El enfrentamiento entre quienes tienen los medios de producción y quienes solo tienen su trabajo. Para Marx, mueve la historia.
 ideología | ideologia | En Marx, las ideas que hacen parecer natural un orden que favorece a la clase dominante.
 apolíneo y dionisíaco; apolíneo; dionisíaco | nietzsche | Los dos impulsos de la tragedia griega para Nietzsche: orden y medida, frente a embriaguez y vida.
