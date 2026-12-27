@@ -3979,7 +3979,8 @@ $\mathrm{pH}=-\log[\mathrm{H_3O^+}]$, $\mathrm{pOH}=-\log[\mathrm{OH^-}]$ y, a 2
 | Ácido débil y base fuerte | Básica | Acetato de sodio |
 | Ácido fuerte y base débil | Ácida | Cloruro de amonio |
 | Los dos débiles | Depende de $K_a$ y $K_b$ | Acetato de amonio |
-# relacion entre kp y kc; kp y kc; formula de kp | equilibrio
+# relacion entre kp y kc; kp y kc; kc y kp; formula de kp; diferencia entre kc y kp; diferencia entre kp y kc | equilibrio
+$K_c$ se calcula con **concentraciones** (mol/L); $K_p$, con las **presiones parciales** de los gases.
 $K_p=K_c\,(RT)^{\Delta n}$, donde $\Delta n$ son los moles de gas de los productos menos los de los reactivos. Con $R=0,082$ si las presiones van en atmósferas.
 # espontaneidad de una reaccion; energia libre de gibbs formula; energia de gibbs | espontaneidad
 $\Delta G=\Delta H-T\,\Delta S$. Si es negativa, la reacción es espontánea.
