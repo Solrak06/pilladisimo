@@ -304,8 +304,10 @@
     if (!viaja) return pinta(); z0.style.viewTransitionName = 'pieza'; document.startViewTransition(pinta);
   }
   // el panel «Preguntar» llega al pulsarlo o en el primer rato libre, y entonces se le dice dónde estamos
+  // en un ordenador o con wifi se trae además, en un rato libre, todo lo que necesita para contestar (3,5 MB); con datos móviles, solo al abrirlo
+  const holgada = () => { const c = navigator.connection || {}; return !c.saveData && !(c.downlink < 4) && (c.type ? /wifi|ethernet/.test(c.type) : matchMedia('(pointer:fine)').matches); };
   let ctx = ['', ''], as = null; const asiste = () => as || (as = cargar('asistente').then(() => { ASIS.contexto(...ctx); return ASIS; }).catch(e => { as = null; throw e; })), fab = $('#fab'); fab.onclick = () => asiste().then(() => fab.click()).catch(() => { });
-  addEventListener('load', () => { if (!(navigator.connection || {}).saveData) setTimeout(() => (window.requestIdleCallback || setTimeout)(() => aCubierto().then(() => cargar('estudio', 'resueltos', 'ideas')).then(asiste).catch(() => { })), 2500); });
+  addEventListener('load', () => { if (!(navigator.connection || {}).saveData) setTimeout(() => (window.requestIdleCallback || setTimeout)(() => aCubierto().then(() => cargar('estudio', 'resueltos', 'ideas')).then(asiste).then(() => holgada() && setTimeout(() => (window.requestIdleCallback || setTimeout)(() => ASIS.despacio().catch(() => { })), 12000)).catch(() => { })), 2500); });
   let sale = null; document.addEventListener('click', e => { const l = e.target.closest('.estante a, .hoy .tx .btn'); sale = l ? $('.pz', l.closest('.hoy') ? en('.gr') : l) : null; });
   document.addEventListener('click', e => { if (e.target.closest('.salta')) { e.preventDefault(); app.focus(); } else if (e.target.closest('[data-recarga]')) location.reload(); });
   document.addEventListener('click', e => { const f = e.target.closest('[data-fallo]'); if (f) f.href = f.dataset.fallo + encodeURIComponent(`Página: ${location.href}\n\nQué falla:\n`); }); // el aviso lleva ya la página

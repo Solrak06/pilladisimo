@@ -51,7 +51,8 @@
   const ejer = m => CON_EJER[m] === undefined ? [] : ['js/ejercicios.js', ...(CON_EJER[m] ? [m === 'mates' ? 'js/ejercicios/gen-mates.js' : 'js/ejercicios/gen.js'] : []), ...(m === 'quimica' ? ['js/organica.js'] : []), `js/ejercicios/${m}.js`]; // 'ej-<materia>': los ejercicios del final de cada lección
   const archivos = (...g) => g.flatMap(x => x.startsWith('lec:') ? lec(x) : x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : x.startsWith('form-') ? (FORM[x.slice(5)] ? [...GRUPOS.formulario, `data/formulas/${FORM[x.slice(5)]}.js`] : []) : x.startsWith('pau-') ? [`data/pau/${x.slice(4)}.js`] : x.startsWith('glosa-') ? ['js/glosa.js', `data/glosa/${esMates(x.slice(6)) ? 'mates' : x.slice(6)}.js`] : x.startsWith('cur-') ? [`data/curiosidades/${esMates(x.slice(4)) ? 'mates' : x.slice(4)}.js`] : x.startsWith('formex-') ? (/^(mat|cs|fisica|quimica|tecnologia|empresa)$/.test(x.slice(7)) ? [`data/formulas/examenes/${x.slice(7)}.js`] : []) : x.startsWith('ej-') ? ejer(esMates(x.slice(3)) ? 'mates' : x.slice(3)) : x.startsWith('temas-') ? (INDICE[x.slice(6)] ? [`js/temas/${x.slice(6)}.js`] : []) : GRUPOS[x]);
   // si un archivo no llega (un túnel, un cambio de red) se pide otra vez, y con él los que se quedaron a medias por faltarles ese
-  const cargar = async (...g) => { const L = archivos(...g), R = await Promise.allSettled(L.map(x => script(x))); if (R.every(r => r.status === 'fulfilled')) return; await new Promise(r => setTimeout(r, 700)); for (const x of L) await script(x, 1); };
+  const llegados = new Set(), porte = (...g) => { const L = archivos(...g); return L.filter(x => llegados.has(x)).length / L.length; }; // qué parte de un grupo ha llegado ya, de 0 a 1
+  const cargar = async (...g) => { const L = archivos(...g), R = await Promise.allSettled(L.map(x => script(x).then(() => { llegados.add(x); }))); if (R.every(r => r.status === 'fulfilled')) return; await new Promise(r => setTimeout(r, 700)); for (const x of L) await script(x, 1); };
 
   /* ---------- temas ---------- */
   const esMates = id => id === 'mat' || id === 'cs';
@@ -102,5 +103,5 @@
 
   const TIC = '<svg class="tic" viewBox="0 0 20 16" aria-hidden="true"><path d="M2,9C5,11 6,13 7,14C9,9 13,4 18,1.5" pathLength="1"/></svg>';
 
-  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, cargar, archivos, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC, nombreForm, conExamen, conFormulas: Object.keys(FORM) };
+  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, cargar, porte, archivos, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC, nombreForm, conExamen, conFormulas: Object.keys(FORM) };
 })();

@@ -1,6 +1,6 @@
 /* Problemas de Matemáticas con sus datos, resueltos con fracciones exactas: rectas y planos, sistemas y rangos con parámetro, determinantes de 2A o A⁻¹,
    funciones a trozos, condiciones sobre a, b y c, Rolle y Bolzano, optimización, programación lineal, Bayes con porcentajes y la normal al revés.
-   MATES.responde(q, n, H) devuelve la respuesta, null si no es de aquí, o false si lo es pero no se sabe hacer: entonces no debe contestar otra cuenta.
+   MATEM.responde(q, n, H) devuelve la respuesta, null si no es de aquí, o false si lo es pero no se sabe hacer: entonces no debe contestar otra cuenta.
    Lo usa js/cuentas.js. La prueba está en pruebas/mates.mjs. */
 (function (raiz) {
   'use strict';
@@ -346,5 +346,5 @@
     C = H.CALC; T = H.T; E = H.es; const n = liso(s); if (s.length > 600) return null;
     for (const f of [geometria, algebra, analisis, lineal2, azar, esfera]) { try { const r = f(s, n, H); if (r && /λ/.test(s) && f === algebra) r.h = r.h.replace(/\\lambda/g, 't').replace(/(?<![a-zA-Z])(?<!(?<!\\)\\)m(?![a-zA-Z])/g, '\\lambda '); if (r || r === false) return r; } catch (e) { if (raiz.CUENTAS_AVISA) raiz.CUENTAS_AVISA(s, e); } } return null;
   }
-  const API = { responde, objetos: (s, H) => { C = H.CALC; T = H.T; E = H.es; return objetos(s); } }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.MATES = API;
+  const API = { responde, objetos: (s, H) => { C = H.CALC; T = H.T; E = H.es; return objetos(s); } }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.MATEM = API;
 })(typeof window !== 'undefined' ? window : globalThis);

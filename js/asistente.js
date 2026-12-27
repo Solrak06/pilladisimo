@@ -8,7 +8,9 @@
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
 
   sel.innerHTML = `<option value="">Todas</option>${MATERIAS.map(x => `<option value="${x.id}">${esc(x.corto)}</option>`).join('')}`; sel.onchange = () => { m = sel.value; t = ''; ult = null; if (!hist.length) saluda(); };
-  const prepara = () => listo || (listo = cargar('estudio', 'resueltos', 'temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas', ...new Set(N.conFormulas.map(x => 'form-' + (x === 'cs' ? 'mat' : x))), 'pide').catch(e => { listo = null; throw e; }));
+  const TODO = ['estudio', 'resueltos', 'temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas', ...new Set(N.conFormulas.map(x => 'form-' + (x === 'cs' ? 'mat' : x))), 'pide'], prepara = () => listo || (listo = cargar(...TODO).catch(e => { listo = null; throw e; }));
+  // sin prisa y a trozos: los archivos se ejecutan por orden, y la lección que se abra mientras tanto no puede quedarse a la cola de todos
+  const despacio = async () => { for (const g of TODO.flatMap(g => g === 'temas' ? MATERIAS.filter(x => !esMates(x.id)).map(x => 'temas-' + x.id) : g)) { if (listo) return; await cargar(g); } };
 
   function abre() { caja.hidden = false; fab.hidden = true; if (movil()) resto.forEach(x => { x.inert = true; }); if (!log.children.length) saluda(); if (matchMedia('(pointer:fine)').matches) q.focus(); else $('[data-ac]', caja).focus(); prepara().then(() => { if (!hist.length && !log.dataset.dicho && !$('.hola .sigue', log)) saluda(); return CEREBRO.adelanta(); }).catch(() => { }); }
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
@@ -34,8 +36,8 @@
   async function pregunta(txt) {
     const todo = String(txt).slice(0, 6000); txt = todo.slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length && !$('.yo', log)) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
-    const c0 = ult || {}; let r; try {
-      await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), N.conExamen.includes(mq) ? MATES.datos(mq) : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
+    const c0 = ult || {}; let r; const va = setInterval(() => { const x = N.porte(...TODO); if (x < 1) $('.pensando', el).innerHTML = `Estoy trayendo el temario. Solo hace falta la primera vez.<span aria-hidden="true"> ${Math.floor(x * 100)}&nbsp;%</span>`; }, 700); try {
+      await prepara().finally(() => clearInterval(va)); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), N.conExamen.includes(mq) ? MATES.datos(mq) : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
       // un enunciado de examen pegado: si es uno de los resueltos, se dice cuál
       if (txt.length > 50) try { await cargar('huellas'); const z = await ENUNCIADOS.busca(todo, cargar); if (z) r = ENUNCIADOS.respuesta(z); } catch (e) { console.error(e); }
       const c = ult || { m, t }; r = r || CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, o: c.o, g: c.g, ej: c.ej, h: c.h, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
@@ -108,7 +110,7 @@
   }
 
   window.ASIS = {
-    preguntar: pregunta, md, probar: async () => { const c = new AbortController(), k = setTimeout(() => c.abort(), 60000); try { const r = await llama([{ role: 'user', content: 'Responde solo: vale' }], { signal: c.signal }); if (!r.choices) throw new Error('Ese servicio no responde con el formato de OpenAI.'); } catch (e) { throw e.name === 'AbortError' ? new Error('Ha tardado más de un minuto en responder.') : e; } finally { clearTimeout(k); } },
+    preguntar: pregunta, prepara, despacio, md, probar: async () => { const c = new AbortController(), k = setTimeout(() => c.abort(), 60000); try { const r = await llama([{ role: 'user', content: 'Responde solo: vale' }], { signal: c.signal }); if (!r.choices) throw new Error('Ese servicio no responde con el formato de OpenAI.'); } catch (e) { throw e.name === 'AbortError' ? new Error('Ha tardado más de un minuto en responder.') : e; } finally { clearTimeout(k); } },
     contexto(a, b) { if (movil() && !caja.hidden) cierra(false); if (materia(a)) { m = a; t = b || ''; ult = null; } else t = ''; sel.value = m; if (!hist.length && log.children.length) saluda(); },
   };
 })();
