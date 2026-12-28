@@ -127,7 +127,7 @@
       $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); p.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
     };
     // «¿Dónde va?»: el dibujo que se acaba de ver, con sus rótulos en blanco; se toca el sitio de uno y después el de otro
-    let hue = null; const cierraHue = () => { if (!hue) return; const h = hue; hue = null; if (S) S.cambia = null; D.classList.remove('con-hue'); D.setAttribute('aria-hidden', 'true'); $$('.hn', D).forEach(x => x.remove()); Object.values(h.H).forEach(x => { x.e.style.visibility = ''; }); };
+    let hue = null; const cierraHue = () => { if (!hue) return; const h = hue; hue = null; if (S) S.cambia = null; D.classList.remove('con-hue'); D.setAttribute('aria-hidden', 'true'); $$('.hn', D).forEach(x => x.remove()); Object.values(h.H).forEach(x => { x.e.classList.remove('adivina'); x.e.style.visibility = ''; }); };
     const senala = (g, b) => {
       const [, l, q] = g.toca, T = baraja(q, C.t.length + l.length).slice(0, 2), ya = new Set(); let n = 0, fallos = 0; S.fijo(S.K - 1); D.classList.add('con-hue'); D.removeAttribute('aria-hidden'); hue = { H: JUEGOS.huecos(D, S, l) }; S.cambia = () => { if (!hue) return; $$('.hn', D).forEach(x => x.remove()); S.fijo(S.K - 1); hue.H = JUEGOS.huecos(D, S, l, ya); if (fallos > 1 && hue.H[Q[n]]) hue.H[Q[n]].b.classList.add('aqui'); };
       const Q = T.filter(x => hue.H[x]), sigue = () => { g.g.espera = false; R.t = Math.max(0, g.g.ms - 1500); }; if (!Q.length || Object.keys(hue.H).length < 3) { cierraHue(); b.innerHTML = '<b>Mira el dibujo entero antes de seguir.</b>'; return sigue(); }
@@ -137,7 +137,7 @@
         if (x !== Q[n]) { fallos++; h.classList.add('mal'); setTimeout(() => h.classList.remove('mal'), 700); gesto(pz, 'no', 'triste'); p.textContent = fallos > 1 ? 'Es el que está marcado.' : 'Ahí va otro. Mira qué tiene al lado.'; p.className = 'dice no'; if (fallos > 1) hue.H[Q[n]].b.classList.add('aqui'); return; }
         const de = $('.rot', b).getBoundingClientRect(); ya.add(x); h.remove(); JUEGOS.rotula(hue.H[x].e, de); fallos = 0; n++;
         if (n < Q.length) { gesto(pz, 'asiente', 'abierta'); return pon(); }
-        gesto(pz, 'salta', 'abierta'); l.forEach(y => { if (!ya.has(y) && hue.H[y]) { hue.H[y].b.remove(); hue.H[y].e.style.visibility = ''; } }); b.innerHTML = `<b>${Q.length > 1 ? 'Los dos en su sitio.' : 'En su sitio.'}</b>`; cierraHue(); sigue();
+        gesto(pz, 'salta', 'abierta'); l.forEach(y => { if (!ya.has(y) && hue.H[y]) { hue.H[y].b.remove(); hue.H[y].e.classList.remove('adivina'); hue.H[y].e.style.visibility = ''; } }); b.innerHTML = `<b>${Q.length > 1 ? 'Los dos en su sitio.' : 'En su sitio.'}</b>`; cierraHue(); sigue();
       };
     };
     // el dibujo también se toca: un rótulo lleva a la frase que lo explica, y cualquier otro sitio, a lo siguiente

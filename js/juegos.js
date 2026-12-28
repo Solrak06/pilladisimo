@@ -40,7 +40,7 @@
     l.forEach((x, i) => {
       const e = R.find(r => t(r) === liso(x)) || R.find(r => t(r).startsWith(liso(x))); if (!e) return;
       const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${l.length}`); b.textContent = '?';
-      Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
+      Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.classList.toggle('adivina', !ya.has(x)); /* con una clase: los dibujos que no paran de moverse repintan su visibilidad */ if (!ya.has(x)) S.z.d.append(b);
     });
     // más estrechos si están muy juntos; y si pisan un rótulo que no se pregunta, se encogen o se apartan
     const V = R.filter(r => t(r) && !l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
@@ -58,7 +58,7 @@
   // un toque cerca de un hueco vale por el hueco
   const cercano = (D, e) => { const B = $$('.hn', D), d = b => { const r = b.getBoundingClientRect(); return Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2); }; return e.target.closest('.hn') || B.sort((x, y) => d(x) - d(y)).find(x => d(x) < 46); };
   // el rótulo vuelve a su sitio desde donde estaba r
-  function rotula(e, r) { e.style.visibility = ''; const c = e.getBoundingClientRect(), g = c.width / (e.offsetWidth || 1); anima(e, [{ transform: `translate(${(r.left + r.width / 2 - c.left - c.width / 2) / g}px,${(r.top + r.height / 2 - c.top - c.height / 2) / g}px) scale(1.3)` }, { transform: 'none' }], { duration: 420 }); }
+  function rotula(e, r) { e.classList.remove('adivina'); e.style.visibility = ''; const c = e.getBoundingClientRect(), g = c.width / (e.offsetWidth || 1); anima(e, [{ transform: `translate(${(r.left + r.width / 2 - c.left - c.width / 2) / g}px,${(r.top + r.height / 2 - c.top - c.height / 2) / g}px) scale(1.3)` }, { transform: 'none' }], { duration: 420 }); }
 
   window.JUEGOS = {
     huecos, cercano, rotula,
