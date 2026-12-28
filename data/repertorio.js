@@ -4525,6 +4525,98 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# por que somos distintos a nuestros hermanos; por que los hermanos son distintos; por que los hermanos no son iguales; por que no soy igual que mi hermano; por que los hermanos se parecen pero no son iguales | meiosis herencia
+Porque cada óvulo y cada espermatozoide llevan **una mezcla distinta** de los genes de tus padres.
+- **Sobrecruzamiento**: en la profase I, los cromosomas de cada pareja se intercambian trozos.
+- **Reparto al azar**: en la metafase I, cada pareja se coloca de un lado o del otro. Con 23 parejas salen más de ocho millones de combinaciones ($2^{23}$).
+- **Fecundación al azar**: de todos los gametos, se juntan dos.
+Los **gemelos idénticos** son la excepción: salen de un solo cigoto que se parte.
+? Por qué la meiosis da variabilidad ; Diferencia entre mitosis y meiosis
+# por que hay que vacunarse cada ano de la gripe; por que cada ano hay una vacuna de la gripe distinta; por que la vacuna de la gripe es cada ano; por que cambia el virus de la gripe | vacunas microbiologia
+Porque el virus **cambia**. Copia su ARN con muchos errores, y sus proteínas de fuera, los **antígenos**, van siendo otras. Los anticuerpos del año pasado ya no encajan bien. Cada año se prepara la vacuna con las cepas que más circulan. Además, la protección baja con los meses.
+? Cómo funciona una vacuna ; Diferencia entre virus y bacteria
+# como se clona un gen; clonacion de un gen; clonar un gen; clonacion molecular; pasos para clonar un gen; como se hace una bacteria que fabrica insulina; adn recombinante pasos | biotecnologia
+- **Cortar**: una enzima de restricción corta el gen y también un **plásmido**. Los extremos encajan.
+- **Pegar**: la ligasa los une. Eso es **ADN recombinante**.
+- **Meter** el plásmido en una bacteria: transformación.
+- **Elegir**: el plásmido lleva un gen de resistencia a un antibiótico. Se pone antibiótico y solo viven las que lo tienen.
+- **Cultivar**: cada bacteria copia el gen al dividirse, y fabrica la proteína.
+Así se hace la insulina humana desde los años ochenta.
+? Qué es una enzima de restricción ; Qué es un plásmido
+# cuantos atp da la fermentacion; cuantos atp da la glucosa en la fermentacion; atp de la fermentacion; cuantos atp produce la fermentacion; cuanta energia da la fermentacion | respiracion
+**2 ATP** por glucosa, los de la glucólisis. Lo que viene después, hasta el lactato o el etanol, no da ninguno: sirve para recuperar el $\mathrm{NAD^+}$ y que la glucólisis siga. La respiración con oxígeno da unos 30.
+? Diferencia entre fermentación y respiración
+# de donde sale el oxigeno de la fotosintesis; de donde viene el oxigeno de la fotosintesis; de donde sale el oxigeno que sueltan las plantas; el oxigeno de la fotosintesis viene del agua | fotosintesis
+**Del agua**, no del $\mathrm{CO_2}$. En los tilacoides, con luz, el agua se rompe (fotólisis): sus electrones reponen los que ha perdido la clorofila, sus protones sirven para hacer ATP y el oxígeno sobra.
+$$2\,\mathrm{H_2O}\to 4\,\mathrm{H^+}+4\,e^-+\mathrm{O_2}$$
+? Diferencia entre fase luminosa y fase oscura
+# como se hace un cariotipo; para que sirve un cariotipo; pasos de un cariotipo | ligada-sexo
+- Se cultivan células, casi siempre glóbulos blancos, y se paran en **metafase**, cuando los cromosomas están más cortos y se ven mejor.
+- Se tiñen y se fotografían.
+- Se ordenan **por parejas**, de mayor a menor. Al final, XX o XY.
+Sirve para ver si sobra o falta un cromosoma, como en el síndrome de Down, o si hay un trozo cambiado de sitio. No enseña una mutación de un gen.
+? Qué es una trisomía ; Qué es una mutación genómica
+# cuantos cromosomas tiene una persona con sindrome de down; cuantos cromosomas tiene el sindrome de down; cromosomas del sindrome de down; que es el sindrome de down; sindrome de down | mutaciones-evolucion
+**47**: tres copias del cromosoma 21 en vez de dos. Es una **trisomía**, una mutación genómica. Casi siempre viene de que esa pareja no se separó al formarse el óvulo, y es más frecuente cuanto mayor es la madre.
+? Tipos de mutaciones ; Qué pasa si falla la meiosis
+# que pasa si falla la meiosis; que pasa si la meiosis sale mal; que es la no disyuncion; no disyuncion | mutaciones-evolucion meiosis
+Si una pareja de cromosomas no se separa (**no disyunción**), sale un gameto con uno de más y otro con uno de menos. Tras la fecundación:
+| Caso | Cromosomas | Ejemplo |
+| **Trisomía** | 47 | Síndrome de Down, el 21 |
+| **Trisomía sexual** | 47 | Klinefelter, XXY |
+| **Monosomía** | 45 | Turner, X0 |
+La mayoría de las otras no llegan a nacer.
+? Cuántos cromosomas tiene una persona con síndrome de Down
+# por que la levadura hace subir el pan; por que sube el pan; que hace la levadura en el pan; por que sube la masa del pan; que microbio hace el pan | respiracion bacterias
+La levadura, *Saccharomyces cerevisiae*, **fermenta** el azúcar de la harina y suelta $\mathrm{CO_2}$. Las burbujas quedan atrapadas en la masa y la hinchan. El etanol que también produce se va en el horno. Es la misma fermentación de la cerveza y el vino.
+? Diferencia entre fermentación y respiración
+# que microbio hace el yogur; que bacteria hace el yogur; como se hace el yogur; que bacterias hacen el yogur; fermentacion del yogur | bacterias respiracion
+Dos bacterias: ***Lactobacillus bulgaricus*** y ***Streptococcus thermophilus***. Fermentan el azúcar de la leche, la lactosa, y dan **ácido láctico**. El ácido baja el pH y la proteína de la leche, la caseína, cuaja: por eso espesa y sabe ácido.
+? Tipos de fermentación
+# que organulo hace proteinas; que organulo fabrica proteinas; donde se fabrican las proteinas; que organulo da energia; que organulo hace la fotosintesis; que organulo digiere; que organulo empaqueta; que organulos tienen las plantas y no los animales; que organulo tienen las plantas y no los animales; que hace cada organulo; que organulo fabrica lipidos | celula
+| Trabajo | Orgánulo |
+| Fabricar proteínas | **Ribosomas** |
+| Fabricar lípidos | **Retículo liso** |
+| Acabar y repartir | **Aparato de Golgi** |
+| Dar energía | **Mitocondria** |
+| Hacer la fotosíntesis | **Cloroplasto** |
+| Digerir | **Lisosomas** |
+| Guardar agua | **Vacuola** |
+Solo en plantas: **cloroplastos**, **pared de celulosa** y una **gran vacuola**. Solo en animales: **centriolos**.
+? Diferencia entre célula animal y vegetal ; Tabla de orgánulos
+# que es la osmosis con un ejemplo; ejemplos de osmosis; ejemplo de osmosis; que pasa si meto un globulo rojo en agua pura; que pasa si pones un globulo rojo en agua destilada; que pasa si echo sal a una babosa; por que se muere una babosa con sal; por que se arrugan las celulas en agua salada; turgencia y plasmolisis | biomoleculas membrana
+El agua cruza la membrana **hacia donde hay más soluto**.
+| Medio | Animal | Vegetal |
+| **Hipotónico**, agua pura | Se hincha y revienta | Se hincha: turgencia. La pared la salva |
+| **Isotónico** | Igual | Igual |
+| **Hipertónico**, muy salado | Se arruga | La membrana se separa de la pared: plasmólisis |
+Por eso el suero se pone con sal al 0,9 %, una babosa con sal se seca y la lechuga aliñada se pone mustia.
+? Diferencia entre difusión y ósmosis
+# cuantos puentes de hidrogeno hay entre g y c; cuantos puentes de hidrogeno hay entre a y t; puentes de hidrogeno del adn; puentes de hidrogeno entre bases; cuantos puentes de hidrogeno tiene el adn; por que g c es mas fuerte que a t | genetica-molecular
+**Tres** entre G y C, **dos** entre A y T. Por eso un ADN con mucho G y C aguanta más calor antes de que se separen sus cadenas.
+? Cuál es la hebra complementaria de ATGCCG ; Regla de Chargaff
+# que vitamina falta en el escorbuto; que vitamina falta en el raquitismo; enfermedades por falta de vitaminas; enfermedades carenciales; que pasa si falta la vitamina c; que pasa si falta la vitamina d; avitaminosis; que es el escorbuto; escorbuto; que es el raquitismo; raquitismo | enzimas
+| Falta | Enfermedad |
+| **C** | Escorbuto: sangran las encías |
+| **D** | Raquitismo: huesos blandos |
+| **A** | Ceguera nocturna |
+| **B1** | Beriberi: nervios y corazón |
+| **B3** | Pelagra: piel y digestión |
+| **B12** | Anemia |
+| **K** | La sangre coagula mal |
+A, D, E y K se disuelven en grasa y se guardan. Las del grupo B y la C, en agua: hay que comerlas más a menudo.
+? Qué es una coenzima
+# por que las enzimas dejan de funcionar con el calor; que pasa si cambia el ph de una enzima; que pasa si se calienta una enzima; por que el calor estropea las enzimas; que le pasa a una enzima con el calor; efecto de la temperatura en las enzimas; efecto del ph en las enzimas; como afecta la temperatura a las enzimas; como afecta el ph a las enzimas | enzimas proteinas
+Porque se **desnaturalizan**: se rompen los enlaces débiles que sujetan su forma, el centro activo se deshace y el sustrato ya no encaja.
+- **Temperatura**: al subir, primero va más deprisa. Pasado su óptimo, unos 37 °C en las nuestras, cae de golpe. El frío solo la frena, no la rompe.
+- **pH**: cada una tiene el suyo. La pepsina del estómago trabaja a pH 2; la tripsina del intestino, a 8. Fuera de ahí cambian las cargas y la forma.
+? Factores que afectan a la actividad enzimática ; Qué es la desnaturalización
+# puede una hija ser daltonica; puede una mujer ser daltonica; puede una chica ser daltonica; puede ser daltonica una mujer | ligada-sexo
+Sí, pero es raro. Necesita **los dos X con el alelo**: su padre tiene que ser daltónico y su madre, portadora o daltónica. En Europa le pasa a 1 mujer de cada 200, más o menos, y a unos 8 hombres de cada 100: a ellos les basta con uno.
+? Genotipos del daltonismo ; Problema de daltonismo
+# por que la grasa da mas energia que el azucar; cuantas calorias tiene la grasa; cuanta energia da la grasa; por que engorda la grasa; kilocalorias por gramo; calorias de los nutrientes | biomoleculas
+Un gramo de grasa da unas **9 kcal**; uno de glúcidos o de proteínas, unas **4**. La grasa está más **reducida**: tiene mucho hidrógeno y poco oxígeno, así que queda más por oxidar. Además se guarda sin agua, y ocupa poco para lo que da. Por eso es la reserva a largo plazo.
+? Función de los lípidos
 # enzimas de la transcripcion; que enzimas participan en la transcripcion; que enzimas intervienen en la transcripcion; que enzima hace la transcripcion | expresion genetica-molecular
 La **ARN polimerasa**: abre las dos hebras, lee una de 3' a 5' y va poniendo el ARN de 5' a 3'. No necesita cebador, al revés que la ADN polimerasa.
 En los eucariotas hay tres: la I hace casi todo el ARN ribosómico, la **II**, el **mensajero**, y la III, el transferente.
@@ -4952,7 +5044,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 1. **Uniformidad**: si cruzas dos razas puras, todos los hijos son iguales.
 2. **Segregación**: los dos alelos se separan en los gametos. Al cruzar los hijos sale 3 a 1.
 3. **Transmisión independiente**: dos caracteres se reparten cada uno por su lado, 9:3:3:1. Solo si sus genes están en cromosomas distintos o muy separados en el mismo.
-# partes del sistema inmunitario; sistema inmunitario; sistema inmune; sistema inmunologico; componentes del sistema inmunitario; defensas del organismo; lineas de defensa | inmunologia
+# partes del sistema inmunitario; sistema inmunitario; sistema inmune; sistema inmunologico; componentes del sistema inmunitario; defensas del organismo; lineas de defensa; como nos defendemos de una infeccion; como se defiende el cuerpo de una infeccion; como se defiende el cuerpo de los microbios | inmunologia
 1. **Barreras**: piel, mucosas, ácido del estómago y bacterias propias.
 2. **Respuesta innata**: rápida y para todos igual. Inflamación, fagocitos, interferón y complemento.
 3. **Respuesta adaptativa**: tarda, pero es específica y deja memoria. Linfocitos B, que dan anticuerpos, y linfocitos T.
@@ -4973,7 +5065,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 | Maduran en | Médula ósea | Timo |
 | Respuesta | Humoral: anticuerpos | Celular |
 | Tipos | Plasmáticas y de memoria | Colaboradores (CD4), citotóxicos (CD8) y de memoria |
-# diferencia entre ciclo litico y lisogenico; ciclo litico y lisogenico; ciclos de un virus; ciclo de un bacteriofago | microbiologia
+# diferencia entre ciclo litico y lisogenico; ciclo litico y lisogenico; ciclos de un virus; como se reproduce un virus; como se reproducen los virus; como se multiplica un virus; como se multiplican los virus; ciclo de un bacteriofago | microbiologia
 - **Lítico**: el virus entra, usa la célula para copiarse y la revienta al salir.
 - **Lisogénico**: mete su ADN en el de la bacteria y se copia con ella sin hacer daño. Si algo lo despierta, pasa al lítico.
 # diferencia entre gram positivas y gram negativas; bacterias gram positivas y negativas; tincion de gram | bacterias
@@ -5019,7 +5111,7 @@ Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas
 3. **Anafase I**: cada homólogo se va a un polo.
 4. **Telofase I**: quedan dos células con la mitad de cromosomas, cada uno con sus dos cromátidas.
 **Meiosis II**: como una mitosis, separa las cromátidas. Al final hay **cuatro células haploides y distintas**.
-# grupos sanguineos; tabla de grupos sanguineos; grupo 0 a quien puede donar; donante universal; receptor universal; a quien puede donar cada grupo sanguineo; compatibilidad de grupos sanguineos; grupo 0 de sangre a quien puede donar; herencia de los grupos sanguineos | herencia-especial
+# grupos sanguineos; tabla de grupos sanguineos; grupo 0 a quien puede donar; donante universal; que grupo sanguineo es donante universal; que grupo es el donante universal; quien es donante universal; quien es el donante universal; quien es el receptor universal; que grupo es el receptor universal; quien puede donar sangre a quien; quien puede donar a quien; a quien puedo donar sangre; receptor universal; a quien puede donar cada grupo sanguineo; compatibilidad de grupos sanguineos; grupo 0 de sangre a quien puede donar; herencia de los grupos sanguineos | herencia-especial
 | Grupo | Genotipo | Dona a | Recibe de |
 | A | $I^AI^A$ o $I^Ai$ | A y AB | A y 0 |
 | B | $I^BI^B$ o $I^Bi$ | B y AB | B y 0 |
@@ -6987,6 +7079,15 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# como se analiza un genitivo absoluto; como se analiza una oracion de genitivo absoluto; como se traduce un genitivo absoluto; como reconozco un genitivo absoluto; genitivo absoluto ejemplos; ejemplo de genitivo absoluto | participios-griegos
+**Cómo se reconoce**: un nombre y un participio, los dos en genitivo, y ninguno depende del resto de la frase.
+**Cómo se analiza**: el nombre hace de sujeto y el participio, de verbo. Todo junto es un complemento circunstancial.
+**Cómo se traduce**: «al…», «cuando…», «como…» o «aunque…», según pida el sentido.
+| Griego | Traducción |
+| τοῦ ἡλίου ἀνατέλλοντος | Al salir el sol |
+| λέγοντος τοῦ Σωκράτους, πάντες ἐσίγων | Mientras hablaba Sócrates, todos callaban |
+Participio de presente: a la vez que el verbo principal. De aoristo: antes.
+? Qué es un genitivo absoluto ; Qué es el ablativo absoluto
 # diferencia entre atenas y esparta; diferencias entre atenas y esparta; atenas y esparta; comparar atenas y esparta; comparacion entre atenas y esparta; atenas frente a esparta; esparta y atenas | grecia guerras-griegas
 Comparten lengua y dioses. En lo demás, casi todo es distinto.
 | | Atenas | Esparta |
@@ -7909,6 +8010,55 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# que mujeres artistas entran; artistas mujeres; pintoras; pintoras famosas; mujeres pintoras; lista de mujeres artistas; que mujeres artistas hay; escultoras | mujeres-arte escultoras-impresionistas mirada
+Las que salen en el temario:
+| Artista | Época | Obra |
+| **Sofonisba Anguissola** | Renacimiento | *Autorretrato ante el caballete* |
+| **Artemisia Gentileschi** | Barroco | *Judit decapitando a Holofernes* |
+| **Clara Peeters** | Barroco | Bodegones, con su reflejo escondido |
+| **Luisa Roldán** | Barroco | Esculturas de barro y madera |
+| **Élisabeth Vigée Le Brun** | Siglo XVIII | *María Antonieta y sus hijos* |
+| **Berthe Morisot** | Impresionismo | *La cuna* |
+| **Mary Cassatt** | Impresionismo | *El baño del niño* |
+| **Camille Claudel** | Finales del siglo XIX | *La edad madura* |
+| **Frida Kahlo** | Siglo XX | *Las dos Fridas* |
+| **Louise Bourgeois** | Siglo XX | *Maman* |
+Cuáles pueden preguntarte lo dice la lista de obras de tu comunidad.
+? Por qué hay pocas mujeres artistas en la historia del arte ; Obras de Artemisia Gentileschi
+# por que se llama gotico; por que se llama barroco; por que se llama romanico; por que se llama renacimiento; por que se llama rococo; por que se llama impresionismo; por que se llama cubismo; por que se llama fauvismo; de donde viene el nombre de gotico; de donde viene el nombre de barroco; de donde viene la palabra barroco; de donde viene la palabra gotico; origen del nombre de los estilos artisticos | gotico barroco impresionismo
+Casi todos los nombres se pusieron después, y varios eran un insulto.
+| Estilo | De dónde sale |
+| **Románico** | Se parece a lo romano. Se le llamó así en el siglo XIX |
+| **Gótico** | De los godos. En el Renacimiento lo veían bárbaro |
+| **Renacimiento** | Vuelve a nacer lo clásico |
+| **Barroco** | Seguramente de «barrueco», una perla irregular: algo raro y exagerado |
+| **Rococó** | De *rocaille*, el adorno en forma de roca y concha |
+| **Impresionismo** | De *Impresión, sol naciente*, de Monet. Lo usó un crítico para burlarse |
+| **Fauvismo** | De *fauves*, «fieras» en francés: otro crítico, por los colores |
+| **Cubismo** | De los «cubos» que un crítico vio en los paisajes de Braque |
+? Estilos artísticos en orden ; Diferencia entre románico y gótico
+# de que esta hecho el partenon; de que material es el partenon; material del partenon; de que marmol es el partenon | antigua
+De **mármol blanco del monte Pentélico**, cerca de Atenas. Los bloques van encajados sin mortero, sujetos con grapas de hierro. Estaba **pintado**: el blanco de hoy es lo que queda.
+? Partes de un templo griego ; Diferencia entre el Partenón y el Erecteion
+# por que pintaba asi el greco; por que el greco pintaba figuras alargadas; por que el greco alargaba las figuras; por que las figuras del greco son alargadas; por que son tan alargadas las figuras del greco | pintores-clave
+Porque quería figuras **espirituales**, no realistas.
+- **Manierismo**: en Italia aprendió que un cuerpo se puede estirar para hacerlo más elegante.
+- **Iconos de Creta**, su tierra: figuras planas, sin peso, sobre un fondo que no es un sitio real.
+- **Color veneciano**: aprendido de Tiziano y Tintoretto, y cada vez más frío.
+Lo del defecto en la vista es una leyenda: alargaba unas figuras y otras no.
+? Características de El Greco ; Obras de El Greco
+# en que se nota que un cuadro es barroco; como se que un cuadro es barroco; como reconozco un cuadro barroco; como se reconoce un cuadro barroco; como identificar un cuadro barroco; como distingo un cuadro barroco | barroco pintura-barroca
+Busca estas cinco cosas:
+- **La luz**: un foco fuerte y mucho en sombra. Es el tenebrismo de Caravaggio.
+- **Diagonales**: la escena se inclina, no se queda quieta en un triángulo.
+- **El momento justo**: algo está pasando ahora mismo.
+- **Gente real**: arrugas, pies sucios, telas gastadas.
+- **Emoción**: gestos y caras que te meten en la escena.
+Con dos o tres ya puedes decirlo. Si todo está en calma, claro y equilibrado, piensa en el Renacimiento.
+? Diferencia entre Renacimiento y Barroco ; Características de Caravaggio
+# que materiales usaba gaudi; materiales de gaudi; con que construia gaudi; que materiales usa gaudi | gaudi
+**Piedra, ladrillo, hierro forjado, vidrio, madera y cerámica rota**. Con la cerámica forraba curvas: es el **trencadís**. El hierro, retorcido como una planta, está en las barandillas de la Pedrera.
+? Qué hizo Gaudí ; Qué es el trencadís
 # pintura romantica; pintura del romanticismo; pintura en el romanticismo; caracteristicas de la pintura romantica; pintores romanticos; pintores del romanticismo; artistas del romanticismo; representantes del romanticismo en pintura; romanticismo en la pintura | siglo-xix
 Primera mitad del **XIX**: el sentimiento por delante de la norma.
 - **Color y pincelada suelta** por encima del dibujo.
@@ -8067,7 +8217,7 @@ Si no reconoces el cuadro, di el estilo y por qué: «la luz de un lado y el fon
 4. **Qué quiere decir**: tema, quién la encargó y dónde estaba.
 5. **Por qué importa**: qué tiene de su época y qué cambia.
 ? cómo se comenta un cuadro ; qué es el contrapposto
-# como se comenta un edificio; comentar un edificio; comentario de un edificio; como se comenta una obra de arquitectura; comentar una obra de arquitectura; como comentar una obra arquitectonica; comentario de arquitectura; como se comenta una iglesia; comentar una catedral | comentar-obra vocabulario-arte
+# como se comenta un edificio; comentar un edificio; comentario de un edificio; como se comenta una obra de arquitectura; comentar una obra de arquitectura; como comentar una obra arquitectonica; comentario de arquitectura; como se comenta una fachada; comentar una fachada; como se comenta una iglesia; comentar una catedral | comentar-obra vocabulario-arte
 1. **Qué es**: nombre, lugar, fecha, estilo y para qué servía.
 2. **Planta**: de cruz latina, basilical, central… Cuántas naves y cómo es la cabecera.
 3. **Qué sujeta el edificio**: muros, columnas o pilares, tipo de arco y tipo de bóveda o cubierta.
@@ -8131,7 +8281,7 @@ Para citar: **Sofonisba Anguissola**, **Artemisia Gentileschi**, **Clara Peeters
 10. **Impresionismo**, 1874; **Posimpresionismo**, desde 1886; **Modernismo**, hacia 1900.
 11. **Vanguardias**, de 1905 a 1945.
 12. **Arte actual**, desde 1945.
-# caracteristicas de la escultura griega; escultura griega; escultura griega caracteristicas; rasgos de la escultura griega; etapas de la escultura griega; evolucion de la escultura griega | escultura-griega escultores-clave
+# caracteristicas de la escultura griega; que digo de una escultura griega; como se comenta una escultura griega; escultura griega; escultura griega caracteristicas; rasgos de la escultura griega; etapas de la escultura griega; evolucion de la escultura griega | escultura-griega escultores-clave
 | Etapa | Cómo es | Ejemplo |
 | Arcaica | De frente, rígida, con un pie delante y sonrisa fija | *Kuros* y *kore* |
 | Clásica | Equilibrio, proporción y ***contrapposto***; cara serena | *Doríforo*, de Policleto; *Discóbolo*, de Mirón |
@@ -8652,6 +8802,13 @@ Manuel de Falla (1876-1946), de Cádiz, el compositor español más conocido del
 2. **Neoclasicismo**: más desnudo, mira al Siglo de Oro. *El retablo de maese Pedro* (1923) y el *Concierto para clave*.
 Murió en Argentina, con la cantata *Atlántida* sin acabar.
 @ coro
+# como se afina un coro; como afinar en un coro; como afina un coro; como se afina cantando; por que desafina un coro; como cantar afinado; como canto afinado | cantar-juntos montar-una-pieza
+- **Parte de una nota segura**: la del diapasón o el piano. Cántala por dentro antes de abrir la boca.
+- **Escucha más de lo que cantas**: si no oyes a quien tienes al lado, cantas demasiado fuerte.
+- **La misma vocal en todos**: si unos abren más la «a», suena desafinado aunque la nota sea la buena.
+- **Apóyate en el bajo**: sobre él se colocan las quintas y, al final, las terceras.
+- **Aire hasta el final**: casi siempre se baja por cansancio, en las notas largas y al descender.
+? Cómo se calienta la voz ; Tipos de voces en un coro
 # tipos de voces en un coro; que voces hay en un coro; satb; que significa satb; voces de aguda a grave; cuerdas de un coro | registros cantar-juntos
 De aguda a grave:
 | Voz | Quién suele cantarla |
@@ -8679,7 +8836,7 @@ Si duele o raspa, para. Bebe agua antes y no grites ni susurres: las dos cosas c
 - Es la respiración **costodiafragmática**: el diafragma baja y deja sitio a los pulmones.
 - Al cantar, el aire sale poco a poco, sujeto por el abdomen. Eso es el **apoyo**.
 - En un coro se respira por turnos para que el sonido no se corte.
-# tipos de voces; clasificacion de las voces; tipos de voces humanas; voces de un coro; voces femeninas y masculinas | voz
+# tipos de voces; clasificacion de las voces; tipos de voces humanas; voces de un coro; voces femeninas y masculinas; que voz tengo; como se que voz tengo; que tipo de voz tengo | voz
 | | Aguda | Media | Grave |
 | Femeninas | Soprano | Mezzosoprano | Contralto |
 | Masculinas | Tenor | Barítono | Bajo |
@@ -9401,6 +9558,36 @@ Ejemplo: $(1+\lambda,\,2,\,\lambda)$ y $x+y+z=7$. Queda $3+2\lambda=7$, $\lambda
 ? distancia de un punto a un plano ; ángulo entre recta y plano
 
 @ diseno
+# que es la bauhaus y quien estaba; quien estaba en la bauhaus; profesores de la bauhaus; quien daba clase en la bauhaus; directores de la bauhaus; artistas de la bauhaus; quien estudio en la bauhaus | bauhaus
+Escuela alemana de arte, diseño y arquitectura (1919-1933). Quería que lo útil estuviera bien hecho y se pudiera fabricar en serie.
+| Quién | Qué hacía |
+| **Walter Gropius** | La funda en Weimar y proyecta el edificio de Dessau |
+| **Hannes Meyer** y **Mies van der Rohe** | La dirigen después |
+| **Johannes Itten** | El curso de entrada y la teoría del color |
+| **Kandinsky** y **Klee** | Forma, color y dibujo |
+| **László Moholy-Nagy** | Metal, fotografía y tipografía |
+| **Marcel Breuer** | Muebles de tubo de acero, como la silla Wassily |
+| **Gunta Stölzl** | El taller textil |
+| **Marianne Brandt** | Metal: teteras y lámparas |
+La cierran en 1933, con los nazis ya en el poder.
+? Quién diseñó la silla Wassily ; Escuelas de diseño
+# como justifico mi diseno; como justificar un diseno; justificar un diseno; como se justifica un diseno; justificacion de un diseno; que pongo en la justificacion de un diseno | probar-justificar proyecto-examen
+Cada decisión, con su porqué. Una frase por cosa:
+- **Para quién es** y qué necesita.
+- **Forma**: por qué ese tamaño y esa composición.
+- **Color y letra**: qué dicen y si se leen.
+- **Material y fabricación**: por qué ese, cuánto dura, qué pasa cuando se tira.
+- **Qué descartaste** y por qué.
+Vale: «Letra de palo seco y grande, porque se lee desde el otro lado de la calle». No vale: «Porque queda bonito».
+? Fases del proyecto de diseño ; Leyes de la Gestalt
+# quien hizo el logo de nike; quien diseno el logo de nike; logo de nike; quien hizo el logo de apple; logo de apple; quien hizo el logo de coca cola; logo de coca cola; quien hizo el logo de i love new york; logos famosos; logotipos famosos | marca quien-hizo-que
+| Marca | Quién | Año |
+| **Coca-Cola** | Frank M. Robinson, con su propia caligrafía | 1886 |
+| **Nike** | Carolyn Davidson, cuando estudiaba diseño | 1971 |
+| **I ♥ NY** | Milton Glaser | hacia 1976 |
+| **Apple**, la manzana mordida | Rob Janoff | 1977 |
+Fíjate en qué comparten: pocas formas, se reconocen en pequeño y en un solo color.
+? Diferencia entre logotipo e isotipo
 # diseño centrado en el usuario; que es el diseño centrado en el usuario; diseño centrado en las personas; diseño para todos; diseño universal | proceso-diseno probar-justificar
 Diseñar empezando por **quien lo va a usar**, y no por el objeto.
 1. **Observar** cómo vive y qué le cuesta.
@@ -9583,7 +9770,7 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 | El público | Se emociona | Piensa |
 | La escena | Parece de verdad | Se ve que es teatro |
 | Busca | Verdad | Cambiar la sociedad |
-# como se comenta un texto teatral; comentario de un texto teatral; como comentar un texto dramatico | comentar-escena
+# como se comenta un texto teatral; comentario de un texto teatral; como comentar un texto dramatico; como se comenta una obra de teatro; como comento una obra de teatro; comentar una obra de teatro | comentar-escena
 1. **Sitúa**: obra, autoría, época, qué ha pasado antes.
 2. **Qué pasa** en el fragmento, en dos líneas.
 3. **Conflicto**: quién quiere qué y quién se lo impide.
@@ -9601,6 +9788,31 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# por que hay terremotos en murcia; por que hay terremotos en granada; por que hay terremotos en lorca; por que hay terremotos en el sur de espana; por que hay terremotos en el sureste de espana; por que hay terremotos en andalucia; terremoto de lorca | terremotos-volcanes
+Porque **África empuja contra la península**, unos milímetros al año. El choque levantó las Béticas y dejó fallas activas desde Cádiz hasta Alicante.
+- **Lorca, 2011**: se movió la falla de Alhama de Murcia. Fue de magnitud 5,1, poca, pero muy superficial y casi debajo de la ciudad: murieron nueve personas.
+- **Granada** tiene muchos seísmos, casi todos pequeños.
+? Fallas en España ; Diferencia entre magnitud e intensidad
+# como se forma un delta; como se forma el delta del ebro; formacion de un delta | rio
+- El río llega al mar y **se frena**: ya no puede con lo que lleva.
+- Suelta arena y barro en la desembocadura.
+- Si **deja más de lo que el mar se lleva**, la tierra avanza y el río se abre en brazos.
+En el Mediterráneo casi no hay mareas, y por eso el Ebro tiene delta. Donde la marea limpia la desembocadura, queda un **estuario** o una ría.
+? Qué es un estuario
+# como se forma un fosil; como se forman los fosiles; fosilizacion; que es la fosilizacion; proceso de fosilizacion | datacion
+- **Muere y se entierra pronto**, en barro o arena, sin tiempo de pudrirse ni de que se lo coman.
+- Lo blando desaparece. Quedan conchas, huesos, dientes o madera.
+- **Los minerales del agua** rellenan los huecos o sustituyen el material, y la capa se hace roca.
+- La erosión lo saca a la luz millones de años después.
+También son fósiles las **huellas** y los **moldes**, y los insectos en ámbar.
+? Qué es un fósil guía ; Cómo se data una roca
+# que pasaria si no hubiera tectonica de placas; que pasaria si no hubiera tectonica; que pasaria si las placas no se movieran; que pasaria si las placas se pararan | tectonica
+- **Apenas habría terremotos ni volcanes**, salvo en puntos calientes.
+- **No se levantarían montañas**, y la erosión iría allanando las que hay.
+- Los continentes no se moverían, ni se abrirían océanos nuevos.
+- El clima cambiaría a la larga: los volcanes devuelven al aire el carbono que las rocas guardan.
+A Marte le pasa algo parecido: no tiene placas en movimiento.
+? Por qué se mueven las placas ; Tipos de bordes de placas
 # por que se mueven las placas; por que se mueven las placas tectonicas; que mueve las placas; que mueve las placas tectonicas; motor de la tectonica de placas; causas del movimiento de las placas; a que se debe el movimiento de las placas | tectonica
 Por el **calor interno** de la Tierra, que mueve el manto, y por el **peso** de las propias placas.
 - **Convección**: el material caliente del manto sube, se enfría y baja, muy despacio.
@@ -9624,7 +9836,7 @@ También hay valles hundidos entre fallas, como el del Vallès y el Penedès, en
 | **Cenozoico** | 66 | Mamíferos. Orogenia Alpina: Pirineos y Béticas |
 El Precámbrico no es una era, sino varias juntas: ocupa casi nueve décimas partes del tiempo. Las eras se dividen en **períodos**, y estos en **épocas**. El período de hoy es el **Cuaternario**.
 ? las eras geológicas en orden ; qué es un fósil guía
-# como se forma el petroleo; origen del petroleo; formacion del petroleo; como se forma el carbon; origen del carbon; formacion del carbon; diferencia entre petroleo y carbon; como se forman los combustibles fosiles; como se forma el gas natural | sedimentarias-metamorficas
+# como se forma el petroleo; origen del petroleo; formacion del petroleo; como se forma el carbon; origen del carbon; formacion del carbon; diferencia entre petroleo y carbon; como se forman los combustibles fosiles; como se forma el gas natural; de donde viene el petroleo; de donde sale el petroleo | sedimentarias-metamorficas
 | | Petróleo y gas | Carbón |
 | De qué sale | De plancton marino | De plantas de zonas pantanosas |
 | Qué le pasa | Se entierra sin oxígeno, y el calor lo convierte en líquido y gas | Se entierra sin oxígeno y se queda cada vez con más carbono: turba, lignito, hulla y antracita |
@@ -9854,6 +10066,20 @@ El volcán no se puede apagar; lo que se puede bajar es la exposición y la vuln
 - **Leyes y acuerdos**: límites de emisión, y el que contamina paga. El Protocolo de Montreal frenó los CFC.
 ? causas de la contaminación ; consecuencias de la contaminación
 @ dibujoartistico
+# como se dibuja una mano; como dibujar una mano; como dibujar manos; dibujar una mano; proporciones de la mano | figura-espacio
+- **La caja**: la palma es casi un cuadrado, y el dedo corazón mide más o menos lo mismo que ella.
+- **El abanico**: marca los nudillos en un arco, no en línea recta. Cada dedo sale de ahí.
+- **Tres tramos por dedo**, cada uno algo más corto que el anterior. El pulgar enseña dos y sale de lado.
+- **Volumen**: piensa en cilindros, y engorda un poco las articulaciones.
+- **Al final**, uñas y pliegues, pocos.
+Mide con la tuya: abierta tapa casi toda la cara.
+? Proporciones del cuerpo ; Qué es el escorzo
+# como se hace una sombra; como hacer una sombra; como se dibuja una sombra; como dibujar sombras; como pongo sombras; como poner sombras | luz-color
+- **Decide de dónde viene la luz** y no la cambies.
+- **Sombra propia**: la parte del objeto a la que no le llega. Es más oscura cerca del cambio de plano y se aclara un poco en el borde, por el reflejo del suelo.
+- **Sombra arrojada**: la que deja en la mesa. Va al lado contrario de la luz, y es más oscura y nítida junto al objeto.
+- **Entorna los ojos** para ver las manchas grandes antes que los detalles.
+? Cómo se sombrea una esfera ; Tipos de sombras
 # canon humano; que es el canon humano; el canon de belleza; canon de policleto; canon griego; canon de lisipo; que es el canon | figura-espacio
 La medida ideal del cuerpo, contada en **cabezas**.
 - **Policleto**, siglo V a. C.: siete cabezas, en el *Doríforo*.
@@ -9962,6 +10188,17 @@ Son proporciones medias: lo que hace que se parezca es en qué se aparta esa car
 5. **Dos o tres valores** de sombra, todos con la misma luz.
 6. **Aléjate** y corrige lo que no cuadra.
 @ expresion
+# como se hace un grabado; pasos para hacer un grabado; como se hace una xilografia; como se hace un aguafuerte; proceso de un grabado; pasos de un aguafuerte | grabado hueco
+Se prepara una plancha, se entinta y se pasa a papel húmedo con una prensa. Cambia dónde se queda la tinta.
+**En relieve** (xilografía, linóleo): quitas con la gubia lo que va en blanco, entintas con rodillo lo que sobresale y estampas.
+**En hueco** (aguafuerte):
+- Cubre la plancha de metal con **barniz**.
+- Dibuja con una punta: levantas el barniz y asoma el metal.
+- **Al ácido**: muerde solo las líneas. Cuanto más tiempo, más negras.
+- Quita el barniz, entinta y **limpia la superficie**: la tinta se queda en los surcos.
+- Pásala por el **tórculo** con papel húmedo.
+La imagen sale siempre **al revés** que en la plancha.
+? Técnicas de grabado ; Qué es el tórculo
 # diferencia entre oleo y acrilico; oleo y acrilico; oleo o acrilico; comparar oleo y acrilico; diferencia entre acuarela y gouache; tipos de pintura; tecnicas de pintura; tecnicas pictoricas | pigmentos-soportes oleo
 | | Aglutinante | Se diluye en | Seca en |
 | Óleo | Aceite de linaza | Trementina | Días o meses |
@@ -10210,6 +10447,29 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# como se hace la seccion de una piramide; seccion de una piramide; como hago la seccion de una piramide; como se halla la seccion de una piramide; seccion plana de una piramide; seccion de un prisma; como se hace la seccion de un prisma | secciones
+- Halla dónde corta el plano a **cada arista lateral**. Si el plano es proyectante, los puntos salen directos en una proyección y se llevan a la otra.
+- Une los puntos **en el mismo orden** que los vértices de la base.
+- **Comprueba**: cada lado de la sección y su lado de la base se cortan en la traza del plano con la base.
+- Si piden el tamaño real, **abate** el plano.
+En una pirámide, base y sección son **homólogas**, con centro en el vértice. En un prisma son **afines**.
+? Cómo se abate un plano ; Qué es una homología
+# que grueso de linea uso; que grosor de linea uso; grosor de linea; grosor de las lineas; grosores de linea en dibujo tecnico; grueso de las lineas; que lapiz uso para dibujo tecnico | normalizacion
+Dos gruesos bastan, y el gordo es **el doble** que el fino.
+| Línea | Para qué |
+| **Gruesa, continua** | Aristas y contornos que se ven |
+| **Fina, continua** | Cotas, rayado de un corte y líneas auxiliares |
+| **Fina, a trazos** | Aristas que no se ven |
+| **Fina, de trazo y punto** | Ejes |
+En el examen: auxiliares flojas con un lápiz duro, y el resultado marcado con uno más blando.
+? Tipos de líneas en dibujo técnico ; Cómo se acota
+# como hago una perspectiva conica; como se hace una perspectiva conica; como se dibuja una perspectiva conica; pasos de la perspectiva conica | dibujar-conica conica-perspectiva
+- Dibuja la **línea de tierra** y, a la altura del ojo, la **línea del horizonte**.
+- Desde el punto de vista, traza **paralelas a los lados** de la planta: donde cortan al cuadro están los **puntos de fuga**. Llévalos al horizonte.
+- Lo que toca el cuadro sale a su **tamaño real**: desde ahí van las rectas a su fuga.
+- Une el punto de vista con cada vértice de la planta: donde cruza el cuadro, sube una vertical y corta la recta que fuga.
+- **Las alturas** se miden donde el cuerpo toca el cuadro, y de ahí fugan.
+? Elementos de la perspectiva cónica ; Qué es un punto de fuga
 # como se abate un plano; como abatir un plano; como se abate un punto; como se hace un abatimiento; que es un abatimiento; abatimiento de un plano; abatir un plano; como se abate una figura | medir-diedrico secciones
 Abatir es girar un plano alrededor de una de sus rectas, la **charnela**, hasta tumbarlo sobre el papel. Así la figura se ve con su tamaño de verdad.
 Para llevar un punto $A$ al suelo, con la traza horizontal como charnela:
@@ -10440,7 +10700,7 @@ Solo sale una estrella de un trazo si el paso y el número de lados no tienen di
 Con razón $k$, los lados se multiplican por $k$ y las áreas por $k^2$. Si $k$ es negativa, las medidas van sin el signo y la figura sale del revés, al otro lado del centro.
 ? homología ; afinidad
 
-# coeficiente de reduccion; coeficiente de reduccion isometrica; coeficiente isometrico; 0 816; reduccion isometrica | pieza-isometrica
+# coeficiente de reduccion; coeficiente de reduccion isometrica; coeficiente isometrico; que es el coeficiente de reduccion y cuanto vale; cuanto vale el coeficiente de reduccion; 0 816; reduccion isometrica | pieza-isometrica
 En isométrica los tres ejes están inclinados igual respecto al papel, y todo se ve más corto: cada medida se multiplica por **0,816**, que es $\sqrt{2/3}$.
 Una arista de 50 mm se dibuja de 40,8 mm.
 Si el enunciado dice «sin coeficiente» o «dibujo isométrico», se llevan las medidas tal cual. **Léelo antes de empezar.**
@@ -10455,7 +10715,7 @@ Para pasar de la realidad al dibujo, multiplica por la fracción: $200\cdot\frac
 Las normalizadas van de 2, 5 y 10 en 10: 1:2, 1:5, 1:10, 1:20, 1:50, 1:100.
 ? cómo se acota ; tipos de líneas en dibujo técnico
 
-# como se acota; acotacion; acotar una pieza; normas de acotacion; reglas de acotacion; como acotar | acotar normalizacion
+# como se acota; acotacion; acotar una pieza; normas de acotacion; reglas de acotacion; como acotar; como acoto una pieza | acotar normalizacion
 - La línea de cota va **paralela** a lo que mide, a unos 8 mm, con flecha en los dos extremos.
 - La cifra, encima y centrada, en **milímetros** y sin escribir «mm».
 - Se acota la medida **real**, sea cual sea la escala.
@@ -10526,6 +10786,15 @@ Kuleshov lo había probado antes: la misma cara dice cosas distintas según el p
 - **Happening**: el público participa; no se sabe cómo acaba.
 - **Instalación**: un espacio preparado por el que se anda; no hace falta que el artista esté.
 @ fundamentos
+# como combino colores; como combinar colores; que colores combinan; que colores pegan; que colores uso para un cartel; que colores elijo para un cartel; como elegir colores para un cartel; armonias de color; tipos de armonia de color | color
+Parte del círculo de color y elige una de estas:
+| Armonía | Cómo es | Qué da |
+| **Un solo color** | Claros y oscuros del mismo | Orden, calma |
+| **Análogos** | Vecinos: amarillo, naranja, rojo | Unidad |
+| **Complementarios** | Opuestos: azul y naranja | Fuerza, contraste |
+| **Tríada** | Tres a la misma distancia | Alegría, variedad |
+En un cartel, **dos o tres colores** bastan: uno manda, otro acompaña y el tercero, el más vivo, señala lo importante. Y el texto tiene que leerse de lejos: claro sobre oscuro, o al revés.
+? Contrastes de color ; Colores cálidos y fríos
 # movimientos de camara; tipos de movimientos de camara; que es un travelling; travelling; que es una panoramica; diferencia entre travelling y zoom; que es un plano secuencia; plano secuencia; que es un zoom | pop-luz-pantalla
 | Movimiento | Qué hace la cámara | Efecto |
 | **Panorámica** | gira sobre su eje, sin moverse del sitio | recorre un paisaje, sigue a alguien |
@@ -11058,17 +11327,17 @@ Guernica; El Guernica | Pablo Picasso | 1937 | pintura; está en el Museo Reina 
 Las señoritas de Avignon; Señoritas de Avignon; Las señoritas de Avinyó; Señoritas de Avinyó; Las señoritas de Aviñón | Pablo Picasso | 1907 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave
 La persistencia de la memoria; Los relojes blandos | Salvador Dalí | 1931 | pintura; está en el MoMA, Nueva York | arte/dada-surrealismo
 Fuente; La fuente; El urinario | Marcel Duchamp | 1917 | *ready-made* | arte/dada-surrealismo
-David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista
-Moisés; El Moisés | Miguel Ángel | hacia 1513-1515 | escultura; está en San Pietro in Vincoli, Roma | arte/escultura-renacentista
+David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista | El primer desnudo de bulto redondo desde la Antigüedad ; El peso en una pierna y la cadera fuera: *contrapposto* ; Sombrero, botas y nada más ; Pisa la cabeza de Goliat, tan tranquilo
+Moisés; El Moisés | Miguel Ángel | hacia 1513-1515 | escultura; está en San Pietro in Vincoli, Roma | arte/escultura-renacentista | Está sentado, pero a punto de levantarse ; La mirada: es la *terribilità* de Miguel Ángel ; La barba, enredada en los dedos ; Las tablas de la Ley, bajo el brazo ; Los cuernos vienen de una mala traducción de la Biblia ; Se hizo para la tumba de Julio II
 La Piedad; Piedad; La Pietà; Piedad del Vaticano; La Piedad del Vaticano | Miguel Ángel | 1498-1499 | escultura; está en San Pedro del Vaticano | arte/escultura-renacentista
 Capilla Sixtina; La Capilla Sixtina; El juicio final | Miguel Ángel | bóveda, 1508-1512; *Juicio final*, 1536-1541 | frescos; están en el Vaticano | arte/gran-pintura
 El 3 de mayo en Madrid; Los fusilamientos; Los fusilamientos del 3 de mayo; El tres de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya
-El 2 de mayo en Madrid; La carga de los mamelucos; El dos de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya
-La maja desnuda; La maja vestida; Las majas | Francisco de Goya | hacia 1795-1807 | pintura; están en el Museo del Prado, Madrid | arte/goya
+El 2 de mayo en Madrid; El 2 de mayo de Goya; El 2 de mayo de 1808 en Madrid; La carga de los mamelucos; El dos de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya | No hay héroe: es una pelea ; Madrileños con navajas contra jinetes mamelucos ; Caballos, brazos y rojos en desorden ; Pincelada suelta y rápida ; Es la pareja de *El 3 de mayo*
+La maja desnuda; La maja vestida; Las majas | Francisco de Goya | hacia 1795-1807 | pintura; están en el Museo del Prado, Madrid | arte/goya | Mira a los ojos, sin vergüenza ; No es Venus: es una mujer de su tiempo ; Blancos y verdes fríos alrededor de la piel ; La vestida, en la misma postura, está pintada con más soltura ; La Inquisición preguntó a Goya por ella
 La Alhambra; Alhambra; Alhambra de Granada | arte nazarí | sobre todo en el siglo XIV | palacios y fortaleza; está en Granada | arte/al-andalus-arte
 El entierro del señor de Orgaz; El entierro del conde de Orgaz; Entierro del señor de Orgaz; Entierro del conde de Orgaz | El Greco | 1586-1588 | pintura; está en la iglesia de Santo Tomé, Toledo | arte/renacimiento-barroco
 La Gioconda; La Mona Lisa; Mona Lisa | Leonardo da Vinci | hacia 1503-1519 | pintura; está en el Louvre, París | arte/gran-pintura
-Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | arte/posimpresionismo
+Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | arte/posimpresionismo | Amarillo sobre amarillo ; La pintura, tan gruesa que hace relieve ; Unas flores abiertas y otras secas ; Los pintó en Arlés para el cuarto de Gauguin
 La danza | Henri Matisse | 1909-1910 | pintura | arte/vanguardias-clave
 Villa Savoye; Villa Savoya; La Villa Savoya; La Villa Savoye; Villa Saboya; la villa saboya | Le Corbusier | 1929-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx
 Park Güell; Parque Güell | Antoni Gaudí | 1900-1914 | parque; está en Barcelona | arte/gaudi
@@ -11251,10 +11520,10 @@ Teatro de Mérida; El teatro de Mérida; Teatro romano de Mérida | arte romano 
 San Vital de Rávena; San Vital; Iglesia de San Vital; Iglesia de San Vital de Rávena | arte bizantino | consagrada en 547 | iglesia; está en Rávena, Italia | arte/medieval | Planta octogonal con una cúpula en el centro ; Por fuera, ladrillo sin adornos; por dentro, mármol y mosaicos de oro ; Capiteles calados, como un encaje, con otra pieza encima (el cimacio) ; Los mosaicos de Justiniano y Teodora, a los lados del altar
 Mosaico de Justiniano; El mosaico de Justiniano; Justiniano y su séquito; Mosaico de Justiniano y su séquito | arte bizantino | hacia 547 | mosaico; está en San Vital, Rávena | arte/medieval | El emperador en el centro, con púrpura y aureola ; Al lado, el obispo Maximiano, el único con su nombre escrito ; Figuras de frente, alargadas y sin peso: parece que se pisan ; Cabezas a la misma altura y fondo de oro, sin espacio real
 =laocoonte | Laocoonte; El Laocoonte; Grupo del Laocoonte
-=hermes | Hermes con el niño Dioniso; Hermes de Praxíteles; Hermes y Dioniso; Hermes de Olimpia
+=hermes | Hermes con el niño Dioniso; Hermes de Praxíteles; Hermes y Dioniso; Hermes de Olimpia | La cadera se sale y el cuerpo dibuja una S: la curva de Praxíteles ; La piel, muy pulida; el pelo, apenas tallado ; Mira al niño: es un dios tranquilo y cercano ; Le falta un brazo, con el que quizá le enseñaba unas uvas
 =leones | Patio de los Leones; El Patio de los Leones; Patio de los Leones de la Alhambra
 Kuros de Anavyssos; Kuros de Anávisos; Kouros de Anavyssos | arte griego arcaico | hacia 530 a. C. | escultura en mármol; está en el Museo Arqueológico Nacional, Atenas | arte/escultura-griega | De pie y de frente, con los puños cerrados y un pie adelantado, como en Egipto ; Sonrisa arcaica y pelo en bolitas ; Los músculos ya se hinchan: el paso hacia lo natural ; Estaba en la tumba de un guerrero, Kroisos
-=teodora | Mosaico de Teodora; El mosaico de Teodora; Teodora y su séquito
+=teodora | Mosaico de Teodora; El mosaico de Teodora; Teodora y su séquito | Fondo dorado, sin sitio ni hora ; Todas de frente, casi iguales y con los pies colgando ; La corona y el nimbo dicen quién manda ; Ofrece un cáliz ; En el borde del manto, los tres Reyes Magos
 Aljafería; La Aljafería; Palacio de la Aljafería | arte taifa | siglo XI | palacio; está en Zaragoza | arte/al-andalus-arte | Por fuera, una fortaleza con torres; por dentro, un patio ajardinado ; Arcos mixtilíneos y entrecruzados, herederos de Córdoba ; Yeserías: un material pobre que parece rico ; Luego fue palacio de los reyes de Aragón; hoy, sede de sus Cortes
 Giralda; La Giralda; Giralda de Sevilla; La Giralda de Sevilla | arte almohade | 1184-1198 | alminar; está en Sevilla | arte/al-andalus-arte | Era la torre de la mezquita mayor ; Ladrillo con paños de sebka, una red de rombos ; Dentro no hay escalera, sino rampas ; El campanario es renacentista, de Hernán Ruiz II, del siglo XVI
 Torre del Oro; La Torre del Oro; Torre del Oro de Sevilla | arte almohade | 1220-1221 | torre de defensa; está en Sevilla | arte/al-andalus-arte | Planta de doce lados ; Vigilaba y cerraba el puerto del Guadalquivir ; Los pisos de arriba son posteriores: el último, del siglo XVIII
@@ -11291,7 +11560,7 @@ El expolio; El expolio de Cristo; El expolio del Greco | El Greco | 1577-1579 | 
 Palacio de Carlos V; El palacio de Carlos V; Palacio de Carlos V en Granada | Pedro Machuca | desde 1527 | palacio; está en la Alhambra, Granada | arte/arquitectura-clave | Cuadrado por fuera y con un patio redondo por dentro ; Columnas dóricas abajo y jónicas arriba ; Clasicismo de Roma cuando aquí aún se hacía plateresco ; Choca a propósito con los palacios nazaríes
 Fachada de la Universidad de Salamanca; La fachada de la Universidad de Salamanca | plateresco, de autoría desconocida | hacia 1530 | fachada; está en Salamanca | arte/arquitectura-clave | Es como un retablo o un tapiz de piedra pegado al muro ; Medallón con los Reyes Católicos y, encima, el escudo de Carlos V ; Grutescos y medallones: adorno de Italia ; La estructura es sencilla; lo rico es la superficie
 El sacrificio de Isaac de Berruguete; El sacrificio de Isaac de Alonso Berruguete | Alonso Berruguete | hacia 1526-1532 | talla policromada; está en el Museo Nacional de Escultura, Valladolid | arte/escultura-renacentista | Cuerpos alargados y en tensión ; La boca abierta y la cabeza hacia atrás: el grito ; Le importa la emoción, no la proporción: Manierismo ; Madera con oro y color, para un retablo
-=juni | Santo Entierro de Juan de Juni; El Santo Entierro
+=juni | Santo Entierro de Juan de Juni; El Santo Entierro | Siete figuras alrededor de Cristo ; Van por parejas, a los dos lados ; Caras y manos, llenas de dolor ; Telas pesadas y madera policromada
 Baldaquino de San Pedro; El baldaquino de San Pedro; Baldaquino de San Pedro del Vaticano; Baldaquino de Bernini | Gian Lorenzo Bernini | 1624-1633 | bronce dorado; está en San Pedro del Vaticano | arte/bernini | Cuatro columnas salomónicas de casi 30 m con el remate ; Señala la tumba de san Pedro, bajo la cúpula ; Mezcla arquitectura y escultura: es un escenario ; Las abejas son del escudo del papa Urbano VIII
 Palacio de Versalles; El palacio de Versalles | Louis Le Vau y Jules Hardouin-Mansart | desde 1661 | palacio; está cerca de París | arte/arquitectura-barroca | La casa de Luis XIV: el poder absoluto hecho edificio ; Por fuera, orden y simetría casi clásicos ; Galería de los Espejos, con pinturas de Le Brun ; Jardines de Le Nôtre, con ejes que no se acaban
 La muerte de la Virgen; La muerte de la Virgen de Caravaggio | Caravaggio | hacia 1601-1606 | pintura; está en el Louvre, París | arte/pintura-barroca | Una muerta de verdad, hinchada y descalza ; Quienes la encargaron la rechazaron ; Una luz de lado saca a la gente de la sombra ; Los apóstoles son gente pobre que llora
@@ -11300,8 +11569,8 @@ La lección de anatomía; La lección de anatomía del doctor Tulp; Lección de 
 La fragua de Vulcano; Fragua de Vulcano | Diego Velázquez | 1630 | pintura; está en el Museo del Prado, Madrid | arte/velazquez | Pintada en su primer viaje a Italia ; Apolo cuenta a Vulcano que Venus lo engaña ; Cada cara, una reacción ; Un mito contado como un taller corriente
 Cristo crucificado; El Cristo crucificado; Cristo crucificado de Velázquez; Cristo de Velázquez | Diego Velázquez | hacia 1632 | pintura; está en el Museo del Prado, Madrid | arte/velazquez | Cuatro clavos y los pies apoyados, como pedía su maestro, Pacheco ; Fondo oscuro sin nada: solo el cuerpo ; Muy poca sangre: serenidad ; El pelo le tapa media cara
 La Venus del espejo; Venus del espejo | Diego Velázquez | hacia 1647-1651 | pintura; está en la National Gallery, Londres | arte/velazquez | Un desnudo de espaldas, rarísimo en la España de entonces ; Cupido sostiene el espejo; la cara sale borrosa ; Pocos colores y pincelada suelta
-=murillo | Inmaculada de Murillo; La Inmaculada de Murillo; La Inmaculada de Soult; Inmaculada de los Venerables
-=ribera | El martirio de san Felipe de Ribera; Martirio de san Felipe
+=murillo | Inmaculada de Murillo; La Inmaculada de Murillo; La Inmaculada de Soult; Inmaculada de los Venerables | Una Virgen casi niña, de blanco y azul ; Mira hacia arriba, con las manos en el pecho ; Ángeles niños entre nubes doradas ; Contornos que se deshacen: el estilo vaporoso ; El mariscal Soult se la llevó a Francia, y volvió en 1941
+=ribera | El martirio de san Felipe de Ribera; Martirio de san Felipe | Lo están izando: dos diagonales que se cruzan ; Un cuerpo pesado y cansado, sin belleza ideal ; Cielo azul: ya ha dejado las tinieblas ; Unos miran y otros charlan, como si nada
 Magdalena penitente de Pedro de Mena; Magdalena penitente; La Magdalena penitente | Pedro de Mena | 1664 | talla policromada; está en el Museo Nacional de Escultura, Valladolid | arte/siglo-oro-arte | Vestida con una estera, con un crucifijo en la mano ; El dolor va por dentro: apenas se mueve ; Realismo de la escuela andaluza, sin sangre
 La Piedad de Gregorio Fernández; Piedad de Gregorio Fernández | Gregorio Fernández | hacia 1616 | paso procesional, talla policromada; está en el Museo Nacional de Escultura, Valladolid | arte/siglo-oro-arte | La Virgen levanta un brazo al cielo con el hijo muerto en las rodillas ; Piel con llagas y sangre ; Pliegues duros, como de chapa ; Hecha para salir a la calle en Semana Santa
 Cristo yacente; El Cristo yacente; Cristo yacente de Gregorio Fernández | Gregorio Fernández | siglo XVII; el primero, hacia 1614 | talla policromada; hizo varios | arte/siglo-oro-arte | Un cuerpo muerto con la cabeza vuelta hacia quien reza ; Ojos de cristal y otros postizos para que parezca real ; Escuela castellana: dolor a la vista
@@ -11310,7 +11579,7 @@ Retablo de San Esteban; Retablo de San Esteban de Salamanca; El retablo de San E
 Fachada del Obradoiro; La fachada del Obradoiro; El Obradoiro; Obradoiro | Fernando de Casas Novoa | 1738-1750 | fachada; está en la catedral de Santiago | arte/arquitectura-barroca | Un retablo de granito entre dos torres ; Ventanales grandes para dar luz al Pórtico de la Gloria, que queda detrás ; Las líneas suben hasta la figura de Santiago
 Plaza Mayor de Salamanca; La Plaza Mayor de Salamanca | Alberto de Churriguera | 1729-1755 | plaza; está en Salamanca | arte/arquitectura-barroca | Cerrada y con soportales, igual por todos los lados ; Medallones con reyes y personajes ; El Ayuntamiento, de Andrés García de Quiñones, manda en un lado
 Palacio Real de Madrid; El Palacio Real de Madrid; Palacio Real | Juvarra, Sachetti y Sabatini | 1738-1764 | palacio; está en Madrid | arte/arquitectura-barroca | Se levanta tras arder el Alcázar en 1734 ; Barroco de corte, a la italiana: base almohadillada, columnas gigantes y balaustrada ; Lo encarga Felipe V: la imagen de los Borbones
-=sanesteban | Fachada de San Esteban; Fachada de San Esteban de Salamanca; Convento de San Esteban
+=sanesteban | Fachada de San Esteban; Fachada de San Esteban de Salamanca; Convento de San Esteban | Un arco enorme, como el de un arco de triunfo ; Debajo, un retablo de piedra ; Adorno plateresco menudo, casi de joyería ; En el centro, el martirio de san Esteban
 Puerta de Alcalá; La Puerta de Alcalá | Francesco Sabatini | 1769-1778 | puerta monumental; está en Madrid | arte/rococo-neoclasicismo | Cinco vanos, a la manera de un arco de triunfo romano ; Columnas jónicas y poca decoración ; Forma parte de las obras de Carlos III para poner Madrid al día
 Iglesia de la Madeleine; La Madeleine; La iglesia de la Madeleine | Pierre-Alexandre Vignon | 1807-1842 | iglesia; está en París | arte/rococo-neoclasicismo | Por fuera, un templo romano sobre podio, con columnas corintias ; Napoleón la quería como templo a su ejército ; Imita la Maison Carrée de Nimes
 Paulina Borghese; Paulina Bonaparte; Paulina Borghese como Venus; Paulina Bonaparte como Venus | Antonio Canova | 1804-1808 | escultura en mármol; está en la Galería Borghese, Roma | arte/escultura-xix | La hermana de Napoleón, como Venus con la manzana ; Recostada, como en los retratos de la Antigüedad ; Mármol pulidísimo y ninguna emoción: Neoclasicismo
@@ -11322,7 +11591,7 @@ El Ángelus; El Ángelus de Millet | Jean-François Millet | 1857-1859 | pintura
 El vagón de tercera; El vagón de tercera clase; Vagón de tercera | Honoré Daumier | hacia 1862-1864 | pintura; está en el Metropolitan, Nueva York | arte/realismo-manet | Gente pobre y cansada en un tren ; Colores oscuros y dibujo grueso, casi de caricatura ; Mira la ciudad industrial desde abajo
 Almuerzo sobre la hierba; El almuerzo sobre la hierba; Desayuno sobre la hierba; Desayuno en la hierba; El desayuno sobre la hierba; Almuerzo en la hierba | Édouard Manet | 1863 | pintura; está en el Museo de Orsay, París | arte/realismo-manet | Una mujer desnuda entre dos hombres vestidos; no es una diosa y te mira ; Color plano y luz de frente, casi sin medias sombras ; El Salón la rechaza y se ve en el Salón de los Rechazados
 La catedral de Ruán; Catedral de Ruán; Serie de la catedral de Ruán; Las catedrales de Ruán | Claude Monet | 1892-1894 | serie de más de 30 pinturas | arte/impresionismo | La misma fachada a distintas horas ; El tema es la luz, no la iglesia ; Pasta gruesa y contornos que se deshacen
-=galette | Le Moulin de la Galette; El Moulin de la Galette; Moulin de la Galette; Baile en Le Moulin de la Galette
+=galette | Le Moulin de la Galette; El Moulin de la Galette; Moulin de la Galette; Baile en Le Moulin de la Galette | Manchas de sol que caen entre los árboles ; Sombras azules, no negras ; Gente cortada por el borde, como en una foto ; Un baile de domingo en Montmartre: ocio de ciudad
 La clase de danza; La clase de ballet; Clase de danza | Edgar Degas | hacia 1874 | pintura; está en el Museo de Orsay, París | arte/impresionismo | Encuadre cortado, como en una foto ; Suelo en diagonal, visto desde arriba: aprende de la estampa japonesa ; Luz de interior y dibujo, no aire libre ; Bailarinas cansadas, en un momento cualquiera
 Los comedores de patatas; Comedores de patatas | Vincent van Gogh | 1885 | pintura; está en el Museo Van Gogh, Ámsterdam | arte/posimpresionismo | Es de su etapa holandesa, antes de París: colores de tierra ; Una sola lámpara ; Manos toscas, las mismas que han cavado las patatas
 Los jugadores de cartas; Jugadores de cartas | Paul Cézanne | hacia 1890-1895 | serie de pinturas; una está en el Museo de Orsay, París | arte/posimpresionismo | Figuras sólidas, casi conos y cilindros ; La botella marca el centro ; Pincelada ordenada, que construye en vez de copiar ; De aquí sale el Cubismo
@@ -11333,7 +11602,7 @@ Almacenes Carson; Edificio Carson; Carson Pirie Scott; Almacenes Carson Pirie Sc
 Home Insurance Building; Home Insurance | William Le Baron Jenney | 1884-1885 | rascacielos; estaba en Chicago y se derribó en 1931 | arte/hierro | Suele llamarse el primer rascacielos ; Esqueleto de metal: el muro deja de sostener ; Diez pisos, que el ascensor hace posibles
 Violín y uvas | Pablo Picasso | 1912 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave | El violín, en trozos y visto desde varios lados ; Imita la madera con pintura ; Hacia el Cubismo sintético: vuelven los colores y las formas se leen mejor
 La alegría de vivir; La alegría de vivir de Matisse | Henri Matisse | 1905-1906 | pintura; está en la Fundación Barnes, Filadelfia | arte/siglo-xx-arte | Colores puros y planos, que no copian ; Figuras de una sola curva ; Al fondo, un corro que luego será *La danza*
-=kirchner | La calle de Kirchner; Escena callejera en Berlín; Escena callejera berlinesa
+=kirchner | La calle de Kirchner; Escena callejera en Berlín; Escena callejera berlinesa | Cuerpos alargados y con picos ; Colores ácidos, sin sombra ; El suelo se levanta y todo se aprieta ; Van juntos y nadie se mira ; Kirchner fundó el grupo El Puente
 La ciudad se levanta; La ciudad que se levanta; La ciudad que emerge | Umberto Boccioni | 1910-1911 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave | Un caballo rojo enorme arrastra a los obreros ; Pinceladas en diagonal: energía ; Detrás, una ciudad en obras ; Futurismo: el tema es la fuerza
 =boccioni | Formas únicas de continuidad en el espacio; Formas únicas en la continuidad del espacio
 El hijo del hombre; El hijo del hombre de Magritte | René Magritte | 1964 | pintura; está en una colección particular | arte/dada-surrealismo | Un hombre con bombín y una manzana que le tapa la cara ; Pintado con toda precisión, pero imposible ; Lo que se ve siempre tapa algo que querrías ver
@@ -11345,6 +11614,62 @@ Mujer con sombrero; La mujer del sombrero; Mujer con sombrero de Matisse | Henri
 Unidad de habitación de Marsella; Unité d'Habitation; Unidad de habitación; La unidad de habitación de Marsella | Le Corbusier | 1947-1952 | edificio de viviendas; está en Marsella | arte/arquitectura-xx | Más de 300 viviendas sobre pilares ; Hormigón a la vista ; Tiendas dentro y azotea común: una ciudad en un edificio ; Las medidas salen del cuerpo humano, el *Modulor*
 Seagram Building; Edificio Seagram; El edificio Seagram; El Seagram Building | Mies van der Rohe, con Philip Johnson | 1954-1958 | rascacielos; está en Nueva York | arte/arquitectura-xx | Muro cortina de bronce y vidrio ; «Menos es más»: una caja con proporciones muy pensadas ; Se retira de la calle y deja una plaza
 =gugg | Museo Guggenheim de Bilbao; Guggenheim de Bilbao; Guggenheim Bilbao; El Guggenheim de Bilbao
+=ur | Zigurat de Ur; El zigurat de Ur | Terrazas macizas de adobe, forradas de ladrillo cocido ; Tres escaleras que se juntan arriba ; Encima estaba el templo de Nanna, el dios de la Luna ; Lo de abajo está rehecho en el siglo XX
+=djoser | Pirámide de Zoser; Pirámide escalonada; La pirámide escalonada de Zoser | Seis pisos, como mastabas cada vez más pequeñas ; La primera gran obra de Egipto en piedra ; Imhotep es el primer arquitecto con nombre conocido ; Está dentro de un recinto amurallado
+=narmer | La paleta de Narmer | El rey, mucho más grande que los demás ; Una corona en cada cara: la del Alto y la del Bajo Egipto ; Cabeza y piernas de perfil, ojo y hombros de frente ; La historia va en franjas
+=kuros | El kuros de Nueva York | De frente y rígido, con los brazos pegados al cuerpo ; Un pie adelantado, pero el peso en los dos ; Rodillas, vientre y pelo son casi un dibujo geométrico ; Se parece a una estatua egipcia, pero desnudo y sin pilar detrás
+=panteon | Panteón; El Panteón de Roma; El Panteón de Agripa; Panteón de Agripa | Por delante, un pórtico de templo; detrás, un cilindro ; La cúpula mide 43 metros de ancho, lo mismo que hay hasta el suelo ; Toda la luz entra por el óculo ; Los casetones y un hormigón más ligero arriba quitan peso
+=constantino | El arco de Constantino | Tres vanos, el del centro más alto ; Muchos relieves vienen de monumentos de Trajano, Adriano y Marco Aurelio ; Los nuevos tienen figuras chatas y en fila: ya anuncian lo medieval ; Celebra la victoria del puente Milvio
+=capilla | La Sainte-Chapelle; Santa Capilla de París; La Santa Capilla | El muro casi desaparece: es vidriera de arriba abajo ; La luz entra teñida de rojo y azul ; El peso lo llevan los contrafuertes de fuera ; Luis IX la hizo para guardar la corona de espinas
+=david-b | David de Bernini; El David de Bernini | Está lanzando la piedra ahora mismo ; El cuerpo gira y pide que lo rodees ; Se muerde los labios del esfuerzo ; Goliat no se ve: está donde estás tú
+=judit-c | Judit y Holofernes de Caravaggio; Judith y Holofernes | El instante del corte, sin adornos ; Luz de lado sobre un fondo negro ; Judit se echa hacia atrás, con asco ; La criada vieja, a su lado, no pestañea
+=judit-a | Judit y Holofernes de Artemisia; Judit y Holofernes de Artemisia Gentileschi; Judith decapitando a Holofernes | Todos los brazos llevan a la cabeza de Holofernes ; Judit empuja de verdad, y la criada la ayuda ; Luz dura y fondo negro, como Caravaggio ; Compárala con la de Caravaggio: aquí nadie se aparta
+=gauguin | De dónde venimos, quiénes somos, adónde vamos; De dónde venimos | Se lee de derecha a izquierda: un bebé, alguien que coge fruta, una anciana ; El ídolo azul del fondo ; Color plano y nada natural ; Lo pinta en Tahití, casi como un testamento
+=beso | El beso de Rodin | Son Paolo y Francesca, de la *Divina comedia* ; La piel, pulida; la roca, sin acabar ; Los cuerpos se enroscan: hay que rodearlo ; Nació para *La puerta del infierno*
+=bano | El baño del niño de Cassatt; El baño de Mary Cassatt | Vista desde arriba, como en una estampa japonesa ; Las rayas del vestido contra la piel ; Las manos y los pies se juntan en la palangana ; Una escena de casa, contada sin sentimentalismo
+=hokusai | La gran ola; La ola de Hokusai; La gran ola de Hokusai | La espuma acaba en garras ; El monte Fuji, diminuto al fondo ; Tres barcas con sus remeros agachados ; Azul de Prusia, contorno negro y color plano ; Es una xilografía: se imprimieron miles
+=hiroshige | El puente bajo la lluvia de Hiroshige | La lluvia son líneas rectas muy finas ; El puente cruza en diagonal ; La gente se encoge, sin cara ; Van Gogh la copió al óleo
+=puente | Puente bajo la lluvia de Van Gogh | Es una copia al óleo de una estampa de Hiroshige ; Los colores, mucho más vivos ; El agua, a pinceladas gruesas ; El marco lleva letras japonesas sacadas de otras estampas
+=goulue | La Goulue; Moulin Rouge La Goulue; El cartel del Moulin Rouge | El público, una mancha negra ; Tintas planas y una línea que lo rodea todo ; La bailarina, en el centro; delante, un hombre gris de perfil ; Las letras forman parte del dibujo
+=marc | Caballo azul; El caballo azul; Caballo azul de Franz Marc | El azul no copia: para Marc es lo espiritual ; El lomo repite las curvas de las colinas ; Ladea la cabeza, como si pensara ; Es del grupo El Jinete Azul
+=klint | Los diez mayores; Los diez más grandes | Más de tres metros de alto ; Espirales, flores y letras que no representan nada concreto ; Pintado en 1907, antes que los primeros cuadros abstractos de Kandinsky ; Pidió que no se enseñaran hasta veinte años después de su muerte
+=cesta | La cesta de manzanas de Cézanne; Cesto de manzanas | Los dos lados de la mesa no encajan ; La botella está torcida ; Cada cosa está vista desde un sitio distinto ; De aquí sale el Cubismo
+=klimt | El beso de Klimt | Oro de verdad, como en un mosaico bizantino ; Rectángulos en el manto de él; círculos y flores en el de ella ; Solo las caras, las manos y los pies tienen volumen ; Están al borde de un prado, sobre la nada
+=turner | Lluvia, vapor y velocidad de Turner; Lluvia vapor y velocidad | La locomotora sale de una mancha ; El puente, en diagonal, da la velocidad ; Lluvia, humo y luz se mezclan: no hay contornos ; Una liebre corre delante del tren
+=lissitzky | La cuña roja; Golpead a los blancos con la cuña roja de El Lissitzky | La cuña roja son los bolcheviques; el círculo blanco, sus enemigos ; Un triángulo que se clava: se entiende sin leer ; Solo tres tintas ; Es un cartel de la guerra civil rusa
+=metro | Boca de metro de Guimard; Bocas de metro de París; Las bocas de metro de Guimard | Hierro fundido con forma de tallo ; Una cubierta de vidrio ; Las letras del cartel también se curvan ; Son piezas repetidas: arte hecho en serie
+=chrysler | Edificio Chrysler de Nueva York; El edificio Chrysler; Chrysler Building | La corona, con arcos de acero uno sobre otro ; Ventanas en triángulo, como rayos ; Águilas de metal en las esquinas, sacadas del adorno de un coche ; Fue el más alto del mundo menos de un año
+=benin | Los bronces de Benín; Placas de Benín | Son de latón, fundidos a la cera perdida ; El rey, el oba, más grande que los demás ; Cubrían los pilares de su palacio ; Las tropas británicas se los llevaron en 1897, y hoy se discute su devolución
+=vitruvio | Hombre de Vitruvio; El hombre vitruviano; Hombre vitruviano | El mismo cuerpo, en un círculo y en un cuadrado ; El centro del círculo es el ombligo ; Con los brazos abiertos mide lo mismo que de alto ; El texto está escrito al revés, para leerlo en un espejo
+=manos | Manos orando; Manos en oración; Manos que rezan | Papel azul, tinta y toques de blanco para la luz ; Los trazos siguen la forma de los dedos ; Era un estudio para un altar ; No hay nada más: no hace falta la cara
+=liebre | Liebre; La liebre de Durero; Liebre de Durero | El pelo, trazo a trazo, sobre un bulto ya pintado ; La ventana, reflejada en el ojo ; Sin fondo: solo la sombra la posa en el suelo ; Acuarela y aguada
+=rinoceronte | Rinoceronte de Durero; El rinoceronte de Durero | Durero no lo vio nunca: lo dibujó por una descripción ; La piel, como una armadura ; Un cuerno de más en el lomo ; El texto se imprimió con la imagen
+=melencolia | Melancolía I; Melancolía de Durero; Melencolia; La Melancolía | Una figura con alas que no hace nada, con la cabeza en la mano ; Herramientas de geometría por el suelo ; El cuadrado mágico: cada fila suma 34 ; En su última fila se lee 1514, el año
+=degas | La estrella de Degas; Bailarina en el escenario | Vista desde un palco, muy arriba ; La bailarina, a un lado; en medio, suelo vacío ; La luz le llega desde abajo ; Un hombre de negro espera entre los decorados
+=schiele | Autorretrato de Schiele; Autorretrato con alquequenjes de Schiele | La línea, nerviosa y llena de esquinas ; Mira de lado, con el cuerpo cortado ; El rojo de los frutos salta sobre el blanco ; El fondo vacío lo deja solo
+=kollwitz | Mujer con niño muerto de Käthe Kollwitz; Madre con hijo muerto | La madre se dobla sobre el cuerpo y le hunde la cara ; Los dos forman un solo bulto ; La línea del aguafuerte, cargada donde más pesa ; Posaron ella y su hijo Peter, que murió en la Primera Guerra Mundial
+=amanjean | Aman-Jean de Seurat; Retrato de Aman-Jean | Casi no hay líneas: la forma sale de lo oscuro ; El lápiz conté se agarra al grano del papel ; Cara y mano, en luz; lo demás, en sombra
+=fayum | Retratos de El Fayum; Los retratos de El Fayum; Retratos del Fayum | Pintado sobre tabla, muchas veces con cera ; Ojos enormes que te miran ; Iba sobre la cara de la momia ; Retrato romano para un entierro egipcio
+=rigi | El Rigi rojo de Turner | La montaña, roja con la última luz ; Agua y cielo casi iguales ; Acuarela en capas transparentes ; Unas pocas barcas dan el tamaño
+=arbol-r | El árbol rojo de Mondrian | Todavía es un árbol ; Rojo contra azul: color que no copia ; Las ramas ya hacen una red
+=arbol-g | El árbol gris de Mondrian | El color se va: quedan grises ; Ramas y fondo se mezclan, como en el Cubismo ; Curvas que se cruzan a los dos lados del tronco
+=arbol-f | Manzano en flor de Mondrian | Sin el título no dirías que es un árbol ; Solo quedan curvas y trozos de color ; El paso siguiente es la línea recta
+=klee | La máquina de gorjear de Klee; La máquina de trinar | Cuatro pájaros en un alambre con manivela ; Línea de niño, pero muy pensada ; Azul y rosa, como al amanecer ; Hace gracia y da algo de miedo
+=morris | El ladrón de fresas; El ladrón de fresas de William Morris; Strawberry Thief | Los tordos se comen las fresas ; El dibujo es simétrico y se repite sin que se note la junta ; Tintes naturales y trabajo a mano ; *Arts and Crafts*: objetos bien hechos frente a los de fábrica
+=epidauro | El teatro de Epidauro; Teatro griego de Epidauro | Las gradas se apoyan en la ladera ; La orquesta es un círculo: ahí iba el coro ; Desde la última fila se oye bien ; Detrás, la escena, y después el paisaje
+=almagro | Corral de comedias; El corral de comedias de Almagro | Un patio abierto, con el público de pie ; Corredores de madera para quien pagaba más ; La cazuela, el sitio de las mujeres ; El escenario, sin telón y casi sin decorado
+=muhlberg | Carlos V a caballo; Carlos V a caballo en Mühlberg; Carlos V en Mühlberg; Retrato ecuestre de Carlos V | Un emperador a caballo, como Marco Aurelio ; No hay batalla ni enemigos: va solo ; El cielo rojo y la armadura que brilla ; La armadura se conserva en Madrid
+=cristo-cana | Ecce Homo de Gregorio Fernández; Cristo de la Caña | La caña es un cetro de burla ; Un cuerpo blando y herido, muy real ; Madera policromada, hecha para la procesión ; Se ve entero, también por la espalda
+=murillo-n | Niños comiendo uvas; Niños comiendo melón y uvas; Niños comiendo uvas y melón de Murillo | Pies sucios y ropa rota ; Comen a gusto: pobreza sin drama ; La fruta es un bodegón ; Luz de lado sobre un fondo apagado
+=zurbaran | San Hugo en el refectorio; San Hugo en el refectorio de Zurbarán | Hábitos blancos, cada uno distinto ; La mesa es un bodegón: platos, pan y jarras ; Nadie se mueve: silencio ; El obispo, encorvado, entra por la derecha
+=magos | La adoración de los Magos de Rubens; Adoración de los Magos de Rubens | Una diagonal baja hasta el Niño ; La luz parece salir de él ; Cargadores musculosos y telas ricas ; Rubens la agrandó veinte años después y se pintó a la derecha, a caballo
+=marat | La muerte de Marat de David; Marat asesinado; Marat muerto | Medio cuadro está vacío ; El brazo cae como el de Cristo en una Piedad ; La carta de Charlotte Corday sigue en su mano ; En la caja, la firma: «A Marat, David»
+=heno | La carreta de heno de Constable; El carro de heno | Un carro cruza el río, y no pasa nada más ; El cielo ocupa tanto como la tierra ; Toques de blanco para la luz en el agua y las hojas ; Es el campo donde creció
+=tassel | Casa Tassel; La Casa Tassel de Horta; Casa Tassel de Victor Horta | El centro de la fachada se abomba ; El hierro se ve: no se esconde ; Mucho vidrio, para que entre la luz ; Dentro, la línea de látigo sube por la escalera
+=lira | Apolo con la lira de Delfos; Cílica de Apolo | Pintado sobre fondo blanco, en el interior de una copa ; Vierte vino: es una ofrenda ; Delante, un pájaro negro ; La figura se adapta al círculo
+=florines | La estampa de los cien florines de Rembrandt; Cristo curando a los enfermos | Cristo, en el centro, da la luz ; A la izquierda, casi solo líneas; a la derecha, sombra cerrada ; Enfermos, curiosos y sabios que discuten ; El nombre viene de lo que se pagó por una
+=virginal | La lección de música de Vermeer | Ella, de espaldas; su cara está en el espejo ; El suelo de baldosas marca la perspectiva ; La luz entra por la izquierda ; En el espejo asoma una pata del caballete
+=gutenberg | La Biblia de Gutenberg; Biblia de 42 líneas | Letra gótica, para que pareciera escrita a mano ; Dos columnas de 42 líneas ; Las iniciales se pintaban después ; Tipos sueltos de metal, que se volvían a usar
 Ópera de Sídney; La Ópera de Sídney; Ópera de Sidney | Jørn Utzon | 1959-1973 | teatro; está en Sídney, Australia | arte/arquitectura-xx | Cubiertas como velas o conchas, sacadas de una misma esfera ; Sobre una plataforma, junto al mar ; Un edificio que se convierte en la imagen de una ciudad
 Número 1 de Pollock; Número 1A; Number 1A | Jackson Pollock | 1948 | pintura; está en el MoMA, Nueva York | arte/arte-actual | Goteo sobre la tela, puesta en el suelo ; No hay centro ni figura ; Se ve el gesto de quien pinta ; Arriba dejó las huellas de sus manos
 Grito n.º 7; Grito nº 7; Grito 7; El grito de Saura; El grito de Antonio Saura | Antonio Saura | 1959 | pintura; está en el Museo Reina Sofía, Madrid | arte/arte-actual | Blanco, negro y grises ; Una figura rota que grita, a brochazos ; Informalismo: es del grupo El Paso ; Recoge a Goya y su 3 de mayo

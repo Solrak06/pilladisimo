@@ -415,7 +415,7 @@
   const LEVE = new Set('espana espanol espanola historia siglo general basico basica completo completa tema leccion bachillerato pau selectividad examen apunte'.split(' ').map(plural));
   const claves = s => [...new Set((norm(s).replace(/ς/g, 'σ').replace(/\befectos\b(?! especial)/g, 'consecuencias').match(/[a-z0-9\u03b1-\u03c9]+/g) || []).map(w => plural(w)).map(w => SIN[w] || w).filter(w => !PAJA.has(w)))];
   let RE = null; const repertorio = () => { if (RE) return RE; RE = { L: [], V: new Set(), O: [], A: {} }; let m = '', x = null; for (const l of (raiz.REPERTORIO || '').split('\n')) { if (l.startsWith('@@')) { m = ''; x = null; continue; } if (l[0] === '@') { m = l.slice(1).trim(); x = null; continue; } if (!l.trim()) continue; if (l.startsWith('# ')) { const [k, t = ''] = l.slice(2).split(' | '); x = { m, t: t.trim().split(' ').filter(Boolean), n: k.split(';').map(y => y.trim()), c: [], sigue: [] }; x.k = x.n.map(y => { const l = claves(y); if (y.endsWith('*')) l.libre = 1; if (/ (de|del|el) se$/.test(y)) l.se = 1; return l; }).filter(y => y.length); x.k.flat().forEach(w => RE.V.add(w)); RE.L.push(x); } else if (x) { if (l.startsWith('? ')) x.sigue = l.slice(2).split(' ; '); else x.c.push(l); } else { const [n, a, f, q, u, s] = l.split(' | '), P = z => z ? z.split(' ; ') : []; if (n[0] === '=') RE.A[n.slice(1)] = { n: a.split(';').map(y => y.trim()), s: P(f) }; else RE.O.push({ n: n.split(';').map(y => y.trim()), a, f, q, u, s: P(s) }); } } RE.L.forEach(y => { y.s = y.n.map(z => norm(z).replace(/[¿?¡!]/g, '').trim()); }); RE.K = new Set(RE.L.flatMap(y => y.s));
-    for (const [k, [ancho, , tit, a, f, donde]] of Object.entries(raiz.ARTE || {})) if (ancho && !/^\*?(Retrato de (Bach|Beethoven)|Dibujo|Cartel|Músicos|Miniatura|Leopold|Isadora|Luis XIV)/.test(tit)) { const n = tit.replace(/^\*/, '').replace(/ \(.*\)$/, ''); if (!RE.O.some(o => o.n.some(y => forma(y) === forma(n)) && forma(o.a) === forma(a))) RE.O.push({ n: [n, ...((RE.A[k] || {}).n || [])], a: a.replace(/ \(.*\)$/, ''), f, q: '', d: donde, u: 'arte', e: /^\*/.test(tit), s: (RE.A[k] || {}).s || [] }); } return RE; };
+    for (const [k, [ancho, , tit, a, f, donde]] of Object.entries(raiz.ARTE || {})) if (ancho && !/^\*?(Retrato de (Bach|Beethoven)|Dibujo|Cartel|Músicos|Miniatura|Leopold|Isadora|Luis XIV)/.test(tit)) { const n = tit.replace(/^\*/, '').replace(/ \(.*\)$/, ''); if (!RE.O.some(o => o.n.some(y => forma(y) === forma(n)) && forma(o.a) === forma(a))) RE.O.push({ n: [n, ...((RE.A[k] || {}).n || [])], a: a.replace(/ \(.*\)$/, ''), f, q: '', d: donde, u: 'arte', k, e: /^\*/.test(tit), s: (RE.A[k] || {}).s || [] }); } return RE; };
   const celdas = l => { const C = ['']; let mat = 0; for (const c of l.replace(/^\||\|\s*$/g, '')) { if (c === '$') mat = !mat; if (c === '|' && !mat) C.push(''); else C[C.length - 1] += c; } return C.map(x => x.trim()); };
   const pinta = c => { let h = '', a = ''; const abre = t => { if (a === t) return; if (a) h += a === 'table' ? '</tbody></table></div>' : `</${a}>`; a = t; if (t === 'ul' || t === 'ol') h += `<${t}>`; }; for (const l of c) { const m = l.match(/^(?:- |\d+\. )(.+)$/); if (l[0] === '|') { const C = celdas(l).map(lineaTema); if (a !== 'table') { abre('table'); h += `<div class="tw"><table class="t"><thead><tr>${C.map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>`; } else h += `<tr>${C.map(x => `<td>${x}</td>`).join('')}</tr>`; } else if (m) { abre(l[0] === '-' ? 'ul' : 'ol'); h += `<li>${lineaTema(m[1])}</li>`; } else { abre(''); h += `<p>${lineaTema(l)}</p>`; } } abre(''); return h; };
   // dentro de un idioma, «falsos amigos» o «conectores» son los de ese idioma
@@ -456,12 +456,113 @@
   // el título de una obra, solo («Crónica de una muerte anunciada»): de quién es y de qué va
   // «comenta Las meninas», «comentario del Partenón»: la ficha, las partes que se señalan en su lámina y lo que cuenta su apartado
   const ROTULO = e => e.split(' | ').slice(1).map(p => { const [a, pie = ''] = p.split(' :: '), l = a.split(' & ').map(x => x.replace(/^[\s!~]*\d?[a-z] (?:-?[\d.]+ )+/, '').replace(/^(?:ambar|azul|rojo|verde|lila|blanco|negro|gris|tinta|naranja)\b ?/, '').trim()).filter(t => t.length > 3 && !/^[!~\s]*\d?[a-z] -?\d/.test(t)); return [l.join('; '), pie.trim()].filter(Boolean).join('. '); }).filter(t => t.length > 5);
-  const senala = o => o.s && o.s.length ? `<h4>Qué señalar</h4><ul>${o.s.map(x => `<li>${lineaTema(x)}.</li>`).join('')}</ul>` : '', suLeccion = o => { const [mm, t] = o.u.split('/'); return [t ? fu({ m: mm, t, tit: titulo({ m: mm, t }) }) : { t: 'Historia del Arte', u: '#/m/arte' }]; }, deQuienEs = o => /^[A-ZÁÉÍÓÚÉ]/.test(o.a) && !/[,;]| y /.test(o.a) && repertorio().O.filter(x => x.a === o.a).length > 1 ? [`Obras de ${o.a}`] : [];
+  const senala = o => o.s && o.s.length ? `<h4>Qué señalar</h4><ul>${o.s.map(x => `<li>${lineaTema(x)}.</li>`).join('')}</ul>` : '', suLeccion = o => { let [mm, t] = o.u.split('/'); if (!t && o.k) for (const y of ['arte', ...Object.keys(raiz.TEMAS || {})]) { const z = (TEMAS[y] || []).find(x => x.secciones.some(w => new RegExp(`^(?:obra ${o.k}|(?:galeria|laminas)\\b.*\\b${o.k})(?![\\w-])`).test(w.esc || ''))); if (z) { mm = y; t = z.id; break; } } return [t ? fu({ m: mm, t, tit: titulo({ m: mm, t }) }) : { t: 'Historia del Arte', u: '#/m/arte' }]; }, deQuienEs = o => /^[A-ZÁÉÍÓÚÉ]/.test(o.a) && !/[,;]| y /.test(o.a) && repertorio().O.filter(x => x.a === o.a).length > 1 ? [`Obras de ${o.a}`] : [];
   function comentaObra(n, ctx) {
-    const c = n.match(/^(?:como (?:se )?(?:comento|comenta|comentar)|comenta(?:r|me|rio)?|comentario|analiza(?:r|me)?|analisis|explica(?:me)?|describe(?:me)?|descripcion|hablame) (?:de(?:l)? |sobre )?(.{3,60})$/); if (!c) return null; const lim = x => forma(x).replace(/^(?:cuadro|obra|pintura|escultura|estatua|edificio|iglesia|libro|novela|poema) (?:(?:de|del|titulad[oa]|llamad[oa]) )?/, ''), z = sinArt(lim(c[1])), O = repertorio().O, casa = o => { const L = o.n.map(y => sinArt(forma(y))), A = forma(o.a).split(' ').filter(p => p.length > 3); return L.some(f => f === z || (z.startsWith(f + ' de ') && A.some(p => z.endsWith(p))) || (f.startsWith(z + ' de ') && z.length > 4)); }, H = O.filter(casa); if (!H.length) return null; const o = H.find(x => x.u.startsWith('arte') && x.n.some(y => sinArt(forma(y)) === z)) || H.find(x => x.u.startsWith('arte')) || H[0]; if (!o.u.startsWith('arte')) return contesta(o.n[0], ctx); if (o.s && o.s.length) return R(`${ficha(o)}${senala(o)}`, { o: o.n[0], fuentes: suLeccion(o), sigue: ['Cómo comentar una obra de arte', ...deQuienEs(o)], sec: { m: 'arte', t: o.u.split('/')[1] } });
-    const claves_ = Object.keys(raiz.ARTE || {}).filter(k => { const f = sinArt(forma(raiz.ARTE[k][2].replace(/^\*/, '').replace(/ \(.*\)$/, ''))); return o.n.some(y => sinArt(forma(y)) === f || f.endsWith(' ' + sinArt(forma(y)))); }), S = (TEMAS.arte || []).flatMap(t => t.secciones.filter(s => claves_.some(k => new RegExp(`^obra ${k}(?![\\w-])(?! \\+)`).test(s.esc || ''))).map(s => ({ t, s }))); if (!S.length) { const w = o.n.map(y => norm(y)).filter(y => y.length > 6), x = (TEMAS.arte || []).flatMap(t => t.secciones.map(s => ({ t, s }))).find(x => w.some(y => norm(`${x.s.titulo} ${plano(x.s.html)}`).includes(y))); if (!x) return R(ficha(o), { o: o.n[0], fuentes: suLeccion(o), sigue: ['Cómo comentar una obra de arte', ...deQuienEs(o)] }); S.push(x); S.suelto = 1; }
+    const c = n.match(/^(?:como (?:se )?(?:comento|comenta|comentar)|comenta(?:r|me|rio)?|comentario|analiza(?:r|me)?|analisis|explica(?:me)?|describe(?:me)?|descripcion|hablame) (?:de(?:l)? |sobre )?(.{3,60})$/); if (!c) return null; const lim = x => forma(x).replace(/^(?:cuadro|obra|pintura|escultura|estatua|edificio|iglesia|libro|novela|poema) (?:(?:de|del|titulad[oa]|llamad[oa]) )?/, ''), z = sinArt(lim(c[1])), z1 = sinArt(forma(c[1])), O = repertorio().O, casa = o => { const L = o.n.map(y => sinArt(forma(y))), A = forma(o.a).split(' ').filter(p => p.length > 3); return L.some(f => f === z || f === z1 || (z.startsWith(f + ' de ') && A.some(p => z.endsWith(p))) || (f.startsWith(z + ' de ') && z.length > 4)); }, H = O.filter(casa); if (!H.length) return null; const o = H.find(x => x.u.startsWith('arte') && x.n.some(y => [z, z1].includes(sinArt(forma(y))))) || H.find(x => x.u.startsWith('arte')) || H[0]; if (!o.u.startsWith('arte')) return contesta(o.n[0], ctx); if (o.s && o.s.length) return R(`${ficha(o)}${senala(o)}`, { o: o.n[0], fuentes: suLeccion(o), sigue: ['Cómo comentar una obra de arte', ...deQuienEs(o)], sec: { m: 'arte', t: o.u.split('/')[1] } });
+    const otra = O.some(x => x !== o && x.a !== o.a && x.n.some(y => o.n.some(w => forma(w) === forma(y)))), claves_ = Object.keys(raiz.ARTE || {}).filter(k => { if (otra && forma(raiz.ARTE[k][3].replace(/ \(.*/, '')) !== forma(o.a)) return false; const f = sinArt(forma(raiz.ARTE[k][2].replace(/^\*/, '').replace(/ \(.*\)$/, ''))); return o.n.some(y => sinArt(forma(y)) === f || f.endsWith(' ' + sinArt(forma(y)))); }), S = (TEMAS.arte || []).flatMap(t => t.secciones.filter(s => claves_.some(k => new RegExp(`^obra ${k}(?![\\w-])(?! \\+)`).test(s.esc || ''))).map(s => ({ t, s }))); if (!S.length) { const w = o.n.map(y => norm(y)).filter(y => y.length > 6), x = (TEMAS.arte || []).flatMap(t => t.secciones.map(s => ({ t, s }))).sort((a, b) => (b.t.id === o.u.slice(5)) - (a.t.id === o.u.slice(5))).find(x => w.some(y => norm(`${x.s.titulo} ${plano(x.s.html)}`).includes(y))); if (!x) return R(ficha(o), { o: o.n[0], fuentes: suLeccion(o), sigue: ['Cómo comentar una obra de arte', ...deQuienEs(o)] }); S.push(x); S.suelto = 1; }
     const R0 = [...new Set((S.suelto ? [] : S).flatMap(x => ROTULO(x.s.esc)))].slice(0, 7), T = S.slice(0, 2);
     return R(`${ficha(o)}${R0.length ? `<h4>Qué señalar</h4><ul>${R0.map(x => `<li>${lineaTema(x[0].toUpperCase() + x.slice(1))}</li>`).join('')}</ul>` : ''}${T.map(x => `<h4>${lineaTema(x.s.titulo)}</h4>${(x.s.html.match(/<ul>[\s\S]*?<\/ul>/) || [''])[0]}`).join('')}`, { fuentes: [...new Map(T.map(x => [x.t.id, { t: `Arte: ${x.t.titulo}`, u: url('arte', x.t.id) }])).values()], sigue: ['Cómo comentar una obra de arte', ...deQuienEs(o)], sec: { m: 'arte', t: T[0].t.id } });
+  }
+
+  // «¿de qué estilo es la Alhambra?», «¿qué tiene de especial Las meninas?», «¿qué quiso decir Munch con El grito?». Una línea por estilo: «estilo | autorías»; con «=», títulos concretos, que mandan
+  const ESTILO = `Renacimiento | =palacio de carlos v, monasterio de el escorial, hospital de tavera, biblia de gutenberg
+Renacimiento por dentro y Barroco por fuera, porque se tardó más de un siglo en hacer | =san pedro del vaticano
+Entre el Manierismo y el Barroco: es el modelo de las iglesias jesuitas | =il gesu
+Manierismo, el final del Renacimiento | =biblioteca laurenciana
+Protocubismo: es el cuadro que abre el Cubismo | =las senoritas de avignon
+Cubismo analítico | =retrato de ambroise vollard, retrato de picasso
+Cubismo sintético | =naturaleza muerta con silla de rejilla, los tres musicos, violin y uvas
+Cubismo, con la fuerza del Expresionismo y algo de Surrealismo | =guernica, mujer ante el espejo
+Surrealismo | =la mujer cuchara
+Rococó, alegre y claro: es un cartón para tapiz | =el quitasol
+Entre el Neoclasicismo y el Romanticismo | =la familia de carlos iv, la condesa de chinchon
+Romanticismo, que Goya empieza en España | =el 2 de mayo en madrid, el 3 de mayo en madrid, los caprichos, el sueno de la razon produce monstruos
+Pinturas negras: van por delante de su época y anuncian el Expresionismo | =saturno, duelo a garrotazos, perro semihundido, el aquelarre
+El último Goya: la pincelada ya parece impresionista | =la lechera de burdeos
+Retrato romano para un entierro egipcio | =retrato funerario de el fayum
+Arquitectura contemporánea | moneo, nouvel, calatrava
+Organicismo: la forma parece crecer, como un ser vivo | oiza, utzon
+Todavía figurativo, camino de la abstracción | =el arbol rojo, el arbol gris, manzano en flor
+Neoclasicismo, con el gusto romántico por Oriente | =la gran odalisca, el bano turco
+Barroco clasicista | =palacio de versalles, palacio real de madrid
+Arte egipcio | imhotep, tutmose, egipto
+Arte griego, época clásica | ictino, policleto, miron, fidias, praxiteles, lisipo
+Arte helenístico | agesandro
+Arte romano | adriano, flavia, ingenieria romana, cayo julio
+Arte bizantino | antemio
+Románico | maestro de tahull, gisleberto
+Románico, ya camino del Gótico | maestro mateo
+Gótico | pere compte
+Gótico italiano, el *Trecento*. Giotto ya anuncia el Renacimiento | giotto, duccio, simone martini
+Pintura flamenca del siglo XV | eyck, weyden
+Pintura flamenca, entre la Edad Media y el Renacimiento | bosco
+Renacimiento, *Quattrocento* | masaccio, brunelleschi, botticelli, donatello, ghiberti, alberti, michelozzo, mantegna, fra angelico
+Renacimiento, *Cinquecento* | da vinci, rafael, miguel angel, bramante, palladio, sangallo
+Renacimiento, escuela veneciana | tiziano, giorgione, veronese, tintoretto
+Manierismo, el final del Renacimiento | cellini, giambologna, el greco
+Renacimiento | anguissola, durero, alonso berruguete, juan de juni, juan de alava
+Barroco | bernini, borromini, caravaggio, gentileschi, rubens, rembrandt, vermeer, velazquez, zurbaran, murillo, ribera, gregorio fernandez, pedro de mena, juan de mesa, montanes, manuel pereira, anonimo sevillano, luisa roldan, clara peeters, longhena, ardemans, narciso tome, churriguera, casas novoa, le vau, ventura rodriguez
+Rococó | watteau, fragonard
+Entre el Rococó y el Neoclasicismo | vigee
+Neoclasicismo | soufflot, langhans, villanueva, louis david, ingres, sabatini, vignon, canova
+Romanticismo | gericault, delacroix, friedrich, turner, constable
+Goya no cabe en un estilo. Empieza cerca del Rococó, retrata como un ilustrado y acaba adelantándose al Romanticismo y al Expresionismo | goya
+Realismo | courbet, millet, daumier
+Entre el Realismo y el Impresionismo | manet
+Impresionismo | monet, renoir, degas, morisot, cassatt
+Luminismo, cercano al Impresionismo | sorolla
+Puntillismo o Neoimpresionismo | seurat
+Posimpresionismo | van gogh, cezanne, gauguin, lautrec
+Simbolismo, y anuncia el Expresionismo | munch
+Expresionismo | kirchner, kollwitz, schiele, franz marc
+Fauvismo | matisse
+Cubismo | picasso, juan gris, gargallo
+Futurismo | balla, boccioni
+Abstracción | kandinsky, kandinski, klint, brancusi
+Neoplasticismo, abstracción geométrica | mondrian
+Vanguardias, entre la figura y la abstracción | klee
+Suprematismo | malevich
+Constructivismo ruso | tatlin, lissitzky
+Dadaísmo | duchamp
+Surrealismo | dali, magritte, miro, bunuel
+Arquitectura del hierro | eiffel, paxton
+Eclecticismo del siglo XIX | garnier
+Escuela de Chicago | sullivan, jenney, burnham
+Modernismo catalán | gaudi, domenech
+Modernismo, el *Art nouveau* | horta, guimard, mackintosh, mucha
+Secesión de Viena, el Modernismo austriaco | olbrich, klimt
+*Art déco* | van alen
+Arquitectura orgánica | wright
+Movimiento Moderno, el Racionalismo | gropius, corbusier, mies
+Deconstructivismo | gehry
+Escultura moderna: rompe con lo académico y deja a la vista la huella de la mano | rodin, claudel
+Escultura abstracta | chillida
+Expresionismo abstracto | pollock
+Informalismo | saura
+*Pop art* | lichtenstein
+*Land art* | smithson
+Realismo del siglo XX | hopper, antonio lopez
+Figuración de posguerra, cercana al Existencialismo | giacometti
+Pintura mexicana del siglo XX, cercana al Surrealismo aunque ella lo negaba | frida kahlo
+Escultura contemporánea | bourgeois
+Intervención en un lugar, cerca del *Land art* | christo
+Cine soviético de montaje | eisenstein
+Fotografía documental | capa, lange
+Los primeros pasos de la fotografía | niepce, daguerre, muybridge
+Barroco tardío | panini
+*Arts and Crafts* | william morris
+Estampa japonesa, *ukiyo-e* | hokusai, hiroshige`.split('\n').map(l => { const [e, a] = l.split(' | '); return { e, t: a[0] === '=', a: a.replace(/^=/, '').split(', ') }; });
+  function estiloDe(o) {
+    const T = o.n.map(y => forma(y)), A = ` ${forma(o.a)} `; if (/^(arte|estilo|cultura|g[oó]tico|rom[aá]nico|primer rom[aá]nico|plateresco|Neol[ií]tico|Paleol[ií]tico)/.test(o.a)) { const e = o.a.replace(/;.*|, (?:de autor|reinado|se discute).*/, ''); return e[0].toUpperCase() + e.slice(1); }
+    const x = ESTILO.find(s => s.t && s.a.some(y => T.some(t => sinArt(t) === sinArt(forma(y))))) || ESTILO.find(s => !s.t && s.a.some(y => y === 'rafael' ? A === ' rafael ' : A.includes(` ${forma(y)} `))); return x ? x.e : '';
+  }
+  function sobreObra(n, ctx) {
+    const e = n.match(/^(?:y )?(?:(?:de |a )?que (?:estilo|movimiento|corriente)(?: artistic[oa])? (?:es|son|tiene|pertenece|corresponde|sigue)|(?:cual es )?el estilo de(?:l)?) (.{3,60})$/) || n.match(/^(?:y )?(.{3,60}?) (?:(?:de |a )?que estilo (?:es|tiene|pertenece))$/), p = !e && n.match(/^(?:y )?(?:que tienen? de especial|por que (?:es|fue|son) (?:tan )?(?:importantes?|famos[oa]s?|conocid[oa]s?|especial(?:es)?|innovador[ae]?s?|revolucionari[oa]s?)|que importancia tienen?) (.{3,60})$/), d = !e && !p && n.match(/^(?:y )?que (?:quiso|quiere|queria) (?:decir|expresar|contar|transmitir|representar) (?:[a-zñ]+ ){0,4}?(?:con|en) (.{3,60})$/), c = e || p || d; if (!c) return null;
+    const z = sinArt(forma(c[1]).replace(/^(?:cuadro|obra|pintura|escultura|estatua|edificio|iglesia) (?:(?:de|del|titulad[oa]|llamad[oa]) )?/, '')), H = repertorio().O.filter(o => o.u.startsWith('arte') && o.n.some(y => [z, sinArt(forma(c[1]))].includes(sinArt(forma(y)))));
+    if (!e) for (const y of [forma(c[1]), z]) for (const k of [`${y} analisis`, `analisis de ${y}`]) if (repertorio().K.has(k)) return literal(k, k, ctx);
+    if (e && H.length > 1 && new Set(H.map(estiloDe)).size > 1 && H.every(estiloDe)) return R(`<p>Hay más de una con ese nombre:</p><ul>${H.map(o => `<li>${titulado(o)}, de ${esc(o.a)}: <b>${lineaTema(estiloDe(o))}</b>.</li>`).join('')}</ul>`, { fuentes: [...new Map(H.flatMap(suLeccion).map(f => [f.u, f])).values()].slice(0, 3), sigue: H.slice(0, 2).map(o => `Comenta ${/^David$/.test(o.n[0]) ? `el David de ${o.a}` : o.n[0]}`) });
+    if (H.length && (!e || estiloDe(H[0]))) { const r = comentaObra(`comenta ${c[1]}`, ctx); if (!r) return null; return e ? { ...r, h: `<p><b>${lineaTema(estiloDe(H[0]))}</b>.</p>${r.h}` } : r; }
+    for (const de of ['de', 'del']) { const k = `caracteristicas ${de} ${z}`; if (repertorio().K.has(k)) return literal(k, k, ctx); const g = `caracteristicas ${de} ${forma(c[1])}`; if (repertorio().K.has(g)) return literal(g, g, ctx); } return null;
   }
 
   function deTitulo(q, n, ctx) {
@@ -473,7 +574,7 @@
     if (H.length && H[0].s && H[0].s.length) return R(h + senala(H[0]), { o, fuentes: F, sigue: ['Cómo comentar una obra de arte', ...deQuienEs(H[0])] }); if (norm(n).split(' ').length < 3) return null; const r = delFondo(q, n, ctx); return !r.nose && forma(plano(r.h || '')).includes(z) ? { ...r, o, h: h + r.h } : R(h, { o, fuentes: F });
   }
   // en cursiva van los títulos, no los edificios ni las piezas antiguas que se conocen por un nombre puesto después («la catedral de Burgos», «la Venus de Milo»)
-  const EDIFICIO = /^(?:templo|edificio|arco|columna con|puente|iglesia|palacio|alminar|torre|catedral|abad|claustro|panteón|basílica|villa|casa|fuente|retablo|fachada|puerta|portada|plaza|hospital|capilla|biblioteca|rascacielos|almacenes|museo|escuela|sala de|cripta|parque|acueducto|mezquita|tumba|conjunto|altar|escultura y arquitectura|bronce dorado|teatro; está)/, NOMBRE = /^(?:arte|cultura|gótico|románico|primer románico|plateresco|Neolítico|Paleolítico|Egipto|Imperio)/, titulado = o => o.e || EDIFICIO.test(o.q) || NOMBRE.test(o.a) ? esc(o.n[0]) : `<i>${esc(o.n[0])}</i>`, ficha = o => { const may = s => s[0].toUpperCase() + s.slice(1), [q0, donde = ''] = (o.q || '').split('; '); return `<p>${[`${titulado(o)}. ${esc(may(o.a))}, ${lineaTema(o.f)}`, q0 && lineaTema(may(q0)), o.d ? `Dónde está: ${esc(o.d)}` : donde && esc(may(donde))].filter(Boolean).map(s => s.replace(/\.$/, '')).join('. ')}.</p>`; };
+  const EDIFICIO = /^(?:templo|edificio|arco|columna con|puente|iglesia|palacio|alminar|torre|catedral|abad|claustro|panteón|basílica|villa|casa|fuente|retablo|fachada|puerta|portada|plaza|hospital|capilla|biblioteca|rascacielos|almacenes|museo|escuela|sala de|cripta|parque|acueducto|mezquita|tumba|conjunto|altar|escultura y arquitectura|bronce dorado|teatro; está)/, NOMBRE = /^(?:arte|cultura|gótico|románico|primer románico|plateresco|Neolítico|Paleolítico|Egipto|Imperio)/, titulado = o => o.e || EDIFICIO.test(o.q) || NOMBRE.test(o.a) ? esc(o.n[0]) : `<i>${esc(o.n[0])}</i>`, ficha = o => { const may = s => s[0].toUpperCase() + s.slice(1), [q0, donde = ''] = (o.q || '').split('; '); return `<p>${[`${titulado(o)}. ${esc(may(o.a))}, ${lineaTema(o.f)}`, q0 && lineaTema(may(q0)), o.d ? (/^[a-zà-ÿ]/.test(o.d) ? esc(may(o.d)) : `Dónde está: ${esc(o.d)}`) : donde && esc(may(donde))].filter(Boolean).map(s => s.replace(/\.$/, '')).join('. ')}.</p>`; };
 
   // lo que las líneas del tiempo sitúan en un año, con lo de la materia que toca primero y sin repetir el mismo hecho con otras palabras
   const deAno = (y, s) => new RegExp(`(^|\\D)${y}(\\D|$)`).test(s);
@@ -706,6 +807,13 @@
     // «landa» es un matorral y también como mucha gente escribe la letra lambda
     if (/^(?:y )?que es (?:la |una )?landa$/.test(n) && !/^(?:fisica|quimica|mat|cs|tecnologia)$/.test(ctx.m || '')) { const d = define(q, n, { ...ctx, m: 'geografia' }); if (d) return { ...d, h: `${d.h}<p>Si preguntas por la letra griega λ, se escribe <b>lambda</b>.</p>`, sigue: ['¿Qué es lambda?', ...(d.sigue || []).slice(0, 2)] }; }
     { const r = literal(q, n, ctx); if (r) return r; }
+    { const r = sobreObra(n, ctx); if (r) return r; }
+    // «¿puedo donar sangre a un A positivo si soy 0 negativo?»: sí o no, y la tabla
+    if (/\b(?:don(?:ar|o|a)|donante|transfusion|recib(?:ir|o|e)|darle|dar)\b/.test(n) && (/\bsangre\b|positiv|negativ|grupo sangu/.test(n) || /(?:^|\s)(?:ab|a|b|0|o)\s?[+−-](?=\s|\?|$)/i.test(q)) && repertorio().K.has('quien puede donar sangre a quien')) {
+      const G = [...q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').matchAll(/(?:^|[\s,(¿])((?:a|al|a un|a una) )?(?:(?:grupo|de tipo|del) )?(ab|a|b|0|o|cero)\s*(?:rh\s*)?(positivo|negativo|\+|-|−)/g)].map(x => ({ r: !!x[1], g: x[2].replace(/^(o|cero)$/, '0').toUpperCase(), p: /^p|\+/.test(x[3]) })), T = literal('quien puede donar sangre a quien', 'quien puede donar sangre a quien', ctx);
+      if (G.length === 2 && T) { const rec = /\brecib/.test(n), i = G.findIndex(x => x.r), a = rec ? G[1] : i < 0 ? G[0] : G[1 - i], b = G[1 - G.indexOf(a)], di = x => `${x.g} ${x.p ? 'positivo' : 'negativo'}`, abo = a.g === '0' || a.g === b.g || b.g === 'AB', rh = !a.p || b.p; return { ...T, h: `<p><b>${abo && rh ? 'Sí' : 'No'}</b>: ${abo && rh ? `quien es ${di(b)} puede recibir sangre de ${di(a)}, porque no lleva nada que sus defensas no conozcan` : `la sangre ${di(a)} lleva ${[!abo && (a.g === 'AB' ? 'antígenos A y B' : `el antígeno ${a.g}`), !rh && 'el factor Rh'].filter(Boolean).join(' y ')}, y las defensas de quien es ${di(b)} la atacarían`}.</p>${T.h}` }; } if (T && !G.length && /\b(?:donar|donante|transfusion)\b/.test(n) && !/hij[oa]s?|padre|madre/.test(n)) return T;
+    }
+    if (/^(?:y )?(?:como se )?que (?:tipo de )?voz (?:tengo|soy|es la mia)\b/.test(n) && repertorio().K.has('que voz tengo')) return literal('que voz tengo', 'que voz tengo', ctx);
     if (ctx.ej && /^(?:y )?(?:(?:dame|dime|ver|ensename|quiero|cual es|pon(?:me)?) )?(?:la |su )?(?:solucion|respuesta|resolucion)$/.test(n)) return R('<p>Está en el propio ejercicio: contesta, aunque sea a ojo, y sale explicada paso a paso.</p>', { sigue: ['Otro ejercicio'] });
     { const r = pideCurio(q, n, ctx) || ponEjer(q, n, ctx); if (r) return R(r.h, r); }
     { const r = charla(n) || deObra(n, ctx) || hilo(q, n, ctx); if (r) return r; }
