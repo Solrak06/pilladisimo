@@ -184,9 +184,9 @@
       ctx.fillStyle = c.ink3; ctx.font = F('12px "IBM Plex Mono",monospace');
       const ly = Math.min(Math.max(y0 + 13, 12), this.H - 4), lx = Math.min(Math.max(x0 + 4, 4), this.W - 30);
       ctx.textAlign = 'center';
-      for (let x = Math.ceil(v.xmin / sx) * sx; x <= v.xmax; x += sx) { if (Math.abs(x) < sx / 2) continue; ctx.fillText(fmt(x, 2), this.X(x), ly); }
+      for (let x = Math.ceil(v.xmin / sx) * sx; x <= v.xmax; x += sx) { if (Math.abs(x) < sx / 2 || this.X(x) < 9 || this.X(x) > this.W - 9) continue; ctx.fillText(fmt(x, 2), this.X(x), ly); }
       ctx.textAlign = 'left';
-      for (let y = Math.ceil(v.ymin / sy) * sy; y <= v.ymax; y += sy) { if (Math.abs(y) < sy / 2) continue; ctx.fillText(fmt(y, 2), lx, this.Y(y) + 4); }
+      for (let y = Math.ceil(v.ymin / sy) * sy; y <= v.ymax; y += sy) { if (Math.abs(y) < sy / 2 || this.Y(y) < 9 || this.Y(y) > this.H - 5) continue; ctx.fillText(fmt(y, 2), lx, this.Y(y) + 4); }
     }
     fn(f, color, w = 2.5, o = {}) {
       const { ctx } = this; ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.lineJoin = 'round';

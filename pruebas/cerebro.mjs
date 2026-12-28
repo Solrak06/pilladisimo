@@ -1,7 +1,7 @@
 // node pruebas/cerebro.mjs [-v]   Preguntas reales con lo que la respuesta tiene que contener (o la fuente a la que debe llevar)
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), w = { console }; w.window = w; const ctx = vm.createContext(w), run = f => vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f });
-['js/materias.js', ...fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f), 'js/temario.js', 'js/temario/titulos.js', ...['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(f => `js/temario/${f}.js`), 'js/calculo.js', 'js/examenes.js', ...fs.readdirSync(path.join(raiz, 'data/examenes')).map(f => 'data/examenes/' + f), 'data/modelos-madrid.js', 'data/fechas-pau.js', 'data/glosario.js', 'data/repertorio.js', 'data/palabras.js', 'data/arte.js', 'js/indice.js', 'data/afirma.js', 'data/afirma-lecciones.js', 'js/afirma.js', 'js/casos.js', 'js/organica.js', 'js/cuentas-mates.js', 'js/cuentas-empresa.js', 'js/cuentas-fisica.js', 'js/cuentas-quimica.js', 'js/cuentas-biologia.js', 'js/cuentas-tecnologia.js', 'js/cuentas-tierra.js', 'js/cuentas-cs.js', 'js/cuentas-ingles.js', 'js/cuentas-lengua.js', 'js/cuentas-verbos.js', 'js/cuentas-latin.js', 'js/cuentas-musica.js', 'js/cuentas.js', 'data/vidas.js', 'js/vidas.js', 'js/orden.js', 'js/hilo.js', 'js/formulas.js', ...fs.readdirSync(path.join(raiz, 'data/formulas')).filter(f => f.endsWith('.js')).map(f => 'data/formulas/' + f), 'js/formulas-pide.js', 'js/cerebro.js'].forEach(run);
+['js/materias.js', ...fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f), 'js/temario.js', 'js/temario/titulos.js', ...['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(f => `js/temario/${f}.js`), 'js/calculo.js', 'js/examenes.js', ...fs.readdirSync(path.join(raiz, 'data/examenes')).map(f => 'data/examenes/' + f), 'data/modelos-madrid.js', 'data/fechas-pau.js', 'data/climas.js', 'data/glosario.js', 'data/repertorio.js', 'data/palabras.js', 'data/arte.js', 'js/indice.js', 'data/afirma.js', 'data/afirma-lecciones.js', 'js/afirma.js', 'js/casos.js', 'js/organica.js', 'js/cuentas-mates.js', 'js/cuentas-empresa.js', 'js/cuentas-fisica.js', 'js/cuentas-quimica.js', 'js/formulador.js', 'js/cuentas-biologia.js', 'js/cuentas-tecnologia.js', 'js/cuentas-tierra.js', 'js/cuentas-cs.js', 'js/cuentas-ingles.js', 'js/cuentas-lengua.js', 'js/cuentas-verbos.js', 'js/cuentas-latin.js', 'js/cuentas-musica.js', 'js/cuentas.js', 'data/vidas.js', 'js/vidas.js', 'js/orden.js', 'js/hilo.js', 'js/formulas.js', ...fs.readdirSync(path.join(raiz, 'data/formulas')).filter(f => f.endsWith('.js')).map(f => 'data/formulas/' + f), 'js/formulas-pide.js', 'js/cerebro.js'].forEach(run);
 const V = process.argv.includes('-v'), P = w.CEREBRO.plano; let ok = 0, mal = 0;
 const t = (q, re, c = {}) => { let r; try { r = w.CEREBRO.responde(q, { azar: () => 0, ...c }); } catch (e) { r = { h: 'EXCEPCIÓN ' + e.stack.split('\n').slice(0, 2) }; } const s = (r.h || JSON.stringify(r)) + ' ' + (r.fuentes || []).map(f => f.u + ' ' + f.t).join(' '), b = re.test(s) && !/undefined|NaN|\[object/.test(s) && !(/<table>/.test(s) && !/#\/formulas\//.test(s)); /* una tabla sin su clase sale sin rayas y se corta en el móvil (las de los esquemas de Gramática las viste el panel) */ b ? ok++ : mal++; if (!b || V) console.log(b ? '✓' : '✗', q, c.m ? `[${c.m}]` : '', '\n    ', P(s).slice(0, 260)); };
 // cálculo
@@ -195,7 +195,7 @@ for (const [q, re] of Object.entries({ 'asintotas de (2x^2+3)/(x+1)': /2x-2/, 'd
 // latín, griego y tecnología: evoluciones paso a paso, declinaciones y conjugaciones enteras
 for (const [q, re] of Object.entries({ 'evolucion de lupum': /lobo.*lupu.*lopo/, 'de oculum a ojo': /oclo/, 'de donde viene la palabra hijo': /filium/, 'evolucion de pullum': /No tengo.*por orden/, 'evolucion de las especies': /generaciones/, 'latinismo grosso modo': /grandes rasgos/, 'perfecto de amo': /amāv<b>ī/, 'imperfecto de subjuntivo de amo': /am<b>ārem/, 'pasiva de amo': /am<b>ātur/, 'conjuga amo': /am<b>ābō/, 'declina logos': /λόγῳ/, 'declina pater': /patr<b>is/, 'declina pater en griego': /πατράσι/, 'conjuga lyo': /λέλυκα/, 'subjuntivo de λύω': /λύωμεν/, 'conjuga eimi': /ἐσμέν/, 'transcribe δημοκρατία': /demokratia/, 'transcribe ἄγγελος': /angelos/, 'usos del ablativo': /espada/, 'plauto y terencio diferencias': /Adelphoe/, 'sujeto de me gustan los helados': /complemento indirecto/, 'sinonimos de alegre': /dle\.rae\.es/, 'diagrama de fases hierro carbono': /727/, 'circuito rlc serie': /X_L-X_C/, 'que es un arduino': /microcontrolador/, 'tipos de corrosion': /Galvánica/ })) t(q, re);
 // comentar una obra de arte, y lo que se entiende mal si dos palabras comparten definición: cada una, con la suya
-for (const [q, re] of Object.entries({ 'comenta las meninas': /1656.*infanta/, 'comentario del partenon': /Ictino.*dóric/, 'analiza el grito de munch': /1893.*Qué señalar/, 'comentario del david de miguel angel': /contrapposto/, 'explica la gioconda': /sfumato/, 'comentar el entierro del conde de orgaz': /Greco.*Qué señalar/, 'comentario de la sagrada familia': /Gaud(?!.*azotea)/, 'comentario de luces de bohemia': /esperpento/, 'comentario de texto': /lengua\/comentario-texto/, 'explica la revolucion francesa': /1789/,
+for (const [q, re] of Object.entries({ 'comenta las meninas': /1656.*infanta/, 'comentario del partenon': /Ictino.*dóric/, 'analiza el grito de munch': /1893.*Qué señalar/, 'comentario del david de miguel angel': /contrapposto/, 'explica la gioconda': /fumato/, 'comentar el entierro del conde de orgaz': /Greco.*Qué señalar/, 'comentario de la sagrada familia': /Gaud(?!.*azotea)/, 'comentario de luces de bohemia': /esperpento/, 'comentario de texto': /lengua\/comentario-texto/, 'explica la revolucion francesa': /1789/,
   'quien es octavio paz': /1990.*laberinto/, 'que es el verbo': /lengua\/sintaxis/, 'que es la voz pasiva': /lengua\/sintaxis/, 'voz pasiva latina': /amatur|latin\//, 'que es la concentracion parcelaria': /parcelas/, 'como concentrarme mas': /móvil/, 'que es la academia valenciana de la llengua': /normativa/, 'me hace falta academia': /por tu cuenta/, 'que son los sinonimos': /alabras distintas/, 'sinonimos de feliz': /RAE/, 'que es una estrella': /fusiona/, 'que es un anticuerpo': /forma de Y/, 'platon': /filosofia\//,
   'que es la homeostasis': /estable/, 'que es una mezcla': /generales\//, 'que es la genetica': /herencia/, 'que es la estadistica': /cs\//, 'condizionale': /italiano\//, 'accentuacio catalana': /catalan\/ortografia/, 'comment ecrire une lettre': /frances\//, 'ser y estar en portugues': /ficar/,
   'como dibujar una elipse': /focos.*afinidad/, 'como hacer un pentagono': /diagonal/, 'como se hace una tangente a una circunferencia': /R-r/, 'inversion en dibujo tecnico': /dibujo\/potencia/, 'interseccion recta y plano': /lambda/, 'que es una escala 1:50': /50.cm/, 'poligonos estrellados': /saltando/, 'rectas notables del plano': /inclinación/,
@@ -220,7 +220,7 @@ for (const [q, re] of Object.entries({ 'ph de una disolucion tampon con 0,1 M de
   'densidad del co2 a 0 ºC y 1 atm': /1,97 g\/L/, 'volumen de naoh 0,1 M para neutralizar 25 ml de h2so4 0,05 M': /25 mL/, 'moleculas en 9 g de agua': /3,01·10/, 'reactivo limitante 10 g de hidrogeno y 10 g de oxigeno forman agua': /11,3 g/, 'entalpia de reaccion con energias de enlace H-H 436 Cl-Cl 242 H-Cl 431': /−184/, 'precipita agcl al mezclar 50 ml de agno3 0,001 M con 50 ml de nacl 0,001 M ks 1,8e-10': /precipita/,
   'ordena por energia de ionizacion Na Mg Al': /Na &lt; Al &lt; Mg/, 'orden de punto de ebullicion H2O H2S HF': /enlaces de hidrógeno/, 'hacia donde se desplaza N2 + 3H2 = 2NH3 si aumenta la presion': /derecha/, 'ph de una disolucion saturada de mg(oh)2 ks 1,2e-11': /10,46/, 'cuantos ml de kmno4 0,02 M hacen falta para valorar 25 ml de fe2+ 0,1 M': /25 mL/, 'ph de una disolucion de naoh con 4 g en 2 L': /12,7/, 'si diluyo 10 veces una disolucion de hcl de ph 2 que ph queda': /= <b>3<\/b>/,
   'ajusta KMnO4 + H2O2 + H2SO4 -> MnSO4 + O2 + K2SO4 + H2O': /5\\,.*reductor.*por 5/, 'ajusta MnO4- + Fe2+ + H+ -> Mn2+ + Fe3+ + H2O': /oxidante/, 'que se oxida en Zn + CuSO4 -> ZnSO4 + Cu': /Zn pasa de 0 a \+2/, 'reacciona el cobre con el acido clorhidrico': /no reacciona/, 'una disolucion de fecl3 es acida o basica': /ácida/, 'que indicador uso para valorar acido acetico con naoh': /fenolftaleína/,
-  'que elemento tiene configuracion 1s2 2s2 2p6 3s2 3p4': /azufre/, 'electrones desapareados del Fe2+': /<b>4<\/b>/, 'ordena NaF, NaCl, NaBr por energia reticular': /NaBr\}.*&lt;.*NaCl\}.*&lt;.*NaF/, 'formula del sulfato de cromo(III)': /Cr_\{2\}\(SO_\{4\}\)_\{3\}/, '100 g de caliza con 80% de pureza en CaCO3 se descomponen, que volumen de co2 se obtiene a 25 ºC y 1 atm': /19,5 L/, 'acido clorhidrico concentrado': /./, 'no consigo estar concentrado': /móvil/ })) t(q, re);
+  'que elemento tiene configuracion 1s2 2s2 2p6 3s2 3p4': /azufre/, 'electrones desapareados del Fe2+': /<b>4<\/b>/, 'ordena NaF, NaCl, NaBr por energia reticular': /NaBr\}.*&lt;.*NaCl\}.*&lt;.*NaF/, 'formula del sulfato de cromo(III)': /Cr<sub>2<\/sub>\(SO<sub>4<\/sub>\)<sub>3/, '100 g de caliza con 80% de pureza en CaCO3 se descomponen, que volumen de co2 se obtiene a 25 ºC y 1 atm': /19,5 L/, 'acido clorhidrico concentrado': /./, 'no consigo estar concentrado': /móvil/ })) t(q, re);
 // Biología con datos: js/cuentas-biologia.js (los datos al azar, en pruebas/biologia.mjs)
 for (const [q, re] of Object.entries({ 'padre daltonico y madre portadora': /1\/2 daltónicas/, 'padre A y madre B pueden tener un hijo O': /ii/, 'cruza AaBb x AaBb': /9\/16/, 'el 9% de una poblacion es recesivo, cuantos heterocigotos hay': /0,42/, 'un adn tiene 30% de adenina, cuanta citosina': /20/, 'arnm de la cadena TACGGCATT': /AUG/, 'cuantos aminoacidos codifica un arnm de 300 nucleotidos': /100/, 'cuantos cromosomas hay en anafase II si 2n = 8': /8 cromosomas/,
   'que es el splicing': /intrones/, 'que es un quiasma': /./, 'que es la clorofila': /pigmento verde/, 'que es la memoria inmunologica': /vacunas/, 'hematie en agua destilada': /reventar/, 'cuanto adn hay en g2 respecto a g1': /doble/, 'como se lee un arbol genealogico': /recesivo/, 'como resolver un problema de genetica': /gametos/, 'como se sabe si es homocigotico': /prueba/, 'que es km en una enzima': /mitad/,
@@ -341,4 +341,52 @@ t('qué es una rambla', /seco/, { m: 'geografia' });
 t('segunda ley de Mendel', /3 amarillos/, { m: 'biologia' });
 t('mide el verso en tanto que de rosa y azucena', /endecasílabo/, { m: 'lengua' });
 t('analiza la métrica de en tanto que de rosa y azucena', /endecasílabo/, { m: 'lengua' });
+// «el David de Miguel Ángel»: el título y quien lo hizo
+t('el david de miguel angel', /Miguel Ángel/, { m: 'arte' });
+t('el discobolo de miron', /Discóbolo.*zigzag/);
+t('el doriforo de policleto', /Doríforo.*Policleto/);
+t('la gioconda', /Leonardo.*Louvre.*fumato/);
+t('la torre de babel', /Brueghel.*1563/);
+t('comenta la virgen del rosario de murillo', /Murillo.*Prado.*tenebrista/);
+t('la danza', /moverse|danza-historia/i, { m: 'musica' });
+t('climograma de Sevilla', /538\smm.*mediterráneo/s, { m: 'geografia' });
+t('ponme un ejemplo de climograma comentado', /AEMET/, { m: 'geografia' });
+t('distancia del origen al plano que pasa por A(1,0,0), B(0,2,0) y C(0,0,3)', /0,8571/, { m: 'mat' });
+t('en una urna hay 5 rojas, 3 verdes y 2 azules, se sacan 3 con devolución, probabilidad de una de cada color', /0,18/, { m: 'mat' });
+t('pka de 4 y pka de 5, cuál es más ácido', /=4/, { m: 'quimica' });
+t('superlativo de expensive', /the most expensive/, { m: 'ingles' });
+t('resuelve por Cramer x+y+z=6; 2x-y+z=3; x+2y-z=2', /vmatrix.*z=3/s, { m: 'mat' });
+t('postulados de Bohr', /cuantizado/, { m: 'quimica' });
+t('cuáles son los presocráticos', /Anaxímenes/, { m: 'filosofia' });
+t('quién aparece en Las meninas', /Nieto/, { m: 'arte' });
+t('qué critica Aristóteles a Platón', /tercer hombre/, { m: 'filosofia' });
+t('qué es el trópico de Cáncer', /solsticio de junio/, { m: 'geografia' });
+t('f(x)=x^2-4x+3', /mínimo/, { m: 'mat' });
+t('área bajo la curva x^3-x entre -1 y 1', /0,5.*Eso no es el área/s, { m: 'mat' });
+t('área del recinto limitado por y=x^2-1, el eje OX y las rectas x=0 y x=2', /Área: <b>2<\/b>\sunidades/, { m: 'mat' });
+t('área entre x^2 y x entre 0 y 3', /4,8333/, { m: 'mat' });
+t('área de sen(x) entre 0 y 2pi', /Área: <b>4<\/b>\s/, { m: 'mat' });
+t('derivada de ln(x^2+1) en x=1', /pendiente de la recta tangente/, { m: 'mat' });
+t('derechos fundamentales', /recurso de amparo/, { m: 'historia' });
+t('segunda ley de la termodinámica', /entropía<\/?\w*>? del universo|entropía del universo|Segundo/, { m: 'quimica' });
+t('por qué caen igual los cuerpos', /al dividir/, { m: 'fisica' });
+t('cuántas partes tiene el Quijote', /1615/, { m: 'lengua' });
+t('qué es el BOE', /Una ley no obliga/, { m: 'historia' });
+t('declaración universal de los derechos humanos', /1948/, { m: 'historia' });
+t('frases de Kant', /cielo estrellado/, { m: 'filosofia' });
+t('por qué es famosa la Gioconda', /1911/, { m: 'arte' });
+t('qué representa la rendición de Breda', /Las lanzas/, { m: 'arte' });
+t('2 moles de un gas a 27 grados y 1 atm', /49,2/, { m: 'quimica' });
+t('biomas', /Taiga/, { m: 'geologia' });
+t('fórmula del sulfato de hierro (III)', /Fe<sub>2<\/sub>\(SO<sub>4<\/sub>\)<sub>3/, { m: 'quimica' });
+t('fórmula de sulfato de cobre', /más de un número de oxidación/, { m: 'quimica' });
+t('nombra FeCl2, Na2O y HNO3', /ácido nítrico/, { m: 'quimica' });
+t('NO3-', /nitrato/, { m: 'quimica' });
+t('ácido perclórico', /\+7/, { m: 'quimica' });
+t('fórmula del trióxido de aluminio', /no cuadran/, { m: 'quimica' });
+t('qué es el carbonato de calcio', /CaCO/, { m: 'quimica' });
+t('fórmula empírica de un óxido de hierro con 70 % de hierro', /Fe_\{2\}O_\{3\}|Fe<sub>2/, { m: 'quimica' });
+t('normal media 100 desviación 15', /68/, { m: 'mat' });
+t('a qué movimiento pertenece La Regenta', /Realismo/, { m: 'lengua' });
+t('estilo de Don Giovanni', /Clasicismo/, { m: 'musica' });
 console.log(`${ok} bien, ${mal} mal`); process.exit(mal ? 1 : 0);

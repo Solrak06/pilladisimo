@@ -3,6 +3,9 @@
    y que ningún término sale dos veces en la misma materia. */
 window.GLOSARIO = String.raw`
 @ lengua
+Dulcinea; Dulcinea del Toboso | lit-realismo | La dama de don Quijote. En realidad es **Aldonza Lorenzo**, una labradora del Toboso: él le pone nombre y nobleza porque un caballero necesita a quien amar. Nunca sale en escena.
+Sancho Panza | lit-realismo | El escudero de don Quijote: un labrador vecino suyo, práctico y con refranes para todo. Lo sigue porque le promete una ínsula, y acaba creyendo en él más que nadie.
+Rocinante | lit-realismo | El caballo de don Quijote, flaco y viejo. El nombre juega con «rocín» y «antes»: antes fue rocín, y ahora es el primero de los rocines.
 interrogativa indirecta; oración interrogativa indirecta; interrogativas indirectas | sintaxis | Una pregunta metida dentro de otra oración, sin signos: «No sé **si vendrá**», «Dime **quién es**». Es una subordinada sustantiva.
 modalidad oracional; modalidad; modalidades oracionales; actitud del hablante; oración enunciativa; oración interrogativa; oración exclamativa; oración imperativa; oración exhortativa; oración desiderativa; oración dubitativa | sintaxis | La actitud de quien habla, que da el tipo de oración: **enunciativa** («Llueve»), **interrogativa** («¿Llueve?»), **exclamativa** («¡Cómo llueve!»), **imperativa** o exhortativa («Entra»), **desiderativa**, un deseo («Ojalá llueva»), o **dubitativa** («Quizá llueva»).
 núcleo; núcleo de un sintagma; núcleo del sujeto; núcleo del predicado | sintaxis | La palabra principal de un grupo, la que manda y no se puede quitar. En *el perro de Ana*, *perro*. Le da el nombre: si es un nombre, el grupo es **nominal**; si es un verbo, **verbal**.
@@ -372,6 +375,9 @@ género literario; géneros literarios | lit-realismo | Cada gran familia de obr
 valor | comentario-texto | Depende de dónde lo leas. En un **texto**, algo que se considera bueno, como la libertad. En **sintaxis**, lo que hace una palabra en esa frase: los valores del «se». En **Matemáticas**, el número que toma una letra.
 clase; clases | morfologia | Un grupo de cosas parecidas. En Lengua hay nueve **clases de palabras**: sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción e interjección.
 @ historia
+BOE; Boletín Oficial del Estado | constitucion-1978 | El periódico oficial donde se publican las leyes, los decretos y los nombramientos. Una ley no obliga hasta que sale en él: entra en vigor a los veinte días, si no dice otra cosa.
+derechos humanos; Declaración Universal de los Derechos Humanos | espana-europa-mundo | Los que tiene cualquier persona solo por serlo. La **ONU** los reunió en la **Declaración Universal** el 10 de diciembre de **1948**, en París: **30 artículos**. La Constitución española manda leer los derechos fundamentales de acuerdo con ella.
+parlamento | constitucion-1978 | El órgano que representa a los ciudadanos: hace las leyes y controla al Gobierno. En España son las **Cortes Generales**, con el **Congreso** (350 diputados) y el **Senado**.
 Mano Negra | movimiento-obrero | Una supuesta sociedad secreta anarquista de Andalucía. En 1883 se la culpó de varios asesinatos en el campo de Jerez, y siete jornaleros fueron ejecutados al año siguiente. Se discute si existió: sirvió para perseguir al movimiento obrero.
 Década Moderada | isabel-ii | De 1844 a 1854: gobiernan los moderados, con el general **Narváez**. Guardia Civil (1844), Constitución de 1845, una reforma de los impuestos ese mismo año y el Concordato con la Iglesia, de 1851. Voto solo para los más ricos.
 Pacto de El Pardo; Pacto del Pardo | restauracion | El acuerdo de noviembre de 1885, al morir Alfonso XII: Cánovas deja el Gobierno a Sagasta y los dos partidos sostienen la regencia de **María Cristina de Habsburgo**. Asegura el turno.
@@ -397,7 +403,7 @@ comunismo | movimiento-obrero | La corriente que, desde Marx, quiere una socieda
 fascismo | bienio-frente-popular | El movimiento que Mussolini lleva al poder en Italia en 1922: jefe único, nación por encima de la persona, violencia contra el rival y rechazo de la democracia. En España lo sigue Falange, fundada en 1933.
 nacionalismo | nacionalismos-98 | La idea de que un pueblo con lengua, historia o costumbres propias forma una nación y debe decidir sobre sí mismo.
 revolución industrial | industria | El paso de fabricar a mano a fabricar con máquinas y en fábricas, desde finales del XVIII en Gran Bretaña. A España llega tarde y por zonas: textil en Cataluña, hierro en el País Vasco.
-sufragio universal; sufragio universal masculino; sufragio femenino | segunda-republica | Que voten todos los adultos, sin mirar cuánto dinero tienen. En España, para los hombres, en 1868 y otra vez en 1890. Las mujeres votaron por primera vez en unas generales en 1933.
+sufragio universal; voto universal; sufragio universal masculino; sufragio femenino | segunda-republica | Que voten todos los adultos, sin mirar cuánto dinero tienen. En España, para los hombres, en 1868 y otra vez en 1890. Las mujeres votaron por primera vez en unas generales en 1933.
 liberalismo; liberales | crisis-antiguo-regimen | La idea contraria al absolutismo: soberanía nacional, Constitución, división de poderes, igualdad ante la ley y propiedad privada.
 monarquía parlamentaria | constitucion-1978 | El rey es jefe del Estado pero no gobierna: el gobierno sale del Parlamento, que eligen los ciudadanos. Es la forma del Estado en España desde 1978.
 constitución | cadiz-1812 | La ley más importante de un Estado: dice quién manda, cómo se reparte el poder y qué derechos hay. Ninguna otra ley puede ir contra ella.
@@ -454,7 +460,7 @@ Convenio de Vergara; abrazo de Vergara | isabel-ii | El acuerdo de 1839 entre Es
 moderados | isabel-ii | Los liberales que querían un rey con mucho poder, sufragio muy limitado y orden. Los dirigía Narváez.
 progresistas | isabel-ii | Los liberales que querían más poder para las Cortes, ayuntamientos elegidos y algo más de sufragio. Los dirigía Espartero.
 Estatuto Real | constituciones-desamortizacion | La carta de 1834 con la que María Cristina concedió unas Cortes, sin reconocer derechos ni soberanía nacional.
-sufragio censitario | constituciones-desamortizacion | El voto limitado a quienes pagaban cierta cantidad de impuestos.
+sufragio censitario; voto censitario | constituciones-desamortizacion | El voto limitado a quienes pagaban cierta cantidad de impuestos.
 desamortización | constituciones-desamortizacion | Quitar tierras a la Iglesia o a los ayuntamientos y venderlas en subasta. Mendizábal, en 1836, las del clero; Madoz, en 1855, también las municipales.
 Pacto de Ostende | sexenio | El acuerdo de 1866 entre progresistas y demócratas para echar a Isabel II.
 La Gloriosa; revolución de 1868 | sexenio | La revolución de septiembre de 1868 que mandó al exilio a Isabel II.
@@ -691,7 +697,7 @@ Marcha Verde; Sahara Occidental; Acuerdos de Madrid | transicion | En noviembre 
 UCD | transicion | Unión de Centro Democrático, el partido de **Adolfo Suárez**. Ganó las elecciones de 1977 y 1979 y se hundió en las de 1982.
 legalización del PCE | transicion | El 9 de abril de 1977, Sábado Santo, Suárez legaliza el Partido Comunista de **Santiago Carrillo**, dos meses antes de las primeras elecciones. Parte del Ejército protestó.
 Partido Comunista; PCE; Partido Comunista de España | transicion | Nace en 1921 y crece mucho en la Guerra Civil, por la ayuda soviética. Con Franco es la oposición clandestina mejor organizada, y está detrás de Comisiones Obreras. **Suárez** lo legaliza el 9 de abril de 1977, con Santiago Carrillo al frente.
-Juan Carlos I | transicion | Rey de 1975 a 2014. Franco lo nombró sucesor en 1969, pero impulsó la democracia. El 23-F defendió la Constitución por televisión. Dejó el trono a su hijo, Felipe VI.
+Juan Carlos I; Juan Carlos; Juan Carlos de Borbón | transicion | Rey de 1975 a 2014. Franco lo nombró sucesor en 1969, pero impulsó la democracia. El 23-F defendió la Constitución por televisión. Dejó el trono a su hijo, Felipe VI.
 Santiago Carrillo | transicion | Secretario general del PCE de 1960 a 1982. Su partido fue legal desde el 9 de abril de 1977, aceptó la monarquía y apoyó los Pactos de la Moncloa y la Constitución.
 Torcuato Fernández-Miranda | transicion | Jurista y profesor del rey Juan Carlos. Como presidente de las Cortes ideó la **Ley para la Reforma Política**, que pasó «de la ley a la ley».
 presidentes de la democracia; presidentes del Gobierno | democracia | Presidentes desde 1977: **Suárez**, **Calvo-Sotelo** (1981), **Felipe González** (PSOE, 1982-1996), **Aznar** (PP, 1996-2004), **Zapatero** (PSOE, 2004-2011), **Rajoy** (PP, 2011-2018) y **Pedro Sánchez** (PSOE, desde 2018; en funciones tras las elecciones de noviembre de 2026).
@@ -1375,6 +1381,7 @@ Christian Doppler | interferencias | Físico austriaco (1803-1853). En 1842 expl
 Heinrich Lenz | induccion | Físico nacido en Tartu (1804-1865), entonces del Imperio ruso. Vio que la corriente inducida se opone siempre al cambio que la produce.
 Augustin-Jean Fresnel | optica-fisica | Ingeniero y físico francés (1788-1827). Sus cálculos hicieron que se aceptara que la luz es una onda. Ideó para los faros una lente en escalones que hoy llevan también los focos de teatro.
 @ quimica
+no metal; no metales | tabla-periodica | Elemento que tiende a **ganar** electrones: está arriba y a la derecha de la tabla, como el O, el Cl o el S. No conduce bien la corriente ni el calor, y de sólido es frágil.
 sustancia; sustancia pura; elemento; compuesto; elemento y compuesto | enlace | Materia con una composición fija. **Elemento**: un solo tipo de átomo, como el hierro. **Compuesto**: varios unidos siempre en la misma proporción, como el agua. Si se juntan varias sin unirse, es una mezcla.
 materia | enlace | Todo lo que tiene masa y ocupa un sitio. Puede ser una sustancia pura o una mezcla, y estar en estado sólido, líquido o gas.
 periodo; grupo; grupos y periodos; periodos y grupos | tabla-periodica | **Periodo**: cada fila de la tabla; sus elementos tienen el mismo número de capas. **Grupo**: cada columna; sus elementos acaban con los mismos electrones de valencia y por eso se parecen.
@@ -2132,6 +2139,11 @@ Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). E
 Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
 Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
+microclima | clima | El clima de un sitio pequeño, distinto del de alrededor por su relieve, el agua o los edificios: un valle resguardado, una ladera de umbría o el centro de una ciudad, que es más cálido.
+fiordo | formacion-relieve | Valle excavado por un glaciar que el mar ha inundado: estrecho, muy hondo y de paredes casi verticales, como los de Noruega. En España no hay.
+trópico de Cáncer | espana-mundo | Paralelo 23° 27' norte. Es el más alto al que llega el Sol a caer en vertical, el día del solsticio de junio. Cruza México, el Sáhara, Arabia, la India y el sur de China. Las Canarias quedan un poco al norte.
+trópico de Capricornio | espana-mundo | Paralelo 23° 27' sur. Ahí el Sol cae en vertical el día del solsticio de diciembre. Cruza Chile, Argentina, Brasil, el sur de África y Australia.
+ecuador | espana-mundo | Paralelo 0°, a la misma distancia de los dos polos. Divide la Tierra en hemisferio norte y sur. El día y la noche duran allí casi lo mismo todo el año.
 rambla | agua-vegetacion | Cauce seco casi todo el año que se llena de golpe cuando llueve mucho. Es propio del litoral mediterráneo y del sureste.
 PNB; producto nacional bruto; RNB; renta nacional bruta | conceptos-economia | Lo que producen en un año las personas y empresas **del país**, estén donde estén. El PIB, en cambio, cuenta lo que se produce **dentro** del país. Hoy se le llama renta nacional bruta.
 central hidroeléctrica; energía hidroeléctrica; energía hidráulica | energia-espana | El agua de un embalse cae por una tubería, mueve una **turbina** y esta, un alternador. Es renovable y se enciende en minutos, pero depende de la lluvia y la presa inunda un valle y corta el río.
@@ -2542,7 +2554,7 @@ EBITDA | rentabilidad | El beneficio antes de intereses, impuestos, depreciacion
 acción; obligación; bono; dividendo; ampliación de capital; valor nominal | finanzas | **Acción**: una parte de la empresa; da **dividendo** y voto. **Obligación** o bono: le prestas y te paga interés. **Ampliación**: emite acciones nuevas; el **derecho de suscripción** compensa a los antiguos. **Valor teórico**: patrimonio neto entre acciones.
 valor teórico | finanzas | Lo que vale una acción según las cuentas: patrimonio neto entre número de acciones.
 derecho de suscripción | finanzas | El que tiene el accionista a comprar acciones nuevas antes que nadie cuando la empresa amplía capital. Así no pierde peso, y si no lo quiere, puede venderlo.
-bolsa | finanzas | El mercado donde se compran y venden acciones y bonos que ya existen.
+bolsa; bolsa de valores | finanzas | El mercado donde se compran y venden acciones y bonos que ya existen.
 empréstito | finanzas | Un préstamo grande dividido en trozos iguales, las obligaciones o bonos, que compran muchos inversores.
 crédito; préstamo | finanzas | **Préstamo**: te lo dan entero. **Crédito**: hasta un límite, y pagas por lo que usas. **Descuento**: el banco adelanta una letra. ***Factoring***: vendes las facturas por cobrar. **Leasing**: alquiler con opción de compra. **Renting**: alquiler con todo incluido.
 contrato de leasing | finanzas | Alquilar un bien, un camión o una máquina, con la opción de **comprarlo** al final por un precio ya pactado.
@@ -2914,7 +2926,7 @@ transistor | control-digital | Un componente con tres patillas: con una corrient
 resistencia eléctrica | electricidad | Lo que se opone un material al paso de la corriente. Se mide en ohmios, y en una resistencia $V=R\,I$.
 resistencia | electricidad | Lo que se opone un componente al paso de la corriente. Se mide en ohmios: $R=V/I$.
 bobina; inductancia | electricidad | Un hilo enrollado que guarda energía en su campo magnético. En alterna retrasa la corriente respecto a la tensión.
-condensador; capacidad | electricidad | Dos placas separadas por un aislante que guardan carga. Se mide en faradios. En alterna adelanta la corriente respecto a la tensión.
+condensador; capacidad; capacitor; capacitador | electricidad | Dos placas separadas por un aislante que guardan carga. Se mide en faradios. En alterna adelanta la corriente respecto a la tensión.
 engranaje; engranajes; relación de transmisión | aceros-fases | Dos ruedas dentadas que se empujan sin resbalar. La pequeña gira más deprisa y con menos par: $z_1\,n_1=z_2\,n_2$.
 torno | materiales | Una máquina que hace girar la pieza mientras una cuchilla fija le quita material. Salen piezas redondas: ejes, tornillos, conos.
 fresadora | materiales | Una máquina en la que gira la herramienta y la pieza avanza. Hace caras planas, ranuras y huecos.
@@ -4595,6 +4607,9 @@ imagen vectorial; vectorial | escala-formatos | La que se guarda como líneas y 
 mapa de bits; píxeles | escala-formatos | Una imagen hecha de cuadraditos de color. Es buena para fotos, pero al ampliarla mucho se ven los cuadros.
 vista; vistas; alzado; planta; perfil | ovalo-espiral | Cada dibujo de una pieza mirada de frente a una cara: **alzado**, de frente; **planta**, desde arriba; **perfil**, de lado.
 @ dramatica
+Calisto | teatro-espanol | El joven noble de *La Celestina* que se enamora de Melibea. Paga a la alcahueta para conseguirla y muere al caer de una escala, la que usaba para entrar en su huerto.
+Melibea | teatro-espanol | La joven de *La Celestina* de la que se enamora Calisto. Primero lo rechaza; Celestina la convence. Cuando él muere, se tira desde la torre de su casa.
+alcahueta | teatro-espanol | Quien, por dinero, arregla encuentros entre amantes. La más famosa es **Celestina**, y por eso su nombre se usa como palabra común.
 texto principal y texto secundario; texto principal; texto secundario | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario**: todo lo demás que escribe el autor, como las acotaciones o el nombre de quien habla.
 acotación; acotaciones | del-texto-a-escena | Lo que el autor explica y no se dice en voz alta: el lugar, los gestos, la luz. Casi siempre en cursiva y entre paréntesis.
 réplica | del-texto-a-escena | Cada vez que un personaje habla en un diálogo.

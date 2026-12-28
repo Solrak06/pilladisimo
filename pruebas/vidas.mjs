@@ -1,7 +1,7 @@
 // Las fechas de personas y gobiernos (data/vidas.js): formato, edades, lecciones, y que digan lo mismo que el glosario. node pruebas/vidas.mjs
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), w = { console }; w.window = w; const ctx = vm.createContext(w);
-for (const f of ['js/indice.js', 'data/vidas.js', 'data/glosario.js', 'js/vidas.js']) vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f });
+for (const f of ['js/indice.js', 'data/vidas.js', 'data/climas.js', 'data/glosario.js', 'js/vidas.js']) vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f });
 const { VIDA, INDICE } = w, mal = []; let bien = 0; const que = (c, m) => (c ? bien++ : mal.push(m)); const L = VIDA.lee(), lecc = new Set(Object.entries(INDICE).flatMap(([m, a]) => a.map(x => `${m}/${x[0]}`)));
 que(L.length > 550, `solo ${L.length} personas`);
 for (const p of L) {

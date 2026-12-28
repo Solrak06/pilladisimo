@@ -4,6 +4,13 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# cuando se derogo la constitucion de 1812; cuanto duro la constitucion de 1812; quien derogo la constitucion de 1812; vigencia de la constitucion de 1812; cuando estuvo en vigor la constitucion de 1812; por que se derogo la constitucion de 1812 | cadiz-1812
+Se derogó y volvió varias veces:
+- **1812-1814**: del 19 de marzo de 1812 a mayo de 1814, cuando **Fernando VII** la anula al volver de Francia.
+- **1820-1823**: vuelve con el pronunciamiento de **Riego**, el Trienio Liberal. La tumban los Cien Mil Hijos de San Luis.
+- **1836-1837**: vuelve con el motín de La Granja, hasta que se aprueba la de 1837.
+Nunca rigió mucho tiempo ni en todo el país, pero fue el modelo de los liberales.
+? Características de la Constitución de 1812 ; ¿Qué fue el Trienio Liberal?
 # como funcionaba el caciquismo; en que consistia el caciquismo; como actuaban los caciques; que hacian los caciques; caciquismo y oligarquia; oligarquia y caciquismo; por que habia caciquismo; causas del caciquismo | restauracion
 1. En Madrid se decide quién gana, y Gobernación reparte los escaños: el **encasillado**.
 2. El **gobernador civil** lleva la lista a cada provincia.
@@ -182,7 +189,7 @@ Felipe III y su valido, el duque de Lerma, los expulsan entre **1609 y 1614**: u
 | 1982-2000 | Democracia asentada | Gobiernos del PSOE y, desde 1996, del PP; entrada en la CEE en 1986 |
 **El hilo**: de una monarquía que se hunde a una democracia, con dos dictaduras y una guerra en medio.
 ? Esquema del siglo XIX en España ; Causas de la Guerra Civil
-# presidentes de la segunda republica; quien presidio la segunda republica; presidentes de la republica española; quien gobernaba en la segunda republica; jefes de gobierno de la segunda republica; gobiernos de la segunda republica; quien fue presidente de la segunda republica; quien fue el primer presidente de la segunda republica; primer presidente de la segunda republica; quien fue el primer presidente de la ii republica; quien fue el primer presidente de la republica | segunda-republica retaguardias
+# presidentes de la segunda republica; quien presidio la segunda republica; presidentes de la republica española; quien gobernaba en la segunda republica; jefes de gobierno de la segunda republica; gobiernos de la segunda republica; quien fue presidente de la segunda republica; quien fue el primer presidente de la segunda republica; primer presidente de la segunda republica; quien fue el primer presidente de la ii republica; quien fue el primer presidente de la republica; quien fue el presidente de la segunda republica; quien era el presidente de la segunda republica; quien fue el presidente de la republica | segunda-republica retaguardias
 **Presidentes de la República**, los jefes del Estado: **Niceto Alcalá-Zamora**, de 1931 a 1936, y **Manuel Azaña**, desde mayo de 1936.
 **Quién dirigía el Gobierno**
 | Cuándo | Quién |
@@ -417,7 +424,7 @@ Franco lo había pedido en 1962 sin éxito: hacía falta ser una democracia. En 
 - **En contra**: cierre de astilleros, minas y siderurgia que no podían competir (**reconversión industrial**) y límites a la leche, el vino y la pesca.
 En 1999 entra en el **euro**, que llega a los bolsillos en 2002.
 ? Gobiernos de la democracia ; Qué es la OTAN
-# crac del 29; que es el crac del 29; causas del crac del 29; crisis del 29; crack del 29; crisis de 1929; gran depresion; que fue la gran depresion; consecuencias del crac del 29; que fue el new deal; new deal | primo-de-rivera segunda-republica
+# crac del 29; que es el crac del 29; causas del crac del 29; crisis del 29; crack del 29; crisis de 1929; gran depresion; que fue la gran depresion; consecuencias del crac del 29; que fue el new deal; new deal; causas de la crisis de 1929; causas de crisis de 1929; consecuencias de la crisis de 1929; consecuencias de crisis de 1929; causas de la gran depresion; consecuencias de la gran depresion; crac de 1929; crack de 1929; crac de la bolsa; causas de la crisis del 29; consecuencias de la crisis del 29 | primo-de-rivera segunda-republica
 En octubre de 1929 se hunde la bolsa de Nueva York y arrastra al mundo entero.
 **Causas**
 - Se fabrica más de lo que se puede vender.
@@ -560,7 +567,7 @@ Nadie en solitario: la trajeron unas **elecciones municipales**, las del **12 de
 - **Alfonso XIII** deja España esa misma noche.
 - Manda un **Gobierno provisional** presidido por **Niceto Alcalá-Zamora**, con los partidos que habían firmado el **Pacto de San Sebastián** en agosto de 1930.
 ? Reformas del primer bienio ; Causas de la caída de Alfonso XIII
-# que es el congreso y el senado; que son las cortes generales; cortes generales; diferencia entre congreso y senado; diferencias entre el congreso y el senado; que es el congreso; que es el congreso de los diputados; que es el senado; cuantos diputados hay en espana; cuantos diputados tiene el congreso | constitucion-1978
+# que es el congreso y el senado; que son las cortes generales; cortes generales; diferencia entre congreso y senado; diferencias entre el congreso y el senado; que es el congreso; que es el congreso de los diputados; que es el senado; cuantos diputados hay en espana; cuantos diputados tiene el congreso; cuantos diputados hay; cuantos senadores hay; cuantos diputados hay en el parlamento; cuantos diputados hay el parlamento; que es el parlamento español; el parlamento español; parlamento español | constitucion-1978
 Son las dos cámaras de las **Cortes Generales**, que hacen las leyes, aprueban los presupuestos y vigilan al Gobierno.
 | | Congreso | Senado |
 | **Cuántos** | 350 diputados | algo más de 260 senadores |
@@ -724,7 +731,7 @@ España es una «República democrática de **trabajadores** de toda clase».
 - Las regiones pueden pedir un **estatuto de autonomía**.
 - La propiedad se puede **expropiar** por utilidad social, con indemnización.
 - Renuncia a la **guerra** como forma de hacer política.
-# caracteristicas de la constitucion de 1978; constitucion de 1978 caracteristicas; que decia la constitucion de 1978; contenido de la constitucion de 1978; soberania en la constitucion de 1978; derechos de la constitucion de 1978 | constitucion-1978
+# caracteristicas de la constitucion de 1978; constitucion de 1978 caracteristicas; que decia la constitucion de 1978; contenido de la constitucion de 1978; soberania en la constitucion de 1978 | constitucion-1978
 Pactada entre partidos muy distintos y aprobada en referéndum el **6 de diciembre de 1978**.
 - **Estado social y democrático de Derecho**.
 - **Soberanía nacional**, que reside en el pueblo.
@@ -856,7 +863,7 @@ El acuerdo entre Isabel II y el papa, en la **Década Moderada**. La Iglesia **a
 Escuela privada fundada en **1876** por **Francisco Giner de los Ríos** y otros profesores apartados de la universidad por defender la libertad de cátedra.
 - Enseñanza **laica**, sin exámenes de memoria, con excursiones, ciencia y arte, y niños y niñas juntos.
 - Bebe del **krausismo**. De su espíritu salen la Residencia de Estudiantes y muchas reformas de la República.
-# ley electoral de 1890; sufragio universal masculino de 1890; ley de sufragio universal de 1890; cuando se aprobo el sufragio universal masculino | restauracion
+# ley electoral de 1890; sufragio universal masculino de 1890; ley de sufragio universal de 1890 | restauracion
 La aprueba el gobierno liberal de **Sagasta**: votan todos los hombres mayores de 25 años. Ya había existido en el Sexenio (desde 1868). No cambia los resultados: el **caciquismo** y el **pucherazo** los siguen decidiendo, sobre todo en el campo. Las mujeres esperarán hasta la Constitución de **1931**.
 # sociedad de al andalus; sociedad en al andalus; economia de al andalus; sociedad y economia de al andalus; grupos sociales de al andalus; mozarabes y muladies; que son los mozarabes; que son los muladies; diferencia entre mozarabe y mudejar; mudejares | tres-culturas-navarra al-andalus
 **Sociedad**:
@@ -1041,7 +1048,7 @@ Entre 1810 y 1824 se independiza casi todo el continente. Quedan Cuba y Puerto R
 2. **1844-1854, Década Moderada.** Narváez, Constitución de 1845, Guardia Civil y Concordato de 1851.
 3. **1854-1856, Bienio Progresista.** Vicalvarada, desamortización de Madoz y ley de ferrocarriles.
 4. **1856-1868, moderados y Unión Liberal.** Guerras en el exterior, crisis y descrédito de la reina. Acaba con la Gloriosa.
-# causas de la revolucion de 1868; causas de la gloriosa; por que cayo isabel ii | sexenio isabel-ii
+# causas de la revolucion de 1868; causas de la gloriosa; por que cayo isabel ii; por que se fue isabel ii; por que se fue de españa isabel ii; por que se exilio isabel ii; por que destronaron a isabel ii; por que fue destronada isabel ii | sexenio isabel-ii
 - **Crisis económica**: se hunden el ferrocarril y la bolsa en 1866, y falta pan en 1867 y 1868.
 - **Régimen cerrado**: los moderados gobiernan solos, votan muy pocos y se castiga la protesta.
 - **Descrédito de la reina**: se la culpa de elegir siempre a los mismos.
@@ -1089,7 +1096,7 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 | Quieren | Monarquía absoluta, religión y fueros | Monarquía liberal |
 | Apoyos | Campesinos, bajo clero y parte de la nobleza rural | Ciudades, burguesía y la mayor parte del ejército |
 | Fuertes en | País Vasco, Navarra, el interior de Cataluña y el Maestrazgo | El resto y casi todas las ciudades |
-# diferencia entre la desamortizacion de mendizabal y la de madoz; diferencias entre mendizabal y madoz; mendizabal y madoz; desamortizacion de madoz y mendizabal diferencias; desamortizacion de mendizabal y madoz; desamortizaciones de mendizabal y madoz; las desamortizaciones; comparar las desamortizaciones; quien hizo la desamortizacion; quienes hicieron las desamortizaciones; quien hizo las desamortizaciones; quien hizo la primera desamortizacion | constituciones-desamortizacion
+# diferencia entre la desamortizacion de mendizabal y la de madoz; diferencias entre mendizabal y madoz; mendizabal y madoz; desamortizacion de madoz y mendizabal diferencias; desamortizacion de mendizabal y madoz; desamortizaciones de mendizabal y madoz; las desamortizaciones; comparar las desamortizaciones; quien hizo la desamortizacion; quienes hicieron las desamortizaciones; quien hizo las desamortizaciones; quien hizo la primera desamortizacion; cuantas desamortizaciones hubo; cuantas hubo desamortizacion; cuantas hubo la desamortizacion; cual fue la mas importante desamortizacion; cual fue la mas importante la desamortizacion; cual fue la desamortizacion mas importante; que desamortizacion fue mas importante | constituciones-desamortizacion
 | | Mendizábal | Madoz |
 | Cuándo | 1836, en plena guerra carlista | 1855, en el Bienio Progresista |
 | Qué se vende | Conventos y tierras del clero regular | Lo que quedaba de la Iglesia y las tierras de los ayuntamientos |
@@ -1325,7 +1332,7 @@ Consecuencia: la democracia salió reforzada, y en 1982 ganó el PSOE con mayor�
 - **Cultura**: la **Generación del 98** se pregunta qué es España.
 ? causas del desastre del 98 ; el sistema de la Restauración
 
-# semana tragica; que fue la semana tragica; causas de la semana tragica; consecuencias de la semana tragica; causas y consecuencias de la semana tragica; semana tragica de barcelona | alfonso-xiii
+# semana tragica; que fue la semana tragica; causas de la semana tragica; consecuencias de la semana tragica; causas y consecuencias de la semana tragica; semana tragica de barcelona; que paso despues de la semana tragica; por que fue la semana tragica; por que la semana tragica | alfonso-xiii
 Barcelona, julio de **1909**. Una semana de barricadas y conventos quemados.
 - **Causas**: el gobierno de **Maura** llama a los reservistas para la guerra de Marruecos. Van los obreros con familia, porque los ricos pagaban para librarse. Se suman la miseria de las fábricas y el rechazo al clero.
 - **Qué pasa**: una huelga general acaba en revuelta. El ejército la aplasta, con decenas de muertos.
@@ -1349,7 +1356,7 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 **Quién la gana**: el ejército de **Alfonso XII**, en 1876.
 **Qué deja**: la ley de julio de 1876 acaba con los fueros vascos. Desde 1878 los sustituyen los conciertos económicos.
 ? Guerras carlistas ; Causas de las guerras carlistas
-# quien gano las guerras carlistas; quien gano la primera guerra carlista; como acabo la primera guerra carlista; como termino la primera guerra carlista; quien gano la guerra carlista | isabel-ii
+# quien gano las guerras carlistas; quien gano la primera guerra carlista; como acabo la primera guerra carlista; como termino la primera guerra carlista; quien gano la guerra carlista; quien gano el carlismo; quien gano carlismo; ganaron los carlistas; quien gano el carlismo en españa | isabel-ii
 Las tres las gana el **bando liberal**, el que gobierna.
 - **Primera**: en 1839 Maroto y Espartero firman el **Convenio de Vergara**, que respeta los grados militares carlistas y promete llevar los fueros a las Cortes. Cabrera resiste en el Maestrazgo hasta 1840.
 - **Segunda**: se apaga en 1849.
@@ -1374,7 +1381,7 @@ Acaba con la caída del Muro en 1989 y el fin de la Unión Soviética en 1991.
 | Ejemplos | Italia de Mussolini | Unión Soviética |
 En la práctica, los dos dieron **dictaduras** de partido único con mucha represión.
 ? Diferencia entre fascismo y nazismo ; Revolución rusa
-# cuanto dinero dio el plan marshall; que paises recibieron el plan marshall; a que paises ayudo el plan marshall; dinero del plan marshall; paises del plan marshall | espana-europa-mundo economia-franquismo
+# cuanto dinero dio el plan marshall; que paises recibieron el plan marshall; a que paises ayudo el plan marshall; dinero del plan marshall; paises del plan marshall; a que paises el plan marshall; a que paises plan marshall; cuanto dinero plan marshall; cuanto dinero fue el plan marshall; cuanto dinero el plan marshall; que paises plan marshall | espana-europa-mundo economia-franquismo
 Unos **13 000 millones de dólares** de entonces, de 1948 a 1952, para unos dieciséis países de la Europa occidental. Los que más recibieron: Reino Unido, Francia, Italia y Alemania occidental.
 La Unión Soviética lo rechazó, y con ella el este de Europa. **España quedó fuera**, por la dictadura de Franco.
 ? Plan Marshall ; Pactos de Madrid
@@ -1386,7 +1393,94 @@ La Unión Soviética lo rechazó, y con ella el este de Europa. **España quedó
 - **Pacto germano-soviético** (agosto de 1939): Hitler y Stalin se reparten el este de Europa.
 **La chispa**: Alemania invade Polonia el **1 de septiembre de 1939**.
 ? España en la Segunda Guerra Mundial ; Causas de la Primera Guerra Mundial
+# cuantos murieron en la guerra civil; cuantos muertos hubo en la guerra civil; muertos de la guerra civil; cuantas victimas hubo en la guerra civil; victimas de la guerra civil; cuanta gente murio en la guerra civil; cuantos murieron la guerra civil; muertos en la guerra civil española | fases-guerra guerra-civil
+No hay una cifra exacta, y conviene decirlo. Las que más se manejan suman alrededor de **medio millón** de muertos, contando frentes, retaguardias, bombardeos, hambre y enfermedades.
+- En **combate**, del orden de 200 000 o algo menos.
+- Por la **represión** en las dos retaguardias, también muchas decenas de miles: más en la zona sublevada, donde siguió después de la guerra.
+- Además, unas **450 000** personas cruzaron a Francia a comienzos de 1939; parte de ellas volvió.
+En el examen, mejor «cientos de miles» que un número que no puedas defender.
+? Consecuencias de la Guerra Civil ; ¿Qué pasó después de la Guerra Civil?
+# cuando hubo sufragio censitario en españa; cuando hubo voto censitario en españa; cuando hubo en españa el voto censitario; cuando hubo en españa sufragio censitario; el sufragio en españa; evolucion del sufragio en españa; historia del sufragio en españa; cuando se aprobo el sufragio universal masculino; cuando se aprobo el sufragio universal en españa; quien podia votar en el siglo xix; sufragio universal en españa | constituciones-desamortizacion restauracion reformas-republica
+| Desde | Quién vota |
+| **1812** | Hombres adultos, por elección indirecta en varios grados |
+| **1834 a 1868** | **Censitario**: solo quien paga cierta renta. Con los progresistas, algo más del 2 %; con los moderados, menos del 1 % |
+| **1868-1869** | **Universal masculino**, con el Sexenio |
+| **1878** | Vuelve el censitario, con Cánovas |
+| **1890** | Universal masculino otra vez, con Sagasta. Con caciques, cuenta poco |
+| **1931** | **También las mujeres**, en la Constitución de la República. Votan en 1933 |
+| **1939 a 1976** | Sin elecciones libres |
+| **1977** | Universal para hombres y mujeres |
+? ¿Qué es el sufragio censitario? ; ¿Quién fue Clara Campoamor?
+# declaracion universal de los derechos humanos; cuando se aprobaron los derechos humanos; cuantos derechos humanos hay; cuantos son los derechos humanos; cuales son los derechos humanos; quien escribio la declaracion universal de los derechos humanos; que dice la declaracion universal de los derechos humanos; de cuando es la declaracion universal de los derechos humanos | espana-europa-mundo
+La aprobó la **ONU** en París, el **10 de diciembre de 1948**. Tiene **30 artículos**. Presidió el grupo que la redactó **Eleanor Roosevelt**.
+**Por qué entonces**: acababa la Segunda Guerra Mundial, con el Holocausto, y se quiso escribir qué no se puede hacer con ninguna persona.
+- **Civiles y políticos**: la vida, la libertad, no ser torturado, un juicio justo, opinar, votar.
+- **Económicos y sociales**: trabajo, descanso, salud, vivienda, educación.
+España entró en la ONU en **1955**. La Constitución de 1978 dice que los derechos fundamentales se leen de acuerdo con ella.
+? ¿Qué es la ONU? ; ¿Qué derechos fundamentales recoge la Constitución de 1978?
+# derechos fundamentales; que son los derechos fundamentales; cuales son los derechos fundamentales; que derechos fundamentales recoge la constitucion de 1978; derechos fundamentales de la constitucion; derechos fundamentales de la constitucion de 1978; que derechos recoge la constitucion; que derechos recoge la constitucion de 1978; derechos de la constitucion de 1978; que derechos tienen los españoles segun la constitucion; derechos y deberes de la constitucion | constitucion-1978
+Los que más protege la Constitución de 1978. Están en el título I, en los artículos 14 a 29:
+- **La persona**: igualdad ante la ley (14), vida e integridad física (15), libertad y seguridad (17), honor e intimidad (18).
+- **Las ideas**: libertad ideológica y religiosa (16), expresión e información (20), educación (27).
+- **La vida en común**: reunión (21), asociación (22), votar y ser votado (23), sindicarse y hacer huelga (28).
+- **Ante la justicia**: juicio justo y defensa (24).
+**Qué los protege**: solo se regulan por **ley orgánica**, y si alguien los viola se puede llegar al Tribunal Constitucional con un **recurso de amparo**.
+Otros, como la vivienda (47) o la salud (43), son **principios**: guían a los gobiernos, pero no se reclaman igual.
+**Deberes**: conocer el castellano (3), defender España (30), pagar impuestos (31).
+? Características de la Constitución de 1978 ; ¿Qué es una ley orgánica?
+# que es una ley organica; ley organica; diferencia entre ley organica y ley ordinaria; diferencia entre ley organica y ordinaria; ley organica y ley ordinaria; que es un decreto ley; diferencia entre ley y decreto; diferencia entre ley y decreto ley; tipos de leyes en españa; como se aprueba una ley; como se hace una ley en españa; ley ordinaria; que es una ley ordinaria; que es ley ordinaria | constitucion-1978
+| | Para qué | Cómo se aprueba |
+| **Ley orgánica** | Derechos fundamentales, estatutos de autonomía, régimen electoral | **Mayoría absoluta** del Congreso: 176 de 350 |
+| **Ley ordinaria** | Todo lo demás | Más síes que noes |
+| **Decreto ley** | Lo urgente. Lo dicta el Gobierno | El Congreso lo confirma o lo anula en 30 días |
+**Cómo se hace una ley**: la propone el Gobierno, un grupo del Congreso, el Senado, una comunidad o 500.000 firmas. La vota el Congreso, pasa por el Senado, que puede cambiarla o vetarla, y vuelve al Congreso, que tiene la última palabra. El rey la firma y sale en el BOE.
+? ¿Qué es el BOE? ; Derechos fundamentales de la Constitución
+# quien gano la guerra de la independencia; quien gano la guerra de independencia; como acabo la guerra de la independencia; fin de la guerra de la independencia; como termino la guerra de la independencia | crisis-antiguo-regimen
+**España, con Portugal y el Reino Unido.** Los ejércitos de Wellington vencen en **Arapiles** (1812), **Vitoria** (1813) y **San Marcial** (1813), y las tropas francesas se van.
+**Por qué perdió Napoleón**: la guerrilla no dejaba descansar a sus soldados, y en 1812 se llevó tropas a Rusia.
+En **diciembre de 1813**, el Tratado de Valençay devuelve el trono a **Fernando VII**. Vuelve en 1814 y anula la Constitución de Cádiz.
+? Consecuencias de la guerra de la Independencia ; ¿Qué fue la guerrilla?
+# por que tuvo exito la transicion; por que tuvo exito la transicion española; por que tuvo exito transicion española; por que salio bien la transicion; claves de la transicion; claves del exito de la transicion; criticas a la transicion; valoracion de la transicion | transicion
+**A favor**:
+- Fue **«de la ley a la ley»**: las propias Cortes de Franco aprobaron la que abría paso a otras elegidas.
+- **Todos cedieron**: el PCE aceptó la monarquía y la bandera; los reformistas, legalizarlo.
+- **Presión desde abajo**: huelgas, estudiantes y vecinos hicieron imposible seguir igual.
+- **Una sociedad distinta**, con clase media y miedo a otra guerra. Y Europa, como meta.
+**No fue tranquila**: hubo cientos de muertos por atentados y por la violencia policial y de extrema derecha, y un intento de golpe, el **23-F** de 1981.
+**Lo que se le critica**: la ley de Amnistía de 1977 dejó sin juzgar los crímenes de la dictadura, y las víctimas de la guerra quedaron sin atender.
+? Fases de la Transición ; ¿Qué fue el 23-F?
 @ lengua
+# que critica la regenta; que critica clarin en la regenta; critica social en la regenta; critica social de la regenta; que critica clarin | la-regenta
+A **Vetusta**, que es Oviedo y es cualquier ciudad de provincias de la Restauración:
+- **La Iglesia**: el Magistral usa la confesión para mandar.
+- **La nobleza y la burguesía**: ociosas, hipócritas, pendientes del qué dirán.
+- **El casino y los políticos**: conservadores y liberales se reparten el poder, como en el turno.
+- **La educación de la mujer** y el matrimonio de conveniencia, que dejan a Ana sin salida.
+Al final castigan a Ana por hacer en público lo que todos hacen a escondidas.
+? Personajes de La Regenta ; ¿Qué es el Naturalismo?
+# por que es una tragedia bodas de sangre; por que bodas de sangre es una tragedia; bodas de sangre es una tragedia; elementos tragicos de bodas de sangre; tragedia en bodas de sangre; la tragedia en bodas de sangre; el destino en bodas de sangre | lit-teatro-xx
+- **Final fatal y anunciado**: la Madre teme el cuchillo desde la primera escena.
+- **Destino**: los amantes no eligen, los arrastra la sangre. «Que yo no tengo la culpa, que la culpa es de la tierra».
+- **Coro**: leñadores, muchachas y vecinas comentan lo que pasa, como en Grecia.
+- **Personajes sin nombre**: el Novio, la Novia, la Madre. Solo Leonardo lo tiene.
+- **Verso** en los momentos más intensos, y la Luna y la Muerte en escena.
+La historia salió de un crimen real de Níjar, en Almería, en 1928.
+? Símbolos de Bodas de sangre ; ¿De qué trata Yerma?
+# como se forma el gerundio; como se forma gerundio; como se forma el gerundio en español; gerundios irregulares; como se forma el participio; como se forma participio; participios irregulares; formas no personales del verbo; cuales son las formas no personales del verbo | morfologia
+| Forma | Cómo se hace | Ejemplos |
+| **Infinitivo** | Raíz + -ar, -er, -ir | cantar, comer, vivir |
+| **Gerundio** | Raíz + **-ando** o **-iendo** | cantando, comiendo, viviendo |
+| **Participio** | Raíz + **-ado** o **-ido** | cantado, comido, vivido |
+**Gerundio**: entre vocales, -iendo pasa a **-yendo**: *leyendo, cayendo, yendo*. Algunos cambian la raíz: *diciendo, durmiendo, pidiendo*.
+**Participios irregulares**: *hecho, dicho, visto, escrito, roto, puesto, abierto, vuelto, muerto*.
+Las tres son **formas no personales**: no dicen quién hace la acción.
+? ¿Qué es una perífrasis verbal? ; ¿Qué es un morfema?
+# cuantas partes tiene el quijote; partes del quijote; cuando se publico la segunda parte del quijote; cuando se publico la segunda el quijote; segunda parte del quijote; cuando salio la segunda parte del quijote; diferencia entre las dos partes del quijote; quijote de avellaneda; que es el quijote de avellaneda | lit-realismo
+**Dos**, las dos de Cervantes:
+- **Primera, 1605**: *El ingenioso hidalgo don Quijote de la Mancha*. Dos salidas, los molinos, la venta, y muchas historias intercaladas.
+- **Segunda, 1615**: *El ingenioso caballero…*. La tercera salida. Aquí los personajes **ya han leído la primera** y se burlan de él: los duques, la ínsula de Sancho. Acaba en Barcelona, derrotado, y muere cuerdo en su casa.
+En medio, en 1614, alguien que firmó como **Alonso Fernández de Avellaneda** publicó una continuación falsa. Cervantes le contesta dentro de su segunda parte.
+? ¿De qué va el Quijote? ; ¿Quién es Dulcinea?
 # cuando se usa el gerundio; uso del gerundio; usos del gerundio; gerundio incorrecto; gerundio de posterioridad; cuando es incorrecto el gerundio; gerundio mal usado; ejemplos de gerundio; ejemplo de gerundio; como se usa el gerundio; gerundio correcto e incorrecto | sintaxis
 **Vale** cuando la acción pasa a la vez que la otra, o justo antes:
 - «Entró **cantando**»: dice cómo entró.
@@ -2084,7 +2178,7 @@ De **Valle-Inclán**, 1920, con la versión completa en 1924. Es su primer **esp
 - **Prosa**: renglones seguidos, sin medida ni rima. Es la forma normal de escribir.
 - **Verso**: líneas que se cortan donde quiere el autor, con un ritmo que suele venir del número de sílabas, los acentos o la rima.
 Verso no es lo mismo que poesía: hay teatro en verso y hay poemas en prosa.
-# como murio lorca; por que murio lorca; muerte de lorca; por que mataron a lorca; quien mato a lorca; asesinato de lorca; cuando murio lorca | lit-teatro-xx generacion-27
+# como murio lorca; por que murio lorca; muerte de lorca; por que mataron a lorca; quien mato a lorca; asesinato de lorca; cuando murio lorca; por que lo mataron a lorca; por que lo mataron lorca; por que mataron lorca; por que lo mataron federico garcia lorca; por que fusilaron a lorca; por que asesinaron a lorca | lit-teatro-xx generacion-27
 Lo fusilaron los **sublevados** cerca de Granada, en agosto de **1936**, un mes después de empezar la guerra. Tenía 38 años y no hubo juicio.
 Era un autor famoso, cercano a la República y homosexual, y en Granada tenía enemigos. Su cuerpo no se ha encontrado.
 Ese año había terminado *La casa de Bernarda Alba*, que no llegó a ver en escena.
@@ -2301,7 +2395,7 @@ Lo abre Rubén Darío con *Azul…* (1888). En España, el primer Machado, Juan 
 - Se preguntan por el sentido de la vida, el tiempo y la muerte.
 - Escriben claro y sobrio.
 - Rompen los géneros: la *nivola* de Unamuno o la novela abierta de Baroja.
-# caracteristicas de la generacion del 27; rasgos de la generacion del 27; autores de la generacion del 27; autores del 27; poetas del 27; quienes son los del 27; miembros de la generacion del 27; temas de la generacion del 27; etapas de la generacion del 27 | generacion-27
+# caracteristicas de la generacion del 27; rasgos de la generacion del 27; autores de la generacion del 27; autores del 27; poetas del 27; quienes son los del 27; miembros de la generacion del 27; temas de la generacion del 27; etapas de la generacion del 27; quienes son la generacion del 27; quienes son los de la generacion del 27; quienes forman la generacion del 27; quienes formaron la generacion del 27; por que se llama asi la generacion del 27; por que se llama generacion del 27 | generacion-27
 **Autores**: Lorca, Alberti, Cernuda, Salinas, Guillén, Aleixandre, Gerardo Diego y Dámaso Alonso. Con ellos, las **Sinsombrero**: Concha Méndez, Ernestina de Champourcín o María Zambrano.
 - Juntan lo popular y lo culto, el romance y la vanguardia.
 - Admiran a Góngora: el homenaje de 1927 les da el nombre.
@@ -2923,6 +3017,98 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# frases de nietzsche; una frase de nietzsche; frase de nietzsche; una frase suya nietzsche; citas de nietzsche; frases celebres de nietzsche; frase famosa de nietzsche | nietzsche superhombre
+- **«Dios ha muerto»** (*La gaya ciencia*): nadie cree ya de verdad en los valores absolutos.
+- **«Lo que no me mata me hace más fuerte»** (*Crepúsculo de los ídolos*): decir sí a la vida, también a su dolor.
+- **«Quien tiene un porqué para vivir soporta casi cualquier cómo»** (*Crepúsculo de los ídolos*, dicha con otras palabras).
+En el examen, una frase solo suma si explicas qué quiere decir.
+? ¿Qué es el superhombre? ; La muerte de Dios
+# frases de kant; una frase de kant; frase de kant; una frase suya kant; citas de kant; frases celebres de kant; frase famosa de kant | kant etica-kant
+- **«Dos cosas llenan el ánimo de admiración: el cielo estrellado sobre mí y la ley moral dentro de mí»** (*Crítica de la razón práctica*): lo que puedo conocer y lo que debo hacer.
+- **«Ten valor de servirte de tu propio entendimiento»**, *sapere aude* (*¿Qué es la Ilustración?*): pensar sin tutores.
+- **«Obra solo según una norma que puedas querer que sea ley universal»**: el imperativo categórico.
+? ¿Qué es el imperativo categórico? ; ¿Qué es la Ilustración para Kant?
+# frases de descartes; una frase de descartes; frase de descartes; una frase suya descartes; citas de descartes; frases celebres de descartes; frase famosa de descartes | descartes
+- **«Pienso, luego existo»**, *cogito, ergo sum* (*Discurso del método*): la primera verdad que resiste la duda.
+- **«El buen sentido es la cosa mejor repartida del mundo»** (así empieza el *Discurso*): la razón la tenemos todos; lo que falta es método.
+? La duda metódica ; ¿Qué es el cogito?
+# frases de platon; una frase de platon; frase de platon; una frase suya platon; citas de platon; frases celebres de platon; frase famosa de platon | platon alma-ciudad
+- **El mito de la caverna** (*República*, VII) se cita más que ninguna frase: quien sale ve el sol, vuelve a contarlo y no le creen.
+- **«Que los filósofos reinen, o que los reyes filosofen»** (*República*, V, dicha con otras palabras): solo gobierna bien quien conoce el Bien.
+- **«Nadie entre aquí sin saber geometría»**: la tradición dice que estaba a la puerta de la Academia. Platón no lo escribió.
+? El mito de la caverna ; ¿Qué es la teoría de las Ideas?
+# frases de aristoteles; una frase de aristoteles; frase de aristoteles; una frase suya aristoteles; citas de aristoteles; frases celebres de aristoteles; frase famosa de aristoteles | aristoteles etica-aristoteles
+- **«Todos los seres humanos desean por naturaleza saber»** (así empieza la *Metafísica*).
+- **«El ser humano es por naturaleza un animal político»** (*Política*): solo se completa viviendo en una ciudad.
+- **La virtud es un término medio** entre dos excesos (*Ética a Nicómaco*).
+? ¿Qué es la virtud para Aristóteles? ; ¿Qué es el hilemorfismo?
+# frases de hume; una frase de hume; frase de hume; una frase suya hume; citas de hume; frases celebres de hume; frase famosa de hume | hume causa-yo-moral
+- **«La razón es, y solo debe ser, esclava de las pasiones»** (*Tratado de la naturaleza humana*): lo que nos mueve es el sentimiento; la razón solo busca los medios.
+- **«La costumbre es la gran guía de la vida humana»** (*Investigación sobre el entendimiento humano*): esperamos que salga el sol porque siempre ha salido.
+? ¿Qué dice Hume de la causa? ; ¿Qué es el emotivismo?
+# frases de marx; una frase de marx; frase de marx; una frase suya marx; citas de marx; frases celebres de marx; frase famosa de marx | marx
+- **«Los filósofos solo han interpretado el mundo de distintas maneras; de lo que se trata es de transformarlo»** (*Tesis sobre Feuerbach*).
+- **«La historia de todas las sociedades hasta hoy es la historia de la lucha de clases»** (*Manifiesto comunista*, con Engels).
+- **«La religión es el opio del pueblo»** (*Crítica de la filosofía del derecho de Hegel*): alivia el dolor, pero no quita su causa.
+? ¿Qué es la alienación? ; ¿Qué es la plusvalía?
+# frases de ortega; una frase de ortega; frase de ortega; una frase suya ortega; citas de ortega; frases celebres de ortega; frase famosa de ortega; frases de ortega y gasset; una frase de ortega y gasset; frase de ortega y gasset; una frase suya ortega y gasset; citas de ortega y gasset; frases celebres de ortega y gasset; frase famosa de ortega y gasset | siglo-xx ortega-zambrano
+- **«Yo soy yo y mi circunstancia, y si no la salvo a ella no me salvo yo»** (*Meditaciones del Quijote*, 1914): no hay un yo suelto, sin su mundo.
+- **La vida es quehacer**: nos la dan, pero no nos la dan hecha.
+? ¿Qué es la razón vital? ; ¿Qué es el perspectivismo?
+# frases de socrates; una frase de socrates; frase de socrates; una frase suya socrates; citas de socrates; frases celebres de socrates; frase famosa de socrates | socrates
+- **«Solo sé que no sé nada»**: así se resume lo que dice en la *Apología* de Platón, donde es más largo.
+- **«Una vida sin examen no merece ser vivida»** (*Apología*).
+Sócrates no escribió nada: lo que sabemos viene sobre todo de Platón.
+? ¿Qué es la mayéutica? ; ¿Quién fue Sócrates?
+# frases de rousseau; una frase de rousseau; frase de rousseau; una frase suya rousseau; citas de rousseau; frases celebres de rousseau; frase famosa de rousseau | poderes
+- **«El hombre ha nacido libre, y por todas partes está encadenado»** (así empieza *El contrato social*).
+? ¿Qué es la voluntad general? ; El contrato social
+# frases de wittgenstein; una frase de wittgenstein; frase de wittgenstein; una frase suya wittgenstein; citas de wittgenstein; frases celebres de wittgenstein; frase famosa de wittgenstein | wittgenstein juegos-lenguaje
+- **«Los límites de mi lenguaje significan los límites de mi mundo»** (*Tractatus*).
+- **«De lo que no se puede hablar hay que callar»** (última frase del *Tractatus*): la ética y el sentido de la vida se muestran, no se dicen.
+- **El significado de una palabra es su uso** (*Investigaciones filosóficas*, el segundo Wittgenstein).
+? ¿Qué son los juegos de lenguaje? ; ¿Quién fue Wittgenstein?
+# frases de simone de beauvoir; una frase de simone de beauvoir; frase de simone de beauvoir; una frase suya simone de beauvoir; citas de simone de beauvoir; frases celebres de simone de beauvoir; frase famosa de simone de beauvoir; frases de beauvoir; una frase de beauvoir; frase de beauvoir; una frase suya beauvoir; citas de beauvoir; frases celebres de beauvoir; frase famosa de beauvoir | libertad-beauvoir
+- **«No se nace mujer: se llega a serlo»** (*El segundo sexo*, 1949): lo que se espera de una mujer lo pone la sociedad, no la biología.
+? ¿Quién fue Simone de Beauvoir? ; ¿Qué es el género?
+# frases de san agustin; una frase de san agustin; frase de san agustin; una frase suya san agustin; citas de san agustin; frases celebres de san agustin; frase famosa de san agustin; frases de agustin de hipona; una frase de agustin de hipona; frase de agustin de hipona; una frase suya agustin de hipona; citas de agustin de hipona; frases celebres de agustin de hipona; frase famosa de agustin de hipona; frases de agustin; una frase de agustin; frase de agustin; una frase suya agustin; citas de agustin; frases celebres de agustin; frase famosa de agustin | medieval
+- **«Ama y haz lo que quieras»**: quien ama de verdad no hará daño.
+- **«No vayas fuera, vuelve a ti mismo: en el interior del ser humano habita la verdad»** (*De la verdadera religión*): Dios ilumina por dentro.
+? ¿Quién fue Agustín de Hipona? ; La ciudad de Dios
+# critica al utilitarismo; criticas al utilitarismo; una critica utilitarismo; una critica el utilitarismo; que se le critica al utilitarismo; problemas del utilitarismo; objeciones al utilitarismo; que critica kant al utilitarismo; diferencia entre utilitarismo y kant; diferencia entre kant y el utilitarismo; utilitarismo y kant | primer-feminismo etica-kant
+1. **Puede pisar a la minoría**: si la mayoría gana mucho, ¿vale sacrificar a uno? La cuenta diría que sí.
+2. **La felicidad se mide mal**: no hay unidad para sumar placeres de gente distinta. Mill responde que los hay de más calidad: los del entendimiento.
+3. **El futuro no se conoce**: juzga por las consecuencias, y solo se saben después.
+| | Kant | Utilitarismo |
+| **Qué hace buena una acción** | Cumplir el deber, por deber | Que dé la mayor felicidad |
+| **Mentir para salvar a alguien** | Nunca se debe mentir | Bien, si evita un mal mayor |
+| **La persona** | Fin en sí misma | Una más en la suma |
+? ¿Qué es el utilitarismo? ; ¿Qué es el imperativo categórico?
+# que critica aristoteles a platon; que critica aristoteles; que critica aristoteles de platon; que critica aristoteles la teoria de las ideas; critica de aristoteles a platon; critica de aristoteles a la teoria de las ideas; por que aristoteles critica a platon; en que no esta de acuerdo aristoteles con platon; criticas de aristoteles a platon | aristoteles platon
+Que ponga las Ideas en **otro mundo**. Para Aristóteles, la esencia está **dentro** de cada cosa: es su **forma**, unida a la materia.
+1. **Duplica el problema**: para explicar este mundo, inventa otro que también hay que explicar.
+2. **No explica el cambio**: unas Ideas quietas y separadas no hacen que nada nazca ni se mueva.
+3. **«Participar» es una metáfora**: decir que las cosas imitan a las Ideas no aclara cómo.
+4. **El tercer hombre**: si hace falta una Idea para lo que se parecen dos hombres, haría falta otra para lo que se parecen el hombre y la Idea, y así sin fin.
+? Diferencia entre Platón y Aristóteles ; ¿Qué es el hilemorfismo?
+# cuales son los presocraticos; quienes son los presocraticos; quienes fueron los presocraticos; lista de presocraticos; filosofos presocraticos; que presocraticos hay; los presocraticos y su arche; que decia cada presocratico; arche de cada presocratico; el arche de los presocraticos | presocraticos
+Cada uno busca el **arjé**, aquello de lo que está hecho todo:
+| Quién | Su principio |
+| **Tales** | El agua |
+| **Anaximandro** | El ápeiron, lo indeterminado |
+| **Anaxímenes** | El aire |
+| **Pitágoras** | Los números |
+| **Heráclito** | El cambio, con el fuego como imagen y el logos como orden |
+| **Parménides** | El ser: uno, eterno e inmóvil |
+| **Empédocles** | Cuatro elementos, unidos por el Amor y separados por el Odio |
+| **Anaxágoras** | Semillas de todo, ordenadas por el Nous |
+| **Demócrito** | Átomos y vacío |
+? ¿Quién fue el primer filósofo? ; Diferencia entre Heráclito y Parménides
+# quien fue el primer filosofo; quien es el primer filosofo; quien fue el primer presocratico; quien es el primer presocratico; quien es el primero presocraticos; el primer filosofo; quien invento la filosofia; quien es el padre de la filosofia; donde nacio la filosofia; cuando nacio la filosofia | presocraticos
+Suele decirse que **Tales de Mileto**, hacia el 600 a. C., en la costa de la actual Turquía.
+Lo importante no es que dijera que todo es agua, sino cómo lo buscó: con una explicación natural, sin dioses. Es el paso del **mito al logos**.
+Quien lo cuenta así es **Aristóteles**, dos siglos y medio después. De Tales no se conserva nada escrito.
+? Los presocráticos y su arjé ; ¿Qué es el paso del mito al logos?
 # por que nietzsche critica a socrates; que critica nietzsche a socrates; nietzsche contra socrates; nietzsche y socrates; que dice nietzsche de socrates; por que nietzsche critica a platon; que critica nietzsche a platon | nietzsche
 Porque con ellos empieza, según él, el error de Occidente.
 - **Con Sócrates**, la razón pasa a mandar sobre los instintos: hay que entenderlo todo para vivir bien. Lo **apolíneo** aplasta a lo **dionisíaco**, y muere la tragedia, que unía los dos. Para Nietzsche eso es síntoma de una vida cansada.
@@ -3760,7 +3946,7 @@ Más tarde defendió que la razón debe guiar las **pasiones**. Para el problema
 # politica de descartes; sociedad en descartes; problema de la politica en descartes; problema de la sociedad en descartes; problema de la sociedad y la politica en descartes; sociedad y politica en descartes; estado en descartes; teoria politica de descartes | politica-moderna
 Descartes no tiene una teoría política: en su moral provisional solo pide obedecer las leyes del país. Para la política en la época moderna elige a **Hobbes**, **Locke** o **Rousseau**.
 ? La política de Hobbes ; La política de Rousseau
-# dios en descartes; problema de dios en descartes; existencia de dios en descartes; religion en descartes | descartes
+# dios en descartes; problema de dios en descartes; existencia de dios en descartes; religion en descartes; el problema de dios en descartes; dios segun descartes; demostracion de la existencia de dios en descartes | descartes
 - Encuentro en mí la idea de un ser **perfecto e infinito**. Yo no lo soy, así que no la he fabricado: la ha puesto Dios.
 - También usa el **argumento ontológico**: a un ser perfecto no le puede faltar la existencia.
 - Dios es la **garantía**: si es perfecto, no me engaña, y lo que veo con claridad y distinción es verdad. Así recupera el **mundo**.
@@ -4083,6 +4269,20 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# de que depende el periodo de un movimiento armonico simple; de que depende el periodo; de que depende el periodo de un muelle; de que depende el periodo movimiento armonico simple; de que depende el periodo del movimiento armonico simple; de que depende el periodo de un pendulo; el periodo depende de la amplitud; depende el periodo de la amplitud; periodo de un muelle y de un pendulo; de que depende periodo | mas energia-mas
+| | Fórmula | Depende de | No depende de |
+| **Muelle** | $T=2\pi\sqrt{\dfrac{m}{k}}$ | La masa y la constante del muelle | La amplitud, la gravedad |
+| **Péndulo** (oscilaciones pequeñas) | $T=2\pi\sqrt{\dfrac{L}{g}}$ | La longitud y la gravedad | La amplitud, la masa |
+Cuatro veces más masa en el muelle, o cuatro veces más largo el péndulo, y el periodo se **duplica**: va con la raíz.
+En la Luna, el muelle oscila igual; el péndulo, más despacio.
+? Periodo de un muelle ; Periodo de un péndulo
+# por que la gravedad no depende de la masa; por que la aceleracion de la gravedad no depende de la masa; por que no depende de la masa la aceleracion de la gravedad; por que no depende de la masa aceleracion de la gravedad; por que caen igual los cuerpos; por que todos los cuerpos caen igual; por que caen a la vez un objeto pesado y uno ligero; cae antes lo que pesa mas | campo-gravitatorio
+Porque la masa se **va** al dividir. La Tierra tira de un cuerpo con $F=\dfrac{G\,M\,m}{r^2}$, y la aceleración es $a=\dfrac{F}{m}$:
+$$a=\dfrac{G\,M}{r^2}$$
+Lo que pesa el doble recibe el doble de fuerza, pero también cuesta el doble de mover. En el vacío, una pluma y un martillo caen a la vez.
+En el aire no: el **rozamiento** frena más a lo que es ancho y ligero.
+La $M$ que queda es la de la **Tierra**, no la del cuerpo.
+? Campo gravitatorio ; ¿Cuánto vale la gravedad en la Luna?
 # quien descubrio el efecto fotoelectrico; quien explico el efecto fotoelectrico; efecto fotoelectrico einstein; efecto fotoelectrico hertz; cuando se descubrio el efecto fotoelectrico; historia del efecto fotoelectrico | fisica-moderna
 - **Hertz** lo vio en **1887**, sin saber explicarlo: una chispa saltaba mejor si le daba luz ultravioleta.
 - **Lenard** midió que la energía de los electrones dependía del color y no de la intensidad. Con ondas no se entendía.
@@ -4635,6 +4835,46 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# ejemplos de compuestos ionicos; ejemplos de enlace ionico; ejemplos enlace ionico; ejemplo de enlace ionico; ejemplos de sustancias ionicas; ejemplos de enlace covalente; ejemplos enlace covalente; ejemplo de enlace covalente; ejemplos de compuestos covalentes; ejemplos de enlace metalico; ejemplos de cada enlace; ejemplos de los tres enlaces; ejemplos de solidos covalentes; ejemplos de redes covalentes | enlace fuerzas-solidos
+| Enlace | Entre | Ejemplos |
+| **Iónico** | Metal y no metal | NaCl (sal), KBr, CaO, $\mathrm{MgF_2}$, $\mathrm{CaCl_2}$ |
+| **Covalente, en moléculas** | No metales | $\mathrm{H_2O}$, $\mathrm{CO_2}$, $\mathrm{NH_3}$, $\mathrm{CH_4}$, $\mathrm{O_2}$ |
+| **Covalente, en red** | No metales | Diamante y grafito (C), cuarzo ($\mathrm{SiO_2}$) |
+| **Metálico** | Metales | Fe, Cu, Al, Au; aleaciones, como el bronce |
+**Cómo lo sabes**: mira si hay un metal y un no metal. Si la diferencia de electronegatividad es grande, es iónico.
+? Propiedades de los compuestos iónicos ; Propiedades de los metales
+# para que sirven los isotopos; para que sirven isotopo; para que sirve un isotopo; usos de los isotopos; aplicaciones de los isotopos; para que se usan los isotopos; isotopos en medicina; ejemplos de isotopos; ejemplos de isotopos y sus usos | estructura-atomica
+| Isótopo | Para qué |
+| **Carbono-14** | Datar restos de seres vivos de hasta unos 50.000 años |
+| **Uranio-235** | Combustible de las centrales nucleares |
+| **Cobalto-60** | Radioterapia, contra tumores; esterilizar material |
+| **Yodo-131** | Ver y tratar la glándula tiroides |
+| **Tecnecio-99m** | Imágenes del cuerpo por dentro |
+| **Deuterio y tritio** | La fusión nuclear |
+Los isótopos de un elemento tienen la misma química, porque tienen los mismos electrones. Por eso el cuerpo trata igual al yodo radiactivo que al normal, y se le puede seguir el rastro.
+? ¿Qué es un isótopo? ; ¿Qué es el periodo de semidesintegración?
+# diferencia entre gas ideal y gas real; gas ideal y gas real; que es un gas real; que es uno real gas ideal; gas real; gases reales; cuando se comporta un gas como ideal; cuando un gas es ideal; que supone un gas ideal | equilibrio
+| | Gas ideal | Gas real |
+| **Partículas** | Puntos sin volumen | Ocupan sitio |
+| **Fuerzas entre ellas** | Ninguna, salvo al chocar | Se atraen algo |
+| **Fórmula** | $pV=nRT$ | Se desvía de ella; la corrige Van der Waals |
+| **Si lo enfrías** | Nunca se hace líquido | Se licúa |
+Un gas real se parece al ideal con **poca presión y mucha temperatura**: las partículas van lejos unas de otras y deprisa. En los problemas de la PAU todos se tratan como ideales.
+? ¿Qué es un gas ideal? ; Ecuación de los gases ideales
+# segundo principio de la termodinamica; segunda ley de la termodinamica; la segunda ley de la termodinamica; que dice el segundo principio de la termodinamica; que dice la segunda ley de la termodinamica; el segundo principio de la termodinamica; principios de la termodinamica; leyes de la termodinamica; cuales son las leyes de la termodinamica | espontaneidad termoquimica
+| Principio | Qué dice | Fórmula |
+| **Primero** | La energía ni se crea ni se destruye: la interna cambia lo que entra de calor y de trabajo | $\Delta U=q+w$ |
+| **Segundo** | En todo proceso espontáneo, la entropía del **universo** aumenta | $\Delta S_{univ}\gt 0$ |
+| **Tercero** | Un cristal perfecto a 0 K tiene entropía cero | $S=0$ |
+Por el segundo, el calor pasa solo de lo caliente a lo frío, y ninguna máquina convierte en trabajo todo el calor que toma.
+? ¿Qué es la entropía? ; ¿Cuándo es espontánea una reacción?
+# postulados de bohr; los postulados de bohr; cuales son los postulados de bohr; que dicen los postulados de bohr; tres postulados de bohr; postulados del modelo de bohr; postulados del modelo atomico de bohr; enuncia los postulados de bohr | estructura-atomica
+Son tres, de 1913, y explican el hidrógeno:
+1. **Órbitas permitidas**: el electrón gira en órbitas circulares y, mientras está en una, **no emite energía**.
+2. **Momento angular cuantizado**: solo valen las órbitas en las que $m\,v\,r=n\,\dfrac{h}{2\pi}$, con $n=1,2,3\dots$
+3. **Saltos**: al pasar de una órbita a otra, absorbe o emite un **fotón** con la diferencia de energía: $\Delta E=h\,f$.
+Falla con los átomos de más de un electrón, y no dice por qué esas órbitas y no otras: eso llega con De Broglie y Schrödinger.
+? ¿Qué falla en el modelo de Bohr? ; Modelo de Bohr
 # como funciona un tampon; por que un tampon no cambia de ph; ejemplo de tampon; ejemplos de tampon; ejemplos de disoluciones reguladoras; ejemplo de disolucion reguladora; como funciona una disolucion reguladora; para que sirve un tampon; para que sirve una disolucion reguladora; que es una disolucion reguladora | valoraciones
 Lleva dos cosas a la vez: un **ácido débil** y su **base conjugada**, en cantidades parecidas.
 - Si echas ácido, la base se come los H₃O⁺.
@@ -4857,7 +5097,7 @@ Va hacia donde hay **menos moles de gas**, para ocupar menos.
 Solo cuentan los gases: los sólidos y los líquidos, no. $K$ no cambia: solo cambia con la temperatura.
 Se habla de subir la presión **reduciendo el volumen**. Si la subes metiendo un gas que no reacciona, sin cambiar el volumen, el equilibrio no se mueve.
 ? Qué pasa con el equilibrio si subo la temperatura ; Qué pasa con el equilibrio si añado un catalizador
-# que pasa con el equilibrio si anado un catalizador; un catalizador desplaza el equilibrio; efecto del catalizador en el equilibrio; un catalizador cambia la constante de equilibrio; que le hace un catalizador al equilibrio; que pasa si meto un catalizador en el equilibrio; que pasa si pongo un catalizador en el equilibrio; que pasa si anado un catalizador; anadir un catalizador al equilibrio; un catalizador en el equilibrio | le-chatelier cinetica
+# que pasa con el equilibrio si anado un catalizador; un catalizador desplaza el equilibrio; efecto del catalizador en el equilibrio; un catalizador cambia la constante de equilibrio; que le hace un catalizador al equilibrio; que pasa si meto un catalizador en el equilibrio; que pasa si pongo un catalizador en el equilibrio; que pasa si anado un catalizador; anadir un catalizador al equilibrio; un catalizador en el equilibrio; un catalizador afecta al equilibrio; afecta al equilibrio un catalizador; afecta un catalizador al equilibrio; el catalizador afecta al equilibrio; por que un catalizador no desplaza el equilibrio | le-chatelier cinetica
 **Nada**: no lo desplaza ni cambia $K$. Acelera igual la reacción directa y la inversa.
 Lo que cambia es el **tiempo**: se llega antes al mismo equilibrio.
 Tampoco cambia $\Delta H$ ni $\Delta G$. Solo baja la energía de activación.
@@ -5215,6 +5455,25 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# por que son importantes las enzimas; por que son importantes una enzima; importancia de las enzimas; de que esta hecha una enzima; de que estan hechas las enzimas; para que sirven las enzimas; que pasaria sin enzimas; caracteristicas de las enzimas; propiedades de las enzimas | enzimas
+**De qué están hechas**: casi todas son **proteínas**, a veces con un **cofactor** que no lo es, como un ion o una coenzima. Unas pocas son de ARN: las **ribozimas**.
+**Por qué importan**: a 37 °C, casi ninguna reacción de la célula iría lo bastante deprisa por sí sola. Las enzimas bajan la energía de activación y las aceleran millones de veces.
+- Son **específicas**: cada una, su sustrato.
+- **No se gastan**: la misma sirve muchas veces.
+- Se **regulan**: la célula las enciende y las apaga.
+- Tienen una temperatura y un pH **óptimos**.
+? Cómo actúa una enzima ; ¿Qué inhibe una enzima?
+# que celula es mas antigua; cual es mas antigua la celula procariota o la eucariota; cual es mas antigua la celula; que celula aparecio antes; que celula aparecio primero; celula mas antigua; origen de la celula eucariota; como aparecio la celula eucariota; que fue antes la procariota o la eucariota | tipos-celula
+La **procariota**: las señales más antiguas de vida tienen más de 3500 millones de años y son de bacterias. La **eucariota** aparece mucho después, hace unos 2000 millones.
+La teoría **endosimbiótica**, de **Lynn Margulis**, lo explica: una célula grande se tragó bacterias y no las digirió. Las que respiraban acabaron siendo **mitocondrias**; las que hacían fotosíntesis, **cloroplastos**.
+Las pruebas: los dos tienen ADN circular propio, ribosomas 70S y doble membrana, y se dividen por su cuenta.
+? Diferencia entre célula procariota y eucariota ; ¿Qué es la teoría endosimbiótica?
+# como se llama lo que transforma una enzima; que transforma una enzima; que es el sustrato de una enzima; como se llama la molecula que transforma la enzima; que es el sustrato enzimatico; sobre que actua una enzima; que partes tiene una enzima; partes de una enzima; que es el centro activo de una enzima | enzimas
+Lo que transforma se llama **sustrato**. Lo que sale, **producto**.
+- El sustrato encaja en el **centro activo**, un hueco de la enzima con la forma justa.
+- Ahí se forma el complejo enzima-sustrato, la reacción ocurre y la enzima queda libre para otra vez.
+- Muchas necesitan una ayuda que no es proteína: un **cofactor**, como un ion metálico o una coenzima. Sin él, la parte proteica sola se llama **apoenzima**.
+? Cómo actúa una enzima ; ¿Qué inhibe una enzima?
 # primera ley de mendel; que es la primera ley de mendel; que dice la primera ley de mendel; ley de la uniformidad; primera ley mendel | herencia
 **Uniformidad**: si cruzas dos razas puras distintas, todos los hijos salen **iguales**.
 Guisantes amarillos (AA) por verdes (aa): todos son **Aa**, amarillos.
@@ -5238,7 +5497,7 @@ Ocurre en el **citosol**, sin pasar por la mitocondria.
 - **Para tener hijos sin doblar los cromosomas**: los gametos llevan la mitad. Al juntarse óvulo y espermatozoide, vuelve a salir el número de siempre: 23 + 23 = 46.
 - **Para que todos sean distintos**: los cromosomas se cruzan y luego se reparten al azar. Esa variedad es lo que la selección natural puede elegir.
 ? Diferencia entre mitosis y meiosis ; Por qué la meiosis da variabilidad
-# inhibicion enzimatica; que es la inhibicion enzimatica; que inhibe una enzima; que inhibe las enzimas; que inhibe a las enzimas; como se inhibe una enzima; diferencia entre inhibidor competitivo y no competitivo; inhibidor competitivo y no competitivo; inhibicion competitiva y no competitiva; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
+# inhibicion enzimatica; que es la inhibicion enzimatica; que inhibe una enzima; que inhibe las enzimas; que inhibe a las enzimas; como se inhibe una enzima; diferencia entre inhibidor competitivo y no competitivo; inhibidor competitivo y no competitivo; inhibicion competitiva y no competitiva; tipos de inhibicion enzimatica; tipos de inhibidores; que frena una enzima; que frena a una enzima; que frena las enzimas; que frena la enzima; quien frena una enzima; como se frena una enzima | enzimas
 Un **inhibidor** es una molécula que frena a la enzima.
 | | Competitivo | No competitivo |
 | Dónde se une | En el centro activo, porque se parece al sustrato | En otro sitio, y cambia la forma de la enzima |
@@ -6236,6 +6495,18 @@ La hace la **ARN polimerasa**. No necesita cebador.
 ? transcripción y traducción ; código genético
 
 @ generales
+# biomas; cuales son los biomas; que es un bioma; tipos de biomas; selva tropical; que es la selva tropical; donde hay selva tropical; bosque templado; que es el bosque templado; que es la tundra; que es la taiga; que es la sabana; diferencia entre ecosistema y bioma; grandes biomas de la tierra | ecosistemas clima-riesgos
+Un **bioma** es una gran región con un clima y unos seres vivos parecidos. Un ecosistema es mucho más pequeño: una charca, un bosque.
+| Bioma | Clima | Vida |
+| **Selva tropical** | Calor y lluvia todo el año, junto al ecuador | La mayor variedad de especies. Suelo pobre: los nutrientes están en las plantas |
+| **Sabana** | Calor, con estación seca | Hierba alta, árboles sueltos, grandes herbívoros |
+| **Desierto** | Menos de 250 mm de lluvia al año | Plantas que guardan agua, animales de noche |
+| **Mediterráneo** | Verano seco, invierno suave | Encina, jara, romero: hojas duras |
+| **Bosque templado** | Cuatro estaciones, lluvia repartida | Robles y hayas, que tiran la hoja |
+| **Pradera o estepa** | Inviernos fríos, poca lluvia | Hierba y pocos árboles |
+| **Taiga** | Inviernos largos y muy fríos | Coníferas: abetos, pinos |
+| **Tundra** | Suelo helado casi todo el año | Musgos y líquenes, sin árboles |
+? ¿Qué es un ecosistema? ; ¿Qué es la biodiversidad?
 # que fuerzas actuan sobre un libro en una mesa; fuerzas de un libro sobre una mesa; un libro sobre una mesa que fuerzas tiene; fuerzas de un objeto en una mesa; fuerzas de una caja en una mesa; dibuja las fuerzas de una caja en una mesa; fuerzas sobre un cuerpo apoyado; diagrama de fuerzas de un cuerpo en reposo | fuerzas-energia
 Dos, si está quieto y nadie lo empuja:
 - El **peso**, hacia abajo: es la Tierra la que tira de él. $P=mg$.
@@ -6291,7 +6562,7 @@ Las abejas y otros insectos llevan el **polen** de una flor a otra: es la **poli
 Entre la abeja y la flor hay **mutualismo**: una come néctar y la otra se reproduce.
 **Qué las amenaza**: pesticidas, falta de flores silvestres, parásitos como la varroa y especies invasoras como la avispa asiática.
 ? Qué es el mutualismo ; Qué es la biodiversidad
-# circuito en serie; circuito en paralelo; que es un circuito en serie; que es un circuito en paralelo; diferencia entre serie y paralelo; diferencia entre circuito en serie y en paralelo; resistencias en serie; resistencias en paralelo; como se calcula la resistencia equivalente; resistencia equivalente | electricidad-casa
+# circuito en serie; circuito en paralelo; que es un circuito en serie; que es un circuito en paralelo; diferencia entre serie y paralelo; diferencia entre circuito en serie y en paralelo; resistencias en serie; resistencias en paralelo; como se calcula la resistencia equivalente; resistencia equivalente; tension y corriente en serie; tension y corriente en paralelo; tension y corriente en serie y en paralelo; tension y corriente en serie y paralelo; corriente en serie y en paralelo; intensidad en serie y en paralelo | electricidad-casa
 | | En serie | En paralelo |
 | Caminos | Uno solo | Uno para cada aparato |
 | Corriente | La misma en todos | Se reparte |
@@ -6358,6 +6629,19 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# donde hay rias; donde hay rias en españa; donde hay una ria; rias de españa; que rias hay en españa; rias gallegas; cuales son las rias gallegas; rias altas y rias bajas; diferencia entre rias altas y rias bajas; diferencia entre ria y fiordo; ria y fiordo | formacion-relieve
+Sobre todo en **Galicia**, y también en Asturias, Cantabria y el País Vasco, con la ría de Bilbao. En Huelva hay una, la del Tinto y el Odiel.
+- **Rías Bajas**: Muros y Noia, Arousa, Pontevedra y Vigo. Anchas, largas y abrigadas.
+- **Rías Altas**, al norte de Fisterra: más cortas y con acantilados.
+Una ría es un valle de **río** inundado por el mar. Un **fiordo** es un valle de **glaciar** inundado: por eso es más hondo y de paredes casi verticales. En España no hay fiordos.
+? ¿Qué es una ría? ; Diferencia entre delta y estuario
+# que se pone al final de un climograma; que pongo al final del climograma; que pongo al final de un climograma; que digo al final de un climograma; conclusion de un climograma; como se termina el comentario de un climograma; como acabo el comentario de un climograma; conclusion del comentario de un climograma | clima climas-peninsula
+Cierra con tres frases:
+1. **El nombre del clima** y los dos datos que lo prueban: «es oceánico porque llueve más de 800 mm y no hay ningún mes seco».
+2. **Dónde se da** en España, con una ciudad de ejemplo.
+3. **Qué vegetación y qué ríos** le corresponden: hayas y robles con caudal regular, encinas con estiaje…
+Si dudas entre dos climas, dilo y explica qué dato inclina la balanza.
+? Cómo se comenta un climograma ; Climograma de Santander
 # que es una rambla; donde hay ramblas; por que se desbordan las ramblas; por que se desborda una rambla; peligro de las ramblas; ramblas en espana | agua-vegetacion
 Un cauce **seco casi todo el año** que se llena de golpe cuando llueve mucho. Las hay en el litoral mediterráneo y el sureste: Murcia, Almería, Alicante, Castellón.
 **Por qué se desbordan**:
@@ -7127,6 +7411,20 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# ventajas del monopolio; ventajas de un monopolio; ventajas monopolio; inconvenientes del monopolio; desventajas del monopolio; ventajas e inconvenientes del monopolio; ejemplos de monopolio en españa; ejemplos en españa monopolio; ejemplos de monopolio; ejemplos de monopolios en españa; que es un monopolio natural; monopolio natural; por que existen los monopolios; por que hay monopolios; barreras de entrada de un monopolio | marketing-rrhh empresa-entorno
+**Por qué hay uno**:
+- **Natural**: montar dos redes no tiene sentido. El transporte de electricidad, en España, lo lleva solo **Red Eléctrica**; el agua, una empresa en cada ciudad.
+- **Legal**: la ley lo da. Una **patente** deja a su dueño solo durante 20 años.
+- **Por un recurso**: quien tiene la única mina.
+**A favor**: aprovecha las economías de escala y puede invertir en investigar.
+**En contra**: sin rivales, produce menos y más caro, y no tiene prisa por mejorar. Por eso se regula su precio o lo vigila la **CNMC**, la Comisión Nacional de los Mercados y la Competencia.
+En España fueron monopolios la gasolina, con Campsa, y el teléfono, con Telefónica, hasta los años noventa.
+? Tipos de mercados ; ¿Qué es un oligopolio?
+# si la inflacion es negativa; inflacion negativa; inflacion si es negativa; que pasa si la inflacion es negativa; que pasa si el ipc es negativo; ipc negativo; que es una inflacion negativa; como se llama la inflacion negativa | empresa-entorno
+Entonces se llama **deflación**: los precios bajan de forma general.
+Parece bueno, pero la gente **retrasa las compras** porque mañana será más barato. Las empresas venden menos, bajan sueldos y despiden, y se compra aún menos. Además, las deudas pesan más.
+No es lo mismo que **desinflación**: ahí los precios siguen subiendo, pero más despacio.
+? Diferencia entre inflación y deflación ; ¿Cómo se mide la inflación?
 # tipos de iva; cuanto es el iva; cuanto es el iva en espana; cuantos tipos de iva hay; iva general; iva reducido; iva superreducido; que porcentaje es el iva | resultados
 | Tipo | Cuánto | A qué se aplica |
 | General | **21 %** | Casi todo: ropa, electrónica, coches |
@@ -8087,6 +8385,11 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# cuanto dura el viaje de ulises; cuanto dura el viaje de odiseo; cuanto tarda ulises en volver; cuanto tarda odiseo en volver; cuanto dura la odisea; cuanto dura el viaje odisea; cuantos años tarda ulises en volver a itaca; cuantos años esta fuera ulises | odisea-lirica
+**Diez años** de regreso, que se suman a los diez de la guerra de Troya: falta de casa **veinte**.
+Pero el poema cuenta poco más de un mes. Empieza casi al final, con Odiseo retenido por **Calipso**, y él mismo cuenta lo anterior a los feacios. Empezar así se llama ***in medias res***.
+De esos diez años, siete los pasa con Calipso y uno con Circe.
+? ¿De qué va la Odisea? ; ¿Quién es Penélope?
 # como se analiza un genitivo absoluto; como se analiza una oracion de genitivo absoluto; como se traduce un genitivo absoluto; como reconozco un genitivo absoluto; genitivo absoluto ejemplos; ejemplo de genitivo absoluto | participios-griegos
 **Cómo se reconoce**: un nombre y un participio, los dos en genitivo, y ninguno depende del resto de la frase.
 **Cómo se analiza**: el nombre hace de sujeto y el participio, de verbo. Todo junto es un complemento circunstancial.
@@ -9067,6 +9370,64 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# de que orden es el partenon; orden del partenon; que orden tiene el partenon; para que servia el partenon; funcion del partenon; que habia dentro del partenon; por que es importante el partenon; por que es famoso el partenon; correcciones opticas del partenon; que son las correcciones opticas | antigua
+**Orden**: **dórico**, con ocho columnas en las fachadas y diecisiete en los lados. Tiene algo de jónico: el friso corrido de dentro, con las Panateneas.
+**Para qué**: era la casa de **Atenea Partenos**. Dentro estaba su estatua de oro y marfil, de unos doce metros, hecha por **Fidias**. Los ritos se hacían fuera. También guardaba el tesoro de Atenas.
+**Correcciones ópticas**: el suelo se curva un poco hacia arriba, las columnas se inclinan hacia dentro y las de las esquinas son más gruesas. Así el ojo lo ve recto.
+Después fue iglesia y mezquita, y en **1687** estalló dentro un polvorín.
+? Órdenes griegos ; ¿De qué está hecho el Partenón?
+# por que es famosa la gioconda; por que es tan famosa la gioconda; por que es famosa gioconda; por que es importante la gioconda; tecnica de la gioconda; tecnica la gioconda; tecnica gioconda; quien es la mujer de la gioconda; quien era la gioconda; por que es famosa la mona lisa; quien robo la gioconda; robo de la gioconda | gran-pintura
+**Por la pintura**: óleo sobre tabla de álamo, de unos 77 × 53 cm. Leonardo no marca líneas: usa **sfumato**, capas muy finas que funden la luz con la sombra. Como las comisuras quedan borrosas, la sonrisa parece cambiar.
+**Por el retrato**: está girada tres cuartos, con las manos a la vista y un paisaje inventado detrás. Muchos la copiaron después.
+**Quién es**: lo más aceptado es que sea **Lisa Gherardini**, mujer de Francesco del Giocondo. De ahí *Gioconda*.
+**Por el robo**: en **1911** un trabajador, Vincenzo Peruggia, se la llevó del Louvre. Apareció en 1913, y para entonces la conocía todo el mundo. En 1919, Duchamp le pintó bigote en una postal.
+? ¿Qué es el sfumato? ; Obras de Leonardo da Vinci
+# tipos de cubismo; cubismo analitico y sintetico; diferencia entre cubismo analitico y sintetico; diferencias entre cubismo analitico y sintetico; cubismo analitico y cubismo sintetico; tipos cubismo; etapas del cubismo; fases del cubismo; que es el cubismo analitico; que es el cubismo sintetico; caracteristicas del cubismo | vanguardias-clave
+| | Analítico | Sintético |
+| **Cuándo** | Hacia 1909-1912 | Desde 1912 |
+| **Qué hace** | Rompe el objeto en muchos planos pequeños | Lo vuelve a montar con pocos planos grandes |
+| **Color** | Casi solo ocres y grises | Vuelve el color |
+| **Material** | Óleo | *Collage*: papel, periódico, hule |
+| **Ejemplo** | *Retrato de Ambroise Vollard* | *Naturaleza muerta con silla de rejilla* |
+**Común a los dos**: varios puntos de vista a la vez, sin perspectiva. Picasso y Braque lo inventan; Juan Gris lo ordena. Antes, *Las señoritas de Avignon* (1907) y las lecciones de Cézanne.
+? Obras de Picasso ; ¿Qué es el futurismo?
+# quien aparece en las meninas; quienes aparecen en las meninas; quien sale en las meninas; quienes salen en las meninas; personajes de las meninas; quien es cada personaje de las meninas; que personajes hay en las meninas; quien aparece las meninas; quienes son las meninas | velazquez
+- **La infanta Margarita**, en el centro, con cinco años.
+- **María Agustina Sarmiento**, que le ofrece agua, e **Isabel de Velasco**: son las dos *meninas*, las damas de compañía.
+- **Mari Bárbola** y **Nicolasito Pertusato**, a la derecha, con el mastín.
+- **Velázquez**, de pie ante un lienzo del que solo vemos el dorso.
+- En el **espejo**, los reyes **Felipe IV** y **Mariana de Austria**.
+- Detrás, **Marcela de Ulloa** con un guardadamas; y en la puerta del fondo, **José Nieto**, aposentador de la reina.
+? Las meninas: ¿a quién miran? ; Comenta Las meninas
+# cuanto mide las meninas; cuanto miden las meninas; cuanto mide el cuadro de las meninas; medidas de las meninas; tamaño de las meninas; que tecnica usa velazquez en las meninas; que tecnica las meninas; tecnica de las meninas; de que color es las meninas | velazquez
+**Óleo sobre lienzo**, de unos **320 × 280 cm**: las figuras salen casi a tamaño natural.
+La técnica es de **pincelada suelta**: de cerca son manchas; de lejos, encaje, pelo y brillos. Con pocos colores, grises, ocres y toques de rojo, y con **perspectiva aérea**: el fondo se ve más borroso y apagado, como si hubiera aire en medio.
+? ¿Quién aparece en Las meninas? ; ¿Qué es la perspectiva aérea?
+# de que color es el guernica; colores del guernica; que colores tiene el guernica; por que el guernica es en blanco y negro; por que el guernica no tiene color; por que es en blanco y negro el guernica; cuanto mide el guernica; medidas del guernica; tamaño del guernica; que tecnica el guernica; tecnica del guernica | guernica
+Solo **blanco, negro y grises**. Recuerda a las fotos de prensa con las que se supo del bombardeo, quita cualquier adorno y hace la escena más dura.
+Es un **óleo sobre lienzo** de casi **3,5 metros de alto por 7,8 de ancho**: un mural, pensado para verse de pie y de lejos.
+? ¿Qué simboliza el toro del Guernica? ; Comenta el Guernica
+# quien usa el sfumato; quien uso el sfumato; quien invento el sfumato; que pintor usa el sfumato; pintor del sfumato; que pintores usaron el sfumato; ejemplo de sfumato; ejemplos de sfumato; donde se ve el sfumato; obras con sfumato | gran-pintura
+**Leonardo da Vinci**, a comienzos del siglo XVI. Aplica capas finísimas y borra la línea del contorno.
+- **La Gioconda**: mira las comisuras de los labios y de los ojos. No hay raya: por eso no se sabe si sonríe.
+- **La Virgen de las Rocas** y **Santa Ana, la Virgen y el Niño**: las figuras salen poco a poco de la sombra.
+Después lo toman sus seguidores de Milán, y **Correggio**, en Parma.
+? La Gioconda ; ¿Qué es el claroscuro?
+# cual es la catedral gotica mas importante; catedral gotica mas importante; catedral gotica mas famosa; que catedral gotica es la mas importante; cual es la catedral mas importante del gotico; cual es la obra mas importante del gotico; obra mas importante del gotico; edificio mas importante del gotico | gotico
+No hay una sola, pero estas son las que se citan:
+- **Chartres** (desde 1194): el modelo del gótico clásico. Suprime la tribuna y levanta el triforio y las grandes ventanas.
+- **Notre-Dame de París**: empezada en 1163, de las primeras con arbotantes.
+- **Reims** y **Amiens**: el gótico clásico más maduro.
+- En España, **León**, la más francesa por sus vidrieras; **Burgos** y **Toledo**.
+Para comentar, elige una y conócela bien: vale más que nombrar cinco.
+? Gótico en España ; Características del gótico
+# quien es el mejor pintor; cual es el mejor pintor; quien es el mejor pintor de la historia; quien es el mejor pintor de españa; cual es el mejor pintor español; quien es el pintor mas importante; cual es el pintor mas importante de españa | comentar-obra
+No hay un «mejor»: en el examen no se pide eso, sino por qué importa cada uno.
+- **Velázquez**: pinta el aire y mete al espectador en el cuadro.
+- **Goya**: abre la pintura contemporánea.
+- **Picasso**: con el cubismo rompe el punto de vista único.
+- De fuera de España, **Leonardo**, **Miguel Ángel**, **Rembrandt**, **Monet** y **Van Gogh**.
+? Velázquez ; Goya
 # quien empezo el impresionismo; quien invento el impresionismo; origen del impresionismo; cuando empezo el impresionismo; como empezo el impresionismo; por que se llama impresionismo el impresionismo; primera exposicion impresionista; quien creo el impresionismo | impresionismo
 Un grupo de amigos a los que rechazaba el Salón oficial de París: **Monet**, **Renoir**, **Pissarro**, **Sisley**, **Degas** y **Berthe Morisot**.
 - **Antes**: Manet, con su pintura plana y sus temas de hoy; Turner y Constable, con la luz; los pintores de Barbizon, al aire libre.
@@ -9496,7 +9857,7 @@ Los impresionistas pintan la luz de un momento. Quienes vienen después quieren 
 | Abstracción | 1910 | No hay cosas: forma y color | Kandinsky, Klint, Mondrian |
 | Dadaísmo | 1916 | Burla y objetos encontrados | Duchamp, Höch |
 | Surrealismo | 1924 | Sueños | Dalí, Miró, Magritte, Varo |
-# ordenes griegos; ordenes clasicos; diferencia entre dorico, jonico y corintio; ordenes arquitectonicos | antigua
+# ordenes griegos; ordenes clasicos; diferencia entre dorico, jonico y corintio; ordenes arquitectonicos; diferencia entre jonico y corintio; diferencia entre corintio y jonico; diferencia entre capitel corintio y jonico; diferencia entre capitel corintio y el jonico; diferencia entre dorico y jonico; diferencia entre dorico y corintio | antigua
 | | Dórico | Jónico | Corintio |
 | Capitel | Liso | Volutas | Hojas de acanto |
 | Basa | No tiene | Sí | Sí |
@@ -9779,6 +10140,11 @@ Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una 
 ? características del Románico ; cómo distinguir Románico y Gótico
 
 @ musica
+# quien compuso mas sinfonias; quien compuso mas sinfonia; quien escribio mas sinfonias; cuantas sinfonias compuso haydn; cuantas sinfonias compuso mozart; cuantas sinfonias compuso beethoven; cuantas sinfonias tiene beethoven; cuantas sinfonias tiene haydn; cuantas sinfonias tiene mozart; por que haydn es el padre de la sinfonia | clasicismo-musical
+De los que entran en el temario, **Haydn**: más de **cien** (la última lleva el número 104). Trabajaba para los Esterházy, con orquesta propia y estrenos continuos. Por eso lo llaman padre de la sinfonía.
+- **Mozart**: la última lleva el número **41**, *Júpiter*.
+- **Beethoven**: **nueve**. Las hace más largas y más personales, y la Novena acaba con coro.
+? ¿Qué es una sinfonía? ; Diferencia entre Haydn y Beethoven
 # argumento de la flauta magica; de que va la flauta magica; resumen de la flauta magica | opera-ballet
 El príncipe **Tamino** va a rescatar a **Pamina**, hija de la Reina de la Noche, con una flauta mágica y un cazador de pájaros, **Papageno**. Descubre que el malo no era Sarastro, sino la reina, y pasa unas pruebas de silencio, fuego y agua. En alemán y con partes habladas: es un *singspiel*.
 # argumento de don giovanni; de que va don giovanni; resumen de don giovanni | opera-ballet
@@ -10126,6 +10492,32 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# teorema de rolle; que dice el teorema de rolle; hipotesis del teorema de rolle; hipotesis teorema de rolle; interpretacion geometrica del teorema de rolle; interpretacion geometrica teorema de rolle; ejemplo del teorema de rolle; ejemplo teorema de rolle; para que sirve el teorema de rolle | teoremas
+**Hipótesis**: $f$ continua en $[a,b]$, derivable en $(a,b)$ y $f(a)=f(b)$.
+**Dice**: hay al menos un $c$ en $(a,b)$ con $f'(c)=0$.
+**En el dibujo**: si la curva sale de una altura y vuelve a la misma, en algún punto da la vuelta, y ahí la tangente es **horizontal**.
+**Ejemplo**: $f(x)=x^2-4x+3$ en $[1,3]$. Es un polinomio, así que es continua y derivable, y $f(1)=f(3)=0$. Con $f'(c)=2c-4=0$ sale $c=2$, que está dentro.
+**Para qué**: para probar que una ecuación tiene **como mucho una** solución. Si tuviera dos, la derivada se anularía entre ellas.
+? Teorema del valor medio ; Teorema de Bolzano
+# interpretacion geometrica del teorema del valor medio; interpretacion geometrica teorema del valor medio; hipotesis del teorema del valor medio; hipotesis teorema del valor medio; ejemplo del teorema del valor medio; ejemplo teorema del valor medio; interpretacion geometrica del teorema de lagrange; hipotesis del teorema de lagrange | teoremas
+**Hipótesis**: $f$ continua en $[a,b]$ y derivable en $(a,b)$.
+**Dice**: hay un $c$ en $(a,b)$ con $f'(c)=\dfrac{f(b)-f(a)}{b-a}$.
+**En el dibujo**: une los dos extremos de la curva con una recta. En algún punto de dentro, la **tangente es paralela** a ella.
+**Con un coche**: si haces 100 km en una hora, en algún momento has ido justo a 100 km/h.
+**Ejemplo**: $f(x)=x^2$ en $[0,4]$. La recta tiene pendiente $\dfrac{16-0}{4-0}=4$; con $2c=4$ sale $c=2$.
+Si $f(a)=f(b)$, la pendiente es 0: eso es el teorema de Rolle.
+? Teorema de Rolle ; Teorema de Bolzano
+# como elijo u integrales por partes; como se elige u en la integracion por partes; como elegir u en integracion por partes; que es la regla alpes; que elijo como u; que es ilate | tecnicas-integracion
+El primero que salga en **ALPES**:
+- **A**: arcos, como $\operatorname{arctg}x$
+- **L**: logaritmos
+- **P**: polinomios, $x$, $x^2$…
+- **E**: exponenciales, $e^x$
+- **S**: senos y cosenos
+Lo demás, con el $dx$, es $dv$.
+Por ejemplo, en $\int x\,e^x\,dx$, $u=x$ (P va antes que E) y $dv=e^x\,dx$. En $\int \ln x\,dx$, $u=\ln x$ y $dv=dx$.
+**La razón**: arcos y logaritmos se simplifican al derivar; las exponenciales y los senos no empeoran al integrar.
+? Integral de x·e^x ; Integración por partes
 # cuando uso la binomial y cuando la normal; binomial o normal; como se si es binomial o normal; diferencia entre binomial y normal; diferencia entre la binomial y la normal; diferencia entre la distribucion binomial y la normal; cuando uso la binomial; cuando uso la normal; cuando se usa la binomial; cuando se usa la normal | binomial normal
 Mira qué se mide:
 | | Binomial | Normal |
@@ -10662,7 +11054,7 @@ El vector director de la recta es el normal del plano.
 Si los dos tienen probabilidad mayor que 0 y son incompatibles, no son independientes: si pasa uno, el otro ya no puede.
 ? probabilidad condicionada ; probabilidad de la unión
 
-# cuando dos vectores son perpendiculares; vectores perpendiculares; como saber si dos vectores son perpendiculares; vectores ortogonales; condicion de perpendicularidad de vectores | productos
+# cuando dos vectores son perpendiculares; vectores perpendiculares; como saber si dos vectores son perpendiculares; vectores ortogonales; condicion de perpendicularidad de vectores; como se comprueba vectores perpendiculares; como se comprueba que dos vectores son perpendiculares; como compruebo que dos vectores son perpendiculares | productos
 Cuando su **producto escalar** es 0: $\vec u\cdot\vec v=u_1v_1+u_2v_2+u_3v_3=0$.
 Ejemplo: $(1,2,-1)$ y $(3,-1,1)$. Sale $3-2-1=0$: son perpendiculares.
 Para fabricar uno perpendicular a dos a la vez, haz su producto vectorial.
@@ -10703,7 +11095,7 @@ Escribe «estudia» y la función, por ejemplo «estudia x^2/(x-1)», y te hago 
 Se comprueba cambiando $x$ por $-x$. Si no sale ninguna de las dos, no es par ni impar.
 ? cómo representar una función ; dominio de una función
 
-# teoremas de continuidad y derivabilidad; diferencia entre bolzano y rolle; bolzano, rolle y valor medio; teoremas de analisis; condiciones de los teoremas; hipotesis de bolzano y rolle | teoremas
+# teoremas de continuidad y derivabilidad; diferencia entre bolzano y rolle; bolzano, rolle y valor medio; teoremas de analisis; condiciones de los teoremas; hipotesis de bolzano y rolle; que condiciones teorema de rolle; que condiciones el teorema de rolle; que condiciones pide el teorema de rolle; que condiciones teorema de bolzano; que condiciones pide el teorema de bolzano; que condiciones el teorema de bolzano | teoremas
 | Teorema | Qué pide | Qué dice |
 | **Bolzano** | continua en $[a,b]$ y signos distintos en los extremos | hay un punto donde $f(c)=0$ |
 | **Rolle** | continua en $[a,b]$, derivable dentro y $f(a)=f(b)$ | hay un punto donde $f'(c)=0$ |
@@ -10987,6 +11379,25 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# quien propuso la tectonica de placas; quien la propuso la tectonica de placas; quien propuso la teoria de la tectonica de placas; quien descubrio la tectonica de placas; de quien es la teoria de la tectonica de placas; historia de la tectonica de placas; diferencia entre deriva continental y tectonica de placas; deriva continental y tectonica de placas | tectonica
+No es de una sola persona:
+1. **Alfred Wegener**, 1912: la **deriva continental**. Los continentes estuvieron juntos, en Pangea. No supo decir qué los movía, y casi nadie le creyó.
+2. **Marie Tharp y Bruce Heezen**, años cincuenta: dibujan el fondo del océano y aparece la **dorsal**.
+3. **Harry Hess**, 1962: en las dorsales nace suelo nuevo. El fondo del mar se **expande**.
+4. **Fred Vine y Drummond Matthews**, 1963: las bandas magnéticas del fondo, iguales a los dos lados de la dorsal, lo demuestran.
+5. A finales de los sesenta, **Tuzo Wilson, Jason Morgan y Dan McKenzie**, entre otros, lo juntan todo: placas rígidas que se mueven.
+**La diferencia**: para Wegener se movían los continentes; en la tectónica se mueven **placas** enteras, con su trozo de océano.
+? ¿Qué es la tectónica de placas? ; Pruebas de la deriva continental
+# que gases producen el efecto invernadero; que gases efecto invernadero; que gases el efecto invernadero; gases de efecto invernadero; cuales son los gases de efecto invernadero; que consecuencias tiene el efecto invernadero; que consecuencias tiene el aumento del efecto invernadero; como se evita el efecto invernadero; como se reduce el efecto invernadero; consecuencias del efecto invernadero; como frenar el efecto invernadero | contaminacion
+| Gas | De dónde sale |
+| **Vapor de agua** | De la evaporación: es el que más retiene, y no depende de nosotros directamente |
+| **CO₂** | De quemar carbón, petróleo, gas y bosques |
+| **Metano**, CH₄ | Ganado, arrozales, vertederos y fugas de gas |
+| **Óxido nitroso**, N₂O | Fertilizantes |
+| **Gases fluorados** | Refrigeración e industria |
+**Qué pasa si aumentan**: sube la temperatura media, se funden hielos, sube el mar y hay más olas de calor, sequías y lluvias extremas.
+**Cómo se frena**: menos combustibles fósiles, renovables, ahorro de energía, menos residuos y más bosque.
+? ¿Qué es el efecto invernadero? ; Diferencia entre efecto invernadero y agujero de ozono
 # geosinclinal; que es un geosinclinal; que era un geosinclinal; teoria del geosinclinal; teoria de los geosinclinales | tectonica
 La explicación de las montañas **antes de la tectónica de placas**. Un geosinclinal era una cuenca marina larga que se iba hundiendo mientras se llenaba de kilómetros de sedimentos; después, se comprimía y se levantaba como cordillera.
 Acertaba en algo: muchas cordilleras están hechas de sedimentos marinos. No sabía decir **qué fuerza** los apretaba. Desde los años sesenta lo explica el choque de placas.
@@ -11434,6 +11845,13 @@ La imagen sale siempre **al revés** que en la plancha.
 | Encáustica | Cera | Nada: se funde con calor | Al enfriarse |
 | Fresco | La cal del muro | Agua | En horas |
 @ cs
+# como se halla el equilibrio; como se halla el precio de equilibrio; como se calcula el precio de equilibrio; como se halla el punto de equilibrio; punto de equilibrio entre oferta y demanda; equilibrio entre oferta y demanda; como se halla el equilibrio funcion de demanda; como se calcula el equilibrio de oferta y demanda; precio de equilibrio | economia
+Se **igualan** las dos funciones: a ese precio se compra justo lo que se vende.
+1. Escribe $D(p)=O(p)$ y despeja $p$: es el **precio de equilibrio**.
+2. Mételo en cualquiera de las dos: sale la **cantidad**.
+Por ejemplo, con $D(p)=100-2p$ y $O(p)=10+p$: $100-2p=10+p$, así que $p=30$ y se venden $40$ unidades.
+Por encima de ese precio sobra producto; por debajo, falta.
+? Función de demanda ; ¿Qué es la elasticidad?
 # como se elige el tamano de la muestra; como se halla el tamano de la muestra; cuanta gente hay que preguntar; a cuantos hay que preguntar en una encuesta; por que se redondea hacia arriba el tamano de la muestra; tamano minimo de la muestra | tamano intervalos
 Decides cuánto **error** admites y con qué **confianza**, y despejas $n$ de la fórmula del error:
 - **Media**: $n\ge\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$
@@ -12546,23 +12964,21 @@ Iberia; Suite Iberia | Isaac Albéniz | 1905-1908 | doce piezas para piano | mus
 Goyescas | Enrique Granados | 1911 | piezas para piano | musica/opera-nacionalismos
 El barberillo de Lavapiés | Francisco Asenjo Barbieri | 1874 | zarzuela | musica/opera-nacionalismos
 Guernica; El Guernica | Pablo Picasso | 1937 | pintura; está en el Museo Reina Sofía, Madrid | arte/guernica
-Las señoritas de Avignon; Señoritas de Avignon; Las señoritas de Avinyó; Señoritas de Avinyó; Las señoritas de Aviñón | Pablo Picasso | 1907 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave
+Las señoritas de Avignon; Señoritas de Avignon; Las señoritas de Avinyó; Señoritas de Avinyó; Las señoritas de Aviñón | Pablo Picasso | 1907 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave | Cinco mujeres hechas de ángulos, sin volumen suave ; Dos caras recuerdan a máscaras africanas; otras, a esculturas ibéricas ; El fondo se rompe igual que los cuerpos: no hay profundidad ; Abre el camino al Cubismo
 La persistencia de la memoria; Los relojes blandos | Salvador Dalí | 1931 | pintura; está en el MoMA, Nueva York | arte/dada-surrealismo
-Fuente; La fuente; El urinario | Marcel Duchamp | 1917 | *ready-made* | arte/dada-surrealismo
+Fuente; La fuente; El urinario | Marcel Duchamp | 1917 | *ready-made* | arte/dada-surrealismo | Un urinario comprado en una tienda y firmado «R. Mutt» ; Elegir cuenta más que fabricar: la obra es la idea ; Dadaísmo: se burla de lo que se llama arte
 David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista | El primer gran desnudo en bronce, de bulto redondo, desde la Antigüedad ; El peso en una pierna y la cadera fuera: *contrapposto* ; Sombrero, botas y nada más ; Pisa la cabeza de Goliat, tan tranquilo
 Moisés; El Moisés | Miguel Ángel | hacia 1513-1515 | escultura; está en San Pietro in Vincoli, Roma | arte/escultura-renacentista | Está sentado, pero a punto de levantarse ; La mirada: es la *terribilità* de Miguel Ángel ; La barba, enredada en los dedos ; Las tablas de la Ley, bajo el brazo ; Los cuernos vienen de una mala traducción de la Biblia ; Se hizo para la tumba de Julio II
-La Piedad; Piedad; La Pietà; Piedad del Vaticano; La Piedad del Vaticano | Miguel Ángel | 1498-1499 | escultura; está en San Pedro del Vaticano | arte/escultura-renacentista
-Capilla Sixtina; La Capilla Sixtina; El juicio final | Miguel Ángel | bóveda, 1508-1512; *Juicio final*, 1536-1541 | frescos; están en el Vaticano | arte/gran-pintura
+La Piedad; Piedad; La Pietà; Piedad del Vaticano; La Piedad del Vaticano | Miguel Ángel | 1498-1499 | escultura; está en San Pedro del Vaticano | arte/escultura-renacentista | Composición en pirámide, cerrada y en calma ; María es más joven de lo que le toca: belleza ideal ; El dolor está contenido y el mármol, muy pulido ; Es la única obra que firmó
+Capilla Sixtina; La Capilla Sixtina; El juicio final | Miguel Ángel | bóveda, 1508-1512; *Juicio final*, 1536-1541 | frescos; están en el Vaticano | arte/gran-pintura | Una arquitectura pintada ordena las escenas del Génesis ; *La creación de Adán*: dos dedos que no se tocan ; Cuerpos de escultor, con mucha fuerza: *terribilità* ; *El juicio final*, ya sin marcos ni calma, anuncia el Manierismo
 El 3 de mayo en Madrid; Los fusilamientos; Los fusilamientos del 3 de mayo; El tres de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya
 El 2 de mayo en Madrid; El 2 de mayo de Goya; El 2 de mayo de 1808 en Madrid; La carga de los mamelucos; El dos de mayo | Francisco de Goya | 1814 | pintura; está en el Museo del Prado, Madrid | arte/goya | No hay héroe: es una pelea ; Madrileños con navajas contra jinetes mamelucos ; Caballos, brazos y rojos en desorden ; Pincelada suelta y rápida ; Es la pareja de *El 3 de mayo*
 La maja desnuda; La maja vestida; Las majas | Francisco de Goya | hacia 1795-1807 | pintura; están en el Museo del Prado, Madrid | arte/goya | Mira a los ojos, sin vergüenza ; No es Venus: es una mujer de su tiempo ; Blancos y verdes fríos alrededor de la piel ; La vestida, en la misma postura, está pintada con más soltura ; La Inquisición preguntó a Goya por ella
 La Alhambra; Alhambra; Alhambra de Granada | arte nazarí | sobre todo en el siglo XIV | palacios y fortaleza; está en Granada | arte/al-andalus-arte
 El entierro del señor de Orgaz; El entierro del conde de Orgaz; Entierro del señor de Orgaz; Entierro del conde de Orgaz | El Greco | 1586-1588 | pintura; está en la iglesia de Santo Tomé, Toledo | arte/renacimiento-barroco
-La Gioconda; La Mona Lisa; Mona Lisa | Leonardo da Vinci | hacia 1503-1519 | pintura; está en el Louvre, París | arte/gran-pintura
 Los girasoles; Girasoles | Vincent van Gogh | 1888-1889 | serie de pinturas | arte/posimpresionismo | Amarillo sobre amarillo ; La pintura, tan gruesa que hace relieve ; Unas flores abiertas y otras secas ; Los pintó en Arlés para el cuarto de Gauguin
-La danza | Henri Matisse | 1909-1910 | pintura | arte/vanguardias-clave
-Villa Savoye; Villa Savoya; La Villa Savoya; La Villa Savoye; Villa Saboya; la villa saboya | Le Corbusier | 1929-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx
-Park Güell; Parque Güell | Antoni Gaudí | 1900-1914 | parque; está en Barcelona | arte/gaudi
+Villa Savoye; Villa Savoya; La Villa Savoya; La Villa Savoye; Villa Saboya; la villa saboya | Le Corbusier | 1929-1931 | casa; está en Poissy, cerca de París | arte/arquitectura-xx | Los pilares separan la casa del suelo y el coche pasa por debajo ; Ventana corrida de lado a lado: la fachada ya no sostiene ; Rampa y jardín en la azotea, para una «máquina para vivir»
+Park Güell; Parque Güell | Antoni Gaudí | 1900-1914 | parque; está en Barcelona | arte/gaudi | Un banco que ondula, cubierto de *trencadís* ; Columnas inclinadas que parecen árboles o una cueva ; Los caminos siguen el monte en vez de allanarlo
 Dama de Baza; La Dama de Baza | arte ibérico | siglo IV a. C. | escultura en piedra pintada; está en el Museo Arqueológico Nacional, Madrid | historia/raices | Sentada en un trono con alas ; Era una urna: guardaba las cenizas en un hueco del asiento ; Conserva color ; Joyas y ropa de una mujer poderosa
 Toros de Guisando; Los toros de Guisando | cultura de los vetones | hacia los siglos IV-I a. C. | esculturas de granito; están en El Tiemblo, Ávila | historia/raices | Cuatro verracos: animales de una pieza, casi sin detalle ; Los hacían pueblos ganaderos de la Meseta ; Allí se reconoció a Isabel como heredera de Castilla en 1468
 Dolmen de Antequera; Dólmenes de Antequera; Dolmen de Menga | Neolítico | IV milenio a. C. | tumba colectiva; está en Antequera, Málaga | arte/primeras-civilizaciones | Losas enormes, algunas de más de cien toneladas ; Un corredor y una cámara, tapados por un montículo ; Una tumba para muchos: obra de una comunidad organizada
@@ -12682,7 +13098,7 @@ El taller del pintor; El taller del pintor de Courbet; El estudio del pintor | G
 El ferrocarril de Manet; La estación de Saint-Lazare de Manet | Édouard Manet | 1873 | pintura; está en la National Gallery, Washington | arte/realismo-manet | El tren no se ve: solo el humo ; Una mira a quien la pinta; la niña, de espaldas ; La reja aplana el espacio
 Un bar del Folies-Bergère; El bar del Folies-Bergère; Un bar en el Folies-Bergère; Bar del Folies-Bergère | Édouard Manet | 1882 | pintura; está en la Courtauld, Londres | arte/realismo-manet | Una camarera con la mirada perdida entre el ruido ; El espejo del fondo no encaja con lo que se ve ; Botellas y naranjas pintadas con pocos toques
 Los nenúfares; Nenúfares; Los nenúfares de Monet; Nenúfares de Monet | Claude Monet | hacia 1897-1926 | serie de unas 250 pinturas; las más grandes están en la Orangerie, París | arte/impresionismo | Agua sin horizonte: no sabes dónde estás ; Casi abstractos ; Los pinta en su jardín de Giverny, cada vez con peor vista
-La estación de Saint-Lazare; Estación de Saint-Lazare; La estación de Saint-Lazare de Monet | Claude Monet | 1877 | serie de pinturas; una está en el Museo de Orsay, París | arte/impresionismo | Vapor y luz bajo un techo de hierro y vidrio ; Un tema moderno, de su propia ciudad ; La misma estación varias veces
+La estación de Saint-Lazare; La gare Saint-Lazare; Estación de Saint-Lazare; La estación de Saint-Lazare de Monet | Claude Monet | 1877 | serie de pinturas; una está en el Museo de Orsay, París | arte/impresionismo | Vapor y luz bajo un techo de hierro y vidrio ; Un tema moderno, de su propia ciudad ; La misma estación varias veces
 Mujeres en el jardín; Mujeres en el jardín de Monet | Claude Monet | 1866-1867 | pintura; está en el Museo de Orsay, París | arte/impresionismo | Pintada al aire libre, aunque mide más de dos metros ; Manchas de sol en el vestido blanco y sombras de color ; El Salón la rechaza
 El almuerzo de los remeros; Almuerzo de los remeros | Pierre-Auguste Renoir | 1880-1881 | pintura; está en la Phillips Collection, Washington | arte/impresionismo | Sus amigos, después de comer junto al Sena ; Luz filtrada por un toldo ; La barandilla marca la diagonal
 El circo de Seurat | Georges Seurat | 1890-1891 | pintura; está en el Museo de Orsay, París | arte/posimpresionismo | Puntos de color puro ; Líneas que suben: para él, alegría ; Plano como un cartel ; Murió sin acabarlo
@@ -12767,7 +13183,7 @@ Torre del Oro; La Torre del Oro; Torre del Oro de Sevilla | arte almohade | 1220
 Catedral de Santiago; La catedral de Santiago; Catedral de Santiago de Compostela; La catedral de Santiago de Compostela | románico | 1075-1211 | iglesia de peregrinación; está en Santiago de Compostela | arte/romanico | Cruz latina de tres naves, también en el crucero ; Girola con capillas: el peregrino da la vuelta sin molestar en misa ; Bóveda de cañón con arcos fajones; encima de las naves laterales, la tribuna ; Dentro, el Pórtico de la Gloria; por fuera, la fachada barroca del Obradoiro
 Panteón de San Isidoro de León; Panteón de San Isidoro; Panteón Real de San Isidoro; Panteón de los Reyes de León | románico | siglo XI; las pinturas, hacia 1100 o algo después | panteón con frescos; está en León | arte/imagen-medieval | Sala baja con bóvedas de arista ; Pantocrátor con los cuatro evangelistas ; El Anuncio a los pastores, con animales muy vivos ; Un calendario con el trabajo del campo de cada mes
 Tímpano de Autun; El tímpano de Autun; Juicio Final de Autun | Gisleberto | hacia 1130 | relieve; está en la catedral de Autun, Francia | arte/imagen-medieval | Cristo enorme dentro de la mandorla ; El tamaño dice quién importa, no quién está cerca ; A un lado, los salvados; al otro, los condenados y el peso de las almas ; Figuras alargadísimas, adaptadas al marco
-Claustro de Silos; El claustro de Silos; Claustro de Santo Domingo de Silos; La duda de santo Tomás | románico | finales del siglo XI y siglo XII | claustro; está en Santo Domingo de Silos, Burgos | arte/imagen-medieval | Columnas dobles con capiteles de animales fantásticos y tallos ; En las esquinas, relieves como *La duda de santo Tomás* ; Cabezas a la misma altura, pies en punta y pliegues de líneas ; Un lugar para pasear y rezar en silencio
+Claustro de Silos; El claustro de Silos; Santo Domingo de Silos; Santo Domingo de Silos claustro; Claustro de Santo Domingo de Silos; La duda de santo Tomás | románico | finales del siglo XI y siglo XII | claustro; está en Santo Domingo de Silos, Burgos | arte/imagen-medieval | Columnas dobles con capiteles de animales fantásticos y tallos ; En las esquinas, relieves como *La duda de santo Tomás* ; Cabezas a la misma altura, pies en punta y pliegues de líneas ; Un lugar para pasear y rezar en silencio
 San Vicente de Cardona; Colegiata de San Vicente de Cardona; Colegiata de Cardona | primer románico, con influencia lombarda | hacia 1029-1040 | iglesia; está en Cardona, Barcelona | arte/romanico | Tres naves: la central con bóveda de cañón y arcos fajones, y las laterales con bóveda de arista ; Cimborrio sobre trompas en el crucero ; Por fuera, arquillos ciegos y bandas verticales ; Cripta debajo del altar
 Catedral de Chartres; La catedral de Chartres | gótico | desde 1194 | catedral; está en Chartres, Francia | arte/gotico | Los arbotantes permiten quitar la tribuna y agrandar las ventanas ; Alzado de tres pisos: arcos, triforio y claristorio ; Conserva gran parte de sus vidrieras del siglo XIII, con su azul ; Pórtico Real, anterior, con estatuas-columna
 Catedral de Reims; La catedral de Reims | gótico | desde 1211 | catedral; está en Reims, Francia | arte/gotico | Allí se coronaba a los reyes de Francia ; Fachada con gran rosetón y galería de reyes ; Esculturas que se separan del muro y hablan entre sí, como las de la *Visitación* ; El ángel de la sonrisa
@@ -12795,7 +13211,7 @@ La tempestad de Giorgione | Giorgione | hacia 1506-1508 | pintura; está en la A
 El caballero de la mano en el pecho; Caballero de la mano en el pecho | El Greco | hacia 1580 | pintura; está en el Museo del Prado, Madrid | arte/pintores-clave | Medio cuerpo sobre fondo neutro ; La luz solo da en la cara, la gorguera, la mano y la espada ; Pasó a ser la imagen del hidalgo castellano ; No se sabe seguro quién es
 El expolio; El expolio de Cristo; El expolio del Greco | El Greco | 1577-1579 | pintura; está en la catedral de Toledo | arte/pintores-clave | El rojo de la túnica, en medio de todo ; La gente lo rodea sin dejar suelo ni fondo ; Color aprendido en Venecia y figuras alargadas ; Hubo pleito por el precio
 Palacio de Carlos V; El palacio de Carlos V; Palacio de Carlos V en Granada | Pedro Machuca | desde 1527 | palacio; está en la Alhambra, Granada | arte/arquitectura-clave | Cuadrado por fuera y con un patio redondo por dentro ; Columnas dóricas abajo y jónicas arriba ; Clasicismo de Roma cuando aquí aún se hacía plateresco ; Choca a propósito con los palacios nazaríes
-Fachada de la Universidad de Salamanca; La fachada de la Universidad de Salamanca | plateresco, de autoría desconocida | hacia 1530 | fachada; está en Salamanca | arte/arquitectura-clave | Es como un retablo o un tapiz de piedra pegado al muro ; Medallón con los Reyes Católicos y, encima, el escudo de Carlos V ; Grutescos y medallones: adorno de Italia ; La estructura es sencilla; lo rico es la superficie
+Fachada de la Universidad de Salamanca; Fachada de Salamanca; La Universidad de Salamanca fachada; La fachada de la Universidad de Salamanca | plateresco, de autoría desconocida | hacia 1530 | fachada; está en Salamanca | arte/arquitectura-clave | Es como un retablo o un tapiz de piedra pegado al muro ; Medallón con los Reyes Católicos y, encima, el escudo de Carlos V ; Grutescos y medallones: adorno de Italia ; La estructura es sencilla; lo rico es la superficie
 El sacrificio de Isaac de Berruguete; El sacrificio de Isaac de Alonso Berruguete | Alonso Berruguete | hacia 1526-1532 | talla policromada; está en el Museo Nacional de Escultura, Valladolid | arte/escultura-renacentista | Cuerpos alargados y en tensión ; La boca abierta y la cabeza hacia atrás: el grito ; Le importa la emoción, no la proporción: Manierismo ; Madera con oro y color, para un retablo
 =juni | Santo Entierro de Juan de Juni; El Santo Entierro | Seis figuras alrededor de Cristo ; Van por parejas, a los dos lados ; Caras y manos, llenas de dolor ; Telas pesadas y madera policromada
 Baldaquino de San Pedro; El baldaquino de San Pedro; Baldaquino de San Pedro del Vaticano; Baldaquino de Bernini | Gian Lorenzo Bernini | 1624-1633 | bronce dorado; está en San Pedro del Vaticano | arte/bernini | Cuatro columnas salomónicas de casi 30 m con el remate ; Señala la tumba de san Pedro, bajo la cúpula ; Mezcla arquitectura y escultura: es un escenario ; Las abejas son del escudo del papa Urbano VIII
@@ -12818,7 +13234,7 @@ Plaza Mayor de Salamanca; La Plaza Mayor de Salamanca | Alberto de Churriguera |
 Palacio Real de Madrid; El Palacio Real de Madrid; Palacio Real | Juvarra, Sachetti y Sabatini | 1738-1764 | palacio; está en Madrid | arte/arquitectura-barroca | Se levanta tras arder el Alcázar en 1734 ; Barroco de corte, a la italiana: base almohadillada, columnas gigantes y balaustrada ; Lo encarga Felipe V: la imagen de los Borbones
 =sanesteban | Fachada de San Esteban; Fachada de San Esteban de Salamanca; Convento de San Esteban | Un arco enorme, como el de un arco de triunfo ; Debajo, un retablo de piedra ; Adorno plateresco menudo, casi de joyería ; En el centro, el martirio de san Esteban
 Puerta de Alcalá; La Puerta de Alcalá | Francesco Sabatini | 1769-1778 | puerta monumental; está en Madrid | arte/rococo-neoclasicismo | Cinco vanos, a la manera de un arco de triunfo romano ; Columnas jónicas y poca decoración ; Forma parte de las obras de Carlos III para poner Madrid al día
-Iglesia de la Madeleine; La Madeleine; La iglesia de la Madeleine | Pierre-Alexandre Vignon | 1807-1842 | iglesia; está en París | arte/rococo-neoclasicismo | Por fuera, un templo romano sobre podio, con columnas corintias ; Napoleón la quería como templo a su ejército ; Imita la Maison Carrée de Nimes
+Iglesia de la Madeleine; La Madeleine; La Magdalena de París; Iglesia de la Magdalena de París; La Madeleine de París; La iglesia de la Madeleine | Pierre-Alexandre Vignon | 1807-1842 | iglesia; está en París | arte/rococo-neoclasicismo | Por fuera, un templo romano sobre podio, con columnas corintias ; Napoleón la quería como templo a su ejército ; Imita la Maison Carrée de Nimes
 Paulina Borghese; Paulina Bonaparte; Paulina Borghese como Venus; Paulina Bonaparte como Venus | Antonio Canova | 1804-1808 | escultura en mármol; está en la Galería Borghese, Roma | arte/escultura-xix | La hermana de Napoleón, como Venus con la manzana ; Recostada, como en los retratos de la Antigüedad ; Mármol pulidísimo y ninguna emoción: Neoclasicismo
 =psique | Eros y Psique; Amor y Psique; Psique y Cupido; Eros y Psique de Canova
 =saturno | Saturno devorando a su hijo; Saturno devorando a un hijo; Saturno de Goya
@@ -12836,7 +13252,7 @@ Visión después del sermón; La visión después del sermón; La visión tras e
 =jatte | Una tarde de domingo en la isla de la Grande Jatte; La Grande Jatte; Tarde de domingo en la Grande Jatte
 =mila | Casa Milà; La Pedrera; La Casa Milà
 Almacenes Carson; Edificio Carson; Carson Pirie Scott; Almacenes Carson Pirie Scott | Louis Sullivan | 1899-1904 | almacenes; están en Chicago | arte/hierro | Esqueleto de acero: la fachada es casi todo vidrio ; Ventana de Chicago, ancha y en tres partes ; Adorno de hierro solo en los pisos de abajo, a la altura de quien pasa ; «La forma sigue a la función»
-Home Insurance Building; Home Insurance | William Le Baron Jenney | 1884-1885 | rascacielos; estaba en Chicago y se derribó en 1931 | arte/hierro | Suele llamarse el primer rascacielos ; Esqueleto de metal: el muro deja de sostener ; Diez pisos, que el ascensor hace posibles
+Home Insurance Building; Home Insurance; Edificio Home Insurance | William Le Baron Jenney | 1884-1885 | rascacielos; estaba en Chicago y se derribó en 1931 | arte/hierro | Suele llamarse el primer rascacielos ; Esqueleto de metal: el muro deja de sostener ; Diez pisos, que el ascensor hace posibles
 Violín y uvas | Pablo Picasso | 1912 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave | El violín, en trozos y visto desde varios lados ; Imita la madera con pintura ; Hacia el Cubismo sintético: vuelven los colores y las formas se leen mejor
 La alegría de vivir; La alegría de vivir de Matisse | Henri Matisse | 1905-1906 | pintura; está en la Fundación Barnes, Filadelfia | arte/siglo-xx-arte | Colores puros y planos, que no copian ; Figuras de una sola curva ; Al fondo, un corro que luego será *La danza*
 =kirchner | La calle de Kirchner; Escena callejera en Berlín; Escena callejera berlinesa | Cuerpos alargados y con picos ; Colores ácidos, sin sombra ; El suelo se levanta y todo se aprieta ; Van juntos y nadie se mira ; Kirchner fundó el grupo El Puente
@@ -12925,4 +13341,40 @@ El sí de las niñas | Leandro Fernández de Moratín | estrenada en 1806 | come
 Hamlet | William Shakespeare | hacia 1600 | tragedia | dramatica/generos-dramaticos
 Romeo y Julieta | William Shakespeare | hacia 1595 | tragedia | dramatica/generos-dramaticos
 Macbeth | William Shakespeare | hacia 1606 | tragedia | dramatica/generos-dramaticos
+La Gioconda; Gioconda; La Gioconda de Leonardo; Mona Lisa; La Mona Lisa | Leonardo da Vinci | hacia 1503-1519 | pintura; está en el Louvre, París | arte/gran-pintura | *Sfumato*: no hay líneas en las comisuras de los labios ni en los ojos, y por eso la sonrisa parece cambiar ; Media figura en pirámide, con las manos cruzadas ; El paisaje del fondo se vuelve azul y borroso: perspectiva aérea
+La Trinidad de Masaccio; Trinidad de Masaccio | Masaccio | hacia 1427 | fresco; está en Santa Maria Novella, Florencia | arte/renacimiento-barroco | Una capilla pintada que parece un hueco en la pared: perspectiva lineal ; El punto de fuga está a la altura de quien mira ; Quienes pagaron la obra se arrodillan fuera, y debajo hay un esqueleto
+Condotiero Colleoni; El condotiero Colleoni; El Colleoni; Condottiero Colleoni; Monumento a Colleoni | Andrea del Verrocchio | 1480-1496 | escultura ecuestre en bronce; está en Venecia | arte/escultura-renacentista | El caballo levanta una pata sin apoyo: un reto técnico ; El jinete se gira, tenso y duro ; Compáralo con la calma del *Gattamelata*, de Donatello
+San Isidoro de León; Colegiata de San Isidoro; Basílica de San Isidoro | románico | siglos XI y XII | iglesia y panteón real; está en León | arte/romanico | Frescos románicos en las bóvedas del panteón, con fondo blanco ; Un calendario con el trabajo del campo de cada mes ; Capiteles con historias y con hojas
+San Miguel de Lillo; Iglesia de San Miguel de Lillo | arte asturiano | hacia 848 | iglesia; está en Oviedo | arte/medieval | A unos pasos de Santa María del Naranco ; Solo queda una parte: se hundió casi todo lo demás ; Celosías de piedra y jambas con relieves
+San Vicente de Ávila; Basílica de San Vicente | románico | siglo XII, acabada ya con formas góticas | iglesia; está en Ávila | arte/romanico | Portada oeste con apóstoles que parecen hablar entre sí ; Sepulcro de los santos, con su martirio en relieve ; Bóvedas de crucería sobre una planta románica
+Tapiz de Bayeux; El tapiz de Bayeux | románico | hacia 1070-1080 | bordado de lana sobre lino, de casi setenta metros; es del museo de Bayeux, Francia | arte/imagen-medieval | Cuenta la conquista de Inglaterra por Guillermo de Normandía, en 1066 ; Se lee de izquierda a derecha, como un cómic, con letreros en latín ; No es un tapiz: está bordado
+Santa María del Mar; Iglesia de Santa María del Mar; Basílica de Santa María del Mar | Berenguer de Montagut y Ramon Despuig | 1329-1383 | iglesia; está en Barcelona | arte/gotico | Gótico catalán: tres naves de altura parecida, un solo espacio ; Pilares octogonales muy separados ; Muros lisos y pocos adornos
+Toros alados de Jorsabad; Los toros alados de Jorsabad; Toros alados asirios; Lamasu; Los lamasu | arte asirio | siglo VIII a. C. | relieves de alabastro; hay una pareja en el Louvre, París | arte/zigurats-piramides | Cuerpo de toro, alas de águila y cabeza de hombre ; Cinco patas: de frente están quietos y de lado caminan ; Guardaban las puertas del palacio de Sargón II
+Estela de Hammurabi; La estela de Hammurabi; Código de Hammurabi; El código de Hammurabi | arte babilónico | siglo XVIII a. C. | estela de piedra negra; está en el Louvre, París | arte/zigurats-piramides | Arriba, el rey de pie ante el dios sentado, que le da su autoridad ; El dios es más grande aun estando sentado: perspectiva jerárquica ; Debajo, las leyes en escritura cuneiforme
+Tríada de Micerino; La tríada de Micerino; Tríadas de Micerino | Egipto, Imperio Antiguo | hacia 2500 a. C. | escultura en piedra; hay varias en el Museo Egipcio de El Cairo | arte/egipto | El faraón entre la diosa Hathor y otra que representa una provincia ; Los tres de frente, con un pie adelantado: ley de la frontalidad ; Unidos al bloque de piedra del que salen
+La Virgen del Rosario de Murillo; Virgen del Rosario; La Virgen del Rosario; La Virgen del Rosario con el Niño | Bartolomé Esteban Murillo | hacia 1650-1655 | pintura; está en el Museo del Prado, Madrid | arte/siglo-oro-arte | Madre e hijo juntan la cara: ternura, no majestad ; La luz los saca del fondo oscuro: aún es tenebrista ; Telas pesadas que forman una pirámide
+San Jerónimo de Montañés; San Jerónimo penitente; San Jerónimo de Martínez Montañés; San Jerónimo penitente de Martínez Montañés | Juan Martínez Montañés | 1611 | talla policromada; está en San Isidoro del Campo, Santiponce (Sevilla) | arte/siglo-oro-arte | Un cuerpo viejo con venas y tendones estudiados del natural ; Se golpea con una piedra mirando la cruz ; Tallado por todos lados, aunque está en un retablo
+Palacio de Santa Cruz; El palacio de Santa Cruz; Colegio de Santa Cruz; Palacio de Santa Cruz de Valladolid | Lorenzo Vázquez termina la obra | 1486-1491 | palacio; está en Valladolid | arte/arquitectura-clave | De los primeros edificios renacentistas de España ; Portada con arco de medio punto y sillares almohadillados ; Lo pagó el cardenal Mendoza
+Botella y frutero; Botella y frutero de Juan Gris | Juan Gris | 1919 | pintura; está en el Museo Thyssen-Bornemisza, Madrid | arte/vanguardias-clave | Cubismo sintético: planos grandes y de color que forman cada objeto ; Un bodegón corriente, visto desde varios sitios a la vez ; Orden y claridad, casi geometría
+El sueño de Dalí; El sueño | Salvador Dalí | 1937 | pintura; está en una colección particular | arte/dada-surrealismo | Una cabeza enorme y blanda, sin cuerpo ; La sostienen muletas: si cae una, se despierta ; Pintada con todo detalle para que lo imposible parezca real
+Tres estudios para figuras en la base de una crucifixión; Tres estudios de Bacon; Tres estudios para figuras al pie de una crucifixión | Francis Bacon | hacia 1944 | tríptico; está en la Tate Britain, Londres | arte/arte-actual | Cuerpos deformados que gritan sobre un naranja violento ; Un formato religioso para un horror sin consuelo ; Figuración de posguerra, cuando se acaba la Segunda Guerra Mundial
+Mujer peinándose; Mujer peinándose de Julio González | Julio González | años 30 | esculturas de hierro soldado; hizo varias | arte/vanguardias-clave | Dibuja en el aire con barras de hierro ; El hueco cuenta tanto como el metal ; Quedan solo los rasgos justos para reconocer el gesto
+La Montserrat; La Montserrat de Julio González; Montserrat de Julio González | Julio González | 1936-1937 | escultura de hierro; está en el Stedelijk Museum, Ámsterdam | arte/vanguardias-clave | Una campesina con su hijo en brazos y una hoz ; Hecha para el pabellón español de 1937, donde estaba el *Guernica* ; Vuelve a la figura para que la entienda todo el mundo
+El pueblo español tiene un camino que conduce a una estrella | Alberto Sánchez | 1937 | escultura de más de doce metros; se perdió, y hay una copia ante el Museo Reina Sofía, Madrid | arte/vanguardias-clave | Estaba a la entrada del pabellón español de París ; Una forma que sube, con surcos como los del campo arado ; Arriba, una estrella: esperanza en plena guerra
+El carnaval de Arlequín; Carnaval de Arlequín; El carnaval del arlequín | Joan Miró | 1924-1925 | pintura; está en Búfalo, Estados Unidos | arte/dada-surrealismo | Seres pequeños que flotan por toda la habitación ; Una escalera para escapar y un triángulo negro por la ventana ; Surrealismo hecho de signos, sin ilusión de profundidad
+La rendición de Bailén; La rendición de Bailén de Casado del Alisal | José Casado del Alisal | 1864 | pintura; está en el Museo del Prado, Madrid | arte/siglo-xix | Pintura de historia: el pasado nacional en gran formato ; Copia la composición de *Las lanzas*, de Velázquez ; El vencedor saluda con cortesía al vencido
+El fusilamiento de Torrijos de Gisbert; Fusilamiento de Torrijos y sus compañeros en las playas de Málaga; Los fusilamientos de Torrijos | Antonio Gisbert | 1888 | pintura; está en el Museo del Prado, Madrid | arte/siglo-xix | Los condenados esperan de pie; los primeros ya han caído ; Cada cara reacciona de una manera ; Un alegato por la libertad, encargado por un Gobierno liberal
+Doña Juana la Loca; Doña Juana la Loca de Pradilla; Juana la Loca de Pradilla | Francisco Pradilla | 1877 | pintura; está en el Museo del Prado, Madrid | arte/siglo-xix | La reina vela el ataúd de Felipe el Hermoso en mitad del campo ; El viento mueve el humo y las velas ; Pintura de historia con sentimiento romántico y paisaje realista
+La vicaría; La vicaría de Fortuny | Mariano Fortuny | 1870 | pintura; está en el MNAC, Barcelona | arte/siglo-xix | Una boda del siglo XVIII pintada con pinceladas pequeñas y brillantes ; Tamaño reducido y detalle de miniatura ; Un cuadro para la burguesía, que lo pagó muy caro
+¡Triste herencia!; Triste herencia; Triste herencia de Sorolla | Joaquín Sorolla | 1899 | pintura; es de la Fundación Bancaja, Valencia | arte/impresionismo | Niños enfermos se bañan en el mar al cuidado de un religioso ; Pintura social, antes de sus playas alegres ; La luz del mar ya es la suya
+La tertulia del Café de Pombo; El café de Pombo de Solana; Tertulia del Café de Pombo | José Gutiérrez Solana | 1920 | pintura; está en el Museo Reina Sofía, Madrid | arte/siglo-xx-arte | Gómez de la Serna, de pie, entre sus amigos escritores ; Colores oscuros y contornos negros ; El espejo del fondo recuerda a otro tiempo
+La nave de los locos; La nave de los locos de El Bosco | El Bosco | hacia 1500-1510 | pintura; está en el Louvre, París | arte/pintura-gotica | Un barco sin rumbo con gente que come, bebe y canta ; Una monja y un fraile en primer término: sátira ; El mástil es un árbol: nadie gobierna
+El triunfo de la Muerte; El triunfo de la Muerte de Brueghel | Pieter Brueghel el Viejo | 1562-1563 | pintura; está en el Museo del Prado, Madrid | arte/pintura-gotica | Un ejército de esqueletos que se lleva a reyes, soldados y amantes ; Decenas de escenas vistas desde arriba ; Recuerda al Bosco, un siglo después
+La torre de Babel; La torre de Babel de Brueghel | Pieter Brueghel el Viejo | 1563 | pintura; está en el Museo de Historia del Arte, Viena | arte/pintura-gotica | Una torre que recuerda al Coliseo y que nunca se acabará ; Miles de obreros diminutos trabajando ; El orgullo humano como tema
+En el Moulin Rouge; El Moulin Rouge; El Moulin Rouge de Toulouse-Lautrec | Henri de Toulouse-Lautrec | 1892-1895 | pintura; está en el Instituto de Arte de Chicago | arte/posimpresionismo | Encuadre cortado, como en una fotografía ; Una cara verde por la luz artificial ; La noche de París sin adornarla
+La danza de Matisse; La danza | Henri Matisse | 1909-1910 | pintura; está en el Hermitage, San Petersburgo | arte/siglo-xx-arte | Tres colores: rojo, azul y verde ; Cinco cuerpos en corro, sin volumen ni detalle ; El ritmo es el tema
+Composición VIII; Composición VIII de Kandinsky; Composición 8 | Vasili Kandinsky | 1923 | pintura; está en el Museo Guggenheim, Nueva York | arte/abstraccion | Círculos, ángulos y líneas: nada que reconocer ; Las formas se equilibran como notas de una música ; Abstracción geométrica, de sus años en la Bauhaus
+Mausoleo de Gala Placidia; Gala Placidia; El mausoleo de Gala Placidia | arte paleocristiano | hacia 425-450 | mausoleo; está en Rávena, Italia | arte/medieval | Por fuera, ladrillo liso; por dentro, mosaicos azules y dorados ; Planta de cruz con cúpula ; El Buen Pastor, todavía muy romano
+Díptico de Marilyn; Marilyn de Warhol; Marilyn; Marilyn Monroe de Warhol | Andy Warhol | 1962 | serigrafía y pintura sobre lienzo; está en la Tate, Londres | arte/arte-actual | La misma cara cincuenta veces: una persona convertida en producto ; A la izquierda, color chillón; a la derecha, se borra en negro ; La actriz acababa de morir
+Latas de sopa Campbell; Lata de sopa Campbell; Las latas de sopa Campbell; Las latas de Warhol | Andy Warhol | 1962 | 32 lienzos; están en el MoMA, Nueva York | arte/arte-actual | Un producto del supermercado colgado en un museo ; Uno por sabor, colocados como en una estantería ; *Pop art*: sin huella de la mano
 `;

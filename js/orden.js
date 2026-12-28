@@ -106,6 +106,7 @@ la Guerra Civil española | guerra civil(?: espanola)? | 1936-1939 | 1936 | hist
 la Segunda Guerra Mundial | (?:segunda|ii) guerra mundial | 1939-1945 | 1939 | historia/economia-franquismo
 la Guerra Fría | guerra fria | 1947-1991, más o menos | 1947 | historia/economia-franquismo
 @ leyes | Las constituciones españolas, en orden | historia | constituciones(?: espanolas| de espana)? | Entre las constituciones españolas | t
+el Estatuto de Bayona | estatuto de bayona|bayona | no es una constitución, sino una carta otorgada por Napoleón y José I | 1808 | historia/crisis-antiguo-regimen
 la Constitución de 1812 | (?:constitucion )?(?:de )?(?:1812|cadiz)|pepa | la de Cádiz: soberanía nacional y división de poderes | 1812 | historia/cadiz-1812
 el Estatuto Real de 1834 | estatuto real(?: de 1834)? | no es una constitución, sino una carta que concede la Corona | 1834 | historia/constituciones-desamortizacion
 la Constitución de 1837 | (?:constitucion )?(?:de )?1837 | progresista | 1837 | historia/constituciones-desamortizacion

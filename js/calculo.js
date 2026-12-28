@@ -288,6 +288,17 @@
   const det = A => A.length === 1 ? A[0][0] : A[0].reduce((s, x, j) => x.n ? qs(s, qm(qm(q(j % 2 ? -1 : 1), x), det(A.slice(1).map(f => f.filter((_, k) => k !== j))))) : s, q(0));
   function gauss(A, cols = A[0].length) { A = clon(A); const piv = []; let r = 0; for (let c = 0; c < cols && r < A.length; c++) { const p = A.findIndex((f, i) => i >= r && f[c].n); if (p < 0) continue; [A[r], A[p]] = [A[p], A[r]]; const k = qi(A[r][c]); A[r] = A[r].map(x => qm(x, k)); A.forEach((f, i) => { if (i !== r && f[c].n) { const m = qm(q(-1), f[c]); A[i] = f.map((x, j) => qs(x, qm(m, A[r][j]))); } }); piv.push(c); r++; } return { A, piv }; }
   const rango = A => gauss(A).piv.length;
+  // Gauss como se hace a mano: ceros debajo de la diagonal, sin fracciones, y qué se le ha hecho a cada fila
+  function escalon(M, cols = M[0].length) {
+    const A = M.map(f => { const k = f.reduce((x, y) => x * y.d / mcd(x, y.d), 1); return f.map(y => qm(y, q(k))); }), pasos = []; let r = 0;
+    for (let c = 0; c < cols && r < A.length; c++) {
+      const S = A.map((f, i) => i).filter(i => i >= r && A[i][c].n); if (!S.length) continue; const p = S.find(i => i === r && Math.abs(A[i][c].n) === 1) ?? S.find(i => Math.abs(A[i][c].n) === 1) ?? S[0], ops = [];
+      if (p !== r) { [A[r], A[p]] = [A[p], A[r]]; ops.push(`F_${r + 1}\\leftrightarrow F_${p + 1}`); }
+      for (let i = r + 1; i < A.length; i++) if (A[i][c].n) { const u = A[i][c].n, v = A[r][c].n, g = mcd(Math.abs(u), Math.abs(v)); let a = v / g, b = -u / g; if (a < 0) { a = -a; b = -b; } A[i] = A[i].map((x, j) => qs(qm(x, q(a)), qm(q(b), A[r][j]))); ops.push(`F_${i + 1}\\to ${a === 1 ? '' : a}F_${i + 1}${b < 0 ? '-' : '+'}${Math.abs(b) === 1 ? '' : Math.abs(b)}F_${r + 1}`); }
+      if (ops.length) pasos.push({ ops, A: A.map(f => [...f]) }); r++;
+    }
+    return pasos;
+  }
   function inversa(A) { const n = A.length; if (!det(A).n) return null; return gauss(A.map((f, i) => [...f, ...f.map((_, j) => q(i === j ? 1 : 0))]), n).A.map(f => f.slice(n)); }
   function sistema(ecs) {
     const T = ecs.map(e => { const [i, d] = e.split('='); if (d === undefined) throw Error('Falta el signo ='); return simp(S([lee(i), P([N(-1), lee(d)])])); }); const vs = [...'xyztabc'].filter(v => T.some(t => tiene(t, v))); if (vs.length < 2) return null; const cero = Object.fromEntries(vs.map(v => [v, 0]));
@@ -297,7 +308,7 @@
   }
 
   /* ---------- química ---------- */
-  const MA = {}; 'H 1.008 He 4.003 Li 6.94 Be 9.012 B 10.81 C 12.011 N 14.007 O 15.999 F 18.998 Ne 20.180 Na 22.990 Mg 24.305 Al 26.982 Si 28.085 P 30.974 S 32.06 Cl 35.45 Ar 39.948 K 39.098 Ca 40.078 Sc 44.956 Ti 47.867 V 50.942 Cr 51.996 Mn 54.938 Fe 55.845 Co 58.933 Ni 58.693 Cu 63.546 Zn 65.38 Ga 69.723 Ge 72.630 As 74.922 Se 78.971 Br 79.904 Kr 83.798 Rb 85.468 Sr 87.62 Ag 107.868 Cd 112.414 Sn 118.710 Sb 121.760 I 126.904 Xe 131.293 Cs 132.905 Ba 137.327 W 183.84 Pt 195.084 Au 196.967 Hg 200.592 Pb 207.2 Bi 208.980 U 238.029'.split(' ').forEach((x, i, a) => { if (i % 2 === 0) MA[x] = +a[i + 1]; });
+  const MA = {}; 'H 1.008 He 4.003 Li 6.94 Be 9.012 B 10.81 C 12.011 N 14.007 O 15.999 F 18.998 Ne 20.180 Na 22.990 Mg 24.305 Al 26.982 Si 28.085 P 30.974 S 32.06 Cl 35.45 Ar 39.948 K 39.098 Ca 40.078 Sc 44.956 Ti 47.867 V 50.942 Cr 51.996 Mn 54.938 Fe 55.845 Co 58.933 Ni 58.693 Cu 63.546 Zn 65.38 Ga 69.723 Ge 72.630 As 74.922 Se 78.971 Br 79.904 Kr 83.798 Rb 85.468 Sr 87.62 Ag 107.868 Cd 112.414 Sn 118.710 Sb 121.760 Te 127.60 I 126.904 Xe 131.293 Cs 132.905 Ba 137.327 W 183.84 Pt 195.084 Au 196.967 Hg 200.592 Pb 207.2 Bi 208.980 U 238.029'.split(' ').forEach((x, i, a) => { if (i % 2 === 0) MA[x] = +a[i + 1]; });
   const sub = s => s.replace(/[₀-₉]/g, c => '₀₁₂₃₄₅₆₇₈₉'.indexOf(c));
   function atomos(f) { f = sub(f).replace(/\((s|l|g|ac|aq)\)/g, '').replace(/[·.*](\d*)H2O/, (_, n) => `(H2O)${n || 1}`).replace(/\^?\{?\d*[+-]\}?$/, ''); let i = 0; const g = () => { const r = {}; while (i < f.length && f[i] !== ')') { let p; if (f[i] === '(') { i++; p = g(); if (f[i] !== ')') throw Error('paréntesis'); i++; } else { const m = f.slice(i).match(/^[A-Z][a-z]?/); let e = m && m[0]; if (e && !MA[e]) e = e[0]; if (!e || !MA[e]) throw Error('No conozco «' + f.slice(i) + '»'); i += e.length; p = { [e]: 1 }; } const n = f.slice(i).match(/^\d+/); if (n) i += n[0].length; for (const k in p) r[k] = (r[k] || 0) + p[k] * (n ? +n[0] : 1); } return r; }; const r = g(); if (i < f.length || !Object.keys(r).length) throw Error('fórmula'); return r; }
   const masaMolar = f => { const a = atomos(f); return { a, M: Object.entries(a).reduce((s, [e, n]) => s + MA[e] * n, 0) }; };
@@ -313,6 +324,6 @@
   function nota(bach, pau, esp = []) { const ac = .6 * bach + .4 * pau, ex = esp.filter(e => e.nota >= 5).map(e => e.nota * e.peso).sort((a, b) => b - a).slice(0, 2).reduce((a, b) => a + b, 0); return { acceso: ac, valida: pau >= 4 && ac >= 5, admision: ac + ex, extra: ex }; }
   const necesito = (bach, obj, extra = 0) => (obj - extra - .6 * bach) / .4;
 
-  const API = { q, qs, qm, qv, qTex, lee, simp, bonito, tex, val, der, derivada, integral, ecuacion, dominio, cara, racional, factores, raicesPoli, rNum, poli, dePoli, poda, partes, tiene, matriz, mTex, det, rango, inversa, sistema, atomos, masaMolar, MASAS: MA, ajusta, pH, fTex, nota, necesito, num, numT };
+  const API = { q, qs, qm, qv, qTex, lee, simp, bonito, tex, val, der, derivada, integral, ecuacion, dominio, cara, racional, factores, raicesPoli, rNum, poli, dePoli, poda, partes, tiene, matriz, mTex, det, rango, escalon, inversa, sistema, atomos, masaMolar, MASAS: MA, ajusta, pH, fTex, nota, necesito, num, numT };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.CALC = API;
 })(typeof window !== 'undefined' ? window : globalThis);
