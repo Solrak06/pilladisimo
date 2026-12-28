@@ -4,6 +4,42 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# que es el alzamiento nacional; alzamiento nacional; el alzamiento; que es el alzamiento; golpe de estado de 1936; sublevacion de 1936; que paso el 18 de julio de 1936; golpe del 18 de julio; quien dio el golpe de estado de 1936 | guerra-civil fases-guerra
+Es el nombre que le puso el propio **bando sublevado** al golpe militar de julio de 1936. En el examen escribe «golpe de Estado» o «sublevación militar».
+- **Quién**: lo preparó el general **Mola**; el jefe iba a ser **Sanjurjo**, que murió en un accidente de avión. Franco se unió casi al final.
+- **Cuándo**: empieza en Melilla el **17 de julio** y el 18 llega a la Península.
+- **Qué pasó**: triunfó en media España y fracasó en Madrid, Barcelona, Valencia y Bilbao. Ni ganó ni perdió: empezó la **guerra civil**.
+# que hizo franco al ganar; que hizo franco al ganar la guerra; que hizo franco cuando gano; que paso despues de la guerra civil; que paso al acabar la guerra civil; consecuencias de la victoria de franco; represion franquista; la represion franquista; como fue la represion franquista; represion de la posguerra | franquismo
+- **Represión**: decenas de miles de fusilados tras la guerra, cárceles llenas y campos de trabajo. La **Ley de Responsabilidades Políticas** (1939) castigaba a quien hubiera apoyado a la República desde 1934.
+- **Exilio**: casi medio millón de personas cruzó a Francia; muchas volvieron, y unas 200.000 no.
+- **Depuración**: maestros y funcionarios expulsados.
+- **Un solo partido**, FET y de las JONS, y un solo sindicato. Fuera los estatutos, la prensa libre, el divorcio y el matrimonio civil.
+- **Hambre**: cartillas de racionamiento hasta 1952 y mercado negro, el *estraperlo*.
+? Qué es la autarquía
+# que es la autarquia y por que fracaso; por que fracaso la autarquia; consecuencias de la autarquia; autarquia franquista; que es la autarquia franquista; causas y consecuencias de la autarquia; economia de la posguerra; que es el estraperlo; estraperlo; anos del hambre | economia-franquismo
+Querer producirlo **todo dentro** y no depender de nadie. De 1939 a los años cincuenta.
+- **Cómo**: el Estado fijaba precios y cuánto se podía comprar fuera, y creó el **INI** (1941) para montar industria.
+- **Por qué fracasó**: España no tenía petróleo, abonos ni máquinas suficientes. Con precios fijos tan bajos, quien cultivaba escondía el trigo y lo vendía en el mercado negro: el **estraperlo**.
+- **Qué dejó**: hambre, racionamiento hasta 1952 y sueldos por debajo de los de antes de la guerra.
+Acaba con el **Plan de Estabilización** de 1959, cuando casi no quedaban divisas.
+? Qué es el Plan de Estabilización
+# por que llego la democracia; por que llego la democracia a espana; causas de la transicion; por que hubo transicion; por que acabo el franquismo; por que cayo el franquismo; como llego la democracia a espana; factores de la transicion; por que se acabo la dictadura de franco | transicion
+- **Sin sucesor**: ETA mató a Carrero Blanco en 1973 y Franco murió en 1975.
+- **Una sociedad distinta**: más urbana, con estudios, turismo y televisión. La dictadura se había quedado vieja.
+- **Presión en la calle**: huelgas, estudiantes, vecinos, y parte de la Iglesia.
+- **Gente del régimen que quería cambiar**: el rey, **Suárez**, **Torcuato Fernández-Miranda**.
+- **Una oposición que pactó**: PSOE y PCE aceptaron la reforma en vez de la ruptura.
+- **Europa**: sin democracia no se entraba en la Comunidad Económica Europea.
+En las respuestas puntúa decir que nadie lo hizo solo: **reforma desde arriba y presión desde abajo**.
+? Etapas de la Transición
+# quienes eran los iberos y los celtas; iberos y celtas; diferencia entre iberos y celtas; quienes eran los iberos; quienes eran los celtas; pueblos prerromanos; que pueblos habia antes de los romanos; quienes eran los celtiberos; pueblos prerromanos de la peninsula; que son los tartesos; tartessos; que es tartessos | raices
+| | Íberos | Celtas |
+| Dónde | Sur y costa mediterránea | Centro, norte y oeste |
+| Viven en | Ciudades amuralladas en alto | Poblados; los **castros** del noroeste |
+| Economía | Agricultura, comercio, moneda | Ganadería y cereal; buenos con el hierro |
+| Escritura | Propia, y no se entiende | Casi ninguna |
+| Lo más conocido | La **Dama de Elche** | Los verracos, como los **Toros de Guisando** |
+Entre los dos, los **celtíberos**: Numancia. Y antes, en el bajo Guadalquivir, **Tartessos**, rico por los metales que vendía a los fenicios.
 # por que termino el turno; por que se acabo el turno; por que acabo el turno pacifico; por que fracaso el turno; crisis del turno; fin del turno pacifico | alfonso-xiii restauracion
 El turno se fue rompiendo desde principios del siglo XX y acabó en 1923, con el golpe de Primo de Rivera.
 - **Sin sus jefes**: Cánovas muere en 1897 y Sagasta en 1903. Sus partidos se dividen en grupos que se pelean.
@@ -224,7 +260,7 @@ De 1814 a 1833, un pulso entre absolutismo y liberalismo.
 4. **América**: casi todas las colonias se independizan entre 1810 y 1824.
 5. **Sucesión**: la **Pragmática Sanción** permite reinar a su hija **Isabel**. Su hermano Carlos no lo acepta: de ahí, la primera guerra carlista.
 ? Causas de la independencia de América ; Resumen de Isabel II
-# resumen de la guerra de la independencia; guerra de la independencia resumen; resume la guerra de la independencia; fases de la guerra de independencia; etapas de la guerra de la independencia | crisis-antiguo-regimen cadiz-1812
+# resumen de la guerra de la independencia; guerra de la independencia resumen; resume la guerra de la independencia; etapas de la guerra de la independencia | crisis-antiguo-regimen cadiz-1812
 De mayo de 1808 a 1814, contra Napoleón.
 1. **Origen**: las tropas francesas entran con la excusa de ir a Portugal, y en **Bayona** Carlos IV y Fernando VII ceden la corona, que acaba en **José I**.
 2. **2 de mayo de 1808**: Madrid se levanta. Se forman **juntas**, y en julio se gana en **Bailén**.
@@ -614,13 +650,13 @@ Pactada entre partidos muy distintos y aprobada en referéndum el **6 de diciemb
 - Lista amplia de **derechos y libertades**, protegidos por los tribunales.
 - **Estado de las autonomías**: reconoce la autonomía de nacionalidades y regiones, y la unidad de España.
 - **Aconfesional**: ninguna religión es la del Estado.
-# causas de las guerras carlistas; causas de la primera guerra carlista; por que empezaron las guerras carlistas; origen del carlismo; que defendian los carlistas; que es el carlismo | isabel-ii fernando-vii
+# causas de las guerras carlistas; causas de la primera guerra carlista; por que empezaron las guerras carlistas; origen del carlismo; que defendian los carlistas; que es el carlismo; que querian los carlistas; quienes eran los carlistas; que pedian los carlistas | isabel-ii fernando-vii
 - **Dinástica**: Fernando VII anula la Ley Sálica (Pragmática Sanción, 1830) para que reine su hija **Isabel**. Su hermano **Carlos** no lo acepta.
 - **Ideológica**, la de fondo: los carlistas quieren el **absolutismo**; los isabelinos se apoyan en los **liberales**.
 - **Foral**: el País Vasco y Navarra temen perder sus fueros.
 - **Religiosa y campesina**: la Iglesia y muchos campesinos ven en el liberalismo una amenaza.
 Lema carlista: «Dios, Patria, Rey y Fueros».
-# ayuda internacional en la guerra civil; ayuda extranjera en la guerra civil; intervencion extranjera en la guerra civil; dimension internacional de la guerra civil; paises que intervinieron en la guerra civil; que paises ayudaron en la guerra civil; comite de no intervencion | guerra-civil
+# ayuda internacional en la guerra civil; ayuda extranjera en la guerra civil; intervencion extranjera en la guerra civil; dimension internacional de la guerra civil; paises que intervinieron en la guerra civil; que paises ayudaron en la guerra civil; comite de no intervencion; que paises ayudaron a franco; quien ayudo a franco; quien ayudo a franco en la guerra; quien ayudo a la republica; que paises ayudaron a la republica; ayuda exterior en la guerra civil; internacionalizacion de la guerra civil; que paises participaron en la guerra civil | guerra-civil
 | Bando | Quién ayuda | Con qué |
 | Sublevados | Alemania | La **Legión Cóndor**, su aviación |
 | | Italia | Decenas de miles de soldados y aviones |
@@ -656,7 +692,7 @@ Carlos I (1516-1556) quiere un **imperio cristiano** unido bajo su mando. Tiene 
 - **Turcos**: frena su avance hacia Viena (1529) y toma Túnez (1535).
 - **Protestantes** alemanes: gana en Mühlberg (1547), pero en la Paz de Augsburgo (1555) acepta que cada príncipe elija religión.
 Dentro: las **Comunidades** y las **Germanías**. Abdica en 1556: España y Flandes, para Felipe II; el Imperio, para su hermano Fernando.
-# crisis del siglo xvii; crisis del siglo xvii en espana; crisis del xvii; decadencia de los austrias; la crisis de los austrias menores; por que hubo crisis en el siglo xvii; causas de la decadencia espanola; decadencia del imperio espanol; por que cayo el imperio espanol; caida del imperio espanol; causas de la decadencia del imperio espanol; fin del imperio espanol | austrias-menores
+# crisis del siglo xvii; crisis del siglo xvii en espana; crisis del xvii; decadencia de los austrias; la crisis de los austrias menores; por que hubo crisis en el siglo xvii; causas de la decadencia espanola; decadencia del imperio espanol; por que cayo el imperio espanol; caida del imperio espanol; causas de la decadencia del imperio espanol; fin del imperio espanol; por que decae espana en el siglo xvii; por que decae el imperio espanol; por que se arruino espana en el siglo xvii; por que entra en crisis espana en el siglo xvii | austrias-menores
 - **Población**: peste, hambre, guerras y la expulsión de los moriscos (1609).
 - **Economía**: llega menos plata, la moneda pierde valor, suben los impuestos y la Hacienda quiebra varias veces.
 - **Política**: gobiernan **validos** y, en **1640**, se rebelan Cataluña y Portugal.
@@ -1002,7 +1038,7 @@ Con la Primera Guerra Mundial, España vende mucho, pero los precios suben más 
 - **Parlamentaria**: diputados catalanistas y de izquierdas se reúnen en Barcelona y piden Cortes constituyentes.
 - **Obrera**: UGT y CNT convocan una huelga general en agosto. El ejército la reprime.
 No se unieron, y por eso el régimen resistió.
-# causas de la dictadura de primo de rivera; por que hubo dictadura de primo de rivera; causas del golpe de primo de rivera | primo-de-rivera
+# causas de la dictadura de primo de rivera; por que hubo dictadura de primo de rivera; causas del golpe de primo de rivera; quien puso a primo de rivera; como llego primo de rivera al poder; por que dio el golpe primo de rivera; como llega al poder primo de rivera | primo-de-rivera
 - El desastre de Annual (1921) y el informe que buscaba responsables.
 - La violencia entre patronos y sindicatos en Barcelona.
 - Un sistema de partidos agotado, con gobiernos que duraban meses.
@@ -1149,7 +1185,7 @@ Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
 - **Ciudades y calzadas**: Mérida, Tarragona, Zaragoza; la Vía de la Plata.
 - **Obras**: acueducto de Segovia, teatro de Mérida, puente de Alcántara.
 - **El cristianismo**, desde el siglo IV religión oficial.
-# por que perdio la republica la guerra; por que perdio la republica; por que gano franco la guerra; por que ganaron los sublevados; causas de la derrota de la republica | fases-guerra retaguardias
+# por que perdio la republica la guerra; por que perdio la republica; por que gano franco la guerra; por que ganaron los sublevados; causas de la derrota de la republica; por que gano franco; por que gano la guerra franco; por que ganaron los nacionales; como gano franco la guerra; por que ganaron la guerra los nacionales | fases-guerra retaguardias
 - **Ayuda de fuera**: Alemania e Italia ayudaron a Franco desde el principio y sin pausa. Francia y el Reino Unido se quedaron al margen; la URSS vendió armas, con altibajos.
 - **Ejército**: los sublevados tenían las tropas de África y un mando único. La República empezó con milicias.
 - **División**: anarquistas y POUM querían hacer la revolución a la vez; comunistas y Negrín, primero ganar la guerra. Llegaron a luchar entre sí en Barcelona, en mayo de 1937.
@@ -1220,6 +1256,23 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# que caracteristicas tiene un editorial; caracteristicas de un editorial; caracteristicas del editorial; como es un editorial; que es un editorial; caracteristicas de un articulo de opinion; caracteristicas de una columna; como se reconoce un articulo de opinion; caracteristicas de los textos periodisticos de opinion; diferencia entre editorial y articulo de opinion | medios texto-argumentativo
+| | Editorial | Artículo o columna |
+| Firma | **No lleva**: habla el periódico | Lleva el nombre de quien escribe |
+| Voz | «Nosotros» o impersonal | Primera persona |
+| Tono | Serio y formal | Libre: ironía, humor, una anécdota |
+| Tema | Lo más importante del día | Lo que quiera |
+**Lo que comparten**: son textos **argumentativos**, con tesis y argumentos. Función **apelativa** y expresiva, léxico valorativo, preguntas retóricas y conectores de oposición y consecuencia.
+? Cómo se saca la tesis de un texto
+# que mujeres escribieron en la generacion del 27; mujeres de la generacion del 27; escritoras de la generacion del 27; poetas mujeres del 27; mujeres escritoras de la generacion del 27; autoras de la generacion del 27 | generacion-27
+Son **las Sinsombrero**: se quitaron el sombrero en la Puerta del Sol, algo que una mujer «decente» no hacía.
+- **Concha Méndez**, poeta y editora: *Vida a vida*.
+- **Ernestina de Champourcin**, poeta: *Cántico inútil*.
+- **Josefina de la Torre**, poeta y actriz: *Poemas de la isla*.
+- **Rosa Chacel**, novelista: *Memorias de Leticia Valle*.
+- **María Teresa León**, narradora: *Memoria de la melancolía*.
+- **María Zambrano**, filósofa: *Claros del bosque*.
+Y la pintora **Maruja Mallo**. Casi todas acabaron en el exilio, y los libros de texto las olvidaron durante décadas.
 # argumento de martes de carnaval; de que va martes de carnaval; resumen de martes de carnaval | machado-valle
 Tres **esperpentos** de Valle-Inclán contra el ejército y la España oficial.
 - ***Las galas del difunto***: un soldado repatriado de Cuba roba el traje a un muerto.
@@ -1797,7 +1850,7 @@ De **Valle-Inclán**, 1920, con la versión completa en 1924. Es su primer **esp
 - **Escenas sueltas**, en muchos sitios, con acotaciones que parecen literatura.
 - **Crítica**: a un país injusto, a sus políticos y a su policía.
 ? ¿Qué es el esperpento?
-# como se comenta un texto periodistico; comentar un texto periodistico; comentario de un texto periodistico; como comentar un articulo de opinion; comentario de un articulo de opinion | comentario-texto medios
+# comentar un texto periodistico; comentario de un texto periodistico; como comentar un articulo de opinion; comentario de un articulo de opinion | comentario-texto medios
 1. **Qué es**: noticia, editorial, columna, crónica… Mira si va firmado y si informa u opina.
 2. **Tema**: una frase, con un nombre abstracto. No cuentes el texto.
 3. **Resumen**: con tus palabras, sin ejemplos ni citas.
@@ -1863,7 +1916,7 @@ Una reseña cuenta de qué va una obra **y la valora**. Las dos cosas, y en ese 
 4. **Para quién** la recomiendas, o por qué no.
 Es un texto expositivo y argumentativo a la vez. El fallo más corriente es quedarse en el resumen.
 ? Cómo se escribe una opinión personal ; Tipos de textos periodísticos
-# como empezar un comentario critico; como empiezo un comentario critico; frases para un comentario critico; comentario critico ejemplo; como empezar un texto argumentativo; como empiezo un texto argumentativo; como se hace un comentario critico; como hago un comentario critico; como hacer un comentario critico; comentario critico | texto-argumentativo comentario-texto
+# como empezar un comentario critico; como empiezo un comentario critico; frases para un comentario critico; comentario critico ejemplo; como empezar un texto argumentativo; como empiezo un texto argumentativo; como se hace un comentario critico; como hago un comentario critico; como hacer un comentario critico; comentario critico; como se comenta un texto de opinion; como se comenta un articulo de opinion; como comentar un texto periodistico; como se comenta un texto periodistico | texto-argumentativo comentario-texto
 Empieza por tu postura, no por «En este texto…». Una entrada que funciona tiene dos frases: la situación y lo que tú defiendes.
 1. **Situación**: «Cada verano, medio país se queja del turismo y el otro medio vive de él».
 2. **Tesis**: «Creo que el problema no es que venga gente, sino que nadie ponga límites».
@@ -2019,7 +2072,7 @@ El **Naturalismo** añade la idea de Zola: la herencia y el ambiente empujan a l
 - Colores, sensaciones y palabras raras.
 - Detrás del lujo, melancolía.
 Lo abre Rubén Darío con *Azul…* (1888). En España, el primer Machado, Juan Ramón Jiménez y Manuel Machado.
-# caracteristicas de la generacion del 98; autores del 98; escritores del 98; escritores de la generacion del 98; quienes son los del 98; rasgos de la generacion del 98; temas de la generacion del 98; autores de la generacion del 98 | lit-98-27 machado-valle
+# caracteristicas de la generacion del 98; autores del 98; escritores del 98; escritores de la generacion del 98; quienes son los del 98; rasgos de la generacion del 98; temas de la generacion del 98; autores de la generacion del 98; que generacion es la del 98; que es la generacion del 98; que escritores hay en la generacion del 98 | lit-98-27 machado-valle
 **Autores**: Unamuno, Baroja, Azorín, Maeztu y Antonio Machado. Valle-Inclán va por libre.
 - Les duele España: buscan qué es y por qué va mal.
 - Miran a Castilla: su paisaje, sus pueblos y su historia pequeña.
@@ -2047,7 +2100,7 @@ En España las divulga Ramón Gómez de la Serna, con sus greguerías.
 1. **Años cuarenta, existencial**: angustia y vidas rotas. *La familia de Pascual Duarte* (1942) y *Nada* (1945).
 2. **Años cincuenta, social**: personaje colectivo, diálogo y denuncia. *La colmena* (1951) y *El Jarama* (1956).
 3. **Años sesenta, experimental**: monólogo interior, saltos de tiempo y varias voces. *Tiempo de silencio* (1962), *Cinco horas con Mario* (1966) y *Señas de identidad* (1966).
-# poesia de 1939 a finales del siglo xx; poesia desde 1939; poesia de 1939 a 1975; poesia de los 40 a los 70; poesia desde los 40 a los 70; poesia de 1940 a los anos 70; poesia desde 1940 a los anos 70; poesia desde los anos 40 a los 70; poesia espanola desde 1939; caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada | poesia-posguerra
+# poesia de 1939 a finales del siglo xx; poesia desde 1939; poesia de 1939 a 1975; poesia de los 40 a los 70; poesia desde los 40 a los 70; poesia de 1940 a los anos 70; poesia desde 1940 a los anos 70; poesia desde los anos 40 a los 70; poesia espanola desde 1939; caracteristicas de la poesia de posguerra; etapas de la poesia de posguerra; poesia de posguerra; diferencia entre poesia arraigada y desarraigada; que poetas hay en la posguerra; poetas de la posguerra; poetas de posguerra | poesia-posguerra
 1. **Años cuarenta**: la *arraigada*, serena y religiosa (Rosales), frente a la *desarraigada*, que grita (*Hijos de la ira*, de Dámaso Alonso).
 2. **Años cincuenta, social**: «la poesía es un arma cargada de futuro». Celaya y Blas de Otero.
 3. **Grupo del 50**: vuelve lo íntimo, con ironía. Gil de Biedma, Ángel González, Gloria Fuertes y José Ángel Valente.
@@ -2186,7 +2239,7 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». También hay atributo con los que hacen de copulativos, aunque ahí no valga *lo*: «Se quedó contenta». **Predicativo**: con los demás verbos; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
-# obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua; que obras tengo que leer; que libros tengo que leer; que obras hay que leer; que lecturas entran | lit-posguerra lit-98-27 lit-teatro-xx
+# obras de lengua de este ano; cuales son las obras de lengua de este ano; lecturas obligatorias de lengua; lecturas obligatorias; que libros hay que leer para la pau; que libros hay que leer en lengua; que libros entran en lengua; lecturas de lengua para selectividad; que obras entran en lengua; libros obligatorios de lengua; que obras tengo que leer; que libros tengo que leer; que obras hay que leer; que lecturas entran; que novelas hay que leer | lit-posguerra lit-98-27 lit-teatro-xx
 Depende de tu comunidad. Algunas dan una **lista cerrada** de lecturas y otras no: mírala en las orientaciones de Lengua, en la página de la PAU de tu universidad, o pregúntalo en tu instituto.
 En Madrid, el modelo de 2027 no da lista: una pregunta es sobre **una obra que hayas leído**.
 Con lista o sin ella, de cada obra que lleves prepara cinco cosas:
@@ -3793,6 +3846,101 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# por que un satelite no se cae; por que no se cae un satelite; por que la luna no se cae; por que no se cae la luna; por que los satelites no se caen; por que orbitan los satelites; por que los satelites dan vueltas; por que un satelite se mantiene en orbita; por que no se caen los satelites; por que los satelites no caen | orbitas
+Sí cae, todo el rato. Pero va tan deprisa de lado que, mientras cae, la Tierra se curva debajo y nunca la alcanza. La gravedad no lo frena: solo le dobla el camino. Hace de **fuerza centrípeta**.
+$$G\frac{Mm}{r^2}=\frac{mv^2}{r}\ \to\ v=\sqrt{\frac{GM}{r}}$$
+A 400 km de altura, unos 7,7 km/s.
+? Velocidad orbital ; Por qué los astronautas flotan
+# a que velocidad hay que lanzar un cohete para que no vuelva; con que velocidad hay que lanzar algo para que no caiga; velocidad para escapar de la tierra; velocidad de escape de la luna; cuanto vale la velocidad de escape de la tierra | energia-orbital
+Es la **velocidad de escape**: 11,2 km/s desde la Tierra y 2,4 km/s desde la Luna. Se saca con la energía: lo justo para llegar al infinito y pararse allí es que la energía total sea cero.
+$$\tfrac12mv^2-G\frac{Mm}{R}=0\ \to\ v_e=\sqrt{\frac{2GM}{R}}$$
+No depende de la masa del cohete.
+? Qué es la velocidad de escape
+# cuanto vale g en la luna; gravedad en la luna; gravedad de la luna; gravedad en marte; gravedad en jupiter; cuanto vale g en marte; cuanto vale la gravedad en otros planetas; cuanto peso en la luna; por que en la luna se pesa menos | campo-gravitatorio
+| Astro | $g$, en m/s² |
+| Luna | 1,62 |
+| Marte | 3,71 |
+| Tierra | 9,81 |
+| Júpiter | 24,8 |
+Sale de $g=\dfrac{GM}{R^2}$. En la Luna pesas la sexta parte, pero tu masa es la misma.
+# que pesa mas un kilo de plomo o un kilo de paja; que pesa mas un kilo de hierro o un kilo de plumas; que pesa mas un kilo de paja o de hierro | campo-gravitatorio
+Un kilo es un kilo: **pesan lo mismo**. La paja ocupa más porque es menos densa.
+# que cae antes una pluma o una bola; que cae antes una bola pesada o una ligera; por que todo cae igual; por que caen a la vez dos cuerpos de distinta masa; por que la aceleracion no depende de la masa; por que la caida no depende de la masa | campo-gravitatorio
+Sin aire, todo **cae a la vez**. La gravedad tira más del que tiene más masa, pero ese cuerpo también cuesta más de mover. La masa se va:
+$$a=\frac{F}{m}=\frac{GMm/R^2}{m}=\frac{GM}{R^2}=g$$
+En la Luna, un astronauta soltó un martillo y una pluma y llegaron juntos.
+# que pasa si se apaga el sol; que pasaria si se apagara el sol; que pasa si desaparece el sol | campo-gravitatorio
+Tardaríamos **unos ocho minutos** en enterarnos: es lo que tarda su luz en llegar. La Tierra seguiría recta, sin nada que la hiciera girar, porque la gravedad también viaja a la velocidad de la luz. No va a pasar: le quedan unos 5.000 millones de años de combustible.
+# que significa que el trabajo sea negativo; trabajo negativo; que quiere decir trabajo negativo; cuando el trabajo es negativo; que significa que el trabajo sea positivo; signo del trabajo; trabajo del campo negativo | potencial-gravitatorio campo-electrico
+Que la fuerza va **en contra** del movimiento. Con un campo:
+- **Positivo**: lo hace el campo solo. El cuerpo va adonde el campo lo lleva y la energía potencial baja.
+- **Negativo**: hay que hacerlo desde fuera, contra el campo. La energía potencial sube.
+- **Cero**: se mueve perpendicular a la fuerza, o acaba donde había el mismo potencial.
+$$W=-\Delta E_p=q\,(V_A-V_B)$$
+? Diferencia entre trabajo y energía
+# por que el campo dentro de un conductor es cero; por que el campo electrico dentro de un conductor es cero; campo dentro de un conductor; campo electrico en el interior de un conductor; jaula de faraday; que es la jaula de faraday; por que no hay cobertura en un ascensor | gauss
+Porque sus cargas se **mueven**. Si hubiera campo dentro, las empujaría, y se recolocarían hasta anularlo. Cuando paran, el campo es cero, la carga sobrante está toda en la **superficie** y el potencial es el mismo en todo el conductor.
+Es la **jaula de Faraday**: dentro de una caja de metal no entra el campo de fuera. Por eso un coche protege de un rayo y en un ascensor se pierde la cobertura.
+# que es un iman por dentro; como es un iman por dentro; por que un iman atrae; que pasa si parto un iman por la mitad; que pasa si parto un iman; se puede separar el polo norte del polo sur; existe un polo norte solo; monopolo magnetico | campo-magnetico
+Cada átomo es un **imán pequeñísimo**, por cómo se mueven y giran sus electrones. En el hierro corriente apuntan cada uno a un lado y se anulan; en un imán, casi todos al mismo.
+Por eso, si lo partes, salen **dos imanes enteros**, cada uno con su norte y su sur. Nadie ha encontrado un polo suelto, y de ahí que las líneas del campo magnético sean siempre **cerradas**.
+? Diferencia entre campo eléctrico y magnético
+# que regla de la mano se usa para la fuerza magnetica; que mano se usa en la fuerza magnetica; regla de la mano izquierda; regla de la mano derecha para la fuerza; como se usa la regla de la mano derecha; que regla de la mano uso; mano derecha o mano izquierda; regla del tornillo | campo-magnetico
+Hay varias y todas dan lo mismo. Quédate con una.
+| Para | Mano | Cómo |
+| Fuerza, $\vec F=q\,\vec v\times\vec B$ | Derecha | Dedos con $\vec v$, se doblan hacia $\vec B$, y el **pulgar** es la fuerza |
+| La misma fuerza | Izquierda | Pulgar, fuerza; índice, campo; corazón, corriente |
+| Campo de un hilo | Derecha | Pulgar con la corriente; los dedos dan la vuelta con el campo |
+Si la carga es **negativa**, la fuerza sale al revés.
+# cuando hay fuerza magnetica y cuando no; cuando no hay fuerza magnetica; cuando es cero la fuerza magnetica; cuando es maxima la fuerza magnetica; por que no hay fuerza magnetica; una carga en reposo en un campo magnetico | campo-magnetico
+$$F=|q|\,v\,B\,\operatorname{sen}\alpha$$
+- **No hay** si la carga está quieta, si es neutra o si se mueve **paralela** al campo.
+- **Es máxima** si se mueve perpendicular: entonces describe una circunferencia.
+Y nunca hace trabajo: cambia la dirección, no la rapidez.
+# como se si la carga es positiva o negativa por como se desvia; como saber el signo de una carga en un campo magnetico; como saber si una carga es positiva o negativa; signo de la carga por su trayectoria; hacia donde se desvia un electron | campo-magnetico campo-electrico
+- **En un campo eléctrico**: la positiva se va con el campo, hacia la placa negativa. La negativa, al revés.
+- **En uno magnético**: calcula $\vec v\times\vec B$ con la mano derecha. Si se desvía hacia ese lado, es positiva; si va al contrario, negativa.
+- Si no se desvía, no tiene carga, como un neutrón o un rayo gamma.
+? Qué regla de la mano se usa para la fuerza magnética
+# que es la ley de lenz en palabras faciles; ley de lenz explicada facil; ley de lenz facil; explicame la ley de lenz; como se usa la ley de lenz; como saber el sentido de la corriente inducida | induccion
+La corriente inducida **se opone** al cambio de flujo que la crea: le lleva la contraria.
+- **El flujo aumenta**, porque acercas un imán: la espira hace un campo **en contra** y lo repele.
+- **El flujo disminuye**, porque lo alejas: hace un campo **a favor** y lo atrae.
+Con el campo ya decidido, la mano derecha da el sentido de la corriente. Si ayudara al cambio, saldría energía de la nada.
+? Qué significa el signo menos de la ley de Faraday
+# por que las lineas de alta tension llevan tanta tension; por que se transporta la electricidad en alta tension; por que se usa alta tension; para que sirve la alta tension; por que hay lineas de alta tension; por que se transporta la electricidad a alta tension; por que las lineas son de alta tension; alta tension | alternador
+Para **perder menos energía** por el camino. La potencia es $P=V\,I$: si subes la tensión, llevas lo mismo con menos corriente. Y el cable se calienta con el cuadrado de la corriente, $P_{perdida}=I^2R$. Con diez veces más tensión, cien veces menos pérdidas.
+Sale de la central, un **transformador** la sube hasta 400.000 V y otros la bajan a 230 V en casa. Los transformadores solo funcionan con corriente **alterna**.
+? Cómo funciona un transformador
+# que es la resonancia con un ejemplo; ejemplo de resonancia; ejemplos de resonancia; que es la resonancia en fisica; por que se rompe una copa con la voz; resonancia de un columpio | sonido
+Todo cuerpo tiene unas frecuencias a las que le gusta vibrar. Si lo empujas justo a **esa frecuencia**, cada empujón suma y la vibración crece mucho.
+- Un **columpio**: empujas cuando toca, no cuando quieres.
+- Una **copa** que se rompe con una nota.
+- La caja de una **guitarra**, que hace oír la cuerda.
+- La **radio**: sintonizar es ajustar el circuito a una sola frecuencia.
+# por que se oye el eco; que es el eco; eco; diferencia entre eco y reverberacion; a que distancia hay eco; distancia minima para oir el eco | sonido
+El sonido **se refleja** en una pared y vuelve. El oído separa dos sonidos si llegan con 0,1 s de diferencia o más. A 340 m/s, en ese tiempo recorre 34 m entre ida y vuelta: la pared tiene que estar a **17 m** o más.
+Más cerca se juntan con el sonido original y lo alargan: es la **reverberación** de una iglesia.
+$$d=\frac{v\,t}{2}$$
+# por que se ve el arcoiris; por que sale el arcoiris; como se forma el arcoiris; que es el arcoiris; por que un prisma separa los colores; por que se separan los colores en un prisma; dispersion de la luz; por que se forma el arcoiris; como se forma un arcoiris | optica-fisica
+Cada gota hace de **prisma**. La luz del Sol entra y se refracta, rebota al fondo y vuelve a refractarse al salir. El índice del agua cambia un poco con el color: el **violeta se dobla más que el rojo**, y los colores salen separados. Eso es la **dispersión**.
+Se ve con el Sol a la espalda y la lluvia delante. El rojo queda por fuera, a unos 42°.
+# por que se produce el efecto fotoelectrico; por que ocurre el efecto fotoelectrico; explica el efecto fotoelectrico facil; efecto fotoelectrico facil; por que la luz arranca electrones | fisica-moderna
+Un fotón choca con un electrón del metal y le da **toda** su energía, $hf$. Si llega para soltarlo, el **trabajo de extracción** $W_0$, el electrón sale, y lo que sobra es su velocidad.
+$$hf=W_0+E_{c,\max}$$
+- Con poca **frecuencia** no sale ninguno, por mucha luz que pongas.
+- Más **intensidad** son más fotones: más electrones, no más rápidos.
+? Por qué el efecto fotoeléctrico contradice la teoría ondulatoria
+# por que el uranio da tanta energia; por que la energia nuclear da tanta energia; por que la fision da tanta energia; por que una reaccion nuclear da mas energia que una quimica | fisica-nuclear masa-energia
+Porque ahí se tocan los **núcleos**, que están millones de veces más atados que los electrones de una reacción química. Al partirse un núcleo de uranio, los trozos están **más ligados** y suman algo menos de masa. Esa diferencia sale como energía, $E=\Delta m\,c^2$, y $c^2$ es enorme.
+Cada fisión da unos 200 MeV; quemar un átomo de carbono, unos 4 eV.
+? Diferencia entre fisión y fusión
+# para que sirve la radiactividad; usos de la radiactividad; aplicaciones de la radiactividad; que es la radiactividad y para que sirve; usos pacificos de la energia nuclear; usos medicos de la radiactividad | desintegracion
+Un núcleo inestable cambia solo y suelta partículas o radiación gamma. Se usa para:
+- **Medicina**: ver por dentro (gammagrafía, PET) y matar células de un cáncer (radioterapia).
+- **Fechar**: carbono 14 para restos de seres vivos; uranio y potasio para rocas.
+- **Energía**: centrales de fisión.
+- **Industria**: esterilizar material y buscar grietas en piezas.
 # en que se parecen la ley de coulomb y la ley de gravitacion; diferencia entre la ley de coulomb y la ley de gravitacion; diferencia entre ley de coulomb y la de gravitacion; semejanzas entre la ley de coulomb y la de gravitacion; comparacion entre la fuerza electrica y la gravitatoria; diferencia entre la fuerza electrica y la gravitatoria; diferencias entre campo electrico y gravitatorio; diferencia entre campo electrico y campo gravitatorio; diferencia entre campo gravitatorio y campo electrico; semejanzas entre campo electrico y gravitatorio | campo-electrico campo-gravitatorio
 **Se parecen**: las dos fuerzas van con el **inverso del cuadrado** de la distancia, son **centrales** y **conservativas**, así que tienen energía potencial y potencial.
 | | Gravitatoria | Eléctrica |
@@ -4176,24 +4324,18 @@ Se ha medido con relojes atómicos en aviones y satélites.
 **Henri Becquerel**, en 1896, con sales de uranio que velaban una placa fotográfica guardada en un cajón. **Marie y Pierre Curie** descubrieron después el polonio y el radio, en 1898. Los rayos X son de **Röntgen**, 1895.
 # por que flotan los astronautas; por que los astronautas flotan; por que no hay gravedad en el espacio; ingravidez; hay gravedad en la estacion espacial | orbitas energia-orbital
 No es que falte la gravedad: a 400 km de altura es casi el 90 % de la del suelo. Flotan porque **caen a la vez que la nave**. Están en caída libre alrededor de la Tierra, y sin suelo que empuje no se nota el peso.
-# por que no se cae la luna; por que orbitan los satelites; por que los satelites dan vueltas; por que un satelite se mantiene en orbita; por que la luna no se cae; por que no se caen los satelites; por que los satelites no caen | orbitas
-Sí cae, todo el rato. Pero lleva tanta velocidad de lado que, mientras cae, la Tierra se curva debajo. La gravedad no la tira al suelo: le **dobla el camino** y hace de fuerza centrípeta.
 # por que se ve antes el relampago que se oye el trueno; por que se oye despues el trueno; por que el trueno llega despues | sonido
 La luz va a 300 000 km/s y el sonido, a unos 340 m/s. Cuenta los segundos entre uno y otro y divide entre 3: salen los kilómetros a los que ha caído el rayo.
 # por que cambia el sonido de una ambulancia; por que suena distinto una ambulancia al pasar; sonido de la ambulancia | sonido
 Es el **efecto Doppler**. Al acercarse, las ondas llegan más apretadas y suena más agudo. Al alejarse, más separadas: más grave. La sirena no cambia; cambia lo que te llega.
 # por que se dobla la luz en el agua; por que se dobla la luz al entrar en el agua; por que se dobla la luz; por que un lapiz parece doblado en el agua; por que parece roto un lapiz en el agua | optica-fisica
 Porque en el agua va **más despacio** que en el aire, y al cambiar de velocidad cambia de dirección. Es la refracción: $n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$. Al ojo le parece que la luz llega recta, y ve el lápiz donde no está.
-# por que sale el arcoiris; como se forma el arcoiris; por que se forma el arcoiris; como se forma un arcoiris | optica-fisica
-La luz del Sol entra en cada gota, rebota al fondo y sale. Al entrar y al salir se dobla, y cada color un poco distinto: se separan. Lo ves con el Sol a la espalda.
 # por que brilla el sol; de donde saca la energia el sol; como produce energia el sol; de donde sale la energia del sol | fisica-nuclear masa-energia
 De la **fusión**: en el centro, el hidrógeno se junta y da helio. El helio pesa un poco menos que lo que se juntó, y esa masa que falta sale como energía, $E=mc^2$.
 # por que nada puede ir mas rapido que la luz; se puede viajar mas rapido que la luz; por que no se puede superar la velocidad de la luz | relatividad
 Cuanto más deprisa va algo con masa, más energía cuesta acelerarlo un poco más. Para llegar a $c$ haría falta una energía **infinita**. Solo va a $c$ lo que no tiene masa, como la luz.
 # por que hace falta una frecuencia minima en el efecto fotoelectrico; por que no depende de la intensidad el efecto fotoelectrico; por que einstein gano el nobel; efecto fotoelectrico intensidad | fisica-moderna
 Cada electrón se lleva **un solo fotón**. Si ese fotón no trae energía suficiente, no sale, por muchos que lleguen. Más intensidad son más fotones, y por eso más electrones, pero no más rápidos. Con esto Einstein ganó el Nobel de 1921.
-# por que se transporta la electricidad a alta tension; por que se usa alta tension; por que las lineas son de alta tension; alta tension | alternador
-Para la misma potencia, más tensión es menos corriente, $P=VI$. Y lo que se pierde en calor en el cable crece con el **cuadrado de la corriente**, $P=I^2R$. Los transformadores la suben al salir y la bajan al llegar.
 # por que atrae un iman al hierro; por que un iman atrae el hierro; como funciona un iman; por que los imanes atraen | campo-magnetico
 Dentro del hierro hay zonas diminutas, los **dominios**, que son como imanes en desorden. Al acercar un imán se orientan todas igual, y el hierro se vuelve imán por un rato.
 # que pasa si acerco un iman a una espira; que pasa al acercar un iman a una espira; sentido de la corriente inducida; como se sabe el sentido de la corriente inducida | induccion
@@ -4222,6 +4364,101 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que el grafito escribe; por que el grafito pinta; por que el lapiz escribe; por que el grafito conduce la electricidad; por que el grafito es blando; por que el grafito conduce y el diamante no; diferencia entre diamante y grafito; diamante y grafito; por que el diamante es tan duro; por que el diamante no conduce | fuerzas-solidos
+Los dos son carbono puro. Cambia cómo se atan los átomos.
+| | Diamante | Grafito |
+| Cada carbono se une a | Cuatro, en todas direcciones ($sp^3$) | Tres, en una lámina ($sp^2$) |
+| Dureza | El más duro: hay que romper enlaces covalentes | Blando: las láminas resbalan |
+| ¿Conduce? | No: todos los electrones están atados | Sí: a cada carbono le queda uno que se mueve por la lámina |
+Al escribir, dejas **láminas de grafito** en el papel.
+# por que se echa sal en la carretera cuando nieva; por que se echa sal en la carretera; por que la sal derrite el hielo; por que se echa sal al hielo; por que se echa sal en las carreteras | intermoleculares
+Porque el agua con sal se congela **más abajo** de 0 °C. Los iones se meten entre las moléculas de agua y les cuesta más ordenarse en hielo. Es el **descenso crioscópico**: depende de cuántas partículas hay disueltas, no de cuáles son, y la sal da dos por cada $\mathrm{NaCl}$.
+Por debajo de unos −20 °C ya no sirve.
+# que pasa si mezclo lejia y amoniaco; que pasa si mezclas lejia con amoniaco; mezclar lejia y amoniaco; se puede mezclar lejia con amoniaco; que productos de limpieza no se pueden mezclar; por que no se puede mezclar lejia; que pasa si mezclo lejia con vinagre | redox
+**No lo hagas nunca**: sale un gas tóxico. La lejía es hipoclorito, $\mathrm{NaClO}$.
+- Con **amoniaco** da cloraminas, que queman los pulmones.
+- Con un **ácido** (salfumán, vinagre, quitacal) da **cloro**: $\mathrm{ClO^-+Cl^-+2\,H^+\to Cl_2+H_2O}$.
+Si ya ha pasado, sal de ahí, abre las ventanas desde fuera si puedes y llama al 112 o a Toxicología, 91 562 04 20.
+# que pasa si mezclo vinagre y bicarbonato; que pasa si mezclas vinagre y bicarbonato; vinagre y bicarbonato; por que el vinagre con bicarbonato hace espuma | acido-base
+Hace espuma: es una reacción **ácido-base** que suelta dióxido de carbono.
+$$\mathrm{CH_3COOH+NaHCO_3\to CH_3COONa+H_2O+CO_2\uparrow}$$
+El ácido acético cede un protón al bicarbonato, y el ácido carbónico que sale se rompe en agua y $\mathrm{CO_2}$. Al acabar queda casi solo agua con sal: juntos limpian peor que cada uno por su lado.
+# por que el limon es acido; que acido tiene el limon; que acido tiene el vinagre; acidos y bases de casa; ejemplos de acidos y bases cotidianos; que ph tiene el limon; que ph tiene la sangre; que ph tiene el agua del mar; que ph tiene la lejia; que ph tiene el jabon; que ph tiene el estomago; ph de cosas de casa; que ph tiene la lluvia; ejemplos de ph | acido-base
+| Qué | pH más o menos | Por qué |
+| Jugo del estómago | 1,5 | Ácido clorhídrico |
+| Limón | 2 | Ácido cítrico |
+| Vinagre | 3 | Ácido acético |
+| Lluvia normal | 5,6 | $\mathrm{CO_2}$ disuelto |
+| Agua pura | 7 | Neutra |
+| Sangre | 7,4 | Regulada por el bicarbonato |
+| Agua del mar | 8,1 | Carbonatos |
+| Jabón | 9 a 10 | Sal de un ácido débil |
+| Lejía | 12 a 13 | Hipoclorito e hidróxido de sodio |
+Cada punto es **diez veces** más o menos ácido.
+# como se si una reaccion es redox; como saber si una reaccion es redox; cuando una reaccion es redox; es redox si; como reconocer una reaccion redox; todas las reacciones son redox | redox
+Mira los **números de oxidación** a los dos lados. Si alguno cambia, es redox: uno sube (se oxida) y otro baja (se reduce).
+- $\mathrm{Zn+2\,HCl\to ZnCl_2+H_2}$: el Zn pasa de 0 a +2 y el H de +1 a 0. **Es redox.**
+- $\mathrm{HCl+NaOH\to NaCl+H_2O}$: no cambia ninguno. **No lo es**, es ácido-base.
+Un truco: si aparece o desaparece un elemento suelto ($\mathrm{O_2}$, $\mathrm{H_2}$, un metal), seguro que lo es.
+? Cómo se ajusta una reacción redox
+# quien se oxida y quien se reduce; como se quien se oxida; como se quien se oxida y quien se reduce; como saber que se oxida y que se reduce; como se cual es el oxidante; como saber quien es el oxidante; diferencia entre oxidacion y reduccion | redox
+| | Qué le pasa | Número de oxidación | Cómo se llama |
+| **Se oxida** | Pierde electrones | Sube | Es el **reductor** |
+| **Se reduce** | Gana electrones | Baja | Es el **oxidante** |
+En $\mathrm{Zn+Cu^{2+}\to Zn^{2+}+Cu}$, el cinc se oxida y es el reductor; el $\mathrm{Cu^{2+}}$ se reduce y es el oxidante. Entre dos parejas, se reduce la de **potencial más alto**.
+? Cómo se sabe si una reacción es redox
+# en que electrodo ocurre la oxidacion; en que electrodo ocurre la reduccion; que pasa en el anodo; que pasa en el catodo | pilas electrolisis
+En el **ánodo** hay **oxidación** y en el **cátodo**, **reducción**. Siempre, en una pila y en una electrólisis. Lo que cambia es el signo:
+| | Ánodo | Cátodo |
+| Pila | − | + |
+| Electrólisis | + | − |
+Truco: las dos con vocal, **á**nodo y **o**xidación; las dos con consonante, **c**átodo y **r**educción.
+# como se croma una pieza; como se cromar una pieza; como se cromar; como se platea una cuchara; como se dora un anillo; como se recubre un metal con otro; galvanoplastia; bano electrolitico; como se hace un recubrimiento metalico | electrolisis
+Por **electrólisis**. La pieza se cuelga en el **cátodo**, dentro de una disolución con iones del metal. Los iones cogen allí electrones y se quedan pegados:
+$$\mathrm{Ag^++e^-\to Ag}$$
+Para platear, el ánodo es una barra de plata que se va gastando. Lo que se deposita lo dice Faraday: $m=\dfrac{I\,t\,M}{n\,F}$.
+? Cómo se calculan los gramos que se depositan
+# cuantos gramos se depositan; como se calculan los gramos que se depositan; como calculo la masa depositada; cuanto metal se deposita; cuanto tiempo tarda en depositarse; como se calcula la masa que se deposita | electrolisis
+$$m=\frac{I\cdot t\cdot M}{n\cdot F}$$
+- $I$, en amperios; $t$, en **segundos**; $M$, masa molar.
+- $n$, electrones de la semirreacción: 1 en $\mathrm{Ag^+}$, 2 en $\mathrm{Cu^{2+}}$, 3 en $\mathrm{Al^{3+}}$.
+- $F=96\,500$ C/mol.
+Con 2 A durante una hora sobre $\mathrm{Cu^{2+}}$: $\dfrac{2\cdot3600\cdot63{,}5}{2\cdot96\,500}=2{,}37$ g de cobre.
+# diferencia entre ka y pka; que diferencia hay entre ka y pka; que es el pka; como se pasa de ka a pka; como se si un acido es fuerte por su ka; que acido es mas fuerte por su ka; que significa que ka sea grande; relacion entre ka y kb; como se saca kb de ka | acido-base acidos-debiles
+**$K_a$** dice cuánto se disocia un ácido: cuanto **más grande**, más fuerte. **$pK_a=-\log K_a$** dice lo mismo con números cómodos y al revés: cuanto **más pequeño**, más fuerte.
+| Ácido | $K_a$ | $pK_a$ |
+| Fluorhídrico | $6{,}6\cdot10^{-4}$ | 3,2 |
+| Acético | $1{,}8\cdot10^{-5}$ | 4,74 |
+| Cianhídrico | $6{,}2\cdot10^{-10}$ | 9,2 |
+Con su base conjugada: $K_a\cdot K_b=K_w=10^{-14}$, y $pK_a+pK_b=14$.
+# por que el agua es una base y un acido a la vez; por que el agua es acido y base; el agua es acida o basica; que es un anfotero; sustancia anfotera; anfotero; anfiprotico; por que el agua es anfotera | acido-base
+Porque puede **ceder** un protón o **cogerlo**, según con quién esté: es **anfótera**.
+- Con un ácido hace de base: $\mathrm{HCl+H_2O\to Cl^-+H_3O^+}$.
+- Con una base hace de ácido: $\mathrm{NH_3+H_2O\rightleftharpoons NH_4^++OH^-}$.
+También lo son el bicarbonato, $\mathrm{HCO_3^-}$, y los aminoácidos.
+# que indicador uso para valorar; que indicador se usa para valorar; que indicador elijo; como se elige un indicador; que indicador uso; cuando se usa la fenolftaleina; cuando se usa el naranja de metilo; indicadores acido base; de que color es la fenolftaleina | valoraciones
+El que cambie de color **cerca del punto de equivalencia**.
+| Valoras | pH en la equivalencia | Indicador | Cambia entre |
+| Ácido fuerte con base fuerte | 7 | Casi cualquiera; azul de bromotimol | 6,0 y 7,6 |
+| Ácido débil con base fuerte | Más de 7 | **Fenolftaleína**, de incolora a rosa | 8,2 y 10 |
+| Base débil con ácido fuerte | Menos de 7 | **Naranja de metilo**, de amarillo a rojo | 3,1 y 4,4 |
+# como se hace el jabon; por que el jabon quita la grasa; reaccion de saponificacion | reacciones-organicas
+Una grasa es un **éster**. Con sosa se rompe y da glicerina y la sal de un ácido graso, que es el jabón: **saponificación**.
+$$\text{grasa}+3\,\mathrm{NaOH}\to\text{glicerina}+3\,\mathrm{R{-}COONa}$$
+Limpia porque su molécula tiene dos partes: la **cola** se mete en la grasa y la **cabeza**, con carga, tira hacia el agua. Muchas juntas rodean la gota de grasa y se la llevan.
+# que es el alcohol de las bebidas; que alcohol tienen las bebidas; que diferencia hay entre metanol y etanol; diferencia entre metanol y etanol; por que el metanol es toxico; metanol y etanol; de donde sale el alcohol de las bebidas | organica
+El de las bebidas es **etanol**, $\mathrm{CH_3CH_2OH}$. Lo hacen las levaduras al fermentar azúcar: $\mathrm{C_6H_{12}O_6\to2\,CH_3CH_2OH+2\,CO_2}$.
+El **metanol**, $\mathrm{CH_3OH}$, tiene un carbono menos y es un **veneno**: el hígado lo convierte en ácido metanoico, que daña el nervio óptico. Por eso es peligroso el alcohol destilado en casa.
+# que es la vitamina c quimicamente; que es la vitamina c en quimica; que acido es la vitamina c; que es la aspirina; formula de la aspirina; que es la aspirina en quimica; como se hace la aspirina; acido acetilsalicilico | reacciones-organicas organica
+- **Aspirina**: ácido acetilsalicílico, $\mathrm{C_9H_8O_4}$. Tiene un anillo de benceno, un grupo **ácido** y uno **éster**. Se hace **esterificando** el ácido salicílico, que se sacaba del sauce.
+- **Vitamina C**: ácido ascórbico, $\mathrm{C_6H_8O_6}$. Es un **reductor**: se oxida ella y protege a lo demás. Por eso el limón evita que se ponga marrón una manzana cortada.
+# por que el metano es tetraedrico; que geometria tiene el metano; por que el metano no es plano; por que el metano es apolar | geometria
+$\mathrm{CH_4}$: **tetraédrica**, 109,5°, con el carbono $sp^3$.
+El carbono tiene cuatro pares de electrones, todos de enlace. Se repelen y se ponen lo más lejos que pueden: en el espacio, eso es hacia las cuatro esquinas de un **tetraedro**. En un plano estarían a 90°, más cerca.
+Es **apolar**: los cuatro enlaces son iguales y se anulan.
+# por que el agua es angular; por que el agua no es lineal; que geometria tiene el agua; por que el agua es polar; por que el agua es una molecula polar; hibridacion del agua; por que el angulo del agua es menor | geometria
+El oxígeno tiene **dos enlaces y dos pares libres**: cuatro pares en total, colocados en tetraedro. Al mirar solo los átomos, queda **angular**. El ángulo es de 104,5° y no de 109,5° porque los pares libres empujan más.
+Y es **polar**: el oxígeno tira de los electrones y, como no está en línea con los hidrógenos, los dos enlaces no se anulan.
 # entropia negativa; que pasa si la entropia es negativa; si es negativa la entropia; que significa que la entropia sea negativa; variacion de entropia negativa; que significa que la variacion de entropia sea negativa; entropia positiva y negativa | espontaneidad
 Lo que sale negativo es la **variación**, $\Delta S$: el sistema acaba **más ordenado** que al principio.
 - Pasa cuando hay **menos moles de gas** al final: $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$, de cuatro a dos.
@@ -5719,6 +5956,85 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# que energias se usan en espana; que energia se usa mas en espana; cual es la energia mas usada en espana; que energia renovable produce mas en espana; cual es la primera fuente de electricidad en espana; que fuentes de energia usa espana | energia-espana
+Depende de qué cuentes.
+- **Toda la energía** (coches, calefacción, fábricas): el **petróleo**, casi la mitad, y después el gas. Se importan casi por completo.
+- **Solo la electricidad**: más de la mitad es ya **renovable**. La primera es la **eólica**, y detrás van la solar, la nuclear, el gas y la hidráulica, que cambian de puesto según llueva o sople.
+El **carbón**, que mandó durante décadas, casi ha desaparecido.
+? De dónde sale la electricidad en España
+# que comunidad tiene mas poblacion; que comunidad autonoma tiene mas habitantes; cual es la comunidad mas poblada; cual es la comunidad mas poblada de espana; cual es la comunidad menos poblada; cual es la comunidad mas grande de espana; que comunidad autonoma es la mas grande; que provincia tiene mas habitantes; comunidades mas pobladas; cual es la provincia mas grande de espana | territorio poblacion
+| Pregunta | Respuesta |
+| Más habitantes | Andalucía, después Cataluña y Madrid |
+| Menos habitantes | La Rioja |
+| Más densidad | Madrid, más de 800 por km² |
+| Menos densidad | Castilla-La Mancha y Castilla y León, menos de 30 |
+| Más extensa | Castilla y León, después Andalucía |
+| Provincia más poblada | Madrid, después Barcelona |
+| Provincia más extensa | Badajoz |
+| Ciudades más pobladas | Madrid, Barcelona y Valencia |
+# por que hay tan poca gente en teruel; por que hay tan poca gente en soria; por que esta vacio el interior de espana; por que se vacia el interior; por que hay provincias sin gente; causas de la despoblacion; por que hay despoblacion; causas de la espana vaciada; por que hay pueblos vacios; por que se vacian los pueblos | desequilibrios migraciones
+Teruel y Soria tienen unos **9 habitantes por km²**; la media de España ronda los 97. Se juntan varias cosas:
+- **El medio**: montaña, frío y suelos pobres.
+- **La historia**: con las máquinas del campo sobraban brazos, y en los años sesenta la gente se fue a Barcelona, Valencia o Zaragoza.
+- **La edad**: se fueron los jóvenes. Quedan mayores, nacen pocos y cada año muere más gente de la que nace.
+- **El círculo**: con menos vecinos cierran la escuela, el médico y el tren, y se va más gente.
+? Consecuencias de la despoblación ; Qué es la España vaciada
+# por que la gente se fue del pueblo; por que se fue la gente de los pueblos; por que la gente se va del campo a la ciudad; por que la gente emigra a la ciudad; por que la gente se va a la ciudad | migraciones
+Es el **éxodo rural**, sobre todo entre 1950 y 1975.
+- **Lo que echa del campo**: los tractores dejan sin trabajo a los jornaleros, los sueldos son bajos y faltan escuelas y médicos.
+- **Lo que atrae en la ciudad**: la industria, la construcción y los servicios pagan más.
+Salieron de Andalucía, Extremadura, las dos Castillas, Aragón y Galicia hacia Madrid, Barcelona, el País Vasco y Valencia. Otros, a Alemania, Francia y Suiza.
+? Consecuencias del éxodo rural
+# que pasa con las pensiones si hay pocos jovenes; que pasa si hay muchos mayores y pocos jovenes; problemas del envejecimiento; consecuencias del envejecimiento de la poblacion; consecuencias del envejecimiento; que problemas trae el envejecimiento; por que es un problema que haya pocos nacimientos | poblacion
+Las pensiones de hoy las pagan las **cotizaciones de quien trabaja hoy**. Si hay más mayores y menos gente trabajando, entra menos dinero y sale más. Además:
+- Sube el gasto en **sanidad** y en cuidados.
+- Falta gente para trabajar en algunos sectores.
+- Cierran escuelas, sobre todo en los pueblos.
+**Qué se hace o se discute**: retrasar la jubilación, subir las cotizaciones, ayudar a tener hijos, y la **inmigración**, que ya sostiene el crecimiento de la población.
+# por que hay tanto turismo en espana; causas del turismo en espana; por que vienen tantos turistas a espana; por que espana recibe tantos turistas; factores del turismo en espana | turismo-transporte
+- **Naturales**: sol muchas horas al año, casi 8.000 km de costa y montaña cerca.
+- **Históricos**: ciudades, monumentos y fiestas; es de los países con más bienes en la lista del Patrimonio Mundial.
+- **Económicos**: desde los años sesenta, vacaciones pagadas en Europa, vuelos baratos y precios más bajos que en su país.
+- **Políticos**: el régimen de Franco buscó divisas y lo promovió; hoy ayudan el euro y la seguridad.
+- **Cerca**: a dos o tres horas de avión de casi toda Europa.
+? Problemas del turismo
+# por que protestan los agricultores; problemas de los agricultores; por que se quejan los agricultores; problemas actuales del campo | economia-espacios pac-pesca
+- **Precios**: les pagan poco por lo que producen, a veces menos de lo que cuesta, y en la tienda vale varias veces más.
+- **Costes**: suben el gasóleo, el abono y el pienso.
+- **Competencia**: llegan productos de países con otras normas.
+- **Papeles y normas** de la PAC, que piden cuidar más el medio ambiente.
+- **Agua**: sequías y pelea por el riego.
+- **Relevo**: la mayoría pasa de los 55 años y pocos jóvenes siguen.
+? Qué es la PAC
+# por que falta agua en el sureste; por que hay sequia en el sureste; por que falta agua en murcia; por que falta agua en almeria; por que no hay agua en el sur | agua-guardada agua-vegetacion
+Porque **llueve poco y se usa mucha**. Las montañas del sur y del oeste frenan las borrascas del Atlántico, y hay sitios de Almería que no llegan a 300 mm al año. Con calor, además, se evapora más.
+Y justo ahí están los invernaderos, la huerta de Murcia y el turismo del verano. Se cubre con el **trasvase Tajo-Segura**, pozos, **desaladoras** y agua depurada. Los pozos, si se sacan demasiado, se agotan o se llenan de sal del mar.
+? Qué es el trasvase Tajo-Segura
+# por que hay latifundios en andalucia; por que hay latifundios en el sur; por que hay latifundios en extremadura; origen de los latifundios; de donde vienen los latifundios; por que hay minifundios en galicia; origen del minifundio; por que las fincas del norte son pequenas | economia-espacios
+Es historia.
+- **Sur**: en la Reconquista, los reyes repartieron tierras enormes a nobles y órdenes militares. En el XIX, las **desamortizaciones** las vendieron en subasta y las compró quien ya tenía dinero. Trabajaban en ellas **jornaleros** sin tierra.
+- **Galicia y el norte**: mucha gente en poco sitio y herencias que **se reparten entre todos los hijos**. Cada generación, fincas más pequeñas. Se arregla con la **concentración parcelaria**.
+? Qué fueron las desamortizaciones
+# por que canarias tiene ese clima; por que en canarias hace buen tiempo todo el ano; por que canarias tiene buen clima; clima de canarias; explicacion del clima de canarias; factores del clima de canarias; que son los vientos alisios; vientos alisios; alisios; mar de nubes; que es el mar de nubes | climas-extremos
+Cuatro razones.
+- **Latitud**: está a unos 28° N, cerca del trópico. No hay invierno de verdad.
+- **Anticiclón de las Azores**: la cubre casi todo el año y trae tiempo estable.
+- **Alisios**: vientos frescos y húmedos del **nordeste**. Chocan con las islas altas y forman el **mar de nubes** en la cara norte, donde crece la laurisilva.
+- **Corriente fría de Canarias**: el agua fresca suaviza el calor.
+Por eso el norte es verde y el sur, seco. Fuerteventura y Lanzarote, más bajas, no frenan las nubes y son casi desierto.
+# por que hace frio en la meseta en invierno; por que en la meseta hace tanto frio; por que en el interior hace mas frio en invierno; por que el interior tiene inviernos frios; por que el interior es mas extremo que la costa; que es la continentalidad; continentalidad; por que en la costa hace menos frio | climas-peninsula
+- **Altura**: está a unos 600 u 800 m, y la temperatura baja unos 0,6 °C cada 100 m.
+- **Lejos del mar**: el mar se calienta y se enfría despacio y suaviza la costa. La tierra, no: mucho calor en verano y mucho frío en invierno. Es la **continentalidad**.
+- **Montañas alrededor**, que no dejan entrar el aire templado del mar.
+- **Anticiclón de invierno**: noches despejadas, heladas y nieblas en los valles.
+La diferencia entre el mes más cálido y el más frío pasa de 16 °C; en la costa cantábrica no llega a 12 °C.
+# por que los rios del norte son cortos; por que los rios del cantabrico son cortos; por que los rios del atlantico son largos; por que los rios del mediterraneo son cortos; por que los rios del mediterraneo se desbordan en otono; por que hay inundaciones en el mediterraneo; como son los rios del cantabrico; como son los rios del mediterraneo; como son los rios del atlantico; rios de cada vertiente; vertientes de los rios de espana | agua-vegetacion
+| Vertiente | Largo | Caudal | Por qué |
+| **Cantábrica** | Cortos y con mucha pendiente | Regular | La montaña está pegada al mar y llueve todo el año |
+| **Atlántica** | Los más largos | Bajan mucho en verano | La Meseta está inclinada hacia el oeste |
+| **Mediterránea** | Cortos, menos el Ebro | Muy irregular | Montes cerca del mar y meses sin lluvia |
+En otoño el Mediterráneo sigue caliente: si llega aire frío en altura, una **DANA**, cae en horas lo de meses, y las **ramblas** secas se desbordan.
+? Qué es una DANA
 # como distinguir los climas en un climograma; como reconocer un clima en un climograma; como se que clima es en un climograma; climograma de cada clima; climogramas de españa; tipos de climograma; reconocer climogramas; que clima es este climograma; climograma oceanico; climograma del clima oceanico; como es el climograma del clima oceanico; climograma mediterraneo; climograma del clima mediterraneo; como es el climograma del clima mediterraneo; climograma mediterraneo de costa; climograma del clima mediterraneo de costa; como es el climograma del clima mediterraneo de costa; climograma mediterraneo de interior; climograma del clima mediterraneo de interior; como es el climograma del clima mediterraneo de interior; climograma de montaña; climograma del clima de montaña; como es el climograma del clima de montaña; climograma subtropical; climograma del clima subtropical; como es el climograma del clima subtropical; climograma canario; climograma del clima canario; como es el climograma del clima canario; climograma estepario; climograma del clima estepario; como es el climograma del clima estepario; climograma arido; climograma del clima arido; como es el climograma del clima arido | clima climas-peninsula climas-extremos
 Mira por este orden: **el mes más frío**, **la lluvia del año** y **los meses secos**, los que tienen menos milímetros que el doble de los grados.
 | Clima | Lluvia | Temperatura | Ejemplo |
@@ -6370,6 +6686,63 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# cuanto dinero hace falta para montar una empresa; cuanto dinero hace falta para crear una empresa; cuanto cuesta crear una empresa; capital minimo para crear una empresa; cuanto cuesta montar una empresa | formas-juridicas
+Lo que pide la **ley** y lo que hace falta de **verdad** son cosas distintas.
+| Forma | Capital mínimo |
+| Autónomo | Ninguno |
+| Sociedad limitada | 1 €, aunque hasta llegar a 3 000 € hay reglas más estrictas |
+| Sociedad anónima | 60 000 €, un 25 % al crearla |
+De verdad, suma el local, las máquinas, las primeras existencias y **unos meses de gastos** hasta que entren cobros. Eso se calcula en el **plan financiero**.
+? Diferencia entre SA y SL
+# que me conviene mas ser autonomo o sl; autonomo o sociedad limitada; autonomo o sl; diferencia entre autonomo y sociedad limitada; diferencia entre autonomo y sl; diferencia entre empresario individual y sociedad; ventajas e inconvenientes de ser autonomo | formas-juridicas
+| | Autónomo | Sociedad limitada |
+| Deudas | Responde con **todo lo suyo** | Solo con lo que puso en la empresa |
+| Impuesto | IRPF, que sube con lo que ganas | Impuesto de sociedades, un porcentaje fijo |
+| Papeles | Pocos y rápidos | Escritura ante notario y registro |
+| Capital | Ninguno | Desde 1 € |
+En el examen: **poco riesgo y pocas ganancias**, autónomo. **Varios socios, deudas grandes o beneficios altos**, sociedad limitada. Lo que puntúa es justificarlo con los datos del caso.
+# por que las empresas se van a china; por que las empresas se van a otros paises; por que se deslocalizan las empresas; causas de la deslocalizacion; por que las fabricas se van a asia; ventajas e inconvenientes de la deslocalizacion; consecuencias de la deslocalizacion | crecer-investigar entorno-innovacion
+Es la **deslocalización**: llevar la fábrica a otro país.
+- **Por qué**: sueldos más bajos, menos impuestos o normas más blandas, cerca de las materias primas o de clientes nuevos.
+- **Qué pierde el país de origen**: empleo, industria y proveedores.
+- **Qué riesgo corre la empresa**: transporte más largo, peor control de la calidad y mala fama si allí se trabaja en malas condiciones.
+Algunas vuelven, sobre todo tras los atascos de la pandemia: es la **relocalización**.
+# que pasa si una empresa no puede pagar; que pasa si una empresa no puede pagar sus deudas; que pasa si una empresa quiebra; quiebra; que es la quiebra; quiebra tecnica | liquidez
+Hay dos casos.
+- **No tiene dinero ahora, pero sí bienes**: el activo corriente no llega para el pasivo corriente. Fondo de maniobra **negativo**. Se llamaba *suspensión de pagos*.
+- **Debe más de lo que tiene**: patrimonio neto **negativo**. Es la *quiebra*, aunque venda todo no puede pagar.
+Desde 2004 los dos van a **concurso de acreedores**: un juez busca un acuerdo (menos deuda, *quita*, o más plazo, *espera*) y, si no lo hay, se **liquida** la empresa.
+**Antes de llegar ahí**: pasar deuda a largo plazo, cobrar antes, vender existencias o que los socios pongan dinero.
+# que es un prestamo y un credito; diferencia entre prestamo y credito; prestamo y credito; que diferencia hay entre prestamo y credito; cuenta de credito; que es una cuenta de credito | finanzas
+| | Préstamo | Crédito |
+| Te dan | Todo el dinero de una vez | Un límite, y coges lo que necesitas |
+| Pagas intereses por | Todo | Lo que has usado, y una comisión por lo que no |
+| Sirve para | Comprar una máquina, un local | Cubrir huecos: pagar nóminas antes de cobrar |
+| Devuelves | En cuotas fijadas | Cuando puedes, hasta la fecha final |
+# como se sube la productividad; como se mejora la productividad; como aumentar la productividad; como puede una empresa aumentar su productividad; formas de aumentar la productividad; de que depende la productividad | productividad
+Produciendo lo mismo con menos, o más con lo mismo.
+- **Máquinas y tecnología** mejores.
+- **Formación**: gente que sabe hacerlo.
+- **Organización**: quitar esperas, pasos y movimientos que sobran.
+- **Motivación**: sueldo, horario, buen ambiente.
+- **Menos fallos**: calidad desde el principio.
+Producir más **contratando a más gente** no siempre la sube: hay que mirar a cuánto toca cada persona.
+# diferencia entre lider y jefe; que diferencia hay entre un lider y un jefe; lider y jefe; que es un lider; liderazgo autoritario democratico y laissez faire; liderazgo autocratico; liderazgo democratico | motivacion direccion-organizacion
+Al **jefe** se le obedece por su cargo. Al **líder** se le sigue porque convence. Lo mejor es que sean la misma persona.
+| Estilo | Quién decide | Va bien | Problema |
+| **Autoritario** | Uno solo | En urgencias | Desanima; nadie propone |
+| **Democrático** | Pregunta y decide con el equipo | Casi siempre | Es más lento |
+| ***Laissez-faire*** | El equipo, él apenas interviene | Con gente experta | Puede faltar rumbo |
+# que es la teoria x y la teoria y; teoria x y teoria y; teoria x y; teoria x e y de mcgregor; mcgregor; teoria de mcgregor; teoria x; teoria y | motivacion
+Son de **Douglas McGregor** (1960): dos maneras de ver a quien trabaja.
+| | Teoría X | Teoría Y |
+| La gente | Es vaga y evita el trabajo | Trabaja a gusto si le importa lo que hace |
+| Le mueve | El dinero y el miedo | Aprender, que confíen en ella |
+| Se dirige con | Control y castigos | Confianza y responsabilidad |
+La trampa: si tratas a alguien como en la X, acaba portándose así.
+# que es la huelga; que es una huelga; huelga; derecho a la huelga; que es el cierre patronal; cierre patronal; huelga y cierre patronal | contratar
+Dejar de trabajar **todos a la vez** para presionar. Es un **derecho fundamental**, artículo 28 de la Constitución. Mientras dura, el contrato se suspende: no se cobra, pero no te pueden despedir por ello. En sanidad o transporte se fijan **servicios mínimos**.
+Lo que puede hacer la empresa es el **cierre patronal**, solo si hay peligro para las personas o los bienes.
 # que pasa si suben los tipos de interes; que pasa si bajan los tipos de interes; que pasa cuando suben los tipos de interes; que pasa cuando bajan los tipos de interes; por que suben los tipos de interes; para que se suben los tipos de interes; efectos de subir los tipos de interes; subida de los tipos de interes; bajada de los tipos de interes; politica monetaria | entorno-innovacion
 Los fija el banco central: en la zona euro, el BCE. Los bancos los trasladan a sus préstamos.
 | | Si **suben** | Si **bajan** |
@@ -6576,7 +6949,7 @@ Producir **sin desperdicio**: quitar todo lo que cuesta dinero y no aporta nada 
 - **Kanban**: tarjetas que avisan de qué hay que reponer.
 - **Calidad en cada paso**: si algo sale mal, se para y se arregla.
 ? qué es el just in time ; qué es la productividad
-# diferencia entre financiacion propia y ajena; diferencia entre fuentes de financiacion propias y ajenas; fuentes de financiacion propias y ajenas; diferencia entre financiacion interna y externa; clasificacion de las fuentes de financiacion | finanzas
+# diferencia entre financiacion propia y ajena; diferencia entre fuentes de financiacion propias y ajenas; fuentes de financiacion propias y ajenas; diferencia entre financiacion interna y externa; clasificacion de las fuentes de financiacion; como se financia una empresa; de donde saca el dinero una empresa; financiacion a corto y largo plazo; fuentes de financiacion de una empresa | finanzas
 | | Propia | Ajena |
 | ¿Se devuelve? | No | Sí, con intereses casi siempre |
 | De los socios | Capital y ampliaciones | |
@@ -6879,7 +7252,7 @@ En las dos, los socios responden solo con lo que han puesto.
 # ventajas de ser autonomo; ventajas e inconvenientes del empresario individual; ventajas y desventajas de ser autonomo; ventajas del empresario individual | formas-juridicas
 - **A favor**: decides tú, pocos trámites, sin capital mínimo.
 - **En contra**: respondes de las deudas **con todo lo tuyo**, te cuesta más conseguir dinero y, si ganas mucho, el IRPF puede ser mayor que el impuesto de sociedades.
-# cuando es rentable una inversion; como se decide una inversion; como se elige una inversion; como se si una inversion es rentable; criterios para elegir una inversion | inversion
+# cuando es rentable una inversion; como se decide una inversion; como se elige una inversion; como se si una inversion es rentable; criterios para elegir una inversion; como se si una inversion es buena; que inversion elijo; como saber si una inversion es rentable; diferencia entre van tir y payback; van tir y payback | inversion
 - **VAN** mayor que 0: gana más de lo que pides. Entre varias, la de mayor VAN.
 - **TIR** mayor que el tipo de interés: conviene.
 - **Payback**: la que se recupera antes. No mira lo que pasa después ni, en su versión simple, el valor del dinero en el tiempo.
@@ -10310,7 +10683,7 @@ De frente, y como guía, porque cada cara se sale un poco:
 Primero sitúa y después detalla: un ojo perfecto mal puesto estropea el parecido.
 ? Proporciones del cuerpo humano ; Qué es el encaje en dibujo
 # como se sombrea una esfera; sombrear una esfera; partes de la sombra en una esfera; como dar volumen a una esfera; luces y sombras de una esfera; como se sombrea | luz-color
-De la zona más clara a la más oscura:
+Las zonas de luz y de sombra:
 1. **Brillo**: el punto donde se refleja la luz hacia ti. Deja el papel en blanco.
 2. **Luz** y **medio tono**: se oscurece poco a poco, siguiendo la curva.
 3. **Sombra propia**: la parte más oscura de la esfera. No está en el borde, sino un poco antes.
@@ -10396,7 +10769,7 @@ La imagen sale siempre **al revés** que en la plancha.
 | Óleo | Aceite de linaza | Trementina | Días o meses |
 | Acrílico | Resina plástica | Agua | Minutos |
 | Acuarela | Goma arábiga | Agua | Minutos |
-| Gouache | Goma arábiga, y una carga blanca que lo hace opaco | Agua | Minutos |
+| Gouache | Goma arábiga; lleva además una carga blanca, que lo hace opaco | Agua | Minutos |
 | Temple | Yema de huevo | Agua | Enseguida |
 - **Óleo**: brillante, y da tiempo a fundir colores.
 - **Acrílico**: tapa bien y se corrige por encima.
@@ -10415,7 +10788,7 @@ La imagen sale siempre **al revés** que en la plancha.
 | Temple | Huevo | Agua | Rápido |
 | Óleo | Aceite de linaza | Trementina | Días |
 | Acrílico | Resina | Agua | Minutos |
-| Encáustica | Cera caliente | Calor | Al enfriarse |
+| Encáustica | Cera | Nada: se funde con calor | Al enfriarse |
 | Fresco | La cal del muro | Agua | En horas |
 @ cs
 # tipos de muestreo; clases de muestreo; muestreo aleatorio simple; muestreo sistematico; muestreo estratificado; muestreo por conglomerados; diferencia entre estratos y conglomerados | muestreo
@@ -10433,7 +10806,7 @@ No son al azar el de conveniencia, a quien tienes a mano, ni el de voluntarios: 
 3. Escribe la **función objetivo**: lo que se quiere máximo o mínimo.
 4. **Dibuja** cada recta y mira qué lado vale probando un punto, como el (0,0).
 5. Saca los **vértices** de la región resolviendo los sistemas de dos rectas.
-6. **Evalúa** la función en cada vértice y elige. Si la región no está cerrada, comprueba antes que la función no crezca sin parar dentro de ella.
+6. **Evalúa** la función en cada vértice y elige. Si la región no está acotada, comprueba antes que la función no crezca sin parar dentro de ella (o que no baje sin parar, si buscas el mínimo).
 7. **Contesta** con una frase: cuántos de cada y cuánto se gana.
 Si dos vértices seguidos empatan, valen todos los puntos del lado que los une.
 # contraste de hipotesis; que es un contraste de hipotesis; como se hace un contraste de hipotesis; como hacer un contraste de hipotesis; test de hipotesis; hipotesis nula; hipotesis nula y alternativa; errores de tipo i y ii | intervalos
@@ -10531,12 +10904,12 @@ Otras: $A+1=1$ · $A\cdot0=0$ · $A+A=A$ · $A+\overline A=1$ · $A\cdot\overlin
 | Ensayo | Mide | Cómo |
 | Tracción | Resistencia y elasticidad | Estirar una probeta hasta romperla |
 | Brinell, Vickers, Rockwell | Dureza | Clavar una bola o una punta |
-| Charpy | Resiliencia: energía para romper | Un péndulo que golpea |
+| Charpy | Resiliencia: energía para romper, entre la sección | Un péndulo que golpea |
 | Fatiga | Aguante a cargas que se repiten | Doblar o girar miles de veces |
 | Ultrasonidos, rayos X | Grietas, sin romper la pieza | Ondas que la atraviesan |
 # diagrama de traccion; curva de traccion; zonas del diagrama de traccion; limite elastico; modulo de young | materiales
 Tensión, $\sigma=F/S_0$, frente a alargamiento, $\varepsilon=\Delta L/L_0$.
-1. **Zona elástica**: recta; si sueltas, vuelve. $\sigma=E\,\varepsilon$, con $E$, el **módulo de Young**.
+1. **Zona elástica**: si sueltas, vuelve. Casi toda es recta: ahí $\sigma=E\,\varepsilon$, con $E$, el **módulo de Young**.
 2. **Límite elástico**: hasta ahí vuelve.
 3. **Zona plástica**: se queda deformado.
 4. **Resistencia a tracción**: el punto más alto.
@@ -10626,7 +10999,7 @@ No es de lo que más sale en la PAU: mira si tu profesora o tu profesor lo da.
 
 # arduino; que es un arduino; que es arduino; microcontrolador; que es un microcontrolador; placa arduino | automaticos
 Una placa con un **microcontrolador**: un ordenador pequeño en un solo chip. Lee sensores por sus entradas, sigue el programa que le has cargado y mueve motores o enciende luces por sus salidas.
-Es el controlador de un lazo cerrado hecho en casa.
+Puede ser el controlador de un lazo cerrado, si mide el resultado y corrige.
 ? lazo abierto y lazo cerrado ; qué es un sensor
 
 # tipos de corrosion; corrosion de un metal; que es la corrosion; como se evita la corrosion; proteccion contra la corrosion; oxidacion y corrosion | materiales
@@ -10640,7 +11013,7 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 
 @ dibujo
 # como se hace la seccion de una piramide; seccion de una piramide; como hago la seccion de una piramide; como se halla la seccion de una piramide; seccion plana de una piramide; seccion de un prisma; como se hace la seccion de un prisma | secciones
-- Halla dónde corta el plano a **cada arista lateral**. Si el plano es proyectante, los puntos salen directos en una proyección y se llevan a la otra.
+- Halla dónde corta el plano a **cada arista**: las laterales y, si llega, las de la base. Si el plano es proyectante, los puntos salen directos en una proyección y se llevan a la otra.
 - Une los puntos **en el mismo orden** que los vértices de la base.
 - **Comprueba**: cada lado de la sección y su lado de la base se cortan en la traza del plano con la base.
 - Si piden el tamaño real, **abate** el plano.
@@ -10765,7 +11138,7 @@ Es una **recta**, y basta con dos puntos comunes. Con las trazas:
 1. Donde se cortan las dos trazas **verticales** está $v_2$. Baja a la línea de tierra: ahí está $v_1$.
 2. Donde se cortan las dos trazas **horizontales** está $h_1$. Sube a la línea de tierra: ahí está $h_2$.
 3. Une $v_1$ con $h_1$: es la proyección horizontal, $i_1$. Une $v_2$ con $h_2$: es la vertical, $i_2$.
-Si dos trazas no se cortan en el papel, usa un **plano auxiliar** horizontal: corta a los dos en dos horizontales, que se cruzan en un punto de la solución.
+Si dos trazas no se cortan en el papel, usa un **plano auxiliar** horizontal: corta a los dos en dos horizontales, que se cruzan en un punto de la solución. Si las trazas horizontales son paralelas, usa uno frontal.
 ? Intersección de recta y plano en diédrico ; Tipos de rectas en diédrico
 # tipos de triangulos; clases de triangulos; clasificacion de los triangulos; triangulos segun sus lados; triangulos segun sus angulos; puntos notables de un triangulo; baricentro ortocentro incentro y circuncentro; diferencia entre baricentro ortocentro incentro y circuncentro | tangencias
 | Por sus lados | Por sus ángulos |
@@ -10893,7 +11266,7 @@ Con razón $k$, los lados se multiplican por $k$ y las áreas por $k^2$. Si $k$ 
 ? homología ; afinidad
 
 # coeficiente de reduccion; coeficiente de reduccion isometrica; coeficiente isometrico; que es el coeficiente de reduccion y cuanto vale; cuanto vale el coeficiente de reduccion; 0 816; reduccion isometrica | pieza-isometrica
-En isométrica los tres ejes están inclinados igual respecto al papel, y todo se ve más corto: cada medida se multiplica por **0,816**, que es $\sqrt{2/3}$.
+En isométrica los tres ejes están inclinados igual respecto al papel, y todo se ve más corto: cada medida paralela a un eje se multiplica por **0,816**, que es $\sqrt{2/3}$.
 Una arista de 50 mm se dibuja de 40,8 mm.
 Si el enunciado dice «sin coeficiente» o «dibujo isométrico», se llevan las medidas tal cual. **Léelo antes de empezar.**
 En la caballera, el coeficiente solo afecta al eje que se aleja, y lo da el enunciado: 0,5 o 0,7, por ejemplo.
@@ -11188,12 +11561,12 @@ La trampa es *ficar*: en español no hay un solo verbo para eso.
 Dos punts damunt d'una *i* o una *u*. Té dues feines:
 - **Trencar un diftong**: *raïm*, *veïna*, *països*, *diürn*. Les dues vocals van en síl·labes diferents: *ra-ïm*.
 - **Fer sonar la *u*** entre *g* o *q* i *e* o *i*: *aigües*, *pingüí*, *qüestió*.
-**No se'n posa** en els infinitius, els gerundis, els futurs i els condicionals dels verbs en *-ir* (*traduir, traduint, traduiré*), ni en *-isme* i *-ista* (*egoisme*), ni si ja hi va accent (*país*, *suís*).
+**No se'n posa** en els infinitius, els gerundis, els futurs i els condicionals dels verbs en *-ir* (*traduir, traduint, traduiré*), ni en *-isme* i *-ista* (*egoisme*), ni si ja hi va accent (*país*, *suís*). La que fa sonar la *u* sí que es manté: *argüir, argüint*.
 ? Quan s'accentua una paraula ; Per i per a
 # dialectes del catala; dialectos del catalan; varietats del catala; diferencia entre catala oriental i occidental; diferencia entre catalan oriental y occidental | dialectes-societat
 | | Oriental | Occidental |
 | Quins | Rossellonès, central, balear i alguerès | Nord-occidental i valencià |
-| *a* i *e* àtones | Es confonen en la vocal neutra | Es distingeixen |
+| *a* i *e* àtones | Es confonen en la vocal neutra (a l'Alguer, en una *a*) | Es distingeixen |
 | *o* i *u* àtones | Es confonen en *u* (menys a gran part de Mallorca) | Es distingeixen |
 | Jo canto | *canto*, *cant* al balear | *canto*, *cante* al valencià |
 Cap és millor que un altre: són la mateixa llengua.
@@ -11227,7 +11600,7 @@ Cap és millor que un altre: són la mateixa llengua.
 **Planes**: s'accentuen si **no** acaben així. *Telèfon, fàcil, exàmens*. En canvi, *examen* no en porta: acaba en *-en*.
 **Esdrúixoles**: totes. *Música, línia, història*.
 **Obert o tancat**: la *a* sempre és oberta, *à*; la *i* i la *u*, sempre tancades, *í, ú*. La *e* i la *o* depenen de com sonen: *cafè* i *això*, obertes; *més* i *cançó*, tancades.
-Compte: *ia, io, ie* al final compten com a dues síl·labes. Per això *història* és esdrúixola. En *llengua* i *aigua*, en canvi, *ua* és una sola síl·laba, i no porten accent.
+Compte: *ia, io, ie* al final, darrere de consonant, compten com a dues síl·labes. Per això *història* és esdrúixola. Darrere de vocal, no: *no-ia*. En *llengua* i *aigua*, en canvi, *ua* és una sola síl·laba, i no porten accent.
 Si una aguda acaba en diftong, com *estiu* o *espai*, tampoc en porta.
 ? dièresi ; accents diacrítics
 
@@ -11244,14 +11617,14 @@ Quan qui parla s'amaga, hi ha **impersonalitat**: *es diu que*, passives, tercer
 | Septentrional | Nord i Plana de Castelló | *ell cantave*, amb *e* |
 | Central o apitxat | L'Horta, la Ribera Alta i el Camp de Túria | La essa no és mai sonora: *casa* amb essa sorda |
 | Meridional | De la Ribera Baixa a la Marina i l'Alcoià | Harmonia vocàlica: *terra* acaba en *e* oberta |
-| Alacantí | Vinalopó i camp d'Alacant | Cau la *-r* i la *-d-* entre vocals |
+| Alacantí | Vinalopó i Camp d'Alacant | Cau la *-r* i la *-d-* entre vocals |
 # autors valencians; literatura valenciana; literatura en valencia del segle xx; escriptors valencians; autores valencianos | literatura-val fuster-estelles narrativa-teatre
 | Autor | Gènere | Obra |
 | Joan Fuster | Assaig | *Nosaltres, els valencians*; *Diccionari per a ociosos* |
 | Vicent Andrés Estellés | Poesia | *Llibre de meravelles* |
 | Enric Valor | Narrativa | *Rondalles valencianes*; *Sense la terra promesa* |
 | Rodolf Sirera | Teatre | *El verí del teatre* |
-| Carme Riera | Narrativa | *Te deix, amor, la mar com a penyora* |
+| Carme Riera (mallorquina; entra en el temari) | Narrativa | *Te deix, amor, la mar com a penyora* |
 # diglossia i bilinguisme; diferencia entre diglossia i bilinguisme; normalitzacio linguistica; diferencia entre normalitzacio i normativitzacio | diglossia-prejuis societat-val
 - **Bilingüisme**: una persona sap dues llengües.
 - **Diglòssia**: en una societat, una llengua s'usa per a tot allò formal i l'altra queda per a casa.
@@ -11295,7 +11668,7 @@ A gheada e o seseo son trazos propios do galego, non erros.
 | Séculos Escuros | XVI-XVIII | Case nada escrito; literatura popular |
 | Rexurdimento | XIX | Rosalía, Curros, Pondal |
 | Nós e vangardas | 1916-1936 | Castelao, Risco, Otero; Manuel Antonio |
-| Posguerra | 1950 en diante | Celso Emilio, Cunqueiro, Fole, Blanco Amor |
+| Posguerra | 1936-1975; dentro do país, dende 1950 | Celso Emilio, Cunqueiro, Fole, Blanco Amor |
 | Nova Narrativa e hoxe | 1954 en diante | Méndez Ferrín, Queizán, Casares, Rivas |
 # diglosia e bilinguismo; diferencia entre diglosia y bilinguismo en gallego; prexuizos linguisticos; prejuicios linguisticos en gallego; normalizacion linguistica en galicia | diglosia-normalizacion falas-prexuizos
 - **Bilingüismo**: unha persoa fala dúas linguas.
@@ -11510,7 +11883,7 @@ La consagración de la primavera | Ígor Stravinski | 1913 | ballet | musica/sig
 Preludio a la siesta de un fauno | Claude Debussy | 1894 | poema sinfónico | musica/siglo-xx-musica
 Bolero; El bolero | Maurice Ravel | 1928 | ballet | musica/siglo-xx-musica
 Pierrot lunaire | Arnold Schönberg | 1912 | canciones para voz y conjunto | musica/siglo-xx-musica
-El amor brujo | Manuel de Falla | 1915 | ballet | musica/opera-nacionalismos
+El amor brujo | Manuel de Falla | 1915, y como ballet en 1925 | obra con canto y baile, y después ballet | musica/opera-nacionalismos
 El sombrero de tres picos | Manuel de Falla | 1919 | ballet | musica/opera-nacionalismos
 Iberia; Suite Iberia | Isaac Albéniz | 1905-1908 | doce piezas para piano | musica/opera-nacionalismos
 Goyescas | Enrique Granados | 1911 | piezas para piano | musica/opera-nacionalismos
@@ -11519,7 +11892,7 @@ Guernica; El Guernica | Pablo Picasso | 1937 | pintura; está en el Museo Reina 
 Las señoritas de Avignon; Señoritas de Avignon; Las señoritas de Avinyó; Señoritas de Avinyó; Las señoritas de Aviñón | Pablo Picasso | 1907 | pintura; está en el MoMA, Nueva York | arte/vanguardias-clave
 La persistencia de la memoria; Los relojes blandos | Salvador Dalí | 1931 | pintura; está en el MoMA, Nueva York | arte/dada-surrealismo
 Fuente; La fuente; El urinario | Marcel Duchamp | 1917 | *ready-made* | arte/dada-surrealismo
-David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista | El primer desnudo de bulto redondo desde la Antigüedad ; El peso en una pierna y la cadera fuera: *contrapposto* ; Sombrero, botas y nada más ; Pisa la cabeza de Goliat, tan tranquilo
+David de Donatello; El David de Donatello; David | Donatello | hacia 1440 | escultura en bronce; está en el Museo Nacional del Bargello, Florencia | arte/escultura-renacentista | El primer gran desnudo en bronce, de bulto redondo, desde la Antigüedad ; El peso en una pierna y la cadera fuera: *contrapposto* ; Sombrero, botas y nada más ; Pisa la cabeza de Goliat, tan tranquilo
 Moisés; El Moisés | Miguel Ángel | hacia 1513-1515 | escultura; está en San Pietro in Vincoli, Roma | arte/escultura-renacentista | Está sentado, pero a punto de levantarse ; La mirada: es la *terribilità* de Miguel Ángel ; La barba, enredada en los dedos ; Las tablas de la Ley, bajo el brazo ; Los cuernos vienen de una mala traducción de la Biblia ; Se hizo para la tumba de Julio II
 La Piedad; Piedad; La Pietà; Piedad del Vaticano; La Piedad del Vaticano | Miguel Ángel | 1498-1499 | escultura; está en San Pedro del Vaticano | arte/escultura-renacentista
 Capilla Sixtina; La Capilla Sixtina; El juicio final | Miguel Ángel | bóveda, 1508-1512; *Juicio final*, 1536-1541 | frescos; están en el Vaticano | arte/gran-pintura
@@ -11567,7 +11940,7 @@ Catedral vieja de Salamanca; La catedral vieja de Salamanca; Torre del Gallo | r
 Santa Magdalena de Vézelay; La Magdalena de Vézelay; Basílica de Vézelay | románico | hacia 1120-1140 | iglesia; está en Vézelay, Francia | arte/romanico | Arcos fajones de dos colores ; Bóvedas de arista en la nave central ; En el tímpano, Cristo envía a los apóstoles por el mundo
 Catedral de Amiens; La catedral de Amiens | gótico | desde 1220 | catedral; está en Amiens, Francia | arte/gotico | Nave de más de 42 metros de alto ; Pilares finos y mucha ventana ; En la puerta, el «Beau Dieu», un Cristo sereno que recibe
 Saint-Denis; Abadía de Saint-Denis; Basílica de Saint-Denis; La abadía de Saint-Denis | gótico | hacia 1140-1144, la cabecera | iglesia; está junto a París | arte/gotico | Suele ponerse como el comienzo del Gótico ; El abad Suger quiere que la luz lleve a Dios ; Girola con bóvedas de crucería y vidrieras ; Panteón de los reyes de Francia
-Catedral de Milán; La catedral de Milán; Duomo de Milán | gótico | desde 1386 | catedral; está en Milán | arte/gotico | Mármol y más de cien agujas ; Cinco naves ; Se acaba en el siglo XIX
+Catedral de Milán; La catedral de Milán; Duomo de Milán | gótico | desde 1386 | catedral; está en Milán | arte/gotico | Mármol y más de cien agujas ; Cinco naves ; La fachada es del siglo XIX, y se siguió trabajando en el XX
 Catedral de Sevilla; La catedral de Sevilla | gótico | siglo XV y principios del XVI | catedral; está en Sevilla | arte/gotico | Se levanta sobre la mezquita, de la que quedan la Giralda y el Patio de los Naranjos ; Cinco naves en una planta de rectángulo, como la mezquita ; De las iglesias góticas, la de mayor superficie ; Un retablo mayor gigantesco
 Maestà de Duccio; La Maestà de Duccio; La Maestà | Duccio | 1308-1311 | pintura al temple; está en Siena | arte/pintura-gotica | La Virgen, reina en su trono, mucho más grande que los demás ; Oro bizantino, pero caras más dulces ; Siena busca la línea; Giotto, en Florencia, el volumen
 La Anunciación de Simone Martini; Anunciación de Simone Martini | Simone Martini y Lippo Memmi | 1333 | pintura al temple; está en los Uffizi, Florencia | arte/pintura-gotica | Fondo de oro ; La Virgen se encoge en una curva ; Las palabras del ángel salen escritas de su boca
@@ -11623,7 +11996,7 @@ Puerta de Brandeburgo; La puerta de Brandeburgo | Carl Gotthard Langhans | 1788-
 Observatorio Astronómico de Madrid; El Observatorio Astronómico; Observatorio de Madrid | Juan de Villanueva | desde 1790 | edificio científico; está en Madrid | arte/rococo-neoclasicismo | Pórtico corintio y, arriba, un templete redondo de columnas jónicas ; La ciencia con forma de templo: es la Ilustración ; Es del mismo autor que el Museo del Prado
 Las tres gracias de Canova | Antonio Canova | 1813-1817 | escultura en mármol; hay una en el Hermitage y otra en Londres | arte/escultura-xix | Tres cuerpos en un solo abrazo ; Mármol pulido, sin una arruga ; Compáralas con las de Rubens: aquí, calma e ideal
 Napoleón cruzando los Alpes; Napoleón cruza los Alpes | Jacques-Louis David | 1801 | pintura; hay cinco versiones y la primera está cerca de París, en Malmaison | arte/rococo-neoclasicismo | Un héroe sobre un caballo encabritado; en realidad cruzó en mula ; Diagonales y capa al viento ; En la roca, su nombre junto al de Aníbal
-La coronación de Napoleón; La consagración de Napoleón | Jacques-Louis David | 1805-1807 | pintura; está en el Louvre, París | arte/rococo-neoclasicismo | Napoleón corona a Josefina; el papa solo mira ; Casi diez metros de ancho y más de cien retratos ; Propaganda: pintó a su madre, que no estuvo
+La coronación de Napoleón; La consagración de Napoleón | Jacques-Louis David | 1805-1807 | pintura; está en el Louvre, París | arte/rococo-neoclasicismo | Napoleón corona a Josefina; el papa solo bendice ; Casi diez metros de ancho y más de cien retratos ; Propaganda: pintó a su madre, que no estuvo
 El baño turco; El baño turco de Ingres | Jean-Auguste-Dominique Ingres | 1862 | pintura; está en el Louvre, París | arte/rococo-neoclasicismo | Un cuadro redondo lleno de curvas ; Un Oriente imaginado: no viajó allí ; Línea limpia y piel lisa
 El aquelarre; El aquelarre de Goya; El gran cabrón | Francisco de Goya | uno de 1798 y otro de las Pinturas negras, 1820-1823 | pintura; están en Madrid, en el Museo Lázaro Galdiano y en el Prado | arte/goya | Unas brujas alrededor de un macho cabrío ; El primero se burla de la superstición ; El segundo da miedo: caras que ya son máscaras
 La lechera de Burdeos; Lechera de Burdeos | Francisco de Goya | hacia 1827 | pintura; está en el Museo del Prado, Madrid | arte/goya | Pintada en el exilio, casi al final ; Toques sueltos de color: se adelanta al Impresionismo ; Calma después de las Pinturas negras ; Parte de la crítica duda de que sea suya
@@ -11724,7 +12097,7 @@ Catedral de Santiago; La catedral de Santiago; Catedral de Santiago de Compostel
 Panteón de San Isidoro de León; Panteón de San Isidoro; Panteón Real de San Isidoro; Panteón de los Reyes de León | románico | siglo XI; las pinturas, hacia 1100 o algo después | panteón con frescos; está en León | arte/imagen-medieval | Sala baja con bóvedas de arista ; Pantocrátor con los cuatro evangelistas ; El Anuncio a los pastores, con animales muy vivos ; Un calendario con el trabajo del campo de cada mes
 Tímpano de Autun; El tímpano de Autun; Juicio Final de Autun | Gisleberto | hacia 1130 | relieve; está en la catedral de Autun, Francia | arte/imagen-medieval | Cristo enorme dentro de la mandorla ; El tamaño dice quién importa, no quién está cerca ; A un lado, los salvados; al otro, los condenados y el peso de las almas ; Figuras alargadísimas, adaptadas al marco
 Claustro de Silos; El claustro de Silos; Claustro de Santo Domingo de Silos; La duda de santo Tomás | románico | finales del siglo XI y siglo XII | claustro; está en Santo Domingo de Silos, Burgos | arte/imagen-medieval | Columnas dobles con capiteles de animales fantásticos y tallos ; En las esquinas, relieves como *La duda de santo Tomás* ; Cabezas a la misma altura, pies en punta y pliegues de líneas ; Un lugar para pasear y rezar en silencio
-San Vicente de Cardona; Colegiata de San Vicente de Cardona; Colegiata de Cardona | primer románico, con influencia lombarda | hacia 1029-1040 | iglesia; está en Cardona, Barcelona | arte/romanico | Tres naves con bóveda de cañón y arcos fajones ; Cimborrio sobre trompas en el crucero ; Por fuera, arquillos ciegos y bandas verticales ; Cripta debajo del altar
+San Vicente de Cardona; Colegiata de San Vicente de Cardona; Colegiata de Cardona | primer románico, con influencia lombarda | hacia 1029-1040 | iglesia; está en Cardona, Barcelona | arte/romanico | Tres naves: la central con bóveda de cañón y arcos fajones, y las laterales con bóveda de arista ; Cimborrio sobre trompas en el crucero ; Por fuera, arquillos ciegos y bandas verticales ; Cripta debajo del altar
 Catedral de Chartres; La catedral de Chartres | gótico | desde 1194 | catedral; está en Chartres, Francia | arte/gotico | Los arbotantes permiten quitar la tribuna y agrandar las ventanas ; Alzado de tres pisos: arcos, triforio y claristorio ; Conserva gran parte de sus vidrieras del siglo XIII, con su azul ; Pórtico Real, anterior, con estatuas-columna
 Catedral de Reims; La catedral de Reims | gótico | desde 1211 | catedral; está en Reims, Francia | arte/gotico | Allí se coronaba a los reyes de Francia ; Fachada con gran rosetón y galería de reyes ; Esculturas que se separan del muro y hablan entre sí, como las de la *Visitación* ; El ángel de la sonrisa
 =leon | Catedral de León; La catedral de León
@@ -11753,7 +12126,7 @@ El expolio; El expolio de Cristo; El expolio del Greco | El Greco | 1577-1579 | 
 Palacio de Carlos V; El palacio de Carlos V; Palacio de Carlos V en Granada | Pedro Machuca | desde 1527 | palacio; está en la Alhambra, Granada | arte/arquitectura-clave | Cuadrado por fuera y con un patio redondo por dentro ; Columnas dóricas abajo y jónicas arriba ; Clasicismo de Roma cuando aquí aún se hacía plateresco ; Choca a propósito con los palacios nazaríes
 Fachada de la Universidad de Salamanca; La fachada de la Universidad de Salamanca | plateresco, de autoría desconocida | hacia 1530 | fachada; está en Salamanca | arte/arquitectura-clave | Es como un retablo o un tapiz de piedra pegado al muro ; Medallón con los Reyes Católicos y, encima, el escudo de Carlos V ; Grutescos y medallones: adorno de Italia ; La estructura es sencilla; lo rico es la superficie
 El sacrificio de Isaac de Berruguete; El sacrificio de Isaac de Alonso Berruguete | Alonso Berruguete | hacia 1526-1532 | talla policromada; está en el Museo Nacional de Escultura, Valladolid | arte/escultura-renacentista | Cuerpos alargados y en tensión ; La boca abierta y la cabeza hacia atrás: el grito ; Le importa la emoción, no la proporción: Manierismo ; Madera con oro y color, para un retablo
-=juni | Santo Entierro de Juan de Juni; El Santo Entierro | Siete figuras alrededor de Cristo ; Van por parejas, a los dos lados ; Caras y manos, llenas de dolor ; Telas pesadas y madera policromada
+=juni | Santo Entierro de Juan de Juni; El Santo Entierro | Seis figuras alrededor de Cristo ; Van por parejas, a los dos lados ; Caras y manos, llenas de dolor ; Telas pesadas y madera policromada
 Baldaquino de San Pedro; El baldaquino de San Pedro; Baldaquino de San Pedro del Vaticano; Baldaquino de Bernini | Gian Lorenzo Bernini | 1624-1633 | bronce dorado; está en San Pedro del Vaticano | arte/bernini | Cuatro columnas salomónicas de casi 30 m con el remate ; Señala la tumba de san Pedro, bajo la cúpula ; Mezcla arquitectura y escultura: es un escenario ; Las abejas son del escudo del papa Urbano VIII
 Palacio de Versalles; El palacio de Versalles | Louis Le Vau y Jules Hardouin-Mansart | desde 1661 | palacio; está cerca de París | arte/arquitectura-barroca | La casa de Luis XIV: el poder absoluto hecho edificio ; Por fuera, orden y simetría casi clásicos ; Galería de los Espejos, con pinturas de Le Brun ; Jardines de Le Nôtre, con ejes que no se acaban
 La muerte de la Virgen; La muerte de la Virgen de Caravaggio | Caravaggio | hacia 1601-1606 | pintura; está en el Louvre, París | arte/pintura-barroca | Una muerta de verdad, hinchada y descalza ; Quienes la encargaron la rechazaron ; Una luz de lado saca a la gente de la sombra ; Los apóstoles son gente pobre que llora

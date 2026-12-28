@@ -3245,7 +3245,7 @@ semicultismo | dobletes | Palabra que empezó a cambiar y se quedó a medias, ca
 cultismo | dobletes | Palabra que se tomó del latín escrito y casi no ha cambiado: *ocular*, de *ocularis*. La que pasó de boca en boca es la patrimonial: *ojo*, de *oculum*.
 latín vulgar; latín clásico | evolucion-latin | **Clásico**: el de los libros de Cicerón y Virgilio. **Vulgar**: el que hablaba la gente: fue perdiendo los casos y usando más preposiciones. De este salen las lenguas románicas.
 lenguas románicas; lenguas romances | evolucion-latin | Las que vienen del latín: castellano, catalán, gallego, portugués, francés, italiano, occitano, sardo y rumano, entre otras.
-vocalización; palatalización | grupos-latinos | **Yod**: una *i* breve que se pega a la consonante y la cambia (*filium*, «hijo»). **Vocalización**: una consonante se hace vocal (*alterum*, «otro»). **Palatalización**: pasa a decirse con el paladar (*annum*, «año»).
+vocalización; palatalización | grupos-latinos | **Yod**: una *i* que no forma sílaba, como la de «hielo»; se pega a la consonante y la cambia (*filium*, «hijo»). **Vocalización**: una consonante se hace vocal (*alterum*, «otro»). **Palatalización**: pasa a decirse con el paladar (*annum*, «año»).
 yod | grupos-latinos | Una *i* que sonaba como la de «hielo», pegada a la consonante, a la que cambia: *filium*, «hijo»; *vineam*, «viña»; *rationem*, «razón».
 prótesis; metátesis; asimilación | evolucion-latin | **Prótesis**: se añade un sonido delante (*scala*, «escala»). **Apócope**: se pierde el final (*panem*, «pan»). **Metátesis**: dos sonidos se cambian el sitio (*parabola*, «palabra»). **Asimilación**: uno se iguala al de al lado (*ipse* da *esse*, «ese»).
 apócope | evolucion-latin | Perder un sonido al **final**: *panem*, «pan»; *bonum*, «buen» delante de un nombre.
@@ -3262,7 +3262,7 @@ pronombre relativo latino; qui quae quod; pronombre demostrativo latino; is ea i
 iste | adjetivos-latinos | Demostrativo de segunda persona, «ese». A veces, con desprecio.
 idem | adjetivos-latinos | *Idem, eadem, idem*: «el mismo», el de antes: *eodem die*, el mismo día.
 ipse | adjetivos-latinos | *Ipse, ipsa, ipsum*: «él mismo, en persona». Da énfasis: *Caesar ipse venit*, vino César en persona. De él sale «ese».
-tema de presente; tema de perfecto; enunciado de un verbo; enunciado del verbo; verbo sum | temas-latinos | Enunciado: *amo, amas, amare, amavi, amatum*. Del **presente** (*ama-*) salen presente, imperfecto y futuro. Del **perfecto** (*amav-*), los perfectos. Del **supino** (*amat-*), el participio. *Sum, es, esse, fui*, ser o estar.
+tema de presente; tema de perfecto; enunciado de un verbo; enunciado del verbo; verbo sum | temas-latinos | Enunciado: *amo, amas, amare, amavi, amatum*. Del **presente** (*ama-*) salen presente, imperfecto y futuro. Del **perfecto** (*amav-*), los perfectos. Del **supino** (*amat-*), el participio de perfecto, *amatus*, y el de futuro, *amaturus*. *Sum, es, esse, fui*, ser o estar.
 formas nominales; formas no personales del verbo latino | temas-latinos | Las del verbo que no llevan persona: **infinitivo** (*amare*), **participio** (*amans, amatus, amaturus*), **gerundio** (*amandi*), **gerundivo** (*amandus*) y **supino** (*amatum*). Hacen de nombre o de adjetivo.
 participio de presente; participio latino; participio concertado | infinitivo-participio | **De presente**, activo: *amans, amantis*, «que ama». **De perfecto**, pasivo: *amatus*, «amado». **De futuro**, activo: *amaturus*, «que va a amar». Concuerda con su nombre y se traduce con «que» o «cuando».
 participio de perfecto | infinitivo-participio | *Amatus, -a, -um*, «amado»: pasivo y de algo ya hecho. Se declina como *bonus* y concuerda con un nombre: *urbs capta*, «la ciudad tomada».
@@ -3430,7 +3430,7 @@ Sócrates | legado-griego | Filósofo ateniense (hacia 470-399 a. C.). Preguntab
 Aristóteles | legado-griego | Filósofo de Estagira (384-322 a. C.), alumno de Platón y maestro de Alejandro Magno. Fundó el Liceo y escribió de todo: lógica, ética, política, animales y teatro.
 filósofos griegos | legado-griego | **Sócrates** preguntaba y no escribió nada; **Platón**, su alumno, escribió diálogos y fundó la Academia; **Aristóteles**, alumno de Platón, fundó el Liceo. Los tres, en Atenas, siglos V y IV a. C.
 Platón | legado-griego | Filósofo ateniense (427-347 a. C.), alumno de Sócrates. Escribió **diálogos** en los que habla su maestro, *Apología*, *Banquete*, *República*, y fundó la Academia.
-tragedia | teatro-griego | Teatro serio en verso, sobre un mito que el público ya conocía. El héroe comete un error y cae. Los tres grandes: Esquilo, Sófocles y Eurípides.
+tragedia | teatro-griego | Teatro serio en verso, casi siempre sobre un mito que el público ya conocía. El héroe comete un error y cae. Los tres grandes: Esquilo, Sófocles y Eurípides.
 comedia | comedia-griega | Teatro para reír, con final feliz y gente corriente. La antigua, la de Aristófanes, se burla de políticos reales; la nueva, la de Menandro, cuenta líos de familia.
 acento agudo; acento grave; iota suscrita; espíritus y acentos | alfabeto-declinaciones | **Agudo** (ά): en una de las tres últimas sílabas. **Grave** (ὰ): el agudo de la última, si sigue otra palabra. **Circunflejo** (ᾶ): sobre vocal larga. **Iota suscrita** (ᾳ): la que va debajo; no suena.
 acento circunflejo | alfabeto-declinaciones | El que lleva una vocal larga o un diptongo, ᾶ, en una de las dos últimas sílabas.
@@ -3447,7 +3447,7 @@ oración completiva griega; completivas; oración de infinitivo griega | subordi
 ὅτι | subordinadas-griegas | Detrás de un verbo de decir o saber, «que»: λέγει ὅτι νικᾷ, «dice que vence». En otros sitios, «porque».
 partículas μέν y δέ; men de; partículas griegas | particulas-griegas | **μέν… δέ**: «por un lado… por otro»; muchas veces basta con «y» o «pero». **γάρ**: pues. **οὖν**: así que. **ἄν**: posibilidad o irrealidad. Casi todas van en segundo lugar.
 partícula ἄν | particulas-griegas | Con optativo o con tiempos de pasado, da idea de posibilidad o de algo irreal: ἔλυσα ἄν, «habría desatado». Con subjuntivo, detrás de un relativo o una conjunción, da idea de «siempre que».
-Ilíada; Héctor; Patroclo; cólera de Aquiles; Príamo | literatura-griega | Poema de **Homero**, del siglo VIII a. C. Unas semanas del décimo año de Troya: Agamenón ofende a **Aquiles**, que deja de luchar; muere **Patroclo**; Aquiles vuelve y mata a **Héctor**. Acaba cuando Príamo recupera el cuerpo de su hijo.
+Ilíada; Héctor; Patroclo; cólera de Aquiles; Príamo | literatura-griega | Poema de **Homero**, del siglo VIII a. C. Unas semanas del décimo año de Troya: Agamenón ofende a **Aquiles**, que deja de luchar; muere **Patroclo**; Aquiles vuelve y mata a **Héctor**. Príamo recupera el cuerpo de su hijo, y el poema acaba con el funeral.
 Odisea; Nausícaa | odisea-lirica | El regreso de **Ulises** a Ítaca tras Troya. **Telémaco** lo busca; Calipso, los feacios, el cíclope Polifemo, Circe y las sirenas; y la vuelta, disfrazado de mendigo, para echar a los pretendientes de **Penélope**.
 Calipso | odisea-lirica | La ninfa que retiene a **Odiseo** siete años en su isla. Le ofrece ser inmortal si se queda, y él prefiere volver a casa. Zeus le manda que lo deje ir.
 Telémaco | odisea-lirica | El hijo de Ulises y Penélope. Los primeros cantos de la *Odisea* cuentan cómo sale a buscar a su padre.
@@ -3470,9 +3470,9 @@ sociedad de Esparta | grecia | **Metecos**: extranjeros libres de Atenas. **Efeb
 efebo | grecia | Joven ateniense de 18 a 20 años que hacía la instrucción militar.
 efebía | grecia | El servicio de los jóvenes atenienses de 18 a 20 años: instrucción militar y guardia en las fronteras. Al acabar, eran ciudadanos del todo.
 educación en Grecia | grecia | En Atenas, los niños aprendían a leer, música y gimnasia; las niñas, en casa. En Esparta, el Estado se los llevaba a los siete años para hacerlos soldados.
-dioses olímpicos; dioses griegos | mitos-griegos | **Zeus**, el rayo; **Hera**, el matrimonio; **Poseidón**, el mar; **Hades**, los muertos; **Deméter**, el trigo; **Hestia**, el hogar; **Atenea**, la inteligencia; **Apolo**, la luz y la música; **Ártemis**, la caza; **Ares**, la guerra; **Afrodita**, el amor; **Hefesto**, la fragua; **Hermes**, los caminos.
+dioses olímpicos; dioses griegos | mitos-griegos | **Zeus**, el rayo; **Hera**, el matrimonio; **Poseidón**, el mar; **Deméter**, el trigo; **Hestia**, el hogar; **Atenea**, la inteligencia; **Apolo**, la luz y la música; **Ártemis**, la caza; **Ares**, la guerra; **Afrodita**, el amor; **Hefesto**, la fragua; **Hermes**, los caminos. **Hades**, el de los muertos, es hermano de Zeus, pero no vive en el Olimpo.
 Hestia | mitos-griegos | La diosa del **hogar** y del fuego de la casa. La Vesta de los romanos.
-Jasón; argonautas; vellocino de oro; héroes griegos | mitos-griegos | **Jasón**: con los argonautas, a por el vellocino de oro, ayudado por Medea. **Perseo**: corta la cabeza de Medusa. **Teseo**: mata al Minotauro con el hilo de Ariadna.
+Jasón; argonautas; vellocino de oro; héroes griegos | mitos-griegos | **Jasón**: con los argonautas, a por el vellocino de oro, ayudado por Medea. **Perseo**: corta la cabeza de Medusa. **Teseo**: mata al Minotauro y sale del laberinto con el hilo de Ariadna.
 panateneas | legado-griego | La gran fiesta de **Atenea**, con procesión hasta la Acrópolis. Es la del friso del Partenón.
 misterios de Eleusis | legado-griego | Ritos secretos en honor de **Deméter** y Perséfone, cerca de Atenas. Prometían una vida mejor tras la muerte.
 juegos panhelénicos | legado-griego | Los que reunían a todos los griegos: Olimpia, Delfos, Nemea y el Istmo de Corinto.
@@ -3485,7 +3485,7 @@ jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En �
 Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
 Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
-biomasa | ecosistemas | La materia que forma los seres vivos de un nivel o de un ecosistema, en masa por superficie. Baja de un nivel a otro de la cadena. Como **fuente de energía**: quemar leña, restos agrícolas o biogás.
+biomasa | ecosistemas | La materia que forma los seres vivos de un nivel o de un ecosistema, en masa por superficie. Casi siempre baja de un nivel a otro de la cadena. Como **fuente de energía**: quemar leña, restos agrícolas o biogás.
 producción primaria; producción primaria neta | ecosistemas | La materia que fabrican las plantas en un tiempo. La **bruta** es toda; la **neta**, lo que queda después de lo que gastan ellas al respirar.
 hidrosfera | relieve-suelo | Toda el agua del planeta: océanos, hielo, aguas subterráneas, ríos y lagos. Cerca del 97 % es salada.
 atmósfera | relieve-suelo | La capa de gases que rodea la Tierra. Filtra los rayos ultravioleta y guarda calor. Abajo, la **troposfera**, donde pasa el tiempo que hace; encima, la **estratosfera**, con el ozono.
@@ -3496,7 +3496,7 @@ sucesión ecológica; sucesión primaria; sucesión secundaria | ecosistemas | C
 teoría cinética; teoría cinética de la materia; teoría cinética de los gases; teoría cinético-molecular | calor | La materia está hecha de partículas que no paran de moverse. Cuanto más deprisa van, mayor es la **temperatura**. En un sólido vibran en su sitio; en un líquido resbalan unas sobre otras; en un gas van sueltas, y sus choques con las paredes son la **presión**.
 potencia | energia-trabajo | La energía que se da o se gasta en cada segundo: $P=\dfrac{W}{t}$. Se mide en vatios. Una bombilla de 10 W gasta 10 julios cada segundo.
 materia | materia-reacciones | Todo lo que tiene masa y ocupa un sitio. Está hecha de átomos, y puede ser sólida, líquida o gas.
-molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que forman la parte más pequeña de una sustancia: dos de hidrógeno y uno de oxígeno, una de agua.
+molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que van juntos como una sola pieza: dos de hidrógeno y uno de oxígeno, una de agua.
 átomo | materia-reacciones | La parte más pequeña de un elemento. Tiene un núcleo con protones y neutrones, y electrones alrededor. Está casi vacío: si el núcleo fuera una canica, los electrones estarían a cientos de metros.
 electrón; electrones | materia-reacciones | La partícula de carga negativa que rodea el núcleo del átomo. Los de la última capa son los que hacen los enlaces y la corriente eléctrica.
 protón; protones | materia-reacciones | La partícula de carga positiva del núcleo. Cuántos hay dice qué elemento es: uno, hidrógeno; seis, carbono.
@@ -3538,7 +3538,7 @@ biodiversidad; pérdida de biodiversidad | clima-riesgos | La variedad de la vid
 biotecnología | gen-insulina | Usar seres vivos, o partes de ellos, para hacer cosas útiles: pan y queso desde hace milenios; insulina, vacunas o plantas resistentes, hoy, cambiando sus genes.
 insulina | gen-insulina | La hormona del páncreas que hace que las células tomen la glucosa de la sangre. En la diabetes falta o no hace efecto. Desde los años ochenta la fabrican bacterias a las que se ha puesto el gen humano.
 ADN; ácido desoxirribonucleico | biologia-general | La molécula que guarda las instrucciones de un ser vivo: dos cadenas enrolladas en doble hélice, con cuatro letras, A, T, C y G. A va con T, y C con G.
-gen; cromosoma; genoma; proyecto genoma humano | gen-insulina | **Gen**: un trozo de ADN con las instrucciones de una proteína. **Cromosoma**: ADN empaquetado; tenemos 46. **Genoma**: todo el ADN de una especie. El **Proyecto Genoma Humano** lo leyó casi entero en 2003.
+gen; cromosoma; genoma; proyecto genoma humano | gen-insulina | **Gen**: un trozo de ADN con las instrucciones de una proteína o de un ARN. **Cromosoma**: ADN empaquetado; tenemos 46. **Genoma**: todo el ADN de una especie. El **Proyecto Genoma Humano** lo leyó casi entero en 2003.
 CRISPR; edición genética; edición genética CRISPR | gen-insulina | Unas «tijeras» que cortan el ADN justo donde se les dice, para quitar o cambiar un gen. Viene de una defensa de las bacterias, que descubrió Francis Mojica en Alicante. Emmanuelle Charpentier y Jennifer Doudna ganaron el Nobel de Química en 2020.
 transgénico; organismo transgénico | gen-insulina | Un ser vivo al que se le ha metido un gen de otra especie, como la bacteria que fabrica insulina humana o el maíz que resiste a un insecto.
 célula madre; células madre | biologia-general | La que aún no se ha especializado y puede convertirse en otras. Las del embrión pueden dar cualquier tejido; las de adulto, como las de la médula ósea, solo algunos.
@@ -3557,7 +3557,7 @@ Vía Láctea | universo-tierra | La galaxia en la que estamos: un disco en espir
 estrella | universo-tierra | Una bola enorme de gas que da luz propia, porque en su centro el hidrógeno se fusiona en helio. El Sol es una, mediana. Los planetas no dan luz: reflejan la suya.
 planeta | universo-tierra | Cuerpo que gira alrededor de una estrella y no da luz propia. Alrededor del Sol giran ocho: Mercurio, Venus, la Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Plutón es un planeta enano desde 2006.
 exoplaneta; exoplanetas; planeta extrasolar | universo-tierra | Un planeta que gira alrededor de una estrella que no es el Sol. Casi nunca se ven: se detectan porque tapan un poco la luz de su estrella al pasar por delante o porque la hacen oscilar. El primero en una estrella como el Sol se anunció en 1995.
-superbacteria; superbacterias; bacteria multirresistente | evolucion-salud | Bacteria que resiste a casi todos los antibióticos. Aparecen por selección natural: si se usan mal o sin necesidad, sobreviven las resistentes y son las que se multiplican.
+superbacteria; superbacterias; bacteria multirresistente | evolucion-salud | Bacteria que resiste a varias familias de antibióticos y cuesta mucho tratar. Aparecen por selección natural: si se usan mal o sin necesidad, sobreviven las resistentes y son las que se multiplican.
 disolución; disoluciones; soluto; disolvente | materia-reacciones | Mezcla en la que no se distinguen las sustancias. El **disolvente** es lo que más hay, como el agua; el **soluto**, lo que se disuelve, como la sal. La **concentración** dice cuánto soluto hay.
 nutrición; función de nutrición | biologia-general | Todo lo que hace un ser vivo para tomar materia y energía. **Autótrofa**: fabrica su alimento, como las plantas. **Heterótrofa**: lo toma de otros. En una persona trabajan cuatro aparatos: digestivo, respiratorio, circulatorio y excretor.
 planetas del sistema solar; planetas | universo-tierra | Del Sol hacia fuera: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Los cuatro primeros son de roca; los demás, gigantes de gas o hielo. Plutón es un planeta enano desde 2006.
@@ -3614,7 +3614,7 @@ logaritmo | funciones | El exponente al que hay que elevar la base para llegar a
 vector | vectores | Una flecha con longitud, dirección y sentido. En el espacio se escribe con tres números, los que hay que avanzar en cada eje: $\vec v=(v_1,v_2,v_3)$.
 límite; límite de una función; límite en un punto | limites | El valor al que se acerca la función cuando x se acerca a un punto, aunque justo en ese punto no exista. Hay límite si por la izquierda y por la derecha sale lo mismo.
 matriz inversa | inversa | La que multiplicada por A da la identidad. Existe solo si el determinante no es cero.
-rango; rango de una matriz | rango | Cuántas filas aportan algo nuevo, es decir, no salen de combinar otras.
+rango; rango de una matriz | rango | Cuántas filas aportan algo nuevo: el mayor número de filas **linealmente independientes**, que no salen unas de otras. Con las columnas da lo mismo.
 determinante | determinantes | Número que se calcula con una matriz cuadrada. Si es cero, no tiene inversa y sus filas dependen unas de otras.
 teorema de Rouché; teorema de Rouché-Frobenius; Rouché-Frobenius | discusion | Un sistema tiene solución si el rango de A y el de la ampliada son iguales. Y es única si coinciden con el número de incógnitas.
 regla de Cramer; Cramer | sistemas | Resolver un sistema con determinantes: cada incógnita es el determinante con su columna cambiada, entre el de A.
@@ -3629,11 +3629,11 @@ seno; coseno; seno y coseno | derivadas | En un triángulo rectángulo, el **sen
 número complejo; números complejos; número imaginario; números imaginarios | funciones | El que lleva $i$, la raíz cuadrada de −1: por ejemplo, $3+2i$. Se da en 1.º de Bachillerato y no entra en el examen de 2.º: si sale la raíz de un negativo, se dice que no hay solución real.
 número real; números reales; número irracional; número racional | funciones | **Real**: cualquiera que tenga sitio en la recta. **Racional**: el que se puede escribir como fracción de enteros, como $\frac34$ o $-2$. **Irracional**: el que no, como $\sqrt2$ o $\pi$, con infinitos decimales que no se repiten.
 derivada | derivadas | La pendiente de la recta tangente en un punto. Dice a qué ritmo cambia la función.
-regla de la cadena | derivadas | Para derivar una función dentro de otra: la de fuera, sin tocar lo de dentro, por la derivada de dentro.
-regla de L'Hôpital; L'Hôpital; L'Hopital | limites | Si un límite da 0/0 o ∞/∞, se pueden derivar por separado numerador y denominador.
+regla de la cadena | derivadas | Para derivar una función dentro de otra: se deriva la de fuera, sin tocar lo de dentro, y se multiplica por la derivada de lo de dentro: $\big(f(g(x))\big)'=f'(g(x))\cdot g'(x)$.
+regla de L'Hôpital; L'Hôpital; L'Hopital | limites | Si un límite da 0/0 o ∞/∞, se derivan por separado numerador y denominador, y el límite nuevo, si existe, es el mismo.
 teorema de Bolzano; Bolzano | teoremas | Si una función continua cambia de signo en un intervalo, en algún punto de dentro vale cero.
 teorema de Rolle | teoremas | Si es continua y derivable y vale lo mismo en los dos extremos, en algún punto de dentro la derivada es cero.
-teorema del valor medio | teoremas | En algún punto de dentro, la tangente es paralela a la recta que une los extremos.
+teorema del valor medio | teoremas | Si la función es continua en $[a,b]$ y derivable dentro, en algún punto la tangente es paralela a la recta que une los extremos.
 punto de inflexión | curvatura | Donde la curva cambia de cóncava a convexa o al revés. Allí la segunda derivada cambia de signo.
 punto crítico | monotonia | Punto donde la derivada vale cero o no existe. Es el único sitio en el que puede haber un máximo o un mínimo dentro de un intervalo.
 máximo relativo; máximos relativos | monotonia | Punto en el que la función vale más que en los de alrededor: pasa de crecer a decrecer. Si $f'(a)=0$ y $f''(a)\lt0$, en $a$ hay un máximo.
@@ -3643,7 +3643,7 @@ integración por partes | tecnicas-integracion | $\int u\,dv=uv-\int v\,du$. Va 
 regla de Barrow; Barrow | definida | La integral entre *a* y *b* es la primitiva en *b* menos la primitiva en *a*.
 volumen de revolución; cuerpo de revolución | definida | El que sale al girar una curva alrededor del eje $x$: $V=\pi\int_a^b f(x)^2\,dx$. No entra en todas las comunidades.
 teorema de los valores intermedios; valores intermedios | teoremas | Si una función es continua en $[a,b]$, toma todos los valores que hay entre $f(a)$ y $f(b)$. También se llama teorema de Darboux. Bolzano es el caso en que ese valor es 0.
-teorema fundamental del cálculo | definida | La derivada de $\int_a^x f(t)\,dt$ es $f(x)$: integrar y derivar son operaciones contrarias.
+teorema fundamental del cálculo | definida | Si $f$ es continua, la derivada de $\int_a^x f(t)\,dt$ es $f(x)$: integrar y derivar son operaciones contrarias.
 probabilidad condicionada | condicionada | La de A sabiendo que ha pasado B: $P(A|B)=\frac{P(A\cap B)}{P(B)}$.
 sucesos independientes | sucesos | Independientes: que pase uno no cambia la probabilidad del otro. Incompatibles: no pueden pasar a la vez.
 sucesos incompatibles | sucesos | Los que no pueden pasar a la vez: $A\cap B=\emptyset$. Entonces $P(A\cup B)=P(A)+P(B)$. No es lo mismo que independientes.
@@ -3652,9 +3652,9 @@ teorema de Bayes; Bayes | bayes | Ir hacia atrás: sabiendo lo que ha pasado, qu
 distribución binomial; binomial | binomial | Cuenta los éxitos en *n* pruebas iguales e independientes con probabilidad *p*. Media $np$.
 distribución normal; campana de Gauss | normal | La campana simétrica alrededor de la media. Entre la media y una desviación a cada lado cae el 68 %.
 tipificar | normal | Restar la media y dividir entre la desviación, para poder usar la tabla: $Z=\frac{X-\mu}{\sigma}$.
-dominio; dominio de una función | continuidad | **Dominio**: los $x$ para los que hay función. Quita los que anulan un denominador, los que dejan negativo una raíz par y los que dan cero o menos en un logaritmo. **Recorrido**: los valores de $y$ que salen.
+dominio; dominio de una función | continuidad | **Dominio**: los $x$ para los que hay función. Quita los que anulan un denominador, los que dejan un número negativo dentro de una raíz par y los que dan cero o menos en un logaritmo. **Recorrido**: los valores de $y$ que salen.
 imagen de una función; recorrido | continuidad | Todos los valores que la función llega a tomar. En $x^2$, los números de 0 en adelante.
-recta tangente; recta normal; pendiente; ecuación de la recta tangente | derivadas | **Tangente** en $x=a$: $y-f(a)=f'(a)(x-a)$. **Normal**, la perpendicular: pendiente $-\dfrac{1}{f'(a)}$.
+recta tangente; recta normal; pendiente; ecuación de la recta tangente | derivadas | **Tangente** en $x=a$: $y-f(a)=f'(a)(x-a)$. **Normal**, la perpendicular: pendiente $-\dfrac{1}{f'(a)}$; si $f'(a)=0$, es la vertical $x=a$.
 máximo; mínimo; extremo relativo | monotonia | Donde $f'=0$ y cambia de signo: de más a menos, **máximo**; de menos a más, **mínimo**.
 monotonía; crecimiento y decrecimiento | monotonia | Dónde sube y dónde baja una función. Con $f'>0$ crece; con $f'<0$ decrece. Se deriva, se iguala a 0 y se mira el signo en cada tramo.
 curvatura; concavidad; convexidad | curvatura | Hacia dónde se dobla la gráfica. Con $f''>0$ tiene forma de **U**; con $f''<0$, de **colina**. Donde cambia hay un punto de inflexión. A cuál se llama cóncava depende del libro: di la forma y no te equivocas.
@@ -3681,12 +3681,12 @@ sistema incompatible | sistemas | El que **no tiene** solución: el rango de $A$
 sistema compatible indeterminado | sistemas | El que tiene **infinitas** soluciones: el rango de $A$ y el de $A^*$ coinciden y son menores que el número de incógnitas. Se da con uno o más parámetros.
 sistema de ecuaciones; sistema | sistemas | Varias ecuaciones que se tienen que cumplir a la vez. Puede tener una solución, infinitas o ninguna.
 combinación lineal; dependencia lineal; independencia lineal; base; vectores linealmente dependientes | vectores | **Combinación lineal**: sumar vectores multiplicados por números. Son **dependientes** si uno sale de los otros; en el espacio, tres lo son si su determinante es cero. **Base**: tres independientes, con los que se escribe cualquiera.
-vector director | rectas | El que da la dirección de una recta. Con dos puntos, $\vec v=\overrightarrow{AB}$. Vale cualquier múltiplo suyo: $(1,2,3)$ y $(2,4,6)$ dan la misma recta.
+vector director | rectas | El que da la dirección de una recta. Con dos puntos, $\vec v=\overrightarrow{AB}$. Vale cualquier múltiplo suyo que no sea cero: $(1,2,3)$ y $(2,4,6)$ dan la misma dirección.
 módulo de un vector; módulo | vectores | Lo que mide un vector: $|\vec v|=\sqrt{v_1^2+v_2^2+v_3^2}$. El de $(2,3,6)$ es 7.
 vector unitario | vectores | Un vector de módulo 1. Para sacarlo de otro, se divide entre su módulo: de $(3,0,4)$ sale $\left(\tfrac35,0,\tfrac45\right)$.
 recta en el espacio; ecuaciones de la recta; recta | rectas | Un punto y un **vector director**. Se escribe en paramétricas, $(x,y,z)=P+\lambda\vec v$, en continua, o como el corte de dos planos.
-plano; ecuación del plano; ecuaciones del plano | planos | Un punto y dos vectores, o un punto y el **vector normal**: en $Ax+By+Cz+D=0$, es $(A,B,C)$.
-haz de planos | planos | Todos los planos que pasan por una recta, como las hojas de un libro por su lomo. Si la recta es el corte de $\pi_1=0$ y $\pi_2=0$, el haz es $\pi_1+k\,\pi_2=0$. Sirve para hallar el que además cumple otra condición: se sustituye y sale $k$.
+plano; ecuación del plano; ecuaciones del plano | planos | Un punto y dos vectores que no sean paralelos, o un punto y el **vector normal**: en $Ax+By+Cz+D=0$, es $(A,B,C)$.
+haz de planos | planos | Todos los planos que pasan por una recta, como las hojas de un libro por su lomo. Si la recta es el corte de $\pi_1=0$ y $\pi_2=0$, el haz es $\pi_1+k\,\pi_2=0$, y aparte el propio $\pi_2$. Sirve para hallar el que además cumple otra condición: se sustituye y sale $k$.
 vector normal | planos | El que es **perpendicular** a un plano. En $Ax+By+Cz+D=0$ es $(A,B,C)$.
 punto simétrico; simétrico respecto a un plano; simétrico respecto a una recta | distancias | Respecto a un **plano**: recta perpendicular por el punto, corte $M$ con el plano, y $P'=2M-P$. Respecto a una **recta**: plano perpendicular por el punto, corte $M$, y lo mismo.
 proyección ortogonal | distancias | La sombra de un punto sobre una recta o un plano con la luz perpendicular a él. Es el punto más cercano.
@@ -3725,7 +3725,7 @@ Pierre de Fermat; Fermat; último teorema de Fermat | derivadas | Jurista y mate
 Bernhard Riemann | definida | Matemático alemán (1826-1866). Definió la integral como el límite de sumas de rectángulos, y estudió espacios curvos que después usó Einstein.
 Thomas Bayes | bayes | Clérigo y matemático inglés (hacia 1701-1761). Su teorema va hacia atrás: sabiendo lo que ha pasado, qué probabilidad tiene cada causa.
 Bernard Bolzano | teoremas | Matemático y sacerdote de Praga (1781-1848). Su teorema: una función continua que cambia de signo pasa por el cero.
-Michel Rolle | teoremas | Matemático francés (1652-1719). Su teorema: si empiezas y acabas a la misma altura, en algún punto la tangente es horizontal.
+Michel Rolle | teoremas | Matemático francés (1652-1719). Su teorema: si una función continua y derivable empieza y acaba a la misma altura, en algún punto la tangente es horizontal.
 Pierre-Simon Laplace | sucesos | Matemático y astrónomo francés (1749-1827). De él es la regla de casos favorables entre casos posibles.
 Isaac Barrow | definida | Matemático inglés (1630-1677), profesor en Cambridge antes que Newton. Vio que hallar tangentes y hallar áreas son operaciones contrarias: de ahí la regla que lleva su nombre.
 Gabriel Cramer | sistemas | Matemático suizo (1704-1752). En 1750 publicó la regla para resolver un sistema con determinantes.
@@ -3746,7 +3746,7 @@ región factible; programación lineal | pl | Buscar el máximo o el mínimo de 
 función objetivo | pl | La función de $x$ e $y$ que hay que hacer máxima o mínima: el beneficio, el coste. Se calcula cuánto vale en cada vértice de la **región factible** y se elige el mejor.
 intervalo de confianza | intervalos | Zona, alrededor de lo medido en la muestra, donde se espera que esté el valor real, con una confianza dada.
 error máximo admisible; margen de error | tamano | La mitad de la anchura del intervalo: $E=z_{\alpha/2}\frac{\sigma}{\sqrt n}$. Baja si la muestra crece.
-distribución de la media muestral; media muestral | media-muestral | La media de una muestra de tamaño *n* sigue una normal con la misma media y desviación $\frac{\sigma}{\sqrt n}$.
+distribución de la media muestral; media muestral | media-muestral | Si la población es normal, o la muestra tiene 30 datos o más, la media de una muestra de tamaño *n* sigue una normal con la misma media y desviación $\frac{\sigma}{\sqrt n}$.
 muestreo; muestra; población estadística | muestreo | Población: todos. Muestra: la parte que se estudia. Tiene que elegirse al azar para representar al resto.
 hipótesis nula | intervalos | **Hipótesis nula**: lo que se da por bueno hasta que los datos digan otra cosa. **Región de aceptación**: si la media de la muestra cae ahí, se mantiene. **Error de tipo I**: rechazarla siendo cierta. **De tipo II**: aceptarla siendo falsa.
 región de aceptación | intervalos | Los valores de la muestra con los que se **mantiene** la hipótesis nula. Si la media cae fuera, se rechaza.
@@ -3763,12 +3763,12 @@ nota; nota musical; notas musicales | contestar-musica | Un sonido con una altur
 fuga; fuga en música; fuga musical; sujeto de una fuga | barroco-clasicismo | Una pieza a varias voces con un solo tema, el **sujeto**. Entra una voz sola; luego otra lo repite más agudo o más grave, y otra después, mientras las primeras siguen con otra melodía. El maestro es **Bach**.
 zarzuela | opera-nacionalismos | Teatro musical español en el que se canta y también se habla. En el siglo XIX la escriben Barbieri y Chapí.
 escala musical; escala mayor | contestar-musica | Una serie de notas ordenadas de grave a aguda. La mayor sigue siempre los mismos pasos: tono, tono, semitono, tono, tono, tono, semitono.
-compás | edad-media-renacimiento | Cada uno de los trozos iguales en que se reparte el pulso de una música, separados en la partitura por una línea vertical. Los más usados son 2/4, 3/4 y 4/4.
+compás | edad-media-renacimiento | Cada grupo de pulsos de una música, uno fuerte y los demás más débiles, separados en la partitura por una línea vertical. Los más usados son 2/4, 3/4 y 4/4.
 ritmo | contestar-musica | Cómo se reparten en el tiempo los sonidos y los silencios, unos largos y otros cortos.
 melodía | polifonia-partitura | Una serie de notas, una detrás de otra, que se oye como una sola línea: lo que tararearías.
 armonía | polifonia-partitura | Las notas que suenan a la vez y cómo se siguen unos acordes a otros.
 canto gregoriano; gregoriano | edad-media-renacimiento | Canto litúrgico medieval: una sola melodía, en latín, sin instrumentos y con ritmo libre.
-homofonía | polifonia-partitura | Todas las voces se mueven a la vez, con el mismo ritmo: se oye una melodía con sus acordes. La polifonía hace lo contrario.
+homofonía | polifonia-partitura | Todas las voces se mueven a la vez, con el mismo ritmo: se oye una melodía con sus acordes, como en un himno. En el **contrapunto**, cada voz va por su lado.
 monodia; monofonía | polifonia-partitura | Una melodía sola, sin nada que la acompañe, como el canto gregoriano.
 polifonía | polifonia-partitura | Varias melodías distintas que suenan a la vez.
 contrapunto | polifonia-partitura | El arte de juntar varias melodías distintas que suenan bien a la vez. Bach es su maestro, y la fuga, su forma más trabajada.
@@ -3781,7 +3781,7 @@ sonata | clasicismo-musical | Obra para un instrumento solo, casi siempre el pia
 sinfonía | clasicismo-musical | Obra larga para orquesta, casi siempre en cuatro movimientos: rápido, lento, de baile y rápido. **Haydn** le dio su forma, y Beethoven la hizo enorme.
 concierto; concierto para solista | clasicismo-musical | Obra para un **solista** y una orquesta que dialogan. Casi siempre tiene tres movimientos, rápido, lento y rápido, y una **cadencia** en la que el solista toca solo y se luce.
 cuarteto de cuerda; cuarteto | clasicismo-musical | Dos violines, una viola y un violonchelo, y también la obra que se escribe para ellos, casi siempre en cuatro movimientos. **Haydn** le dio su forma.
-ópera | opera-ballet | Teatro cantado de principio a fin, con orquesta. Nace en Florencia hacia 1600, y **Monteverdi** le da su primera obra grande con *Orfeo* (1607).
+ópera | opera-ballet | Teatro cantado con orquesta. Casi todo se canta, aunque en algunas también se habla, como en *La flauta mágica*. Nace en Florencia hacia 1600, y **Monteverdi** le da su primera obra grande con *Orfeo* (1607).
 aria | opera-ballet | En una ópera, el número en el que un personaje se para a cantar lo que siente. La acción se detiene y la voz se luce.
 recitativo | opera-ballet | En una ópera, la parte casi hablada que cuenta lo que pasa, con muy poco acompañamiento. Va entre las arias.
 leitmotiv | opera-nacionalismos | Melodía corta unida a un personaje, un objeto o una idea. La usó Wagner, y hoy el cine.
@@ -3800,10 +3800,10 @@ Haydn | clasicismo-musical | Joseph Haydn, compositor austriaco (1732-1809). Da 
 clasicismo musical | clasicismo-musical | Segunda mitad del XVIII: melodías claras, frases de cuatro y ocho compases, equilibrio. **Haydn**, **Mozart** y el primer **Beethoven**. **Bajo de Alberti**: el acorde roto que acompaña.
 bajo de Alberti | clasicismo-musical | Acompañamiento de piano que toca las notas del acorde una a una, en orden: grave, aguda, media, aguda. Típico del Clasicismo.
 Beethoven; Ludwig van Beethoven | romanticismo-musical | Compositor alemán (1770-1827) que lleva del Clasicismo al Romanticismo. Nueve sinfonías, 32 sonatas para piano. Se fue quedando sordo y aun así escribió la *Novena*, con coro.
-Novena sinfonía; Himno a la alegría | romanticismo-musical | La última sinfonía de Beethoven, de 1824, ya sordo. En el final entran voces, algo nuevo en una gran sinfonía: un coro canta el *Himno a la alegría* de Schiller, hoy himno de Europa.
+Novena sinfonía; Himno a la alegría | romanticismo-musical | La última sinfonía de Beethoven, de 1824, ya sordo. En el final entran voces, algo nuevo en una gran sinfonía: un coro canta el *Himno a la alegría* de Schiller. Esa melodía, sin la letra, es el himno de Europa.
 romanticismo musical | romanticismo-musical | El XIX: sentimiento, piano y orquesta grande. **Schubert** y el *lied*; **Chopin** y el piano; **Clara Schumann**, pianista y compositora; **Berlioz** y **Liszt** cuentan historias con la orquesta.
 Schumann; Robert Schumann | romanticismo-musical | Compositor alemán (1810-1856). Piezas de piano como escenas, *Carnaval*, *Escenas de niños*, y ciclos de *lieder*. Se casó con la pianista y compositora Clara Wieck.
-Liszt | romanticismo-musical | Franz Liszt, pianista y compositor húngaro (1811-1886), el primer gran virtuoso del piano. Creó el **poema sinfónico**: una obra para orquesta, en un solo movimiento, que sigue una historia o una imagen.
+Liszt | romanticismo-musical | Franz Liszt, pianista y compositor húngaro (1811-1886), el virtuoso del piano más famoso del Romanticismo. Creó el **poema sinfónico**: una obra para orquesta, en un solo movimiento, que sigue una historia o una imagen.
 poema sinfónico | romanticismo-musical | Obra para orquesta, en un solo movimiento, que sigue una historia, un poema o una imagen: es música **programática**. Lo creó **Liszt**.
 Berlioz | romanticismo-musical | Hector Berlioz, compositor francés (1803-1869). La *Sinfonía fantástica* (1830) cuenta el delirio de un artista enamorado: música **programática**, con un tema que vuelve cada vez que piensa en ella, la *idée fixe*.
 Clara Schumann | romanticismo-musical | Pianista y compositora alemana (1819-1896). Un *Concierto para piano* a los dieciséis años y muchas canciones.
@@ -3825,7 +3825,7 @@ Granados; Enrique Granados | opera-nacionalismos | Pianista y compositor de Lér
 nacionalismo español | opera-nacionalismos | Compositores que llevan el folclore a la sala de conciertos, entre finales del XIX y principios del XX: Albéniz, Granados, Falla y Turina.
 Debussy | siglo-xx-musica | Claude Debussy, compositor francés (1862-1918). Color y ambiente antes que tema, con la **escala de tonos enteros**, que no deja sensación de llegada: *Preludio a la siesta de un fauno*, *El mar*.
 escala de tonos enteros | siglo-xx-musica | Seis notas separadas todas por un tono. Sin semitonos, ninguna atrae a otra y la música parece flotar. La usó **Debussy**.
-Ravel; Bolero | siglo-xx-musica | Maurice Ravel, compositor francés (1875-1937), maestro de la orquesta. El *Bolero* (1928) repite una melodía durante un cuarto de hora y solo cambia de instrumento y de fuerza: un gran *crescendo*.
+Ravel; Bolero | siglo-xx-musica | Maurice Ravel, compositor francés (1875-1937), maestro de la orquesta. El *Bolero* (1928) repite dos melodías durante un cuarto de hora sobre el mismo ritmo de caja. Cambian los instrumentos y la fuerza: un gran *crescendo*.
 impresionismo musical | siglo-xx-musica | Música de finales del XIX y principios del XX que busca color y ambiente más que melodía. Debussy y Ravel.
 Stravinski; Stravinsky; La consagración de la primavera | siglo-xx-musica | Ígor Stravinski, compositor ruso (1882-1971). *La consagración de la primavera* (1913), de ritmo salvaje, acabó en bronca la noche del estreno. Antes, *El pájaro de fuego* y *Petrushka*.
 Schönberg; Schoenberg; Arnold Schönberg; Arnold Schoenberg | siglo-xx-musica | Arnold Schönberg, compositor vienés (1874-1951). Deja la tonalidad, con obras tensas como *Pierrot lunaire* (**expresionismo**), y hacia 1923 crea el **dodecafonismo**.
@@ -3834,7 +3834,7 @@ expresionismo musical | siglo-xx-musica | Música tensa y sin tonalidad que saca
 Bartók | siglo-xx-musica | Béla Bartók, compositor húngaro (1881-1945). Grabó canciones campesinas por los pueblos y mezcló sus escalas y ritmos con la música nueva.
 John Cage | ruido-repeticion | Compositor estadounidense (1912-1992) que abrió la música al azar y al silencio: piano con tornillos entre las cuerdas y *4′33″*, donde nadie toca y se escucha la sala.
 4′33″; cuatro minutos treinta y tres segundos | ruido-repeticion | Pieza de **John Cage**, de 1952. Quien interpreta no toca nada durante cuatro minutos y treinta y tres segundos: la música son los ruidos de la sala.
-música electrónica; música electroacústica | ruido-repeticion | La hecha con sonidos creados por aparatos, sin instrumentos. Empieza en Colonia en los cincuenta, con **Stockhausen**. Si parte de sonidos grabados, es música concreta.
+música electrónica; música electroacústica | ruido-repeticion | La hecha con aparatos. La **electrónica** pura fabrica el sonido y empieza en Colonia en los cincuenta, con **Stockhausen**; la **concreta** parte de sonidos grabados. Si se mezclan las dos, o con instrumentos, es **electroacústica**.
 música aleatoria | ruido-repeticion | La que deja algo al azar o a la decisión del intérprete, como en John Cage, que lanzaba monedas para componer.
 Stockhausen | ruido-repeticion | Compositor alemán (1928-2007), pionero de la música **electrónica**: *Gesang der Jünglinge*.
 piano preparado | ruido-repeticion | Piano con tornillos, gomas o papel entre las cuerdas, que suena a percusión. Lo ideó John Cage hacia 1940.
@@ -3856,7 +3856,7 @@ Palestrina | renacimiento-musical | Giovanni Pierluigi da Palestrina, compositor
 Juan del Encina | renacimiento-musical | Poeta y músico (1468-1529). Sus villancicos, a varias voces y pegadizos, están en el *Cancionero de Palacio*.
 renacimiento musical; música renacentista | renacimiento-musical | La música de los siglos XV y XVI: varias voces igual de importantes que se imitan y un texto que se entiende. La imprenta lleva las partituras a toda Europa. Josquin, Palestrina, Victoria.
 Monteverdi; Claudio Monteverdi | opera-ballet | Compositor italiano (1567-1643), entre el Renacimiento y el Barroco. Con *Orfeo* (1607) hizo la primera ópera que todavía se representa a menudo. También, nueve libros de madrigales y *La coronación de Popea*.
-Orfeo de Monteverdi; Orfeo | opera-ballet | Ópera de **Monteverdi** (1607). Orfeo baja al infierno a buscar a Eurídice y convence a todos cantando, pero se vuelve a mirarla antes de tiempo y la pierde.
+Orfeo de Monteverdi; Orfeo | opera-ballet | Ópera de **Monteverdi** (1607). Orfeo baja al infierno a buscar a Eurídice, duerme al barquero con su canto y consigue que se la devuelvan, pero se vuelve a mirarla antes de tiempo y la pierde.
 Lully | opera-ballet | Compositor de Luis XIV (1632-1687), nacido en Florencia. Crea la ópera francesa, con mucha danza.
 oratorio | opera-ballet | Obra larga para voces, coro y orquesta, casi siempre religiosa y **sin escena**. *El Mesías*, de Händel.
 cantata | opera-ballet | Obra para voces y orquesta en varios números, sin escena. Las de Bach se cantaban en la misa del domingo.
@@ -3891,10 +3891,10 @@ Camarón; Camarón de la Isla | jazz-flamenco | Cantaor gaditano (1950-1992), pa
 Paco de Lucía | jazz-flamenco | Guitarrista de Algeciras (1947-2014). Llevó el flamenco hacia el *jazz* e introdujo el **cajón**, que conoció en Perú. *Entre dos aguas* es su pieza más famosa.
 Astor Piazzolla; Piazzolla; tango nuevo | jazz-flamenco | Bandoneonista argentino (1921-1992). Mezcló el tango con el *jazz* y la música clásica: *Libertango*, *Adiós Nonino*.
 música | contestar-musica | El arte de ordenar sonidos y silencios en el tiempo. Se mira la **melodía**, la **armonía**, el **ritmo**, la **textura**, el **timbre** y la **forma**.
-danza; baile; coreografía | danza-historia | El arte de moverse con intención en un espacio y un tiempo, casi siempre con música. La **coreografía** es el orden de los pasos y quien la hace.
+danza; baile; coreografía | danza-historia | El arte de moverse con intención en un espacio y un tiempo, casi siempre con música. La **coreografía** es el orden de los pasos; quien la crea, el coreógrafo o la coreógrafa.
 @ movimientos
-performance | arte-efimero | Acción de un artista ante el público. En el *happening*, el público también participa y casi todo se improvisa.
-happening | arte-efimero | Acción artística en la que **el público también participa** y casi todo se improvisa. Kaprow hizo el primero en 1959. En la *performance*, en cambio, actúa el artista.
+performance | arte-efimero | Acción de un artista ante el público. En el *happening*, el público también participa, y queda sitio para lo que pase.
+happening | arte-efimero | Acción artística en la que **el público también participa**. Suele haber un plan y mucho sin decidir. Kaprow hizo el primero en 1959. En la *performance*, en cambio, actúa el artista.
 instalación | instalacion-videojuego | Obra que ocupa un espacio y se recorre por dentro.
 videoarte | nuevos-lenguajes | Arte hecho con vídeo, desde los años sesenta. Nam June Paik es el pionero.
 arte urbano; grafiti | arte-urbano | Obras en la calle: firmas, murales, plantillas. Banksy, Blek le Rat.
@@ -3908,14 +3908,14 @@ fotomontaje; montaje; Hannah Höch | dada-montaje | Unir trozos de fotos para de
 arte pop; pop art; Andy Warhol; Warhol | pop-conceptual | Años cincuenta y sesenta: arte hecho con anuncios, cómics y famosos. **Andy Warhol** repite latas de sopa y a Marilyn en serigrafía; **Lichtenstein** agranda viñetas.
 Roy Lichtenstein | pop-conceptual | Artista pop (1923-1997). Agrandaba **viñetas** de cómic, con sus puntos de imprenta: *Whaam!*.
 arte conceptual; Joseph Kosuth | pop-conceptual | Desde los sesenta: la idea importa más que el objeto. En *Una y tres sillas*, **Kosuth** pone una silla, su foto y la definición de «silla».
-apropiacionismo | arte-del-arte | Hacer obra nueva con obra de otros. **Cita**: la nombra. **Parodia**: se ríe de ella. **Pastiche**: la imita. **Apropiacionismo**: la toma entera y le cambia el sentido.
+apropiacionismo | arte-del-arte | Hacer obra nueva con obra de otros. **Cita**: la nombra. **Parodia**: se ríe de ella. **Pastiche**: la imita. **Apropiacionismo**: coge una imagen que ya existe, a veces entera, y le cambia el sentido.
 parodia | arte-del-arte | Imitar una obra conocida exagerándola para reírse de ella o criticarla: la *Mona Lisa* con bigote de Duchamp.
 pastiche | arte-del-arte | Obra que imita el estilo de otra o mezcla varios, sin burla.
 cita | arte-del-arte | Hacer una obra que nombra a otra a la vista de todos, para que se reconozca. No la imita entera ni se ríe de ella.
 land art; Robert Smithson; Christo | naturaleza-arte | Obras hechas en el paisaje y con él: piedras, tierra, agua. **Smithson** hizo una espiral en un lago de Utah en 1970. **Christo y Jeanne-Claude** envolvían edificios y costas. Suele quedar solo la foto.
 Spiral Jetty | naturaleza-arte | Obra de **Robert Smithson**, de 1970: una espiral de piedras de unos 460 metros dentro del Gran Lago Salado, en Utah. Es la más conocida del *land art*.
 arte efímero; instalación efímera | arte-efimero | El que se hace para durar poco: arena, hielo, comida, una acción. Obliga a preguntar qué se guarda y qué se vende.
-Fluxus | arte-efimero | **Performance**: el artista actúa ante el público, como **Marina Abramović**. **Happening**: el público también participa, y no hay final escrito. **Fluxus**: grupo de los sesenta que mezclaba música, humor y vida, con **Yoko Ono**.
+Fluxus | arte-efimero | **Performance**: el artista actúa ante el público, como **Marina Abramović**. **Happening**: el público también participa. **Fluxus**: grupo de los sesenta que mezclaba música, humor y vida, con **Yoko Ono**.
 Yoko Ono | arte-efimero | Artista japonesa (Tokio, 1933), del grupo **Fluxus**. Hacía obras que eran instrucciones. En *Cut Piece* (1964) se sentaba quieta mientras el público le cortaba la ropa.
 Marina Abramović | arte-efimero | Artista de *performance* nacida en Belgrado en 1946. Su material es su cuerpo y su resistencia: en *La artista está presente* (2010) se sentó durante casi tres meses en el MoMA frente a quien quisiera mirarla.
 Banksy | arte-urbano | El arte de la calle: del grafiti de Nueva York en los setenta, a **Basquiat** y **Keith Haring**, y de ahí a **Banksy** y los murales por encargo. Siempre se discute si es arte o daño.
@@ -3928,7 +3928,7 @@ arquitectura racionalista; racionalismo arquitectónico; movimiento moderno | ed
 posmodernidad; posmodernismo; posmoderno | edificios-ciudad | Desde los años setenta: ya no se cree en un gran relato ni en un solo estilo. Se mezclan épocas, citas, humor y lo culto con lo popular. En arquitectura vuelve el adorno.
 arquitectura deconstructivista; Frank Gehry; Guggenheim de Bilbao | edificios-ciudad | Edificios que parecen torcidos o rotos, posibles gracias al ordenador. **Gehry**, con el Guggenheim de Bilbao (1997), de titanio; **Zaha Hadid**, la primera mujer con el Pritzker.
 Zaha Hadid | edificios-ciudad | Arquitecta nacida en Bagdad (1950-2016), la primera mujer con el Pritzker, en 2004. Edificios de curvas y ángulos que parecen moverse; en España, el pabellón puente de Zaragoza.
-arte digital; arte generativo; NFT | nuevos-lenguajes | **Arte digital**: hecho con ordenador. **Net art**: hecho para internet. **Generativo**: un programa decide parte de la obra. **NFT**: un registro que dice quién es dueño de un archivo, aunque cualquiera pueda copiarlo.
+arte digital; arte generativo; NFT | nuevos-lenguajes | **Arte digital**: hecho con ordenador. **Net art**: hecho para internet. **Generativo**: un programa decide parte de la obra. **NFT**: una ficha digital única, unida a un archivo. Quien la compra tiene la ficha, no los derechos de la obra, y cualquiera puede copiar el archivo.
 net art | nuevos-lenguajes | Arte hecho para **internet**, que solo existe en la red.
 videojuego | nuevos-lenguajes | Obra interactiva que junta imagen, música, relato y reglas. En España se considera industria cultural desde 2009.
 realidad virtual | series-inmersivo | Te mete en un mundo hecho por ordenador, con unas gafas que tapan el de verdad.
@@ -3937,16 +3937,16 @@ realidad aumentada | series-inmersivo | Añade imágenes o datos al mundo que ve
 museo; galería; feria de arte; Bienal de Venecia | museos-ferias | **Museo**: guarda, estudia y enseña. **Galería**: vende y representa a artistas. **Feria**: muchas galerías juntas unos días, como ARCO, en Madrid. **Bienal**: gran exposición cada dos años, como la de Venecia.
 ARCO | museos-ferias | La feria de arte contemporáneo de Madrid, desde 1982. Durante unos días, galerías de todo el mundo venden allí.
 coleccionismo | museos-ferias | Reunir obras por gusto, prestigio o inversión. Muchas colecciones reales y privadas acabaron en museos.
-patrimonio; restauración | instituciones-arte | **Patrimonio**: lo que una sociedad decide guardar para los que vienen. **Restaurar**: arreglar sin engañar, de modo que se note y se pueda deshacer. **Expolio**: llevarse obras por la fuerza.
-expolio | instituciones-arte | Llevarse por la fuerza obras de arte de un país o de una persona.
+patrimonio; restauración | instituciones-arte | **Patrimonio**: lo que una sociedad decide guardar para los que vienen. **Restaurar**: arreglar sin engañar, de modo que se note y se pueda deshacer. **Expolio**: llevarse obras que no son tuyas, por la fuerza o con engaño.
+expolio | instituciones-arte | Quitarle a un país o a una persona sus obras de arte, por la fuerza, en una guerra o con engaño.
 Nouvelle Vague | nuevos-lenguajes | Cine francés de hacia 1960: cámara al hombro, calle, poco dinero y saltos de montaje. El director firma la película como un autor. Truffaut, Godard y Agnès Varda.
 cine de autor | nuevos-lenguajes | El que lleva la firma de quien dirige: elige el tema, la historia y la manera de rodar, como quien escribe una novela. La idea es de la **Nouvelle Vague** francesa.
 neorrealismo; neorrealismo italiano | nuevos-lenguajes | Cine italiano de después de la guerra: calles de verdad, gente sin fama y problemas corrientes. *Roma, ciudad abierta*, de Rossellini; *Ladrón de bicicletas*, de De Sica.
 Alfred Hitchcock; Hitchcock | nuevos-lenguajes | Director británico que trabajó en Hollywood (1899-1980), el maestro del **suspense**: el público sabe más que el personaje y sufre por él. *Vértigo* (1958), *Psicosis* (1960).
-orientalismo | del-romanticismo | El gusto del arte europeo del XIX por un Oriente medio imaginado: harenes, mercados y desiertos. *La Grande Odalisque*, de Ingres, y *Mujeres de Argel*, de Delacroix. Edward Said lo criticó en 1978: decía más de Europa que de Oriente.
+orientalismo | del-romanticismo | El gusto del arte europeo del XIX por un Oriente más imaginado que real: harenes, mercados y desiertos. *La Grande Odalisque*, de Ingres, y *Mujeres de Argel*, de Delacroix. Edward Said lo criticó en 1978: decía más de Europa que de Oriente.
 @ escenicas
 voz; voz del actor | preparar-personaje | Con el cuerpo, el instrumento de quien actúa. Se trabajan la respiración, el volumen, el tono, el ritmo y la pronunciación. **Proyectar** es llegar al fondo de la sala sin gritar.
-tempo; ritmo; ritmo escénico; tempo-ritmo | dirigir-escena | La velocidad con que pasan las cosas en escena: réplicas, movimientos, pausas. Un silencio en su sitio puede pesar más que una frase.
+tempo; ritmo; ritmo escénico; tempo-ritmo | dirigir-escena | El **tempo** es la velocidad con que pasan las cosas en escena; el **ritmo**, cómo se combinan réplicas, movimientos y pausas. Un silencio en su sitio puede pesar más que una frase.
 cuarta pared | corrientes-siglo-xx | La pared imaginaria entre el escenario y el público. Romperla es hablar directamente al que mira.
 distanciamiento; efecto V | corrientes-siglo-xx | La técnica de Brecht: recordar al público que está viendo teatro para que piense en vez de dejarse llevar.
 teatro épico | corrientes-siglo-xx | El de **Brecht**: contar una historia para pensarla, no para emocionarse con ella. Escenas sueltas, carteles, canciones y actores que hablan al público. Su recurso es el **distanciamiento**.
@@ -4002,7 +4002,7 @@ misiones pedagógicas | espana-directoras | Proyecto de la República (1931-1936
 María Lejárraga | espana-directoras | Escritora riojana (1874-1974). Firmó casi todo con el nombre de su marido, Gregorio Martínez Sierra. *Canción de cuna*, y libretos para Falla.
 naturalismo teatral; simbolismo teatral | corrientes-siglo-xx | **Naturalismo**: en escena todo parece de verdad, con **Antoine** en París; textos de Ibsen y Chéjov. **Simbolismo**: contra eso, sugerir con luz y pocos objetos (Appia, Craig).
 Antoine; André Antoine | corrientes-siglo-xx | André Antoine (1858-1943), director francés. En su **Teatro Libre**, desde 1887, todo parecía de verdad: muebles reales, público a oscuras y actores que daban la espalda, como si hubiera una **cuarta pared**.
-Chéjov | corrientes-siglo-xx | Antón Chéjov, dramaturgo ruso (1860-1904), médico. Parece que no pasa nada, y lo importante está debajo de lo que se dice: *La gaviota*, *El jardín de los cerezos*. Lo estrenó Stanislavski.
+Chéjov | corrientes-siglo-xx | Antón Chéjov, dramaturgo ruso (1860-1904), médico. Parece que no pasa nada, y lo importante está debajo de lo que se dice: *La gaviota*, *El jardín de los cerezos*. Triunfó con los montajes de Stanislavski, desde 1898.
 Ibsen | corrientes-siglo-xx | Henrik Ibsen, dramaturgo noruego (1828-1906). Lleva a escena lo que la familia burguesa calla. En *Casa de muñecas* (1879), Nora se va de casa.
 Brecht; Bertolt Brecht | politico-crueldad | Dramaturgo y director alemán (1898-1956). Quería un público que piense, no que se deje llevar: carteles, canciones y actores que se salen del papel. *Madre Coraje y sus hijos*, *La ópera de los tres centavos*.
 teatro político; Piscator; Erwin Piscator | politico-crueldad | El que quiere cambiar las cosas, no solo entretener. **Erwin Piscator**, en el Berlín de los años veinte, llevó al escenario noticias, proyecciones de cine y máquinas.
@@ -4010,8 +4010,8 @@ Madre Coraje; Madre Coraje y sus hijos | politico-crueldad | Obra de **Brecht**,
 Artaud; Antonin Artaud | politico-crueldad | Director y teórico francés (1896-1948). **Teatro de la crueldad**: el teatro tiene que sacudir el cuerpo del público con gritos, luz y rito, más que con palabras. Su libro, *El teatro y su doble*.
 Grotowski | politico-crueldad | Jerzy Grotowski, director polaco (1933-1999). Basta con un actor y alguien que mira; lo demás sobra, y a eso lo llamó **teatro pobre**.
 teatro pobre | politico-crueldad | El de **Grotowski**: basta con un actor y alguien que mira. Sin decorado, maquillaje ni efectos, porque todo lo demás sobra.
-diferencia entre happening y performance; happening y performance | happening-mimo | En la ***performance***, quien actúa hace una acción de verdad ante el público, sin personaje. En el ***happening***, el público también participa y no hay final escrito.
-happening; Allan Kaprow | happening-mimo | Acción en la que el público participa y casi nada está escrito. El nombre es de **Allan Kaprow** (1959).
+diferencia entre happening y performance; happening y performance | happening-mimo | En la ***performance***, quien actúa hace una acción de verdad ante el público, sin personaje. En el ***happening***, el público también participa, y nadie sabe del todo cómo va a acabar.
+happening; Allan Kaprow | happening-mimo | Acción con unas instrucciones en la que el público participa. El nombre es de **Allan Kaprow** (1959).
 performance | happening-mimo | Una acción que alguien hace ante el público, de verdad y sin fingir que es otra persona. Suele usar su propio cuerpo.
 La Fura dels Baus | happening-mimo | Compañía catalana, de 1979. Mete la acción entre la gente, con máquinas, ruido, agua y riesgo. Hizo parte de la inauguración de los Juegos de Barcelona 92.
 mimo | happening-mimo | Contar sin palabras, solo con el cuerpo. También se llama así quien lo hace.
@@ -4020,14 +4020,14 @@ Els Joglars | happening-mimo | Compañía catalana fundada en 1961, con **Albert
 clown | happening-mimo | El payaso de teatro: hace reír con sus fallos y su torpeza.
 pantomima | happening-mimo | Contar una historia solo con gestos, sin palabras.
 Lecoq | happening-mimo | Jacques Lecoq (1921-1999), maestro francés del teatro del cuerpo: máscara neutra, mimo, clown y juego en grupo.
-zarzuela | performance-critica | Teatro musical español que alterna canto y partes habladas. La **grande** tiene tres actos; el **género chico**, uno.
-género chico | performance-critica | Zarzuela de un acto, de finales del XIX, popular y madrileña, para ver en una hora: *La verbena de la Paloma*, *La Gran Vía*.
+zarzuela | performance-critica | Teatro musical español que alterna canto y partes habladas. La **grande** tiene dos o tres actos; la del **género chico**, uno.
+género chico | performance-critica | Teatro de un acto, casi siempre con música, de finales del XIX, popular y madrileña, para ver en una hora: *La verbena de la Paloma*, *La Gran Vía*.
 musical; teatro musical | performance-critica | Obra en la que canto, baile y texto cuentan la historia juntos. Nace en Nueva York y Londres: *West Side Story*, *Los miserables*.
 circo; nuevo circo; circo contemporáneo; títeres | performance-critica | **Nuevo circo**: sin animales y con una historia que une los números. **Títere**: muñeco que mueve una persona; de guante, de hilos (**marioneta**), de varilla o de sombra.
 marionetas | performance-critica | Muñecos que se mueven con **hilos** desde arriba. Títere es la palabra general: también los hay de guante, de varilla y de sombra.
 pasacalles | performance-critica | Desfile de músicos y actores por las calles.
 teatro de calle | performance-critica | El que se hace en la plaza, sin escenario fijo, y busca al público donde está.
-teatro inmersivo; microteatro; site-specific | inmersivo-critica | **Inmersivo**: el público anda por dentro de la obra. **Site-specific**: hecho para un lugar concreto que no es un teatro. **Microteatro**: obras de unos quince minutos para muy poca gente.
+teatro inmersivo; microteatro; site-specific | inmersivo-critica | **Inmersivo**: el público anda por dentro de la obra. **Site-specific**: hecho para un lugar concreto, casi siempre fuera de un teatro. **Microteatro**: obras de unos quince minutos para muy poca gente.
 crítica teatral; ficha técnica | inmersivo-critica | Contar qué se ha visto y juzgarlo con razones: datos de la obra, de qué va, cómo está puesta (dirección, actores, espacio, luz) y si lo que intenta le sale.
 
 semiótica; semiología | lenguaje-escenico | El estudio de los **signos**: cómo una palabra, un gesto, un color o un objeto significan algo más que ellos mismos. En el escenario, una corona ya dice «rey».
@@ -4047,7 +4047,7 @@ Eugeni d'Ors | modernisme-noucentisme | Escriptor i filòsof (1881-1954). Va pos
 Carles Riba | avantguarda-postguerra | **Carles Riba** (1893-1959), poeta i traductor de l'*Odissea*, va escriure a l'exili les *Elegies de Bierville*.
 Joan Vinyoli | avantguarda-postguerra | Poeta barceloní (1914-1984), deixeble de Carles Riba i lector de Rilke. Parla de la mort, l'amor i el pas del temps amb paraules senzilles: *Vent d'aram*, *Passeig d'aniversari*.
 Màrius Torres | avantguarda-postguerra | Poeta de Lleida (1910-1942). Va morir jove en un sanatori, i allà va escriure gairebé tota l'obra: *La ciutat llunyana* parla de la guerra perduda.
-Joan Salvat-Papasseit | avantguarda-postguerra | Poeta d'avantguarda (1894-1924), de família obrera. Va fer cal·ligrames i poemes d'amor i de vida quotidiana, com *La rosa als llavis*.
+Joan Salvat-Papasseit | avantguarda-postguerra | Poeta d'avantguarda (1894-1924), de família obrera. Va fer cal·ligrames i poemes d'amor i de vida quotidiana, com *El poema de la rosa als llavis*.
 J. V. Foix; Foix | avantguarda-postguerra | Poeta (1893-1987) que barreja la tradició medieval amb el somni i l'avantguarda. *Sol, i de dol*. És seva la frase «m'exalta el nou i m'enamora el vell».
 Salvador Espriu; La pell de brau | avantguarda-postguerra | Poeta, narrador i dramaturg (1913-1985). A *La pell de brau* (1960) demana diàleg i respecte entre els pobles de Sefarad, que és com anomena Espanya.
 Pere Calders; Cròniques de la veritat oculta | avantguarda-postguerra | Contista (1912-1994) que fa passar coses impossibles dins la vida més normal, i amb humor. *Cròniques de la veritat oculta* (1955).
@@ -4076,7 +4076,7 @@ antònim | lexic-cat | Mot que significa el contrari d'un altre: *alt* i *baix*,
 connector; connectors | connectors-ironia | Paraula que relaciona frases o paràgrafs: *a més* afegeix, *però* i *tanmateix* contrasten, *per tant* treu conseqüències, *perquè* dona la causa.
 registre; registres lingüístics | dialectes-societat | La manera de parlar segons la situació. Depèn de quatre coses: el tema, el canal, la intenció i la formalitat. Els principals: vulgar, col·loquial, estàndard, científic i literari.
 per i per a; diferència entre per i per a | haver-de-relatius | ***Per***: causa, mitjà o lloc de pas (*ho faig per tu*, *passo per casa*). ***Per a***: destinatari o finalitat (*un regal per a tu*). Davant d'infinitiu hi ha més d'un criteri; el teu professorat et dirà quin segueix.
-funcions sintàctiques; complement de règim; atribut | sintaxi-cat | **Subjecte**: concorda amb el verb. **CD**: es canvia per *el, la, els, les, en* o *ho*. **CI**: per *li, els hi*. **Règim**: porta la preposició que demana el verb i es canvia per *en* o *hi*. **Atribut**: amb *ser, estar* i *semblar*; es canvia per *ho*.
+funcions sintàctiques; complement de règim; atribut | sintaxi-cat | **Subjecte**: concorda amb el verb. **CD**: es canvia per *el, la, els, les, en* o *ho*. **CI**: per *li* i *els*. **Règim**: porta la preposició que demana el verb i es canvia per *en* o *hi*. **Atribut**: amb *ser, estar* i *semblar*; es canvia per *ho*.
 complement directe | sintaxi-cat | El que completa el verb sense preposició: *llegeixo **el diari***. Es canvia per *el, la, els, les, en* o *ho*: *el llegeixo*. En passiva fa de subjecte.
 @ valenciano
 Vicent Andrés Estellés; Estellés; Llibre de meravelles | fuster-estelles | Poeta de Burjassot (1924-1993). El *Llibre de meravelles* parla de la València de la postguerra, de l'amor, la fam i la mort, amb paraules de cada dia. També va escriure *Mural del País Valencià*.
@@ -4145,7 +4145,7 @@ Lorenzo Varela | nos-vangarda | Poeta do exilio (1916-1978). En *Lonxe* (1954) f
 Luís Seoane | nos-vangarda | Pintor, gravador e escritor (1910-1979), nado en Bos Aires e criado na Coruña. No exilio fixo libros, revistas e murais. Con Isaac Díaz Pardo puxo en marcha a nova Sargadelos.
 Galaxia; editorial Galaxia | sociolinguistica-gal | Editorial fundada en Vigo en 1950, con **Ramón Piñeiro** e Francisco Fernández del Riego, para manter viva a cultura galega dentro do país.
 Ramón Piñeiro | sociolinguistica-gal | Pensador de Láncara (1915-1990). Tras pasar pola cadea franquista, apostou pola cultura: fundou con outros a editorial **Galaxia** e escribiu *Filosofía da saudade*.
-teatro galego; Escola Dramática Galega | narrativa-actual | Nace coas Irmandades da Fala. Nos anos setenta renóvase coas Mostras de Teatro de Ribadavia e autores como **Roberto Vidal Bolaño** e Manuel Lourenzo.
+teatro galego; Escola Dramática Galega | narrativa-actual | Colle forza coas Irmandades da Fala, aínda que xa había obras antes, como *A fonte do xuramento* (1882). Nos anos setenta renóvase coas Mostras de Teatro de Ribadavia e autores como **Roberto Vidal Bolaño** e Manuel Lourenzo.
 Lei de Normalización Lingüística; Día das Letras Galegas | diglosia-normalizacion | A **Lei** é de 1983: dereito a usar o galego e deber da Administración de promovelo. O **Día das Letras Galegas** é o 17 de maio, dende 1963, polos cen anos de *Cantares gallegos*.
 bilingüismo | diglosia-normalizacion | Usar dúas linguas, unha persoa ou unha sociedade enteira. Se unha queda para o formal e a outra para a casa, é **diglosia**.
 diglosia; substitución lingüística | diglosia-normalizacion | **Diglosia**: unha lingua para o formal e outra para a casa. **Conflito lingüístico**: unha gáñalle terreo á outra. Pode acabar en **substitución** ou en **normalización**.
@@ -4205,9 +4205,9 @@ Praxíteles | clasico | Escultor griego del siglo IV a. C.: cuerpos relajados en
 orden dórico | clasico | El más sobrio de los tres órdenes griegos: columna robusta, sin basa y con capitel liso.
 orden corintio | clasico | Columna con capitel de hojas de acanto.
 orden jónico | clasico | Columna fina, con basa y capitel de dos volutas.
-arte romano | clasico | Práctico y para el poder: arco, bóveda y hormigón, con termas, acueductos y anfiteatros. El retrato no embellece. El **Panteón** tiene la mayor cúpula de hormigón sin armar.
+arte romano | clasico | Práctico y para el poder: arco, bóveda y hormigón, con termas, acueductos y anfiteatros. El retrato de la República no embellece. El **Panteón** tiene la mayor cúpula de hormigón sin armar.
 Panteón de Roma; Panteón | clasico | Templo circular que se rehízo con el emperador Adriano, hacia 118-125. Su cúpula de hormigón, de 43 m, sigue siendo la mayor sin armadura, y la luz entra por un hueco redondo, el **óculo**.
-retrato romano | clasico | El que no embellece: arrugas, calva y papada. Viene de las máscaras de cera de los antepasados que guardaban las familias.
+retrato romano | clasico | En la República no embellece: arrugas, calva y papada. Viene de las máscaras de cera de los antepasados que guardaban las familias. El de los emperadores, desde Augusto, sí idealiza.
 arco de triunfo | clasico | Una puerta monumental y suelta que celebra una victoria, con relieves e inscripciones: el de Tito, el de Constantino. Napoleón copió la idea en París.
 románico; gótico; diferencias entre románico y gótico | roma-medieval | **Románico** (siglos XI y XII): muros gruesos, arco de medio punto, poca luz, iglesias de peregrinación. **Gótico** (XII al XV): arco apuntado, arbotantes, vidrieras y altura, en las ciudades.
 vidriera; vidrieras | roma-medieval | Una ventana de trozos de vidrio de color unidos con plomo. En el **gótico** la bóveda ya no descansa en el muro, así que las vidrieras lo llenan de luz y cuentan historias sagradas: Chartres, León.
@@ -4216,7 +4216,7 @@ renacimiento | regresos-clasicos | Siglos XV y XVI, de Florencia a toda Europa: 
 Rafael; Rafael Sanzio | regresos-clasicos | Pintor de Urbino (1483-1520), el del equilibrio: vírgenes serenas en forma de pirámide y *La escuela de Atenas*, con todos los filósofos bajo una gran arquitectura.
 Miguel Ángel | regresos-clasicos | Escultor, pintor y arquitecto (1475-1564). El *David*, el techo de la Capilla Sixtina, la cúpula de San Pedro.
 Leonardo da Vinci | regresos-clasicos | Pintor, ingeniero y científico (1452-1519). *La Gioconda*, *La última cena*. Inventa el *sfumato*, los contornos como en humo.
-manierismo | regresos-clasicos | Segunda mitad del XVI: se rompe el equilibrio del Renacimiento con figuras alargadas, colores fríos y espacios raros. **El Greco** lo lleva a España.
+manierismo | regresos-clasicos | Desde 1520, más o menos, hasta finales del XVI: se rompe el equilibrio del Renacimiento con figuras alargadas, colores fríos y espacios raros. **El Greco** lo lleva a España.
 El Greco | regresos-clasicos | Pintor nacido en Creta que trabajó en Toledo (1541-1614). Manierista: figuras muy largas y colores fríos.
 barroco | espacio | El XVII: movimiento, contraste y teatro para emocionar. **Caravaggio** y la luz dura; **Bernini**, el instante; **Velázquez**, el aire entre las figuras.
 Velázquez; Diego Velázquez | espacio | Pintor sevillano (1599-1660), de la corte de Felipe IV. Pincelada suelta que de cerca son manchas y de lejos es aire. Pinta igual de dignos a reyes y a bufones.
@@ -4257,11 +4257,11 @@ Anni Albers | bauhaus | Diseñadora textil alemana (1899-1994), formada en la Ba
 modernismo; art nouveau | diseno-arquitectura | Hacia 1900: curvas, plantas y artesanía en edificios, muebles y carteles. *Art nouveau* en Francia; Modernismo en Cataluña, con **Gaudí**.
 Gaudí; Antoni Gaudí | diseno-arquitectura | Arquitecto catalán (1852-1926). Formas de la naturaleza, arcos como los de una cadena que cuelga y cerámica rota, el *trencadís*: Sagrada Familia, Casa Batlló, Park Güell.
 Sagrada Familia | diseno-arquitectura | El templo de **Gaudí** en Barcelona, empezado en 1882; él lo tomó un año después. Por dentro, columnas que se abren como árboles. Sigue en obras.
-art déco | movimiento-moderno | Años veinte y treinta: geometría, simetría y materiales caros. El edificio Chrysler, los carteles de Tamara de Lempicka… lujo para la era de las máquinas.
+art déco | movimiento-moderno | Años veinte y treinta: geometría, simetría y materiales caros. El edificio Chrysler, las pinturas de Tamara de Lempicka, los carteles de Cassandre: lujo para la era de las máquinas.
 composición | comentario-obra | Cómo se colocan las cosas para llevar la mirada: **simetría** o no, **diagonales** que mueven, **ritmo** al repetir, **peso** de lo grande, oscuro o de color vivo, y dónde cae el centro de interés.
 ritmo visual | comentario-obra | El que sale de repetir formas, líneas o colores a distancias parecidas. Lleva la mirada de un lado a otro del cuadro.
 peso visual | comentario-obra | Lo que atrae la mirada una parte del cuadro. Pesa más lo grande, lo oscuro, lo de color vivo y lo que está alto o a la derecha.
-equilibrio; equilibrio visual | comentario-obra | Que la obra no parezca caerse hacia un lado. Es **simétrico** si las dos mitades pesan lo mismo, y **asimétrico** si algo pequeño y llamativo compensa algo grande y tranquilo.
+equilibrio; equilibrio visual | comentario-obra | Que la obra no parezca caerse hacia un lado. Es **simétrico** si las dos mitades son iguales, como en un espejo, y **asimétrico** si algo pequeño y llamativo compensa algo grande y tranquilo.
 tipos de planos | pop-luz-pantalla | **General**: el lugar. **Entero**: la figura. **Americano**: hasta las rodillas. **Medio**: hasta la cintura. **Primer plano**: la cara. **Detalle**: un trozo.
 plano general | pop-luz-pantalla | El lugar entero, con las personas pequeñas. Sitúa la acción.
 plano americano | pop-luz-pantalla | La persona, hasta las rodillas. Se usó en el *western* para que se viera el revólver.
@@ -4272,7 +4272,7 @@ primer plano | pop-luz-pantalla | El que enseña la **cara**, para ver qué sien
 panorámica | pop-luz-pantalla | Movimiento de cámara: gira sobre su eje sin moverse del sitio, como quien mira de lado a lado.
 travelling | pop-luz-pantalla | La cámara **se desplaza**, sobre raíles, una grúa o a mano. En la panorámica, en cambio, gira sin moverse del sitio.
 cine mudo | pop-luz-pantalla | El de 1895 a finales de los años veinte: imagen, rótulos y música en la sala. El sonido llega en 1927 con *El cantor de jazz*.
-Hermanos Lumière; Lumière | pop-luz-pantalla | Auguste y Louis Lumière, inventores del **cinematógrafo**. El 28 de diciembre de 1895 hicieron en París la primera sesión de pago: obreros que salen de una fábrica, un tren que llega.
+Hermanos Lumière; Lumière | pop-luz-pantalla | Auguste y Louis Lumière, inventores del **cinematógrafo**. El 28 de diciembre de 1895 hicieron en París la primera sesión de pago: obreros que salen de su fábrica y un jardinero que se riega solo. La del tren que llega es de unas semanas después.
 Méliès; Georges Méliès | pop-luz-pantalla | Mago y cineasta francés (1861-1938), inventor de los **trucos** de cine. En *Viaje a la Luna* (1902), un cohete se le clava a la Luna en el ojo.
 Chaplin; Charles Chaplin | pop-luz-pantalla | Actor y director británico (1889-1977). Su vagabundo **Charlot** mezcla risa y pena para hablar de la pobreza: *Luces de la ciudad*, *Tiempos modernos*, *El gran dictador*.
 historia de la fotografía; fotografía | arte-comunicacion | Fijar una imagen con la luz. **Niépce** toma la primera hacia 1826; **Daguerre** presenta el daguerrotipo en 1839. Obliga a la pintura a buscar otra cosa. Después: **Cartier-Bresson** y el instante decisivo; **Dorothea Lange** y la foto que denuncia; Robert Capa y la guerra.
@@ -4290,17 +4290,17 @@ storyboard; story board; guion gráfico | arte-comunicacion | Los planos de una 
 guion técnico; guion literario | arte-comunicacion | El **literario** cuenta la historia con escenas y diálogos. El **técnico** la parte en planos y dice, de cada uno, el encuadre, el movimiento de cámara y el sonido.
 etalonaje; corrección de color | arte-comunicacion | Ajustar el color y la luz de todos los planos de una película ya montada para que casen entre sí y den un clima.
 croma; chroma; pantalla verde; chroma key | arte-comunicacion | Grabar delante de un fondo de un solo color, casi siempre verde, para cambiarlo después por otra imagen.
-bocadillo | arte-comunicacion | Contar con dibujos en orden. **Viñeta**: cada recuadro. **Bocadillo**: lo que se dice o piensa. El tiempo pasa en el hueco entre dos viñetas.
+bocadillo | arte-comunicacion | En el cómic, **contar con dibujos en orden**. **Viñeta**: cada recuadro. **Bocadillo**: lo que se dice o piensa. El tiempo pasa en el hueco entre dos viñetas.
 viñeta | arte-comunicacion | Cada recuadro de un cómic: un momento de la historia.
 onomatopeya en el cómic | arte-comunicacion | Un ruido escrito y dibujado: «bang», «crash». La forma de la letra también suena.
 cómic | arte-comunicacion | Contar una historia con viñetas en orden, dibujos y texto en bocadillos.
-moda | objetos-danza | La ropa como arte y como señal de época. **Chanel** quita el corsé; **Balenciaga** esculpe con tela. **Alta costura**: a mano y a medida. ***Prêt-à-porter***: en serie y por tallas.
+moda | objetos-danza | La ropa como arte y como señal de época. **Chanel** pone de moda la ropa cómoda, sin corsé; **Balenciaga** esculpe con tela. **Alta costura**: a mano y a medida. ***Prêt-à-porter***: en serie y por tallas.
 prêt-à-porter | objetos-danza | Ropa de diseño hecha en serie y por tallas, lista para llevar.
 alta costura | objetos-danza | Ropa única, hecha a mano y a medida.
 Balenciaga | objetos-danza | Diseñador vasco (1895-1972). Trabajaba la tela como un escultor: volúmenes limpios, separados del cuerpo.
-Coco Chanel | objetos-danza | Diseñadora francesa (1883-1971). Quitó el corsé: ropa cómoda, el traje de *tweed* y el vestido negro corto.
+Coco Chanel | objetos-danza | Diseñadora francesa (1883-1971). Puso de moda la ropa cómoda, sin corsé: el traje de *tweed* y el vestido negro corto.
 danza; historia de la danza; ballets rusos | objetos-danza | Del ballet clásico, con puntas y aire, a la danza moderna: **Isadora Duncan** baila descalza, **Martha Graham** parte de la respiración, **Pina Bausch** la mezcla con teatro. Los **Ballets Rusos** unieron a Picasso, Stravinski y Falla.
-Pina Bausch | objetos-danza | Bailarina y coreógrafa alemana (1940-2009), creadora de la **danza-teatro**: se baila, se habla y se repite un gesto hasta que duele. *Café Müller* y su *Consagración de la primavera*, bailada sobre tierra.
+Pina Bausch | objetos-danza | Bailarina y coreógrafa alemana (1940-2009), la gran figura de la **danza-teatro**: se baila, se habla y se repite un gesto hasta que duele. *Café Müller* y su *Consagración de la primavera*, bailada sobre tierra.
 técnica del fresco; fresco; temple | pintura-tecnicas | **Fresco**: pigmento sobre cal húmeda; hay que ir rápido. **Temple**: pigmento con huevo; seca enseguida y es mate. **Óleo**: con aceite; seca despacio y deja veladuras.
 óleo | pintura-tecnicas | Pintura de pigmento con **aceite**. Seca despacio, así que deja mezclar, corregir y poner veladuras. La perfeccionaron los flamencos en el siglo XV.
 colores complementarios | color | Los que están enfrente en el círculo cromático: rojo y verde, azul y naranja, amarillo y violeta. Juntos, contrastan al máximo.
@@ -4463,7 +4463,7 @@ pastel | dibujo-tecnicas | Pigmento casi puro en barra, con el mínimo de cola. 
 fijador | dibujo-tecnicas | Espray que pega el polvo del carboncillo, la sanguina o el pastel al papel. Oscurece un poco los colores.
 difumino | dibujo-tecnicas | Rollito de papel con punta para fundir los trazos de lápiz, carboncillo o pastel.
 tinta china | tinta-cera | Tinta negra de hollín y cola. No se puede borrar, y una vez seca el agua no se la lleva. Se usa con plumilla, caña o pincel.
-aguada | tinta-cera | Tinta o acuarela de un solo color rebajada con agua para sacar toda la escala de grises, de clara a oscura.
+aguada | tinta-cera | Tinta o acuarela de un solo color rebajada con agua para sacar todos los tonos, de claro a oscuro.
 plumilla; caña | tinta-cera | Punta de metal o de caña que se moja en tinta. Al apretar, el trazo se hace más ancho.
 cera; pintura a la cera | tinta-cera | Barra de pigmento y cera. Repele el agua, y por eso sirve de **reserva**: se pinta encima con acuarela y no agarra.
 esgrafiado | tinta-cera | Rascar la capa de arriba para que asome el color de la de abajo. Se hace en papel con ceras, y también en fachadas, como las de **Segovia**.
@@ -4500,15 +4500,15 @@ aguatinta | hueco | Se pega resina en polvo a la plancha y el ácido come entre 
 mordiente | hueco | El **ácido** que come el metal en el aguafuerte. Cuanto más tiempo está la plancha dentro, más hondo es el surco y más negra la línea.
 grabado en hueco; calcografía | hueco | La tinta queda en los surcos de una plancha de metal: punta seca, buril, aguafuerte y aguatinta.
 litografía | plano-tamiz | Se dibuja con un lápiz graso sobre una **piedra lisa**. Se moja, y la tinta, que es grasa, solo se pega al dibujo. La inventó Senefelder hacia 1796, y con ella se hicieron los carteles de **Toulouse-Lautrec**.
-serigrafía | plano-tamiz | La tinta pasa por una **pantalla de tela** tapada donde no debe pintar, con una pantalla por color. Sirve para camisetas y carteles. **Warhol** la llevó al arte.
+serigrafía | plano-tamiz | La tinta pasa por una **pantalla de tela** tapada donde no debe pintar, con una pantalla por color. Sirve para camisetas y carteles. **Warhol** la hizo famosa en el arte.
 prueba de artista | plano-tamiz | Las estampas que quien graba se queda aparte de la tirada numerada. Se marcan P/A.
 monotipo | plano-tamiz | Estampa **única**: se pinta sobre una plancha lisa y se pasa al papel una sola vez.
 tirada | plano-tamiz | El número de copias que se hacen de una plancha. En 5/50, es la quinta de cincuenta.
 estampa | plano-tamiz | Cada copia en papel que se saca de una plancha.
 offset | plano-tamiz | Impresión industrial: la imagen pasa de la plancha a un rodillo de goma y de ahí al papel. Sale de la litografía.
-derechos de autor; propiedad intelectual | memoria-derechos | Hay **derechos morales** (que se diga quién lo hizo), que no se venden, y **de explotación** (copiar, vender), que sí. En España duran, por regla general, 70 años tras la muerte del autor. Después, **dominio público**.
-Creative Commons; licencia Creative Commons; copyleft | memoria-derechos | Unas licencias con las que el autor deja usar su obra con condiciones: **BY**, citarlo; **NC**, sin ganar dinero; **ND**, sin cambiarla; **SA**, compartir lo nuevo con la misma licencia.
-dominio público | memoria-derechos | Una obra que ya puede usar cualquiera, porque han pasado los años de protección: en España, 70 desde la muerte del autor, u 80 si murió antes de diciembre de 1987. Hay que seguir diciendo de quién es.
+derechos de autor; propiedad intelectual | memoria-derechos | Hay **derechos morales** (que se diga quién lo hizo), que no se venden, y **de explotación** (copiar, vender), que sí. Los de explotación duran en España, por regla general, 70 años tras la muerte del autor. Después, **dominio público**; pero siempre hay que decir de quién es.
+Creative Commons; licencia Creative Commons; copyleft | memoria-derechos | Unas licencias con las que el autor deja usar su obra con condiciones: **BY**, citarlo; **NC**, sin ganar dinero; **ND**, sin cambiarla; **SA**, compartir lo nuevo con la misma licencia; eso es el ***copyleft***.
+dominio público | memoria-derechos | Una obra que ya puede usar cualquiera, porque han pasado los años de protección: en España, 70 desde la muerte del autor, u 80 si murió antes del 7 de diciembre de 1987. Hay que seguir diciendo de quién es.
 conservación de una obra | taller | **Conservar**: evitar el daño controlando luz, humedad y temperatura. **Restaurar**: reparar lo dañado, sin inventar y de forma que se pueda deshacer.
 restauración | taller | **Intervenir** en una obra dañada para que vuelva a leerse. Lo que se añade tiene que poder quitarse y distinguirse de cerca.
 reserva; reservar | elegir-tecnica | Dejar sin pintar una zona para que se vea el blanco del papel. En acuarela es la manera de hacer las luces; se puede tapar con goma de enmascarar.
@@ -4557,7 +4557,7 @@ protagonista | tension-espacio | El personaje principal: el que quiere algo y mu
 antagonista | tension-espacio | El que se opone al protagonista. No tiene por qué ser malo, y a veces es la sociedad o el destino.
 acción dramática | tension-espacio | Lo que los personajes quieren y hacen, y que cambia la situación de principio a fin.
 clímax | tension-espacio | El momento de más tensión de una obra. Después todo se resuelve.
-acto | tension-espacio | Cada parte grande en que se divide una obra, separada por un descanso o una bajada de telón. Hay uno, tres o cinco según la época.
+acto | tension-espacio | Cada parte grande en que se divide una obra, separada por un descanso o una bajada de telón. Las clásicas suelen tener tres o cinco; hoy, muchas tienen uno.
 cuadro | tension-espacio | Parte de un acto que cambia de lugar o de tiempo.
 escena | tension-espacio | Parte de un acto que empieza cuando entra o sale un personaje. También se llama así el sitio donde se actúa.
 anagnórisis | tension-espacio | El momento en que un personaje **descubre quién es** alguien, o quién es él mismo. En *Edipo rey*, que es el hijo de Layo.
@@ -4579,12 +4579,12 @@ géneros dramáticos | comedia-drama | Los mayores son tragedia, comedia y drama
 melodrama | comedia-drama | Drama de emociones fuertes, buenos y malos muy claros y final justo. Al principio llevaba música.
 géneros menores | tipos-personajes | Piezas cortas y cómicas: el **paso** de Lope de Rueda, el **entremés** de Cervantes, el **sainete** de Ramón de la Cruz.
 paso; pasos | tipos-personajes | Escena corta y cómica en prosa del siglo XVI, con criados y bobos. Los inventó **Lope de Rueda**.
-sainete | tipos-personajes | Pieza cómica corta con costumbres y gente de Madrid. El gran autor es **Ramón de la Cruz**, en el siglo XVIII.
+sainete | tipos-personajes | Pieza cómica corta con costumbres y gente de barrio. El gran autor es **Ramón de la Cruz**, en el siglo XVIII, que retrata Madrid.
 Lope de Rueda | tipos-personajes | Actor y autor sevillano del siglo XVI, de los primeros en vivir del teatro. Llevaba su compañía por los pueblos e inventó los **pasos**: escenas cortas y cómicas en prosa, como *Las aceitunas*.
 entremés | tipos-personajes | Pieza cómica corta que se hacía entre acto y acto de una comedia del Siglo de Oro. Los mejores son de **Cervantes**: *El retablo de las maravillas*.
 Ramón de la Cruz | tipos-personajes | El autor de sainetes del siglo XVIII (1731-1794): piezas cortas y cómicas con la gente de Madrid. *Manolo*, *El Rastro por la mañana*.
 personaje tipo | tipos-personajes | El que representa un oficio, una edad o un vicio más que a una persona: el avaro, el soldado fanfarrón, la criada lista.
-personaje plano; personaje redondo; personaje plano y redondo | tipos-personajes | El **plano** tiene un solo rasgo y no cambia. El **redondo** es complejo, se contradice y cambia a lo largo de la obra.
+personaje plano; personaje redondo; personaje plano y redondo | tipos-personajes | El **plano** tiene un solo rasgo y no cambia. El **redondo** es complejo, se contradice y casi siempre cambia a lo largo de la obra.
 arquetipo | tipos-personajes | El modelo que se repite en historias de todas las épocas: el héroe, el sabio, la madre, el traidor.
 Lope de Vega | teatro-espanol | Dramaturgo madrileño (1562-1635) que cambia el teatro: tres actos, verso, risa y pena juntas, sin las tres unidades y con la honra de tema. *Fuenteovejuna*, *El caballero de Olmedo*.
 Arte nuevo de hacer comedias | teatro-espanol | Poema de **Lope de Vega** (1609) en el que defiende su manera de escribir: tres actos, mezclar risa y pena, saltarse las unidades y dar gusto al público, que es quien paga.
@@ -4599,7 +4599,7 @@ Valle-Inclán | teatro-siglo-xx | Escritor gallego (1866-1936). Inventa el **esp
 esperpento | teatro-siglo-xx | La manera de **Valle-Inclán** de contar España: **deformar** para que se vea la verdad, como en un espejo cóncavo. Personajes como muñecos, risa amarga.
 Luces de bohemia | teatro-siglo-xx | Obra de **Valle-Inclán** (1920 y 1924), el primer esperpento: la última noche de **Max Estrella**, poeta ciego y pobre, por un Madrid absurdo, brillante y hambriento.
 Lorca | teatro-siglo-xx | Federico García Lorca, poeta y dramaturgo granadino (1898-1936). El deseo contra la norma: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba*. Dirigió La Barraca. Lo asesinaron al empezar la guerra.
-La casa de Bernarda Alba | teatro-siglo-xx | Obra de **Lorca** (1936). Una madre encierra a sus cinco hijas ocho años de luto. Todas quieren al mismo hombre, y la menor, Adela, se rebela. Solo salen mujeres.
+La casa de Bernarda Alba | teatro-siglo-xx | Obra de **Lorca** (1936). Una madre encierra a sus cinco hijas ocho años de luto. Tres de ellas quieren al mismo hombre, Pepe el Romano, y la menor, Adela, se rebela. Solo salen mujeres.
 Bodas de sangre | teatro-siglo-xx | Tragedia de **Lorca** (1933). Una novia huye con su antiguo amor el día de la boda, y los dos hombres se matan. La luna y la muerte salen a escena.
 Buero Vallejo; Antonio Buero Vallejo | teatro-siglo-xx | Dramaturgo de Guadalajara (1916-2000), el gran nombre del teatro de posguerra. Critica la España de Franco sin decirlo: personajes ciegos, locos o encerrados que no ven dónde viven.
 Historia de una escalera | teatro-siglo-xx | Obra de **Buero Vallejo** (1949). Tres generaciones de vecinos que sueñan con salir de una escalera pobre y no salen.
@@ -4627,7 +4627,7 @@ Molière | generos-dramaticos | Actor y autor francés (1622-1673). Comedias que
 Racine; Jean Racine; Corneille | generos-dramaticos | Los dos grandes de la tragedia francesa del XVII, con las tres unidades. **Racine**: *Fedra*, la pasión que destruye. **Corneille**: *El Cid*, el honor contra el amor.
 Oscar Wilde; Wilde | comedia-drama | Escritor irlandés (1854-1900) de diálogo ingenioso. *La importancia de llamarse Ernesto* se burla de la buena sociedad. Fue a la cárcel por ser homosexual.
 Peter Brook; Brook; el espacio vacío | teatro-moderno | Director inglés (1925-2022). En *El espacio vacío* dice que basta con que alguien cruce un sitio vacío mientras otro lo mira. Montó un *Mahabharata* de nueve horas.
-teatro | del-texto-a-escena | Unas personas representan una historia delante de otras, en vivo. Tiene un **texto**, lo que está escrito, y una **representación**, lo que pasa en escena.
+teatro | del-texto-a-escena | Unas personas representan una historia delante de otras, en vivo. Casi siempre tiene un **texto**, lo que está escrito, y siempre una **representación**, lo que pasa en escena.
 @ musical
 tema; tema musical | analisis | La melodía principal de una obra, la que se reconoce y vuelve. Puede salir igual o cambiada: en otro tono, más lenta, adornada o en otro instrumento.
 modo; modo mayor; modo menor; mayor y menor | escalas-acordes | El orden de tonos y semitonos de una escala. El **mayor** suena más luminoso y el **menor**, más oscuro: cambia sobre todo la tercera nota. Los antiguos, como el dórico o el frigio, también son modos.
@@ -4656,7 +4656,7 @@ melodía | parametros | Notas una detrás de otra que forman una idea con sentid
 semitono | parametros | La distancia más pequeña de nuestra música: de una tecla del piano a la de al lado. De mi a fa y de si a do hay uno.
 tono | parametros | Dos semitonos, como de do a re. También se llama tono a la tonalidad: «está en el tono de sol».
 tercera mayor | parametros | Intervalo de **4 semitonos**, como de do a mi. Es el que da a un acorde su color luminoso.
-octava | parametros | Intervalo de **12 semitonos**: la misma nota, más aguda o más grave. Su frecuencia es justo el doble.
+octava | parametros | Intervalo de **12 semitonos**: la misma nota, más aguda o más grave. La aguda vibra justo al doble que la grave.
 cuarta justa | parametros | Intervalo de **5 semitonos**, como de do a fa. Es el del principio de muchos himnos.
 quinta justa; intervalo de quinta justa | parametros | Intervalo de **7 semitonos**, como de do a sol. Suena muy estable.
 tercera menor; intervalo de tercera menor | parametros | Intervalo de **3 semitonos**, como de la a do. Es el que da a un acorde su color menor.
@@ -4692,7 +4692,7 @@ heterofonía | textura | Todos hacen la misma melodía a la vez, pero cada uno l
 textura musical | textura | Cómo se combinan las voces que suenan a la vez: una sola, una con acompañamiento, todas juntas o cada una por su lado.
 escala; escala mayor; armadura | escalas-acordes | Notas en orden, de grave a aguda, con unas distancias fijas. **Mayor**: tono, tono, semitono, tono, tono, tono, semitono. **Menor natural**: tono, semitono, tono, tono, semitono, tono, tono. **Pentatónica**: cinco notas. La **armadura** dice qué notas llevan sostenido o bemol en toda la pieza.
 escala menor | escalas-acordes | Escala de color más oscuro que la mayor. La natural es tono, semitono, tono, tono, semitono, tono, tono: de la a la con las teclas blancas.
-escala pentatónica | escalas-acordes | Escala de **cinco** notas, sin semitonos: las teclas negras del piano. Se usa en el folclore, el blues y la música de Asia oriental.
+escala pentatónica | escalas-acordes | Escala de **cinco** notas. La más usada no tiene semitonos: las teclas negras del piano. Se usa en el folclore, el blues y la música de Asia oriental.
 modos | escalas-acordes | Escalas de siete notas con distinto orden de tonos: dórico, frigio, lidio, mixolidio. Se usaban antes de los tonos mayor y menor, y siguen en el flamenco y el jazz.
 tonalidad | escalas-acordes | La nota y la escala en torno a las que gira una pieza. En do mayor, todo descansa en do.
 acorde mayor; acorde menor; inversiones de un acorde; inversión de un acorde; cifrado americano | escalas-acordes | Tres o más notas a la vez, puestas por terceras. **Mayor**: tercera mayor y quinta justa; **menor**, tercera menor. **Inversión**: cambia la nota del bajo; do-mi-sol en primera inversión lleva mi abajo. **Cifrado**: C es do, Am es la menor.
@@ -4786,7 +4786,8 @@ coro mixto; SATB | agrupaciones | El de mujeres y hombres: sopranos, contraltos,
 coro de voces blancas; voces blancas | agrupaciones | El de niñas y niños, o solo de voces agudas.
 orfeón | agrupaciones | Coro grande de personas aficionadas. Muchos nacieron en el XIX entre obreros: el Orfeó Català, el Orfeón Donostiarra.
 a capela; a cappella; cantar a capela; canto a capela; coro a capela | agrupaciones | Cantar sin instrumentos. Viene del italiano, «como en la capilla».
-canon; canon a cuatro voces; quodlibet | agrupaciones | Todos cantan la misma melodía, pero cada voz entra un poco después, como en *Frère Jacques*. Es la forma más sencilla de polifonía.
+canon; canon a cuatro voces | agrupaciones | Todos cantan la misma melodía, pero cada voz entra un poco después, como en *Frère Jacques*. Es la forma más sencilla de polifonía.
+quodlibet | agrupaciones | Cantar a la vez **melodías distintas**, casi siempre conocidas, que encajan entre sí.
 silábico; canto silábico | silabico-melismatico | **Una nota por sílaba**. El texto se entiende muy bien.
 melismático; melisma; canto melismático | silabico-melismatico | **Muchas notas** en una sola sílaba, como en un «aleluya». Manda la melodía sobre el texto.
 neumático | silabico-melismatico | Canto con **unas pocas notas** por sílaba, de dos a cuatro más o menos. Está entre el silábico y el melismático.
@@ -4801,7 +4802,7 @@ gospel | generos-corales | Canto religioso de las iglesias negras de Estados Uni
 dinámica; intensidad | definir-comentar | Lo fuerte o suave que suena la música: de *pianissimo* a *fortissimo*, con *crescendo* y *diminuendo* para pasar poco a poco.
 @ frances
 passé composé; pasado compuesto en francés; diferencia entre passé composé e imparfait; imparfait | verbes | **Passé composé**: lo que pasó y acabó (*j'ai mangé*, *je suis allé*). **Imparfait**: cómo era o lo que se repetía (*il pleuvait*, *j'allais*). En un relato, el primero hace avanzar la historia y el segundo pinta el fondo.
-être o avoir; être ou avoir; verbos con être; accord du participe passé; concordancia del participio | verbes | Casi todos con **avoir**. Con **être**, los de ir y venir (*aller, venir, partir, entrer, sortir, naître, mourir…*) y los pronominales. Con *être*, el participio concuerda con el sujeto: *elle est parti**e***. Con *avoir*, solo si el complemento directo va delante.
+être o avoir; être ou avoir; verbos con être; accord du participe passé; concordancia del participio | verbes | Casi todos con **avoir**. Con **être**, los de ir y venir (*aller, venir, partir, entrer, sortir, naître, mourir…*) y los pronominales. Con *être*, el participio concuerda con el sujeto: *elle est parti**e***. En los pronominales, salvo si el sujeto es «a quién»: *elles se sont parlé*. Con *avoir*, solo si el complemento directo va delante.
 y et en; y en; diferencia entre y y en | pronoms-ecrit | **Y** sustituye a un lugar o a *à* + cosa: *J'y vais*, *J'y pense*. **En** sustituye a *de* + cosa o a una cantidad: *J'en parle*, *J'en veux deux*.
 pronombre en | pronoms-ecrit | Sustituye a *de* + cosa o a una cantidad: *Je parle de l'examen : j'**en** parle. Tu as des frères ? J'**en** ai deux*.
 pronombre y | pronoms-ecrit | Sustituye a un lugar o a *à* + cosa: *Tu vas à Paris ? J'**y** vais. Je pense à l'examen : j'**y** pense*. Para personas no vale: *je pense à elle*.
@@ -4809,17 +4810,17 @@ qui et que; pronoms relatifs; pronombres relativos en francés; où | pronoms-ec
 dont | pronoms-ecrit | Relativo que lleva un *de* dentro: *le livre **dont** je parle*, porque es *parler **de***. También es «cuyo»: *la fille dont le père est médecin*.
 faux amis; falsos amigos en francés; falsos amigos | mots-pieges | Se parecen a una palabra española y dicen otra cosa: *constiper*, estreñir; *entendre*, oír; *attendre*, esperar; *le nom*, el apellido; *salir*, ensuciar; *gâteau*, pastel; *subir*, sufrir; *quitter*, dejar.
 négation; negación en francés; ne pas; ne que; ne jamais | mots-pieges | Dos piezas alrededor del verbo: *ne… pas*, *ne… jamais* (nunca), *ne… rien* (nada), *ne… plus* (ya no), *ne… personne* (nadie). ***Ne… que*** no niega: quiere decir «solo».
-subjonctif; subjuntivo en francés | futur-condition | Detrás de *il faut que*, *bien que*, *pour que*, *avant que* y de los sentimientos: *il faut que tu **sois** là*. No se usa tras *espérer que* ni tras *quand*, al revés que en español.
+subjonctif; subjuntivo en francés | futur-condition | Detrás de *il faut que*, *bien que*, *pour que*, *avant que* y de los sentimientos: *il faut que tu **sois** là*. No se usa tras *espérer que* en afirmativo ni tras *quand*, al revés que en español.
 si en francés; condition; phrases avec si; hypothèse | futur-condition | *Si* + **présent** → futuro (*si tu viens, on ira*). *Si* + **imparfait** → condicional (*si j'avais le temps, je viendrais*). Tras *si* nunca va el futuro ni el condicional.
 futur proche | futur-condition | *Aller* en presente + infinitivo: *je vais partir*, «voy a irme». Para lo que está a punto de pasar o ya está decidido.
-futur simple | futur-condition | Infinitivo + *-ai, -as, -a, -ons, -ez, -ont*: *je partirai*. Irregulares: *je serai, j'aurai, j'irai, je ferai, je verrai*. Va también tras *quand*: *quand tu viendras*.
+futur simple | futur-condition | Infinitivo + *-ai, -as, -a, -ons, -ez, -ont*: *je partirai*. Los acabados en *-re* pierden la *e*: *je prendrai*. Irregulares: *je serai, j'aurai, j'irai, je ferai, je verrai*. Va también tras *quand*: *quand tu viendras*.
 conditionnel | futur-condition | La raíz del futuro con las terminaciones del imperfecto: *je voudrais, tu irais*. Para pedir con educación y en las frases con *si*: *Si j'avais le temps, je viendrais*.
 voix passive; pasiva en francés; on | passif-discours | *Être* + participio, que concuerda: *la lettre est écrit**e** par Marie*. En francés se evita mucho con ***on***: *on a volé mon sac*, «me han robado el bolso».
 discours indirect; estilo indirecto en francés | discours-indirect | *Il dit : « je viens »* → *Il dit qu'il vient*. En pasado cambian los tiempos: presente → imparfait; passé composé → plus-que-parfait; futuro → condicional. Preguntas de sí o no, con *si*.
-c'est ou il est; c'est o il est | accords | ***C'est*** + nombre con artículo (*c'est un médecin*, *c'est mon frère*). ***Il est*** + adjetivo o profesión sin artículo (*il est grand*, *il est médecin*).
-article partitif; partitivo; du de la | accords | Para cantidades sin contar: *du pain, de la confiture, de l'eau, des pâtes*. En negativa y tras una cantidad, solo *de*: *pas de pain*, *un kilo de pommes*.
+c'est ou il est; c'est o il est | accords | ***C'est*** + nombre con artículo o posesivo (*c'est un médecin*, *c'est mon frère*). ***Il est*** + adjetivo o profesión sin artículo (*il est grand*, *il est médecin*).
+article partitif; partitivo; du de la | accords | Para cantidades sin contar: *du pain, de la confiture, de l'eau, des pâtes*. En negativa y tras una cantidad, solo *de*: *pas de pain*, *un kilo de pommes*. Tras *être* no cambia: *ce n'est pas du pain*.
 depuis; il y a; diferencia entre depuis y il y a | comparer-situer | **Depuis**: empezó antes y sigue (*j'habite ici depuis 2020*). **Il y a**: hace, algo ya terminado (*je suis arrivé il y a deux ans*). **Pendant**: durante.
-pendant | comparer-situer | «Durante», con un tiempo ya cerrado: *j'ai habité à Lyon pendant deux ans*. Si todavía dura, es *depuis*.
+pendant | comparer-situer | «Durante», con un tiempo que tiene final: *j'ai habité à Lyon pendant deux ans*, *je resterai pendant deux ans*. Si empezó antes y todavía dura, es *depuis*.
 gérondif; gerundio en francés | but-opposition | ***En*** + participio presente: *en travaillant*. Dice cómo o mientras qué, y tiene el mismo sujeto que el verbo principal.
 connecteurs logiques; conectores en francés; connecteurs | relier | **Causa**: *parce que, car, puisque, grâce à, à cause de*. **Consecuencia**: *donc, alors, c'est pourquoi*. **Oposición**: *mais, cependant, pourtant, malgré*. **Finalidad**: *pour, afin de, pour que*.
 @ italiano
@@ -4827,7 +4828,7 @@ il o lo; il e lo; artículos en italiano; articoli determinativi; articolo deter
 plurali; plural en italiano | articoli-plurali | *-o* → *-i* (*libro, libri*); *-a* → *-e* (*casa, case*); *-e* → *-i* (*notte, notti*). No cambian las acabadas en acento (*città*) ni las extranjeras (*film*). Masculinos en *-a*: *il problema, i problemi*.
 preposizioni articolate; preposizioni; preposiciones en italiano | articoli-plurali | Preposición y artículo juntos: *di + il = del*, *a + lo = allo*, *da + la = dalla*, *in + i = nei*, *su + gli = sugli*. *Con* suele ir suelta.
 passato prossimo; diferencia entre passato prossimo e imperfetto; imperfetto; passato remoto | grammatica | **Passato prossimo**: hecho terminado (*ho mangiato*, *sono andato*). **Imperfetto**: cómo era o qué se repetía (*pioveva*). **Passato remoto**: pasado lejano o literario (*andai*).
-essere o avere; essere e avere; accordo del participio | grammatica | **Essere** con movimiento, cambio y reflexivos: *sono partita*, *mi sono alzato*; el participio concuerda. **Avere** con casi todos los que llevan objeto: *ho letto*.
+essere o avere; essere e avere; accordo del participio | grammatica | **Essere** con ir y venir, cambio y reflexivos: *sono partita*, *mi sono alzato*; el participio concuerda. **Avere** con casi todos los que llevan objeto, *ho letto*, y con *camminare* o *viaggiare*: *ho camminato*.
 congiuntivo; subjuntivo en italiano | congiuntivo | Tras opinión, duda, deseo o emoción: *penso che **sia** vero*, *spero che **venga***. Ojo: *creer* y *pensar* en afirmativo piden subjuntivo, al revés que en español.
 periodo ipotetico; condicionales en italiano; frasi con se | tempo-condizione | **Real**: *se piove, resto a casa*. **Posible**: *se **avessi** tempo, **verrei***. **Imposible**: *se **avessi avuto** tempo, **sarei venuto***. Tras *se*, nunca condicional.
 ci e ne; ci ne | ci-ne-cui | **Ci**: un lugar o *a* + cosa (*ci vado*, *ci penso*). **Ne**: *di* + cosa o una parte (*ne parlo*, *ne voglio due*).
@@ -4838,7 +4839,7 @@ pronomi combinati; pronombres combinados en italiano | pronomi-periodo | *Mi, ti
 passivo; pasiva en italiano; si passivante; si impersonale | forme | *Essere* o *venire* + participio: *il libro **è scritto** da Eco*, *viene letto*. **Si**: *si mangia bene*, *si vendono libri*. ***Va fatto***: «hay que hacerlo».
 mi piace; mi piacciono | forme | Concuerda con lo que gusta: *mi **piace** il mare*, *mi **piacciono** i gatti*. En pasado, con *essere*: *mi è piaciuta la canzone*.
 falsi amici; falsos amigos en italiano; falsos amigos | parole-che-girano | *Burro*, mantequilla; *salire*, subir; *guardare*, mirar; *gamba*, pierna; *aceto*, vinagre; *subire*, sufrir; *largo*, ancho; *topo*, ratón; *caldo*, caliente.
-connettivi; conectores en italiano | connettivi | **Causa**: *perché, siccome, poiché*. **Obstáculo**: *anche se* + indicativo, *benché* y *sebbene* + subjuntivo. **Finalidad**: *per* + infinitivo, *affinché* + subjuntivo. **Consecuencia**: *quindi, perciò*.
+connettivi; conectores en italiano | connettivi | **Causa**: *perché, siccome, poiché*. **Obstáculo**: *anche se* + indicativo (si es un hecho), *benché* y *sebbene* + subjuntivo. **Finalidad**: *per* + infinitivo, *affinché* + subjuntivo. **Consecuencia**: *quindi, perciò*.
 riassunto; resumen en italiano | riassunto | Contar lo esencial con tus palabras, en tercera persona y en presente, sin citas ni opinión.
 @ portugues
 por e para; por y para en portugués; diferença entre por e para | contracoes | **Para**: destino, finalidad, plazo (*vou para Lisboa*, *é para ti*). **Por**: causa, medio, paso, cambio (*passo por aqui*, *obrigado por tudo*). *Por* se contrae: *pelo, pela, pelos, pelas*.
@@ -4846,20 +4847,20 @@ contrações; contracciones en portugués; do da no na; à | contracoes | *De + 
 pretérito perfeito; pretérito perfeito composto; pretérito perfecto en portugués | tempos | **Perfeito simples**: lo que pasó, también hoy (*hoje comi peixe*). **Composto**, *ter* + participio: algo que se viene repitiendo (*tenho estudado muito*). No equivale a «he comido».
 futuro do conjuntivo; futuro de subjuntivo en portugués | futuro-conjuntivo | Tras *quando, se, enquanto, logo que*, hablando del futuro: *quando **vier***, *se **puderes***. Sale de la tercera persona del plural del pasado sin *-am*: *fizeram → fizer*.
 infinitivo pessoal; infinitivo flexionado; infinitivo personal | infinitivo-pronomes | Un infinitivo con persona: *é melhor **irmos***, *para **fazeres** isto*. Terminaciones: *-, -es, -, -mos, -des, -em*.
-colocação dos pronomes; próclise; ênclise; mesóclise; lugar do pronome | lugar-do-pronome | En Portugal, lo normal es **detrás**, con guion: *chamo-me*. Va **delante** tras negación, *que*, pregunta o algunos adverbios: *não me chamo*. **En medio**, con futuro y condicional: *dar-te-ei*.
+colocação dos pronomes; próclise; ênclise; mesóclise; lugar do pronome | lugar-do-pronome | En Portugal, lo normal es **detrás**, con guion: *chamo-me*. Va **delante** tras negación, *que*, una palabra interrogativa (*quem, onde…*) o algunos adverbios: *não me chamo*. **En medio**, con futuro y condicional: *dar-te-ei*.
 conjuntivo; subjuntivo en portugués; presente do conjuntivo | conjuntivo | Tras deseo, duda, *talvez*, *embora*, *para que*: *quero que **venhas***, *embora **chova***.
 falsos amigos em português; falsos amigos en portugués; falsos amigos | palavras-que-viram | *Esquisito*, raro; *polvo*, pulpo; *borracha*, goma; *escritório*, oficina; *oficina*, taller; *apelido*, apellido; *cena*, escena; *largo*, ancho; *ligar*, llamar.
 gostar de; verbos con preposición en portugués | palavras-que-viram | *Gostar* lleva siempre *de*: *gosto **de** ler*, *gosto **do** mar*. También: *precisar de*, *acreditar em*, *assistir a*.
 crase; acento grave | contracoes | El acento de *à*: la preposición *a* con el artículo *a*, como en *vou à praia*.
 voz passiva em português; pasiva en portugués | infinitivo-pronomes | *Ser* + participio que concuerda + *por*: *o livro **foi escrito** pela autora*. *Estar* + participio dice el resultado: *a porta está fechada*.
-plurais em português; plural em -ão; plural en portugués | escrita | *-ão* da tres plurales: *mão → mãos*, *leão → leões*, *pão → pães*. *-l* pasa a *-is*: *animal → animais*. *-m* pasa a *-ns*: *homem → homens*.
+plurais em português; plural em -ão; plural en portugués | escrita | *-ão* da tres plurales: *mão → mãos*, *leão → leões*, *pão → pães*. *-l* pasa a *-is*: *animal → animais*; las llanas en *-il*, a *-eis*: *fácil → fáceis*. *-m* pasa a *-ns*: *homem → homens*.
 @ aleman
 Nominativ; Akkusativ; Dativ; Genitiv; casos en alemán; los casos | kasus | **Nominativ**: el sujeto. **Akkusativ**: el objeto directo (*den, die, das*). **Dativ**: a quién (*dem, der, dem, den -n*). **Genitiv**: de quién (*des -s, der*).
 Wechselpräpositionen; preposiciones con acusativo o dativo | praepositionen | *An, auf, hinter, in, neben, über, unter, vor, zwischen*. ***Wohin?***, adónde: **acusativo** (*in die Schule*). ***Wo?***, dónde: **dativo** (*in der Schule*).
 wohin y wo; wo o wohin | praepositionen | ***Wohin***, adónde: con acusativo, *ich gehe in die Schule*. ***Wo***, dónde: con dativo, *ich bin in der Schule*. Vale con las nueve preposiciones dobles.
 preposiciones con acusativo; Präpositionen mit Akkusativ | praepositionen | *durch, für, gegen, ohne, um*: llevan siempre acusativo. *Für dich*, «para ti»; *ohne den Hund*, «sin el perro».
 Präpositionen mit Dativ; preposiciones con dativo | praepositionen | *aus, bei, mit, nach, seit, von, zu*: llevan siempre dativo. *Mit dem Bus*, «en autobús».
-Perfekt; haben o sein; Partizip II; participio en alemán | verben | *Haben* o *sein* + participio al final. **Sein** con movimiento y cambio: *ich bin gefahren*. Regulares, *ge-…-t* (*gemacht*); irregulares, *ge-…-en* (*gesehen*). Sin *ge-*: los de *be-, ver-, er-* y los en *-ieren*.
+Perfekt; haben o sein; Partizip II; participio en alemán | verben | *Haben* o *sein* + participio al final. **Sein** si vas de un sitio a otro o cambias de estado: *ich bin gefahren*, *ich bin aufgewacht*. Bailar no cuenta: *ich habe getanzt*. Regulares, *ge-…-t* (*gemacht*); irregulares, *ge-…-en* (*gesehen*). Sin *ge-*: los de *be-, ver-, er-* y los en *-ieren*.
 Präteritum; pasado en alemán | verben | El pasado de los textos escritos, y también al hablar con *sein, haben* y los modales: *ich war, ich hatte, ich konnte*. Regulares: *-te*.
 Konjunktiv II; würde; condicional en alemán | passiv-konjunktiv | Lo irreal y lo cortés: *wenn ich Zeit **hätte**, **würde** ich kommen*; *ich **möchte** einen Kaffee*. Propios: *wäre, hätte, könnte, müsste*. Los demás, *würde* + infinitivo.
 Passiv; pasiva en alemán; werden | passiv-konjunktiv | *Werden* + participio: *das Haus **wird gebaut***. Pasado: *wurde gebaut*; *ist gebaut worden*. Quién lo hace, con *von*.
