@@ -848,6 +848,7 @@ westfalia+paz/westfalia | 1648 | Pone fin a la guerra de los Treinta Años. Espa
 pirineos+paz/tratado/firm | 1659 | España cede a Francia el Rosellón y parte de la Cerdaña. | historia/austrias-menores
 utrecht+paz/utrecht | 1713 | Reconoce a Felipe V como rey, y España pierde sus tierras de Europa, Gibraltar y Menorca. | historia/borbones
 perd/perdio/pas+gibraltar | 1704 | La toma una flota inglesa y holandesa en la guerra de Sucesión. España la cede en el Tratado de Utrecht, en 1713. | historia/borbones
+1714/11+septiembre/caid/cay/cayo+barcelona | 1714 | El 11 de septiembre, tras más de un año de sitio, Barcelona cae ante el ejército de Felipe V. Cataluña pierde sus instituciones con el Decreto de Nueva Planta de 1716. | historia/borbones
 nueva+planta | 1707-1716 | Valencia y Aragón, en 1707; Mallorca, en 1715; Cataluña, en 1716. | historia/borbones
 trafalgar | 21 de octubre de 1805 | La flota inglesa de Nelson vence a la francesa y la española. | historia/crisis-antiguo-regimen
 bailen | 19 de julio de 1808 | Primera gran derrota de un ejército de Napoleón en campo abierto. | historia/crisis-antiguo-regimen
@@ -914,4 +915,229 @@ constitucion+=1869/sexenio | 6 de junio de 1869 | Es la del Sexenio, la primera 
 semana+tragica | 26 de julio a 2 de agosto de 1909 | Barcelona protesta contra el envío de reservistas a Marruecos. | historia/alfonso-xiii
 annual | Julio de 1921 | Los rifeños de Abd el-Krim derrotan al ejército español. Mueren unos 10 000 soldados. | historia/alfonso-xiii
 pactos+moncloa | 25 de octubre de 1977 | Gobierno, partidos y sindicatos acuerdan cómo frenar la crisis económica. | historia/transicion
+`;
+// Año a año: lo más importante de la Historia de España, en frases que se entienden solas («¿qué pasó en 1640?»). año | qué pasó | leccion de Historia
+window.ANALES = String.raw`
+218 | En el año 218 a. C. los romanos desembarcan en Ampurias, durante la guerra contra Cartago: empieza la conquista de Hispania. | roma-visigodos
+409 | Suevos, vándalos y alanos entran en la Península. El poder romano se deshace. | roma-visigodos
+476 | Cae el último emperador romano de Occidente. En la Península mandan ya los pueblos germánicos. | roma-visigodos
+589 | En el III Concilio de Toledo, el rey visigodo Recaredo hace oficial el catolicismo. | roma-visigodos
+711 | Un ejército musulmán cruza el Estrecho y vence al rey visigodo Rodrigo en Guadalete. Es el fin del reino visigodo. | al-andalus
+718 | Pelayo se pone al frente de los astures, según la tradición. La batalla de Covadonga suele fecharse en 722. | reinos-cristianos
+722 | Pelayo vence en Covadonga, según la fecha más aceptada. Nace el reino de Asturias. | reinos-cristianos
+756 | Abderramán I toma Córdoba y crea un emirato independiente de Bagdad. | al-andalus
+778 | Los vascones atacan la retaguardia de Carlomagno en Roncesvalles. | reinos-cristianos
+929 | Abderramán III se proclama califa en Córdoba. | al-andalus
+1002 | Muere Almanzor, y con él se acaba la fuerza del califato. | al-andalus
+1031 | Desaparece el califato de Córdoba y al-Ándalus se parte en reinos de taifas. | al-andalus
+1035 | Muere Sancho III el Mayor de Navarra y sus hijos se reparten sus tierras: Castilla y Aragón pasan a ser reinos. | reinos-cristianos
+1085 | Alfonso VI de León y Castilla toma Toledo. | reinos-cristianos
+1086 | Los almorávides, llegados del norte de África, vencen a Alfonso VI en Sagrajas. | al-andalus
+1094 | El Cid conquista Valencia. | reinos-cristianos
+1118 | Alfonso I el Batallador, rey de Aragón, toma Zaragoza. | reinos-cristianos
+1137 | Se acuerda la boda de Petronila de Aragón con Ramón Berenguer IV, conde de Barcelona. De ahí nace la Corona de Aragón. | reinos-cristianos
+1147 | Los almohades empiezan a adueñarse de al-Ándalus. Lisboa pasa a manos de Portugal. | al-andalus
+1157 | Muere Alfonso VII, y Castilla y León se separan hasta 1230. | reinos-cristianos
+1188 | Alfonso IX reúne las Cortes de León, las primeras en las que consta que participan las ciudades. | reinos-cristianos
+1195 | Los almohades derrotan a Alfonso VIII de Castilla en Alarcos. | al-andalus
+1212 | Los reyes cristianos vencen a los almohades en las Navas de Tolosa y se abre el camino del Guadalquivir. | reinos-cristianos
+1229 | Jaime I de Aragón conquista Mallorca. | reinos-cristianos
+1230 | Fernando III une para siempre Castilla y León. | reinos-cristianos
+1236 | Fernando III toma Córdoba. | reinos-cristianos
+1238 | Jaime I entra en Valencia. En Granada nace el reino nazarí, el último de al-Ándalus. | al-andalus
+1248 | Fernando III toma Sevilla. | reinos-cristianos
+1340 | Alfonso XI de Castilla vence a los benimerines en la batalla del Salado. Ya no habrá más invasiones desde África. | reinos-cristianos
+1348 | La Peste Negra llega a la Península. Mueren tantas personas que faltan brazos para el campo. | reinos-cristianos
+1369 | Enrique de Trastámara mata a su hermanastro Pedro I y se queda con el trono de Castilla. Empieza la dinastía Trastámara. | reinos-cristianos
+1391 | Se asaltan juderías en muchas ciudades. Hay miles de muertos y de bautismos forzados. | tres-culturas-navarra
+1412 | Compromiso de Caspe: Fernando de Antequera, un Trastámara, es elegido rey de Aragón. | reinos-cristianos
+1462 | Empieza la guerra civil catalana, con campesinos de remensa levantados contra sus señores. | reinos-cristianos
+1469 | Isabel de Castilla y Fernando de Aragón se casan en Valladolid. | monarquia-hispanica
+1474 | Isabel se proclama reina de Castilla. Tendrá que ganar una guerra contra los partidarios de Juana la Beltraneja. | monarquia-hispanica
+1478 | El papa autoriza la Inquisición en Castilla, a petición de los Reyes Católicos. | monarquia-hispanica
+1479 | Fernando hereda Aragón: las dos coronas quedan unidas por el matrimonio. En Alcáçovas, Portugal reconoce a Isabel como reina. | monarquia-hispanica
+1486 | La Sentencia Arbitral de Guadalupe acaba con los malos usos que sufrían los campesinos de remensa. | monarquia-hispanica
+1492 | Los Reyes Católicos toman Granada el 2 de enero y en marzo expulsan a los judíos. Colón llega a América el 12 de octubre. Nebrija publica su *Gramática castellana*. | monarquia-hispanica
+1494 | Castilla y Portugal se reparten el Atlántico en el Tratado de Tordesillas. | austrias-mayores
+1504 | Muere Isabel la Católica. Hereda Castilla su hija Juana. | monarquia-hispanica
+1512 | Fernando el Católico conquista Navarra. | monarquia-hispanica
+1516 | Muere Fernando el Católico y hereda todos los reinos su nieto Carlos I. | austrias-mayores
+1519 | Carlos I es elegido emperador. Hernán Cortés empieza la conquista de México, y Magallanes sale para dar la vuelta al mundo. | austrias-mayores
+1520 | Las ciudades de Castilla se levantan contra Carlos I: es la guerra de las Comunidades. En Valencia siguen las Germanías. | austrias-mayores
+1521 | Los comuneros son derrotados en Villalar el 23 de abril. Cortés toma Tenochtitlan. | austrias-mayores
+1522 | Elcano termina en Sanlúcar la primera vuelta al mundo. | austrias-mayores
+1525 | Las tropas de Carlos I vencen en Pavía y capturan al rey de Francia. | austrias-mayores
+1532 | Pizarro captura al inca Atahualpa en Cajamarca. | austrias-mayores
+1542 | Las Leyes Nuevas prohíben hacer esclavos a los indígenas y limitan las encomiendas. | austrias-mayores
+1545 | Se descubre la plata de Potosí. Empieza el Concilio de Trento. | austrias-mayores
+1547 | Carlos I vence a los príncipes protestantes en Mühlberg. | austrias-mayores
+1556 | Carlos I deja el trono. Felipe II hereda los reinos hispánicos, Italia, Flandes y América; el Imperio pasa a su tío Fernando. | austrias-mayores
+1557 | Felipe II vence a Francia en San Quintín. Ese mismo año, la Hacienda suspende pagos. | austrias-mayores
+1561 | Felipe II fija la corte en Madrid. | austrias-mayores
+1568 | Se rebelan Flandes y los moriscos de las Alpujarras. | austrias-mayores
+1571 | La Liga Santa vence a la flota turca en Lepanto. | austrias-mayores
+1580 | Felipe II hereda Portugal y su imperio. | austrias-mayores
+1588 | Fracasa la Armada enviada contra Inglaterra. | austrias-mayores
+1598 | Muere Felipe II. Empieza Felipe III, el primer Austria menor. | austrias-menores
+1609 | Felipe III ordena expulsar a los moriscos y firma con las Provincias Unidas la Tregua de los Doce Años. | austrias-menores
+1621 | Empieza el reinado de Felipe IV, con el conde-duque de Olivares. Se acaba la tregua en Flandes. | austrias-menores
+1640 | Se rebelan Cataluña y Portugal contra la política de Olivares. | austrias-menores
+1643 | Cae Olivares, y los tercios son derrotados en Rocroi. | austrias-menores
+1648 | La Paz de Westfalia cierra la guerra de los Treinta Años. España reconoce la independencia de las Provincias Unidas. | austrias-menores
+1659 | Paz de los Pirineos: España cede a Francia el Rosellón y parte de la Cerdaña. | austrias-menores
+1665 | Muere Felipe IV y hereda Carlos II, con tres años. | austrias-menores
+1668 | España reconoce la independencia de Portugal. | austrias-menores
+1700 | Muere sin hijos Carlos II, el último Austria. Deja el trono a Felipe de Anjou, nieto de Luis XIV. | borbones
+1701 | Felipe V llega a España y empieza la Guerra de Sucesión contra los partidarios del archiduque Carlos. | borbones
+1704 | Una flota inglesa y holandesa toma Gibraltar. | borbones
+1707 | Felipe V gana en Almansa y quita sus fueros a Valencia y a Aragón. | borbones
+1713 | Paz de Utrecht: Europa reconoce a Felipe V, y España pierde sus tierras europeas, Gibraltar y Menorca. | borbones
+1714 | El 11 de septiembre, tras más de un año de sitio, Barcelona cae ante el ejército de Felipe V. | borbones
+1716 | El Decreto de Nueva Planta de Cataluña suprime sus instituciones. | borbones
+1733 | Felipe V firma con Francia el primer Pacto de Familia. | borbones
+1746 | Muere Felipe V y empieza el reinado de Fernando VI. | reformismo-ilustrado
+1749 | Ensenada ordena el Catastro para repartir mejor los impuestos. También manda la prisión general de los gitanos, la Gran Redada. | reformismo-ilustrado
+1759 | Carlos III, que era rey de Nápoles, hereda el trono de España. | reformismo-ilustrado
+1766 | Motín de Esquilache: Madrid protesta por el precio del pan y por las normas sobre capas y sombreros. | reformismo-ilustrado
+1767 | Carlos III expulsa a los jesuitas. | reformismo-ilustrado
+1778 | Se abre el comercio con América a muchos puertos españoles. Se acaba el monopolio de Cádiz. | reformismo-ilustrado
+1783 | Paz de Versalles: España recupera Menorca y Florida tras ayudar a las colonias inglesas de América. | reformismo-ilustrado
+1788 | Muere Carlos III y empieza Carlos IV. | reformismo-ilustrado
+1789 | Estalla la Revolución francesa. Floridablanca cierra la frontera a sus ideas. | crisis-antiguo-regimen
+1793 | España entra en guerra contra la Francia que ha guillotinado a Luis XVI. | crisis-antiguo-regimen
+1795 | Paz de Basilea con Francia. Jovellanos publica su *Informe sobre la Ley Agraria*. | reformismo-ilustrado
+1805 | La flota española y francesa pierde en Trafalgar contra la de Nelson. | crisis-antiguo-regimen
+1807 | Godoy firma en Fontainebleau que las tropas de Napoleón crucen España hacia Portugal. | crisis-antiguo-regimen
+1808 | En marzo, el motín de Aranjuez derriba a Godoy y Carlos IV deja el trono a Fernando VII. El 2 de mayo se levanta Madrid. En Bayona, los dos reyes entregan la corona a Napoleón, que nombra a su hermano José. En julio, victoria en Bailén. | crisis-antiguo-regimen
+1810 | Se reúnen las Cortes en la Isla de León, cerca de Cádiz. En México, el Grito de Dolores empieza la independencia. | cadiz-1812
+1812 | El 19 de marzo se aprueba la Constitución de Cádiz, la Pepa. | cadiz-1812
+1813 | Wellington vence en Vitoria. Napoleón devuelve la corona a Fernando VII con el Tratado de Valençay. | crisis-antiguo-regimen
+1814 | Fernando VII vuelve, anula la Constitución y persigue a los liberales. | fernando-vii
+1820 | Riego se pronuncia en Las Cabezas de San Juan y el rey jura la Constitución. Empieza el Trienio Liberal. | fernando-vii
+1823 | Los Cien Mil Hijos de San Luis, un ejército francés, devuelven a Fernando VII el poder absoluto. | fernando-vii
+1824 | La derrota de Ayacucho acaba con el dominio español en la América continental. | fernando-vii
+1830 | Fernando VII publica la Pragmática Sanción, para que pueda reinar una mujer. Nace Isabel. | fernando-vii
+1833 | Muere Fernando VII. María Cristina es regente de Isabel II y empieza la primera guerra carlista. Javier de Burgos divide España en provincias. | isabel-ii
+1834 | María Cristina concede el Estatuto Real. Hay una epidemia de cólera. | isabel-ii
+1835 | Mendizábal llega al Gobierno y cierra conventos. | constituciones-desamortizacion
+1836 | Mendizábal desamortiza los bienes del clero. El motín de La Granja obliga a volver a la Constitución de 1812. | constituciones-desamortizacion
+1837 | Se aprueba una Constitución progresista. | constituciones-desamortizacion
+1839 | Espartero y Maroto firman el Convenio de Vergara: acaba en el norte la primera guerra carlista. | isabel-ii
+1840 | María Cristina se marcha, y Espartero toma el poder. Será regente desde 1841. | isabel-ii
+1842 | Espartero bombardea Barcelona para acabar con una revuelta. | isabel-ii
+1843 | Cae Espartero. Las Cortes declaran mayor de edad a Isabel II, con 13 años. | isabel-ii
+1844 | Narváez llega al Gobierno y empieza la Década Moderada. Se crea la Guardia Civil. | isabel-ii
+1845 | Se aprueba la Constitución moderada y se reforman los impuestos. | constituciones-desamortizacion
+1848 | Se abre el ferrocarril de Barcelona a Mataró, el primero de la Península. | industria
+1851 | España firma un Concordato con la Iglesia, que acepta las tierras ya vendidas a cambio de que el Estado la mantenga. | isabel-ii
+1854 | O'Donnell se pronuncia en Vicálvaro. Vuelve Espartero: empieza el Bienio Progresista. | isabel-ii
+1855 | Desamortización de Madoz y Ley de Ferrocarriles. En Barcelona se hace la primera huelga general. | economia-sociedad-xix
+1856 | O'Donnell acaba con el Bienio Progresista, y Narváez vuelve al Gobierno. | isabel-ii
+1857 | Ley Moyano, que organiza la enseñanza durante más de un siglo. Se hace el primer censo moderno: 15,5 millones de habitantes. | isabel-ii
+1859 | La Unión Liberal de O'Donnell lleva al país a la guerra de África, contra Marruecos. | isabel-ii
+1866 | Progresistas y demócratas acuerdan en Ostende echar a Isabel II. Quiebran bancos y ferrocarriles. | sexenio
+1868 | En septiembre, la Gloriosa destrona a Isabel II. En octubre empieza en Cuba la guerra de los Diez Años y nace la peseta. | sexenio
+1869 | Se aprueba la primera Constitución democrática. | sexenio
+1870 | Las Cortes eligen rey a Amadeo de Saboya. En diciembre disparan a Prim, que muere a los tres días. | sexenio
+1871 | Amadeo I llega a España y jura la Constitución. | sexenio
+1872 | Empieza la última guerra carlista. | sexenio
+1873 | Amadeo renuncia y el 11 de febrero se proclama la Primera República. En verano, la revuelta de los cantones. | sexenio
+1874 | En enero, el general Pavía disuelve las Cortes. En diciembre, Martínez Campos se pronuncia en Sagunto y vuelve la monarquía. | sexenio
+1875 | Alfonso XII entra en España y Cánovas empieza a montar la Restauración. | restauracion
+1876 | Se aprueba la Constitución de la Restauración. Acaba la última guerra carlista y se suprimen los fueros vascos. | restauracion
+1878 | La Paz de Zanjón cierra la guerra de los Diez Años en Cuba. Una ley electoral vuelve al voto censitario. | restauracion
+1879 | Pablo Iglesias funda el PSOE. | movimiento-obrero
+1881 | Sagasta forma su primer Gobierno con el rey Alfonso XII: arranca el turno. | restauracion
+1885 | Muere Alfonso XII. Cánovas y Sagasta acuerdan en El Pardo sostener la regencia de María Cristina. | restauracion
+1886 | Nace Alfonso XIII, ya rey. Se acaba del todo la esclavitud en Cuba. | restauracion
+1887 | La Ley de Asociaciones permite los sindicatos. | movimiento-obrero
+1888 | Se funda la UGT. Barcelona celebra su primera Exposición Universal. | movimiento-obrero
+1890 | Vuelve el sufragio universal masculino. Se celebra el primer Primero de Mayo. | restauracion
+1892 | Las Bases de Manresa piden autonomía para Cataluña. | nacionalismos-98
+1895 | Empieza en Cuba la guerra definitiva, con José Martí. Sabino Arana funda el PNV. | nacionalismos-98
+1897 | Un anarquista asesina a Cánovas. España concede la autonomía a Cuba, tarde. | nacionalismos-98
+1898 | Explota el *Maine* en La Habana y Estados Unidos entra en guerra. España pierde Cuba, Puerto Rico y Filipinas con el Tratado de París. | nacionalismos-98
+1901 | Se funda la Lliga Regionalista. | nacionalismos-98
+1902 | Alfonso XIII empieza a reinar, con 16 años. | alfonso-xiii
+1906 | La conferencia de Algeciras reparte Marruecos entre Francia y España. Un anarquista atenta contra Alfonso XIII el día de su boda. | alfonso-xiii
+1907 | Empieza el Gobierno largo de Maura. En Cataluña arrasa la coalición Solidaritat Catalana. | alfonso-xiii
+1909 | Barcelona se levanta en julio contra el envío de reservistas a Marruecos: es la Semana Trágica. | alfonso-xiii
+1910 | Nace la CNT. Las mujeres pueden matricularse en la universidad sin pedir permiso. | movimiento-obrero
+1912 | Un anarquista asesina a Canalejas. España y Francia acuerdan el protectorado de Marruecos. | alfonso-xiii
+1914 | España se queda neutral en la Primera Guerra Mundial. Nace la Mancomunitat de Catalunya. | alfonso-xiii
+1917 | Triple crisis: militares en las Juntas de Defensa, políticos en la Asamblea de Parlamentarios y obreros en la huelga general de agosto. | alfonso-xiii
+1918 | La gripe de 1918 mata a unas 200 000 personas en España. | poblacion-ciudades-xix
+1919 | La huelga de La Canadiense, en Barcelona, consigue la jornada de ocho horas. | movimiento-obrero
+1921 | Matan al presidente Dato en marzo. En julio, desastre de Annual en Marruecos. Nace el PCE. | alfonso-xiii
+1923 | El 13 de septiembre, Primo de Rivera da un golpe de Estado que el rey acepta. | primo-de-rivera
+1925 | España y Francia desembarcan en Alhucemas. El Directorio Militar da paso al Directorio Civil. | primo-de-rivera
+1927 | Varios poetas jóvenes homenajean a Góngora en Sevilla: de ahí el nombre de la generación del 27. Nace la FAI, anarquista. | primo-de-rivera
+1929 | Se celebran la Exposición Iberoamericana de Sevilla y la Internacional de Barcelona. En octubre cae la bolsa de Nueva York. | primo-de-rivera
+1930 | Dimite Primo de Rivera. En agosto, la oposición pacta en San Sebastián traer la República. | primo-de-rivera
+1931 | Los republicanos ganan en las ciudades el 12 de abril, y el 14 se proclama la Segunda República. En octubre las Cortes aprueban el voto de las mujeres, y en diciembre, la Constitución. | segunda-republica
+1932 | Fracasa el golpe de Sanjurjo. Se aprueban la Reforma Agraria, el Estatuto de Cataluña y el divorcio. | reformas-republica
+1933 | Matanza de Casas Viejas en enero. En noviembre ganan las derechas, en las primeras generales en que votan las mujeres. | bienio-frente-popular
+1934 | En octubre, revolución en Asturias y proclamación del Estado catalán. El ejército acaba con las dos. | bienio-frente-popular
+1936 | En febrero gana el Frente Popular. El 17 y el 18 de julio, una parte del ejército se subleva y empieza la guerra. El 1 de octubre, Franco es jefe del Estado en su zona. | bienio-frente-popular
+1937 | La Legión Cóndor bombardea Gernika en abril. Franco une a falangistas y carlistas en un partido único. En octubre ha caído todo el norte. | fases-guerra
+1938 | De julio a noviembre, batalla del Ebro. Franco aprueba el Fuero del Trabajo. | fases-guerra
+1939 | En enero cae Barcelona. El 1 de abril, Franco da por terminada la guerra. | fases-guerra
+1940 | Franco se reúne con Hitler en Hendaya. Una ley persigue a la masonería y al comunismo. | franquismo
+1941 | La División Azul sale a luchar junto a Alemania contra la Unión Soviética. | franquismo
+1942 | La Ley de Cortes crea un parlamento sin partidos ni elecciones libres. | franquismo
+1945 | Acaba la guerra mundial, y el régimen intenta parecer menos fascista: aprueba el Fuero de los Españoles. | franquismo
+1946 | La ONU condena el régimen y pide retirar los embajadores de Madrid. | franquismo
+1947 | La Ley de Sucesión declara España un reino en el que Franco manda de por vida. | franquismo
+1951 | Barcelona deja de usar el tranvía en protesta por la subida del billete. | oposicion-franquismo
+1952 | Se acaban las cartillas de racionamiento. | economia-franquismo
+1953 | Franco firma el Concordato con el Vaticano y los pactos con Estados Unidos, que instala bases militares. | franquismo
+1955 | España entra en la ONU. | franquismo
+1956 | Primeras protestas grandes de estudiantes. Marruecos se hace independiente. | oposicion-franquismo
+1957 | Los tecnócratas entran en el Gobierno. Seis países firman el Tratado de Roma, origen de la Unión Europea. | economia-franquismo
+1958 | La Ley de Principios del Movimiento repite las ideas del régimen. La de Convenios Colectivos permite negociar salarios. | franquismo
+1959 | El Plan de Estabilización acaba con la autarquía. Nace ETA. | economia-franquismo
+1962 | Huelgas en Asturias. La oposición se reúne en Múnich, y España pide entrar en la Comunidad Económica Europea. | oposicion-franquismo
+1963 | Fusilan al comunista Julián Grimau. Se crea el Tribunal de Orden Público. | oposicion-franquismo
+1964 | Arranca el primer Plan de Desarrollo. El régimen celebra sus «25 años de paz». | economia-franquismo
+1966 | La Ley de Prensa de Fraga quita la censura previa, pero mantiene las sanciones. Se vota la Ley Orgánica del Estado. | franquismo
+1967 | Entra en vigor la Ley Orgánica del Estado. | franquismo
+1968 | Guinea Ecuatorial se hace independiente. ETA comete sus primeros asesinatos. | oposicion-franquismo
+1969 | Franco nombra sucesor a Juan Carlos de Borbón. Salta el escándalo Matesa. | franquismo
+1970 | Proceso de Burgos contra miembros de ETA. La Ley General de Educación hace obligatoria la escuela hasta los 14 años. | oposicion-franquismo
+1973 | ETA asesina a Carrero Blanco en diciembre. Empieza la crisis del petróleo. | oposicion-franquismo
+1974 | Ejecutan a Salvador Puig Antich. El PCE y otros grupos forman la Junta Democrática. | oposicion-franquismo
+1975 | En septiembre, últimos fusilamientos del régimen. En noviembre, la Marcha Verde entra en el Sáhara, y el día 20 muere Franco. El 22, Juan Carlos I es rey. | transicion
+1976 | El rey nombra presidente a Suárez en julio. En diciembre se aprueba en referéndum la Ley para la Reforma Política. | transicion
+1977 | Asesinan a los abogados laboralistas de Atocha. Se legaliza el PCE. El 15 de junio, primeras elecciones libres desde 1936. En octubre, Pactos de la Moncloa y Ley de Amnistía. | transicion
+1978 | El 6 de diciembre se aprueba en referéndum la Constitución. | constitucion-1978
+1979 | Primeras elecciones municipales de la democracia. Se votan los estatutos de Cataluña y del País Vasco. | constitucion-1978
+1980 | Primeras elecciones autonómicas, en el País Vasco y Cataluña. | constitucion-1978
+1981 | Dimite Suárez. El 23 de febrero, Tejero asalta el Congreso y el golpe fracasa. Se aprueba el divorcio. | transicion
+1982 | España entra en la OTAN. En octubre, el PSOE de Felipe González gana con mayoría absoluta. | democracia
+1985 | España firma su entrada en la Comunidad Económica Europea. Se permite el aborto en tres supuestos. | espana-europa-mundo
+1986 | El 1 de enero, España entra en la Comunidad Económica Europea. En marzo, un referéndum decide seguir en la OTAN. | espana-europa-mundo
+1988 | El 14 de diciembre, una huelga general para el país. | democracia
+1992 | Expo de Sevilla y Juegos Olímpicos de Barcelona. Se firma el Tratado de Maastricht, que crea la Unión Europea. | democracia
+1996 | El PP de José María Aznar gana las elecciones. | democracia
+1997 | ETA asesina a Miguel Ángel Blanco, y millones de personas salen a la calle. | memoria
+2002 | El 1 de enero empiezan a usarse los billetes y las monedas de euro. | espana-europa-mundo
+2003 | El Gobierno apoya la guerra de Irak, con grandes manifestaciones en contra. | democracia
+2004 | El 11 de marzo, un atentado yihadista en trenes de Madrid deja 193 víctimas mortales. Tres días después gana el PSOE de Zapatero. Se aprueba la ley contra la violencia de género. | democracia
+2005 | Se aprueba el matrimonio entre personas del mismo sexo. | mujeres-dictadura-democracia
+2006 | Entra en vigor el nuevo Estatut de Cataluña. | nacionalismos-memoria
+2007 | Se aprueban la Ley de Igualdad y la Ley de Memoria Histórica. | mujeres-dictadura-democracia
+2008 | Estalla la burbuja inmobiliaria y empieza una crisis larga, con mucho paro. | retos-actuales
+2010 | El Tribunal Constitucional recorta el Estatut de Cataluña. El Gobierno aplica recortes por la crisis. | nacionalismos-memoria
+2011 | El 15 de mayo empieza el 15-M. En octubre, ETA anuncia el fin de la violencia. En noviembre gana el PP de Rajoy. | democracia
+2012 | Reforma laboral, rescate a la banca y dos huelgas generales. | retos-actuales
+2014 | Juan Carlos I abdica en junio, y empieza el reinado de Felipe VI. | democracia
+2015 | Podemos y Ciudadanos entran con fuerza en el Congreso: se acaba el reparto entre dos grandes partidos. | democracia
+2017 | El 1 de octubre se vota en Cataluña en un referéndum que el Tribunal Constitucional había suspendido. A final de mes, el Senado autoriza el artículo 155. | nacionalismos-memoria
+2018 | ETA se disuelve en mayo. En junio, una moción de censura lleva al Gobierno a Pedro Sánchez. | democracia
+2019 | Sacan los restos de Franco del Valle de los Caídos. Hay dos elecciones generales, y Vox entra en el Congreso. | memoria
+2020 | Primer Gobierno de coalición desde la República. En marzo, estado de alarma por la covid. | democracia
+2021 | Se aprueba la ley que regula la eutanasia. | retos-actuales
+2022 | Se aprueba la Ley de Memoria Democrática. | memoria
+2024 | Se reforma el artículo 49 de la Constitución, sobre la discapacidad. Se aprueba la ley de amnistía por el *procés*. | nacionalismos-memoria
+2026 | Se reforma el artículo 69 de la Constitución, para que Formentera elija su propio senador. En noviembre, el PP gana las elecciones generales. | democracia
 `;

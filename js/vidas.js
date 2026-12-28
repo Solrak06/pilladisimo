@@ -75,5 +75,8 @@
     for (const x of hitos()) { if (b && x.g.length <= b.g.length || !x.g.every(r => { r.lastIndex = 0; return r.test(z); })) continue; const queda = x.g.reduce((s, r) => s.replace(r, ' '), z).split(/[^a-z0-9ñ]+/).filter(w => w && !HUECA.test(w)); if (!queda.length) b = x; }
     return b && { h: `<p><b>${b.f}</b></p><p>${b.t}</p>`, u: b.u };
   }
-  const API = { responde, quien, lee, gob, norm, hito, hitos }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.VIDA = API;
+  // «¿qué pasó en 1640?»: el año, en ANALES
+  let AN = null; const anales = () => AN || (AN = Object.fromEntries((raiz.ANALES || '').split('\n').map(l => l.split(' | ').map(x => x.trim())).filter(c => c.length === 3).map(c => [c[0], { h: c[1], t: c[2] }])));
+  const elAno = n => { const x = n.match(/^(?:y )?(?:dime |sabes )?(?:que (?:cosas? )?(?:importantes? )?(?:paso|pasaron|ocurrio|ocurrieron|sucedio|hubo)|(?:que )?(?:hechos|acontecimientos)(?: importantes)?(?: hubo| ocurrieron| pasaron)?|por que es (?:importante|famoso|clave)|(?:que )?importancia (?:de|del|tiene|tuvo))(?: en espana)?(?: en| de| el| la historia| en la historia)*(?: ano)? (\d{3,4})(?: a ?c)?(?: en (?:espana|historia|la historia(?: de espana)?|historia de espana))?$/); return x && anales()[x[1]] ? { y: x[1], ...anales()[x[1]] } : null; };
+  const API = { responde, quien, lee, gob, norm, hito, hitos, anales, elAno }; if (typeof module !== 'undefined' && module.exports) module.exports = API; raiz.VIDA = API;
 })(typeof window !== 'undefined' ? window : globalThis);

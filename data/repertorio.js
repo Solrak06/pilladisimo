@@ -4,6 +4,54 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# por que termino el turno; por que se acabo el turno; por que acabo el turno pacifico; por que fracaso el turno; crisis del turno; fin del turno pacifico | alfonso-xiii restauracion
+El turno se fue rompiendo desde principios del siglo XX y acabó en 1923, con el golpe de Primo de Rivera.
+- **Sin sus jefes**: Cánovas muere en 1897 y Sagasta en 1903. Sus partidos se dividen en grupos que se pelean.
+- **Más gente fuera del sistema**: obreros, republicanos y nacionalistas piden sitio. En las ciudades ya no se puede amañar el voto como en los pueblos.
+- **Conflictos sin resolver**: la Semana Trágica (1909), la triple crisis de 1917, el pistolerismo en Barcelona.
+- **Marruecos**: la derrota de Annual, en 1921, señala al ejército y al rey.
+? Qué fue el turno pacífico ; Causas de la crisis de 1917
+
+# cambios de felipe v; que cambios trajo felipe v; que cambio felipe v; reformas de felipe v; politica de felipe v | borbones reformismo-ilustrado
+Felipe V trae el modelo francés: un rey con todo el poder y un país gobernado de la misma manera.
+- **Decretos de Nueva Planta** (1707-1716): quitan los fueros e instituciones de Valencia, Aragón, Mallorca y Cataluña. Navarra y las provincias vascas los conservan.
+- **Secretarías de Despacho** en vez de los antiguos consejos: son el origen de los ministerios.
+- **Capitanes generales** e **intendentes** en cada provincia, nombrados por el rey.
+- **Cortes** sin apenas uso: se reúnen para jurar al heredero.
+- **Pactos de Familia** con Francia y ejército y marina renovados.
+? Qué fueron los Decretos de Nueva Planta ; Quién fue Felipe V
+
+# como era la economia de al andalus; economia en al andalus; economia andalusi; la economia andalusi; agricultura de al andalus; comercio de al andalus | al-andalus tres-culturas-navarra
+Al-Ándalus tuvo una economía con **ciudades, moneda y comercio**, cuando en el norte cristiano casi todo era campo.
+- **Agricultura**: el cereal, la vid y el olivo de siempre, y además regadío con norias y acequias. Se extienden el arroz, los cítricos, el algodón y la caña de azúcar.
+- **Artesanía**: seda, cuero de Córdoba, cerámica, papel de Játiva, armas de Toledo.
+- **Comercio**: el zoco de cada ciudad y rutas hacia el norte de África y Oriente. Llegaba oro de Sudán.
+- **Moneda**: el **dinar** de oro y el **dírham** de plata.
+? Sociedad de al-Ándalus ; Legado de al-Ándalus
+
+# como se organizaba el califato; organizacion del califato; organizacion del califato de cordoba; como se gobernaba el califato; gobierno del califato; como se gobernaba al andalus; organizacion politica de al andalus; administracion de al andalus | al-andalus
+- El **califa** tiene todo el poder, también el religioso. Abderramán III toma el título en 929 y deja de depender de Bagdad.
+- El **hayib** es su primer ministro. Con Almanzor, el hayib acaba mandando más que el califa.
+- Los **visires** llevan los asuntos del gobierno; los **cadíes** son los jueces y aplican la ley islámica.
+- El territorio se divide en **coras**, cada una con su **valí**. En la frontera con los cristianos hay tres **marcas** con mando militar: superior (Zaragoza), media (Toledo, después Medinaceli) e inferior (Mérida).
+? Etapas de al-Ándalus ; Quién fue Almanzor
+
+# que hizo prim; que hizo el general prim; importancia de prim; papel de prim | sexenio
+**Juan Prim** fue el militar y político progresista que hizo caer a Isabel II.
+- Organizó el **Pacto de Ostende** (1866) con demócratas y otros grupos, y dirigió con Serrano y Topete la **Gloriosa**, en 1868.
+- Fue **presidente del Gobierno** desde 1869, con la Constitución de ese año recién hecha.
+- Buscó un rey demócrata y convenció a **Amadeo de Saboya**.
+- Le dispararon en Madrid el 27 de diciembre de 1870 y murió tres días después. Amadeo llegó sin su principal apoyo.
+? Causas de la Gloriosa ; Quién fue Amadeo I
+
+# consecuencias de la expulsion de los moriscos; expulsion de los moriscos consecuencias; que consecuencias tuvo la expulsion de los moriscos; por que expulsaron a los moriscos; causas de la expulsion de los moriscos | austrias-menores
+Felipe III y su valido, el duque de Lerma, los expulsan entre **1609 y 1614**: unas 300 000 personas.
+**Por qué**: se dudaba de que fueran cristianos de verdad, se temía que ayudaran a turcos y piratas, y la medida daba prestigio al rey justo cuando firmaba una tregua en Flandes.
+**Qué pasó después**:
+- **Valencia** pierde en torno a un tercio de su población, y **Aragón**, cerca de una sexta parte. Quedan pueblos vacíos.
+- Se abandonan tierras de regadío, y la nobleza que cobraba sus rentas se arruina.
+- En Castilla se nota menos, porque vivían más repartidos.
+? Quiénes eran los moriscos ; Quién fue el duque de Lerma
 # siglo xx en españa; siglo xx en espana; el siglo xx en españa; esquema del siglo xx; esquema del siglo xx en españa; resumen del siglo xx; resumen del siglo xx en españa; el siglo xx español; etapas del siglo xx en españa; que paso en el siglo xx en españa; historia de españa del siglo xx | alfonso-xiii segunda-republica guerra-civil franquismo transicion
 | Cuándo | Qué | Lo que hay que recordar |
 | 1902-1923 | Alfonso XIII, constitucional | Regeneracionismo, guerra de Marruecos, Semana Trágica de 1909, crisis de 1917, Annual en 1921 |
@@ -839,7 +887,7 @@ A Suárez lo nombró el rey en 1976; ganó sus primeras elecciones en 1977. Tras
 **Borbones**: Felipe V (1700-1746, con unos meses de Luis I en 1724), Fernando VI (1746-1759), Carlos III (1759-1788) y Carlos IV (1788-1808).
 **Siglo XIX**: José I (1808-1813), Fernando VII (hasta 1833), Isabel II (1833-1868), Amadeo I (1871-1873), Primera República (1873-1874), Alfonso XII (1874-1885) y Alfonso XIII (1886-1931).
 **Después**: Segunda República (1931-1939), dictadura de Franco (hasta 1975), Juan Carlos I (1975-2014) y Felipe VI, desde 2014.
-# constituciones de espana; constituciones espanolas; comparar constituciones; tabla de constituciones; diferencia constitucion 1812 1978; diferencia constitucion 1812 1845; diferencia constitucion 1869 1876; diferencia constitucion 1931 1978 | constituciones-desamortizacion constitucion-1978
+# constituciones de espana; constituciones espanolas; comparar constituciones; tabla de constituciones | constituciones-desamortizacion constitucion-1978
 | Año | Quién manda | Quién vota | Religión |
 | 1812 | La nación | Hombres, voto indirecto | Católica, única |
 | 1837 | La nación | Hombres con dinero | El Estado paga el culto católico |
@@ -2505,6 +2553,23 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# que dice kant sobre la felicidad; felicidad en kant; kant y la felicidad; la felicidad segun kant; felicidad para kant | etica-kant
+Kant no está contra la felicidad, pero no la pone como base de la moral.
+- **Cada uno la entiende a su manera**: no da una ley igual para todos.
+- **Lo moral es obrar por deber**, no para ser feliz. Si ayudas porque te hace sentir bien, la acción es buena, pero no tiene valor moral.
+- Lo que se nos pide es ser **dignos de la felicidad**.
+- El **bien supremo** une virtud y felicidad. Como en esta vida no siempre van juntas, Kant postula la inmortalidad del alma y la existencia de Dios.
+Aristóteles y Mill hacen lo contrario: la felicidad es el fin que dice qué está bien.
+? Diferencia entre Kant y Mill ; Qué es el imperativo categórico
+
+# estado de naturaleza; el estado de naturaleza; que es el estado de naturaleza; diferencia entre el estado de naturaleza de hobbes y locke; estado de naturaleza de hobbes y locke; estado de naturaleza en hobbes, locke y rousseau; estado de naturaleza en hobbes; estado de naturaleza en locke; estado de naturaleza en rousseau; estado de naturaleza hobbes locke rousseau | politica-moderna
+Es cómo viviríamos **sin leyes ni gobierno**. No hace falta que haya existido: sirve para explicar por qué aceptamos un Estado.
+| | Hobbes | Locke | Rousseau |
+| Cómo es | Guerra de todos contra todos | Paz insegura: hay derechos, pero nadie que los garantice | Vida sencilla, libre y sin maldad |
+| El ser humano | Busca su interés y teme morir | Razonable, con vida, libertad y propiedad | Bueno; lo estropea la sociedad desigual |
+| Por qué se pacta | Por miedo, para seguir vivos | Para proteger los derechos que ya se tienen | Para recuperar la libertad obedeciendo una ley propia |
+| Qué sale del pacto | Un poder absoluto, el Leviatán | Un gobierno limitado, que se puede cambiar | La voluntad general: el pueblo es soberano |
+? Diferencia entre Hobbes, Locke y Rousseau ; Qué es la voluntad general
 # la mujer segun los filosofos; mujer en la filosofia; mujeres en la filosofia; mujer en platon; mujeres en platon; mujer en aristoteles; mujeres en aristoteles; mujer en rousseau; mujer en kant; mujeres en kant; mujeres en rousseau; que pensaban los filosofos de las mujeres; machismo en la filosofia; que pensaba aristoteles de las mujeres; que pensaba platon de las mujeres; que pensaba rousseau de las mujeres | primer-feminismo alma-ciudad
 | Autor | Qué dice |
 | **Platón** | En su ciudad las mujeres pueden ser guardianas y gobernar, con la misma educación. Aun así, las cree más débiles |
