@@ -3855,7 +3855,7 @@ Tomás Luis de Victoria | renacimiento-musical | Compositor abulense (hacia 1548
 Palestrina | renacimiento-musical | Giovanni Pierluigi da Palestrina, compositor de la Roma papal (hacia 1525-1594). Polifonía clara y serena, modelo de la música católica: *Misa del papa Marcelo*.
 Juan del Encina | renacimiento-musical | Poeta y músico (1468-1529). Sus villancicos, a varias voces y pegadizos, están en el *Cancionero de Palacio*.
 renacimiento musical; música renacentista | renacimiento-musical | La música de los siglos XV y XVI: varias voces igual de importantes que se imitan y un texto que se entiende. La imprenta lleva las partituras a toda Europa. Josquin, Palestrina, Victoria.
-Monteverdi; Claudio Monteverdi | opera-ballet | Compositor italiano (1567-1643), entre el Renacimiento y el Barroco. Con *Orfeo* (1607) hizo la primera ópera que todavía se representa a menudo. También, ocho libros de madrigales y *La coronación de Popea*.
+Monteverdi; Claudio Monteverdi | opera-ballet | Compositor italiano (1567-1643), entre el Renacimiento y el Barroco. Con *Orfeo* (1607) hizo la primera ópera que todavía se representa a menudo. También, nueve libros de madrigales y *La coronación de Popea*.
 Orfeo de Monteverdi; Orfeo | opera-ballet | Ópera de **Monteverdi** (1607). Orfeo baja al infierno a buscar a Eurídice y convence a todos cantando, pero se vuelve a mirarla antes de tiempo y la pierde.
 Lully | opera-ballet | Compositor de Luis XIV (1632-1687), nacido en Florencia. Crea la ópera francesa, con mucha danza.
 oratorio | opera-ballet | Obra larga para voces, coro y orquesta, casi siempre religiosa y **sin escena**. *El Mesías*, de Händel.
@@ -3996,23 +3996,33 @@ Arlequín | italia-siglo-oro | Criado de la *commedia dell'arte*, siempre hambri
 Colombina | italia-siglo-oro | La criada lista de la *commedia dell'arte*. Suele ir sin máscara y es quien arregla los enredos, casi siempre con Arlequín detrás.
 corral de comedias | italia-siglo-oro | El teatro de los siglos XVI y XVII en España: un patio entre casas, con el público de pie, la **cazuela** para las mujeres y función a la luz del día. El de Almagro sigue en pie.
 Siglo de Oro | italia-siglo-oro | Los siglos XVI y XVII, los grandes de la literatura y el teatro en España. En escena mandan **Lope de Vega**, **Tirso de Molina** y **Calderón**, y se actúa en **corrales de comedias**.
-La Barraca; Margarita Xirgu; Lorca | espana-directoras | **La Barraca**: el grupo universitario con el que **Lorca** llevó a los clásicos por los pueblos en la República. **Margarita Xirgu**: la actriz que estrenó sus obras y murió en el exilio.
+La Barraca; Lorca | espana-directoras | El grupo universitario con el que **Lorca** llevó a los clásicos por los pueblos durante la República, desde 1932. Montaban el escenario en la plaza, y el público no pagaba.
+Margarita Xirgu | espana-directoras | Actriz catalana (1888-1969), la gran intérprete de Lorca: estrenó *Yerma* y *Doña Rosita la soltera* y, ya en el exilio, *La casa de Bernarda Alba*, en Buenos Aires, en 1945. Murió en Uruguay.
 misiones pedagógicas | espana-directoras | Proyecto de la República (1931-1936): maestros y estudiantes llevaban a los pueblos teatro, cine, libros y copias de cuadros.
 María Lejárraga | espana-directoras | Escritora riojana (1874-1974). Firmó casi todo con el nombre de su marido, Gregorio Martínez Sierra. *Canción de cuna*, y libretos para Falla.
 naturalismo teatral; simbolismo teatral | corrientes-siglo-xx | **Naturalismo**: en escena todo parece de verdad, con **Antoine** en París; textos de Ibsen y Chéjov. **Simbolismo**: contra eso, sugerir con luz y pocos objetos (Appia, Craig).
 Antoine; André Antoine | corrientes-siglo-xx | André Antoine (1858-1943), director francés. En su **Teatro Libre**, desde 1887, todo parecía de verdad: muebles reales, público a oscuras y actores que daban la espalda, como si hubiera una **cuarta pared**.
 Chéjov | corrientes-siglo-xx | Antón Chéjov, dramaturgo ruso (1860-1904), médico. Parece que no pasa nada, y lo importante está debajo de lo que se dice: *La gaviota*, *El jardín de los cerezos*. Lo estrenó Stanislavski.
 Ibsen | corrientes-siglo-xx | Henrik Ibsen, dramaturgo noruego (1828-1906). Lleva a escena lo que la familia burguesa calla. En *Casa de muñecas* (1879), Nora se va de casa.
-Brecht; Bertolt Brecht; teatro político; Piscator; Madre Coraje | politico-crueldad | **Piscator** llevó la política y las proyecciones al escenario. **Brecht** (1898-1956) quería un público que piense: carteles, canciones, actores que se salen del papel. *Madre Coraje y sus hijos*, *La ópera de los tres centavos*.
+Brecht; Bertolt Brecht | politico-crueldad | Dramaturgo y director alemán (1898-1956). Quería un público que piense, no que se deje llevar: carteles, canciones y actores que se salen del papel. *Madre Coraje y sus hijos*, *La ópera de los tres centavos*.
+teatro político; Piscator; Erwin Piscator | politico-crueldad | El que quiere cambiar las cosas, no solo entretener. **Erwin Piscator**, en el Berlín de los años veinte, llevó al escenario noticias, proyecciones de cine y máquinas.
+Madre Coraje; Madre Coraje y sus hijos | politico-crueldad | Obra de **Brecht**, escrita en 1939. En una guerra del siglo XVII, una vendedora sigue a los ejércitos con su carro para hacer negocio, y va perdiendo a sus tres hijos. Ella no aprende; quien tiene que aprender es el público.
 Artaud; Antonin Artaud | politico-crueldad | Director y teórico francés (1896-1948). **Teatro de la crueldad**: el teatro tiene que sacudir el cuerpo del público con gritos, luz y rito, más que con palabras. Su libro, *El teatro y su doble*.
 Grotowski | politico-crueldad | Jerzy Grotowski, director polaco (1933-1999). Basta con un actor y alguien que mira; lo demás sobra, y a eso lo llamó **teatro pobre**.
 teatro pobre | politico-crueldad | El de **Grotowski**: basta con un actor y alguien que mira. Sin decorado, maquillaje ni efectos, porque todo lo demás sobra.
-happening; performance; diferencia entre happening y performance; Allan Kaprow; La Fura dels Baus | happening-mimo | ***Performance***: el artista hace una acción ante el público; pasa de verdad, no se finge. ***Happening***: el público también participa y no hay final fijo; el nombre es de **Allan Kaprow** (1959). En España, **La Fura dels Baus** llevó la acción entre la gente.
-mimo; Marcel Marceau; Els Joglars | happening-mimo | Contar sin palabras. **Pantomima**: con gestos que se leen como frases. **Marcel Marceau** la hizo famosa con su personaje Bip. **Clown**: hace reír con sus fallos. **Els Joglars** empezó en el mimo.
+diferencia entre happening y performance; happening y performance | happening-mimo | En la ***performance***, quien actúa hace una acción de verdad ante el público, sin personaje. En el ***happening***, el público también participa y no hay final escrito.
+happening; Allan Kaprow | happening-mimo | Acción en la que el público participa y casi nada está escrito. El nombre es de **Allan Kaprow** (1959).
+performance | happening-mimo | Una acción que alguien hace ante el público, de verdad y sin fingir que es otra persona. Suele usar su propio cuerpo.
+La Fura dels Baus | happening-mimo | Compañía catalana, de 1979. Mete la acción entre la gente, con máquinas, ruido, agua y riesgo. Hizo parte de la inauguración de los Juegos de Barcelona 92.
+mimo | happening-mimo | Contar sin palabras, solo con el cuerpo. También se llama así quien lo hace.
+Marcel Marceau | happening-mimo | Mimo francés (1923-2007). Su personaje, **Bip**, llevaba la cara blanca y un sombrero con una flor. Suyos son el paseo contra el viento y la caja invisible.
+Els Joglars | happening-mimo | Compañía catalana fundada en 1961, con **Albert Boadella**. Empezó en el mimo y pasó a la sátira política: por *La torna* (1977), sobre un condenado a muerte, los juzgó un tribunal militar.
 clown | happening-mimo | El payaso de teatro: hace reír con sus fallos y su torpeza.
 pantomima | happening-mimo | Contar una historia solo con gestos, sin palabras.
 Lecoq | happening-mimo | Jacques Lecoq (1921-1999), maestro francés del teatro del cuerpo: máscara neutra, mimo, clown y juego en grupo.
-zarzuela; género chico; musical | performance-critica | **Zarzuela**: teatro musical español que alterna canto y partes habladas. **Género chico**: la de un acto, popular y madrileña, como *La verbena de la Paloma*. **Musical**: canto, baile y texto, nacido en Broadway y Londres.
+zarzuela | performance-critica | Teatro musical español que alterna canto y partes habladas. La **grande** tiene tres actos; el **género chico**, uno.
+género chico | performance-critica | Zarzuela de un acto, de finales del XIX, popular y madrileña, para ver en una hora: *La verbena de la Paloma*, *La Gran Vía*.
+musical; teatro musical | performance-critica | Obra en la que canto, baile y texto cuentan la historia juntos. Nace en Nueva York y Londres: *West Side Story*, *Los miserables*.
 circo; nuevo circo; circo contemporáneo; títeres | performance-critica | **Nuevo circo**: sin animales y con una historia que une los números. **Títere**: muñeco que mueve una persona; de guante, de hilos (**marioneta**), de varilla o de sombra.
 marionetas | performance-critica | Muñecos que se mueven con **hilos** desde arriba. Títere es la palabra general: también los hay de guante, de varilla y de sombra.
 pasacalles | performance-critica | Desfile de músicos y actores por las calles.
@@ -4025,7 +4035,7 @@ semiótica; semiología | lenguaje-escenico | El estudio de los **signos**: cóm
 @ catalan
 Mercè Rodoreda; La plaça del Diamant; Mirall trencat; Colometa | avantguarda-postguerra | Narradora barcelonina (1908-1983). *La plaça del Diamant* (1962) conta, en primera persona, la vida de Natàlia, a qui el marit posa de nom Colometa, de la República a la postguerra. També va escriure *Mirall trencat* (1974).
 Joan Maragall | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
-El comte Arnau | modernisme-noucentisme | Poema llarg de **Joan Maragall** sobre una llegenda: un comte condemnat a cavalcar per sempre pels seus pecats, que se salva quan una noia el canta. L'obra va créixer durant deu anys.
+El comte Arnau | modernisme-noucentisme | Poema llarg de **Joan Maragall** sobre una llegenda: un comte condemnat a cavalcar per sempre pels seus pecats, que se salva gràcies a la cançó d'una pastora. L'obra va anar creixent durant deu anys.
 vitalisme | modernisme-noucentisme | El corrent del Modernisme que exalta la vida, l'energia i l'acció, sota la influència de Nietzsche. És el de Joan Maragall, i s'oposa al **decadentisme**, que busca la malaltia, el somni i la tristesa.
 Àngel Guimerà; Terra baixa | modernisme-noucentisme | Dramaturg (1845-1924). A *Terra baixa*, Manelic, un pastor de la muntanya, s'enfronta a Sebastià, l'amo que ho domina tot. L'enfrontament és també el de la muntanya neta contra la terra corrompuda.
 Santiago Rusiñol; L'auca del senyor Esteve | modernisme-noucentisme | Pintor i escriptor modernista (1861-1931). *L'auca del senyor Esteve* parla del xoc entre l'artista i el botiguer que només pensa en el negoci.
@@ -4083,7 +4093,7 @@ Teodor Llorente | literatura-val | Poeta i periodista valencià (1836-1911), cap
 Segle d'Or | literatura-val | El segle XV és el gran moment de les lletres valencianes: la poesia d'**Ausiàs March**, *Tirant lo Blanc* de **Joanot Martorell**, la *Vita Christi* de **sor Isabel de Villena** i l'*Espill* de Jaume Roig.
 Isabel de Villena; sor Isabel de Villena | literatura-val | Abadessa de la Trinitat de València (1430-1490). La seua ***Vita Christi*** conta la vida de Jesús des de les dones que l'envolten, i les defén.
 Tirant lo Blanc | literatura-val | Novel·la cavalleresca de **Joanot Martorell**, impresa a València el 1490. L'heroi menja, dorm, es cansa i mor al llit: és realista i té humor. Cervantes en va dir «el millor llibre del món».
-Joanot Martorell | literatura-val | Cavaller i escriptor valencià (cap a 1410-1465), autor de ***Tirant lo Blanc***. Va viure com els seus personatges: viatges, desafiaments i deutes.
+Joanot Martorell | literatura-val | Cavaller i escriptor valencià (cap al 1410-1465), autor de ***Tirant lo Blanc***. Va viure com els seus personatges: viatges, desafiaments i deutes.
 Ausiàs March | literatura-val | Poeta valencià (1400-1459), el més gran del segle XV. Deixa els tòpics dels trobadors i parla d'ell mateix: el dubte, el desig, la mort. *Veles e vents*.
 Normes de Castelló; Normes del 32 | societat-val | L'acord ortogràfic que van signar a Castelló, el 1932, escriptors i entitats valencianes. Adaptava al valencià les normes de Fabra.
 AVL; Acadèmia Valenciana de la Llengua | societat-val | La institució que fixa la normativa del valencià. Es va crear per llei el 1998.
@@ -4159,7 +4169,8 @@ Gabriel Aresti; Harri eta herri; Nire aitaren etxea defendituko dut | literatura
 Txillardegi; Leturiaren egunkari ezkutua | narrativa-eus | José Luis Álvarez Enparantza (1929-2012). *Leturiaren egunkari ezkutua* (1957) abre la novela moderna en euskera, con las dudas de un hombre de su tiempo.
 Ramon Saizarbitoria; Egunero hasten delako | narrativa-eus | Novelista de San Sebastián (1944). *Egunero hasten delako* (1969) cuenta un aborto con técnicas de la novela europea de entonces.
 Bernardo Atxaga; Obabakoak; Obaba | narrativa-eus | Escritor de Asteasu (1951). *Obabakoak* (1988) reúne historias alrededor de un pueblo imaginario, **Obaba**. Es el libro en euskera más traducido.
-Arantxa Urretabizkaia; Mariasun Landa; Zergatik, panpox | narrativa-eus | Dos nombres clave: **Arantxa Urretabizkaia**, con *Zergatik, panpox* (1979), el monólogo de una madre sola, y **Mariasun Landa**, autora de literatura infantil y juvenil.
+Arantxa Urretabizkaia; Zergatik, panpox | narrativa-eus | Escritora de San Sebastián (1947). *Zergatik, panpox* (1979) es el monólogo de una **madre sola** que lleva a su hijo a la escuela: de las primeras novelas en euskera con esa voz.
+Mariasun Landa | narrativa-eus | Escritora de Errenteria (1949), la gran autora de literatura **infantil y juvenil** en euskera. Ganó el Premio Nacional en 2003 con *Krokodiloa ohe azpian*, «Un cocodrilo bajo la cama».
 Kirmen Uribe; Bilbao-New York-Bilbao | narrativa-eus | Escritor de Ondarroa (1970). *Bilbao-New York-Bilbao* (2008) mezcla un vuelo, la historia de su familia de pescadores y el propio hacer de la novela.
 euskara batua; Euskaltzaindia; Koldo Mitxelena | batua | El euskera común para escribir. Lo empezó a fijar **Euskaltzaindia**, la academia, en Arantzazu, en 1968, con la propuesta de **Koldo Mitxelena**.
 euskalkiak; dialectos del euskera; euskalki | batua | Los dialectos del euskera. Según Koldo Zuazo, cinco: occidental, central, navarro, navarro-labortano y suletino.
@@ -4184,7 +4195,9 @@ arte prehistórico | espacio | El de antes de la escritura: pinturas en cuevas, 
 arte egipcio | sin-fuga | Hecho para durar y para los muertos: pirámides, templos, estatuas rígidas. En pintura, la **ley de la frontalidad**: ojo y hombros de frente, cara y piernas de perfil. Quien importa más se dibuja más grande.
 pirámides; pirámide | sin-fuga | Tumbas de los faraones del Imperio Antiguo. La mayor es la de Keops, en Guiza, de hacia 2560 a. C.: medía unos 146 m.
 ley de la frontalidad; frontalidad | sin-fuga | La manera egipcia de representar a alguien: cabeza y piernas de perfil; ojo y hombros, de frente. Cada parte se ve por donde mejor se reconoce.
-arte griego; características del arte griego; canon; Policleto; Fidias | clasico | Medida humana, proporción y orden. **Arcaico**: *kouros* rígidos que sonríen. **Clásico**: equilibrio; **Policleto** fija el canon de siete cabezas, y **Fidias** dirige el Partenón. **Helenístico**: movimiento y dolor. **Contrapposto**: el peso en una pierna.
+arte griego; características del arte griego | clasico | Medida humana, proporción y orden. **Arcaico**: *kouros* rígidos que sonríen. **Clásico**: equilibrio, con **Policleto** y **Fidias**. **Helenístico**: movimiento y dolor.
+canon; canon de belleza; Policleto | clasico | La medida que hace bello un cuerpo. **Policleto**, en el siglo V a. C., lo fijó en siete cabezas de alto, y lo enseñó en el *Doríforo*. **Lisipo** lo subió a ocho. Cada época tiene el suyo.
+Fidias | clasico | Escultor de Atenas (siglo V a. C.). Dirigió las esculturas del **Partenón** e hizo las estatuas gigantes de Atenea y de Zeus, de oro y marfil, que se han perdido.
 contrapposto | clasico | El peso del cuerpo en una pierna y la otra relajada: las caderas y los hombros se inclinan al revés. Lo empiezan los griegos.
 kouros | clasico | Estatua griega arcaica de un joven desnudo, de frente y rígido, con un pie adelantado y una leve sonrisa. En femenino, *kore*, y va vestida.
 Praxíteles | clasico | Escultor griego del siglo IV a. C.: cuerpos relajados en forma de S y piel blanda. *Hermes con Dioniso niño*.
@@ -4199,19 +4212,24 @@ arco de triunfo | clasico | Una puerta monumental y suelta que celebra una victo
 románico; gótico; diferencias entre románico y gótico | roma-medieval | **Románico** (siglos XI y XII): muros gruesos, arco de medio punto, poca luz, iglesias de peregrinación. **Gótico** (XII al XV): arco apuntado, arbotantes, vidrieras y altura, en las ciudades.
 vidriera; vidrieras | roma-medieval | Una ventana de trozos de vidrio de color unidos con plomo. En el **gótico** la bóveda ya no descansa en el muro, así que las vidrieras lo llenan de luz y cuentan historias sagradas: Chartres, León.
 arte islámico; arte hispanomusulmán; Alhambra; Mezquita de Córdoba | roma-medieval | Sin imágenes en lo religioso: geometría, plantas y escritura que cubren el muro. Arco de herradura en la **Mezquita de Córdoba**; yeso, agua y luz en la **Alhambra**.
-renacimiento; Rafael | regresos-clasicos | Siglos XV y XVI, de Florencia a toda Europa: vuelta a Grecia y Roma, el ser humano como medida, perspectiva y anatomía. **Leonardo**, **Miguel Ángel**, **Rafael**, y en Venecia, Tiziano.
+renacimiento | regresos-clasicos | Siglos XV y XVI, de Florencia a toda Europa: vuelta a Grecia y Roma, el ser humano como medida, perspectiva y anatomía. **Leonardo**, **Miguel Ángel**, **Rafael**, y en Venecia, Tiziano.
+Rafael; Rafael Sanzio | regresos-clasicos | Pintor de Urbino (1483-1520), el del equilibrio: vírgenes serenas en forma de pirámide y *La escuela de Atenas*, con todos los filósofos bajo una gran arquitectura.
 Miguel Ángel | regresos-clasicos | Escultor, pintor y arquitecto (1475-1564). El *David*, el techo de la Capilla Sixtina, la cúpula de San Pedro.
 Leonardo da Vinci | regresos-clasicos | Pintor, ingeniero y científico (1452-1519). *La Gioconda*, *La última cena*. Inventa el *sfumato*, los contornos como en humo.
 manierismo | regresos-clasicos | Segunda mitad del XVI: se rompe el equilibrio del Renacimiento con figuras alargadas, colores fríos y espacios raros. **El Greco** lo lleva a España.
 El Greco | regresos-clasicos | Pintor nacido en Creta que trabajó en Toledo (1541-1614). Manierista: figuras muy largas y colores fríos.
-barroco; Velázquez; Las Meninas | espacio | El XVII: movimiento, contraste y teatro para emocionar. **Caravaggio** y la luz dura; **Bernini**, el instante; **Velázquez**, el aire entre las figuras en *Las Meninas* (1656).
+barroco | espacio | El XVII: movimiento, contraste y teatro para emocionar. **Caravaggio** y la luz dura; **Bernini**, el instante; **Velázquez**, el aire entre las figuras.
+Velázquez; Diego Velázquez | espacio | Pintor sevillano (1599-1660), de la corte de Felipe IV. Pincelada suelta que de cerca son manchas y de lejos es aire. Pinta igual de dignos a reyes y a bufones.
+Las Meninas | espacio | Cuadro de **Velázquez** (1656). La infanta Margarita y sus damas, el propio pintor ante un lienzo y, en un espejo, los reyes: ¿qué está pintando? Se siente el **aire** entre las figuras. Está en el Prado.
 Caravaggio | espacio | Pintor italiano (1571-1610). Luz dura sobre fondo negro y gente de la calle como santos: *La vocación de san Mateo*.
 Bernini | espacio | Escultor y arquitecto del barroco romano (1598-1680). Congela el instante: *Apolo y Dafne* cuando ella ya se vuelve árbol. Suya es también la plaza de San Pedro.
 neoclasicismo | regresos-clasicos | Finales del XVIII: vuelta al orden de Grecia y Roma, dibujo limpio y temas de virtud. **David** en pintura, **Canova** en escultura, el Prado en arquitectura.
 Jacques-Louis David | regresos-clasicos | Pintor neoclásico francés (1748-1825). Dibujo limpio y temas romanos con lección moral: *El juramento de los Horacios* (1784). Pintó la Revolución (*La muerte de Marat*) y después a Napoleón.
 Canova | regresos-clasicos | Antonio Canova, escultor neoclásico italiano (1757-1822). Mármol blanco, pulido y sereno: *Eros y Psique*, *Paulina Borghese*.
 Goya; Francisco de Goya | expresion-emocion | Pintor aragonés (1746-1828). De los alegres cartones para tapices a la guerra, *Los fusilamientos*, y a las *Pinturas negras*, que hizo en las paredes de su casa. Grabó los *Caprichos* y los *Desastres*.
-expresionismo; El grito; El puente; El jinete azul | fauvismo-expresionismo | Deformar para que se vea lo que se siente. Antecedente: *El grito*, de **Munch** (1893). En Alemania, **El puente** (Kirchner) y **El jinete azul** (Kandinsky, Marc). **Käthe Kollwitz**, el dolor de los pobres.
+expresionismo | fauvismo-expresionismo | Deformar para que se vea lo que se siente. Antecedente: *El grito*, de **Munch**. En Alemania, **El puente** (Kirchner) y **El jinete azul** (Kandinsky, Marc). **Käthe Kollwitz**, el dolor de los pobres.
+El puente; Die Brücke | fauvismo-expresionismo | Grupo alemán de Dresde (1905-1913), con **Kirchner**: colores ácidos, figuras afiladas y grabados en madera, contra la vida burguesa.
+El jinete azul; Der Blaue Reiter | fauvismo-expresionismo | Grupo de Múnich (1911), con **Kandinsky** y **Franz Marc**. El color expresa por sí solo; de ahí se llega a la abstracción.
 Käthe Kollwitz | fauvismo-expresionismo | Artista alemana (1867-1945). Grabados y esculturas sobre el dolor de los pobres y de la guerra.
 Munch | fauvismo-expresionismo | Pintor noruego (1863-1944), antecedente del expresionismo. *El grito* (1893) pinta la angustia, no un paisaje.
 fauvismo | fauvismo-expresionismo | París, 1905: color puro y fuerte que no copia el real. Un crítico los llamó «fieras», *fauves*. **Matisse**, Derain.
@@ -4236,7 +4254,9 @@ Bauhaus | bauhaus | Escuela alemana de arte y diseño (1919-1933), fundada por *
 Gropius | bauhaus | Walter Gropius, arquitecto alemán (1883-1969). Fundó la Bauhaus en 1919 y proyectó su edificio de Dessau (1926), de vidrio y sin adorno. Emigró a Estados Unidos.
 Marianne Brandt | bauhaus | Diseñadora alemana (1893-1983). En el taller de metal de la Bauhaus, casi todo de hombres, hizo una tetera de semiesfera y círculos (1924) y lámparas que se fabricaron en serie.
 Anni Albers | bauhaus | Diseñadora textil alemana (1899-1994), formada en la Bauhaus. Trató el tejido como arte y como material de arquitectura.
-modernismo; Gaudí; Sagrada Familia; art nouveau | diseno-arquitectura | Hacia 1900: curvas, plantas y artesanía en edificios, muebles y carteles. En Barcelona, **Gaudí**: Sagrada Familia, Casa Batlló, Park Güell, con cerámica rota, el *trencadís*.
+modernismo; art nouveau | diseno-arquitectura | Hacia 1900: curvas, plantas y artesanía en edificios, muebles y carteles. *Art nouveau* en Francia; Modernismo en Cataluña, con **Gaudí**.
+Gaudí; Antoni Gaudí | diseno-arquitectura | Arquitecto catalán (1852-1926). Formas de la naturaleza, arcos como los de una cadena que cuelga y cerámica rota, el *trencadís*: Sagrada Familia, Casa Batlló, Park Güell.
+Sagrada Familia | diseno-arquitectura | El templo de **Gaudí** en Barcelona, empezado en 1882; él lo tomó un año después. Por dentro, columnas que se abren como árboles. Sigue en obras.
 art déco | movimiento-moderno | Años veinte y treinta: geometría, simetría y materiales caros. El edificio Chrysler, los carteles de Tamara de Lempicka… lujo para la era de las máquinas.
 composición | comentario-obra | Cómo se colocan las cosas para llevar la mirada: **simetría** o no, **diagonales** que mueven, **ritmo** al repetir, **peso** de lo grande, oscuro o de color vivo, y dónde cae el centro de interés.
 ritmo visual | comentario-obra | El que sale de repetir formas, líneas o colores a distancias parecidas. Lleva la mirada de un lado a otro del cuadro.
@@ -4251,7 +4271,10 @@ primer plano | pop-luz-pantalla | El que enseña la **cara**, para ver qué sien
 ángulo de cámara; picado; contrapicado; plano secuencia | pop-luz-pantalla | **Picado**: desde arriba, empequeñece. **Contrapicado**: desde abajo, engrandece. **Panorámica**: la cámara gira. ***Travelling***: se desplaza. **Plano secuencia**: una escena entera sin cortes.
 panorámica | pop-luz-pantalla | Movimiento de cámara: gira sobre su eje sin moverse del sitio, como quien mira de lado a lado.
 travelling | pop-luz-pantalla | La cámara **se desplaza**, sobre raíles, una grúa o a mano. En la panorámica, en cambio, gira sin moverse del sitio.
-cine mudo; Chaplin; Hermanos Lumière; Lumière; Méliès | pop-luz-pantalla | De 1895, con los **Lumière**, a finales de los años veinte. **Méliès** inventa los trucos; **Chaplin** mezcla risa y pena; en Alemania, el expresionismo de *El gabinete del doctor Caligari*. El sonido llega en 1927 con *El cantor de jazz*.
+cine mudo | pop-luz-pantalla | El de 1895 a finales de los años veinte: imagen, rótulos y música en la sala. El sonido llega en 1927 con *El cantor de jazz*.
+Hermanos Lumière; Lumière | pop-luz-pantalla | Auguste y Louis Lumière, inventores del **cinematógrafo**. El 28 de diciembre de 1895 hicieron en París la primera sesión de pago: obreros que salen de una fábrica, un tren que llega.
+Méliès; Georges Méliès | pop-luz-pantalla | Mago y cineasta francés (1861-1938), inventor de los **trucos** de cine. En *Viaje a la Luna* (1902), un cohete se le clava a la Luna en el ojo.
+Chaplin; Charles Chaplin | pop-luz-pantalla | Actor y director británico (1889-1977). Su vagabundo **Charlot** mezcla risa y pena para hablar de la pobreza: *Luces de la ciudad*, *Tiempos modernos*, *El gran dictador*.
 historia de la fotografía; fotografía | arte-comunicacion | Fijar una imagen con la luz. **Niépce** toma la primera hacia 1826; **Daguerre** presenta el daguerrotipo en 1839. Obliga a la pintura a buscar otra cosa. Después: **Cartier-Bresson** y el instante decisivo; **Dorothea Lange** y la foto que denuncia; Robert Capa y la guerra.
 Daguerre; daguerrotipo | arte-comunicacion | Louis Daguerre (1787-1851) presentó en 1839 el **daguerrotipo**: una placa de cobre plateada que guarda la imagen. Muy nítido, pero cada foto era única, sin copias.
 Niépce | arte-comunicacion | Nicéphore Niépce, inventor francés (1765-1833). Hacia 1826 tomó la foto más antigua que se conserva: la vista desde su ventana, con horas de exposición.
@@ -4295,11 +4318,15 @@ encajar; encaje; encajado | dibujar-examen | Meter lo que ves en formas sencilla
 tipos de línea; línea de contorno | linea-composicion | **De contorno**: marca el borde. **Sensible** o modulada: cambia de grosor y da peso y luz. **De trama**: se repite y crea sombra. **Implícita**: no está dibujada, pero el ojo la completa.
 línea sensible | linea-composicion | La que cambia de grosor y de presión al dibujar. Da volumen y vida sin sombrear.
 línea | linea-composicion | La huella de un punto que se mueve. Marca el contorno, da ritmo y sugiere peso o velocidad.
-encuadre; centro de interés; regla de los tercios | linea-composicion | Cómo se reparten las cosas en el papel. **Encuadre**: qué entra y qué queda fuera. **Centro de interés**: adonde va primero la mirada. **Tercios**: partir en tres por lado y poner lo importante en los cruces.
+encuadre | linea-composicion | Decidir qué entra en el papel y qué queda fuera, y si va en vertical o en horizontal. Un visor de cartón ayuda.
+centro de interés | linea-composicion | El sitio adonde va primero la mirada. Se consigue con más contraste, más detalle o un color distinto.
+regla de los tercios | linea-composicion | Partir el papel en tres por cada lado y poner lo importante en uno de los cuatro cruces, no en el centro. Da equilibrio sin que quede quieto.
 composición | linea-composicion | Cómo se reparten las cosas en el papel para guiar la mirada y que haya equilibrio.
 textura visual; textura táctil | texturas-dibujo | **Táctil**: se nota con el dedo. **Visual**: solo parece que se nota, porque está dibujada. El brillo del cristal, por ejemplo, se hace con blancos muy limpios junto a oscuros.
 textura | texturas-dibujo | Cómo es, o parece, una superficie: rugosa, lisa, blanda. La táctil se nota al tocar; la visual solo se ve.
-grafito; carboncillo; sanguina | lapices-papeles | **Grafito**: H es duro y claro; B, blando y oscuro. **Carboncillo**: negro, grande y fácil de borrar. **Sanguina**: barra rojiza, cálida, buena para la piel. Los dos últimos piden fijador.
+grafito | lapices-papeles | La mina del lápiz: un mineral de carbono, gris y brillante. La serie H es dura y clara; la B, blanda y oscura.
+carboncillo | lapices-papeles | Rama de sauce o de vid quemada: negro mate, para dibujar en grande. Se borra con un trapo o con goma moldeable, y al final pide **fijador**.
+sanguina | lapices-papeles | Barra rojiza hecha con óxido de hierro. Da un tono cálido, muy bueno para la piel: la usó mucho **Leonardo**. Se funde con el dedo y pide fijador.
 durezas del lápiz; lápiz HB | lapices-papeles | De la serie H, duros y claros, a la B, blandos y oscuros. HB es el intermedio, el de escribir.
 luz propia; sombra proyectada; luz reflejada | luz-color | Dar volumen con luces y sombras. **Sombra propia**: en la parte del objeto sin luz. **Arrojada**: la que echa sobre otra cosa. **Luz reflejada**: la que rebota y aclara el borde de la sombra.
 sombra arrojada | luz-color | La que un objeto echa sobre el suelo o sobre otra cosa.
@@ -4308,7 +4335,8 @@ claroscuro | luz-color | Dar volumen con el paso de la luz a la sombra.
 clave alta | luz-color | Dibujo o foto casi todo **claro**, con pocos oscuros. Da calma o ligereza.
 clave baja | luz-color | Dibujo o foto casi todo **oscuro**, con pocos claros. Da misterio o peso.
 valoración; valor tonal; escala de grises | luz-color | Medir cómo de clara u oscura es cada zona, del blanco al negro, sin pensar en su color.
-contraste simultáneo; colores cálidos; colores fríos | color-ojo | **Cálidos** (rojo, naranja, amarillo) parecen acercarse; **fríos** (azul, verde), alejarse. **Complementarios**: los opuestos en el círculo. **Contraste simultáneo**: un color cambia según el que tiene al lado.
+contraste simultáneo | color-ojo | Un color cambia según el que tiene al lado: el mismo gris parece más claro sobre negro que sobre blanco, y algo verdoso junto a un rojo.
+colores cálidos y fríos; colores cálidos; colores fríos | color-ojo | **Cálidos**: rojo, naranja y amarillo; parecen acercarse. **Fríos**: azul, verde azulado y violeta azulado; parecen alejarse. Alternarlos da profundidad.
 colores complementarios | color-ojo | Los que están enfrente en el círculo: rojo y verde, azul y naranja, amarillo y violeta. Juntos, se avivan.
 temperatura del color | color-ojo | Si un color parece cálido (rojo, naranja, amarillo) o frío (azul, verde azulado). El cálido se acerca; el frío se aleja.
 círculo cromático | color-ojo | Los colores ordenados en rueda. Los vecinos son análogos; los de enfrente, complementarios.
@@ -4318,10 +4346,9 @@ contrapposto; línea de hombros y caderas | figura-espacio | El peso cae en una 
 escorzo | retrato-escorzo | Lo que pasa cuando algo apunta hacia ti: se ve más corto y con las partes montadas unas sobre otras, como un brazo que señala a la cámara.
 proporciones del rostro; dibujar un rostro; dibujar una cara; retrato; autorretrato | retrato-escorzo | De frente, los ojos caen a la **mitad** de la cabeza, no más arriba. Entre los dos ojos cabe otro. De las cejas a la base de la nariz hay lo mismo que de ahí a la barbilla. Son medidas de partida: el parecido está en lo que se aparta de ellas.
 línea de horizonte; horizonte; punto de vista | espacio-encuadre | El **horizonte** está siempre a la altura de los ojos de quien mira. Si te agachas, baja, y las cosas parecen más altas. En él están los puntos de fuga de las horizontales.
-Alberto Durero | dibujo-historia | **Durero**: línea exacta y estudios del natural. **Leonardo**: el dibujo para entender, de anatomía y máquinas. **Rembrandt**: pocos trazos y mucha luz. **Ingres**: contorno limpio. **Van Gogh**: trazos cortos de caña y tinta que llevan dirección.
 Van Gogh | dibujo-historia | Pintor holandés (1853-1890). Dibuja con trazos cortos y con dirección, como si el campo se moviera.
 Leonardo da Vinci | dibujo-historia | Pintor y científico (1452-1519). Dibujaba para entender: músculos, máquinas, agua.
-Durero | dibujo-historia | Pintor y grabador alemán (1471-1528). Línea exacta y estudios del natural: *La liebre*, *Melancolía I*.
+Durero; Alberto Durero | dibujo-historia | Pintor y grabador alemán (1471-1528). Línea exacta y estudios del natural: *La liebre*, *Melancolía I*. Escribió también sobre las proporciones del cuerpo.
 Ingres | dibujo-historia | Pintor francés (1780-1867). Dibujo de línea fina y contorno limpio.
 Rembrandt | dibujo-historia | Pintor y grabador holandés (1606-1669). Dibujos de pocos trazos en los que la luz lo hace todo.
 apunte; boceto; dibujo definitivo; diferencia entre boceto y apunte | boceto-final | **Apunte**: rápido, del natural, para captar algo. **Boceto**: una idea previa de la obra. **Estudio**: un trozo trabajado a fondo. **Definitivo**: el que se entrega.
@@ -4334,20 +4361,24 @@ color | color-ojo | Lo que el ojo nota según la luz que le llega de una cosa. T
 diseño; qué es el diseño; diferencia entre arte y diseño | proceso-diseno | **Diseñar** es resolver un problema de alguien con una forma, contando con el uso, el coste y cómo se fabrica. El arte puede no servir para nada concreto; el diseño, no.
 metodología proyectual; Bruno Munari; fases del proceso de diseño; proceso de diseño | proceso-diseno | Los pasos para no diseñar a ciegas: definir el problema, buscar información, proponer ideas, elegir, probar con un prototipo, corregir y entregar. **Bruno Munari** los contó con una receta de arroz verde.
 briefing; brief; encargo de diseño | proceso-diseno | El papel que resume un encargo: qué hace falta, para quién, con qué límites, cuánto dinero y para cuándo.
-moodboard; panel de inspiración; lluvia de ideas; brainstorming | bocetos-prototipos | **Lluvia de ideas** o *brainstorming*: soltar muchas sin juzgarlas todavía. **Moodboard** o panel de inspiración: imágenes, colores y materiales juntos para acordar el ambiente antes de diseñar.
+moodboard; panel de inspiración | bocetos-prototipos | Imágenes, colores, letras y materiales juntos en un panel para acordar el ambiente de un proyecto antes de diseñarlo.
+lluvia de ideas; brainstorming | bocetos-prototipos | Soltar muchas ideas en poco tiempo, sin juzgar ninguna todavía. Después se agrupan y se eligen.
 prototipo; maqueta; prototipado | bocetos-prototipos | Una versión de prueba para ver si funciona antes de fabricar. La **maqueta** enseña la forma; el **prototipo** ya se usa.
 ramas del diseño | campos-diseno | **Gráfico**: imágenes que comunican. **Industrial** o de producto: objetos en serie. **De interiores**: espacios. **De moda**: ropa. **Digital**: pantallas y cómo se usan.
 diseño de moda | campos-diseno | El que crea ropa y complementos, del dibujo al patrón y a la prenda.
 diseño de interiores | campos-diseno | El que ordena un espacio por dentro para que se use bien: luz, recorridos, muebles y materiales.
 diseño industrial | campos-diseno | El de objetos que se fabrican en serie: sillas, lámparas, coches. Tienen que ser útiles, bonitos y posibles de fabricar.
 Arts and Crafts; William Morris | historia-diseno | Movimiento inglés de la segunda mitad del XIX: contra los objetos feos de la fábrica, volver al oficio bien hecho. **William Morris** diseñó papeles pintados, telas y libros. Lo suyo era caro: solo llegaba a unos pocos.
-modernismo; art nouveau; Alphonse Mucha | historia-diseno | Hacia 1900: líneas curvas, plantas y mujeres de pelo largo en carteles, joyas y bocas de metro. **Mucha** en el cartel, **Guimard** en el metro de París, **Gaudí** en Barcelona.
+modernismo; art nouveau | historia-diseno | Hacia 1900: líneas curvas, plantas y mujeres de pelo largo en carteles, joyas y bocas de metro. **Mucha** en el cartel, **Guimard** en el metro de París, **Gaudí** en Barcelona.
+Alphonse Mucha; Mucha | historia-diseno | Cartelista checo (1860-1939) del *Art Nouveau* en París. Mujeres con flores y el pelo como una enredadera, dentro de un marco de adornos. Lo hicieron famoso los carteles para la actriz **Sarah Bernhardt**.
 Hector Guimard; Guimard | historia-diseno | Arquitecto francés (1867-1942) del *Art Nouveau*. Suyas son las bocas de metro de París, de hierro fundido con forma de planta.
-Bauhaus; Marcel Breuer; silla Wassily | bauhaus | Escuela alemana (1919-1933) que unió arte, artesanía e industria. Weimar, Dessau y Berlín. **Breuer** hizo la silla Wassily, de tubo de acero; **Brandt**, teteras y lámparas; **Herbert Bayer**, letras sin mayúsculas.
+Bauhaus | bauhaus | Escuela alemana (1919-1933) que unió arte, artesanía e industria. Weimar, Dessau y Berlín. **Breuer** en los muebles, **Brandt** en el metal, **Herbert Bayer** en la letra. La cerraron los nazis.
+Marcel Breuer; silla Wassily | bauhaus | Arquitecto y diseñador húngaro (1902-1981), alumno y profesor de la Bauhaus. Su **silla Wassily** (1925) es de tubo de acero doblado, idea que sacó del manillar de una bici, con tiras de tela o de cuero.
 Walter Gropius | bauhaus | Arquitecto alemán (1883-1969). Fundó la Bauhaus en Weimar en 1919 y la dirigió hasta 1928. Suyo es el edificio de **Dessau**, con su fachada de cristal.
 Marianne Brandt | bauhaus | Diseñadora de la Bauhaus (1893-1983). Teteras y lámparas de metal con formas geométricas puras.
 De Stijl; neoplasticismo; Gerrit Rietveld; silla roja y azul | quien-hizo-que | Holanda, 1917: líneas rectas, planos y colores primarios con blanco, negro y gris. **Mondrian** en pintura; **Rietveld**, con la silla Roja y Azul y la casa Schröder.
-constructivismo; constructivismo ruso; Ródchenko | quien-hizo-que | Rusia, tras la Revolución de 1917: arte útil, para la propaganda y la fábrica. Diagonales, rojo y negro, letras grandes y fotomontaje. **Ródchenko**, **El Lissitzky**, **Várvara Stepánova**.
+constructivismo; constructivismo ruso | quien-hizo-que | Rusia, tras la Revolución de 1917: arte útil, para la propaganda y la fábrica. Diagonales, rojo y negro, letras grandes y fotomontaje. **Ródchenko**, **El Lissitzky**, **Várvara Stepánova**.
+Ródchenko; Aleksandr Ródchenko | quien-hizo-que | Artista ruso (1891-1956) del **constructivismo**. Dejó la pintura por el cartel, el fotomontaje y la foto, con puntos de vista muy altos o muy bajos. Suyo es el cartel de la mujer que grita «¡Libros!» (1924).
 El Lissitzky | quien-hizo-que | Artista ruso (1890-1941) del **constructivismo**. Carteles, libros y salas de exposición con formas geométricas: *Golpead a los blancos con la cuña roja* (1919). Influyó en la Bauhaus.
 art déco | quien-hizo-que | Años veinte y treinta: geometría, simetría, lujo y velocidad. En el cartel, **Cassandre** y sus barcos y trenes.
 Cassandre | quien-hizo-que | Cartelista del *art déco* (1901-1968). Barcos y trenes enormes, vistos desde abajo y casi sin detalles: *Normandie*, *Nord Express*.
@@ -4361,12 +4392,17 @@ ecodiseño; diseño sostenible | diseno-hoy | **Ecodiseño**: pensar desde el pr
 economía circular | diseno-hoy | Que los residuos vuelvan a ser material: reparar, reutilizar y reciclar en vez de tirar.
 obsolescencia programada | diseno-hoy | Hacer un producto para que dure poco y haya que comprar otro.
 letra sans serif; letra de palo seco | diseno-grafico | La que no tiene remates en los extremos, como Helvetica o Arial. Se lee bien en pantallas y carteles. La que los tiene es la romana o con serifa.
-tipografía; serif; sans serif; romana; partes de la letra; interlineado; kerning | diseno-grafico | La **tipografía** es elegir las letras y colocarlas. **Serif** o romana: con remates, como Garamond. **Sans serif** o palo seco: sin ellos, como Helvetica. **Cuerpo**: el tamaño. **Interlineado**: el aire entre líneas. **Kerning**: el ajuste entre dos letras. **Tracking**: el de todas.
+tipografía | diseno-grafico | El arte de elegir las letras y colocarlas para que se lean bien y digan algo. Se mira la familia, el **cuerpo**, el grosor y los espacios.
+serif; romana; letra con serifa; serifa | diseno-grafico | La letra con remates en los extremos, como Garamond o Times. Guían el ojo en un texto largo impreso. La que no los tiene es *sans serif* o de palo seco.
+partes de la letra | diseno-grafico | **Asta**: el trazo principal. **Remate** o serifa: el del extremo. **Ascendente**: lo que sube, como en la *b*. **Descendente**: lo que baja, como en la *p*. **Altura de la x**: la de las minúsculas sin nada de eso.
+interlineado | diseno-grafico | El espacio entre una línea y la siguiente. Para leer con comodidad, alrededor de un 120-150 % del tamaño de la letra.
+kerning | diseno-grafico | El ajuste del espacio entre **dos letras** concretas que dejan un hueco feo, como A y V. El de todas las letras a la vez es el *tracking*.
 interletraje; tracking; espacio entre letras | diseno-grafico | El espacio entre todas las letras de una palabra o un texto. Abierto respira; cerrado compacta. El ajuste entre dos letras concretas, como la A y la V, se llama *kerning*.
 palo seco | diseno-grafico | Letra sin remates en los extremos, *sans serif*: Helvetica, Futura. Se lee bien en pantallas y rótulos.
 cuerpo | diseno-grafico | El **tamaño** de la letra, en puntos. Para leer un texto impreso, de 9 a 12.
 legibilidad | diseno-grafico | Lo fácil que es leer un texto. Depende del tamaño, del contraste, del interlineado, del largo de la línea y de la letra elegida.
-jerarquía visual; cartel; funciones del cartel | cartel-jerarquia | **Jerarquía**: que se vea primero lo más importante, por tamaño, color o sitio. Un **cartel** se entiende en segundos y de lejos: una imagen, una frase, los datos.
+jerarquía visual | cartel-jerarquia | Que se vea primero lo más importante. Se consigue con tamaño, color, grosor, sitio y espacio alrededor.
+cartel; funciones del cartel | cartel-jerarquia | Imagen y texto para la calle: se tiene que entender en segundos y de lejos. Una imagen fuerte, una frase y los datos. Sirve para informar, vender, convencer o anunciar un acto.
 Toulouse-Lautrec | cartel-jerarquia | Pintor y cartelista francés (1864-1901). Con Chéret, hizo del **cartel** un arte: figuras recortadas, colores planos y letras dibujadas a mano, con influencia de la estampa japonesa. El del *Moulin Rouge* es de 1891.
 logotipo | marca | El nombre de una marca escrito de una manera propia, **solo con letras**, como Coca-Cola.
 isologo | marca | La marca con símbolo y nombre **fundidos**, que no se pueden separar, como la de Burger King.
@@ -4389,7 +4425,9 @@ Pantone | ritmo-peso-color | Sistema de tintas ya mezcladas, cada una con su nú
 CMYK | ritmo-peso-color | Los cuatro colores de la imprenta: cian, magenta, amarillo y negro. Es mezcla de tinta, sustractiva.
 RGB | ritmo-peso-color | El color de las **pantallas**, hecho con luz roja, verde y azul. Las tres a tope dan blanco. Para imprimir se usa CMYK.
 psicología del color | ritmo-peso-color | Las sensaciones que se asocian a cada color: rojo, energía; azul, confianza. Cambian con la cultura.
-antropometría; percentil; Modulor | producto-espacios | **Antropometría**: las medidas del cuerpo. **Ergonomía**: adaptar objetos y espacios a ellas para que sean cómodos y seguros. **Percentil**: qué parte de la gente queda por debajo de una medida. El **Modulor** es la escala de Le Corbusier.
+antropometría | producto-espacios | El estudio de las medidas del cuerpo humano. Con ellas se decide la altura de una mesa o el ancho de una puerta.
+percentil | producto-espacios | Qué parte de la gente queda por debajo de una medida. Si una puerta vale para el **percentil 95** de altura, pasan sin agacharse 95 de cada 100 personas.
+Modulor | producto-espacios | La escala de medidas de **Le Corbusier**, de los años cuarenta: parte de una persona de 1,83 m, 2,26 con el brazo en alto, y va creciendo según la proporción áurea.
 ergonomía | producto-espacios | Adaptar objetos y espacios a las personas para que sean cómodos y seguros: la altura de una silla o la forma de un mango.
 Neufert | producto-espacios | Ernst Neufert (1900-1986), arquitecto alemán. Su *Arte de proyectar en arquitectura* (1936) recoge las medidas de personas, muebles y espacios.
 diseño universal; diseño inclusivo; accesibilidad; diseño para todos | envase | Diseñar para que lo use cualquiera, sin adaptarlo después: puertas anchas, tiradores en vez de pomos, buen contraste, braille.
@@ -4408,26 +4446,42 @@ función | factores-encargo | Para qué sirve un objeto y cómo se usa. En dise�
 simetría; composición simétrica | ritmo-peso-color | Repartir lo mismo a los dos lados de un eje. Transmite orden y calma. La asimétrica equilibra pesos distintos y tiene más tensión.
 
 @ expresion
-pigmento; aglutinante; disolvente; componentes de la pintura | tecnicas | **Pigmento**: el polvo que da color. **Aglutinante**: lo que lo pega (aceite, huevo, goma arábiga). **Disolvente**: lo que lo aclara y se evapora (agua, trementina). Cada técnica se define sobre todo por su aglutinante.
+componentes de la pintura | tecnicas | **Pigmento**: el polvo que da color. **Aglutinante**: lo que lo pega. **Disolvente**: lo que lo aclara y se evapora. Cada técnica se define sobre todo por su aglutinante.
+pigmento | tecnicas | El polvo que da color a una pintura: tierras, minerales o productos de laboratorio. No se disuelve, se reparte en el aglutinante.
+aglutinante | tecnicas | Lo que pega el pigmento al soporte: aceite en el óleo, yema de huevo en el temple, goma arábiga en la acuarela, resina plástica en el acrílico.
+disolvente | tecnicas | El líquido que aclara la pintura, se evapora y limpia los pinceles: agua o esencia de trementina.
 diluyente | tecnicas | Líquido que aclara la pintura para que corra mejor: agua en la acuarela y el acrílico, aguarrás en el óleo.
 técnicas secas | tecnicas | Las que no llevan líquido: lápiz, carboncillo, pastel, cera.
 técnicas mixtas | tecnicas | Usar dos o más técnicas en la misma obra, como tinta y acuarela.
 técnicas húmedas | tecnicas | Las que llevan un líquido: acuarela, tinta, gouache, óleo.
-soporte; imprimación; gramaje; papel de acuarela | pigmentos-soportes | **Soporte**: donde se pinta. **Imprimación**: la capa que lo prepara, como el gesso, para que no absorba de más. **Gramaje**: lo que pesa un metro cuadrado de papel; para acuarela, de 300 gramos.
-carboncillo; sanguina; pastel; fijador; difumino | dibujo-tecnicas | **Carboncillo**: rama quemada, negro mate. **Sanguina**: tierra con óxido de hierro, rojiza. **Pastel**: pigmento casi puro en barra. Los tres sueltan polvo: se funden con el **difumino** y se protegen con **fijador**.
-tinta china; aguada | tinta-cera | **Tinta china**: negra, no se borra ni se va con el agua una vez seca. **Aguada**: tinta rebajada con agua para sacar grises, de clara a oscura.
+soporte | pigmentos-soportes | Donde se pinta: papel, tabla, lienzo, muro. Cada técnica pide el suyo.
+imprimación; gesso | pigmentos-soportes | La capa que prepara el soporte para que no absorba de más y la pintura agarre. La más usada es el *gesso*, blanco.
+gramaje; papel de acuarela | pigmentos-soportes | Lo que pesa un metro cuadrado de papel. El de escribir, 80 gramos; el de acuarela, 300, para que no se ondule con el agua.
+carboncillo | dibujo-tecnicas | Rama quemada: negro mate, fácil de borrar. Para dibujar en grande y buscar luces y sombras.
+sanguina | dibujo-tecnicas | Barra rojiza de óxido de hierro. Cálida, muy buena para retratos y para la piel.
+pastel | dibujo-tecnicas | Pigmento casi puro en barra, con el mínimo de cola. Color muy vivo, que se funde con el dedo. Suelta polvo y hay que protegerlo. **Degas** lo usó para sus bailarinas.
+fijador | dibujo-tecnicas | Espray que pega el polvo del carboncillo, la sanguina o el pastel al papel. Oscurece un poco los colores.
+difumino | dibujo-tecnicas | Rollito de papel con punta para fundir los trazos de lápiz, carboncillo o pastel.
+tinta china | tinta-cera | Tinta negra de hollín y cola. No se puede borrar, y una vez seca el agua no se la lleva. Se usa con plumilla, caña o pincel.
+aguada | tinta-cera | Tinta o acuarela de un solo color rebajada con agua para sacar toda la escala de grises, de clara a oscura.
 plumilla; caña | tinta-cera | Punta de metal o de caña que se moja en tinta. Al apretar, el trazo se hace más ancho.
-cera; esgrafiado | tinta-cera | La cera repele el agua: de ahí la **reserva**, pintar encima y que no agarre. **Esgrafiado**: rascar la capa de arriba para que asome la de abajo.
+cera; pintura a la cera | tinta-cera | Barra de pigmento y cera. Repele el agua, y por eso sirve de **reserva**: se pinta encima con acuarela y no agarra.
+esgrafiado | tinta-cera | Rascar la capa de arriba para que asome el color de la de abajo. Se hace en papel con ceras, y también en fachadas, como las de **Segovia**.
 encáustica | tinta-cera | Pintar con pigmentos mezclados con **cera caliente**. Seca enseguida, brilla y aguanta siglos: así están hechos los retratos de El Fayum, en el Egipto romano.
 batik | tinta-cera | Teñir una tela tapando con cera lo que no debe coger color. Se tiñe, se quita la cera y se repite con otro tono. Viene de Indonesia, sobre todo de Java.
-frottage; collage; dripping | palabras-dibujo | **Frottage**: frotar un lápiz sobre un papel puesto encima de una textura (Max Ernst). **Grattage**: rascar pintura. **Collage**: pegar papeles u objetos. **Décollage**: arrancarlos. **Dripping**: dejar gotear la pintura (Pollock).
+frottage | palabras-dibujo | Poner un papel encima de una textura, madera o una hoja, y frotar con un lápiz para que salga el dibujo. Lo inventó **Max Ernst**.
+collage | palabras-dibujo | Pegar papeles, telas u objetos en una obra. **Picasso** y **Braque** lo llevaron a la pintura en 1912.
+dripping | palabras-dibujo | Dejar gotear o salpicar la pintura sobre el lienzo puesto en el suelo. Lo hizo famoso **Pollock**: el cuadro guarda el movimiento del cuerpo.
 Max Ernst | palabras-dibujo | Pintor alemán (1891-1976), dadaísta y surrealista. Inventó el ***frottage***, frotar un lápiz sobre un papel puesto encima de una textura, para que el azar le diera las imágenes.
 grattage | palabras-dibujo | Rascar la pintura para que salga la capa de debajo. Lo usó Max Ernst.
 décollage | palabras-dibujo | Lo contrario del collage: pegar capas, sobre todo carteles, y **arrancarlas** para que asome lo de abajo.
 Jackson Pollock | palabras-dibujo | Pintor estadounidense (1912-1956), del expresionismo abstracto. Goteaba la pintura sobre el lienzo en el suelo: *dripping*.
 ensamblaje | palabras-dibujo | Obra hecha uniendo objetos de verdad en tres dimensiones. Es el collage con volumen.
-fresco; buon fresco; temple; temple al huevo | pintura-tecnicas | **Fresco**: pigmento con agua sobre cal húmeda; al secar queda dentro del muro, y se pinta por jornadas. **Temple**: pigmento con yema de huevo; seca deprisa, mate y se trabaja a rayitas.
-acuarela; gouache; témpera; acrílico | elegir-tecnica | **Acuarela**: transparente, con goma arábiga; el blanco es el papel. **Gouache** y **témpera**: opacas, también con agua. **Acrílico**: resina plástica; se diluye en agua, seca rápido y ya no se va.
+fresco; buon fresco | pintura-tecnicas | Pigmento con agua sobre cal húmeda. Al secar, el color queda **dentro del muro**. Hay que ir rápido, por trozos que se acaban en el día, las **jornadas**.
+temple; temple al huevo | pintura-tecnicas | Pigmento con **yema de huevo**. Seca deprisa, queda mate y no se funde: se trabaja a rayitas. Era la técnica de las tablas góticas, antes del óleo.
+acuarela | elegir-tecnica | Pintura **transparente**, con goma arábiga y agua. No hay blanco: el blanco es el papel. Se va de claro a oscuro, porque lo oscuro ya no se quita.
+gouache; témpera; aguazo | elegir-tecnica | Como la acuarela, pero **opaca**: lleva más pigmento y blanco. Se puede poner claro sobre oscuro, y queda mate y plano.
+acrílico; pintura acrílica | elegir-tecnica | Pigmento con resina plástica. Se aclara con agua, **seca en minutos** y después ya no se va. Vale para casi cualquier soporte. Es de mediados del siglo XX.
 óleo | oleo | Pigmento con aceite de linaza: seca despacio y deja mezclar. **Veladura**: capa fina y transparente. **Empaste**: gruesa, con relieve. **Alla prima**: de una vez. **Graso sobre magro**: cada capa con más aceite que la de abajo, o se agrietará.
 graso sobre magro | oleo | La regla del óleo: cada capa lleva más aceite que la de abajo. Si no, la de arriba seca antes y se agrieta.
 veladura | oleo | Capa fina y transparente de pintura sobre otra ya seca. Deja ver la de debajo y cambia su color.
@@ -4435,13 +4489,18 @@ grisalla; grisaille | pintura-tecnicas | Pintura hecha solo con grises u otro to
 empaste; impasto; pintura empastada | oleo | Pintura puesta en capas gruesas, que se ven y casi se tocan. Es lo contrario de la veladura. Van Gogh la usaba mucho.
 alla prima | oleo | Pintar al óleo **de una vez**, con la pintura fresca, sin esperar a que se sequen capas.
 craquelado | oleo | La red de grietas de una pintura cuando la capa de encima se seca antes que la de abajo, o con los años.
-linóleo; grabado en relieve; linograbado | grabado | En **relieve**, la tinta se queda en lo que sobresale; lo que se quita sale blanco. **Xilografía**: en madera. **Linóleo**: en una plancha blanda. La imagen sale al revés.
+grabado en relieve | grabado | La tinta se queda en lo que **sobresale** de la plancha; lo que se quita sale blanco, y la imagen sale al revés. **Xilografía**, en madera, y **linograbado**.
+linóleo; linograbado | grabado | Grabado en relieve sobre una plancha blanda de linóleo, que se talla con gubias. Más fácil que la madera y sin vetas. Lo usaron Picasso y Matisse.
 xilografía | grabado | Grabado en **madera**. Se quita lo que va en blanco y la tinta se queda en lo que sobresale. Hokusai y Durero.
 grabado | grabado | Dibujar en una plancha, entintarla y pasarla al papel con presión. Permite sacar muchas copias.
-punta seca; buril; aguafuerte; aguatinta | hueco | En **hueco**, la tinta entra en los surcos y se limpia la superficie. **Buril** y **punta seca**: se raya el metal a mano. **Aguafuerte**: lo come un ácido, el **mordiente**. **Aguatinta**: con resina, para sacar grises, como Goya.
+punta seca | hueco | Rayar el metal con una punta de acero. Levanta una rebaba que retiene tinta y da una línea **aterciopelada**, pero se gasta tras pocas copias.
+buril | hueco | Herramienta de acero que corta el metal y saca una viruta: línea limpia y exacta. Así grababa **Durero**.
+aguafuerte | hueco | Se cubre la plancha con barniz, se dibuja rascándolo y un **ácido** come el metal donde se ha quitado. Se dibuja con soltura, como a pluma: **Rembrandt**, **Goya**.
+aguatinta | hueco | Se pega resina en polvo a la plancha y el ácido come entre los granos: salen **grises** como de aguada, no solo líneas. **Goya** la usó en los *Caprichos*.
 mordiente | hueco | El **ácido** que come el metal en el aguafuerte. Cuanto más tiempo está la plancha dentro, más hondo es el surco y más negra la línea.
 grabado en hueco; calcografía | hueco | La tinta queda en los surcos de una plancha de metal: punta seca, buril, aguafuerte y aguatinta.
-litografía; serigrafía | plano-tamiz | **Litografía**: en piedra lisa; la grasa y el agua no se mezclan. **Serigrafía**: la tinta pasa por una pantalla de tela. **Monotipo**: sale una sola copia. **5/50**: la quinta de cincuenta. **P/A**: prueba de artista.
+litografía | plano-tamiz | Se dibuja con un lápiz graso sobre una **piedra lisa**. Se moja, y la tinta, que es grasa, solo se pega al dibujo. La inventó Senefelder hacia 1796, y con ella se hicieron los carteles de **Toulouse-Lautrec**.
+serigrafía | plano-tamiz | La tinta pasa por una **pantalla de tela** tapada donde no debe pintar, con una pantalla por color. Sirve para camisetas y carteles. **Warhol** la llevó al arte.
 prueba de artista | plano-tamiz | Las estampas que quien graba se queda aparte de la tirada numerada. Se marcan P/A.
 monotipo | plano-tamiz | Estampa **única**: se pinta sobre una plancha lisa y se pasa al papel una sola vez.
 tirada | plano-tamiz | El número de copias que se hacen de una plancha. En 5/50, es la quinta de cincuenta.
@@ -4458,11 +4517,16 @@ técnicas indirectas | hueco | Las que abren la plancha con **ácido** en vez de
 @ dibujoaplicado
 tangencia; punto de tangencia; recta tangente a una circunferencia | aplicado | Dos líneas son **tangentes** si se tocan en un punto sin cortarse. El radio que llega a ese punto es perpendicular a la recta. Si son dos circunferencias, los centros y el punto están en línea.
 enlace; enlaces | aplicado | Unir dos líneas con un arco sin que se note el paso de una a otra: el arco es **tangente** a las dos. Está en las esquinas redondeadas de casi cualquier objeto.
-óvalo; ovoide; espiral; voluta | ovalo-espiral | **Óvalo**: curva cerrada con dos ejes, hecha con arcos tangentes. **Ovoide**: con forma de huevo, un solo eje. **Espiral**: da vueltas alejándose del centro. **Voluta**: espiral hecha con arcos de varios centros.
+óvalo | ovalo-espiral | Curva cerrada con **dos ejes** de simetría, hecha con arcos tangentes. Se parece a la elipse, pero se traza con compás.
+ovoide | ovalo-espiral | Curva cerrada con forma de **huevo**: un solo eje de simetría y un extremo más ancho que el otro.
+espiral | ovalo-espiral | Curva que da vueltas alejándose del centro. En la de **Arquímedes**, las vueltas están siempre a la misma distancia.
+voluta | ovalo-espiral | Espiral hecha con arcos de compás de varios centros, como la del capitel jónico.
 simetría radial; simetría central | modulos | **Axial**: a los dos lados de una línea, como un espejo. **Central**: girar 180° alrededor de un punto. **Radial**: repetir girando alrededor de un centro, como una flor.
 simetría axial | modulos | Las dos mitades son iguales a cada lado de una recta, como en un espejo.
 simetría | modulos | Cuando una figura se repite igual a los dos lados de una recta, alrededor de un punto o al girar.
-módulo; red modular; teselación; teselas | modulos | **Módulo**: la figura que se repite. **Teselación**: cubrir el plano sin huecos ni solapes. Solo tres polígonos regulares lo hacen solos: triángulo, cuadrado y hexágono, porque sus ángulos juntos suman 360°.
+módulo | modulos | La figura que se repite para llenar una superficie. Puede girar, dar la vuelta o cambiar de color.
+red modular | modulos | La cuadrícula, de triángulos, cuadrados o hexágonos, sobre la que se colocan los módulos.
+teselación; teselas | modulos | Cubrir el plano sin huecos ni solapes. Con un solo polígono regular, solo se puede con triángulos, cuadrados o hexágonos: sus ángulos juntos suman 360°.
 submódulo; supermódulo | modulos | **Submódulo**: cada una de las piezas más pequeñas en que se parte un módulo. **Supermódulo**: varios módulos juntos que se repiten como si fueran uno.
 mosaico | modulos | Superficie cubierta con piezas que encajan sin huecos ni solapes.
 hueso nazarí; pajarita nazarí; avión nazarí; mosaicos de la Alhambra; Escher | red-modular | Teselas que salen de deformar un polígono: lo que quitas de un lado lo pones en otro. **Hueso** y **avión**, del cuadrado; **pajarita**, del triángulo. **Escher** las aprendió en la Alhambra y las volvió animales.
@@ -4477,48 +4541,85 @@ imagen vectorial; vectorial | escala-formatos | La que se guarda como líneas y 
 mapa de bits; píxeles | escala-formatos | Una imagen hecha de cuadraditos de color. Es buena para fotos, pero al ampliarla mucho se ven los cuadros.
 vista; vistas; alzado; planta; perfil | ovalo-espiral | Cada dibujo de una pieza mirada de frente a una cara: **alzado**, de frente; **planta**, desde arriba; **perfil**, de lado.
 @ dramatica
-texto principal; texto secundario; acotación; réplica | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario** o **acotaciones**: lo que explica el autor (lugar, gestos, luz), casi siempre en cursiva y entre paréntesis. **Réplica**: cada intervención en un diálogo.
+texto principal y texto secundario; texto principal; texto secundario | del-texto-a-escena | **Principal**: lo que dicen los personajes. **Secundario**: todo lo demás que escribe el autor, como las acotaciones o el nombre de quien habla.
+acotación; acotaciones | del-texto-a-escena | Lo que el autor explica y no se dice en voz alta: el lugar, los gestos, la luz. Casi siempre en cursiva y entre paréntesis.
+réplica | del-texto-a-escena | Cada vez que un personaje habla en un diálogo.
 didascalia; didascalias | del-texto-a-escena | Todo lo que el autor escribe y los personajes no dicen: el título, el nombre de quien habla, el lugar, los gestos. Las que van dentro del diálogo se llaman **acotaciones**.
 parlamento | del-texto-a-escena | Un texto largo que dice un personaje sin que lo corten.
-monólogo; soliloquio; aparte; diferencia entre monólogo y soliloquio | del-texto-a-escena | **Monólogo**: habla uno solo, a otros o al público. **Soliloquio**: piensa en voz alta a solas, como Segismundo en *La vida es sueño*. **Aparte**: lo dice para el público y los demás no lo «oyen».
+diferencia entre monólogo y soliloquio; monólogo y soliloquio | del-texto-a-escena | En el **monólogo** habla uno solo, pero puede dirigirse a alguien: otro personaje o el público. En el **soliloquio** está solo y piensa en voz alta.
+monólogo | del-texto-a-escena | Un personaje habla largo rato él solo, a otros, al público o a sí mismo.
+soliloquio | del-texto-a-escena | Un personaje, solo en escena, piensa en voz alta. El de Segismundo en *La vida es sueño* o el «ser o no ser» de *Hamlet*.
+aparte | del-texto-a-escena | Lo que un personaje dice para el público y los demás, aunque estén al lado, no «oyen».
 diálogo | del-texto-a-escena | Dos o más personajes que se hablan. Es lo que hace avanzar la acción en el teatro.
 subtexto; texto y subtexto | del-texto-a-escena | Lo que un personaje quiere decir y no dice. «Qué tarde es» puede significar «vete».
-conflicto; conflicto dramático; protagonista; antagonista | tension-espacio | **Conflicto**: alguien quiere algo y otro, la sociedad o él mismo se lo impide. **Protagonista**: el que lo quiere. **Antagonista**: el que se opone. Sin conflicto no hay drama.
+conflicto; conflicto dramático | tension-espacio | Alguien quiere algo y otra persona, la sociedad o él mismo se lo impide. Sin conflicto no hay drama.
+protagonista | tension-espacio | El personaje principal: el que quiere algo y mueve la obra.
+antagonista | tension-espacio | El que se opone al protagonista. No tiene por qué ser malo, y a veces es la sociedad o el destino.
 acción dramática | tension-espacio | Lo que los personajes quieren y hacen, y que cambia la situación de principio a fin.
-clímax; acto; cuadro; escena; anagnórisis; peripecia | tension-espacio | **Acto**: cada parte grande. **Cuadro**: cambia el lugar. **Escena**: entra o sale alguien. **Clímax**: el punto de más tensión. **Peripecia**: el giro de la suerte. **Anagnórisis**: descubrir quién es alguien.
+clímax | tension-espacio | El momento de más tensión de una obra. Después todo se resuelve.
+acto | tension-espacio | Cada parte grande en que se divide una obra, separada por un descanso o una bajada de telón. Hay uno, tres o cinco según la época.
+cuadro | tension-espacio | Parte de un acto que cambia de lugar o de tiempo.
+escena | tension-espacio | Parte de un acto que empieza cuando entra o sale un personaje. También se llama así el sitio donde se actúa.
+anagnórisis | tension-espacio | El momento en que un personaje **descubre quién es** alguien, o quién es él mismo. En *Edipo rey*, que es el hijo de Layo.
+peripecia | tension-espacio | El **giro de la suerte**: de repente todo cambia, casi siempre a peor.
 nudo; nudo dramático | tension-espacio | La parte central de una obra, donde el conflicto se complica. Va entre el planteamiento, que lo presenta, y el desenlace, que lo resuelve.
 escaleta | del-texto-a-escena | Lista ordenada de las escenas de una obra o un guion, con lo que pasa en cada una y sin diálogos. Se hace antes de escribirlas, para ver si la historia avanza.
 estructura dramática; planteamiento, nudo y desenlace | tension-espacio | Presentar el conflicto, complicarlo y resolverlo. Suele repartirse en tres actos, con el clímax cerca del final.
 tres unidades; unidad de acción, tiempo y lugar; regla de las tres unidades | tension-espacio | Una sola **acción**, en un **lugar** y en un **tiempo** de un día, más o menos. Se atribuye a Aristóteles, pero la hicieron norma los teóricos del Renacimiento. Lope se la saltó.
-tragedia; hamartía; hybris; héroe trágico | generos-dramaticos | Un héroe noble cae por un error (**hamartía**) o por su soberbia (**hybris**). El público siente miedo y compasión, y sale limpio de ellos: la **catarsis**.
+tragedia; héroe trágico | generos-dramaticos | Un héroe noble cae por un error (**hamartía**) o por su soberbia (**hybris**). El público siente miedo y compasión, y sale limpio de ellos: la **catarsis**.
+hamartía | generos-dramaticos | El **error** que lleva al héroe trágico a su ruina, muchas veces sin saberlo. Edipo mata a un desconocido que era su padre.
+hybris | generos-dramaticos | La **soberbia** del héroe trágico: creerse por encima de los dioses o de su medida. Trae el castigo.
 catarsis | generos-dramaticos | Lo que siente el público en la tragedia, según Aristóteles: pasa miedo y compasión por el héroe, y sale aliviado, limpio de ellos.
-comedia; drama; tragicomedia; farsa; vodevil | comedia-drama | **Comedia**: gente corriente, enredo y final feliz. **Drama**: conflicto serio, con algo de humor. **Tragicomedia**: mezcla las dos, como *La Celestina*. **Farsa**: exagera para reírse. **Vodevil**: puertas y malentendidos.
+comedia | comedia-drama | Gente corriente, enredos y final feliz. Hace reír y, de paso, critica. En el Siglo de Oro se llamaba «comedia» a cualquier obra larga.
+drama | comedia-drama | Conflicto serio entre personas corrientes, que no siempre acaba en muerte y que puede llevar algo de humor. También se usa para decir «teatro» en general.
+tragicomedia | comedia-drama | Mezcla risa y tragedia, nobles y criados. *La Celestina* se llamó así.
+farsa | comedia-drama | Obra corta y cómica que exagera hasta lo absurdo para reírse de algo.
+vodevil | comedia-drama | Comedia ligera de puertas que se abren y se cierran, amantes escondidos y malentendidos. Nace en Francia.
 géneros dramáticos | comedia-drama | Los mayores son tragedia, comedia y drama. Los menores, más cortos: paso, entremés, sainete, farsa.
 melodrama | comedia-drama | Drama de emociones fuertes, buenos y malos muy claros y final justo. Al principio llevaba música.
-sainete; paso; géneros menores | tipos-personajes | Piezas cortas y cómicas. **Paso**: de Lope de Rueda, siglo XVI. **Entremés**: entre actos; los mejores, de Cervantes. **Sainete**: costumbres de Madrid, con Ramón de la Cruz, siglo XVIII.
+géneros menores | tipos-personajes | Piezas cortas y cómicas: el **paso** de Lope de Rueda, el **entremés** de Cervantes, el **sainete** de Ramón de la Cruz.
+paso; pasos | tipos-personajes | Escena corta y cómica en prosa del siglo XVI, con criados y bobos. Los inventó **Lope de Rueda**.
+sainete | tipos-personajes | Pieza cómica corta con costumbres y gente de Madrid. El gran autor es **Ramón de la Cruz**, en el siglo XVIII.
 Lope de Rueda | tipos-personajes | Actor y autor sevillano del siglo XVI, de los primeros en vivir del teatro. Llevaba su compañía por los pueblos e inventó los **pasos**: escenas cortas y cómicas en prosa, como *Las aceitunas*.
 entremés | tipos-personajes | Pieza cómica corta que se hacía entre acto y acto de una comedia del Siglo de Oro. Los mejores son de **Cervantes**: *El retablo de las maravillas*.
 Ramón de la Cruz | tipos-personajes | El autor de sainetes del siglo XVIII (1731-1794): piezas cortas y cómicas con la gente de Madrid. *Manolo*, *El Rastro por la mañana*.
-personaje tipo; personaje plano; personaje redondo; arquetipo | tipos-personajes | **Tipo**: representa un oficio o un vicio (el avaro). **Plano**: un solo rasgo y no cambia. **Redondo**: complejo, cambia. **Arquetipo**: el modelo de siempre, como el héroe.
-Lope de Vega; Arte nuevo de hacer comedias; Fuenteovejuna | teatro-espanol | **Lope** (1562-1635) cambia el teatro: tres actos, verso, risa y pena juntas, sin las tres unidades y con la honra de tema. Lo explica en el *Arte nuevo de hacer comedias* (1609). *Fuenteovejuna*, *El caballero de Olmedo*.
+personaje tipo | tipos-personajes | El que representa un oficio, una edad o un vicio más que a una persona: el avaro, el soldado fanfarrón, la criada lista.
+personaje plano; personaje redondo; personaje plano y redondo | tipos-personajes | El **plano** tiene un solo rasgo y no cambia. El **redondo** es complejo, se contradice y cambia a lo largo de la obra.
+arquetipo | tipos-personajes | El modelo que se repite en historias de todas las épocas: el héroe, el sabio, la madre, el traidor.
+Lope de Vega | teatro-espanol | Dramaturgo madrileño (1562-1635) que cambia el teatro: tres actos, verso, risa y pena juntas, sin las tres unidades y con la honra de tema. *Fuenteovejuna*, *El caballero de Olmedo*.
+Arte nuevo de hacer comedias | teatro-espanol | Poema de **Lope de Vega** (1609) en el que defiende su manera de escribir: tres actos, mezclar risa y pena, saltarse las unidades y dar gusto al público, que es quien paga.
+Fuenteovejuna | teatro-espanol | Obra de **Lope de Vega** (1619). Un pueblo mata al comendador que abusa de él y, aun torturado, nadie da un nombre: «Fuenteovejuna, señor». El protagonista es el pueblo entero.
 comedia nueva; comedia nacional | teatro-espanol | La que inventa **Lope de Vega**: tres actos, en verso, con risa y pena juntas, sin las tres unidades y con un **gracioso**. La defendió en su *Arte nuevo de hacer comedias* (1609).
-La vida es sueño; Don Juan Tenorio | siglo-de-oro-romanticismo | **Calderón** (1600-1681): *La vida es sueño*, *El alcalde de Zalamea*. A **Tirso de Molina** se atribuye *El burlador de Sevilla*, el primer don Juan; **Zorrilla** lo salva por amor en *Don Juan Tenorio* (1844).
+La vida es sueño | siglo-de-oro-romanticismo | Obra de **Calderón** (1635). Segismundo, príncipe encerrado en una torre desde que nació, sale un día y vuelve a ella creyendo que lo ha soñado. ¿Está todo escrito, o somos libres?
+Don Juan Tenorio | siglo-de-oro-romanticismo | Drama romántico de **Zorrilla** (1844). El seductor que se burla de todo se enamora de doña Inés, y ella lo salva del infierno. Se representa por Todos los Santos.
 Tirso de Molina | siglo-de-oro-romanticismo | Fraile y dramaturgo del Barroco (1579-1648), discípulo de Lope. Se le atribuye *El burlador de Sevilla*, el primer don Juan.
 José Zorrilla | siglo-de-oro-romanticismo | Poeta y dramaturgo romántico de Valladolid (1817-1893). *Don Juan Tenorio* (1844) se sigue representando cada noviembre.
 Calderón de la Barca | siglo-de-oro-romanticismo | Dramaturgo del Barroco (1600-1681). *La vida es sueño*, sobre la libertad y el destino, y *El alcalde de Zalamea*, sobre el honor de un labrador.
-Valle-Inclán; esperpento; Luces de bohemia | teatro-siglo-xx | Dramaturgo gallego (1866-1936). Inventa el **esperpento**: deformar para que se vea la verdad, como en un espejo cóncavo. *Luces de bohemia* (1920) es la última noche de Max Estrella.
-Lorca; La casa de Bernarda Alba; Bodas de sangre | teatro-siglo-xx | Federico García Lorca, poeta y dramaturgo granadino (1898-1936). El deseo contra la norma: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba*. Dirigió La Barraca. Lo asesinaron al empezar la guerra.
-Buero Vallejo; Historia de una escalera; Angélica Liddell; Juan Mayorga; teatro actual | teatro-siglo-xx | **Buero Vallejo**: *Historia de una escalera* (1949), tres generaciones que no salen de la escalera. **Mayorga**: *El chico de la última fila*. **Angélica Liddell**: textos y cuerpo al límite.
+Valle-Inclán | teatro-siglo-xx | Escritor gallego (1866-1936). Inventa el **esperpento**. *Luces de bohemia*, *Divinas palabras*, *Martes de carnaval*. Sus acotaciones son literatura.
+esperpento | teatro-siglo-xx | La manera de **Valle-Inclán** de contar España: **deformar** para que se vea la verdad, como en un espejo cóncavo. Personajes como muñecos, risa amarga.
+Luces de bohemia | teatro-siglo-xx | Obra de **Valle-Inclán** (1920 y 1924), el primer esperpento: la última noche de **Max Estrella**, poeta ciego y pobre, por un Madrid absurdo, brillante y hambriento.
+Lorca | teatro-siglo-xx | Federico García Lorca, poeta y dramaturgo granadino (1898-1936). El deseo contra la norma: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba*. Dirigió La Barraca. Lo asesinaron al empezar la guerra.
+La casa de Bernarda Alba | teatro-siglo-xx | Obra de **Lorca** (1936). Una madre encierra a sus cinco hijas ocho años de luto. Todas quieren al mismo hombre, y la menor, Adela, se rebela. Solo salen mujeres.
+Bodas de sangre | teatro-siglo-xx | Tragedia de **Lorca** (1933). Una novia huye con su antiguo amor el día de la boda, y los dos hombres se matan. La luna y la muerte salen a escena.
+Buero Vallejo; Antonio Buero Vallejo | teatro-siglo-xx | Dramaturgo de Guadalajara (1916-2000), el gran nombre del teatro de posguerra. Critica la España de Franco sin decirlo: personajes ciegos, locos o encerrados que no ven dónde viven.
+Historia de una escalera | teatro-siglo-xx | Obra de **Buero Vallejo** (1949). Tres generaciones de vecinos que sueñan con salir de una escalera pobre y no salen.
+Juan Mayorga; Mayorga | teatro-siglo-xx | Dramaturgo madrileño (1965), también matemático y filósofo. Obras de ideas, con pocos personajes: *El chico de la última fila*, *Himmelweg*. Premio Princesa de Asturias en 2022.
+Angélica Liddell | teatro-siglo-xx | Autora, directora y actriz nacida en Figueres (1966). Teatro de confesión y de cuerpo llevado al límite: *La casa de la fuerza*.
+teatro actual | teatro-siglo-xx | Textos muy distintos y mucha imagen: **Juan Mayorga**, teatro de ideas; **Angélica Liddell**, cuerpo y confesión. Se mezclan danza, vídeo y documentos.
 Alfonso Sastre | teatro-siglo-xx | Dramaturgo madrileño (1926-2021), del teatro social y comprometido. *Escuadra hacia la muerte*, prohibida en 1953.
 Stanislavski; método Stanislavski; Actors Studio; Lee Strasberg | teatro-moderno | Actor y director ruso (1863-1938). El actor no finge: busca qué quiere el personaje y lo vive. En Nueva York, el **Actors Studio** y **Lee Strasberg** sacaron de ahí «el Método».
 metateatro; teatro dentro del teatro; Pirandello; Seis personajes en busca de autor | teatro-dentro | Una obra que habla del propio teatro o lleva otra dentro, como la de los cómicos en *Hamlet*. En **Pirandello**, seis personajes entran en un ensayo a pedir que alguien termine su historia.
-auto sacramental; coro; corifeo; deus ex machina | terminos-teatrales | **Auto sacramental**: pieza de un acto, religiosa y con alegorías, para el Corpus. **Gracioso**: el criado que hace reír y dice verdades. **Corifeo**: el que guía el coro. **Deus ex machina**: algo de fuera que lo arregla todo de golpe.
+auto sacramental | terminos-teatrales | Obra religiosa de un acto, con **alegorías** (la Culpa, el Mundo, la Gracia), que se hacía en la calle por el **Corpus**. El maestro es **Calderón**: *El gran teatro del mundo*.
+coro; coro griego | terminos-teatrales | En el teatro griego, el grupo que canta y baila y comenta lo que pasa, como si fuera el pueblo.
+corifeo | terminos-teatrales | Quien dirige el coro griego y habla por él con los personajes.
+deus ex machina | terminos-teatrales | Algo que viene **de fuera** y lo arregla todo de golpe. En Grecia era un dios que bajaba en una grúa.
 gracioso; figura del donaire | terminos-teatrales | El criado cómico de la comedia del Siglo de Oro. Acompaña al galán y es su contrario: cobarde donde él es valiente, práctico donde él sueña. Hace reír y dice verdades que nadie más se atreve a decir.
 teatro del absurdo | absurdo-bunraku | Tras la guerra mundial: diálogos que no llegan a nada, porque la vida tampoco. **Beckett**, *Esperando a Godot*; **Ionesco**, *La cantante calva*.
 Beckett; Samuel Beckett; Esperando a Godot | absurdo-bunraku | Escritor irlandés (1906-1989), Nobel en 1969. En *Esperando a Godot* (1953), dos vagabundos esperan a alguien que no llega. Escribía en francés y en inglés.
 Ionesco; La cantante calva | absurdo-bunraku | Eugène Ionesco, dramaturgo rumano y francés (1909-1994). En *La cantante calva* (1950), dos matrimonios hablan con frases hechas hasta que el lenguaje se rompe. No sale ninguna cantante.
 Fernando Arrabal; teatro pánico | absurdo-bunraku | Dramaturgo español nacido en Melilla en 1932, que vive en París. Fundó con Topor y Jodorowsky el **teatro pánico**: rito, humor, terror y azar. *Pic-nic*, *El cementerio de automóviles*.
-bunraku; kabuki | absurdo-bunraku | Japón. **Bunraku**: grandes muñecos, tres personas para cada uno, a la vista. **Kabuki**: vistoso, solo con hombres. **Nō**: lento, con máscara y muy pocos elementos.
+bunraku | absurdo-bunraku | Teatro japonés de grandes **muñecos**. Tres personas mueven cada uno, a la vista del público, y un recitador pone todas las voces.
+kabuki | absurdo-bunraku | Teatro japonés vistoso, del siglo XVII: maquillaje fuerte, trajes, música y poses congeladas. Lo inventó una mujer, **Okuni**, pero después solo actuaron hombres.
 teatro nō; teatro nô; nô japonés; teatro noh | absurdo-bunraku | Teatro japonés del siglo XIV: máscara, movimientos lentísimos, coro y música. Casi todo se sugiere.
 teatro oriental | absurdo-bunraku | El de Asia, muy codificado: nō, kabuki y bunraku en Japón, kathakali en India y ópera de Pekín en China. Gesto, máscara o maquillaje dicen más que el decorado.
 dramaturgia; dramaturgo; adaptación | escribir-escena | **Dramaturgia**: el arte de escribir teatro y también el trabajo de preparar un texto para la escena. **Adaptar**: pasar al teatro una novela, o acortar y acercar un clásico.
@@ -4540,7 +4641,8 @@ rondó; ABACA | analisis | Un estribillo que vuelve una y otra vez, con partes n
 estrofa y estribillo; estribillo | analisis | En una canción, la **estrofa** cambia de letra y cuenta; el **estribillo** se repite igual y es lo que se recuerda. A veces los separa un **puente**.
 análisis musical | analisis | Escuchar o leer una pieza y explicar su ritmo, melodía, armonía, textura, timbre, forma y época.
 forma musical; forma | analisis | Cómo se ordenan las partes de una pieza, con letras: lo que se repite y lo que cambia.
-tema con variaciones; variaciones; fuga | variaciones-fuga | **Variaciones**: el mismo tema, cada vez vestido de otra manera. **Fuga**: una voz dice el **sujeto** y las demás lo repiten por turnos. **Sonata**: **exposición** de dos temas, **desarrollo** y **reexposición**.
+tema con variaciones; variaciones | variaciones-fuga | Se presenta un tema y se repite varias veces **vestido de otra manera**: otro ritmo, otro tono, más notas.
+fuga | variaciones-fuga | Una voz dice sola una melodía, el **sujeto**, y las demás la van repitiendo por turnos, como si se persiguieran. El maestro es **Bach**.
 reexposición | variaciones-fuga | La última parte de la forma sonata: vuelven los dos temas, ahora los dos en el tono **principal**.
 desarrollo | variaciones-fuga | La parte central de la forma sonata: los temas se trocean, cambian de tono y crece la tensión.
 exposición | variaciones-fuga | La primera parte de la forma sonata: se presentan **dos temas** que contrastan, cada uno en su tono.
@@ -4551,7 +4653,11 @@ intervalo; intervalo musical; grados conjuntos; ámbito | parametros | **Interva
 grados disjuntos | parametros | Pasar de una nota a otra **saltando** alguna: de do a mi. Si son vecinas, como do y re, son grados conjuntos.
 frase musical; frase | parametros | Una idea completa, que respira al final, como una frase hablada. A menudo dura ocho compases.
 melodía | parametros | Notas una detrás de otra que forman una idea con sentido. Es lo que silbas.
-tercera mayor; octava; semitono; tono | parametros | Un **semitono** es la distancia más pequeña del piano. **Tercera menor**: 3 semitonos; **mayor**, 4; **cuarta justa**, 5; **quinta justa**, 7; **octava**, 12.
+semitono | parametros | La distancia más pequeña de nuestra música: de una tecla del piano a la de al lado. De mi a fa y de si a do hay uno.
+tono | parametros | Dos semitonos, como de do a re. También se llama tono a la tonalidad: «está en el tono de sol».
+tercera mayor | parametros | Intervalo de **4 semitonos**, como de do a mi. Es el que da a un acorde su color luminoso.
+octava | parametros | Intervalo de **12 semitonos**: la misma nota, más aguda o más grave. Su frecuencia es justo el doble.
+cuarta justa | parametros | Intervalo de **5 semitonos**, como de do a fa. Es el del principio de muchos himnos.
 quinta justa; intervalo de quinta justa | parametros | Intervalo de **7 semitonos**, como de do a sol. Suena muy estable.
 tercera menor; intervalo de tercera menor | parametros | Intervalo de **3 semitonos**, como de la a do. Es el que da a un acorde su color menor.
 compás; compás simple; compás compuesto | ritmo | Cómo se agrupan los pulsos, con uno más fuerte al principio de cada grupo. **Simple**: cada parte se divide en dos (2/4, 3/4, 4/4). **Compuesto**: en tres. El **6/8** tiene dos partes, cada una de tres corcheas: se cuenta «*un*-dos-tres, *cua*-cinco-seis».
@@ -4563,15 +4669,24 @@ puntillo; negra con puntillo; blanca con puntillo | ritmo | Un punto junto a la 
 partitura; pentagrama | analisis | La música escrita. El **pentagrama** son cinco líneas: cuanto más arriba está la nota, más aguda. La **clave** del principio dice qué nota es cada línea.
 clave de sol; clave de fa; clave de do; clave musical; claves musicales; clave | analisis | El signo del principio del pentagrama, que dice qué nota es cada línea. La de **sol** marca el sol en la segunda línea y es la de los agudos; la de **fa** marca el fa en la cuarta, para los graves.
 pulso | ritmo | El latido regular de la música, el que marcas con el pie.
-anacrusa; síncopa; contratiempo; tresillo; ostinato | ritmo | **Anacrusa**: notas antes del primer tiempo fuerte. **Síncopa**: una nota empieza en débil y se alarga sobre el fuerte. **Contratiempo**: suena lo débil y calla lo fuerte. **Tresillo**: tres notas donde caben dos. **Ostinato**: lo que se repite sin parar.
+anacrusa | ritmo | Las notas que van **antes** del primer tiempo fuerte, como cogiendo carrera. *Cumpleaños feliz* empieza así.
+síncopa | ritmo | Una nota que empieza en parte débil y **se alarga** sobre la fuerte. El acento se cambia de sitio y da empuje.
+contratiempo | ritmo | Suena lo débil y **calla lo fuerte**: hay un silencio donde esperabas el golpe.
+tresillo | ritmo | **Tres notas** en el tiempo de dos. Se escribe con un 3.
+ostinato | ritmo | Un ritmo o una melodía corta que **se repite sin parar**, como la caja del *Bolero* de Ravel.
 hemiolia | ritmo | Agrupar dos compases de tres tiempos como si fueran tres de dos. Suena a frenazo antes de la cadencia.
 polirritmia | ritmo | Dos o más ritmos distintos a la vez, como tres contra dos.
-tempo; allegro; andante; adagio; dinámica | ritmo | **Tempo**: la velocidad. **Adagio** lento, **andante** tranquilo, **allegro** rápido, **presto** muy rápido. **Dinámica**: la fuerza, de *pianissimo* a *fortissimo*. **Crescendo**: va a más.
+tempo; allegro; andante; adagio | ritmo | La velocidad de la música, dicha en italiano. **Adagio**, lento; **andante**, tranquilo; **allegro**, rápido; **presto**, muy rápido.
+dinámica | ritmo | Lo fuerte o suave que suena la música: *piano*, suave; *forte*, fuerte. **Crescendo**: va a más.
 crescendo | ritmo | Ir **subiendo el volumen** poco a poco. Lo contrario es *diminuendo* o *decrescendo*.
 metrónomo | ritmo | Aparato que marca el pulso exacto: 60 es una pulsación por segundo.
 rubato | ritmo | Estirar unas notas y apretar otras sin perder el pulso general. Muy de Chopin.
 agógica | ritmo | Los cambios de velocidad dentro de una pieza: acelerar, frenar, parar.
-textura; monodia; homofonía; melodía acompañada; contrapunto | textura | Cuántas melodías suenan a la vez y cómo se juntan. **Monodia**: una sola melodía. **Homofonía**: todas las voces con el mismo ritmo. **Melodía acompañada**: una manda y las demás sostienen. **Contrapunto**: varias melodías a la vez, todas importantes.
+textura | textura | Cuántas melodías suenan a la vez y cómo se juntan: una sola, una con acompañamiento, todas al mismo paso o cada una por su lado.
+monodia | textura | Una sola melodía, sin nada que la acompañe, aunque la canten muchos.
+homofonía | textura | Varias voces con el **mismo ritmo**, a la vez: se oye una melodía con sus acordes, como en un himno.
+melodía acompañada | textura | Una voz manda y las demás la sostienen con acordes. Es la textura de casi todas las canciones de hoy.
+contrapunto | textura | Varias melodías a la vez, **todas importantes**, que encajan entre sí. El arte de Bach.
 polifonía | textura | Varias melodías distintas que suenan a la vez.
 heterofonía | textura | Todos hacen la misma melodía a la vez, pero cada uno la adorna a su manera.
 textura musical | textura | Cómo se combinan las voces que suenan a la vez: una sola, una con acompañamiento, todas juntas o cada una por su lado.
@@ -4592,7 +4707,11 @@ arpegio; arpegios; bajo de Alberti | textura | Las notas de un acorde tocadas un
 sostenido; bemol; becuadro; alteración; alteraciones | escalas-acordes | Las alteraciones cambian la altura de una nota. El **sostenido** (♯) la sube un semitono, el **bemol** (♭) la baja un semitono y el **becuadro** (♮) quita la alteración.
 sintetizador; sintetizadores | instrumentos | Un instrumento electrónico que fabrica el sonido con circuitos o con un programa: se elige la forma de la onda y se le da forma con filtros. Es un electrófono.
 sampler; sample; muestreo de sonido | urbana-jazz | El **sampler** graba un trozo de sonido y lo toca a otra altura o en bucle. Usar un fragmento de una grabación ajena, el *sample*, es básico en el hip hop, y necesita permiso.
-cadencia; cadencia perfecta; cadencia plagal; semicadencia; cadencia rota | cadencias | Cómo termina una frase. **Perfecta**: V-I, punto final. **Plagal**: IV-I, el «amén». **Semicadencia**: para en V, como una coma. **Rota**: V-VI, engaña. La **tónica** es el reposo y la **dominante**, la tensión.
+cadencia; tipos de cadencia | cadencias | Cómo termina una frase. **Perfecta**: V-I, punto final. **Plagal**: IV-I, el «amén». **Semicadencia**: para en V, como una coma. **Rota**: V-VI, engaña.
+cadencia perfecta | cadencias | De dominante a tónica, **V-I**. Suena a punto final.
+cadencia plagal | cadencias | De subdominante a tónica, **IV-I**. Es el «amén» de los himnos, un final más suave.
+semicadencia | cadencias | La frase se para en la **dominante** y queda abierta, como una coma.
+cadencia rota | cadencias | Parece que va a acabar y no acaba: la dominante va al **sexto grado**, V-VI, y sorprende.
 tónica; dominante; tónica y dominante; funciones tonales; grados tonales | cadencias | Los tres grados que mandan en una tonalidad. **Tónica** (I): la casa, el reposo. **Dominante** (V): la tensión que pide volver. **Subdominante** (IV): se aleja un poco. En do mayor: do, sol y fa.
 subdominante | cadencias | El cuarto grado de la escala. Aleja de la tónica sin tanta tensión como la dominante. En do mayor, fa.
 modulación; tonalidades vecinas; relativo menor; cambio de tono | cadencias | **Modular** es pasar a otra tonalidad dentro de la pieza. Lo más corriente, a una **vecina**: la de la dominante o la **relativa**, que tiene la misma armadura (do mayor y la menor).
@@ -4603,7 +4722,10 @@ familias de instrumentos; Hornbostel-Sachs; cordófono; idiófono; timbre | inst
 electrófono | instrumentos | Instrumento que saca o amplía su sonido con **electricidad**: sintetizador, guitarra eléctrica, theremín.
 membranófono | instrumentos | Instrumento que suena porque vibra un **parche**: tambor, timbal, pandereta.
 aerófono | instrumentos | Instrumento que suena porque vibra el **aire**: flauta, trompeta, órgano.
-blues; jazz; rock; rap; doce compases | urbana-jazz | **Blues**: canto de los afroamericanos, en doce compases y con tres acordes. De él salen el **jazz**, que improvisa y tiene *swing*, y el **rock**, con guitarra eléctrica y batería. **Rap**: hablar con ritmo sobre una base.
+blues; doce compases | urbana-jazz | Canto de los afroamericanos del sur de Estados Unidos, triste y con humor. **Doce compases** y tres acordes. De él salen el jazz y el rock.
+jazz | urbana-jazz | Nace en Nueva Orleans hacia 1900. Se **improvisa** sobre los acordes de un tema y tiene *swing*, un balanceo que no se puede escribir.
+rock | urbana-jazz | De los años cincuenta en Estados Unidos: guitarra eléctrica, bajo, batería y el acento en los tiempos 2 y 4. Sale del blues y del *country*.
+rap | urbana-jazz | Decir versos con ritmo y rima sobre una base. Es la voz del **hip hop**.
 hip hop | urbana-jazz | La cultura que nació en el Bronx, en Nueva York, en los años setenta: **rap**, *DJ*, *breakdance* y grafiti. La base se hace con trozos de otras canciones, los *samples*, puestos en bucle.
 música urbana | urbana-jazz | La que sale de las calles de la ciudad y de sus mezclas: rap, reguetón, trap. Manda el ritmo, sobre una base hecha con ordenador, y la voz habla tanto como canta.
 reguetón | urbana-jazz | Música de Puerto Rico y Panamá, de los años noventa, con el ritmo *dembow* y voz rapeada o cantada.
@@ -4613,7 +4735,8 @@ soleá | urbana-jazz | Palo flamenco lento y solemne, de doce tiempos, con los a
 bulería; bulerías | urbana-jazz | Palo flamenco rápido y de fiesta, muy ligado a Jerez. Usa el compás de doce de la soleá, pero mucho más deprisa, y suele cerrar la actuación.
 cante jondo | urbana-jazz | El cante más hondo y serio del flamenco: tonás, siguiriyas, soleares. Falla y Lorca ayudaron a montar un concurso en Granada, en **1922**, para que no se perdiera.
 amalgama; compás de amalgama; compases de amalgama | urbana-jazz | El compás que junta dos distintos: **5/4** es 3 + 2; **7/8**, 2 + 2 + 3. En el flamenco, la soleá y la bulería mezclan grupos de tres y de dos en doce tiempos.
-música programática; música descriptiva; música diegética | generos-musicales | **Programática**: cuenta algo de fuera de la música, como una tormenta. **Absoluta**: no cuenta nada. En cine, **diegética**: la que oyen también los personajes, como una radio.
+música programática; música descriptiva | generos-musicales | La que cuenta algo de fuera de la música: una tormenta, un cuento. *Las cuatro estaciones*, de Vivaldi. Lo contrario es la **absoluta**.
+música diegética; música extradiegética | generos-musicales | En cine, **diegética** es la que oyen también los personajes: una radio, una banda. La **extradiegética** solo la oye el público.
 música absoluta | generos-musicales | La que no cuenta nada de fuera: vale por sí misma. Una sinfonía de Brahms. Lo contrario es la programática.
 banda sonora | generos-musicales | Todo lo que suena en una película: diálogos, ruidos y música. A menudo se llama así solo a la música.
 derechos de autor en la música; sampling; sampleo; samplear | derechos-musica | Una canción tiene derechos de quien la escribe, de quien la canta y de quien la graba. **Samplear**: usar un trozo de otra grabación; hay que pedir permiso. Aquí los gestiona, entre otras, la **SGAE**.
@@ -4627,38 +4750,51 @@ resonadores | voz | Los huecos donde la voz crece y coge color: faringe, boca y 
 laringe | voz | El tubo del cuello, sobre la tráquea, donde están las cuerdas vocales. La nuez es su parte de delante.
 diafragma | voz | El músculo que separa el pecho del vientre. Al bajar entra el aire; controlar cómo sube es el **apoyo** del canto.
 respiración diafragmática; respiración costodiafragmática; apoyo; apoyo vocal | voz | Coger aire bajando el diafragma: se hincha la barriga, no suben los hombros. El **apoyo** es soltarlo despacio y controlado, para que la nota no tiemble.
-nódulos; nódulos vocales | cuidar-la-voz | Calienta antes, bebe agua, no grites ni carraspees, y descansa si te duele. **Disfonía**: ronquera. **Afonía**: no sale voz. **Nódulos**: callos en los pliegues por forzarla. Si la ronquera dura más de dos semanas, al médico.
+nódulos; nódulos vocales | cuidar-la-voz | Una especie de **callos** en las cuerdas vocales, por forzar la voz mucho tiempo. Dan ronquera. Se curan con reposo y aprendiendo a usar la voz; a veces hay que operar.
 afonía | cuidar-la-voz | Quedarse **sin voz**. Lo que ayuda es callar, beber agua y no susurrar, que también cansa.
 disfonía | cuidar-la-voz | Voz ronca o cambiada. Si dura más de dos semanas, hay que ir al médico.
 higiene vocal; cuidar la voz; salud vocal | cuidar-la-voz | Beber agua, dormir, calentar, no gritar ni carraspear y descansar si hay ronquera. Más de dos semanas ronco, al médico.
 calentamiento vocal | cuidar-la-voz | Ejercicios suaves de respiración, relajación y escalas cortas antes de cantar, para no hacerse daño.
-tesitura; registro vocal; voz de pecho; voz de cabeza; soprano; contralto | registros | **Tesitura**: las notas en que una voz está cómoda. Voces, de aguda a grave: **soprano**, **mezzosoprano**, **contralto**; **tenor**, **barítono**, **bajo**. **Voz de pecho**: grave y llena. **De cabeza**: aguda y ligera.
+tesitura | registros | Las notas en las que una voz está **cómoda** y suena bien. Todas las que puede dar son su **extensión**.
+registro vocal; voz de pecho; voz de cabeza | registros | **De pecho**: la grave y llena, la de hablar. **De cabeza**: la aguda y ligera. Cantar bien es pasar de una a otra sin que se note.
+soprano | registros | La voz más **aguda** de mujer. En el coro suele llevar la melodía.
+mezzosoprano; mezzo | registros | Voz de mujer entre la soprano y la contralto, la más corriente. Es la de *Carmen*.
+contralto | registros | La voz más **grave** de mujer, y poco frecuente. En los coros, la cuerda de contraltos la cantan casi siempre mezzos.
 bajo | registros | La voz masculina más **grave**. En el coro lleva la línea que sostiene el acorde.
 tenor | registros | La voz masculina **aguda**. Entre él y el bajo está el barítono.
 clasificación de las voces | registros | De aguda a grave. Mujeres: soprano, mezzosoprano y contralto. Hombres: tenor, barítono y bajo.
 extensión | registros | Todas las notas que una voz puede dar, cómodas o no. La tesitura son solo las cómodas.
 falsete | registros | Registro muy agudo y ligero, en que las cuerdas vibran solo por el borde.
-vibrato; staccato; legato | registros | **Legato**: notas unidas. **Staccato**: cortas y separadas. **Vibrato**: la nota oscila un poco. **Portamento**: se resbala de una a otra.
+vibrato | registros | La nota **oscila** un poco arriba y abajo, muy deprisa. Da calor; si es muy ancho, parece que desafina.
+legato | registros | Notas unidas, sin cortar el aire entre ellas.
+staccato | registros | Notas cortas y separadas. Se escribe con un punto encima o debajo.
 ligado | registros | Unir las notas sin cortar el aire entre ellas, *legato*. Se escribe con una línea curva.
 picado | registros | Notas **cortas y separadas**, *staccato*. Se escribe con un punto encima o debajo de la nota.
 portamento | registros | Ir de una nota a otra **resbalando** por las de en medio, sin cortar el sonido.
 articulación | registros | Cómo se unen o separan las notas: ligadas (*legato*) o sueltas (*staccato*).
-anacrusa del director | cantar-juntos | Quien dirige marca el compás con una mano y la expresión con la otra. Antes de empezar da una **anacrusa**: un gesto para respirar todos a la vez. **Calderón**: se alarga hasta que lo corte.
+anacrusa del director | cantar-juntos | El gesto con el que quien dirige avisa **antes de empezar**: marca la velocidad y hace respirar a todos a la vez.
 calderón | cantar-juntos | El signo de un arco con un punto. La nota se **alarga** lo que quiera quien dirige.
 gesto del director; director de coro | cantar-juntos | Con las manos marca el compás, las entradas, el volumen, el carácter y los cortes.
 entrada | cantar-juntos | El momento en que empieza una voz. El director la prepara con la mirada, el gesto y la respiración.
 afinación; afinar; desafinar | montar-una-pieza | Cantar la nota a su altura exacta y de acuerdo con los demás. Se parte de un la, el del **diapasón**, de 440 vibraciones por segundo. El coro suele bajarse si le falta aire o atención.
 diapasón; la 440 | montar-una-pieza | La horquilla de metal que da siempre el mismo sonido, un **la** de 440 vibraciones por segundo. De ella parte la afinación.
-respiración escalonada; empaste; equilibrio de voces | agrupaciones | **Empaste**: que muchas voces suenen a una. **Equilibrio**: que se oiga la que tiene la melodía. **Respiración escalonada**: cada uno respira en un sitio distinto, y así el coro no se corta.
+respiración escalonada | agrupaciones | Cada persona del coro respira en un sitio distinto, y así el sonido **no se corta** nunca.
+empaste | agrupaciones | Que muchas voces suenen como **una sola**: las mismas vocales, el mismo volumen y nadie por encima.
+equilibrio de voces; equilibrio | agrupaciones | Que se oiga bien cada cuerda y, sobre todo, la que lleva la melodía.
 fusión | agrupaciones | Que muchas voces suenen como una sola: mismas vocales, mismo volumen y mismo color.
 coro mixto; SATB | agrupaciones | El de mujeres y hombres: sopranos, contraltos, tenores y bajos. **SATB** son sus iniciales, de aguda a grave.
 coro de voces blancas; voces blancas | agrupaciones | El de niñas y niños, o solo de voces agudas.
 orfeón | agrupaciones | Coro grande de personas aficionadas. Muchos nacieron en el XIX entre obreros: el Orfeó Català, el Orfeón Donostiarra.
 a capela; a cappella; cantar a capela; canto a capela; coro a capela | agrupaciones | Cantar sin instrumentos. Viene del italiano, «como en la capilla».
 canon; canon a cuatro voces; quodlibet | agrupaciones | Todos cantan la misma melodía, pero cada voz entra un poco después, como en *Frère Jacques*. Es la forma más sencilla de polifonía.
-silábico; melismático; melisma; canto silábico | silabico-melismatico | **Silábico**: una nota por sílaba. **Neumático**: unas pocas. **Melismático**: muchas notas en una sola sílaba, como en un «aleluya».
+silábico; canto silábico | silabico-melismatico | **Una nota por sílaba**. El texto se entiende muy bien.
+melismático; melisma; canto melismático | silabico-melismatico | **Muchas notas** en una sola sílaba, como en un «aleluya». Manda la melodía sobre el texto.
 neumático | silabico-melismatico | Canto con **unas pocas notas** por sílaba, de dos a cuatro más o menos. Está entre el silábico y el melismático.
-motete; misa; réquiem; espiritual negro; coral | generos-corales | **Motete**: religioso, a varias voces. **Madrigal**: de amor. **Misa**: Kyrie, Gloria, Credo, Sanctus y Agnus Dei. **Réquiem**: la de difuntos. **Coral**: himno luterano a cuatro voces. **Espiritual**: canto de los esclavos africanos en Estados Unidos.
+motete | generos-corales | Obra religiosa a varias voces, casi siempre en latín y sin instrumentos. **Victoria** y **Palestrina** son los grandes.
+misa | generos-corales | Música para la misa católica, con cinco partes fijas: Kyrie, Gloria, Credo, Sanctus y Agnus Dei.
+réquiem | generos-corales | La misa de **difuntos**. Los más famosos, los de Mozart, Verdi y Fauré.
+espiritual negro; espirituales negros | generos-corales | Canto religioso de las personas esclavizadas en Estados Unidos: una voz llama y el grupo contesta. Muchos hablaban, a escondidas, de libertad.
+coral | generos-corales | Himno de la iglesia **luterana**, a cuatro voces y con melodía sencilla para que cante todo el mundo. Bach armonizó cientos.
 madrigal | generos-corales | Canción **profana** del Renacimiento, a varias voces y casi siempre de amor. La música pinta lo que dice el texto. Monteverdi escribió nueve libros.
 cantata | generos-corales | Obra para voces e instrumentos en varias partes, sin escena. Las de Bach se cantaban en la iglesia cada domingo.
 gospel | generos-corales | Canto religioso de las iglesias negras de Estados Unidos, del siglo XX: solista, coro que responde, palmas e instrumentos.
@@ -4675,7 +4811,8 @@ faux amis; falsos amigos en francés; falsos amigos | mots-pieges | Se parecen a
 négation; negación en francés; ne pas; ne que; ne jamais | mots-pieges | Dos piezas alrededor del verbo: *ne… pas*, *ne… jamais* (nunca), *ne… rien* (nada), *ne… plus* (ya no), *ne… personne* (nadie). ***Ne… que*** no niega: quiere decir «solo».
 subjonctif; subjuntivo en francés | futur-condition | Detrás de *il faut que*, *bien que*, *pour que*, *avant que* y de los sentimientos: *il faut que tu **sois** là*. No se usa tras *espérer que* ni tras *quand*, al revés que en español.
 si en francés; condition; phrases avec si; hypothèse | futur-condition | *Si* + **présent** → futuro (*si tu viens, on ira*). *Si* + **imparfait** → condicional (*si j'avais le temps, je viendrais*). Tras *si* nunca va el futuro ni el condicional.
-futur proche; futur simple | futur-condition | **Futur proche**: *aller* + infinitivo (*je vais partir*). **Futur simple**: infinitivo + *-ai, -as, -a, -ons, -ez, -ont*. **Conditionnel**: la misma raíz con las terminaciones del imperfecto (*je voudrais*).
+futur proche | futur-condition | *Aller* en presente + infinitivo: *je vais partir*, «voy a irme». Para lo que está a punto de pasar o ya está decidido.
+futur simple | futur-condition | Infinitivo + *-ai, -as, -a, -ons, -ez, -ont*: *je partirai*. Irregulares: *je serai, j'aurai, j'irai, je ferai, je verrai*. Va también tras *quand*: *quand tu viendras*.
 conditionnel | futur-condition | La raíz del futuro con las terminaciones del imperfecto: *je voudrais, tu irais*. Para pedir con educación y en las frases con *si*: *Si j'avais le temps, je viendrais*.
 voix passive; pasiva en francés; on | passif-discours | *Être* + participio, que concuerda: *la lettre est écrit**e** par Marie*. En francés se evita mucho con ***on***: *on a volé mon sac*, «me han robado el bolso».
 discours indirect; estilo indirecto en francés | discours-indirect | *Il dit : « je viens »* → *Il dit qu'il vient*. En pasado cambian los tiempos: presente → imparfait; passé composé → plus-que-parfait; futuro → condicional. Preguntas de sí o no, con *si*.
@@ -4720,7 +4857,7 @@ plurais em português; plural em -ão; plural en portugués | escrita | *-ão* d
 Nominativ; Akkusativ; Dativ; Genitiv; casos en alemán; los casos | kasus | **Nominativ**: el sujeto. **Akkusativ**: el objeto directo (*den, die, das*). **Dativ**: a quién (*dem, der, dem, den -n*). **Genitiv**: de quién (*des -s, der*).
 Wechselpräpositionen; preposiciones con acusativo o dativo | praepositionen | *An, auf, hinter, in, neben, über, unter, vor, zwischen*. ***Wohin?***, adónde: **acusativo** (*in die Schule*). ***Wo?***, dónde: **dativo** (*in der Schule*).
 wohin y wo; wo o wohin | praepositionen | ***Wohin***, adónde: con acusativo, *ich gehe in die Schule*. ***Wo***, dónde: con dativo, *ich bin in der Schule*. Vale con las nueve preposiciones dobles.
-preposiciones con acusativo | praepositionen | **Siempre dativo**: *aus, bei, mit, nach, seit, von, zu*. **Siempre acusativo**: *durch, für, gegen, ohne, um*.
+preposiciones con acusativo; Präpositionen mit Akkusativ | praepositionen | *durch, für, gegen, ohne, um*: llevan siempre acusativo. *Für dich*, «para ti»; *ohne den Hund*, «sin el perro».
 Präpositionen mit Dativ; preposiciones con dativo | praepositionen | *aus, bei, mit, nach, seit, von, zu*: llevan siempre dativo. *Mit dem Bus*, «en autobús».
 Perfekt; haben o sein; Partizip II; participio en alemán | verben | *Haben* o *sein* + participio al final. **Sein** con movimiento y cambio: *ich bin gefahren*. Regulares, *ge-…-t* (*gemacht*); irregulares, *ge-…-en* (*gesehen*). Sin *ge-*: los de *be-, ver-, er-* y los en *-ieren*.
 Präteritum; pasado en alemán | verben | El pasado de los textos escritos, y también al hablar con *sein, haben* y los modales: *ich war, ich hatte, ich konnte*. Regulares: *-te*.
