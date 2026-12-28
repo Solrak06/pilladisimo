@@ -20,7 +20,7 @@ window.REPERTORIO = String.raw`
 - **1939**: empieza la Segunda Guerra Mundial.
 **En España**, que fue neutral, se acaban los buenos negocios de la guerra: huelga de 1917, pistolerismo, Annual y, en 1923, la dictadura de Primo de Rivera.
 ? Qué fue el desastre de Annual ; Qué fue la crisis de 1917
-# quien gano la guerra fria; por que se llama guerra fria; como acabo la guerra fria; por que acabo la guerra fria; cuando acabo la guerra fria; cuando termino la guerra fria | espana-europa-mundo economia-franquismo
+# quien gano la guerra fria; por que se llama guerra fria; como acabo la guerra fria; por que acabo la guerra fria; cuando acabo la guerra fria; cuando termino la guerra fria; por que termino la guerra fria | espana-europa-mundo economia-franquismo
 **Por qué «fría»**: Estados Unidos y la Unión Soviética nunca combatieron uno contra otro. Se midieron en armas, propaganda, espacio y guerras de otros, como Corea o Vietnam.
 **Cómo acabó**: sin batalla. La economía soviética no aguantaba el gasto en armas y **Gorbachov** intentó reformarla. En **1989** cae el muro de Berlín y en **1991** desaparece la URSS.
 **Quién ganó**: se suele decir que Estados Unidos y el capitalismo, porque el otro bloque se deshizo. Más que una victoria, fue un hundimiento.
@@ -1208,15 +1208,16 @@ Después no hubo reconciliación: vinieron la represión, el exilio y casi cuare
 Los guerrilleros que siguieron luchando contra Franco en los montes después de la guerra, sobre todo en los años cuarenta.
 Esperaban que los aliados, al vencer a Hitler, echaran también a Franco. No pasó, y el maquis se fue apagando.
 ? ¿Cómo evolucionó la oposición al franquismo?
-# causas de la primera guerra mundial; primera guerra mundial; que fue la primera guerra mundial; la gran guerra; consecuencias de la primera guerra mundial | alfonso-xiii
+# causas de la primera guerra mundial; primera guerra mundial; que fue la primera guerra mundial; la gran guerra; consecuencias de la primera guerra mundial; quien gano la primera guerra mundial; la primera guerra mundial | alfonso-xiii
 De 1914 a 1918. Estalla tras el asesinato en Sarajevo del heredero de Austria-Hungría, pero venía de antes:
 - **Rivalidad** entre potencias por colonias y mercados.
 - **Alianzas** que arrastraban a unos países detrás de otros.
 - **Nacionalismos** y carrera de armamento.
+Ganan los **Aliados** (Francia, Reino Unido, Italia, Estados Unidos) frente a Alemania, Austria-Hungría y el Imperio otomano. Rusia se retira en 1918, tras su revolución.
 España fue **neutral**. Vendió a los dos bandos, los precios subieron más que los sueldos y de ahí sale buena parte de la crisis de 1917.
 ? ¿Qué fue la triple crisis de 1917?
-# segunda guerra mundial; espana en la segunda guerra mundial; que fue la segunda guerra mundial | franquismo
-De 1939 a 1945, entre el Eje (Alemania, Italia, Japón) y los Aliados.
+# segunda guerra mundial; espana en la segunda guerra mundial; que fue la segunda guerra mundial; quien gano la segunda guerra mundial; la segunda guerra mundial | franquismo
+De 1939 a 1945, entre el Eje (Alemania, Italia, Japón) y los **Aliados**, que ganan: Reino Unido, la Unión Soviética, Estados Unidos y Francia.
 España no entró, aunque Franco estaba cerca del Eje: pasó de la neutralidad a la **no beligerancia** y mandó a Rusia la **División Azul**. Desde 1943 volvió a la neutralidad.
 Al ganar los Aliados, el régimen quedó aislado: la ONU lo condenó en 1946.
 ? ¿Qué fue la autarquía?
@@ -1354,6 +1355,37 @@ Las tres las gana el **bando liberal**, el que gobierna.
 - **Segunda**: se apaga en 1849.
 - **Tercera**: la derrota Alfonso XII en 1876.
 ? Causas de las guerras carlistas ; Tercera guerra carlista
+# consecuencias de la guerra fria; que consecuencias tuvo la guerra fria; efectos de la guerra fria | franquismo espana-europa-mundo
+- **Dos bloques**: la OTAN (1949) y el Pacto de Varsovia (1955). Alemania, partida en dos, y Berlín, con un muro de 1961 a 1989.
+- **Carrera** de armas nucleares y del espacio.
+- **Guerras en otros países**: Corea, Vietnam, Afganistán.
+- **En España**, el régimen de Franco sale del aislamiento por ser anticomunista: Pactos de Madrid con Estados Unidos en 1953 y entrada en la ONU en 1955.
+Acaba con la caída del Muro en 1989 y el fin de la Unión Soviética en 1991.
+? España en la Guerra Fría ; Quién ganó la Guerra Fría
+# quien sucedio a lenin; quien vino despues de lenin; sucesor de lenin; quien goberno despues de lenin | alfonso-xiii
+**Stalin**. Lenin muere en enero de 1924 y Stalin se impone a Trotski, que acaba en el exilio. Gobierna la Unión Soviética hasta su muerte, en **1953**.
+? Revolución rusa ; Qué es la Guerra Fría
+# diferencia entre fascismo y comunismo; diferencia entre comunismo y fascismo; diferencias entre fascismo y comunismo; fascismo y comunismo; diferencia entre nazismo y comunismo | bienio-frente-popular movimiento-obrero
+| | Fascismo | Comunismo |
+| Lo primero | La **nación** y el Estado | La **clase** trabajadora |
+| Propiedad | Privada, vigilada por el Estado | **Colectiva**: fábricas y tierras de todos |
+| Mira hacia | Dentro: nacionalismo | Fuera: internacionalismo |
+| Desigualdad | La defiende: jefes y jerarquía | Quiere acabar con ella |
+| Ejemplos | Italia de Mussolini | Unión Soviética |
+En la práctica, los dos dieron **dictaduras** de partido único con mucha represión.
+? Diferencia entre fascismo y nazismo ; Revolución rusa
+# cuanto dinero dio el plan marshall; que paises recibieron el plan marshall; a que paises ayudo el plan marshall; dinero del plan marshall; paises del plan marshall | espana-europa-mundo economia-franquismo
+Unos **13 000 millones de dólares** de entonces, de 1948 a 1952, para unos dieciséis países de la Europa occidental. Los que más recibieron: Reino Unido, Francia, Italia y Alemania occidental.
+La Unión Soviética lo rechazó, y con ella el este de Europa. **España quedó fuera**, por la dictadura de Franco.
+? Plan Marshall ; Pactos de Madrid
+# causas de la segunda guerra mundial; por que empezo la segunda guerra mundial; por que estallo la segunda guerra mundial; origen de la segunda guerra mundial | espana-europa-mundo
+- **Versalles** (1919): Alemania pierde tierras y paga mucho dinero. Hitler promete la revancha.
+- **La crisis de 1929**: paro y miseria, que dan votos a los extremos.
+- **Las dictaduras quieren crecer**: Italia invade Etiopía (1935), Japón ataca China (1937) y Alemania se queda con Austria (1938) y Checoslovaquia (1938-1939).
+- **Nadie las frena**: la Sociedad de Naciones no tiene fuerza, y en Múnich (1938) Francia y Reino Unido ceden.
+- **Pacto germano-soviético** (agosto de 1939): Hitler y Stalin se reparten el este de Europa.
+**La chispa**: Alemania invade Polonia el **1 de septiembre de 1939**.
+? España en la Segunda Guerra Mundial ; Causas de la Primera Guerra Mundial
 @ lengua
 # cuando se usa el gerundio; uso del gerundio; usos del gerundio; gerundio incorrecto; gerundio de posterioridad; cuando es incorrecto el gerundio; gerundio mal usado; ejemplos de gerundio; ejemplo de gerundio; como se usa el gerundio; gerundio correcto e incorrecto | sintaxis
 **Vale** cuando la acción pasa a la vez que la otra, o justo antes:
@@ -1892,7 +1924,7 @@ Casi siempre los cuartetos plantean el tema y los tercetos lo resuelven. El últ
 Viene de Italia: lo asientan en castellano **Boscán y Garcilaso** en el XVI. Los del 27 lo recuperan: *Sonetos del amor oscuro*, de Lorca. Los modernistas prueban con versos de catorce.
 En letras: mayúscula para los versos de más de ocho sílabas (*A*), minúscula para los cortos (*a*).
 ? Cómo mido un verso ; Tipos de estrofas
-# simbolos de la casa de bernarda alba; que significa el luto en bernarda alba; simbolos en bernarda alba; que simboliza el luto; simbolismo de la casa de bernarda alba; que simboliza el baston de bernarda; que simboliza el caballo en bernarda alba; que simboliza el vestido verde; simbologia de la casa de bernarda alba; que simboliza el luto en la casa de bernarda alba; que simboliza el blanco en la casa de bernarda alba; que simboliza el agua en la casa de bernarda alba; que simboliza el caballo en la casa de bernarda alba; que simboliza el vestido verde de adela | lit-teatro-xx
+# simbolos de la casa de bernarda alba; que significa el luto en bernarda alba; simbolos en bernarda alba; que simboliza el luto; simbolismo de la casa de bernarda alba; que simboliza el baston de bernarda; que simboliza el caballo en bernarda alba; que simboliza el vestido verde; simbologia de la casa de bernarda alba; que simboliza el luto en la casa de bernarda alba; que simboliza el blanco en la casa de bernarda alba; que simboliza el agua en la casa de bernarda alba; que simboliza el caballo en la casa de bernarda alba; que simboliza el vestido verde de adela; que simboliza el baston en la casa de bernarda alba; que simboliza el baston | lit-teatro-xx
 - **Luto y negro**: ocho años de encierro. La norma y la muerte.
 - **Blanco** de las paredes: la casa tiene que parecer limpia, aunque no lo esté. Se va apagando de un acto a otro.
 - **Verde**, el vestido de Adela: rebeldía y deseo. En Lorca anuncia también la muerte.
@@ -5183,6 +5215,25 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# primera ley de mendel; que es la primera ley de mendel; que dice la primera ley de mendel; ley de la uniformidad; primera ley mendel | herencia
+**Uniformidad**: si cruzas dos razas puras distintas, todos los hijos salen **iguales**.
+Guisantes amarillos (AA) por verdes (aa): todos son **Aa**, amarillos.
+? Segunda ley de Mendel ; Tercera ley de Mendel
+# segunda ley de mendel; que es la segunda ley de mendel; que dice la segunda ley de mendel; ley de la segregacion; segunda ley mendel | herencia
+**Segregación**: los dos alelos de un carácter **se separan** al formar los gametos. Por eso lo que no se veía vuelve a salir en los nietos.
+Aa por Aa: 1 AA, 2 Aa y 1 aa. Por fuera, **3 amarillos por cada verde**.
+? Primera ley de Mendel ; Tercera ley de Mendel
+# tercera ley de mendel; que es la tercera ley de mendel; que dice la tercera ley de mendel; ley de la herencia independiente; ley de la segregacion independiente; tercera ley mendel | herencia
+**Herencia independiente**: dos caracteres distintos se heredan **cada uno por su lado**.
+AaBb por AaBb da la proporción **9 : 3 : 3 : 1**.
+Solo se cumple si los dos genes están en cromosomas distintos, o muy separados en el mismo. Si están ligados, viajan juntos.
+? Primera ley de Mendel ; Segunda ley de Mendel
+# quien hace la fermentacion; que organismos hacen la fermentacion; que seres vivos hacen la fermentacion; donde se hace la fermentacion; que celulas hacen la fermentacion | respiracion
+- **Levaduras**, la **alcohólica**: vino, cerveza y el pan que sube por el CO₂.
+- **Bacterias lácticas**, la **láctica**: yogur y queso.
+- **Tus músculos**, también la láctica, cuando el esfuerzo es tan intenso que no llega bastante oxígeno.
+Ocurre en el **citosol**, sin pasar por la mitocondria.
+? Diferencia entre fermentación y respiración ; Cuántos ATP da la fermentación
 # para que sirve la meiosis; funcion de la meiosis; por que es necesaria la meiosis; importancia biologica de la meiosis; para que se hace la meiosis | meiosis
 - **Para tener hijos sin doblar los cromosomas**: los gametos llevan la mitad. Al juntarse óvulo y espermatozoide, vuelve a salir el número de siempre: 23 + 23 = 46.
 - **Para que todos sean distintos**: los cromosomas se cruzan y luego se reparten al azar. Esa variedad es lo que la selección natural puede elegir.
@@ -5545,7 +5596,7 @@ No comen: **fabrican** su comida. Son **autótrofas**.
 - Con esa glucosa construyen todo lo demás: celulosa, almidón, proteínas.
 Casi toda la masa de un árbol sale del aire y del agua, no de la tierra. Y también **respiran**, de día y de noche, para sacar energía de esa glucosa.
 ? Productos de la fotosíntesis ; Diferencia entre autótrofo y heterótrofo
-# productos de la fotosintesis; que productos tiene la fotosintesis; que produce la fotosintesis; que se obtiene en la fotosintesis; reactivos de la fotosintesis; reactivos y productos de la fotosintesis; que necesita la fotosintesis; ecuacion de la fotosintesis; ecuacion global de la fotosintesis | fotosintesis
+# productos de la fotosintesis; que productos tiene la fotosintesis; que produce la fotosintesis; que se obtiene en la fotosintesis; reactivos de la fotosintesis; reactivos y productos de la fotosintesis; que necesita la fotosintesis; ecuacion de la fotosintesis; ecuacion global de la fotosintesis; que productos da la fotosintesis; que da la fotosintesis | fotosintesis
 **Entra**: agua, $\mathrm{CO_2}$ y luz. **Sale**: glucosa (materia orgánica) y oxígeno.
 $$6\,\mathrm{CO_2}+6\,\mathrm{H_2O}\longrightarrow\mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2}$$
 - **Fase luminosa**, en los tilacoides: gasta agua y luz. Da **oxígeno, ATP y NADPH**.
@@ -5904,7 +5955,7 @@ En fermentación, solo 2.
 El gen está en el **cromosoma X** y el alelo dañado es recesivo. Un hombre tiene un solo X: si lo lleva, se nota. A una mujer le hacen falta los dos; con uno es **portadora**.
 # por que las plantas son verdes; por que son verdes las plantas; por que las hojas son verdes | fotosintesis
 La clorofila aprovecha sobre todo el rojo y el azul. El **verde** lo refleja, y es el que te llega.
-# por que se considera que los virus no estan vivos; estan vivos los virus; es un virus un ser vivo; los virus son seres vivos | microbiologia
+# por que se considera que los virus no estan vivos; estan vivos los virus; es un virus un ser vivo; los virus son seres vivos; esta vivo un virus; un virus esta vivo; los virus estan vivos; estan vivos los virus o no | microbiologia
 No tienen célula, ni metabolismo, ni se copian solos. Fuera de una célula son una partícula quieta. Pero llevan información genética y evolucionan. Por eso se dice que están en el límite, y casi todos los libros no los cuentan como seres vivos.
 # por que las celulas son pequenas; por que las celulas son tan pequenas; relacion superficie volumen | celula
 Todo entra y sale por la membrana. Al crecer, el **volumen** aumenta mucho más que la **superficie**: a una célula grande no le daría tiempo a alimentarse.
@@ -5999,8 +6050,9 @@ Son **anfóteros**: actúan como ácido o como base según el pH.
 - **Estructura**: cadenas de **nucleótidos**. Cada uno lleva un **fosfato**, un **azúcar** de cinco carbonos y una **base** nitrogenada. Se unen por enlaces **fosfodiéster**.
 - **Tipos**: **ADN**, con desoxirribosa y timina, casi siempre de dos cadenas; **ARN**, con ribosa y uracilo, casi siempre de una.
 - **Función**: el ADN **guarda** la información y la pasa a las células hijas; el ARN la **usa** para fabricar proteínas.
-# estructura de adn; partes de adn; estructura de dna; partes de dna | genetica-molecular
+# estructura de adn; partes de adn; estructura de dna; partes de dna; de que esta hecho el adn; de que esta compuesto el adn; de que esta formado el adn; composicion del adn; componentes del adn | genetica-molecular
 - **Doble hélice**: dos cadenas enrolladas. La propusieron Watson y Crick en 1953, con los datos de Rosalind Franklin.
+- Cada cadena es una fila de **nucleótidos**: un azúcar, un fosfato y una base.
 - Por fuera van el azúcar (**desoxirribosa**) y el **fosfato**; por dentro, las **bases**.
 - Son **complementarias**: A con T, por dos puentes de hidrógeno; G con C, por tres.
 - Son **antiparalelas**: una va de 5′ a 3′ y la otra, de 3′ a 5′.
@@ -6306,6 +6358,14 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# que es una rambla; donde hay ramblas; por que se desbordan las ramblas; por que se desborda una rambla; peligro de las ramblas; ramblas en espana | agua-vegetacion
+Un cauce **seco casi todo el año** que se llena de golpe cuando llueve mucho. Las hay en el litoral mediterráneo y el sureste: Murcia, Almería, Alicante, Castellón.
+**Por qué se desbordan**:
+- En otoño, una **DANA** puede dejar en unas horas la lluvia de meses.
+- El suelo, seco y con poca vegetación, no la retiene.
+- El cauce es corto y con mucha pendiente: el agua llega de golpe.
+- A menudo se ha construido dentro del cauce o al lado.
+? Qué es una DANA ; Ríos de la vertiente mediterránea
 # pib de espana; cual es el pib de espana; cuanto es el pib de espana; pib per capita de espana; pib por habitante de espana; a cuanto asciende el pib de espana | conceptos-economia espana-mundo
 En 2025, **1,69 billones de euros** (un billón es un millón de millones), según el INE. Creció un 2,6 %, ya sin contar la subida de los precios.
 Son unos 34.000 € por habitante: el PIB dividido entre algo más de 49 millones de personas.
@@ -7067,6 +7127,14 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# tipos de iva; cuanto es el iva; cuanto es el iva en espana; cuantos tipos de iva hay; iva general; iva reducido; iva superreducido; que porcentaje es el iva | resultados
+| Tipo | Cuánto | A qué se aplica |
+| General | **21 %** | Casi todo: ropa, electrónica, coches |
+| Reducido | **10 %** | Bares y hoteles, transporte de viajeros, vivienda nueva |
+| Superreducido | **4 %** | Pan, leche, huevos, fruta, libros, medicinas |
+La educación y la sanidad están exentas. En Canarias no hay IVA, sino IGIC, más bajo.
+Para sacar el precio sin IVA se **divide** entre 1,21, no se le quita el 21 %: 121 € son 100 € más IVA.
+? Qué es el IVA ; Diferencia entre IVA e IRPF
 # que pasa si sube el precio; que pasa con la demanda si sube el precio; ley de la demanda; ley de la oferta; ley de la oferta y la demanda; ley de oferta y demanda; que pasa con la oferta si sube el precio; oferta y demanda; diferencia entre oferta y demanda; que pasa si baja el precio | marketing-rrhh
 - **Demanda**: si el precio **sube**, se compra **menos**. La curva baja.
 - **Oferta**: si el precio **sube**, a las empresas les interesa vender **más**. La curva sube.
@@ -7631,7 +7699,7 @@ El **modelo Canvas** resume en una hoja cómo gana dinero la empresa; el plan lo
 # ventajas de una sociedad limitada; que ventajas tiene una sociedad limitada; ventajas e inconvenientes de la sociedad limitada; ventajas y desventajas de una sociedad limitada; ventajas de la sl | formas-juridicas
 - **A favor**: respondes solo con lo que has puesto; basta un socio; se puede crear con 1 €; es más sencilla que la anónima.
 - **En contra**: las participaciones no se venden libremente, no cotiza en bolsa, y los bancos suelen pedir aval personal. Hasta que el capital y la reserva sumen 3000 €, hay que guardar parte del beneficio.
-# ventajas de una sociedad anonima; ventajas e inconvenientes de una sociedad anonima; ventajas y desventajas de una sociedad anonima; diferencia entre sociedad anonima y limitada; diferencia entre sa y sl; diferencia entre sl y sa | formas-juridicas
+# ventajas de una sociedad anonima; ventajas e inconvenientes de una sociedad anonima; ventajas y desventajas de una sociedad anonima; diferencia entre sociedad anonima y limitada; diferencia entre sa y sl; diferencia entre sl y sa; cual es mejor sociedad anonima o limitada; cual es mejor una sociedad anonima o una sociedad limitada; que es mejor una sociedad anonima o una limitada; que conviene mas sociedad anonima o limitada; me conviene sociedad anonima o limitada | formas-juridicas
 | | Anónima | Limitada |
 | Capital | 60 000 €, un 25 % pagado al crearla | Desde 1 € |
 | Partes | Acciones, se venden libremente | Participaciones, con límites |
@@ -8555,7 +8623,7 @@ Frases que puedes usar:
 - *Having a part-time job teaches you the value of money.*
 - *A degree does not always guarantee a good job.*
 ? Vocabulario de salud en inglés ; Cómo se escribe un for and against essay
-# sinonimos en ingles; synonyms; sinonimos para el writing; sinonimos para un essay en ingles; sinonimo de important; sinonimo de good en ingles; sinonimo de bad en ingles; sinonimo de big en ingles; sinonimo de think en ingles; sinonimo de say en ingles; sinonimos para no repetir palabras en ingles; vocabulario para no repetir en ingles; como evitar repetir palabras en ingles | writing vocabulary
+# sinonimos en ingles; synonyms; sinonimos para el writing; sinonimos para un essay en ingles; sinonimo de important; sinonimo de good en ingles; sinonimo de bad en ingles; sinonimo de big en ingles; sinonimo de think en ingles; sinonimo de say en ingles; sinonimos para no repetir palabras en ingles; vocabulario para no repetir en ingles; como evitar repetir palabras en ingles; sinonimo de big; sinonimo de good; sinonimo de bad; sinonimo de think; sinonimo de say; sinonimo de get; sinonimo de show; sinonimo de help; sinonimo de problem | writing vocabulary
 Para no repetir siempre la misma en el *writing*:
 | En vez de | Prueba |
 | important | *significant, crucial, essential, key* |

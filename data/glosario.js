@@ -2132,6 +2132,7 @@ Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). E
 Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
 Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
+rambla | agua-vegetacion | Cauce seco casi todo el año que se llena de golpe cuando llueve mucho. Es propio del litoral mediterráneo y del sureste.
 PNB; producto nacional bruto; RNB; renta nacional bruta | conceptos-economia | Lo que producen en un año las personas y empresas **del país**, estén donde estén. El PIB, en cambio, cuenta lo que se produce **dentro** del país. Hoy se le llama renta nacional bruta.
 central hidroeléctrica; energía hidroeléctrica; energía hidráulica | energia-espana | El agua de un embalse cae por una tubería, mueve una **turbina** y esta, un alternador. Es renovable y se enciende en minutos, pero depende de la lluvia y la presa inunda un valle y corta el río.
 central de bombeo; bombeo hidráulico | energia-espana | Una hidroeléctrica con dos embalses. Cuando sobra electricidad sube agua al de arriba; cuando falta, la deja caer. Es la manera de **guardar** energía a lo grande.
@@ -2198,7 +2199,8 @@ maquia; maquis mediterráneo | vegetacion | Maquia: matorral alto y espeso que s
 garriga | vegetacion | Matorral mediterráneo bajo y con claros: tomillo, romero, espliego. Es más pobre que la maquia.
 matorral mediterráneo | vegetacion | El que ocupa el sitio del encinar degradado. **Maquia**: alto y espeso, con jara y brezo. **Garriga**: bajo y con claros, con romero y tomillo. **Estepa**: ralo, en lo más seco.
 bosque caducifolio; bosque perennifolio | vegetacion | Caducifolio: pierde la hoja en otoño (haya, roble), en clima oceánico. Perennifolio: la conserva (encina, alcornoque), en el mediterráneo.
-tasa de natalidad; tasa de mortalidad | poblacion | Nacimientos, o muertes, de un año por cada mil habitantes.
+tasa de natalidad | poblacion | Nacimientos de un año por cada mil habitantes.
+tasa de mortalidad | poblacion | Muertes de un año por cada mil habitantes. Sube si la población está envejecida, aunque haya buena sanidad.
 crecimiento vegetativo; crecimiento natural; crecimiento real | poblacion | Vegetativo: nacimientos menos muertes. Migratorio: llegadas menos salidas. Real: la suma de los dos.
 saldo migratorio | poblacion | Los que llegan menos los que se van. Si es positivo, gana gente.
 tasa de fecundidad; índice sintético de fecundidad | envejecimiento | **Índice sintético**: hijos por mujer. **Tasa**: nacidos en un año por cada mil mujeres de 15 a 49 años. Para que una generación sustituya a la anterior hacen falta 2,1.
@@ -2340,7 +2342,8 @@ globalización | economia-espacios | Que el mundo funcione como un solo mercado:
 renta per cápita | economia-espacios | Lo que produce un país en un año entre sus habitantes. No dice cómo se reparte.
 pyme | economia-espacios | Pequeña y mediana empresa: menos de 250 trabajadores. Son casi todas las de España y dan más de la mitad del empleo.
 economía sumergida | economia-espacios | La actividad que no se declara: ni paga impuestos ni cotiza.
-polígono industrial; eje industrial | areas-industriales | **Polígono**: suelo preparado para fábricas. **Parque tecnológico**: empresas de innovación cerca de una universidad. **Deslocalizar**: llevarse la fábrica a un país más barato. **Reconversión**: cerrar y modernizar industrias viejas, en los ochenta.
+polígono industrial | areas-industriales | Suelo preparado para fábricas y almacenes, con calles, luz, agua y buenos accesos. Suele estar a las afueras, junto a una carretera.
+eje industrial | areas-industriales | Franja de fábricas que sigue una vía de comunicación, como el **eje del Ebro** o el **corredor del Mediterráneo**.
 factores de localización industrial | areas-industriales | Lo que decide dónde se pone una fábrica: materias primas, energía, mano de obra, transporte, suelo barato y ayudas.
 red radial; intermodal; corredor mediterráneo; red de transportes | transporte | **Red radial**: todo sale de Madrid. **AVE**: alta velocidad, desde 1992. **Corredor mediterráneo**: tren de viajeros y mercancías por la costa hasta Francia. **Hinterland**: la zona que sirve un puerto. **Intermodal**: donde se cambia de un transporte a otro.
 AVE | transporte | El tren de alta velocidad español. La primera línea, Madrid-Sevilla, es de 1992.

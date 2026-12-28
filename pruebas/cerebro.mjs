@@ -331,4 +331,14 @@ t('son perpendiculares (1,0,0) y (0,1,1)', /son <b>perpendiculares/, { m: 'mat' 
 t('de quién es carpe diem', /Horacio/, { m: 'latin' });
 t('de quién es tempus fugit', /Virgilio/, { m: 'latin' });
 t('qué voz es la más grave', /bajo/, { m: 'coro' });
+t('qué nota necesito para aprobar', /4 de media/); t('con qué nota se aprueba la selectividad', /4 de media/); t('si saco un 4', /4 de media/); t('qué nota necesito para medicina', /nota de corte/);
+t('cuánto vale cada pregunta', /10 puntos/); t('cuánto cuesta la PAU', /precio público/); t('puedo elegir', /un solo modelo/);
+t('tipos de IVA', /21\s%[\s\S]*10\s%[\s\S]*4\s%/, { m: 'empresa' });
+t('sinónimo de big', /huge/, { m: 'ingles' });
+t('causas de la segunda guerra mundial', /Versalles/, { m: 'historia' });
+t('quién sucedió a Lenin', /Stalin/, { m: 'historia' });
+t('qué es una rambla', /seco/, { m: 'geografia' });
+t('segunda ley de Mendel', /3 amarillos/, { m: 'biologia' });
+t('mide el verso en tanto que de rosa y azucena', /endecasílabo/, { m: 'lengua' });
+t('analiza la métrica de en tanto que de rosa y azucena', /endecasílabo/, { m: 'lengua' });
 console.log(`${ok} bien, ${mal} mal`); process.exit(mal ? 1 : 0);
