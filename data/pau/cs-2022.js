@@ -6,7 +6,7 @@ a) Determine los valores de $a$ para que $A$ tenga inversa.
 b) Calcule los valores de $a$ para que la solución del sistema $(A-B)X=Y$ sea
 $$X=\M{0;-1;0}$$
 ~ Inversa con parámetro y comprobar una solución | inversa matrices
-> En b) no hay que resolver nada: se pone la solución en el sistema. Como $X$ solo tiene un número, solo interviene la segunda columna de $A-B$.
+> En b) no hay que resolver nada: se pone la solución en el sistema. Como $X$ solo tiene un número que no es cero, solo interviene la segunda columna de $A-B$.
 ## a)
 - $|A|=a^2-2a=a(a-2)$.
 = Hay inversa si $a\neq0$ y $a\neq2$.
@@ -203,7 +203,7 @@ b) Calcule $P(A)$ para el caso en que $P(A\cap B^c)=1/4$.
 ## b)
 - $P(A\cap B^c)=p*\frac12=\frac14$.
 = $P(A)=\frac12$
-! Sumar $P(A)+P(B)$ sin restar la intersección: independientes no es incompatibles.
+! Sumar $P(A)+P(B)$ sin restar la intersección: independientes no es lo mismo que incompatibles.
 # 22.5.5
 Para estimar la proporción poblacional de las familias que tienen internet en una determinada ciudad se ha tomado una muestra de familias al azar.
 a) Si la proporción poblacional fuese $P=0.8$, determine el tamaño mínimo necesario de la muestra de familias para garantizar que, con una confianza del 99 %, el margen de error en la estimación no supera el 6 %.
@@ -262,7 +262,7 @@ b) Para $K=3$, señale los intervalos de crecimiento y decrecimiento de la funci
 - $f'(9)=0$ pide $9=3K$, $K=3$. Y $f(9)=\frac{729}{36}=\frac{81}4$.
 = $K=3$ y la recta $y=\frac{81}4$
 ## b)
-- $f'(x)=\frac{x^2(x-9)}{(x-3)^3}$: positiva si $x<3$, negativa entre 3 y 9, positiva si $x>9$.
+- $f'(x)=\frac{x^2(x-9)}{(x-3)^3}$: positiva si $x<3$ (salvo en $x=0$), negativa entre 3 y 9, positiva si $x>9$.
 - En $x=0$ la derivada es cero, pero no cambia de signo.
 = Crece en $(-\infty,3)$ y $(9,+\infty)$; decrece en $(3,9)$. Un solo extremo: mínimo en $\left(9,\frac{81}4\right)$.
 ! Dar un extremo en $x=0$, o un máximo en $x=3$, que no es del dominio.

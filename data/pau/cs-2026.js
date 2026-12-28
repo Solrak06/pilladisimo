@@ -31,7 +31,7 @@ b.2) (1,5 puntos) Para $a=9$ determine los cortes con los ejes de coordenadas, a
 > La función está partida en $x=3$: en $-\infty$ manda la fracción y en $+\infty$, la parábola. Las asíntotas se miran por separado.
 ## a.1)
 - El denominador se anula en $x=1$, que está en la rama $x<=3$. Dominio: $\mathbb{R}\setminus\{1\}$.
-- En $x=1$ el numerador vale 2: el límite es infinito.
+- En $x=1$ el numerador vale 2: los límites laterales son $-\infty$ y $+\infty$.
 - En $-\infty$: $\frac{x^2+x}{x-1}=x+2+\frac2{x-1}$, y el último sumando tiende a 0.
 - En $+\infty$ la función es $2x^2+1$: crece sin asíntota.
 = Vertical $x=1$ y oblicua $y=x+2$ solo cuando $x->-\infty$.

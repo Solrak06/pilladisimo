@@ -150,7 +150,7 @@ b.2) (1,25 puntos) Determine los intervalos de crecimiento y decrecimiento. ¿La
 = Dominio $\mathbb{R}\setminus\{1\}$; vertical $x=1$ y oblicua $y=x+2$.
 ## b.2)
 - $f'(x)=\frac{3x^2(x-1)-2x^3}{(x-1)^3}=\frac{x^2(x-3)}{(x-1)^3}$.
-- Signo: positivo si $x<1$, negativo entre 1 y 3, positivo si $x>3$.
+- Signo: positivo si $x<1$ (cero solo en $x=0$), negativo entre 1 y 3, positivo si $x>3$.
 - En $x=0$ se anula, pero es positiva a los dos lados.
 = Crece en $(-\infty,1)$ y $(3,+\infty)$; decrece en $(1,3)$. En $x=0$ no hay máximo: la función sigue creciendo.
 ! Llamar extremo a cualquier punto con derivada cero.

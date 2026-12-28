@@ -339,6 +339,7 @@ c) Calcúlese el porcentaje óptimo de cada ingrediente a incluir en el menú.
 - Coste en los extremos: $0.3+0.8=1.10$ y $1.125+0.25=1.375$.
 = 20 % de $A$ y 80 % de $B$, a 1,10 € cada 100 g
 ! Olvidar $x+y=1$ y trabajar con una región que no tiene sentido para una mezcla.
+%f 1 | 1-x ; .2 ; .75 | 1-x | -.25 1.25 -.2 1.2
 # 0.6.4
 Se supone que los gastos corrientes de los empleados de los distintos departamentos de una empresa siguen una distribución normal con desviación típica de 300 euros.
 De los datos disponibles para 16 departamentos se ha obtenido un gasto medio por empleado de 2750 euros. Determínese un intervalo de confianza al 99 % para el gasto corriente medio por empleado en la empresa.

@@ -44,7 +44,11 @@
       const s = `${n} (${num(x)}; ${num(y)})`.trim(), w = s.length * 4.6 + 4, a = Math.atan2(Y(y) - Y(cy), X(x) - X(cx)), cabe = q => Math.min(W - w, Math.max(w, q)); let tx = cabe(X(x) + Math.cos(a) * (w + 4)), ty = Y(y) + Math.sin(a) * 28 + 6;
       if (Math.abs(tx - X(x)) < w + 12 && Math.abs(ty - 6 - Y(y)) < 24) ty = Y(y) + (Math.sin(a) < 0 ? -20 : 34);
       const p = puestos.find(p => Math.abs(p[0] - tx) < p[2] + w + 6 && Math.abs(p[1] - ty) < 20); if (p) { const q = p[0] + (X(x) < p[0] ? -1 : 1) * (p[2] + w + 10); if (cabe(q) === q) tx = q; else ty = p[1] + 24; }
-      ty = Math.min(H - 8, Math.max(20, ty)); puestos.push([tx, ty, w]); return `<text class="gr-tx" x="${tx}" y="${ty}">${s}</text>`;
+      ty = Math.min(H - 8, Math.max(20, ty));
+      // si aun así pisa otro rótulo, o el punto de otro vértice, se busca alrededor el sitio libre más parecido al de fuera
+      const choca = (u, v) => puestos.filter(p => Math.abs(p[0] - u) < p[2] + w - 2 && Math.abs(p[1] - v) < 19).length * 3 + F.v.filter(q => Math.abs(X(q[0]) - u) < w + (F.op && q[0] === F.op[0] && q[1] === F.op[1] ? 15 : 7) && Math.abs(Y(q[1]) - v + 6) < (F.op && q[0] === F.op[0] && q[1] === F.op[1] ? 24 : 16)).length;
+      if (choca(tx, ty)) { let mejor = [choca(tx, ty) * 10, tx, ty]; for (let r = 0; r < 3; r++) for (let k = -8; k < 8; k++) { const b = a + k * Math.PI / 8, u = cabe(X(x) + Math.cos(b) * (w + 8 + r * 8)), v = Math.min(H - 8, Math.max(20, Y(y) + Math.sin(b) * (24 + r * 12) + 6)), z = choca(u, v) * 10 + Math.abs(k) * .8 + r * 1.5; if (z < mejor[0]) mejor = [z, u, v]; } [, tx, ty] = mejor; }
+      puestos.push([tx, ty, w]); return `<text class="gr-tx" x="${tx}" y="${ty}">${s}</text>`;
     };
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Región factible del problema con sus vértices"><path class="gr-eje" d="M0,${Y(0)}H${W}M${X(0)},0V${H}"/>${capa(F.en, `<path class="gr-area" d="M${F.v.map(p => `${X(p[0])},${Y(p[1])}`).join('L')}Z"/><path class="gr-f traza" pathLength="1" style="stroke-width:5" d="M${F.v.map(p => `${X(p[0])},${Y(p[1])}`).join('L')}Z"/>${F.v.map(p => `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="6" fill="var(--ink)"/>${rot(p)}`).join('')}`)}${F.op ? capa(F.op[2], `<circle cx="${X(F.op[0])}" cy="${Y(F.op[1])}" r="13" fill="#ff5436" stroke="var(--ink)" stroke-width="4"/>`) : ''}</svg>`;
   }

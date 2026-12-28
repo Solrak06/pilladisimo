@@ -283,7 +283,7 @@ b) Sea un periódico o esté publicado en otro idioma distinto del castellano.
 ~ Un kiosco: tabla de doble entrada | sucesos condicionada
 > Todos los datos son partes del total: caben en una tabla con periódicos y revistas en las filas y los idiomas en las columnas.
 ## a)
-- En otro idioma está el 10 %. De ese 10 %, el 8 % son revistas y el 2 % restante, periódicos.
+- En otro idioma está el 10 % del total: un 8 % son revistas y el 2 % que falta, periódicos.
 - $\frac{0.02}{0.10}$.
 = $0.2$
 ## b)

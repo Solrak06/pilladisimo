@@ -263,6 +263,8 @@ c) (1 punto) Hallar las ecuaciones de las tangentes trazadas desde el punto $P(3
 - Falta la vertical, que no tiene pendiente: $x=3$ está a distancia 2 del centro.
 = $y=0$ y $x=3$
 ! Dar una sola tangente porque la ecuación en $m$ solo tiene una solución.
+%f 0 | 2+sqrt(4-(x-1)^2) ; -1 ; 3 & 2-sqrt(4-(x-1)^2) ; -1 ; 3 | | -2.4 4.4 -1 5
+%f 1 | 2+sqrt(4-(x-1)^2) ; -1 ; 3 & 2-sqrt(4-(x-1)^2) ; -1 ; 3 | sqrt(3)/3*x+2+sqrt(3) | -2.4 4.4 -1 5
 # 1.3.4
 Calcular las edades actuales de una madre y sus dos hijos sabiendo que hace 14 años la edad de la madre era 5 veces la suma de las edades de los hijos en aquel momento, que dentro de 10 años la edad de la madre será la suma de las edades que los hijos tendrán en ese momento y que cuando el hijo mayor tenga la edad actual de la madre, el hijo menor tendrá 42 años.
 ~ Una madre y dos hijos | planteamiento sistemas

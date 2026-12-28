@@ -118,7 +118,7 @@ b) Determine las asíntotas de la función.
 - Es positiva cuando $x^2>3$.
 = Crece en $(-\infty,-\sqrt3)$ y $(\sqrt3,+\infty)$; decrece en $(-\sqrt3,0)$ y $(0,\sqrt3)$.
 ## b)
-- En $x=0$ el numerador vale 3: el límite es infinito.
+- En $x=0$ el numerador vale 3: los límites laterales son $-\infty$ y $+\infty$.
 - $f(x)-(x+4)=\frac3x->0$.
 = Vertical $x=0$ y oblicua $y=x+4$; no hay horizontal.
 ! Escribir $(-\sqrt3,\sqrt3)$ de una vez: en medio está el 0, que no es del dominio.

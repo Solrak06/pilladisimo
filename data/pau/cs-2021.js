@@ -260,6 +260,7 @@ Un almacén de frutos secos tiene un saco de 50 kg de almendras y otro de 25 kg 
 - $x$: kilos de almendras; $y$: kilos de avellanas. $x<=50$, $y<=25$, $x>=1.5y$, $60<=x+y<=70$, $x,y>=0$.
 - $x+y=60$ corta a $x=50$ en $(50,10)$ y a $x=1.5y$ en $(36,24)$.
 - $x=1.5y$ corta a $y=25$ en $(37.5;\,25)$. $x+y=70$ corta a $y=25$ en $(45,25)$ y a $x=50$ en $(50,20)$.
+- La región es el pentágono de vértices $(50,10)$, $(36,24)$, $(37.5;\,25)$, $(45,25)$ y $(50,20)$.
 - $B(x,y)=x+2y$: $B(50,10)=70$, $B(36,24)=84$, $B(37.5;\,25)=87.5$, $B(45,25)=95$ y $B(50,20)=90$.
 = 45 kg de almendras y 25 kg de avellanas, con un beneficio de 95 €.
 ! Escribir $y>=1.5x$: las almendras son las que tienen que ser más.
@@ -548,6 +549,7 @@ Un agricultor dispone de 5 hectáreas, como máximo, de terreno para dedicar a l
 > El trigo da más, pero la normativa le pone tope: $x<=y+1$.
 - $x$: hectáreas de trigo; $y$: de cebada. $x+y<=5$, $x+y>=1$, $x-y<=1$, $x,y>=0$.
 - $x-y=1$ corta a $x+y=1$ en $(1,0)$ y a $x+y=5$ en $(3,2)$. Con $x=0$: $(0,1)$ y $(0,5)$.
+- La región es el cuadrilátero de vértices $(1,0)$, $(3,2)$, $(0,5)$ y $(0,1)$.
 - $B(x,y)=200x+60y$: $B(1,0)=200$, $B(3,2)=720$, $B(0,5)=300$ y $B(0,1)=60$.
 = 3 hectáreas de trigo y 2 de cebada, con un beneficio de 720 €.
 ! Escribir $y<=x+1$: es el trigo el que puede pasarse como mucho en una hectárea.

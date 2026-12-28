@@ -130,7 +130,7 @@ Nota: $\overline S$ denota el suceso complementario del suceso $S$.
 - $P(A\cap B)=0.4+0.6-0.8=0.2$. $P(\overline A\cap B)=P(B)-P(A\cap B)=0.6-0.2$.
 = $0.4$
 ## b)
-- Si ocurre $A$, ocurre $A\cup B$: los dos sucesos no pueden darse a la vez.
+- Si ocurre $A$, ocurre $A\cup B$: entonces no puede ocurrir su contrario, $\overline{A\cup B}$.
 = $0$
 ! Dividir $\frac{0.2}{0.4}$ en b): $0.2$ es $P(\overline{A\cup B})$, no la intersección con $A$.
 # 18.8.5
@@ -222,7 +222,7 @@ $$\begin{cases}x+ay+z=1\\ax+y+(a-1)z=a\\x+y+z=a+1\end{cases}$$
 a) Discútase en función de los valores del parámetro $a$.
 b) Resuélvase para $a=3$.
 ~ Discusión con parámetro | discusion sistemas
-> La primera y la tercera ecuación solo se diferencian en la $y$: restarlas la despeja.
+> La primera y la tercera ecuación llevan la misma $x$ y la misma $z$: al restarlas queda solo la $y$.
 ## a)
 - $|A|=\D{1 a 1;a 1 a-1;1 1 1}=1-a$.
 - Si $a=1$: la primera es $x+y+z=1$ y la tercera, $x+y+z=2$.
@@ -406,7 +406,7 @@ $$f(x)=2x^3+15x^2+36x$$
 a) Determínense sus intervalos de crecimiento y decrecimiento.
 b) Calcúlense sus máximos y mínimos locales, si los tuviese.
 ~ Monotonía y extremos de un polinomio | monotonia
-> Se saca el 6 factor común en la derivada: queda una ecuación sencilla.
+> En la derivada se saca factor común 6: queda una ecuación sencilla.
 ## a)
 - $f'(x)=6x^2+30x+36=6(x+2)(x+3)$, que se anula en $-3$ y en $-2$.
 = Crece en $(-\infty,-3)$ y $(-2,+\infty)$; decrece en $(-3,-2)$.

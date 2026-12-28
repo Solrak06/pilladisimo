@@ -546,10 +546,10 @@ $$f(x)=\frac{x^3}{x^2-a}$$
 a) Calcúlese el valor del parámetro $a\in\mathbb{R}$ para que $f(x)$ tenga tangente horizontal en $x=3$.
 b) Hállense las asíntotas de $f(x)$ para $a=4$.
 ~ Tangente horizontal con parámetro y asíntotas | derivadas limites
-> Una fracción es cero cuando lo es su numerador: solo hay que igualar a 0 el de la derivada.
+> Una fracción es cero cuando lo es su numerador y el denominador no: basta con igualar a 0 el de la derivada.
 ## a)
 - $f'(x)=\frac{3x^2(x^2-a)-2x^4}{(x^2-a)^2}=\frac{x^4-3ax^2}{(x^2-a)^2}$.
-- En $x=3$: $81-27a=0$.
+- En $x=3$: $81-27a=0$ da $a=3$, y el denominador, $(9-3)^2$, no es cero.
 = $a=3$
 ## b)
 - $x^2-4=0$ en $\pm2$. $\frac{x^3}{x^2-4}=x+\frac{4x}{x^2-4}$, y la fracción tiende a 0.
@@ -667,7 +667,7 @@ Una plataforma de televisión quiere lanzar un nuevo paquete de contenidos de pa
 a) Asumiendo que la proporción poblacional es $P=0.5$, determínese el tamaño mínimo necesario de una muestra de individuos para garantizar que, con una confianza del 95 %, el margen de error en la estimación no supere el 2 % (±2 %).
 b) Se tomó una muestra aleatoria simple de 500 clientes de los cuales 85 afirmaron que contratarían el paquete. Obténgase un intervalo de confianza del 90 % para la proporción de individuos que estarían dispuestos a contratar el paquete.
 ~ Un paquete de televisión: tamaño e intervalo | proporcion tamano intervalos
-> Reducir el margen de error sale caro: la muestra crece con su cuadrado.
+> Reducir el margen de error sale caro: con la mitad de margen hace falta cuatro veces más muestra.
 ## a)
 - $1.96*\sqrt{\frac{0.5*0.5}n}<=0.02$, así que $n>=\frac{1.96^2*0.25}{0.02^2}=2401$.
 = 2401 clientes

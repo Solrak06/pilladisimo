@@ -120,7 +120,7 @@ b) No se haya fabricado en Asia, sabiendo que no se ha fabricado usando mano de 
 - $P(\overline A\cap\overline I)=1-P(A\cup I)=0.3$ y $P(\overline I)=0.65$.
 - $P(\overline A|\overline I)=\frac{0.3}{0.65}$.
 = $\approx0.4615$ con los datos del enunciado
-! No comprobar que una intersección sale menor que cada uno de los sucesos.
+! No comprobar que la intersección no pasa de la probabilidad de ninguno de los dos sucesos.
 # 24.5.9
 Un supermercado ha determinado que el tiempo que pasa un cliente en su establecimiento se puede aproximar por una variable aleatoria con distribución normal de media $\mu$ y desviación típica $\sigma=3$ minutos.
 a) Determine el tamaño mínimo que debe tener una muestra aleatoria simple para que el error máximo cometido en la estimación de $\mu$ sea menor de 1 minuto con un nivel de confianza del 95 %.

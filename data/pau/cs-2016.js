@@ -320,7 +320,7 @@ $$A*\M{x;y;z}=\M{0;0;0}$$
 Determínese la matriz $X$ que verifica
 $$\M{3 1;-1 2}*X=\M{2 0;1 4}-\M{1 0;4 -1}*X$$
 ~ Agrupar las $X$ | ecmatriciales inversa
-> Las dos matrices que multiplican a $X$ lo hacen por la izquierda: se pueden sacar factor común.
+> Las dos matrices multiplican a $X$ por la izquierda: se puede sacar $X$ factor común por la derecha.
 - $\left(\M{3 1;-1 2}+\M{1 0;4 -1}\right)X=\M{2 0;1 4}$, es decir, $\M{4 1;3 1}X=\M{2 0;1 4}$.
 - El determinante es 1 y la inversa, $\M{1 -1;-3 4}$.
 - $X=\M{1 -1;-3 4}\M{2 0;1 4}$.
@@ -337,7 +337,7 @@ b) Determínense sus intervalos de crecimiento y decrecimiento.
 - $1-x^2=0$ en $x=\pm1$, y ahí el numerador no se anula. $\frac{x^3}{1-x^2}=-x+\frac x{1-x^2}$.
 = Verticales $x=1$ y $x=-1$; oblicua $y=-x$; no hay horizontales.
 ## b)
-- $f'(x)=\frac{3x^2(1-x^2)+2x^4}{(1-x^2)^2}=\frac{x^2(3-x^2)}{(1-x^2)^2}$, positiva entre $-\sqrt3$ y $\sqrt3$.
+- $f'(x)=\frac{3x^2(1-x^2)+2x^4}{(1-x^2)^2}=\frac{x^2(3-x^2)}{(1-x^2)^2}$, positiva entre $-\sqrt3$ y $\sqrt3$, salvo en $x=0$, donde es cero, y en $\pm1$, donde no existe.
 = Crece en $(-\sqrt3,-1)$, $(-1,1)$ y $(1,\sqrt3)$; decrece en $(-\infty,-\sqrt3)$ y $(\sqrt3,+\infty)$.
 ! Escribir que crece en $(-\sqrt3,\sqrt3)$: hay que quitar $-1$ y 1.
 %f 0 | x^3/(1-x^2) | -x | -4 4 -7 7

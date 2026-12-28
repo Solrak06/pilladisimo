@@ -108,7 +108,7 @@ b) Calcúlese $\displaystyle\int_{-1}^0f(x)\,dx$.
 ~ Dos discontinuidades y una integral | continuidad definida
 > Hay dos sitios que mirar: donde cambia la fórmula y donde se anula el denominador, que sí está en su trozo.
 ## a)
-- En $x=-2$ no está definida, y el límite es infinito.
+- En $x=-2$ no está definida, y los límites laterales son $-\infty$ y $+\infty$.
 - En $x=0$: 1 por la izquierda y 2 por la derecha.
 = Continua en $\mathbb{R}-\{-2,0\}$. En $-2$ tiene un salto infinito y en 0, uno finito.
 ## b)
