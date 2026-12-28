@@ -36,7 +36,10 @@ img,svg,canvas{max-width:100%}
 
 /* ---------- cabecera, barra de abajo en móvil y pie ---------- */
 .barra{height:var(--alto);padding:0 var(--mar);display:flex;align-items:center;gap:8px;position:relative;z-index:20}
-.barra>a{font:800 24px/1 var(--s);letter-spacing:-.02em;text-decoration:none;margin-right:auto}.barra nav{display:flex;gap:4px;font-weight:500}
+.barra>a{font:800 24px/1 var(--s);letter-spacing:-.02em;text-decoration:none;margin-right:auto}
+.barra>a:first-child{display:flex;align-items:center;gap:.3em;white-space:nowrap}.barra>a:first-child::before{content:"";width:1.3em;height:1.3em;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M8,180C52,180 54,18 100,18S148,180 192,180Z' fill='%232e6aff' stroke='%232e6aff' stroke-width='10' stroke-linejoin='round'/%3E%3Ccircle cx='78' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='122' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='80' cy='86' r='10' fill='%231b1b1f'/%3E%3Ccircle cx='124' cy='86' r='10' fill='%231b1b1f'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(min-width:1100px) and (min-height:640px){:root[data-vista=hoy]{--alto:96px}[data-vista=hoy] .barra>a:first-child{font-size:42px}}@media(max-width:359px){.barra>a:first-child::before{display:none}}
+.barra nav{display:flex;gap:4px;font-weight:500}
 .barra nav a{text-decoration:none;padding:8px 14px;border-radius:12px;color:var(--ink-2)}.barra nav a:hover{color:var(--ink);background:var(--suave)}.barra nav a[aria-current]{background:var(--ink);color:var(--mesa)}.barra nav svg{display:none}
 .fab{font-weight:600;padding:8px 16px;border-radius:12px;background:var(--suave);margin-left:8px}.lupa{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;margin-left:12px}.lupa+.fab{margin-left:4px}.lupa:hover{background:var(--suave)}.lupa svg,.busca svg:not(.pz),.busca-b svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;flex:none}.fab:hover{background:var(--line)}
 #app{flex:1;width:100%;overflow-x:clip;padding:28px var(--mar) 104px}#app[aria-busy]:not(:has(.espera)){opacity:.5}#app:has(>noscript){min-height:100vh}#app:focus{outline:none}

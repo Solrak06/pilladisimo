@@ -1,4 +1,6 @@
-# Selectividad: web para preparar la PAU
+# Pilladísimo: web para preparar la PAU
+
+Se llamó «Selectividad» hasta el 28-12-2026. La carpeta local conserva el nombre viejo, y la copia de progreso sigue llevando `web: 'selectividad'` por dentro para que las antiguas se puedan cargar.
 
 Web estática, sin compilar y sin dependencias por red: se abre con doble clic en `index.html` o con `Abrir.bat`. HTML, CSS y JS clásicos (`<script>`, sin módulos ni `fetch` de archivos propios, para que funcione con `file://`). Publicada con *service worker*, se instala como aplicación y funciona sin conexión. Diseño y tono: `DESIGN.md`. Dominio, alojamiento y anuncios: `PUBLICAR.md`.
 

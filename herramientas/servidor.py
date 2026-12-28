@@ -49,7 +49,7 @@ if __name__ == '__main__':
     else:
         sys.exit('No hay ningún puerto libre.')
     url = f'http://localhost:{p}/'
-    print(f'Selectividad en {url}\nCierra esta ventana para apagarla.', flush=True)
+    print(f'Pilladísimo en {url}\nCierra esta ventana para apagarla.', flush=True)
     if '--abrir' in sys.argv:
         webbrowser.open(url)
     try:

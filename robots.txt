@@ -4,4 +4,4 @@ Disallow: /data/pdf/
 Disallow: /herramientas/
 Disallow: /pruebas/
 
-Sitemap: https://solrak06.github.io/selectividad/sitemap.xml
+Sitemap: https://solrak06.github.io/pilladisimo/sitemap.xml

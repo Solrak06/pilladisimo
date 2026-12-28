@@ -19,6 +19,7 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 - **Movimiento** de la interfaz: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.
 - **Gesto de firma**: el personaje de la materia. Aparece uno grande por pantalla y nunca de relleno. Cada uno tiene nombre, y detrás lleva el mundo de su materia en dos tintes planos (`js/decorado.js`), que sube del suelo a su turno.
 - **Cómo es un personaje**: cuerpo en dos tonos planos (la misma silueta corrida hacia la luz sobre su sombra), un detalle de su materia, mejillas, botas y dos brazos. Los gestos son ángulos de los brazos y una cara, no dibujos nuevos: saluda al empezar, enseña el dibujo de un apartado nuevo, piensa en la pregunta, celebra al terminar y deja caer los brazos si fallas. El vídeo de Universalis usa los mismos (`herramientas/video-universalis/assets/piezas.js` es una copia).
+- **El nombre**: «Pilladísimo», en Gabarito 800, con la campana azul de Matemáticas delante, en la barra de todas las páginas. En la portada va más grande.
 - **La línea del suelo** es la barra de progreso: el personaje está de pie sobre ella y se llena a medida que avanzas. Lo mismo hace el índice de una materia y la guarda de una lección.
 
 ## La sesión

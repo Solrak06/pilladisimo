@@ -20,11 +20,11 @@ La web ya está hecha para esto. Falta lo que solo puede hacer su dueño: compra
 
 ```json
 {
-  "nombre": "Selectividad",
+  "nombre": "Pilladísimo",
   "direccion": "",
   "dominio": "midominio.es",
   "alojamiento": "cloudflare",
-  "repositorio": "https://github.com/Solrak06/selectividad",
+  "repositorio": "https://github.com/Solrak06/pilladisimo",
   "verificacion": "",
   "titular": "Nombre y apellidos",
   "nif": "00000000X",
@@ -38,7 +38,7 @@ La web ya está hecha para esto. Falta lo que solo puede hacer su dueño: compra
 
 3. Pasa los datos a toda la web: `node herramientas/configurar-sitio.mjs`.
 
-Si algún día el nombre de la web cambia, es la línea `"nombre"` más la palabra «Selectividad» de la barra, en `index.html`.
+Si algún día el nombre de la web cambia, es la línea `"nombre"` de `sitio.json` más la palabra «Pilladísimo» en `index.html`, `js/app.js`, `app.webmanifest` y `404.html`, la imagen de `herramientas/compartir/` y los PDF (`generar-pdf.mjs`).
 
 El titular, el NIF, el domicilio y el correo salen en el aviso legal. Los pide el artículo 10 de la LSSI en cuanto la web gana dinero, también con anuncios, y el programa no deja poner anuncios sin ellos. Usa un correo nuevo, no el personal: queda a la vista de todos.
 
