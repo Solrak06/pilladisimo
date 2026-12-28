@@ -1,4 +1,4 @@
-/* El camino de una materia: cada lección es una lámina con su propio dibujo, de pie sobre una línea que va y viene como en un juego de mesa y se
+/* El camino de una materia: cada lección es una lámina con su propio dibujo, de pie sobre una línea. Se lee como un texto, fila a fila y de izquierda a derecha, y la línea se
    llena con lo que ya has hecho. El personaje está encima de la que toca y, al terminar una, salta hasta la siguiente. Al final de cada bloque, su prueba.
    CAMINO.html(m, datos) devuelve el marcado; CAMINO.vive(app, m) traza la línea, monta los dibujos según se acercan y los anima al señalarlos (con el dedo, al pasar por el centro). */
 (function () {
@@ -12,20 +12,17 @@
   function html(m, { B, sigue, nota, lab }) {
     const T = temasDe(m); let n = 0;
     return `<div class="camino" style="--sobre-k:${PIEZAS.sobre(PIEZAS.color(m))}">${B.map(({ b, n: cu, v }, k) => `<section><div class="cab-b"><h2>${esc(b)}</h2><span>${v === cu ? 'Hecho' : `${v} de ${cu}`}</span><a class="enlace" href="${ruta(m)}/carrera/${k + 1}">Un minuto de carrera</a></div><ol>${T.filter(t => t.bloque === b).map(t => {
-      n++; const ya = visto(m, t.id), e = store.get(`ses:${m}:${t.id}`, 0), d = ya ? nota(`${m}:${t.id}`) : e ? `Vas por «${SESION.ETAPAS[e] || 'Prueba'}»` : lab.has(t.id) ? 'Con laboratorio' : '';
-      return `<li class="lecc${ya ? ' ya' : ''}${sigue && t.id === sigue.id ? ' toca' : ''}"><a href="${ruta(m, t.id)}" data-t="${t.id}"><span class="lam" aria-hidden="true"></span><b>${ya ? `${TIC}<span class="oculto">Hecha: </span>` : n}</b><span class="rotu"><strong>${esc(t.titulo)}</strong><small>${L(t.sub || '')}</small>${d ? `<em>${d}</em>` : ''}</span></a></li>`;
+      n++; const ya = visto(m, t.id), e = store.get(`ses:${m}:${t.id}`, 0), nt = nota(`${m}:${t.id}`), d = [ya ? nt : e ? 'Te faltan los ejercicios' : '', t.min ? `${t.min} min` : '', !ya && !e && lab.has(t.id) ? 'con laboratorio' : ''].filter(Boolean).join(' · ');
+      return `<li class="lecc${ya ? ' ya' : ''}${sigue && t.id === sigue.id ? ' toca' : ''}"><a href="${ruta(m, t.id)}" data-t="${t.id}"><span class="lam" aria-hidden="true"></span><b>${ya ? `${TIC}<span class="oculto">Hecha: </span>` : n}</b><span class="rotu"><strong>${esc(t.titulo)}</strong><small>${L(t.sub || '')}</small>${d ? `<em>${d}</em>` : ''}</span></a>${ya ? `<a class="rehaz" href="${ruta(m, t.id)}/ejercicios">${nt ? 'Repetir' : 'Hacer'} los ejercicios<span class="oculto"> de ${esc(t.titulo)}</span></a>` : ''}</li>`;
     }).join('')}<li class="lecc meta${v === cu ? ' ya' : ''}${!sigue && k === B.length - 1 ? ' toca' : ''}"><a href="${ruta(m)}/prueba/${k + 1}"><span class="lam">${META}</span><b aria-hidden="true"></b><span class="rotu"><strong>Prueba del bloque</strong><small>Hasta diez preguntas mezcladas, distintas cada vez.</small>${(x => x ? `<em>${x}</em>` : '')(nota(`${m}:b:${b}`))}</span></a></li></ol></section>`).join('')}</div>`;
   }
 
   /* ---------- la línea ---------- */
   const sitio = (li, C) => { const l = $('.lam', li), o = li.parentElement; return { li, a: l.offsetLeft, b: l.offsetLeft + l.offsetWidth, y: l.offsetTop + l.offsetHeight + G / 2, X: o.offsetLeft + l.offsetLeft + l.offsetWidth / 2, Y: o.offsetTop + l.offsetTop, w: l.offsetWidth }; };
   function traza(ol, nuevas) {
-    const E = $$('.lecc', ol).map(sitio), g = Math.min(26, parseFloat(getComputedStyle(ol).getPropertyValue('--vu')) || 12), f = x => x.toFixed(1); let fila = 0, base = '', hecho = '';
-    E.forEach((e, i) => { if (i && e.y > E[i - 1].y + 20) fila++; e.d = fila % 2 ? -1 : 1; });
-    const nuevo = [];
-    E.forEach((e, i) => {
-      const s = E[i + 1], ini = e.d > 0 ? e.a : e.b, sal = e.d > 0 ? e.b : e.a, ya = e.li.classList.contains('ya'), va = s && (s.li.classList.contains('ya') || s.li.classList.contains('toca')); let l = `M${f(ini)},${f(e.y)}H${f(sal)}`, u = '';
-      if (s) u = s.y - e.y < 20 ? `H${f(s.d > 0 ? s.a : s.b)}` : `h${e.d * 1}a${g},${g} 0 0 ${e.d > 0 ? 1 : 0} ${e.d * g},${g}V${f(s.y - g)}a${g},${g} 0 0 ${e.d > 0 ? 1 : 0} ${-e.d * g},${g}h${-e.d}`;
+    const E = $$('.lecc', ol).map(sitio), f = x => x.toFixed(1), nuevo = []; let base = '', hecho = '';
+    E.forEach((e, i) => { // una línea por fila: entre una lámina y la siguiente de su fila, el tramo que las une
+      const s = E[i + 1], ya = e.li.classList.contains('ya'), va = s && (s.li.classList.contains('ya') || s.li.classList.contains('toca')), l = `M${f(e.a)},${f(e.y)}H${f(e.b)}`, u = s && Math.abs(s.y - e.y) < 20 ? `H${f(s.a)}` : '';
       base += l + u; if (ya) { const x = l + (va ? u : ''); if (nuevas.has(e.li)) nuevo.push(x); else hecho += x; }
     });
     let v = $('.riel', ol); if (!v) { v = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); v.setAttribute('class', 'riel'); v.setAttribute('aria-hidden', 'true'); ol.append(v); }

@@ -63,8 +63,8 @@
   const cache = Object.create(null); // la dirección puede traer cualquier palabra, hasta «constructor»
   function temasDe(id) {
     if (cache[id]) return cache[id]; if (!materia(id)) return [];
-    if (esMates(id)) return cache[id] = TEMARIO[id].blocks.flatMap(b => b.groups.flatMap(g => g.topics.filter(t => TITULOS[t]).map(t => ({ id: t, titulo: TITULOS[t][0], sub: TITULOS[t][1], bloque: b.name, b: b.key }))));
-    return cache[id] = (INDICE[id] || []).map(([t, titulo, bloque]) => ({ id: t, titulo, bloque, get sub() { return ((window.IDEAS || {})[id] || {})[t] || ''; } }));
+    if (esMates(id)) return cache[id] = TEMARIO[id].blocks.flatMap(b => b.groups.flatMap(g => g.topics.filter(t => TITULOS[t]).map(t => ({ id: t, titulo: TITULOS[t][0], sub: TITULOS[t][1], bloque: b.name, b: b.key, min: ((window.MINUTOS || {}).mates || {})[t] }))));
+    return cache[id] = (INDICE[id] || []).map(([t, titulo, bloque], i) => ({ id: t, titulo, bloque, min: ((window.MINUTOS || {})[id] || [])[i], get sub() { return ((window.IDEAS || {})[id] || {})[t] || ''; } }));
   }
   const tema = (m, t) => temasDe(m).find(x => x.id === t);
   const ruta = (m, t) => `#/m/${m}${t ? '/' + t : ''}`;

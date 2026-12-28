@@ -78,6 +78,12 @@
     for (const x of [rasa(buena), rasa(E.clave || ''), rasa(E.k === 'caso' ? E.s[E.s.length - 1] : '')]) { const h = dice(x); if (h.length) return h.length === 1 && h[0] < n ? h[0] : -1; } return -1;
   }
   EJER.casoDe = casoDe;
+  // el bloque del final de una lección: un juego, dos ejercicios y hasta cinco preguntas. `vez`: cuántas veces se ha hecho ya; van saliendo los demás
+  const rueda = (a, n, vez) => a.length <= n ? a : Array.from({ length: n }, (_, i) => a[(vez * n + i) % a.length]);
+  EJER.lote = (J, E, Q, vez = 0) => [...rueda(J, 1, vez).map(j => ({ j })), ...rueda(E, 2, vez).map(e => ({ e })), ...rueda(Q, 5, vez).map(p => ({ p }))];
+  // lo que se tarda, a ojo: una pregunta suelta, medio minuto; un ejercicio de cuentas, minuto y medio
+  EJER.segundos = x => x.j ? 60 : x.e ? x.e.k === 'gen' || x.e.P && x.e.P.nt ? 90 : 60 : x.p.nt ? 45 : 25;
+  EJER.minutos = (X, E, ejemplos = []) => { const t = s => Math.max(1700, Math.min(14000, 800 + s.replace(/\$[^$]+\$/g, ' una fórmula corta ').split(/\s+/).length * 250)), F = [X.idea || '', ...X.secciones.flatMap(s => s.html.split(/<\/(?:p|li|tr)>/).map(h => h.replace(/<[^>]+>/g, ' ').trim()).filter(Boolean)), ...ejemplos]; return Math.max(3, Math.round((F.reduce((a, f) => a + t(f), 0) / 1000 * 1.1 + EJER.lote(X.juegos.length ? X.juegos : [{}], E, X.guiadas).reduce((a, x) => a + EJER.segundos(x), 0)) / 60)); };
   EJER.apartado = apartado;
   // su apartado: el que se pide con «dib:», el que se llama igual o el que más se le parece
   const suyo = EJER.suyo = (X, E) => { const S = X.secciones || [], de = t => t ? S.findIndex(s => s.titulo && N.norm(s.titulo) === N.norm(t) && SESION.escenaDe(s).e) : -1, j = de(E.dib), k = j < 0 ? de(E.n) : j; return k >= 0 ? k : apartado(X, texto(E)); };
@@ -98,25 +104,25 @@
   }
 
   /* ---------- cada tipo en su pantalla. o: { pie, boton, sigue(), hecho() } ---------- */
-  const barra = (C, o, medio = '') => { C.p.innerHTML = `<span class="muted">${o.pie}</span>${medio}<button class="btn hueco" data-sig style="margin-left:auto">Saltar</button>`; const b = N.$('[data-sig]', C.p); b.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } o.sigue(); }; return () => { b.classList.remove('hueco'); b.textContent = o.boton; o.hecho(); }; };
+  const barra = (C, o, medio = '') => { C.p.innerHTML = `${o.bolas || ''}<span class="muted">${o.pie}</span>${medio}<button class="btn hueco" data-sig style="margin-left:auto">Saltar</button>`; const b = N.$('[data-sig]', C.p); b.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } o.sigue(); }; return (ok, E) => { b.classList.remove('hueco'); b.textContent = o.boton; o.hecho(ok, E); }; };
 
   // si la frase con el hueco ya está en la pregunta, arriba solo queda lo que añade el enunciado: la palabra que hay que usar y la pista
   const enunciado = E => { if (!E.P.h) return E.e; let usa = ''; const r = E.e.replace(/\*[^*]*___[^*]*\*/, m => { const p = m.match(/\(([^)]+)\)/); if (p) usa = `**${p[1]}**`; return ''; }).trim(); return r === E.e.trim() ? E.e : [usa, r].filter(Boolean).join(' · '); };
   function caso(C, X, E, o) {
     const { $, montar } = N; const q = SESION.pregunta(C, { ...E.P }, {
-      semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, pie: `<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: enunciado(E),
-      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = /^org-/.test(E.g) ? 'Otro compuesto' : innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g, dib: E.dib, paso: E.paso }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave, !!ok); },
+      semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, salta: true, pie: `${o.bolas || ''}<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: enunciado(E),
+      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = /^org-/.test(E.g) ? 'Otro compuesto' : innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g, dib: E.dib, paso: E.paso }, o); }; } else r.remove(); } o.hecho(ok, E); solucion(C, X, E, 'Solución', E.s, E.clave, !!ok); },
       sigue: o.sigue,
     }); $('[data-rinde]', C.p).onclick = () => q.rinde(); montar(C.p);
   }
 
   function caza(C, X, E, o) {
-    const { $, $$, montar } = N, { pieza, gesto, cara } = PIEZAS, M = E.t.filter(x => x.m), n = M.length; let hay = 0, fin = false;
+    const { $, $$, montar } = N, { pieza, gesto, cara } = PIEZAS, M = E.t.filter(x => x.m), n = M.length; let hay = 0, fin = false, falsas = 0;
     C.m.innerHTML = `<div class="haz caza"><div><h2>${L(E.n)}</h2><p class="muted">Hay ${['', 'un error', 'dos errores', 'tres errores', 'cuatro errores', 'cinco errores'][n]}. Toca lo que esté mal.</p><p class="hoja-c">${E.t.map((x, i) => typeof x === 'string' ? L(x) : `<button class="tro" data-i="${i}">${L(x.m || x.ok)}</button>`).join('')}</p><p class="dice" role="status"></p></div><div class="pj" style="--p:0">${pieza(C.id)}</div></div>`; montar(C.m);
     const listo = barra(C, o, '<button class="enlace" data-rinde>Ver la solución</button>'), di = $('.dice', C.m), z = $('.pj .pz', C.m), pj = $('.pj', C.m); gesto(z, 'piensa', 'piensa');
     const arregla = (b, x, yo) => { x.yo = yo; b.disabled = true; b.className = 'tro mal' + (yo ? '' : ' visto'); b.insertAdjacentHTML('afterend', `<ins>${L(x.b)}</ins>`); if (/\$/.test(x.b)) montar(b.nextElementSibling); };
-    const acaba = todo => { if (fin) return; fin = true; $$('.tro', C.m).forEach(b => { const x = E.t[b.dataset.i]; if (x.m && !b.disabled) arregla(b, x, 0); b.disabled = true; }); $('[data-rinde]', C.p).remove(); gesto(z, todo ? 'fiesta' : 'asiente', todo ? 'abierta' : 'contenta'); di.textContent = todo ? 'Los has cazado todos.' : `Has encontrado ${hay} de ${n}.`; di.className = 'dice ' + (todo ? 'si' : ''); listo(); solucion(C, X, E, 'Por qué estaban mal', M.map(x => ({ x: x.m, t: x.b, p: x.p, c: x.yo ? 'si' : 'no' }))); };
-    $$('.tro', C.m).forEach(b => { b.onclick = () => { const x = E.t[b.dataset.i]; if (x.m) { hay++; arregla(b, x, 1); pj.style.setProperty('--p', hay / n); di.innerHTML = L(x.p); di.className = 'dice si'; if (/\$/.test(x.p)) montar(di); if (hay === n) acaba(true); else gesto(z, 'salta', 'abierta'); } else { b.classList.add('bueno'); b.disabled = true; di.textContent = 'Eso está bien.'; di.className = 'dice no'; gesto(z, 'no', 'triste'); setTimeout(() => cara(z, 'contenta'), 900); } }; });
+    const acaba = todo => { if (fin) return; fin = true; $$('.tro', C.m).forEach(b => { const x = E.t[b.dataset.i]; if (x.m && !b.disabled) arregla(b, x, 0); b.disabled = true; }); $('[data-rinde]', C.p).remove(); gesto(z, todo ? 'fiesta' : 'asiente', todo ? 'abierta' : 'contenta'); di.textContent = todo ? 'Los has cazado todos.' : `Has encontrado ${hay} de ${n}.`; di.className = 'dice ' + (todo ? 'si' : ''); listo(todo && falsas < 2, E); solucion(C, X, E, 'Por qué estaban mal', M.map(x => ({ x: x.m, t: x.b, p: x.p, c: x.yo ? 'si' : 'no' }))); };
+    $$('.tro', C.m).forEach(b => { b.onclick = () => { const x = E.t[b.dataset.i]; if (x.m) { hay++; arregla(b, x, 1); pj.style.setProperty('--p', hay / n); di.innerHTML = L(x.p); di.className = 'dice si'; if (/\$/.test(x.p)) montar(di); if (hay === n) acaba(true); else gesto(z, 'salta', 'abierta'); } else { falsas++; b.classList.add('bueno'); b.disabled = true; di.textContent = 'Eso está bien.'; di.className = 'dice no'; gesto(z, 'no', 'triste'); setTimeout(() => cara(z, 'contenta'), 900); } }; });
     $('[data-rinde]', C.p).onclick = () => acaba(false); scrollTo(0, 0);
   }
 
@@ -126,7 +132,7 @@
     const listo = barra(C, o), h = $('.frase', C.m), B = $$('.vf-b .fic', C.m), di = $('.dice', C.m), ot = $('[data-otra]', C.m), z = $('.pj .pz', C.m);
     const saca = () => { const f = E.f[i]; $('.cuenta', C.m).textContent = `${E.n}: ${i + 1} de ${n}`; h.innerHTML = L(f.t); if (/\$/.test(f.t)) montar(h); di.textContent = ''; di.className = 'dice'; ot.hidden = true; B.forEach(b => { b.disabled = false; b.classList.remove('bien', 'mal'); }); gesto(z, 'piensa', 'piensa'); if (!QUIETO()) h.animate([{ opacity: 0, translate: '18px 0' }, { opacity: 1, translate: '0 0' }], { duration: 260, easing: 'cubic-bezier(.2,.7,.2,1)' }); };
     const juzga = v => { const f = E.f[i], ok = v === f.v; R.push(ok); B.forEach(b => { b.disabled = true; if (!!+b.dataset.v === f.v) b.classList.add('bien'); else if (!ok) b.classList.add('mal'); }); di.innerHTML = L(f.p); if (/\$/.test(f.p)) montar(di); di.className = 'dice ' + (ok ? 'si' : 'no'); gesto(z, ok ? 'salta' : 'no', ok ? 'abierta' : 'triste'); $('.pj', C.m).style.setProperty('--p', R.length / n);
-      if (++i < n) { ot.hidden = false; ot.focus({ preventScroll: true }); } else { listo(); const b = R.filter(Boolean).length; if (b === n) setTimeout(() => gesto(z, 'fiesta', 'abierta'), 500); solucion(C, X, E, `Has acertado ${b} de ${n}`, E.f.map((f, k) => ({ t: f.t, p: `${f.v ? '**Verdadero.**' : '**Falso.**'} ${f.p}`, c: R[k] ? 'si' : 'no' }))); } };
+      if (++i < n) { ot.hidden = false; ot.focus({ preventScroll: true }); } else { const b = R.filter(Boolean).length; listo(b >= n - 1, E); if (b === n) setTimeout(() => gesto(z, 'fiesta', 'abierta'), 500); solucion(C, X, E, `Has acertado ${b} de ${n}`, E.f.map((f, k) => ({ t: f.t, p: `${f.v ? '**Verdadero.**' : '**Falso.**'} ${f.p}`, c: R[k] ? 'si' : 'no' }))); } };
     B.forEach(b => { b.onclick = () => juzga(!!+b.dataset.v); }); ot.onclick = saca; saca(); scrollTo(0, 0);
   }
 
