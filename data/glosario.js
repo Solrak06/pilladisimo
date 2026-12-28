@@ -264,7 +264,10 @@ Jaime Gil de Biedma | poesia-posguerra | Poeta barcelonés de los 50 (1929-1990)
 Gloria Fuertes | poesia-posguerra | Poeta madrileña (1917-1998), de tono directo, humor y compromiso con quien sufre. También escribió mucho para niños.
 José Ángel Valente | poesia-posguerra | Poeta de la generación del 50 (1929-2000). Empieza en lo social y acaba en una poesía breve, casi mística, que busca lo que no se puede decir.
 generación del 50 | poesia-posguerra | Poetas que empiezan en los cincuenta y convierten su vida diaria en poema, con ironía y tono de conversación: Gil de Biedma, Ángel González, Claudio Rodríguez, Valente.
-novísimos; los novísimos; culturalismo; poesía de la experiencia; Luis García Montero; poesía actual | poesia-posguerra | **Novísimos**: la antología de Castellet (1970); cine, cultura y lenguaje raro. **Gimferrer**, *Arde el mar*. **Poesía de la experiencia**, desde los ochenta: hablar claro de la vida corriente; **García Montero**, *Habitaciones separadas*.
+novísimos; los novísimos | poesia-posguerra | Los poetas de la antología *Nueve novísimos* (Castellet, 1970): cine, cultura y lenguaje raro frente a la poesía social. **Gimferrer**, *Arde el mar*; Ana María Moix, Vázquez Montalbán.
+culturalismo | poesia-posguerra | Llenar el poema de referencias a cuadros, ciudades, películas y libros. Lo hacen los **novísimos** desde 1970.
+poesía de la experiencia; poesía actual | poesia-posguerra | La que habla claro de la vida corriente, con tono de conversación. Domina desde los ochenta; **Luis García Montero**, *Habitaciones separadas*.
+Luis García Montero | poesia-posguerra | Poeta granadino, de 1958, el más conocido de la **poesía de la experiencia**: *Habitaciones separadas* (1994).
 Leopoldo María Panero | poesia-posguerra | Poeta madrileño nacido en 1948, el más extremo de los **novísimos**: *Así se fundó Carnaby Street* (1970). Escribe de la locura, la muerte y el fracaso, y vivió muchos años en hospitales psiquiátricos.
 Ana Rossetti | poesia-posguerra | Poeta de San Fernando (Cádiz), nacida en 1950. *Los devaneos de Erato* (1980) pone el deseo en boca de una mujer, con un lenguaje rico y sensual.
 Pere Gimferrer; Gimferrer | poesia-posguerra | Poeta de Barcelona, nacido en 1945, el más conocido de los novísimos. *Arde el mar* (1966) llena el poema de cine, arte y ciudades lejanas. Después escribió también en catalán.
@@ -685,7 +688,8 @@ cartilla de racionamiento; racionamiento; años del hambre | economia-franquismo
 mercado negro | economia-franquismo | La compra y venta a escondidas en la posguerra, el **estraperlo**: la ración de la cartilla no llegaba y quien podía pagaba mucho más por comer.
 Proceso de Burgos; Comisiones Obreras; oposición al franquismo | oposicion-franquismo | **Contubernio de Múnich** (1962): opositores de dentro y de fuera piden democracia. **Comisiones Obreras**: el sindicato que creció dentro del oficial. **Proceso de Burgos** (1970): juicio a miembros de ETA. **Proceso 1001** (1973): a dirigentes de Comisiones.
 Marcha Verde; Sahara Occidental; Acuerdos de Madrid | transicion | En noviembre de 1975, con Franco muriéndose, Marruecos hizo entrar en el **Sahara español** a unos 350 000 civiles. España lo entregó a Marruecos y Mauritania en los **Acuerdos de Madrid**.
-UCD; legalización del PCE | transicion | **Juan Carlos I**, rey de 1975 a 2014. **UCD**, el partido de centro de Suárez, ganó en 1977 y 1979. **Santiago Carrillo** dirigía el PCE, legalizado el 9 de abril de 1977. **Fernández-Miranda** ideó la Ley para la Reforma Política.
+UCD | transicion | Unión de Centro Democrático, el partido de **Adolfo Suárez**. Ganó las elecciones de 1977 y 1979 y se hundió en las de 1982.
+legalización del PCE | transicion | El 9 de abril de 1977, Sábado Santo, Suárez legaliza el Partido Comunista de **Santiago Carrillo**, dos meses antes de las primeras elecciones. Parte del Ejército protestó.
 Partido Comunista; PCE; Partido Comunista de España | transicion | Nace en 1921 y crece mucho en la Guerra Civil, por la ayuda soviética. Con Franco es la oposición clandestina mejor organizada, y está detrás de Comisiones Obreras. **Suárez** lo legaliza el 9 de abril de 1977, con Santiago Carrillo al frente.
 Juan Carlos I | transicion | Rey de 1975 a 2014. Franco lo nombró sucesor en 1969, pero impulsó la democracia. El 23-F defendió la Constitución por televisión. Dejó el trono a su hijo, Felipe VI.
 Santiago Carrillo | transicion | Secretario general del PCE de 1960 a 1982. Su partido fue legal desde el 9 de abril de 1977, aceptó la monarquía y apoyó los Pactos de la Moncloa y la Constitución.
@@ -1087,7 +1091,8 @@ dilema del tranvía | siglo-xx | Un tranvía va a matar a cinco; si lo desvías,
 ética del cuidado | siglo-xx | La de **Carol Gilligan** (1982): decidir bien no es solo aplicar normas iguales para todos, también es atender a personas concretas y a los lazos que nos unen a ellas.
 Philippa Foot | siglo-xx | Filósofa británica (1920-2010). Planteó en 1967 el **dilema del tranvía**.
 Carol Gilligan | siglo-xx | Psicóloga estadounidense (1936). Junto a la ética de la justicia puso la **ética del cuidado**: atender a las personas concretas y a sus relaciones.
-teoría del conocimiento; ontología | presocraticos | **Metafísica** u ontología: qué es lo real. **Epistemología**: qué podemos saber. **Ética**: qué debo hacer. **Política**: cómo vivir juntos. **Antropología**: qué somos. **Estética**: lo bello. **Lógica**: cuándo un razonamiento vale.
+teoría del conocimiento | presocraticos | La parte de la filosofía que pregunta qué podemos saber, cómo y con qué seguridad. También se llama **epistemología** o gnoseología. Descartes confía en la razón; Hume, en la experiencia; Kant junta las dos.
+ontología | presocraticos | La parte de la filosofía que pregunta qué hay y qué es ser. Va dentro de la **metafísica**. Para Platón, lo más real son las Ideas; para Aristóteles, cada cosa concreta.
 lógica | presocraticos | La parte de la filosofía que estudia cuándo un razonamiento es válido.
 epistemología | presocraticos | La parte de la filosofía que pregunta qué podemos saber, y cómo.
 estética | presocraticos | La parte de la filosofía que piensa sobre lo bello y sobre el arte: qué es, y si el gusto se puede discutir.
@@ -1150,7 +1155,8 @@ make o do; make y do | phrasal-verbs | *Do* para tareas («do homework»); *make
 so y such; such | comparison-quantity | *So* + adjetivo («so cold»); *such* + (a) + adjetivo + nombre («such a cold day»).
 topic sentence | writing | La frase que dice de qué trata el párrafo. Casi siempre es la primera.
 make sb do; make somebody do; let y allow; let or allow | ing-or-to | *Make* y *let* + persona + infinitivo **sin** *to*: *my parents let me **go***, *she made me **cry***. *Allow* lleva *to*: *they allow me **to go***.
-the passive with two objects; have something done; have sth done | passive-voice | ***Have something done***: encargar algo a otro: *I **had** my hair **cut***, «me cortaron el pelo».
+the passive with two objects | passive-voice | Con *give, send, offer* o *show* hay dos pasivas. *They gave **her** a prize* → ***She was given** a prize*, la más corriente, o *A prize **was given to her***.
+have something done; have sth done | passive-voice | Encargar algo a otro: *I **had** my hair **cut***, «me cortaron el pelo». *Have* + objeto + participio.
 linkers; connectors; conectores en inglés; although y despite; although; despite; in spite of; however | writing | ***Although*** + frase (*although it rained*). ***Despite*** e ***in spite of*** + nombre o *-ing* (*despite the rain*). ***However*** empieza otra frase y lleva coma. **Añadir**: *moreover, besides*. **Consecuencia**: *therefore, so*.
 opinion essay; estructura de un essay; for and against essay | writing | **Opinión**: introducción con lo que piensas, dos razones en dos párrafos con ejemplo, y conclusión. **For and against**: un párrafo a favor, otro en contra y tu opinión al final.
 essay | writing | Texto en que das y defiendes una opinión, o comparas a favor y en contra. Introducción, un párrafo por razón y conclusión.
@@ -2452,7 +2458,9 @@ Schumpeter | empresa-entorno | Economista austriaco (1883-1950). El empresario e
 teoría del empresario | empresa-entorno | Las ideas sobre qué hace un empresario: para Knight, asume riesgo; para Schumpeter, innova; para Galbraith, manda un equipo de expertos.
 emprendedor | empresa-entorno | Quien ve una oportunidad y arriesga su tiempo y su dinero para ponerla en marcha.
 sociedad laboral; startup; franquicia; holding | formas-juridicas | **Sociedad laboral**: la mayoría del capital es de quienes trabajan en ella con contrato indefinido. **Startup**: joven, con tecnología y crecimiento rápido. **Franquicia**: pagas por usar una marca y su método. **Holding**: una empresa dueña de otras.
-entorno general; entorno específico; stakeholders; grupos de interés; análisis PESTEL | empresa-entorno | **General**: afecta a todas; **PESTEL**: político, económico, social, tecnológico, ecológico y legal. **Específico**: el de su sector; clientes, rivales, proveedores. ***Stakeholders***: todos a los que les importa lo que hace.
+entorno general; análisis PESTEL | empresa-entorno | Lo que afecta a **todas** las empresas. Se ordena con **PESTEL**: político, económico, social, tecnológico, ecológico y legal.
+entorno específico | empresa-entorno | Lo que rodea a **una** empresa por su sector: clientes, rivales, proveedores, productos que la sustituyen. Se estudia con las cinco fuerzas de Porter.
+stakeholders; grupos de interés | empresa-entorno | Todos a los que les importa lo que hace la empresa: dueños, plantilla, clientes, proveedores, vecinos, Estado. Cada uno quiere una cosa, y hay que equilibrarlas.
 cadena de valor | estrategia | **Cadena de valor** (Porter): las actividades que van sumando valor. **CAME**, tras el DAFO: corregir debilidades, afrontar amenazas, mantener fortalezas, explotar oportunidades. **Benchmarking**: comparar con los mejores para aprender.
 benchmarking | estrategia | Compararse con las mejores empresas para copiar lo que hacen bien.
 CAME | estrategia | Lo que se hace tras el DAFO: **C**orregir las debilidades, **A**frontar las amenazas, **M**antener las fortalezas y **E**xplotar las oportunidades.
@@ -2695,7 +2703,7 @@ minarete | al-andalus-arte | La torre de la mezquita desde la que se llama a rez
 lacería | al-andalus-arte | Decoración islámica de líneas que se cruzan y forman estrellas y polígonos sin fin.
 sahn | al-andalus-arte | El patio de la mezquita, con la fuente para lavarse antes de rezar. En Córdoba es el patio de los Naranjos.
 yesería | al-andalus-arte | Decoración de yeso tallado o hecho con molde, típica del arte islámico y mudéjar, como en la Alhambra.
-zigurat | zigurats-piramides | **Zigurat**: torre escalonada de Mesopotamia con un templo arriba. **Mastaba**: tumba egipcia baja. **Pirámide**: la del faraón, como la de Keops. **Hipogeo**: tumba excavada en la roca. **Sala hipóstila**: llena de columnas. **Obelisco**: aguja de una pieza.
+zigurat | zigurats-piramides | Torre escalonada de Mesopotamia, de adobe y ladrillo, con un templo arriba. El de Ur es el mejor conservado.
 pirámide | zigurats-piramides | La tumba de un faraón del Imperio Antiguo. La de **Keops**, en Guiza, es la mayor.
 hipogeo | zigurats-piramides | Tumba excavada en la roca, como las del Valle de los Reyes.
 sala hipóstila | zigurats-piramides | La sala de un templo egipcio con el techo sobre muchas columnas, como la de Karnak.
@@ -2703,7 +2711,7 @@ obelisco | zigurats-piramides | Aguja de piedra de una sola pieza, acabada en pu
 mastaba | zigurats-piramides | Tumba egipcia baja, con forma de banco de lados inclinados. Es anterior a las pirámides.
 Keops | zigurats-piramides | Faraón de la IV dinastía, hacia el 2600 a. C. Suya es la mayor pirámide de Guiza, de 146 metros al construirse.
 pilono | zigurats-piramides | La gran puerta de un templo egipcio: dos torres macizas, más anchas por abajo.
-bulto redondo | vocabulario-imagen | **Exenta** o de bulto redondo: se puede rodear. **Relieve**: sale de un fondo; **bajo** si sale poco, **alto** si sale más de la mitad. **Busto**: cabeza y pecho. **Ecuestre**: a caballo.
+bulto redondo | vocabulario-imagen | La escultura suelta, que se puede rodear. También se llama **exenta**. Lo contrario es el relieve, que sale de un fondo.
 busto | vocabulario-imagen | Escultura de la cabeza y el pecho de una persona, como el de Nefertiti.
 relieve | vocabulario-imagen | Escultura que sale de un fondo y no se puede rodear. **Bajo**, si sale poco; **alto**, si sale más de la mitad.
 escultura ecuestre | vocabulario-imagen | La que representa a alguien a caballo, casi siempre para darle poder: Marco Aurelio en Roma, el *Gattamelata* de Donatello.
@@ -2715,7 +2723,9 @@ estofado | siglo-oro-arte | Poner pan de oro sobre la talla, pintar encima y ras
 encarnado | siglo-oro-arte | La pintura que imita la **piel** en una escultura de madera.
 policromía | siglo-oro-arte | Los colores con que se pinta una escultura o un edificio. Las estatuas griegas y las portadas medievales también la llevaban.
 paso procesional | siglo-oro-arte | Conjunto de esculturas de la Pasión que sale a la calle en Semana Santa. Los mejores son barrocos, de Gregorio Fernández, Juan de Mesa o Salzillo.
-pantocrátor; tetramorfos; icono; maiestas Domini | imagen-medieval | **Pantocrátor** o *maiestas Domini*: Cristo que bendice, juez y todopoderoso. **Mandorla**: la almendra que lo rodea. **Tetramorfos**: los cuatro evangelistas (ángel, león, toro y águila). **Icono**: imagen sagrada bizantina sobre tabla.
+pantocrátor; maiestas Domini | imagen-medieval | Cristo en majestad: bendice con una mano y sujeta el libro con la otra. Es juez y todopoderoso. Está en ábsides y tímpanos románicos, como el de Tahull.
+tetramorfos | imagen-medieval | Los símbolos de los cuatro evangelistas: ángel, Mateo; león, Marcos; toro, Lucas; águila, Juan. Suelen rodear al pantocrátor.
+icono | imagen-medieval | Imagen sagrada bizantina, pintada sobre tabla con fondo de oro. En Lengua y en Diseño, un signo que se parece a lo que representa.
 mandorla | imagen-medieval | La forma de almendra que rodea a Cristo en majestad en el arte románico y bizantino.
 crismón | imagen-medieval | El monograma de Cristo: las letras griegas X y P cruzadas, a menudo con alfa y omega. Sale en portadas románicas.
 pintura de género | vocabulario-imagen | Escenas de la vida diaria: una cocina, una taberna, una clase.
@@ -2725,7 +2735,7 @@ tabla | vocabulario-imagen | Pintura hecha sobre madera. Fue lo normal en Europa
 políptico | vocabulario-imagen | Pintura o retablo de **muchas** tablas. El de Gante, de los Van Eyck.
 tríptico | vocabulario-imagen | Pintura en **tres** tablas; las de los lados se cierran sobre la del centro. *El jardín de las delicias*, del Bosco.
 díptico | vocabulario-imagen | Pintura en **dos** tablas que se cierran como un libro.
-Discóbolo; Apoxiómeno; Doríforo; Hermes con Dioniso | escultores-clave | **Mirón**: *Discóbolo*, el instante. **Policleto**: *Doríforo*, siete cabezas. **Fidias**: el Partenón. **Praxíteles**: curva suave, *Hermes con Dioniso niño*. **Lisipo**: *Apoxiómeno*, ocho cabezas y un brazo que sale hacia ti.
+escultores griegos | escultores-clave | **Mirón**: *Discóbolo*, el instante. **Policleto**: *Doríforo*, siete cabezas. **Fidias**: el Partenón. **Praxíteles**: curva suave, *Hermes con Dioniso niño*. **Lisipo**: *Apoxiómeno*, ocho cabezas y un brazo que sale hacia ti.
 Lisipo | escultores-clave | Escultor griego del siglo IV a. C. Alarga el canon a ocho cabezas: *Apoxiómeno*.
 Mirón | escultores-clave | Escultor griego del siglo V a. C. Su *Discóbolo* detiene el instante antes de lanzar el disco.
 Praxíteles | escultores-clave | Escultor griego del siglo IV a. C. Cuerpos en curva suave: *Hermes con Dioniso niño*, *Afrodita de Cnido*.
@@ -2741,22 +2751,24 @@ Duccio | pintura-gotica | Pintor de Siena (hacia 1255-1319): elegancia, color y 
 Trecento | pintura-gotica | El siglo XIV en el arte italiano, con Giotto y Duccio. Anuncia el Renacimiento.
 El Bosco; Hieronymus Bosch; El jardín de las delicias | pintura-gotica | Pintor flamenco (hacia 1450-1516) de mundos llenos de monstruos y símbolos sobre el pecado. *El jardín de las delicias*, tríptico, está en el Prado: Felipe II lo coleccionaba.
 Brueghel; Pieter Brueghel el Viejo; Bruegel | pintura-gotica | Pintor flamenco del siglo XVI. Pinta la vida del campo y refranes con mucha gente pequeña: *Cazadores en la nieve*, *La torre de Babel*. *El triunfo de la Muerte*, en el Prado, recuerda al Bosco.
-León Battista Alberti; San Pietro in Montorio; Villa Rotonda | arquitectura-clave | **Brunelleschi**: la cúpula de Florencia. **Alberti**: Santa Maria Novella y los tratados. **Bramante**: San Pietro in Montorio. **Palladio**: Villa Rotonda. **Herrera**: El Escorial, desnudo y enorme.
+arquitectos del Renacimiento | arquitectura-clave | **Brunelleschi**: la cúpula de Florencia. **Alberti**: Santa Maria Novella y los tratados. **Bramante**: San Pietro in Montorio. **Palladio**: Villa Rotonda. **Herrera**: El Escorial, desnudo y enorme.
 Brunelleschi | arquitectura-clave | Arquitecto florentino (1377-1446). La **cúpula** de la catedral de Florencia, levantada sin cimbra, y la perspectiva.
 Juan de Herrera | arquitectura-clave | Arquitecto de Felipe II (1530-1597). **El Escorial**: enorme, geométrico y casi sin adornos.
-Alberti | arquitectura-clave | Arquitecto y teórico del *Quattrocento* (1404-1472). La fachada de Santa Maria Novella, en Florencia, y tratados sobre arquitectura y pintura.
+Alberti; León Battista Alberti | arquitectura-clave | Arquitecto y teórico del *Quattrocento* (1404-1472). La fachada de Santa Maria Novella, en Florencia, y tratados sobre arquitectura y pintura.
 Palladio | arquitectura-clave | Arquitecto italiano (1508-1580). **Villa Rotonda**: cuatro fachadas de templo iguales en torno a una cúpula.
 Bramante | arquitectura-clave | Arquitecto del *Cinquecento* (1444-1514). El templete de **San Pietro in Montorio** y la primera idea para San Pedro del Vaticano.
 El Escorial | arquitectura-clave | Monasterio, palacio y panteón de Felipe II, de **Juan Bautista de Toledo** y **Juan de Herrera** (1563-1584). Granito, líneas rectas y casi ningún adorno.
-Donatello; Ghiberti; Puertas del Paraíso; David de Donatello | escultura-renacentista | **Ghiberti**: las *Puertas del Paraíso* del baptisterio de Florencia, con perspectiva en relieve. **Donatello** (hacia 1386-1466): *David* de bronce, el primer gran desnudo exento desde Roma, y el *Gattamelata*, a caballo.
+Donatello | escultura-renacentista | Escultor florentino (hacia 1386-1466). Su *David* de bronce es el primer gran desnudo exento desde Roma. También el *Gattamelata*, a caballo, y la *Magdalena*, de madera.
+Ghiberti; Lorenzo Ghiberti | escultura-renacentista | Escultor y orfebre florentino (1378-1455). Ganó a Brunelleschi el concurso de 1401 para el baptisterio y después hizo las **Puertas del Paraíso**, con perspectiva en relieve.
 Giambologna | escultura-renacentista | Escultor flamenco en Florencia (1529-1608), del Manierismo. Sus figuras giran en espiral y piden que las rodees: *El rapto de las sabinas*.
 Cellini | escultura-renacentista | Escultor y orfebre florentino (1500-1571), del Manierismo. *Perseo con la cabeza de Medusa*.
 Verrocchio | escultura-renacentista | Escultor y pintor florentino (hacia 1435-1488), maestro de Leonardo. Suyo es el *Colleoni*, a caballo, en Venecia.
-Botticelli; Sandro Botticelli; El nacimiento de Venus; La primavera | pintores-clave | El XV en Italia. **Masaccio**: *La Trinidad*, perspectiva exacta. **Fra Angelico**: *La Anunciación* del Prado, luz y color. **Botticelli**: línea y mitos, *El nacimiento de Venus* y *La primavera*. **Piero della Francesca**: calma y geometría.
+Botticelli; Sandro Botticelli | pintores-clave | Pintor florentino (hacia 1445-1510). Línea fina y mitos paganos para los Médici: *El nacimiento de Venus* y *La primavera*.
 Piero della Francesca | pintores-clave | Pintor del *Quattrocento* (hacia 1415-1492). Figuras quietas, luz clara y mucha geometría: *La flagelación de Cristo*.
 Fra Angelico | pintores-clave | Fraile y pintor florentino (hacia 1395-1455). *La Anunciación* del Prado: perspectiva nueva, oro y color delicado.
 Masaccio | pintores-clave | Pintor florentino (1401-1428). *La Trinidad* es la primera gran pintura con perspectiva exacta.
-Tiziano; Tintoretto; Carlos V en Mühlberg | pintores-clave | Venecia: el color antes que el dibujo. **Tiziano** (hacia 1488-1576): *Carlos V en Mühlberg*, *La Venus de Urbino*, *La bacanal*. **Tintoretto**: *El lavatorio*, espacios que huyen.
+Tiziano | pintores-clave | Pintor veneciano (hacia 1488-1576), el del color. Retrató a Carlos V y a Felipe II: *Carlos V en Mühlberg*, *La Venus de Urbino*, *La bacanal de los andrios*.
+Tintoretto | pintores-clave | Pintor veneciano (1518-1594). Espacios que huyen, luz de tormenta y mucho movimiento: *El lavatorio*, *La última cena*.
 escuela veneciana | pintores-clave | Los pintores de Venecia del siglo XVI: Giorgione, Tiziano, Veronés y Tintoretto. Mandan el color y la luz sobre el dibujo.
 Giorgione | pintores-clave | Pintor veneciano (hacia 1477-1510), maestro del ambiente y el paisaje. *La tempestad*.
 Veronés | pintores-clave | Pintor veneciano (1528-1588) de grandes banquetes llenos de gente, lujo y color claro. *Las bodas de Caná*.
@@ -2767,14 +2779,14 @@ mujeres pintoras | mujeres-arte | **Sofonisba Anguissola** en la corte de Felipe
 Clara Peeters | mujeres-arte | Pintora flamenca de bodegones, activa a comienzos del XVII. Se retrató en los reflejos de copas y jarras.
 Bernini; Gian Lorenzo Bernini; Apolo y Dafne; El éxtasis de santa Teresa; plaza de San Pedro | bernini | Escultor y arquitecto del Barroco romano (1598-1680). Mármol que parece carne, en el instante justo: *Apolo y Dafne*, *El éxtasis de santa Teresa*. Suya es la columnata de San Pedro.
 Borromini; San Carlo alle Quattro Fontane | bernini | Arquitecto del Barroco romano (1599-1667), rival de Bernini. Muros que ondulan y plantas complicadas en espacios pequeños: San Carlo alle Quattro Fontane.
-Rubens; Las tres Gracias; barroco flamenco | pintura-barroca | Pintor de Amberes (1577-1640), católico y al servicio de la corte. Cuerpos grandes, color cálido y movimiento: *Las tres Gracias*, *El jardín del amor*. Fue también diplomático.
+Rubens; Pedro Pablo Rubens | pintura-barroca | Pintor de Amberes (1577-1640), católico y al servicio de la corte. Cuerpos grandes, color cálido y movimiento: *Las tres Gracias*, *El jardín del amor*. Fue también diplomático.
+barroco flamenco | pintura-barroca | La pintura de Flandes en el XVII, católica y de la corte: cuadros grandes, color y movimiento. **Rubens**, Van Dyck, Jordaens. En la Holanda protestante se pinta para casas.
 Rembrandt; Ronda de noche | pintura-barroca | Pintor holandés (1606-1669). La luz sale de la sombra: *La ronda de noche*, *Lección de anatomía*. Se retrató muchas veces, de joven a viejo.
 Vermeer; La joven de la perla | pintura-barroca | Pintor de Delft (1632-1675). Una habitación, silencio y luz de ventana a la izquierda: *La lechera*, *La joven de la perla*. Se conservan unas treinta y cinco obras.
 barroco holandés | pintura-barroca | Pintura para casas de burgueses protestantes, no para iglesias: retratos, interiores, bodegones y paisajes. **Rembrandt**, **Vermeer** y **Frans Hals**.
 Frans Hals | pintura-barroca | Pintor holandés (hacia 1582-1666) de retratos alegres con pincelada suelta y rápida.
-José de Ribera | siglo-oro-arte | **Ribera**: tenebrismo y piel vieja, *El martirio de san Felipe*. **Zurbarán**: monjes y telas blancas. **Murillo**: Inmaculadas y niños pobres. En madera: **Gregorio Fernández**, dolor; **Martínez Montañés**, calma, y **La Roldana**.
+José de Ribera; Ribera; el Españoleto | siglo-oro-arte | Pintor nacido en Játiva que trabajó en Nápoles (1591-1652). Tenebrismo y piel vieja pintada sin adornar: *El martirio de san Felipe*, *El patizambo*.
 La Roldana | siglo-oro-arte | Luisa Roldán (1652-1706), escultora sevillana. Barros y tallas llenos de vida. Fue escultora de cámara de Carlos II.
-Ribera | siglo-oro-arte | Pintor valenciano que trabajó en Nápoles (1591-1652). Tenebrismo y piel vieja pintada sin adornar: *El martirio de san Felipe*.
 Martínez Montañés | siglo-oro-arte | Escultor de la escuela sevillana (1568-1649). Imágenes religiosas de madera, serenas y elegantes.
 Murillo | siglo-oro-arte | Pintor sevillano (1617-1682). Inmaculadas amables y niños de la calle: *Niños comiendo uvas y melón*.
 Zurbarán | siglo-oro-arte | Pintor extremeño (1598-1664). Monjes, telas blancas y silencio, con luz fuerte sobre fondo oscuro.
@@ -2782,11 +2794,12 @@ barroco español | siglo-oro-arte | El siglo XVII, el Siglo de Oro de la pintura
 Gregorio Fernández | siglo-oro-arte | Escultor barroco con taller en Valladolid (1576-1636). Cristos y vírgenes en madera pintada, con heridas y lágrimas, para las procesiones de Castilla.
 Luisa Roldán | siglo-oro-arte | La Roldana (1652-1706), escultora sevillana del Barroco. Barro y madera llenos de ternura. Fue escultora de cámara de Carlos II y Felipe V.
 Alonso Cano | siglo-oro-arte | Artista granadino (1601-1667): pintor, escultor y arquitecto. Vírgenes serenas de madera y la fachada de la catedral de Granada.
-Churriguera; churrigueresco; Fernando Casas Novoa | arquitectura-barroca | **Churriguera** y su familia: retablos y fachadas repletos, lo **churrigueresco**. **Casas Novoa**: la fachada del Obradoiro, en Santiago. El **Palacio Real** de Madrid, de Juvara y Sachetti, viene ya de Italia.
+Churriguera; churrigueresco | arquitectura-barroca | José Benito de Churriguera (1665-1725) y su familia hacen retablos y fachadas repletos de adorno, con columnas que se retuercen. De ahí, lo **churrigueresco**. El retablo de San Esteban, en Salamanca.
+Fernando Casas Novoa; Casas Novoa | arquitectura-barroca | Arquitecto gallego, muerto hacia 1750. La fachada del **Obradoiro** de la catedral de Santiago.
 Palacio Real de Madrid; Juvara; Sachetti | arquitectura-barroca | El que se levantó desde 1738 en el sitio del viejo Alcázar, que se había quemado en 1734. Lo pensó **Juvara** y lo hizo **Sachetti**, al gusto italiano y francés de los Borbones.
 Pedro de Ribera | arquitectura-barroca | Arquitecto del barroco madrileño del siglo XVIII. Fachadas lisas con una portada que lo concentra todo, como un retablo de piedra: el **Hospicio**, hoy Museo de Historia de Madrid. Suyo es también el puente de Toledo.
 Obradoiro | arquitectura-barroca | La fachada barroca de la catedral de Santiago, de **Fernando de Casas Novoa**, del siglo XVIII. Dos torres altísimas y mucho cristal para que entre la luz.
-El columpio; Jacques-Louis David; David; Juramento de los Horacios; La muerte de Marat | rococo-neoclasicismo | **Rococó**: lujo ligero, pastel y juegos, *El columpio* de **Fragonard**. **Neoclasicismo**: orden y virtud; **David**, *Juramento de los Horacios* y *La muerte de Marat*; **Canova**, mármol liso; **Villanueva**, el Prado.
+Jacques-Louis David; David | rococo-neoclasicismo | El gran pintor neoclásico francés (1748-1825). Dibujo limpio, luz fría y temas de deber: *El juramento de los Horacios*. Retrató la Revolución, *La muerte de Marat*, y después a Napoleón.
 Fragonard | rococo-neoclasicismo | Pintor rococó francés (1732-1806). *El columpio*: colores pastel, un jardín y un juego de enamorados.
 Villanueva | rococo-neoclasicismo | Arquitecto neoclásico (1739-1811), autor del edificio del **Museo del Prado**, que nació para las ciencias.
 Canova | rococo-neoclasicismo | El gran escultor neoclásico (1757-1822): mármol muy pulido, calma y mito. *Eros y Psique*.
@@ -2799,18 +2812,19 @@ Delacroix | siglo-xix | Pintor romántico francés (1798-1863). Color, movimient
 Constable | siglo-xix | Pintor inglés (1776-1837). El campo de su tierra, con el cielo y las nubes estudiados del natural: *El carro de heno*.
 Turner | siglo-xix | Pintor inglés (1775-1851). Luz, niebla y tormenta que casi borran las cosas: *Lluvia, vapor y velocidad*.
 romanticismo en pintura; pintura romántica | siglo-xix | Sentimiento, naturaleza violenta y libertad, con color suelto y diagonales. *La balsa de la Medusa*, de Géricault; *La Libertad guiando al pueblo*, de Delacroix; en Alemania, Friedrich; en Inglaterra, Turner.
-realismo en pintura; El entierro de Ornans; Las espigadoras; Manet; Olympia; Almuerzo sobre la hierba | realismo-manet | **Realismo**: gente corriente a tamaño de reyes. **Courbet**: *Entierro en Ornans*. **Millet**: *Las espigadoras*. **Daumier**: sátira. **Manet**: color plano y escándalo, *Almuerzo sobre la hierba* y *Olympia*; abre la puerta al impresionismo.
+realismo en pintura | realismo-manet | Gente corriente pintada a tamaño de reyes, desde 1848. **Courbet**: *Entierro en Ornans*. **Millet**: *Las espigadoras*. **Daumier**: sátira.
+Manet; Édouard Manet | realismo-manet | Pintor francés (1832-1883), el puente entre el Realismo y el Impresionismo. Color plano, luz de frente y escándalo: *Almuerzo sobre la hierba* y *Olympia*.
 Millet | realismo-manet | Pintor realista francés (1814-1875). El trabajo del campo: *Las espigadoras*, *El ángelus*.
 Courbet | realismo-manet | Pintor realista francés (1819-1877). Gente corriente a tamaño de reyes: *Entierro en Ornans*, *Los picapedreros*.
 Daumier | realismo-manet | Realista francés (1808-1879). Dibujó en los periódicos a políticos y jueces en caricatura, y pintó a la gente pobre: *El vagón de tercera*.
-Impresión, sol naciente; Baile en el Moulin de la Galette; pintores impresionistas | impresionismo | **Monet**: series de una misma cosa con otra luz; *Impresión, sol naciente*. **Renoir**: gente y sol entre hojas. **Degas**: bailarinas y encuadres de foto. **Morisot** y **Cassatt**: la vida en casa. **Sorolla**: la playa de Valencia.
+pintores impresionistas | impresionismo | **Monet**: series de una misma cosa con otra luz; *Impresión, sol naciente*. **Renoir**: gente y sol entre hojas. **Degas**: bailarinas y encuadres de foto. **Morisot** y **Cassatt**: la vida en casa. **Sorolla**: la playa de Valencia.
 Sorolla | impresionismo | Pintor valenciano (1863-1923) de la luz del Mediterráneo: *Paseo a orillas del mar*, *Niños en la playa*.
 Monet | impresionismo | Impresionista francés (1840-1926). Pintaba una misma cosa con luz distinta: la catedral de Ruan, los nenúfares. *Impresión, sol naciente* dio nombre al grupo.
 Mary Cassatt | impresionismo | Impresionista estadounidense (1844-1926) que vivió en París. Madres con niños y vida en casa.
 Degas | impresionismo | Impresionista (1834-1917). Bailarinas y carreras, con encuadres cortados como en una foto: *La clase de danza*.
 Renoir | impresionismo | Impresionista (1841-1919). Gente que lo pasa bien, con el sol entre las hojas: *Baile en el Moulin de la Galette*.
 Berthe Morisot | impresionismo | Pintora francesa (1841-1895), del grupo impresionista desde el principio. Interiores, mujeres y niños con pincelada muy suelta. *La cuna*.
-posimpresionistas; La noche estrellada; Los jugadores de cartas | posimpresionismo | **Cézanne**: todo es cilindro, esfera y cono; abre el cubismo. **Van Gogh**: trazo y emoción. **Gauguin**: color plano, Tahití. **Seurat**: puntos de color. **Toulouse-Lautrec**: carteles y noche de París.
+posimpresionistas | posimpresionismo | **Cézanne**: todo es cilindro, esfera y cono; abre el cubismo. **Van Gogh**: trazo y emoción. **Gauguin**: color plano, Tahití. **Seurat**: puntos de color. **Toulouse-Lautrec**: carteles y noche de París.
 Cézanne | posimpresionismo | Postimpresionista francés (1839-1906). Lee la naturaleza en cilindros, esferas y conos y abre el camino al cubismo: *Los jugadores de cartas*.
 Toulouse-Lautrec | posimpresionismo | Pintor y cartelista (1864-1901) de la noche de París: *Moulin Rouge*. Colores planos y siluetas.
 Seurat | posimpresionismo | Creador del **puntillismo** (1859-1891): puntos de color puro que el ojo mezcla de lejos. *Una tarde de domingo en la Grande Jatte*.
@@ -2818,7 +2832,11 @@ Van Gogh | posimpresionismo | Postimpresionista holandés (1853-1890). Pincelada
 Gauguin | posimpresionismo | Postimpresionista (1848-1903). Color plano y contornos marcados. Se fue a Tahití: *¿De dónde venimos? ¿Quiénes somos? ¿Adónde vamos?*.
 Rodin; Auguste Rodin; El pensador; El beso; Los burgueses de Calais | escultura-xix | Escultor francés (1840-1917). Superficies sin alisar donde juega la luz y figuras que salen del bloque: *El pensador*, *El beso*, *Los burgueses de Calais*.
 Camille Claudel | escultura-xix | Escultora francesa (1864-1943), discípula y compañera de Rodin: *La edad madura*, *El vals*. Su familia la encerró en un psiquiátrico los últimos treinta años.
-Eiffel; torre Eiffel; Crystal Palace; arquitectura del hierro; escuela de Chicago; Louis Sullivan; rascacielos | hierro | Hierro, vidrio y piezas hechas en fábrica. **Crystal Palace** (Paxton, 1851), **torre Eiffel** (1889). En la **escuela de Chicago**, tras el incendio de 1871, estructura de acero y ascensor: nacen los rascacielos; **Sullivan**.
+arquitectura del hierro | hierro | La del siglo XIX con piezas de hierro y vidrio hechas en fábrica: estaciones, mercados, pabellones. **Crystal Palace** (Paxton, 1851) y **torre Eiffel** (1889).
+Eiffel; Gustave Eiffel; torre Eiffel | hierro | Gustave Eiffel (1832-1923), ingeniero francés. La torre de 1889, de 300 metros, era para la Exposición Universal de París y se iba a desmontar.
+Crystal Palace | hierro | El pabellón de Joseph Paxton para la Exposición de Londres de 1851: hierro y vidrio prefabricados, montados en unos meses.
+escuela de Chicago; rascacielos | hierro | Tras el incendio de 1871 hay que reconstruir Chicago, y el suelo es caro: estructura de acero, ascensor y ventanas anchas. Nacen los **rascacielos**.
+Louis Sullivan | hierro | Arquitecto de la escuela de Chicago (1856-1924): «la forma sigue a la función». Maestro de Wright.
 Klimt; Gustav Klimt; El beso de Klimt | gaudi | Pintor austriaco (1862-1918), al frente de la **Secesión** de Viena. Figuras envueltas en dibujos planos y pan de oro: *El beso* (1908).
 Secesión de Viena | gaudi | Grupo de artistas que en 1897 rompe con la academia, con **Klimt** al frente. Es el modernismo austriaco: oro, geometría y todas las artes unidas.
 Víctor Horta | gaudi | Arquitecto belga (1861-1947), pionero del *Art Nouveau*. En la casa Tassel de Bruselas (1893) el hierro se ve y se curva como una planta.
@@ -3005,7 +3023,8 @@ criptografía | ciberseguridad | La técnica de cifrar mensajes para que solo lo
 sesgo algorítmico; sesgo de datos | datos-sesgos | Cuando un programa trata peor a un grupo porque los datos con los que aprendió ya estaban desequilibrados.
 tensión de línea; tensión de fase | impedancia-potencia | Tres corrientes alternas iguales, desfasadas 120°. **De fase**: entre un cable y el neutro, 230 V. **De línea**: entre dos cables, 400 V. La de línea es la de fase por $\sqrt3$.
 corriente trifásica; red trifásica; sistema trifásico; trifásica | impedancia-potencia | Tres corrientes alternas iguales, separadas un tercio de vuelta (120°). Lleva más potencia con menos cable y mueve bien los motores.
-tipos de apoyos; reacciones | reacciones | **Apoyo simple**: una reacción vertical. **Articulado**: vertical y horizontal. **Empotrado**: las dos y un momento. Se hallan con $\sum F_x=0$, $\sum F_y=0$ y $\sum M=0$.
+tipos de apoyos | reacciones | **Apoyo simple**: una reacción vertical. **Articulado**: vertical y horizontal. **Empotrado**: las dos y un momento.
+reacciones | reacciones | Las fuerzas con que los apoyos sujetan una viga para que no se mueva. Se hallan con $\sum F_x=0$, $\sum F_y=0$ y $\sum M=0$.
 carga distribuida | reacciones | La que se reparte a lo largo de la viga, como su propio peso. Se mide en newtons por metro. Para el equilibrio, vale como una sola fuerza: si el reparto es igual en todo el tramo, en su centro.
 carga puntual | reacciones | La que actúa en un punto de la viga. Se mide en newtons.
 viga | reacciones | Barra, casi siempre horizontal, que soporta cargas y trabaja a flexión.
@@ -3258,13 +3277,19 @@ tema en -i | tercera-latina | Nombres de la tercera con el genitivo plural en *-
 tema en consonante | tercera-latina | Nombres de la tercera declinación con el genitivo plural en *-um*. Casi todos tienen distinto número de sílabas en nominativo y genitivo: *rex, regis, regum*.
 adjetivos de la primera clase; adjetivos de la segunda clase; adjetivo latino | adjetivos-latinos | **Primera clase**: *bonus, bona, bonum*; masculino y neutro por la segunda declinación, femenino por la primera. **Segunda clase**: por la tercera, *fortis, forte*, casi siempre con ablativo en *-i*.
 comparativo; superlativo; comparativo latino; superlativo latino; grados del adjetivo en latín | adjetivos-latinos | **Comparativo**: *-ior, -ius*, «más… que»; el segundo término va con *quam* o en ablativo. **Superlativo**: *-issimus*, «el más» o «muy»; los acabados en -er, *-errimus*.
-pronombre relativo latino; qui quae quod; pronombre demostrativo latino; is ea id; ille illa illud; hic haec hoc | adjetivos-latinos | ***Hic***: este, cerca de mí. ***Iste***: ese, a veces con desprecio. ***Ille***: aquel. ***Is***: él, ese. ***Ipse***: él mismo. ***Idem***: el mismo. ***Qui, quae, quod***: que, el cual.
+pronombre relativo latino; qui quae quod | adjetivos-latinos | *Qui, quae, quod*: que, el cual. Concuerda en género y número con su antecedente; el caso lo pone su propia oración: *puella **quam** vides*, «la niña que ves».
+pronombre demostrativo latino | adjetivos-latinos | ***Hic***: este, cerca de mí. ***Iste***: ese, a veces con desprecio. ***Ille***: aquel. ***Is***: él, ese. ***Ipse***: él mismo. ***Idem***: el mismo.
+is ea id | adjetivos-latinos | «Él», «ese»: el que más sale, porque sirve de pronombre de tercera persona. Genitivo *eius*, dativo *ei*: *liber eius*, «su libro».
+ille illa illud | adjetivos-latinos | «Aquel», lejos de los dos. Genitivo *illius*, dativo *illi*. De él salen «el» y «él».
+hic haec hoc | adjetivos-latinos | «Este», cerca de quien habla. Genitivo *huius*, dativo *huic*. Suelto, sin nombre, *haec* suele ser «estas cosas».
 iste | adjetivos-latinos | Demostrativo de segunda persona, «ese». A veces, con desprecio.
 idem | adjetivos-latinos | *Idem, eadem, idem*: «el mismo», el de antes: *eodem die*, el mismo día.
 ipse | adjetivos-latinos | *Ipse, ipsa, ipsum*: «él mismo, en persona». Da énfasis: *Caesar ipse venit*, vino César en persona. De él sale «ese».
 tema de presente; tema de perfecto; enunciado de un verbo; enunciado del verbo; verbo sum | temas-latinos | Enunciado: *amo, amas, amare, amavi, amatum*. Del **presente** (*ama-*) salen presente, imperfecto y futuro. Del **perfecto** (*amav-*), los perfectos. Del **supino** (*amat-*), el participio de perfecto, *amatus*, y el de futuro, *amaturus*. *Sum, es, esse, fui*, ser o estar.
 formas nominales; formas no personales del verbo latino | temas-latinos | Las del verbo que no llevan persona: **infinitivo** (*amare*), **participio** (*amans, amatus, amaturus*), **gerundio** (*amandi*), **gerundivo** (*amandus*) y **supino** (*amatum*). Hacen de nombre o de adjetivo.
-participio de presente; participio latino; participio concertado | infinitivo-participio | **De presente**, activo: *amans, amantis*, «que ama». **De perfecto**, pasivo: *amatus*, «amado». **De futuro**, activo: *amaturus*, «que va a amar». Concuerda con su nombre y se traduce con «que» o «cuando».
+participio de presente | infinitivo-participio | Activo: *amans, amantis*, «que ama» o «amando». Se declina por la 3.ª.
+participio latino | infinitivo-participio | Un adjetivo sacado de un verbo. **De presente**, activo: *amans*, «que ama». **De perfecto**, pasivo: *amatus*, «amado». **De futuro**, activo: *amaturus*, «que va a amar».
+participio concertado | infinitivo-participio | El que concuerda en caso, género y número con un nombre que ya hace algo en la frase: *Caesar, **victus**, fugit*, «César, vencido, huye». Se traduce con «que», «cuando» o un participio. Si nombre y participio van sueltos en ablativo, es **ablativo absoluto**.
 participio de perfecto | infinitivo-participio | *Amatus, -a, -um*, «amado»: pasivo y de algo ya hecho. Se declina como *bonus* y concuerda con un nombre: *urbs capta*, «la ciudad tomada».
 valores de ut; ut; ut final; ut consecutivo | nexos-latinos | Con **indicativo**: «como», «cuando». Con **subjuntivo**: «para que» (final, se niega con *ne*), «de modo que» (consecutiva, se niega con *ut non* y suele llevar *tam, ita, tantus*) o «que», tras verbos de pedir.
 subordinada consecutiva latina | nexos-latinos | *Ut* con subjuntivo tras *tam*, *ita*, *tantus*: dice la consecuencia. *Tam fortis est ut vincat*, «es tan fuerte que vence».
@@ -3296,7 +3321,8 @@ atrio; impluvio; casa romana; partes de la casa romana | edificios-romanos | **D
 peristilo | edificios-romanos | Patio con jardín rodeado de columnas, al fondo de la casa romana. Viene de Grecia.
 tablino | edificios-romanos | El despacho del dueño de la casa romana, entre el atrio y el peristilo, donde recibía y guardaba los documentos.
 triclinio | edificios-romanos | El comedor de la casa romana, con tres lechos en los que se cenaba recostado.
-paterfamilias; nombre romano | sociedad-romana | ***Paterfamilias***: manda sobre toda la casa. **Matrimonio** *cum manu*: la mujer pasa a la familia del marido; *sine manu*, no. ***Tria nomina***: *praenomen*, *nomen* y *cognomen*, como Gayo Julio César.
+paterfamilias | sociedad-romana | El varón de más edad: manda sobre toda la casa, esposa, hijos y esclavos. Su poder se llama ***patria potestas***.
+nombre romano | sociedad-romana | Tres partes, los ***tria nomina***: *praenomen*, el de pila; *nomen*, el de la familia o *gens*; y *cognomen*, el de la rama: Gayo Julio César. Las mujeres llevaban el de la *gens*: Julia.
 matrimonio romano | sociedad-romana | Unía a dos familias. *Cum manu*: la mujer pasa al poder del marido. *Sine manu*: sigue en el de su padre. Existía el divorcio.
 educación romana | sociedad-romana | Hasta los 11 años, leer, escribir y contar con el *litterator*; después, literatura con el *grammaticus*; al final, oratoria con el *rhetor*. Solo seguían quienes podían pagar.
 sacerdote romano; vestal; vestales; pontífice máximo; pontífice | sociedad-romana | **Pontífice máximo**: el jefe de la religión. **Vestales**: seis mujeres que cuidan el fuego de Vesta. **Augures**: leen el vuelo de las aves. **Arúspices**: las entrañas de los animales.
@@ -3432,7 +3458,10 @@ filósofos griegos | legado-griego | **Sócrates** preguntaba y no escribió nad
 Platón | legado-griego | Filósofo ateniense (427-347 a. C.), alumno de Sócrates. Escribió **diálogos** en los que habla su maestro, *Apología*, *Banquete*, *República*, y fundó la Academia.
 tragedia | teatro-griego | Teatro serio en verso, casi siempre sobre un mito que el público ya conocía. El héroe comete un error y cae. Los tres grandes: Esquilo, Sófocles y Eurípides.
 comedia | comedia-griega | Teatro para reír, con final feliz y gente corriente. La antigua, la de Aristófanes, se burla de políticos reales; la nueva, la de Menandro, cuenta líos de familia.
-acento agudo; acento grave; iota suscrita; espíritus y acentos | alfabeto-declinaciones | **Agudo** (ά): en una de las tres últimas sílabas. **Grave** (ὰ): el agudo de la última, si sigue otra palabra. **Circunflejo** (ᾶ): sobre vocal larga. **Iota suscrita** (ᾳ): la que va debajo; no suena.
+acento agudo | alfabeto-declinaciones | El que sube, como en ά: puede ir en una de las tres últimas sílabas.
+acento grave | alfabeto-declinaciones | El que baja, como en ὰ: el agudo de la última sílaba se vuelve grave si sigue otra palabra.
+iota suscrita | alfabeto-declinaciones | La que se escribe debajo de una vocal larga: ᾳ, ῃ, ῳ. No suena, y suele señalar el **dativo** singular.
+espíritus y acentos | alfabeto-declinaciones | **Espíritus**, sobre la vocal inicial: suave (᾿), no suena; áspero (῾), como una h aspirada. **Acentos**: agudo (ά), grave (ὰ) y circunflejo (ᾶ), este solo sobre vocal larga.
 acento circunflejo | alfabeto-declinaciones | El que lleva una vocal larga o un diptongo, ᾶ, en una de las dos últimas sílabas.
 declinación griega; declinaciones griegas; casos griegos; número dual; artículo griego; declinación | articulo-griego | Tres declinaciones y cinco casos: nominativo, vocativo, acusativo, genitivo y dativo. No hay ablativo: lo hacen el genitivo y el dativo. El **artículo**, ὁ, ἡ, τό, te dice género, número y caso.
 imperfecto griego; aumento; aumento silábico; futuro griego; presente griego | verbo-griego | **Imperfecto**: aumento, tema de presente y desinencias secundarias, ἔ-λυ-ον. **Aumento**: una ε delante, o la vocal alargada, solo en indicativo. **Futuro**: una σ entre el tema y la terminación, λύ-σ-ω.
@@ -3441,7 +3470,9 @@ aoristo segundo; aoristo sigmático; perfecto griego | perfecto-aoristos | **Aor
 subjuntivo griego | subordinadas-griegas | **Subjuntivo**: vocal larga, λύωμεν; exhortar, dudar, y con ἵνα, «para que». **Optativo**: con -οι-, λύοιμι; deseo, o con ἄν, posibilidad. En subordinadas puede sustituir al subjuntivo si el verbo principal es pasado.
 modos del verbo griego | subordinadas-griegas | Indicativo (hechos), subjuntivo (duda, exhortación), optativo (deseo, posibilidad) e imperativo (órdenes). Aparte, infinitivo y participio.
 imperativo griego | subordinadas-griegas | El modo de las órdenes: λῦε, «desata»; λύετε, «desatad».
-verbos contractos; verbos contractos griegos; verbos en mi; verbo eimi; verbo ser en griego | verbo-griego | **Contractos**: el tema acaba en α, ε u ο, que se junta con la terminación, τιμάω, τιμῶ. **En -μι**: sin vocal de unión, δίδωμι. **Ser**: εἰμί, εἶ, ἐστί(ν), ἐσμέν, ἐστέ, εἰσί(ν); imperfecto, ἦν.
+verbos contractos; verbos contractos griegos | verbo-griego | Los de tema acabado en α, ε u ο, que se junta con la terminación: τιμάω, τιμῶ; ποιέω, ποιῶ; δηλόω, δηλῶ.
+verbos en mi | verbo-griego | Los que hacen el presente en -μι y ponen la terminación sin vocal de unión: δίδωμι, dar; τίθημι, poner; ἵστημι, colocar.
+verbo eimi; verbo ser en griego | verbo-griego | εἰμί, εἶ, ἐστί(ν), ἐσμέν, ἐστέ, εἰσί(ν). Imperfecto, ἦν; infinitivo, εἶναι; participio, ὤν, οὖσα, ὄν. Con dativo es «tener».
 verbos en -μι | verbo-griego | Los que añaden la terminación al tema sin vocal de unión: δίδωμι, «doy»; τίθημι, «pongo».
 oración completiva griega; completivas; oración de infinitivo griega | subordinadas-griegas | «Que…». Dos formas: con **ὅτι** o ὡς y verbo conjugado, o con **infinitivo** y su sujeto en acusativo. Tras verbos de percibir, también con participio.
 ὅτι | subordinadas-griegas | Detrás de un verbo de decir o saber, «que»: λέγει ὅτι νικᾷ, «dice que vence». En otros sitios, «porque».
@@ -3716,7 +3747,9 @@ derivada implícita; derivación implícita | derivadas | Derivar una ecuación 
 interés compuesto | limites | El interés que se gana cada año se suma al capital y también da interés: $C_f=C\,(1+i)^t$. 1000 € al 5 % durante dos años dan 1102,50 €.
 valor absoluto | funciones | La distancia de un número al cero: $|{-3}|=3$. En una función, $|f(x)|$ es $f(x)$ donde es positiva y $-f(x)$ donde es negativa: lo de debajo del eje se dobla hacia arriba.
 función logarítmica | limites | La inversa de la exponencial: $\log_a x=y$ si $a^y=x$. Solo existe para $x>0$ y pasa por $(1,0)$.
-factorial; combinatoria; número combinatorio | binomial | **Factorial**: $n!=n\cdot(n-1)\cdots1$. **Combinaciones**, sin orden: $\dbinom nk=\dfrac{n!}{k!(n-k)!}$. **Permutaciones**, ordenar todos: $n!$. **Variaciones**, con orden: $\dfrac{n!}{(n-k)!}$.
+factorial | binomial | El producto de un número por todos los anteriores hasta 1: $n!=n\cdot(n-1)\cdots1$. $4!=24$ y $0!=1$.
+combinatoria | binomial | Contar de cuántas maneras. **Combinaciones**, sin orden: $\dbinom nk$. **Variaciones**, con orden: $\dfrac{n!}{(n-k)!}$. **Permutaciones**, ordenar todos: $n!$.
+número combinatorio | binomial | $\dbinom nk=\dfrac{n!}{k!(n-k)!}$: de cuántas maneras se eligen $k$ cosas de $n$ sin que importe el orden. $\dbinom42=6$. En la binomial cuenta los repartos de los aciertos.
 permutaciones | binomial | Las maneras de ordenar $n$ cosas distintas: $n!$.
 combinaciones | binomial | De cuántas formas se eligen $k$ cosas de $n$ cuando el **orden da igual**: $\dbinom nk=\dfrac{n!}{k!\,(n-k)!}$. Un equipo de 3 entre 8 personas: 56.
 variaciones | binomial | De cuántas formas se eligen $k$ cosas de $n$ cuando el **orden importa**: $\dfrac{n!}{(n-k)!}$. Un podio de 3 entre 8 corredores: 336.

@@ -2701,6 +2701,13 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# que decian los sofistas; que defendian los sofistas; que ensenaban los sofistas; quienes eran los sofistas; que pensaban los sofistas; que hacian los sofistas; por que socrates criticaba a los sofistas | socrates
+Maestros que iban de ciudad en ciudad y **cobraban** por enseñar a hablar en público, muy útil en la democracia ateniense.
+- **Protágoras**: «el hombre es la medida de todas las cosas». La verdad depende de quien mira: **relativismo**.
+- **Gorgias**: nada se puede conocer ni contar con seguridad: **escepticismo**.
+- Las leyes son **convenio** (*nómos*), no naturaleza (*phýsis*): cada ciudad pone las suyas.
+Sócrates les reprocha que busquen **convencer** y no la verdad.
+? Diferencia entre Sócrates y los sofistas
 # argumento de la republica; de que va la republica; de que trata la republica; argumento de la republica de platon; de que va la republica de platon; resumen de la republica de platon | platon
 Qué es la **justicia**. Platón la busca primero en grande, en una ciudad: gobernantes sabios, guardianes valientes y productores moderados, cada cual en lo suyo. Lo mismo vale para el alma. Dentro va el **mito de la caverna**, y la idea de que tienen que gobernar los filósofos.
 # argumento de fedon; de que va fedon; resumen de fedon | platon
@@ -4914,6 +4921,48 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# por que necesitamos respirar; para que respiramos; por que respiramos; para que sirve el oxigeno que respiramos; que hace el oxigeno en el cuerpo; por que nos morimos sin oxigeno | respiracion
+Porque el **oxígeno es el último en coger los electrones** en la cadena respiratoria, dentro de la mitocondria. Sin él, la cadena se atasca y casi no sale ATP: de unos 30 por glucosa se pasa a 2, los de la fermentación. El cerebro aguanta así muy pocos minutos.
+Los electrones y el oxígeno dan **agua**. El $\mathrm{CO_2}$ que sueltas viene de la comida, no del oxígeno.
+? Cuántos ATP da la glucosa
+# que pasa si no comemos proteinas; para que sirven las proteinas que comemos; por que hay que comer proteinas; aminoacidos esenciales; que son los aminoacidos esenciales; que aminoacidos son esenciales | biomoleculas proteinas
+Que faltan piezas. Al digerir una proteína salen **aminoácidos**, y con ellos la célula fabrica las suyas: músculo, enzimas, anticuerpos, hemoglobina.
+Hay veinte, y **nueve** no los sabemos fabricar: son los **esenciales** y hay que comerlos. Las legumbres con cereal, como lentejas con arroz, los traen todos.
+Si faltan mucho tiempo, el cuerpo gasta sus músculos y se queda sin defensas.
+# por que engordamos; por que se engorda; por que el azucar engorda; por que los dulces engordan; como se convierte el azucar en grasa; por que el cuerpo guarda grasa; por que guardamos energia en forma de grasa | metabolismo biomoleculas
+Si entra más energía de la que gastas, se **guarda**. Primero como **glucógeno**, en el hígado y los músculos, donde cabe poco. Lo demás, como **grasa**.
+Con el azúcar pasa así: la glucosa da **acetil-CoA** y, si sobra, la célula la usa para fabricar **ácidos grasos**.
+Se guarda grasa porque rinde más: 9 kcal por gramo contra 4 del azúcar, y sin agua alrededor, así que pesa menos.
+# que pasa si bebemos agua de mar; por que no se puede beber agua de mar; por que no podemos beber agua de mar; por que el agua de mar deshidrata; que pasa si bebes agua salada | membrana biomoleculas
+Que te **deshidratas**. El agua de mar lleva unos 35 g de sal por litro, más que tu sangre, y es **hipertónica**. Por ósmosis, el agua sale de las células hacia donde hay más sal.
+Y para echar esa sal en la orina, el riñón gasta más agua de la que has bebido.
+? Qué es la ósmosis
+# por que se hacen agujetas; que son las agujetas; por que tenemos agujetas; las agujetas son acido lactico; agujetas y acido lactico; que es el acido lactico; para que sirve el acido lactico | respiracion
+Son **microrroturas** en las fibras del músculo, y la inflamación que las repara. Salen un día o dos después de un ejercicio al que no estás hecho.
+**No son cristales de ácido láctico**, aunque se diga mucho. El **lactato** sale de la fermentación cuando falta oxígeno en un esfuerzo fuerte, pero en una hora ya se ha ido a la sangre y el hígado lo aprovecha.
+? Qué es la fermentación
+# que es el colesterol bueno y malo; colesterol bueno y malo; que es el colesterol; diferencia entre ldl y hdl; ldl y hdl; que es el ldl; que es el hdl; es malo el colesterol | biomoleculas membrana
+El colesterol es un **esteroide**, un lípido, y hace falta: da firmeza a la membrana de las células animales, y de él salen la vitamina D, las hormonas sexuales y las sales biliares.
+No se disuelve en la sangre y viaja dentro de **lipoproteínas**. Eso es lo «bueno» y lo «malo»:
+| | LDL, «malo» | HDL, «bueno» |
+| Hacia dónde lo lleva | Del hígado a las células | De vuelta al hígado |
+| Si hay mucho | Se pega a las arterias | Las limpia |
+# por que hay que vacunarse otra vez; para que sirve la dosis de recuerdo; por que hay varias dosis de una vacuna; que es la dosis de recuerdo; dosis de recuerdo; por que se ponen dos dosis de la vacuna; por que hay que ponerse otra dosis | vacunas inmunologia
+La primera vez que el cuerpo ve un antígeno responde **despacio y poco**. La segunda, los **linfocitos de memoria** lo reconocen y fabrican muchos más anticuerpos, mejores y más deprisa. La dosis de **recuerdo** provoca esa segunda respuesta.
+Con los años, la memoria de algunas vacunas baja, como la del tétanos, y se refresca. La de la gripe es distinta: hay que repetirla porque **cambia el virus**.
+? Por qué hay que ponerse la vacuna de la gripe cada año
+# por que los hijos se parecen a los padres; por que nos parecemos a nuestros padres; por que me parezco a mis padres; como se heredan los rasgos; que es la herencia; de quien heredamos los genes | herencia meiosis
+Porque la mitad de tus cromosomas viene de cada uno: **23 en el óvulo y 23 en el espermatozoide**. De cada gen tienes dos copias, dos **alelos**. Si uno manda, el **dominante**, es el que se nota; el recesivo solo se ve si están los dos.
+Te pareces, pero no eres una mezcla exacta: qué cromosoma de cada pareja te toca es azar, y además se cruzan en la meiosis.
+? Por qué los hermanos son distintos
+# como se sabe si es nino o nina; de que depende que sea nino o nina; quien decide el sexo de un bebe; que determina el sexo; determinacion del sexo; por que nacen la mitad ninos y la mitad ninas; cromosomas sexuales; que son los cromosomas sexuales | ligada-sexo
+Por los **cromosomas sexuales**: XX, mujer; XY, hombre. El óvulo siempre lleva una **X**. El espermatozoide lleva **X o Y**, y es él quien decide.
+Como la meiosis reparte mitad y mitad, la probabilidad es de **1/2** en cada embarazo, da igual lo que haya salido antes.
+En el embarazo se ve en la ecografía o en trozos de ADN del feto que pasan a la sangre de la madre.
+# por que se arrugan los dedos en el agua; por que se arrugan los dedos al banarse; por que se arrugan las manos en el agua; es osmosis que se arruguen los dedos | membrana
+No es ósmosis, aunque lo parezca: si se corta el **nervio** del dedo, no se arruga. Los nervios cierran los vasos sanguíneos de la yema, baja su volumen y la piel se pliega. Seguramente ayuda a agarrar cosas mojadas.
+Un ejemplo de ósmosis de verdad: una pasa que se hincha en agua.
+? Ejemplos de ósmosis
 # por que somos distintos a nuestros hermanos; por que los hermanos son distintos; por que los hermanos no son iguales; por que no soy igual que mi hermano; por que los hermanos se parecen pero no son iguales | meiosis herencia
 Porque cada óvulo y cada espermatozoide llevan **una mezcla distinta** de los genes de tus padres.
 - **Sobrecruzamiento**: en la profase I, los cromosomas de cada pareja se intercambian trozos.
@@ -5066,7 +5115,7 @@ Depende de qué parte:
 | Cigoto | 23 + 23 = **46** |
 La **meiosis** los reduce a la mitad para que al juntarse vuelvan a ser 46. El óvulo lleva siempre un X; el espermatozoide, un X o un Y.
 ? Diferencia entre mitosis y meiosis ; Qué es un cariotipo
-# de que esta hecha la membrana; de que esta hecha la membrana plasmatica; de que esta formada la membrana; composicion de la membrana; composicion de la membrana plasmatica; componentes de la membrana; estructura de la membrana plasmatica | membrana
+# de que esta hecha la membrana; de que esta hecha la membrana plasmatica; de que esta formada la membrana; composicion de la membrana; composicion de la membrana plasmatica; componentes de la membrana | membrana
 - **Fosfolípidos**, en doble capa: las cabezas, que quieren agua, hacia fuera; las colas, hacia dentro.
 - **Proteínas**: unas la cruzan enteras y hacen de puerta, bomba o receptor; otras van pegadas a un lado.
 - **Colesterol**, en las células animales: ni muy fluida ni muy rígida.
@@ -6733,7 +6782,7 @@ Al **jefe** se le obedece por su cargo. Al **líder** se le sigue porque convenc
 | **Autoritario** | Uno solo | En urgencias | Desanima; nadie propone |
 | **Democrático** | Pregunta y decide con el equipo | Casi siempre | Es más lento |
 | ***Laissez-faire*** | El equipo, él apenas interviene | Con gente experta | Puede faltar rumbo |
-# que es la teoria x y la teoria y; teoria x y teoria y; teoria x y; teoria x e y de mcgregor; mcgregor; teoria de mcgregor; teoria x; teoria y | motivacion
+# que es la teoria x y la teoria y; teoria x y teoria y; teoria x y; teoria x e y de mcgregor; mcgregor; teoria de mcgregor; teoria x | motivacion
 Son de **Douglas McGregor** (1960): dos maneras de ver a quien trabaja.
 | | Teoría X | Teoría Y |
 | La gente | Es vaga y evita el trabajo | Trabaja a gusto si le importa lo que hace |
@@ -7308,6 +7357,16 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# como se si es dativo o ablativo; diferencia entre dativo y ablativo; dativo o ablativo; como distinguir dativo y ablativo; como distinguir el dativo del ablativo; dativo y ablativo iguales | declinaciones analisis-latin
+En plural son **siempre iguales**, y en singular también en la 2.ª: *domino*. Decide el resto de la frase:
+- Lleva **preposición** (*in, cum, a, de, ex, sine, pro*): **ablativo**. El dativo no la lleva nunca.
+- Es una **persona** y hay un verbo de dar, decir o mandar: **dativo**, «a» o «para».
+- Es una **cosa** y dice con qué, cómo, cuándo o dónde: **ablativo**.
+- Hay un verbo en **pasiva**: *a* o *ab* y ablativo es quien lo hace.
+|  | Dativo | Ablativo |
+| *Puellis rosas dat* | «Da rosas **a las niñas**» | |
+| *Gladiis pugnant* | | «Luchan **con espadas**» |
+? Cómo se traduce un ablativo absoluto
 # argumento de bucolicas; de que va bucolicas; resumen de bucolicas | literatura-latina
 Diez poemas de **pastores** que cantan y compiten en un campo ideal, la **Arcadia**. Por debajo se oye la guerra civil: a algunos les han quitado las tierras. La cuarta anuncia un niño que traerá una edad de oro, y en la Edad Media se leyó como una profecía de Cristo.
 # argumento de arte de amar; de que va arte de amar; resumen de arte de amar; argumento de el arte de amar; de que va el arte de amar; resumen de el arte de amar | lirica-latina
@@ -7720,7 +7779,7 @@ Con **καλός, καλή, καλόν**, «hermoso»: el masculino y el neutro 
 | Genitivo | καλῶν | καλῶν | καλῶν |
 | Dativo | καλοῖς | καλαῖς | καλοῖς |
 Igual va ἀγαθός, «bueno». Si la raíz acaba en ε, ι o ρ, el femenino lleva ᾱ: δίκαιος, δικαία, δίκαιον.
-# declina houtos; declina outos; demostrativos griegos; pronombres griegos; pronombres en griego; pronombres demostrativos en griego; este en griego | articulo-griego
+# declina houtos; declina outos; demostrativos griegos; pronombres griegos; pronombres en griego; pronombres demostrativos en griego | articulo-griego
 **οὗτος, αὕτη, τοῦτο**, «este, ese». Lleva τ- donde la lleva el artículo.
 | Singular | Masc. | Fem. | Neutro |
 | Nominativo | οὗτος | αὕτη | τοῦτο |
@@ -7949,6 +8008,30 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# diferencia entre in on y at; in on at; in on y at; cuando se usa in on o at; cuando se usa in on y at; preposiciones de tiempo en ingles; preposiciones de lugar en ingles; in on at tiempo; in on at lugar; cuando se pone in y cuando on | confusing-words rephrasing
+De lo grande a lo exacto: **in**, **on**, **at**.
+| | Tiempo | Lugar |
+| in | Meses, años, estaciones: *in May, in 2027, in summer, in the morning* | Dentro: *in Madrid, in the room* |
+| on | Días y fechas: *on Monday, on 3rd June* | Encima o pegado: *on the table, on the wall* |
+| at | Horas: *at six, at night, at the weekend* | Un punto: *at the door, at school, at home* |
+Sin preposición: *next week, last year, this morning, tomorrow*.
+# como se pasa a pasiva; como pasar a pasiva; como se pasa una frase a pasiva; como paso una frase a pasiva en ingles; pasar a pasiva; pasos para la pasiva en ingles; como hacer la pasiva en ingles | passive-voice conditionals-passive
+*They built the house in 1900.*
+1. El **objeto** pasa a ser el sujeto: *The house…*
+2. Pon ***be*** en el **mismo tiempo** que tenía el verbo. *Built* es pasado: *was*.
+3. El verbo, en **participio**: *was built*.
+4. Quien lo hacía va con ***by***, solo si importa: *they, people* o *someone* se quitan.
+*The house was built in 1900.*
+Con un modal, *be* no cambia: *They must finish it* → *It must be finished*.
+? Pasiva en inglés
+# diferencia entre much y many; much y many; much many a lot of; cuando se usa much y cuando many; cuando se usa much o many; diferencia entre much many y a lot of; few y little; diferencia entre few y little; diferencia entre few y a few; diferencia entre little y a little | comparison-quantity
+¿Se puede contar uno a uno? *Many* y *few*. ¿No? *Much* y *little*.
+| | Contable, plural | Incontable |
+| Mucho | *many books* | *much time* |
+| Poco | *few books* | *little time* |
+| Algo, lo bastante | *a few books* | *a little time* |
+En frases afirmativas suena mejor ***a lot of***, que vale para las dos. *Much* y *many* van sobre todo en preguntas y negativas.
+*News, advice, information, money, homework* y *furniture* son **incontables**: *much advice*, nunca *many advices*.
 # frases hechas para el writing; expresiones para el writing; frases para el writing; expresiones para un essay; frases utiles para el writing; useful phrases; expresiones para opinar en ingles; dar la opinion en ingles | writing emails-letters
 | Para | Inglés |
 | Empezar | *Nowadays, more and more people…* ; *It is often said that…* |
@@ -8541,6 +8624,21 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# por que los impresionistas pintaban borroso; por que los cuadros impresionistas estan borrosos; por que los impresionistas pintaban con manchas; como pintaban los impresionistas; tecnica de los impresionistas; por que los impresionistas no dibujaban | impresionismo
+Porque no pintaban cosas, sino la **luz de un momento**, y la luz se va en minutos. Había que ir deprisa.
+- **Pincelada suelta y corta**, sin dibujar antes el contorno.
+- **Colores puros**, uno al lado del otro: de lejos, el ojo los mezcla.
+- **Sombras de color**, azules o violetas, casi sin negro.
+- **Al aire libre**, con pintura en tubos, que ya se vendía.
+De cerca ves manchas; a unos pasos, la escena.
+# que es una cupula de media naranja; cupula de media naranja; cupula semiesferica; que es una cupula; tipos de cupula; clases de cupula; cupula bulbosa; cupula rebajada | palabras-mirar
+Una bóveda **redonda**, como un arco que gira sobre sí mismo. La de **media naranja** es media esfera entera, como la del Panteón de Roma.
+- **Rebajada**: más plana que media esfera.
+- **Peraltada**: más alta.
+- **Bulbosa**: con forma de cebolla, como las de Moscú.
+- **De nervios o gallonada**: dividida en gajos.
+Para apoyarla en una planta cuadrada hacen falta **pechinas** o **trompas**.
+? Qué es una pechina
 # que mujeres artistas entran; artistas mujeres; pintoras; pintoras famosas; mujeres pintoras; lista de mujeres artistas; que mujeres artistas hay; escultoras | mujeres-arte escultoras-impresionistas mirada
 Las que salen en el temario:
 | Artista | Época | Obra |
@@ -10353,6 +10451,11 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# por que hay fosiles marinos en las montanas; por que hay conchas en las montanas; como llegaron los fosiles marinos a la montana; fosiles marinos en la montana; por que hay fosiles de mar en lo alto de una montana; por que hay fosiles marinos en el himalaya | bordes pliegues-fallas
+Porque esas rocas se formaron **en el fondo del mar**. Los sedimentos taparon conchas y corales y se hicieron caliza. Mucho después, dos placas chocaron, el mar se cerró y las capas se **plegaron y subieron**.
+Pasa en los Pirineos, los Alpes y hasta en la cima del Everest, que es caliza con restos de animales marinos.
+No subió el mar: subió la roca.
+? Cómo se forma una montaña
 # por que hay terremotos en murcia; por que hay terremotos en granada; por que hay terremotos en lorca; por que hay terremotos en el sur de espana; por que hay terremotos en el sureste de espana; por que hay terremotos en andalucia; terremoto de lorca | terremotos-volcanes
 Porque **África empuja contra la península**, unos milímetros al año. El choque levantó las Béticas y dejó fallas activas desde Cádiz hasta Alicante.
 - **Lorca, 2011**: se movió la falla de Alhama de Murcia. Fue de magnitud 5,1, poca, pero muy superficial y casi debajo de la ciudad: murieron nueve personas.
@@ -11911,6 +12014,20 @@ Toros de Guisando; Los toros de Guisando | cultura de los vetones | hacia los si
 Dolmen de Antequera; Dólmenes de Antequera; Dolmen de Menga | Neolítico | IV milenio a. C. | tumba colectiva; está en Antequera, Málaga | arte/primeras-civilizaciones | Losas enormes, algunas de más de cien toneladas ; Un corredor y una cámara, tapados por un montículo ; Una tumba para muchos: obra de una comunidad organizada
 Máscara de Tutankamón; La máscara de Tutankamón | Egipto, Imperio Nuevo | hacia 1323 a. C. | orfebrería; está en El Cairo | arte/egipto | Oro con lapislázuli y pasta de vidrio ; Cara joven e ideal: es un dios, no un retrato fiel ; El buitre y la cobra: el Alto y el Bajo Egipto ; Protegía la cabeza de la momia
 Templo de Abu Simbel; Abu Simbel | Egipto, Imperio Nuevo; Ramsés II | siglo XIII a. C. | templo excavado en la roca; está en el sur de Egipto | arte/egipto | Cuatro colosos del faraón, de unos veinte metros ; La reina y los hijos, pequeños: el tamaño dice quién importa ; Se cortó y se trasladó en los años 60 para salvarlo de una presa
+=samotracia | Niké de Samotracia; La Victoria de Samotracia; Victoria alada | El viento le pega la tela al cuerpo: paños mojados ; Las alas abiertas y el paso adelante: acaba de posarse en la proa de un barco ; Le faltan la cabeza y los brazos, y aun así se nota el movimiento ; Helenismo: teatro y emoción, lejos de la calma clásica
+=cuna | La cuna de Morisot | La hermana de la pintora mira dormir a su hija ; El velo, casi transparente, separa al bebé de quien mira ; Una diagonal une las dos caras y el brazo doblado ; Pincelada suelta y colores claros: se vio en la primera exposición impresionista, en 1874
+=malevich | Cuadrado negro sobre fondo blanco; El cuadrado negro | No representa nada: ni figura, ni paisaje, ni profundidad ; El cuadrado no es perfecto y se nota la mano ; En 1915 lo colgó en la esquina alta de la sala, donde en Rusia se ponían los iconos ; Suprematismo: la sensación pura, sin objetos
+=casa-batllo | La casa Batlló; Casa Batllo de Gaudí | No es un edificio nuevo: Gaudí reforma uno que ya estaba ; Columnas como huesos y balcones como antifaces ; Fachada de trozos de vidrio y cerámica: *trencadís* ; El tejado parece el lomo de un dragón: se suele ver ahí a san Jorge
+=prado | El Museo del Prado; Edificio Villanueva; El edificio del Prado | Una fachada larga y ordenada: dos cuerpos en las puntas y un pórtico en el centro ; Columnas toscanas en el pórtico y jónicas en la galería de arriba, con muy poco adorno ; Ladrillo y piedra, como manda Madrid ; Neoclasicismo: se pensó para las ciencias y abrió como museo en 1819
+=sagrada | La Sagrada Familia; Templo de la Sagrada Familia; Basílica de la Sagrada Familia | Dentro, columnas inclinadas que se abren como árboles: por eso no necesita arbotantes ; La fachada del Nacimiento, la única casi acabada en vida de Gaudí, está llena de plantas y animales ; Torres muy altas y huecas, con remates de mosaico ; La de la Pasión, de Subirachs, es otra cosa: figuras rectas y duras
+=apoxiomeno | El Apoxiómeno; Apoxiomenos; Atleta que se limpia | Un atleta se quita con un rascador el aceite y el polvo: un gesto corriente, no una victoria ; Un brazo sale hacia delante: hay que rodearlo para verlo entero ; Más esbelto que los de Policleto: ocho cabezas en vez de siete ; Es copia romana en mármol de un bronce de Lisipo
+=anunciacion | La Anunciación del Prado; Anunciación de Fra Angelico | El ángel y la Virgen, bajo un pórtico de arcos finos dibujado en perspectiva ; Un rayo de luz dorada cruza el cuadro hacia María ; A la izquierda, Adán y Eva salen del Paraíso: el pecado y quien lo repara, en la misma tabla ; Oro y detalle del Gótico, con el espacio nuevo del Quattrocento
+=descendimiento | El Descendimiento de la cruz de Van der Weyden; Descendimiento de Van der Weyden; El Descendimiento de Van der Weyden | María se desmaya y su cuerpo repite la curva del de Cristo ; Figuras apretadas en una caja dorada, casi como esculturas pintadas ; Lágrimas, telas y pieles de detalle flamenco, posible por el óleo ; Todo está puesto para emocionar, no para dar profundidad
+=paraiso | Las Puertas del Paraíso; Puerta del Paraíso; La Puerta del Paraíso | Diez paneles grandes y dorados, con escenas del Antiguo Testamento ; Relieve muy bajo al fondo y casi redondo delante: *schiacciato* y perspectiva para dar profundidad ; En cada panel caben varios momentos de la historia ; Entre los adornos, Ghiberti se retrata a sí mismo
+=columpio | El columpio de Fragonard; Los felices azares del columpio | La joven vuela en el centro, en rosa, y lanza el zapato ; Un hombre escondido entre las flores la mira; otro, mayor, mueve la cuerda ; Un jardín espeso, de verdes y luz suave ; Rococó: juego y placer para clientes ricos, justo lo que el Neoclasicismo rechazará
+=burgueses | Los burgueses de Calais de Rodin; Burgueses de Calais | Seis hombres van a entregarse para salvar a su ciudad, con la soga al cuello ; No hay héroe en el centro: cada uno lleva su miedo ; Manos y pies enormes, bronce lleno de huellas ; Rodin los quería casi a ras de suelo, entre la gente, sin pedestal alto
+=espigadoras | Espigadoras de Millet; Las espigadoras de Millet | Tres mujeres recogen lo que ha quedado después de la siega ; El horizonte pasa por encima de sus espaldas: están pegadas a la tierra ; La gran cosecha, en la luz del fondo, es de otros ; Realismo: gente pobre pintada con la dignidad de una escena de historia
+=libertad | La libertad guiando al pueblo de Delacroix; La Libertad de Delacroix; Libertad guiando al pueblo | Una mujer con la bandera francesa y un fusil: es la Libertad, no una persona ; Pirámide: los muertos, en la base; la bandera, en la punta ; Obreros, burgueses y un chico luchan juntos: París, julio de 1830 ; Color, humo y pincelada suelta: Romanticismo
 =noche-r | La ronda nocturna; Ronda de noche
 =karnak | Templo de Karnak; Karnak; El templo de Karnak
 El escriba sentado; Escriba sentado | Egipto, Imperio Antiguo | hacia 2500 a. C. | escultura en caliza pintada; está en el Louvre, París | arte/egipto | De frente y simétrico, como toda figura egipcia ; Ojos incrustados que parecen mirarte ; Pecho caído y barriga: a un funcionario se le retrata; a un faraón se le idealiza
@@ -12111,7 +12228,7 @@ Virgen Blanca de Toledo; La Virgen Blanca de Toledo; Virgen Blanca | gótico | s
 =florencia | Cúpula de Santa María de las Flores; Cúpula de Santa María del Fiore; La cúpula de Brunelleschi; Santa María de las Flores; Santa María del Fiore
 San Lorenzo de Florencia; Basílica de San Lorenzo; Iglesia de San Lorenzo; Basílica de San Lorenzo de Florencia | Filippo Brunelleschi | desde 1421 | iglesia; está en Florencia | arte/arquitectura-clave | Todo sale de una misma medida, el módulo ; Columnas corintias con un trozo de entablamento encima y arcos de medio punto ; Piedra gris sobre muro blanco: se ve el dibujo del espacio ; La pagan los Médici
 Palacio Rucellai; El palacio Rucellai | Leon Battista Alberti | hacia 1446-1451 | palacio; está en Florencia | arte/arquitectura-clave | Pilastras de tres órdenes, uno por piso, como en el Coliseo ; Almohadillado plano, que no rompe la cuadrícula ; La casa de un mercader con el lenguaje de Roma
-=tempietto | San Pietro in Montorio; Templete de Bramante; Tempietto de Bramante; El templete de San Pietro in Montorio
+=tempietto | San Pietro in Montorio; Templete de Bramante; Tempietto de Bramante; El templete de San Pietro in Montorio | Planta redonda, rodeada por dieciséis columnas toscanas ; Una cúpula semiesférica sobre un tambor: círculo sobre círculo ; Pequeño, casi sin adorno y con todo a medida ; Marca, según la tradición, el sitio donde crucificaron a san Pedro. Es el modelo de edificio del Cinquecento
 San Pedro del Vaticano; La basílica de San Pedro; Basílica de San Pedro; Basílica de San Pedro del Vaticano; Cúpula de San Pedro; Cúpula de San Pedro del Vaticano | Bramante, Miguel Ángel, Maderno y Bernini | 1506-1626 | iglesia; está en el Vaticano | arte/arquitectura-clave | Bramante la empieza con planta de cruz griega ; Miguel Ángel la simplifica y proyecta la cúpula ; Maderno alarga la nave y hace la fachada ; Bernini pone el baldaquino y la plaza
 Villa Capra; Villa Rotonda; La Villa Rotonda; La Rotonda de Palladio; Villa Capra o Villa Rotonda | Andrea Palladio | desde 1566 | villa; está cerca de Vicenza, Italia | arte/arquitectura-clave | Cuatro fachadas iguales, con pórtico de templo ; Una sala redonda con cúpula en el centro ; Simetría total: planta de templo para una casa ; La copiaron los neoclásicos ingleses y americanos
 Gattamelata; El Gattamelata; Condotiero Gattamelata; Il Gattamelata | Donatello | hacia 1447-1453 | escultura en bronce; está en Padua | arte/escultura-renacentista | Un militar a caballo, sereno y con bastón de mando ; Sigue el Marco Aurelio de Roma ; Recupera la gran estatua ecuestre de bronce de la Antigüedad ; Retrato de una persona, no de un rey ni de un santo
