@@ -134,7 +134,7 @@ b) Hallar la ecuación de la recta tangente a la gráfica de $f$ en $x=0$.
 > Es una función par: con dibujar la parte derecha, la izquierda sale por simetría.
 ## a)
 - El denominador se anula en $\pm2$ y el numerador no. En el infinito, $\frac{3x^2}{x^2}=3$.
-- $f'(x)=\frac{-24x}{(x^2-4)^2}$: crece antes de 0 y decrece después.
+- $f'(x)=\frac{-24x}{(x^2-4)^2}$: crece en $(-\infty,-2)$ y en $(-2,0)$, y decrece en $(0,2)$ y en $(2,\infty)$.
 = Verticales $x=2$ y $x=-2$; horizontal $y=3$. Entre $-2$ y 2, una rama hacia abajo con máximo en $(0,0)$; fuera, dos ramas por encima de $y=3$.
 ## b)
 - $f(0)=0$ y $f'(0)=0$.
@@ -299,9 +299,9 @@ b) Suponiendo que las señales se envían con independencia, ¿cuál es la proba
 - Se recibe raya: $\frac37*\frac14+\frac47*\frac23=\frac{41}{84}$. De ahí, $\frac47*\frac23=\frac{32}{84}$ eran rayas.
 = $\frac{32}{41}\approx0.7805$
 ## b)
-- Con una señal: $P(\text{enviada raya}|\text{recibido punto})=\frac{16/84}{43/84}=\frac{16}{43}$. Con dos independientes, el cuadrado.
+- Con una señal: $P(\text{enviada raya}|\text{recibido punto})=\frac{16/84}{43/84}=\frac{16}{43}$. Con dos señales independientes, el cuadrado.
 = $\left(\frac{16}{43}\right)^2=\frac{256}{1849}\approx0.1385$
-! Multiplicar $\frac13*\frac13$ en b): esa es la probabilidad de recibir los puntos, no de haber enviado las rayas.
+! Multiplicar $\frac13*\frac13$ en b): esa es la probabilidad de recibir puntos cuando se han enviado rayas, no al revés.
 # 8.6.4
 La duración de la vida de una determinada especie de tortuga se supone que es una variable aleatoria, con distribución normal de desviación típica igual a 10 años. Se toma una muestra aleatoria simple de 10 tortugas y se obtienen las siguientes duraciones, en años:
 $$46,\quad38,\quad59,\quad29,\quad34,\quad32,\quad38,\quad21,\quad44,\quad34$$

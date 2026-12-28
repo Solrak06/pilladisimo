@@ -485,7 +485,7 @@ Nota: $\overline S$ denota el suceso complementario del suceso $S$. $P(S|T)$ den
 ## d)
 - $\frac{1-P(A\cup B)}{1-P(B)}=\frac{1/2}{3/4}$.
 = $\frac23$, que coincide con $P(\overline A)$
-! Calcular d) como $1-P(A|B)$: cambia también la condición.
+! Calcular d) como $1-P(A|B)$: eso es $P(\overline A|B)$. Aquí da lo mismo solo porque $A$ y $B$ son independientes.
 # 12.8.4
 El tiempo de espera para ser atendido en un cierto establecimiento se puede aproximar por una variable aleatoria con distribución normal de media $\mu$ desconocida y desviación típica igual a 3 minutos. Se toma una muestra aleatoria simple de tamaño 121.
 a) Calcúlese la probabilidad de que el valor absoluto de la diferencia entre la media de la muestra y $\mu$ sea mayor que 0,5 minutos.

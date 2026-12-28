@@ -128,7 +128,7 @@ Un ajedrecista gana una partida con probabilidad 0,6, la empata con probabilidad
 a) Describir el espacio muestral y la probabilidad de cada uno de los resultados de este experimento aleatorio.
 b) Calcular la probabilidad de que gane al menos una partida.
 ~ Dos partidas de ajedrez | sucesos
-> Una partida no influye en la otra: las probabilidades se multiplican, y las nueve suman 1.
+> Damos por hecho que una partida no influye en la otra: las probabilidades se multiplican, y las nueve suman 1.
 ## a)
 - $G$, $E$ y $P$ son ganar, empatar y perder. La primera letra es la primera partida.
 = $GG$ 0,36; $GE$ 0,18; $GP$ 0,06; $EG$ 0,18; $EE$ 0,09; $EP$ 0,03; $PG$ 0,06; $PE$ 0,03; $PP$ 0,01

@@ -371,7 +371,7 @@ b) Resuélvase para $a=0$.
 ## b)
 - $z=2$. La tercera es $-x+8=1$: $x=7$. De $x+3y=-1$, $y=-\frac83$.
 = $x=7$, $y=-\frac83$, $z=2$
-! Restar las dos primeras y pensar que queda una $y$: también desaparece.
+! Restar las dos primeras tal cual: quedan las tres letras. Con el doble de la primera se van la $x$ y la $y$ a la vez.
 # 14.2.2
 La figura representa la gráfica de una función $f:[-6;\,5]->\mathbb{R}$. Contéstese razonadamente a las preguntas planteadas.
 [curva -6.5 5.5 -2.5 2.5 | -6,-2,1.5 -2,1,0 / -2,1,0 1,-1.25,-1.5 / 1,-1.25,0 5,2,1.625 | Gráfica entre x = -6 y x = 5. Sube desde el punto (-6, -2) hasta (-2, 1), baja pasando por el origen hasta un pico en x = 1, a la altura -1,25, y vuelve a subir hasta (5, 2), cortando al eje cerca de 3,5]

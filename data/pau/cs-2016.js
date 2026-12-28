@@ -484,7 +484,7 @@ b) Calcúlese, para $a=4$ y $b=-2$, el área del recinto acotado por la gráfica
 ## b)
 - $\frac{4x-2}x=4-\frac2x$, positiva entre 1 y 2. $\left[4x-2\ln x\right]_1^2=8-2\ln2-4$.
 = $4-2\ln2\approx2.61$ u²
-! Integrar $\frac{4x-2}x$ sin separar la fracción.
+! Integrar por separado el numerador y el denominador de $\frac{4x-2}x$: primero se parte la fracción.
 %f 0 | x^2+1 ; -9 ; 1 & 4-2/x ; 1 ; 2 & sqrt(x^3+1) ; 2 ; 9 | | -1.6 3.6 -.8 6
 %f 1 | x^2+1 ; -9 ; 1 & 4-2/x ; 1 ; 2 & sqrt(x^3+1) ; 2 ; 9 | | -.6 3 -.8 5
 %area 1 1 2 4-2*ln(2)

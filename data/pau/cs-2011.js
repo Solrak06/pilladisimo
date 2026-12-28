@@ -218,7 +218,7 @@ En una cierta población, la probabilidad de que un habitante elegido al azar si
 a) Calcúlese la probabilidad de que practique deporte regularmente.
 b) Si se sabe que dicho habitante practica deporte regularmente, ¿cuál es la probabilidad de que esté siguiendo una dieta de adelgazamiento?
 ~ Dieta y deporte | bayes condicionada
-> Quien hace dieta practica el doble de deporte, pero hay cuatro veces más gente sin dieta.
+> Entre quienes hacen dieta, el deporte es el doble de frecuente, pero hay cuatro veces más gente sin dieta.
 ## a)
 - $0.2*0.6+0.8*0.3=0.12+0.24$.
 = $0.36$
@@ -398,7 +398,7 @@ c) Calcúlese el valor del área del recinto plano acotado limitado por la gráf
 - $f(x)=2x^3+2x^2-10x+6$, positiva entre $-3$ y 1.
 - $\left[\frac{x^4}2+\frac{2x^3}3-5x^2+6x\right]_{-3}^1=\frac{13}6+\frac{81}2$.
 = $\frac{128}3\approx42.67$ u²
-! Desarrollar todo antes de derivar: con los factores, la derivada se anula a simple vista.
+! Desarrollar todo antes de derivar: se puede, pero con los factores, la derivada se anula a simple vista.
 %f 1 | 2*(x-1)^2*(x+3) | | -4 2.8 -14 24
 %f 2 | 2*(x-1)^2*(x+3) | | -4 2.8 -14 24
 %area 2 -3 1 128/3
@@ -409,7 +409,7 @@ b) Calcúlese la probabilidad de que al menos uno de los dos jugadores consiga u
 ~ Dos triples | sucesos
 > «Al menos uno» es lo contrario de que fallen los dos: una sola multiplicación.
 ## a)
-- Acierta $A$ y falla $B$, o al revés: $\frac79*\frac27+\frac29*\frac57=\frac{14+10}{63}$.
+- Los dos lanzamientos son independientes. Acierta $A$ y falla $B$, o al revés: $\frac79*\frac27+\frac29*\frac57=\frac{14+10}{63}$.
 = $\frac8{21}\approx0.3810$
 ## b)
 - $1-\frac29*\frac27=1-\frac4{63}$.

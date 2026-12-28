@@ -603,7 +603,7 @@ $$P(A)=\frac13,\quad P(B)=\frac23,\quad P(A\cap B)=\frac16$$
 a) Determínese la probabilidad de que suceda $A$ si sabemos que ha sucedido $B$.
 b) Determínese la probabilidad de que no suceda ni $A$ ni $B$.
 ~ Ni uno ni otro | condicionada sucesos
-> $\frac13+\frac23=1$ parece dejar a nadie fuera, pero la parte común está contada dos veces.
+> $\frac13+\frac23=1$ parece no dejar a nadie fuera, pero la parte común está contada dos veces.
 ## a)
 - $\frac{1/6}{2/3}$.
 = $\frac14$

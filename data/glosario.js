@@ -4099,6 +4099,10 @@ crítica teatral; ficha técnica | inmersivo-critica | Contar qué se ha visto y
 semiótica; semiología | lenguaje-escenico | El estudio de los **signos**: cómo una palabra, un gesto, un color o un objeto significan algo más que ellos mismos. En el escenario, una corona ya dice «rey».
 
 @ catalan
+text argumentatiu; textos argumentatius | connectors-ironia | El que vol convèncer: defensa una **tesi** i la sosté amb raons, exemples i dades.
+llengua estàndard; varietat estàndard; català estàndard | lexic-cat | La varietat comuna que fan servir l'escola, els mitjans i l'Administració. L'entén tothom, i no és millor que els dialectes.
+perífrasi | haver-de-relatius | Dos verbs que funcionen com un de sol: *he d'estudiar*, *vaig anar*, *deu ser tard*.
+síl·laba tònica; síl·laba àtona | ortografia-cat | La **tònica** és la que es pronuncia amb més força: a *finestra*, *nes*. Les altres són **àtones**.
 Mercè Rodoreda; La plaça del Diamant; Mirall trencat; Colometa | avantguarda-postguerra | Narradora barcelonina (1908-1983). *La plaça del Diamant* (1962) conta, en primera persona, la vida de Natàlia, a qui el marit posa de nom Colometa, de la República a la postguerra. També va escriure *Mirall trencat* (1974).
 Joan Maragall | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
 El comte Arnau | modernisme-noucentisme | Poema llarg de **Joan Maragall** sobre una llegenda: un comte condemnat a cavalcar per sempre pels seus pecats, que se salva gràcies a la cançó d'una pastora. L'obra va anar creixent durant deu anys.
@@ -4179,6 +4183,11 @@ adequació; coherència; cohesió | comentari-val | **Adequació**: el text enca
 perífrasi verbal; perífrasis verbals; perífrasi d'obligació | verbs-val | Dos verbs que funcionen com un. **Obligació**: *haver de* + infinitiu, mai *tindre que*. **Probabilitat**: *deure* + infinitiu (*deu ser tard*). **Començament**: *posar-se a*.
 perfet perifràstic; passat perifràstic | verbs-val | *Vaig, vas, va, vam, vau, van* + infinitiu: *vaig cantar*. Conta el passat i val el mateix que el simple, *cantí*. No és futur: per a això hi ha *cantaré*.
 @ gallego
+dativo de interese | contraccions-pronomes | Pronome que marca a quen lle afecta a acción e que se pode quitar: *O neno non **me** come nada*.
+dativo de solidariedade | contraccions-pronomes | Pronome que mete na escena a quen escoita: *Isto **che** é así*. Pódese quitar, e a frase segue enteira.
+texto argumentativo galego; texto argumentativo en galego | conectores-ironia | O que quere convencer: defende unha **tese** e sostena con razóns, exemplos e datos.
+ditongo decrecente; ditongo crecente | gramatica-gal | **Decrecente**: vogal aberta e despois *i* ou *u*, coma en *cantei*. **Crecente**: ao revés, coma en *auga* ou *historia*.
+antepretérito | verbo-gal | O pasado do pasado, nunha soa palabra: *cantara*, que en castelán é «había cantado».
 Rosalía de Castro; Cantares gallegos; Follas novas | literatura-gal | A poeta que abre o Rexurdimento (1837-1885). *Cantares gallegos* (1863) parte de cantigas populares e denuncia o trato aos emigrantes; *Follas novas* (1880) é máis íntimo e tamén social.
 Rexurdimento | literatura-gal | A recuperación do galego como lingua literaria no século XIX. Comeza en 1863 con *Cantares gallegos*. Tres autores: Rosalía de Castro, Eduardo Pondal e Manuel Curros Enríquez.
 Curros Enríquez; Aires da miña terra | literatura-gal | Poeta do Rexurdimento (1851-1908), cívico e anticlerical. *Aires da miña terra* (1880) levouno a xuízo.
@@ -4225,7 +4234,10 @@ funcións da linguaxe; función referencial; función expresiva | comentario-gal
 estándar; galego estándar; RAG; normativa | sociolinguistica-gal | A variedade común para a escola, os medios e a Administración. A normativa é da **Real Academia Galega** e do Instituto da Lingua Galega; a primeira oficial é de 1982 e a reforma grande, de 2003.
 prexuízos lingüísticos; prexuízo | falas-prexuizos | Ideas falsas sobre unha lingua ou sobre quen a fala: «é de aldea», «non serve para a ciencia». Úsanse para que deixe de falarse.
 @ euskera
-Bernat Etxepare; Linguae Vasconum Primitiae | literatura-eus | El autor del primer libro impreso en euskera, *Linguae Vasconum Primitiae* (1545): poemas religiosos y de amor, y uno que pide a la lengua que salga a la plaza.
+absolutivo; absolutiboa | ergatiboa | El caso sin marca, *nor*: quien va o es, y también lo que alguien hace. ***Ane** etorri da. Anek **liburua** erosi du.*
+galdegaia | perpausak | La parte de la frase que responde a la pregunta. Va pegada **delante del verbo**: *Nork? **Anek** ekarri du.*
+genitivo en euskera; genitiboa | deklinabidea | El caso de «de»: *-(r)en* para el dueño, *Miren**en** etxea*, y *-ko* para el sitio o el tiempo, *Bilbo**ko** kaleak*.
+Bernat Etxepare; Bernart Etxepare; Bernard Etxepare; Etxepare; Linguae Vasconum Primitiae | literatura-eus | El autor del primer libro impreso en euskera, *Linguae Vasconum Primitiae* (1545): poemas religiosos y de amor, y uno que pide a la lengua que salga a la plaza.
 Leizarraga; Joanes Leizarraga | literatura-eus | Tradujo al euskera el Nuevo Testamento, publicado en 1571, por encargo de Juana de Albret.
 Axular; Gero; Pedro Agerre | literatura-eus | Pedro Agerre, «Axular» (1556-1644), escribió *Gero* (1643), un libro contra la costumbre de dejarlo todo para después. Es la prosa clásica del euskera.
 Euskal Pizkundea; Pizkundea | literatura-eus | **Euskal Pizkundea** es el renacimiento cultural vasco de antes de la guerra. Sus dos poetas: **Lizardi**, *Biotz-begietan* (1932), y **Lauaxeta**, *Bide barrijak* (1931), fusilado en 1937.

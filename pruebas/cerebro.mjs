@@ -407,4 +407,11 @@ t('asíntota oblicua de (x^2+1)/(x-1)', /y=x\+1/, { m: 'mat' });
 t('optimiza un rectángulo de área 36', /xy=36/, { m: 'mat' });
 t('vector normal del plano x+2y-3z=4', /1,\\,2,\\,-3/, { m: 'mat' });
 t('intervalo de confianza media 50 desviación 10 n=100 95%', /48,04/, { m: 'cs' });
+// en catalán, valenciano, gallego y euskera: cada una contesta con lo suyo, no con lo de otra materia
+t('quan s\'escriu ce trencada', /cançó/); t('què és la polifonia', /Les veus que ixen/); t('de què tracta La plaça del Diamant', /Quimet/); t('diferència entre ho i el', /tota una oració/); t('com es conjuga el verb anar', /aniré/); t('quins són els pronoms febles en català', /Complement indirecte/);
+t('qué é o seseo', /Galicia/); t('acentuación en galego', /ditongo decrecente/); t('que son as cantigas de amigo', /unha moza/); t('que é o dativo de interese', /O neno non/); t('de que vai a esmorga', /Cibrán/);
+t('cómo se hace la negación en euskera', /auxiliar salta/); t('cómo se dice porque en euskera', /izan ere/); t('zer da ergatiboa', /-k/); t('qué es el genitivo en euskera', /noren/); t('quién fue Bernart Etxepare', /primer libro impreso/); t('qué es la polifonía', /[Mm]elod/, { m: 'musica' });
+t('tabla de verdad de a and b or c', /5 de las 8 filas/); t('tabla de verdad de A y B o no C', /5 de las 8 filas/); t('tabla de verdad de una puerta and', /las dos entradas son 1/); t('diferencia entre and y or', /XNOR/); t('cromosomas y ADN en la mitosis y la meiosis con 2n=8', /Mitosis[\s\S]*Meiosis/);
+t('make or do', /homework[\s\S]*mistake/); t('weil oder denn', /segundo/); t('acentuação em português', /Agudas/); t('congiuntivo quando si usa', /Penso che/); t('comment faire une dissertation', /Introducción/); t('word formation prefixes', /irregular/);
+t('resumen de la guerra civil', /1 de abril de 1939[\s\S]*Los bandos/);
 console.log(`${ok} bien, ${mal} mal`); process.exit(mal ? 1 : 0);

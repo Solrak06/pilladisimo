@@ -979,7 +979,7 @@ No hay una sola causa: se juntan problemas viejos y una decisión concreta, la d
 - **Económicas**: campos, vías y fábricas destruidos, y años de hambre y cartillas de racionamiento.
 - **Políticas**: una dictadura que dura hasta 1975, con un partido único, sin derechos y sin autonomías.
 - **Sociales y culturales**: vencedores y vencidos, y un país que pierde a buena parte de sus científicos, maestras y artistas.
-# etapas de la guerra civil; fases de la guerra civil; resumen de la guerra civil; batallas de la guerra civil; fechas de la guerra civil; cronologia de la guerra civil | fases-guerra guerra-civil
+# etapas de la guerra civil; fases de la guerra civil; batallas de la guerra civil; fechas de la guerra civil; cronologia de la guerra civil | fases-guerra guerra-civil
 1. **De julio de 1936 a marzo de 1937, Madrid.** El ejército sublevado avanza desde el sur, pero la capital resiste. Batallas del Jarama y de Guadalajara.
 2. **De abril a octubre de 1937, el Norte.** Caen Vizcaya, Santander y Asturias. El 26 de abril, bombardeo de Guernica.
 3. **De diciembre de 1937 a noviembre de 1938, el Mediterráneo.** Teruel, la llegada al mar en Vinaroz, que parte en dos la zona republicana, y el Ebro, la batalla más larga.
@@ -1460,6 +1460,13 @@ En **diciembre de 1813**, el Tratado de Valençay devuelve el trono a **Fernando
 **No fue tranquila**: hubo cientos de muertos por atentados y por la violencia policial y de extrema derecha, y un intento de golpe, el **23-F** de 1981.
 **Lo que se le critica**: la ley de Amnistía de 1977 dejó sin juzgar los crímenes de la dictadura, y las víctimas de la guerra quedaron sin atender.
 ? Fases de la Transición ; ¿Qué fue el 23-F?
+# resumen de la guerra civil; resumen guerra civil; resume la guerra civil; explicame la guerra civil | fases-guerra guerra-civil
+La **Guerra Civil** duró del 17 de julio de 1936 al 1 de abril de 1939 y empezó con un golpe de Estado militar contra la República que triunfó solo en parte de España.
+- **Por qué**: la fuerte división por las reformas de la República (tierra, Iglesia, Ejército, autonomías), la violencia política de 1936 y la victoria del Frente Popular en febrero.
+- **Los bandos**: el **sublevado**, con parte del Ejército, monárquicos, carlistas, Falange y la ayuda de Alemania e Italia; el **republicano**, con las fuerzas leales, partidos de izquierda, sindicatos, las Brigadas Internacionales y la ayuda de la URSS. Francia y Reino Unido promovieron la No Intervención.
+- **Cómo fue**: avance hacia Madrid, que resiste (1936); caída del norte (1937); Teruel, llegada al Mediterráneo y batalla del Ebro (1938); caída de Cataluña y final en Madrid (1939).
+- **Qué dejó**: cientos de miles de muertos, represión en las dos zonas, exilio, un país arruinado y casi cuarenta años de dictadura de Franco.
+? Causas de la Guerra Civil ; Etapas de la Guerra Civil ; Consecuencias de la Guerra Civil
 @ lengua
 # personajes del quijote; personajes de don quijote; personajes de don quijote de la mancha; personajes de el quijote; protagonistas del quijote; quienes son los personajes del quijote | lit-realismo
 - **Don Quijote**: Alonso Quijano, hidalgo de unos cincuenta años. Loco en lo de la caballería, sensato en todo lo demás.
@@ -8537,16 +8544,16 @@ Con **sub** pasa lo mismo.
 *Ad* + acusativo indica para qué, con los dos: *ad pugnandum*, «para luchar».
 ? cómo se traduce un ablativo absoluto ; participios en latín
 # tabla de declinaciones; declinaciones latinas; declinaciones en latin; las cinco declinaciones; declinaciones del latin; primera declinacion; segunda declinacion; tercera declinacion; cuarta declinacion; quinta declinacion | declinaciones segunda-cuarta tercera-latina
-| | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
-| Nominativo | -a | -us, -er | -um | varía | -us | -es |
-| Acusativo | -am | -um | -um | -em | -um | -em |
-| Genitivo | -ae | -i | -i | **-is** | **-us** | **-ei** |
-| Dativo | -ae | -o | -o | -i | -ui | -ei |
-| Ablativo | -ā | -o | -o | -e | -u | -e |
-| Nom. plural | -ae | -i | -a | -es, -a | -us | -es |
-| Ac. plural | -as | -os | -a | -es, -a | -us | -es |
-| Gen. plural | -arum | -orum | -orum | -um, -ium | -uum | -erum |
-| Dat. y abl. plural | -is | -is | -is | -ibus | -ibus | -ebus |
+| | 1.ª | 2.ª masc. | 2.ª neut. | 3.ª | 4.ª | 5.ª |
+| Nom. | -a | -us, -er | -um | varía | -us | -es |
+| Ac. | -am | -um | -um | -em | -um | -em |
+| Gen. | -ae | -i | -i | **-is** | **-us** | **-ei** |
+| Dat. | -ae | -o | -o | -i | -ui | -ei |
+| Abl. | -ā | -o | -o | -e | -u | -e |
+| Nom. pl. | -ae | -i | -a | -es, -a | -us | -es |
+| Ac. pl. | -as | -os | -a | -es, -a | -us | -es |
+| Gen. pl. | -arum | -orum | -orum | -um, -ium | -uum | -erum |
+| Dat. y abl. pl. | -is | -is | -is | -ibus | -ibus | -ebus |
 En los **neutros** de la 3.ª y la 4.ª, nominativo y acusativo son iguales: *mare, maria*; *cornu, cornua*.
 La declinación la dice el **genitivo singular**. Pídeme una palabra: «declina rex».
 ? Declina rosa ; Declina dominus ; Declina corpus
@@ -8968,11 +8975,17 @@ Nace en **Atenas**, en el siglo VI a. C., en las fiestas del dios **Dioniso**. E
 - **Párodos**: los dos pasillos de los lados, por donde entra el coro.
 El romano se parece, pero se levanta sobre bóvedas en terreno llano, y su orquestra es un semicírculo.
 # articulo griego; declinacion del articulo griego; tabla del articulo griego | articulo-griego
-| | Masc. | Fem. | Neutro | Masc. pl. | Fem. pl. | Neutro pl. |
-| Nominativo | ὁ | ἡ | τό | οἱ | αἱ | τά |
-| Acusativo | τόν | τήν | τό | τούς | τάς | τά |
-| Genitivo | τοῦ | τῆς | τοῦ | τῶν | τῶν | τῶν |
-| Dativo | τῷ | τῇ | τῷ | τοῖς | ταῖς | τοῖς |
+| Singular | Masc. | Fem. | Neutro |
+| Nominativo | ὁ | ἡ | τό |
+| Acusativo | τόν | τήν | τό |
+| Genitivo | τοῦ | τῆς | τοῦ |
+| Dativo | τῷ | τῇ | τῷ |
+En plural:
+| Plural | Masc. | Fem. | Neutro |
+| Nominativo | οἱ | αἱ | τά |
+| Acusativo | τούς | τάς | τά |
+| Genitivo | τῶν | τῶν | τῶν |
+| Dativo | τοῖς | ταῖς | τοῖς |
 Es tu mejor pista: dice el caso del nombre que lleva detrás aunque no lo conozcas.
 # primera declinacion griega; segunda declinacion griega; declinaciones griegas; tabla de declinaciones griegas; declinaciones en griego; tercera declinacion griega | primera-segunda tercera-griega
 | | λόγος, 2.ª | δῶρον, 2.ª neutro | κεφαλή, 1.ª | φύλαξ, 3.ª |
@@ -8985,13 +8998,21 @@ Es tu mejor pista: dice el caso del nombre que lleva detrás aunque no lo conozc
 | Gen. plural | λόγων | δώρων | κεφαλῶν | φυλάκων |
 | Dat. plural | λόγοις | δώροις | κεφαλαῖς | φύλαξι |
 # conjugacion de λυω; verbo λυω; presente de λυω; aoristo de λυω; imperfecto de λυω; futuro de λυω; perfecto de λυω; tiempos del verbo griego; verbo luo | verbo-griego perfecto-aoristos
-| | Presente | Imperfecto | Futuro | Aoristo | Perfecto |
-| yo | λύω | ἔλυον | λύσω | ἔλυσα | λέλυκα |
-| tú | λύεις | ἔλυες | λύσεις | ἔλυσας | λέλυκας |
-| él, ella | λύει | ἔλυε(ν) | λύσει | ἔλυσε(ν) | λέλυκε(ν) |
-| nosotros | λύομεν | ἐλύομεν | λύσομεν | ἐλύσαμεν | λελύκαμεν |
-| vosotros | λύετε | ἐλύετε | λύσετε | ἐλύσατε | λελύκατε |
-| ellos, ellas | λύουσι(ν) | ἔλυον | λύσουσι(ν) | ἔλυσαν | λελύκασι(ν) |
+| | Presente | Imperfecto | Futuro |
+| yo | λύω | ἔλυον | λύσω |
+| tú | λύεις | ἔλυες | λύσεις |
+| él, ella | λύει | ἔλυε(ν) | λύσει |
+| nosotros | λύομεν | ἐλύομεν | λύσομεν |
+| vosotros | λύετε | ἐλύετε | λύσετε |
+| ellos, ellas | λύουσι(ν) | ἔλυον | λύσουσι(ν) |
+Y los otros dos:
+| | Aoristo | Perfecto |
+| yo | ἔλυσα | λέλυκα |
+| tú | ἔλυσας | λέλυκας |
+| él, ella | ἔλυσε(ν) | λέλυκε(ν) |
+| nosotros | ἐλύσαμεν | λελύκαμεν |
+| vosotros | ἐλύσατε | λελύκατε |
+| ellos, ellas | ἔλυσαν | λελύκασι(ν) |
 Pistas: **ἐ-** delante es pasado; **-σ-**, futuro; **-σα-**, aoristo; repetir la primera letra, perfecto.
 # autores griegos; autores de la literatura griega; generos de la literatura griega; literatura griega autores | literatura-griega prosa-griega tragicos
 | Género | Autores y obra |
@@ -9137,6 +9158,40 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# make or do; make o do; make y do; diferencia entre make y do; make vs do; do o make; expresiones con make y do; collocations with make and do | phrasal-verbs
+| ***do***: actividades y tareas | ***make***: crear o provocar algo |
+| *do homework* | *make a mistake* |
+| *do an exam* | *make a decision* |
+| *do sport* | *make friends* |
+| *do the shopping* | *make money* |
+| *do research* | *make an effort* |
+| *do your best* | *make progress* |
+| *do someone a favour* | *make a noise* |
+| *do business* | *make a phone call* |
+Una pista: si al final queda algo que antes no estaba, suele ser *make*.
+? Phrasal verbs
+# modal verbs of deduction; deduction modals; modals of deduction; must might can't; deducciones en ingles; must be can't be; modales de deduccion | modal-verbs relative-modals
+| Seguridad | Presente | Pasado |
+| Casi seguro que sí | *She **must be** at home.* | *She **must have left**.* |
+| Quizá | *She **might / may / could be** ill.* | *She **might have forgotten**.* |
+| Casi seguro que no | *She **can't be** at home.* | *She **can't have seen** it.* |
+Lo contrario de *must be* es ***can't be***, no «mustn't be»: *mustn't* prohíbe.
+? Modales perfectos ; Obligación y prohibición
+# word formation; word formation prefixes; word formation suffixes; prefijos en ingles; prefijos negativos en ingles; sufijos en ingles; formacion de palabras en ingles; prefixes and suffixes; prefixes; suffixes | vocabulary
+| Prefijo | Significa | Ejemplos |
+| *un-* | no | *unhappy, unfair* |
+| *in-, im-, il-, ir-* | no | *incorrect, impossible, illegal, irregular* |
+| *dis-* | lo contrario | *disagree, dishonest* |
+| *mis-* | mal | *misunderstand* |
+| *re-* | otra vez | *rewrite* |
+| *over-* | demasiado | *overcrowded* |
+Detrás de la palabra, el sufijo cambia su clase:
+| Sufijo | Forma | Ejemplos |
+| *-tion, -ment, -ness, -ity* | nombres | *education, improvement, happiness, ability* |
+| *-ful, -less, -able, -ous, -al* | adjetivos | *useful, useless, comfortable, dangerous, natural* |
+| *-ly* | adverbios | *quickly* |
+| *-ise, -en* | verbos | *modernise, widen* |
+? Sinónimos en inglés
 # reported questions; estilo indirecto en ingles con una pregunta; estilo indirecto en ingles preguntas; como paso una pregunta a estilo indirecto en ingles; preguntas en estilo indirecto en ingles; preguntas en reported speech; reported speech questions; indirect questions; como se hacen las reported questions | reported-speech
 La pregunta **deja de tener orden de pregunta**: sujeto y luego verbo, sin *do*, *does* ni *did*.
 | La pregunta | Cómo se cuenta | Ejemplo |
@@ -9546,7 +9601,7 @@ Entre comas no se usa *that*. Se puede quitar si detrás va un sujeto: *the book
 | realise | darse cuenta | realizar (*carry out*) |
 | carpet | alfombra | carpeta (*folder*) |
 | exit | salida | éxito |
-# wish; como se usa wish; i wish; estructuras con wish; wish e if only; wish clauses; wish sentences | unless-wish
+# wish; como se usa wish; i wish; estructuras con wish; wish e if only; wish clauses; wish sentences; wish + past; wish past simple; wish + past perfect; i wish + past; wish con pasado; wish past perfect | unless-wish
 - **wish + pasado**: ojalá ahora fuera distinto. *I wish I had more time*.
 - **wish + had + participio**: ojalá hubiera sido distinto. *I wish I had studied*.
 - **wish + would**: que otra persona cambie. *I wish you would listen*.
@@ -9580,7 +9635,7 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 - **So** + adjetivo: *so tired that I fell asleep*.
 - **Such** + (a) adjetivo + nombre: *such a long day*.
 - **Too much** con lo que no se cuenta; **too many** con lo que sí: *too much noise, too many cars*.
-# como se escribe un for and against essay; for and against essay; opinion essay; como hacer un essay en ingles; como se escribe un essay en ingles; estructura de un essay en ingles; como hacer una redaccion en ingles; redaccion en ingles | writing
+# como se escribe un for and against essay; for and against essay; opinion essay; como hacer un essay en ingles; como se escribe un essay en ingles; estructura de un essay en ingles; como hacer una redaccion en ingles; redaccion en ingles; how to write a for and against essay; for and against essay structure | writing
 | Párrafo | De opinión | A favor y en contra |
 | 1 | Tema y tu postura | Tema, sin decir qué piensas |
 | 2 | Primera razón y ejemplo | A favor: *On the one hand…* |
@@ -9588,6 +9643,43 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 | 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
 Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
+# verbos pronominales en frances; les verbes pronominaux; verbes pronominaux; verbos reflexivos en frances; se lever; verbe se lever | verbes
+| Persona | *se lever*, levantarse |
+| je | *je **me** lève* |
+| tu | *tu **te** lèves* |
+| il, elle | *il **se** lève* |
+| nous | *nous **nous** levons* |
+| vous | *vous **vous** levez* |
+| ils, elles | *ils **se** lèvent* |
+- **Passé composé**, siempre con *être*: *elle s'est lev**ée***. Si detrás va el complemento directo, no concuerda: *elle s'est lavé les mains*.
+- **Imperativo**: *lève-**toi***; en negativo, *ne **te** lève pas*.
+- **Infinitivo**: el pronombre cambia con la persona: *je vais **me** lever*.
+? Avoir o être en francés ; Accord du participe passé
+# comparatif en francais; le comparatif; comparatif et superlatif; comparativo en frances; comparativo y superlativo en frances; comparar en frances; plus moins aussi que | comparer-situer
+| | Con adjetivo o adverbio | Con nombre |
+| Más | ***plus** grand **que*** | ***plus de** livres **que*** |
+| Menos | ***moins** grand **que*** | ***moins de** livres **que*** |
+| Igual | ***aussi** grand **que*** | ***autant de** livres **que*** |
+**Irregulares**: *bon*, ***meilleur***; *bien*, ***mieux***; *mauvais*, ***pire*** o *plus mauvais*.
+**Superlativo**: con artículo. ***le plus** grand*, ***la meilleure** idée*.
+? Négation ; Pronoms relatifs
+# preposiciones con paises en frances; prepositions de lieu; en au aux a; a en au aux en frances; au ou en avec les pays; preposiciones de lugar en frances; ir a un pais en frances; prepositions avec les pays | comparer-situer
+| Sitio | Ir o estar | Venir |
+| Ciudad | ***à** Paris* | ***de** Paris* |
+| País femenino, o que empieza por vocal | ***en** France, **en** Iran* | ***de** France, **d'**Iran* |
+| País masculino | ***au** Portugal* | ***du** Portugal* |
+| País en plural | ***aux** États-Unis* | ***des** États-Unis* |
+Casi todos los países que acaban en *-e* son femeninos. Excepción famosa: *le Mexique*, ***au** Mexique*.
+? Depuis, pendant, il y a
+# depuis pendant il y a; diferencia entre depuis y pendant; depuis ou pendant; depuis o il y a; il y a en frances tiempo; expresiones de tiempo en frances; hace dos anos en frances | comparer-situer
+| Palabra | Qué dice | Ejemplo |
+| ***depuis*** | empezó y **sigue** | *J'habite ici **depuis** deux ans.* |
+| ***il y a*** | hace; ya acabó | *Je suis arrivé **il y a** deux ans.* |
+| ***pendant*** | duró y acabó | *J'ai étudié **pendant** deux heures.* |
+| ***dans*** | dentro de | *Je pars **dans** deux jours.* |
+| ***en*** | lo que se tarda | *J'ai lu le livre **en** deux jours.* |
+Con *depuis* el verbo va en **presente**, aunque en castellano digamos «llevo dos años viviendo».
+? Imparfait y passé composé
 # ser y estar en frances; diferencia entre ser y estar en frances; como se dice ser y estar en frances; como se dice estar en frances; me lio con el ser y el estar en frances; me lio con ser y estar en frances; ser o estar en frances; verbo ser en frances; verbo estar en frances; verbo etre; presente de etre; conjuga etre en presente | verbes
 El francés usa **un solo verbo**, *être*, para las dos cosas:
 | Castellano | Francés |
@@ -9648,7 +9740,7 @@ Verbos con *à* que en español engañan: *téléphoner **à***, *répondre **à
 - **Indicativo**: lo que doy por cierto. *Je pense qu’il vient.*
 - **Subjonctif**: lo que quiero, temo, dudo o me hace falta. *Je veux qu’il vienne.*
 - Detrás de *pour que*, *bien que*, *avant que* y *il faut que* va siempre en subjonctif.
-# condicionales en frances; si en frances; hypothese; oraciones condicionales en frances | futur-condition
+# condicionales en frances; si en frances; hypothese; oraciones condicionales en frances; les phrases avec si; hypothese avec si; hypothese avec si en francais; la condition avec si; phrases avec si | futur-condition
 | Si… | …entonces |
 | Si + presente | Futuro: *Si tu viens, on ira au cinéma* |
 | Si + imperfecto | Condicional: *Si j'avais le temps, je viendrais* |
@@ -9685,7 +9777,7 @@ Juntos: *Je dormais quand le téléphone a sonné*. El fondo, en imparfait; lo q
 | constipé | estreñido (constipado: *enrhumé*) |
 | équipage | tripulación (equipaje: *bagages*) |
 ? Falsos amigos en inglés ; Conectores en francés
-# como hacer una redaccion en frances; estructura de un essai; redaccion en frances; essai en frances; como se escribe un texto en frances | rediger relecture
+# como hacer una redaccion en frances; estructura de un essai; redaccion en frances; essai en frances; como se escribe un texto en frances; comment faire une dissertation; comment ecrire un essai; dissertation en frances; dissertation; comment rediger un texte d'opinion; structure d'un essai; texte argumentatif; comment ecrire un texte argumentatif | rediger relecture
 1. **Introducción**: el tema y la pregunta. *De nos jours, on parle beaucoup de… Est-ce que…?*
 2. **Primera idea y un ejemplo**. *Tout d'abord… Par exemple…*
 3. **Segunda idea, o la contraria**. *De plus… / Cependant…*
@@ -9712,6 +9804,42 @@ Choisis **tu** ou **vous** à la première ligne et n'en change plus.
 ? connecteurs logiques ; texte d'opinion
 
 @ aleman
+# um zu oder damit; um zu o damit; diferencia entre um zu y damit; um zu y damit; damit oder um zu; para que en aleman; finalidad en aleman | zweck-relativ
+| Forma | Cuándo | Ejemplo |
+| ***um … zu*** + infinitivo | las dos acciones las hace la misma persona | *Ich lerne, **um** die Prüfung **zu** bestehen.* |
+| ***damit*** + frase con el verbo al final | son personas distintas | *Ich erkläre es, **damit** du es **verstehst**.* |
+Con la misma persona también vale *damit*, pero *um … zu* suena más natural.
+En los verbos separables, *zu* va en medio: *um auf**zu**stehen*.
+? Weil o denn ; Nebensatz
+# weil oder denn; weil o denn; diferencia entre weil y denn; weil denn da; porque en aleman; causa en aleman; diferencia entre weil da y denn | zweck-relativ schreiben
+| Palabra | Dónde va el verbo | Ejemplo |
+| ***weil*** | al **final** | *Ich bleibe zu Hause, **weil** ich krank **bin**.* |
+| ***denn*** | en **segundo** lugar, como siempre | *Ich bleibe zu Hause, **denn** ich **bin** krank.* |
+| ***da*** | al **final**; suele abrir la frase | ***Da** ich krank **bin**, bleibe ich zu Hause.* |
+| ***deshalb*** | dice la consecuencia; verbo justo detrás | *Ich bin krank, **deshalb bleibe** ich zu Hause.* |
+? Um zu o damit ; Conectores en alemán
+# werden en aleman; usos de werden; para que sirve werden; werden usos; verbo werden; los usos de werden | passiv-konjunktiv
+| Uso | Con qué va | Ejemplo |
+| Hacerse, volverse | solo | *Sie **wird** Ärztin.* |
+| Futuro | infinitivo | *Ich **werde** morgen **kommen**.* |
+| Pasiva | participio | *Das Haus **wird gebaut**.* |
+| Condicional: *würde* | infinitivo | *Ich **würde** gern **reisen**.* |
+Presente: *ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden*.
+? Pasiva en alemán ; Konjunktiv II
+# wo oder wohin; diferencia entre wo y wohin; wo wohin woher; wo y wohin; wo wohin; wohin en aleman | praepositionen
+| Pregunta | Caso | Ejemplo |
+| ***Wo?*** ¿Dónde? | dativo | *Ich bin **in der** Schule.* |
+| ***Wohin?*** ¿Adónde? | acusativo | *Ich gehe **in die** Schule.* |
+| ***Woher?*** ¿De dónde? | dativo, con *aus* o *von* | *Ich komme **aus der** Schule.* |
+A casa y en casa van aparte: *Ich gehe **nach** Hause. Ich bin **zu** Hause.*
+? Wechselpräpositionen
+# seit oder vor; seit y vor; diferencia entre seit y vor; hace en aleman; seit vor in; hace dos anos en aleman; expresiones de tiempo en aleman | zeit-verneinung
+| Palabra | Qué dice | Ejemplo |
+| ***seit*** | empezó y **sigue**; verbo en presente | *Ich lerne **seit** zwei Jahren Deutsch.* |
+| ***vor*** | hace; ya pasó | *Ich war **vor** zwei Jahren in Berlin.* |
+| ***in*** | dentro de | *Ich fahre **in** zwei Tagen.* |
+Las tres llevan aquí **dativo**: *Jahre**n**, Tage**n***.
+? Perfekt
 # plural en aleman; plurales en aleman; plural aleman; como se forma el plural en aleman; plural de los sustantivos en aleman; plural de haus en aleman; plural de kind en aleman; plural de buch en aleman; plural de mann en aleman; plural de frau en aleman; plural de stadt en aleman; plural de auto en aleman; pluralbildung; plural bilden | wortschatz kasus
 No hay una sola regla: el plural se aprende con la palabra, junto a su artículo. El artículo, en cambio, es fácil: **die** para todos.
 | Termina en | Quién lo hace | Ejemplos |
@@ -9764,7 +9892,7 @@ También llevan dativo el complemento indirecto y verbos como *helfen, danken, g
 4. **Opinión y cierre**: *Meiner Meinung nach… Zum Schluss möchte ich sagen, dass…*
 Repasa el sitio del verbo: segundo en la principal, al final con *dass* y *weil*.
 ? Conectores en alemán ; Falsos amigos en alemán
-# perfekt con sein; verbos con sein en aleman; cuando se usa sein en el perfekt; haben o sein; perfekt con haben o sein | verben
+# perfekt con sein; verbos con sein en aleman; cuando se usa sein en el perfekt; haben o sein; perfekt con haben o sein; perfekt mit sein oder haben; haben oder sein; haben o sein en aleman | verben
 - **Con *sein***: los que van de un sitio a otro (*gehen, fahren, kommen, fliegen*), los que cambian de estado (*aufwachen, sterben, werden*), y *sein* y *bleiben*.
 - **Con *haben***: todos los demás, también los que llevan acusativo y los reflexivos.
 *Ich **bin** nach Berlin gefahren. Ich **habe** einen Film gesehen.*
@@ -12532,6 +12660,17 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# diferencia entre and y or; diferencia entre puerta and y or; diferencia entre or y xor; diferencia entre las puertas logicas; todas las puertas logicas | control-digital
+| Puerta | Da 1 cuando | Función |
+| **AND** | todas las entradas son 1 | $A\cdot B$ |
+| **OR** | alguna es 1 | $A+B$ |
+| **NOT** | la entrada es 0 | $\overline{A}$ |
+| **NAND** | alguna es 0 | $\overline{A\cdot B}$ |
+| **NOR** | todas son 0 | $\overline{A+B}$ |
+| **XOR** | son distintas | $A\oplus B$ |
+| **XNOR** | son iguales | $\overline{A\oplus B}$ |
+OR y XOR solo se diferencian en una fila: con las dos entradas a 1, OR da 1 y XOR da 0.
+Con NAND, o con NOR, se construyen todas las demás. Escríbeme una función, «tabla de verdad de A·B + C», y te hago su tabla.
 # que es el regulador; que es un regulador; que hace el regulador; regulador en un sistema de control; que es el controlador; que hace un controlador; diferencia entre regulador y comparador; regulador pid; que es un regulador pid | automaticos bloques-pid
 El **cerebro** de un sistema de control de lazo cerrado. Recibe el **error**, la diferencia entre lo que quieres y lo que hay, y decide cuánta orden mandar al actuador.
 Tres maneras de reaccionar, que se suman en un **PID**:
@@ -13167,6 +13306,52 @@ Ojo con decir que está en todas partes: en el Partenón o en la *Gioconda* no h
 - **Pentágono**, dada la circunferencia: con dos diámetros perpendiculares, halla el punto medio M de un radio. Con centro en M y abertura hasta el extremo A del otro diámetro, corta el primero en P. **AP** es el lado.
 - **Cualquiera**: divide 360° entre los lados y lleva ese ángulo desde el centro.
 @ italiano
+# pronomi diretti e indiretti; pronombres directos e indirectos en italiano; diferencia entre lo y gli en italiano; pronomi diretti; pronomi indiretti; pronombres de objeto en italiano; differenza tra lo e gli | pronomi-periodo ci-ne-cui
+| | Directo: ¿qué?, ¿a quién ve? | Indirecto: ¿a quién le da? |
+| io | *mi* | *mi* |
+| tu | *ti* | *ti* |
+| lui | ***lo*** | ***gli*** |
+| lei | ***la*** | ***le*** |
+| noi | *ci* | *ci* |
+| voi | *vi* | *vi* |
+| loro | ***li, le*** | ***gli*** (o *loro*, detrás del verbo) |
+- *Vedo Marco: **lo** vedo. Scrivo a Marco: **gli** scrivo.*
+- **Juntos**, el indirecto va delante y cambia: *me lo, te lo, **glielo**, ce lo, ve lo*.
+- En pasado, con *lo, la, li, le* el participio concuerda: *l'ho vist**a***.
+? Ci e ne ; Pronomi relativi
+# gli articoli italiani; articulos en italiano; gli articoli determinativi; articoli determinativi; cuando se usa lo en italiano; il o lo; diferencia entre il y lo; el articulo en italiano; los articulos en italiano | articoli-plurali
+Manda la primera letra de la palabra que va detrás.
+| Delante de | Singular | Plural |
+| Masculino, consonante normal | ***il** libro* | ***i** libri* |
+| Masculino, *s* + consonante, *z*, *gn*, *ps*, *y* | ***lo** studente, **lo** zaino* | ***gli** studenti, **gli** zaini* |
+| Masculino, vocal | ***l'**amico* | ***gli** amici* |
+| Femenino, consonante | ***la** casa* | ***le** case* |
+| Femenino, vocal | ***l'**amica* | ***le** amiche* |
+? Preposizioni articolate ; Plurali
+# c'e o ci sono; c'e e ci sono; ci sono; hay en italiano; como se dice hay en italiano; esserci | ci-ne-cui grammatica
+| Tiempo | Una cosa | Varias |
+| Presente | ***c'è** un problema* | ***ci sono** due problemi* |
+| Imperfetto | ***c'era** un problema* | ***c'erano** due problemi* |
+| Passato prossimo | ***c'è stato** un problema* | ***ci sono stati** due problemi* |
+| Futuro | ***ci sarà** un problema* | ***ci saranno** due problemi* |
+A diferencia del castellano, el verbo **concuerda** con lo que hay. *Hay que* es ***bisogna*** o *si deve*.
+? Ci e ne ; Ser y estar en italiano
+# mi piace o mi piacciono; il verbo piacere; verbo piacere; gustar en italiano; me gusta en italiano; mi piace | forme
+Funciona como *gustar*: manda lo que gusta.
+- Una cosa o un infinitivo: *Mi **piace** la musica. Mi **piace** leggere.*
+- Varias: *Mi **piacciono** i libri.*
+- En pasado, con *essere*, y el participio concuerda: *Mi **è piaciuto** il film. Mi **sono piaciute** le foto.*
+Los pronombres: *mi, ti, gli, le, ci, vi, gli*. Con nombre, *a*: ***a** Marco **piace** il calcio*.
+? Pronomi diretti e indiretti
+# preposiciones de lugar en italiano; in o a en italiano; andare a o in; a roma in italia; ir a en italiano; preposizioni di luogo | articoli-plurali
+| Sitio | Preposición | Ejemplo |
+| Ciudad | *a* | ***a** Roma* |
+| País o región | *in* | ***in** Italia, **in** Toscana* |
+| Casa, escuela, teatro | *a* | ***a** casa, **a** scuola, **a** teatro* |
+| Banco, biblioteca, oficina | *in* | ***in** banca, **in** biblioteca, **in** ufficio* |
+| La casa o la consulta de alguien | *da* | ***da** Marco, **dal** medico* |
+Los países en plural llevan artículo: ***negli** Stati Uniti*.
+? Preposizioni articolate
 # differenza tra bene e buono; bene e buono; bene o buono; buono o bene; diferencia entre bene y buono; bene y buono en italiano; quando si usa bene e buono | parole-che-girano
 | Buono | Bene |
 | Acompaña a un **nombre** y concuerda: *una torta buona* | Acompaña a un **verbo** y no cambia: *canta bene* |
@@ -13193,7 +13378,7 @@ Es lo mismo que «bueno» y «bien». Con *cattivo* y *male* pasa igual.
 | Causa | perché, poiché, dato che, siccome |
 | Consecuencia | quindi, perciò, dunque |
 | Cerrar | infine, insomma, in conclusione |
-# cuando se usa el congiuntivo; quando si usa il congiuntivo; congiuntivo; subjuntivo en italiano; cuando se usa el subjuntivo en italiano | congiuntivo
+# cuando se usa el congiuntivo; quando si usa il congiuntivo; congiuntivo; subjuntivo en italiano; cuando se usa el subjuntivo en italiano; congiuntivo quando si usa; uso del congiuntivo; quando usare il congiuntivo | congiuntivo
 - Opinión: *Penso che **sia** vero.* En español iría en indicativo.
 - Deseo, miedo y duda: *Voglio che tu **venga**. Temo che **piova**.*
 - Impersonales: *Bisogna che, è meglio che.*
@@ -13229,6 +13414,45 @@ La raíz del futuro más **-ei, -esti, -ebbe, -emmo, -este, -ebbero**: *parlerei
 ? congiuntivo ; discorso indiretto
 
 @ portugues
+# acentuacao em portugues; acentuacao; acentuacion en portugues; regras de acentuacao; acentos em portugues; quando se acentua uma palavra; reglas de acentuacion en portugues; acentos en portugues | escrita
+| Tipo | Llevan acento | Ejemplos |
+| Agudas | si acaban en *a*, *e*, *o* (con *s* o sin ella), *-em*, *-ens* | *está, café, avó, também, parabéns* |
+| Graves | si acaban en *-l, -n, -r, -x, -i(s), -u(s), -ão, -um* | *fácil, açúcar, táxi, órgão, álbum* |
+| Esdrújulas | todas | *música, médico, história, água* |
+- Las agudas en *i* o *u* **no** llevan: *aqui, ali*.
+- **´** marca vocal abierta, *avó*; **^**, cerrada, *avô*, *você*.
+- **~** marca sonido nasal: *pão, mãe*.
+- El acento **grave** solo aparece en la **crase**: *à, às, àquele*.
+? Crase ; Plural en portugués
+# plural em portugues; plural en portugues; plural das palavras em ao; plural de ao; plural dos nomes em portugues; como se faz o plural em portugues; como se hace el plural en portugues | escrita
+| Acaba en | Plural | Ejemplo |
+| Vocal | *-s* | *casa, casas* |
+| *-r*, *-z*, *-s* aguda | *-es* | *flor, flores*; *rapaz, rapazes*; *país, países* |
+| *-m* | *-ns* | *homem, homens* |
+| *-al, -el, -ol, -ul* | *-ais, -éis, -óis, -uis* | *jornal, jornais*; *papel, papéis*; *azul, azuis* |
+| *-il* con fuerza; sin fuerza | *-is*; *-eis* | *barril, barris*; *fácil, fáceis* |
+| *-ão* | *-ões*, casi siempre | *lição, lições* |
+| *-ão*, unas pocas | *-ães* o *-ãos* | *pão, pães*; *mão, mãos* |
+Un truco para *-ão*: mira el castellano. *Leones, **leões***; *panes, **pães***; *manos, **mãos***.
+? Acentuación en portugués
+# falaram ou falarao; diferenca entre falaram e falarao; am ou ao; diferencia entre -am y -ao; nasais em portugues; vogais nasais; ditongos nasais; sons nasais em portugues | tempos escrita
+| Final | La fuerza | Tiempo | Ejemplo |
+| ***-am*** | antes: fa**la**ram | pasado | *Eles **falaram** ontem.* |
+| ***-ão*** | al final: fala**rão** | futuro | *Eles **falarão** amanhã.* |
+Suenan casi igual: cambia dónde cae la fuerza.
+**Se escribe nasal** con *~* (*pão, põe*), con *m* delante de *p* y *b* (*campo*) y al final (*bem*), y con *n* en lo demás (*mundo*).
+? Futuro en portugués ; Pretérito perfecto en portugués
+# ha em portugues; hay en portugues; como se dice hay en portugues; haver ou ter; verbo haver; ha dois anos; hace dos anos en portugues | tempos
+***Há*** es *hay* y no cambia nunca de número:
+- ***Há** um livro. **Há** dois livros.* En pasado, ***havia*** o ***houve***.
+- Con tiempo es *hace*: *cheguei **há** dois anos*.
+*Hay que* se dice ***é preciso*** o *tem de se*. Y *tener que*, ***ter de***: *tenho **de** estudar*.
+? Ser y estar en portugués
+# tudo ou todo; todo ou tudo; diferenca entre todo e tudo; diferencia entre todo y tudo; tudo | lexico
+- ***Tudo***: todas las cosas, sin nombre detrás. *Já fiz **tudo**. **Tudo** isto é meu.*
+- ***Todo, toda, todos, todas***: con un nombre. ***Todo** o dia. **Todas** as pessoas.*
+Es la misma pareja que *isto, isso, aquilo* con *este, esse, aquele*: una forma para «cosa», sin género, y otra que concuerda.
+? Falsos amigos en portugués
 # diferenca entre por e para; por e para em portugues; por y para en portugues; quando se usa por e para em portugues; cuando se usa por y para en portugues; diferencia entre por y para en portugues; por ou para | contracoes
 | Para | Por |
 | Destino: *vou para Lisboa* | Paso: *passo por aqui* |
@@ -13284,6 +13508,214 @@ La trampa es *ficar*: en español no hay un solo verbo para eso.
 ? pretérito perfeito ; falsos amigos en portugués
 
 @ catalan
+# quins son els pronoms febles; quins son els pronoms febles en catala; llista de pronoms febles; tots els pronoms febles; taula de pronoms febles; cuales son los pronombres debiles; lista de pronombres debiles en catalan | pronoms-cat hi-en-combinacions
+| Funció | Singular | Plural |
+| Complement directe | *el, la* | *els, les* |
+| *Això* o una idea | *ho* | |
+| Sense article o amb número | *en* | *en* |
+| Complement indirecte | *li* | *els* |
+| Jo i nosaltres | *em* | *ens* |
+| Tu i vosaltres | *et* | *us* |
+| Reflexiu | *es* | *es* |
+| Lloc on vas; *a, en, amb, per* | *hi* | |
+| Lloc d'on véns; *de* | *en* | |
+Canvien de forma segons on van: ***em** miro, m'espera, mirar-**me**, mira'**m***.
+? Pronoms hi i en ; Diferència entre ho i el ; Combinacions de pronoms
+# quan s'escriu ce trencada; ce trencada; us de la ce trencada; quan es posa ce trencada; quan s'escriu ç; ce trencada en catala; ç en catalan; cuando se escribe ç en catalan; cuando se usa la ç en catalan | ortografia-cat
+La **ç** sona com una essa sorda. S'escriu només en dos llocs:
+- Davant de *a*, *o*, *u*: *caça, cançó, forçut*.
+- A final de paraula: *braç, feliç, dolç*.
+Davant de *e* i *i* hi va *c*. Per això *plaça* fa *places*, i *caçar*, *cacem*. Mai no comença una paraula.
+? Essa sorda i essa sonora ; Quan s'accentua una paraula
+# essa sorda i essa sonora; essa sorda i sonora; sons sords i sonors; sons sords i sons sonors; quan s'escriu ss; quan s'escriu una essa o dues; ese sorda y sonora en catalan; so de la essa; quan s'escriu z en catala | ortografia-cat apostrof-dieresi
+| So | S'escriu | Exemples |
+| **Sorda** | *s* a principi de paraula o darrere d'una consonant | *sopa, cansat, falsa* |
+| | *ss* entre vocals | *passar, rossa* |
+| | *c* davant de *e*, *i*; *ç* davant de *a*, *o*, *u* o al final | *cel, cinema, plaça, braç* |
+| **Sonora** | *s* entre vocals | *casa, rosa* |
+| | *z* a principi de paraula o darrere de consonant | *zero, onze, colze* |
+La parella que ho demostra: *rosa*, sonora, i *rossa*, sorda. El valencià central, o apitxat, no fa la sonora.
+? Quan s'escriu ce trencada ; Dialectes del català
+# ela geminada; l·l; que es la ela geminada; quan s'escriu ela geminada; quan s'escriu l·l; paraules amb ela geminada; ele geminada en catalan | ortografia-cat
+Dues eles separades per un punt volat: **l·l**. Surt en paraules cultes:
+- *al·lèrgia, col·legi, il·lusió, intel·ligent, novel·la, pel·lícula, excel·lent, tranquil·la*.
+No és la *ll* de *lluna* ni la *l* de *pala*. Si la paraula es parteix a final de ratlla, el punt es canvia per un guionet: *col-legi*.
+? Quan s'escriu ce trencada ; Errors de català
+# g o j; quan s'escriu g o j; quan s'escriu g i quan s'escriu j; tg o tj; g y j en catalan; platja o platga | ortografia-cat lexic-cat
+| Davant de | S'escriu | Exemples |
+| *e*, *i* | *g*, *tg* | *gent, girafa, metge, viatge* |
+| *a*, *o*, *u* | *j*, *tj* | *jardí, jove, jugar, platja, mitjó* |
+Per això la lletra canvia dins d'una família: *platja, platges*; *viatge, viatjar*; *menjar, mengem*.
+**Excepcions**, amb *j* davant de *e*: *objecte, projecte, subjecte, injecció, majestat, jerarquia, Jesús*.
+? Plural en català ; Quan s'escriu ce trencada
+# plural en catala; com es fa el plural en catala; formacio del plural en catala; plurals en catala; plural en catalan; como se hace el plural en catalan; com es fa el plural | ortografia-cat lexic-cat
+| Acaba en | Plural | Exemples |
+| *-a* sense força | *-es* | *casa, cases*; *amiga, amigues*; *plaça, places*; *pluja, pluges* |
+| Vocal amb força | molts, *-ns* | *pa, pans*; *mà, mans*; *camió, camions* |
+| | alguns, *-s* | *cafè, cafès*; *sofà, sofàs* |
+| *-s*, *-ç*, *-x* (masculins aguts) | *-os* | *gos, gossos*; *braç, braços*; *peix, peixos* |
+| *-sc*, *-st*, *-xt*, *-ig* (masculins) | dues formes | *bosc, boscos* o *boscs*; *text, textos* o *texts* |
+| La resta | *-s* | *llibre, llibres*; *tren, trens* |
+? G o j ; Quan s'accentua una paraula
+# haver-hi; hi ha o hi han; verb haver-hi; quan s'usa haver-hi; hay en catalan; com es diu hay en catala; haver-hi en catala | verbs-cat haver-de-relatius
+Per dir que una cosa existeix. En la llengua formal va sempre en **singular**:
+| Temps | Exemple |
+| Present | *hi ha tres cadires* |
+| Imperfet | *hi havia molta gent* |
+| Passat | *hi va haver un accident* |
+| Perfet | *hi ha hagut dos exàmens* |
+| Futur | *hi haurà canvis* |
+*N'hi ha tres*: el nom sense article es canvia per *en*.
+Compte: *hay que* no és *hi ha que*. És ***cal*** o ***s'ha de***.
+? Errors de català ; Ser i estar en català
+# ser i estar en catala; ser o estar en catala; diferencia entre ser i estar; quan s'usa ser i quan s'usa estar; ser y estar en catalan; soc a casa o estic a casa | verbs-cat
+| Vols dir | Verb | Exemple |
+| On és algú o alguna cosa | *ser* | *Soc a casa. El llibre és a la taula.* |
+| Com és | *ser* | *És alta. És de Reus.* |
+| Com es troba | *estar* | *Està cansada. Està trist.* |
+| Quant de temps s'hi queda | *estar* | *M'hi estic una hora.* |
+En valencià, *estar* també val per dir on és algú: *està a casa*. *Soc* va sense accent des de la reforma de 2016.
+? Haver-hi ; Errors de català
+# verb anar; com es conjuga el verb anar; conjugacio del verb anar; conjuga el verb anar; conjugar anar en catala; verbo anar en catalan | verbs-cat subjuntiu-participi
+| Temps | Formes |
+| Present | *vaig, vas, va, anem, aneu, van* |
+| Imperfet | *anava, anaves, anava, anàvem, anàveu, anaven* |
+| Futur | *aniré, aniràs, anirà, anirem, anireu, aniran* |
+| Condicional | *aniria, aniries, aniria, aniríem, aniríeu, anirien* |
+| Subjuntiu present | *vagi, vagis, vagi, anem, aneu, vagin* (en valencià, *vaja, vages, vaja, anem, aneu, vagen*) |
+| Participi i gerundi | *anat*, *anant* |
+| Imperatiu | *ves, vagi, anem, aneu, vagin* |
+Compte: ***vaig anar*** és passat, no futur. *Voy a ir* es diu ***aniré***.
+? Passat perifràstic ; Ser i estar en català
+# diferencia entre ho i el; ho o el; el o ho; quan s'usa ho; quan s'usa el pronom ho; pronom ho; ho y el en catalan | pronoms-cat
+| Pronom | Substitueix | Exemple |
+| ***el*** | un nom masculí concret | *Compro el pa. **El** compro.* |
+| ***ho*** | *això*, *allò* | *Compro això. **Ho** compro.* |
+| ***ho*** | tota una oració | *Dic que vindrà. **Ho** dic.* |
+| ***ho*** | un atribut | *És alta. **Ho** és.* |
+Si pots dir de quina cosa parles amb un nom, *el, la, els, les*. Si és una idea, *ho*.
+? Pronoms hi i en ; Pronoms febles
+# pronoms hi i en; hi i en; diferencia entre hi i en; quan s'usa hi; quan s'usa en; quan s'usa el pronom hi; quan s'usa el pronom en; hi y en en catalan | hi-en-combinacions pronoms-cat
+| Pronom | Substitueix | Exemple |
+| ***hi*** | un lloc on vas o on ets | *Vaig a Girona. **Hi** vaig.* |
+| ***hi*** | un complement amb *a*, *en*, *amb* o *per* | *Penso en l'examen. **Hi** penso.* |
+| ***en*** | un lloc d'on véns | *Vinc de Girona. **En** vinc.* |
+| ***en*** | un complement amb *de* | *Parlo de tu. **En** parlo.* |
+| ***en*** | un nom sense article o amb un número | *Compro pa. **En** compro. Compro tres pans. **En** compro tres.* |
+Mira la preposició: si és *de*, ***en***; si és una altra, ***hi***.
+? Diferència entre ho i el ; Combinacions de pronoms
+# per que i perque; diferencia entre per que i perque; perque o per que; per que o perque; quan s'escriu perque; porque y por que en catalan | haver-de-relatius
+| Forma | Quan | Exemple |
+| ***per què*** | en preguntes, directes o no | *Per què rius? No sé per què rius.* |
+| ***perquè*** | la causa | *Ric perquè estic content.* |
+| ***perquè***, amb subjuntiu | la finalitat | *T'ho dic perquè ho sàpigues.* |
+| ***el perquè*** | és un nom: el motiu | *Vull saber el perquè.* |
+? Per i per a ; Connectors en català
+# oracions condicionals en catala; condicional en catala; condicional en catalan; si tingues o si tindria; oracions condicionals; frases condicionals en catala | subjuntiu-participi sintaxi-cat
+| Tipus | Fórmula | Exemple |
+| Possible | *si* + present, futur | *Si plou, no sortirem.* |
+| Difícil | *si* + imperfet de subjuntiu, condicional | *Si tingués temps, hi aniria.* |
+| Ja impossible | *si* + plusquamperfet de subjuntiu, condicional perfet | *Si hagués estudiat, hauria aprovat.* |
+Darrere de *si* no hi va mai un condicional: no es diu «si tindria».
+? Present i imperfet de subjuntiu ; Errors de català
+# gerundi incorrecte; us del gerundi; gerundi de posterioritat; quan s'usa el gerundi; gerundi en catala; gerundio en catalan | subjuntiu-participi
+El gerundi explica una acció que passa **alhora** o **de quina manera** es fa:
+- *Va sortir cridant. Aprèn llegint.*
+**No** pot explicar el que passa **després**, ni una conseqüència: «va caure, trencant-se el braç» s'escriu ***va caure i es va trencar el braç***.
+? Errors de català
+# com es fa un resum; com fer un resum; com es fa un resum en catala; fer un resum; resum en catala; resumen en catalan; como se hace un resumen en catalan | comprensio-cat
+1. **Llegeix dues vegades** i marca la idea de cada paràgraf.
+2. Troba el **tema**, de què parla, i la **tesi**, què en defensa.
+3. Escriu les idees **en ordre** i unides amb connectors.
+4. Amb **les teves paraules**, en tercera persona i sense opinar.
+5. Fora exemples, xifres i cites.
+Si no et diuen res més, que faci entre un quart i un terç del text.
+? Tema i tesi ; Connectors en català
+# comentari de text en catala; com es fa un comentari de text; com es fa un comentari de text en catala; comentari de text; comentario de texto en catalan; como se hace un comentario de texto en catalan | comprensio-cat connectors-ironia
+1. **Tema**: una etiqueta curta, sense verb i sense opinió.
+2. **Tesi**: què defensa qui escriu, en una frase.
+3. **Resum**: les idees en ordre, amb les teves paraules.
+4. **Estructura**: què fa cada part i quins connectors les uneixen.
+5. **Com ho diu**: persona, adjectius que valoren, ironia, registre.
+6. **La teva opinió**, si te la demanen: una idea clara i dues raons.
+Mira el model d'examen de la teva comunitat: diu exactament què et demanaran.
+? Com es fa un resum ; Text argumentatiu en català
+# text argumentatiu en catala; com es fa un text argumentatiu; com s'escriu un text argumentatiu; redaccio en catala; com es fa una redaccio en catala; redaccion en catalan; texto argumentativo en catalan | connectors-ironia comprensio-cat
+1. **Tesi**: què defenses, en una frase. *Crec que…*
+2. **Primera raó** i un exemple. *D'una banda…*
+3. **Segona raó**, diferent de la primera. *A més…*
+4. **L'objecció**: què diria qui no hi està d'acord, i què li contestes. *Hi ha qui diu que… Tanmateix…*
+5. **Tancament**: la tesi, amb altres paraules. *Per tot això…*
+Al final, repassa pronoms, accents i *haver de*.
+? Connectors en català ; Errors de català
+# tipus de text; tipologia textual; tipus de textos en catala; tipologies textuals; tipos de texto en catalan | connectors-ironia
+| Tipus | Què vol | Pista |
+| Narratiu | que segueixis uns fets | verbs en passat |
+| Descriptiu | que ho vegis | adjectius |
+| Expositiu | que ho entenguis | definicions i dades |
+| Argumentatiu | convèncer-te | tesi i raons |
+| Instructiu | que ho facis | imperatius i passos |
+| Conversacional | parlar amb algú | torns de paraula |
+? Text argumentatiu en català ; Connectors en català
+# etapes de la literatura catalana; historia de la literatura catalana; literatura catalana; autors catalans; literatura catalana resum; etapas de la literatura catalana; autores catalanes | literatura-cat modernisme-noucentisme avantguarda-postguerra
+| Etapa | Quan | Qui |
+| Edat mitjana | Segles XIII a XV | Ramon Llull, Ausiàs March, Joanot Martorell |
+| Edat moderna | Segles XVI a XVIII | Poca literatura culta; molta de popular |
+| Renaixença | Segle XIX | Aribau, Verdaguer, Guimerà, Oller |
+| Modernisme | 1892-1911 | Maragall, Rusiñol, Víctor Català |
+| Noucentisme | 1906-1923 | Eugeni d'Ors, Josep Carner |
+| Avantguardes | Fins a la guerra | Salvat-Papasseit, Foix |
+| Postguerra i exili | 1939-1975 | Rodoreda, Espriu, Calders, Pere Quart |
+| Des de la democràcia | 1975 en endavant | Montserrat Roig, Quim Monzó, Jesús Moncada |
+? Modernisme i Noucentisme ; Característiques de la Renaixença
+# caracteristiques de la renaixença; autors de la renaixença; la renaixença resum; la renaixença catalana; caracteristicas de la renaixença; renaixença caracteristiques | literatura-cat
+**Què és**: el moviment del segle XIX que torna a fer del català una llengua de cultura.
+**Quan**: se sol començar amb «La pàtria», d'Aribau, de **1833**.
+**Què vol**: recuperar la llengua, la història i les llegendes. Hi pesa el Romanticisme.
+**Fites**: els **Jocs Florals** es restauren el 1859.
+| Gènere | Autor | Obra |
+| Poesia | Jacint Verdaguer | *L'Atlàntida*, *Canigó* |
+| Teatre | Àngel Guimerà | *Terra baixa* |
+| Novel·la | Narcís Oller | *La febre d'or* |
+? Modernisme i Noucentisme ; De què tracta Terra baixa
+# avantguardes catalanes; avantguardes en catala; avantguarda catalana; poesia d'avantguarda; que es un cal·ligrama; caracteristiques de les avantguardes; vanguardias catalanas | avantguarda-postguerra
+Trenquen amb la manera d'escriure d'abans.
+- **Cal·ligrama**: les paraules dibuixen el que diuen.
+- **Vers lliure** i paraules soltes, sense puntuació.
+- **Temes nous**: la ciutat, la màquina, el somni.
+**Joan Salvat-Papasseit** porta el futurisme i els cal·ligrames; **J. V. Foix** acosta la poesia al somni, prop del surrealisme.
+? Etapes de la literatura catalana
+# argument de la plaça del diamant; de que tracta la plaça del diamant; de que va la plaça del diamant; resum de la plaça del diamant; argumento de la plaça del diamant; argumento de la plaza del diamante; de que trata la plaça del diamant; de que trata la plaza del diamante; de que va la plaza del diamante; que passa a la plaça del diamant | avantguarda-postguerra
+La **Natàlia** coneix en **Quimet** ballant a la plaça del Diamant, a Gràcia. S'hi casa, i ell li canvia el nom per **Colometa**. Omple la casa de coloms i ho decideix tot; ella treballa i s'ofega.
+Arriba la **guerra**. En Quimet mor al front i la Natàlia es queda sola, amb dos fills i molta gana. L'adroguer, l'**Antoni**, li dona feina i després s'hi casa.
+Anys més tard, una matinada torna a la plaça i **crida**: treu tot el que duia a dins i torna a ser la Natàlia.
+**Temes**: la identitat perduda i recuperada, la vida d'una dona, la guerra i la postguerra.
+**Símbols**: els **coloms**, la vida que no ha triat; el **crit**, l'alliberament.
+**Com ho explica**: en primera persona, amb la llengua de cada dia.
+? Mercè Rodoreda ; De què tracta Mirall trencat
+# argument de mirall trencat; de que tracta mirall trencat; de que va mirall trencat; resum de mirall trencat; argumento de mirall trencat; de que trata mirall trencat | avantguarda-postguerra
+Novel·la de Mercè Rodoreda, de 1974. És la història de **tres generacions** d'una família de Barcelona.
+**Teresa Goday**, filla d'una peixatera, puja de classe amb els seus matrimonis i viu en una torre amb jardí, plena de secrets. La seva filla **Sofia** es casa amb l'**Eladi**, i els nets creixen allà. Amb la guerra, la casa queda buida i al final desapareix.
+**El títol**: cada tros del mirall reflecteix una part de la història. Per això la veiem des de molts personatges.
+**Temes**: el pas del temps, els secrets, la decadència d'una família.
+? De què tracta La plaça del Diamant ; Mercè Rodoreda
+# argument de solitud; de que tracta solitud; de que va solitud; resum de solitud; argumento de solitud; de que trata solitud | modernisme-noucentisme
+Novel·la de **Víctor Català**, el nom amb què signava Caterina Albert, de 1905.
+La **Mila** puja amb el marit, en **Matias**, a viure a una ermita. Ell és mandrós i la deixa sola. En **Gaietà**, el pastor, li ensenya a mirar la muntanya. L'**Ànima**, un caçador ferotge, mata el pastor i ataca la Mila. Ella deixa el marit i **baixa sola**.
+**Temes**: una dona que descobreix qui és, la soledat, la natura.
+**Per què és modernista**: el paisatge és el mirall del que sent i la protagonista s'enfronta sola al món.
+? Modernisme i Noucentisme
+# argument de terra baixa; de que tracta terra baixa; de que va terra baixa; resum de terra baixa; argumento de terra baixa; de que trata terra baixa | literatura-cat
+Drama d'**Àngel Guimerà**, de 1897.
+En **Sebastià**, l'amo, necessita casar-se amb una noia rica. Per fer callar la gent, casa la **Marta**, a qui domina des de petita, amb en **Manelic**, un pastor innocent. Però en Manelic i la Marta s'acaben estimant. Al final, en Manelic mata l'amo, crida *«He mort el llop!»* i se'n va amb ella a la muntanya.
+**Símbols**: la **terra alta** és la puresa; la **terra baixa**, l'abús i la mentida; el **llop**, en Sebastià.
+**Temes**: el poder de l'amo, l'amor que allibera, la justícia.
+? Característiques de la Renaixença
+# argument de canigo; de que tracta canigo; de que va canigo; resum de canigo; argumento de canigo; de que trata canigo | literatura-cat
+Poema èpic de **Jacint Verdaguer**, de 1886. Barreja la història i la llegenda dels Pirineus, en temps de lluita contra els musulmans.
+**Gentil**, un jove cavaller, s'enamora i segueix la fada **Flordeneu** al Canigó, i abandona la guàrdia. El seu oncle, el comte **Guifré**, el mata en un rampell. Se'n penedeix i funda el monestir de Sant Martí del Canigó.
+**Temes**: el naixement de Catalunya, l'amor i el deure, la fe que venç les fades.
+? Característiques de la Renaixença
 # per i per a; quan s'escriu per i quan per a; diferencia entre per i per a; per o per a; per y per a en catalan; quan s'usa per a | haver-de-relatius
 | *Per* | *Per a* |
 | la **causa**: *ho fa per tu* (perquè t'estima) | el **destinatari**: *és per a tu* |
@@ -13342,6 +13774,47 @@ Si una aguda acaba en diftong, com *estiu* o *espai*, tampoc en porta.
 ? dièresi ; accents diacrítics
 
 @ valenciano
+# argument d'el veri del teatre; de que tracta el veri del teatre; de que va el veri del teatre; resum d'el veri del teatre; argumento de el veri del teatre; de que trata el veri del teatre | narrativa-teatre
+Obra de **Rodolf Sirera**, de 1978. Passa a París, el 1784.
+Un **marqués** convida a sa casa un actor famós, **Gabriel de Beaumont**, i li demana que represente la mort de Sòcrates. Li fa beure una copa. L'actuació no el convenç: no vol una mort fingida, vol veure'n una de veritat.
+**Temes**: la ficció i la realitat, el poder de qui paga, fins on pot arribar l'art.
+? Autors valencians
+# com es fa un resum en valencia; resum en valencia; resumen en valenciano; como se hace un resumen en valenciano | comentari-val
+1. **Llig dues vegades** i marca la idea de cada paràgraf.
+2. Escriu les idees **en ordre**, unides amb connectors.
+3. Amb **les teues paraules**, en tercera persona i sense opinar.
+4. Fora exemples, xifres i cites.
+Si no et diuen res més, que faça entre un quart i un terç del text.
+? Connectors en valencià
+# text argumentatiu en valencia; com es fa un text argumentatiu en valencia; com s'escriu un text argumentatiu en valencia; redaccion en valenciano; texto argumentativo en valenciano | escriure-val text-revisio
+1. **Tesi**: què defens, en una frase. *Crec que…*
+2. **Dues raons** de classe diferent: una dada, un exemple, una comparació, l'opinió d'algú que en sap.
+3. **L'objecció**: què diria qui no hi està d'acord, i què li contestes.
+4. **Tancament**: la tesi, amb altres paraules.
+Al final, repassa: *he de* i no «tinc que», *cal* i no «hi ha que», i els accents.
+? Errors en valencià ; Modalització
+# haver-hi en valencia; haver-hi o estar; haver-hi tindre i estar; ser i estar en valencia; ser o estar en valencia; ser y estar en valenciano; hay en valenciano | verbs-val
+| Vols dir | Es diu |
+| *hay tres sillas* | ***hi ha** tres cadires*, sempre en singular |
+| *hay que ir* | ***cal** anar-hi*, ***s'ha d'**anar* |
+| *tengo que ir* | ***he d'**anar* |
+| *está en casa* | ***està** a casa* o ***és** a casa* |
+| *está cansada* | ***està** cansada* |
+? Errors en valencià
+# argument de tirant lo blanc; de que tracta tirant lo blanc; de que va tirant lo blanc; resum de tirant lo blanc; argumento de tirant lo blanc; de que trata tirant lo blanc; caracteristiques de tirant lo blanc; argument del tirant lo blanc | literatura-val
+Novel·la de **Joanot Martorell**, impresa a València en **1490**.
+**Tirant**, un cavaller bretó, s'arma cavaller a Anglaterra i lluita a Sicília i a Rodes. L'emperador de Constantinoble el crida contra els turcs, i allí s'enamora de la princesa **Carmesina**. Un naufragi el porta al nord d'Àfrica; torna, allibera l'Imperi i mor de malaltia. Ella mor de dolor.
+**Per què és moderna**: Tirant és un home, no un heroi màgic. Venç amb estratègia, cau, es trenca una cama i mor al llit. Hi ha humor i amor carnal.
+**Cervantes** la salva del foc al *Quixot*: en diu el millor llibre del món.
+? Ausiàs March ; Segle d'Or
+# caracteristiques d'ausias march; poesia d'ausias march; temes d'ausias march; estil d'ausias march; caracteristicas de ausias march; ausias march temas | literatura-val
+Poeta valencià del segle XV, el gran líric de l'Edat Mitjana en la nostra llengua.
+- **La llengua**: deixa el provençal dels trobadors i escriu en la seua.
+- **L'amor**: una lluita entre el cos i l'esperit, no un joc de cortesia.
+- **Les imatges**: la mar en tempesta, el malalt, el condemnat.
+- **El to**: sincer i dur; parla d'ell mateix.
+**Obres**: cants d'amor, cants de mort i el *Cant espiritual*. El poema més conegut comença *«Veles e vents han mos desigs complir»*.
+? De què tracta Tirant lo Blanc ; Segle d'Or
 # modalitzacio; marques de modalitzacio; que es la modalitzacio; modalizacion en valenciano; com es comenta un text en valencia; comentari de text en valencia | comentari-val marques-registre
 Com es nota qui parla dins d'un text.
 - **Primera persona**: *crec, al meu parer*.
@@ -13377,6 +13850,102 @@ Quan qui parla s'amaga, hi ha **impersonalitat**: *es diu que*, passives, tercer
 | desde | des de |
 | bueno, pues | bé, doncs |
 @ gallego
+# acentuacion en galego; regras de acentuacion; regras de acentuacion en galego; cando se acentua unha palabra; cando leva til unha palabra; acentuacion en gallego; reglas de acentuacion en gallego; til en galego; onde vai o acento | gramatica-gal
+**Agudas**: levan til se rematan en vogal, ou en vogal con *n*, *s* ou *ns*. *Avó, camión, cafés, ningún*.
+**Graves**: ao revés. *Móbil, túnel, difícil*. *Exame* e *casas* non levan.
+**Esdrúxulas**: sempre. *Médico, música*.
+**Tres avisos**:
+- Un **ditongo decrecente** ao final deixa a aguda sen til: *cantei, papeis, azuis*.
+- *Historia, lingua* e *auga* tampouco levan: *ia* e *ua* son unha soa sílaba.
+- *Í* e *ú* tónicas ao lado de *a, e, o* levan til: *país, aínda, río*.
+? Acento diacrítico en galego ; Erros en galego
+# acento diacritico en galego; cando leva acento diacritico; til diacritico; til diacritico en galego; acentos diacriticos en gallego; palabras con til diacritico; acento diacritico en gallego | gramatica-gal
+O til que separa dúas palabras que se escriben igual.
+| Con til | Sen til |
+| *é*, de ser | *e*, conxunción |
+| *só*, soamente | *so*, debaixo de |
+| *máis*, cantidade | *mais*, pero |
+| *dá*, de dar | *da*, *de* + *a* |
+| *vén*, de vir | *ven*, de ver |
+| *pé*, do corpo | *pe*, a letra |
+| *óso*, do esqueleto | *oso*, o animal |
+| *fóra*, lugar | *fora*, de ser ou de ir |
+| *présa*, apuro | *presa*, a que está no cárcere |
+| *nós*, *vós*, tónicos | *nos*, *vos*, átonos |
+? Acentuación en galego
+# dativo de interese; dativo de solidariedade; dativo de solidariedade e de interese; diferenza entre dativo de solidariedade e de interese; que e o te solidariedade; dativo de interes en gallego; pronome de solidariedade | contraccions-pronomes
+Dous pronomes que se poden quitar sen que a frase perda o sentido.
+| Dativo | Que fai | Exemplo |
+| De **solidariedade** | mete na escena a quen escoita | *Isto **che** é así.* |
+| De **interese** | marca a quen lle afecta a acción | *O neno non **me** come nada.* |
+O de solidariedade só pode ser *che, lle, vos* ou *lles*: as formas de quen escoita. É moi propio do galego.
+? Te ou che ; Colocación do pronome
+# cantigas medievais; tipos de cantigas; que son as cantigas de amigo; cantigas de amigo; cantigas de amor; cantigas de escarnio; que e unha cantiga de amigo; diferenza entre cantiga de amor e cantiga de amigo; lirica galego-portuguesa; clases de cantigas | sociolinguistica-gal literatura-gal
+| Cantiga | Quen fala | De que vai |
+| De **amigo** | unha moza | agarda polo amigo; o mar, a fonte, as ondas; versos que se repiten |
+| De **amor** | un home | canta unha dama que non lle fai caso; sofre a *coita* |
+| De **escarnio e maldicir** | o trobador | burla: con dobre sentido, escarnio; ás claras, maldicir |
+**Quen**: Martín Códax, Mendiño, Don Denís. **Afonso X** escribiu as *Cantigas de Santa María*, relixiosas.
+**Onde están**: no *Cancioneiro da Ajuda*, no *da Vaticana* e no *da Biblioteca Nacional* de Lisboa.
+? Etapas da literatura galega
+# as irmandades da fala; irmandades da fala; que foron as irmandades da fala; que son as irmandades da fala; las irmandades da fala | sociolinguistica-gal nos-vangarda
+Asociacións que naceron na Coruña en **1916**, impulsadas por **Antón Villar Ponte**.
+- **Que querían**: que o galego se usase en todo, tamén en público e por escrito.
+- **Que fixeron**: mitins, teatro e concursos en galego, e o periódico *A Nosa Terra*.
+- **Que veu despois**: delas saen o nacionalismo galego organizado e boa parte do **Grupo Nós**.
+? Grupo Nós ; Etapas da literatura galega
+# caracteristicas do rexurdimento; o rexurdimento resumo; autores do rexurdimento; rexurdimento caracteristicas; caracteristicas del rexurdimento; as tres voces do rexurdimento | literatura-gal
+**Que é**: a volta do galego á literatura no século XIX, despois de tres séculos case sen escribirse.
+**Cando**: empeza en **1863**, con *Cantares gallegos*. Antes, os primeiros Xogos Florais, en 1861.
+| Voz | Quen | Obra |
+| Íntima | Rosalía de Castro | *Cantares gallegos*, *Follas novas* |
+| Cívica | Curros Enríquez | *Aires da miña terra* |
+| Épica | Eduardo Pondal | *Queixumes dos pinos* |
+? Diferenza entre Cantares gallegos e Follas novas ; Etapas da literatura galega
+# diferenza entre cantares gallegos e follas novas; cantares gallegos e follas novas; temas de cantares gallegos; temas de follas novas; temas de rosalia de castro; diferencia entre cantares gallegos y follas novas | literatura-gal
+| | *Cantares gallegos* | *Follas novas* |
+| Ano | 1863 | 1880 |
+| De onde sae | de cantigas populares | da propia intimidade |
+| Quen fala | o pobo | unha persoa soa, diante da dor |
+| Temas | costumes, paisaxe, emigración, queixa contra Castela | a sombra, a morte, o paso do tempo; as viúvas dos vivos |
+As dúas falan de quen marcha e de quen queda.
+? Características do Rexurdimento
+# poesia social en galego; a poesia social galega; que e a poesia social en galego; poesia social galega; longa noite de pedra temas; temas de longa noite de pedra | nos-vangarda
+Poesía que denuncia a inxustiza e a falta de liberdade, con palabras sinxelas para chegar a moita xente.
+O libro que a representa é ***Longa noite de pedra*** (1962), de **Celso Emilio Ferreiro**: a pedra que o rodea todo é a **ditadura**.
+**Temas**: a opresión, a solidariedade cos que sofren, a lingua proletaria do seu pobo, a esperanza.
+? Celso Emilio Ferreiro
+# argumento da esmorga; de que vai a esmorga; de que trata a esmorga; resumo da esmorga; argumento de a esmorga; de que va a esmorga | narrativa-actual
+Novela de **Eduardo Blanco Amor**, de 1959.
+**Cibrán** declara diante dun xuíz. Conta un día enteiro de esmorga, de taberna en taberna, con **Bocas** e **Milhomes**, por Auria, que é Ourense. Beben, foxen e fan dano, ata que todo remata en morte.
+**Como o conta**: só oímos a Cibrán. As preguntas do xuíz non aparecen: están marcadas cunhas raias.
+**Temas**: a violencia, o destino, a xente que ninguén quere, o que non se pode dicir en voz alta.
+? Etapas da literatura galega
+# argumento de o lapis do carpinteiro; de que vai o lapis do carpinteiro; de que trata o lapis do carpinteiro; resumo de o lapis do carpinteiro; argumento do lapis do carpinteiro; argumento de el lapiz del carpintero; de que va el lapiz del carpintero; de que va o lapis do carpinteiro | narrativa-actual
+Novela de **Manuel Rivas**, de 1998.
+**Herbal**, un antigo garda, lembra o ano 1936. Vixiou no cárcere de Santiago o doutor **Daniel Da Barca**, republicano, namorado de **Marisa Mallo**. Herbal leva na orella o lapis dun pintor ao que matou, e a voz do pintor fálalle e cámbiao.
+**Temas**: a memoria da guerra, o amor que resiste, a culpa.
+**Símbolo**: o **lapis**, a arte e a conciencia que non calan.
+? Etapas da literatura galega
+# argumento de merlin e familia; de que vai merlin e familia; de que trata merlin e familia; resumo de merlin e familia; de que va merlin e familia | narrativa-actual
+Novela de **Álvaro Cunqueiro**, de 1955.
+**Felipe de Amancia**, xa vello, lembra cando era criado de **Merlín** en Miranda, unha casa galega. Alí chegan visitas de todo o mundo con cousas estragadas polo encanto, e o mago arránxaas.
+**Temas**: a fantasía dentro da vida de cada día, a memoria, o gusto por contar.
+? Etapas da literatura galega
+# como se fai un resumo en galego; como facer un resumo; resumo en galego; como se fai un resumo; resumen en gallego; como se hace un resumen en gallego | comentario-gal
+1. **Le dúas veces** e marca a idea de cada parágrafo.
+2. Escribe as ideas **en orde**, unidas con conectores.
+3. Coas **túas palabras**, en terceira persoa e sen opinar.
+4. Fóra exemplos, cifras e citas.
+Se non che din outra cousa, que ocupe entre un cuarto e un terzo do texto.
+? Conectores en galego
+# texto argumentativo en galego; como se fai un texto argumentativo; como se escribe un texto argumentativo en galego; como facer unha redaccion en galego; texto argumentativo en gallego; redaccion en galego | argumentar-gal
+1. **Tese**: que defendes, nunha frase. *Penso que…*
+2. **Dúas razóns** de clase distinta: un dato, un exemplo, unha comparación, a opinión de quen sabe.
+3. **A obxección**: que diría quen non está de acordo, e que lle respondes. *Hai quen di que… Porén…*
+4. **Peche**: a tese, con outras palabras. *Por todo isto…*
+Ao rematar, repasa os pronomes, os acentos e os castelanismos.
+? Conectores en galego ; Erros en galego
 # comentario de texto en galego; comentario de texto en gallego; como fago un comentario de texto en galego; como facer un comentario de texto en galego; como se fai un comentario de texto en galego; como se hace un comentario de texto en gallego; comentario de texto galego | comentario-gal
 1. **Le dúas veces**. Na segunda, marca a frase que o resume todo.
 2. **Tema**: de que trata, nunha frase curta e sen opinión.
@@ -13431,6 +14000,109 @@ A gheada e o seseo son trazos propios do galego, non erros.
 | rodilla | xeonllo |
 | silla | cadeira |
 @ euskera
+# negacion en euskera; como se hace la negacion en euskera; la negacion en euskera; como se niega en euskera; ez en euskera; frases negativas en euskera; ezezkoa; orden de la frase negativa en euskera | perpausak konparatu
+Se pone ***ez*** y el auxiliar salta delante, pegado a él:
+| Afirmativa | Negativa |
+| *Filma ikusi **dut**.* | ***Ez dut** filma ikusi.* |
+| *Etorriko **da**.* | ***Ez da** etorriko.* |
+| *Badakit.* | ***Ez dakit**.* |
+| *Dirua daukat.* | ***Ez** daukat diru**rik**.* |
+Con *ez*, lo que no hay suele llevar **-(r)ik**, el partitivo.
+? Partitivo en euskera ; Orden de la frase en euskera
+# porque en euskera; como se dice porque en euskera; la causa en euskera; causa en euskera; kausa perpausak; kausazko perpausak; kausa; lako en euskera; izan ere; por que en euskera | perpausak lokailuak
+| Forma | Cómo va | Ejemplo |
+| ***-(e)lako*** | pegada al auxiliar | *Berandu nator, autobusa galdu dud**alako**.* |
+| ***izan ere*** | al empezar otra frase | *Ez nator. **Izan ere**, gaixo nago.* |
+| ***bait-*** | delante del auxiliar | *Etxera noa, berandu **baita**.* |
+| ***zergatik*** | para preguntar | ***Zergatik** ez zara etorri?* |
+Con *-lako*: *da* pasa a *delako*; *dut*, a *dudalako*; *dago*, a *dagoelako*.
+? Subordinadas en euskera ; Conectores en euskera
+# genitivo en euskera; que es el genitivo en euskera; diferencia entre -ren y -ko; ren y ko en euskera; noren eta nongo; noren; nongo; de en euskera; como se dice de en euskera | deklinabidea
+En euskera hay dos «de»:
+| Caso | Pregunta | Ejemplo |
+| ***-(r)en*** | *noren?*, ¿de quién? | *Miren**en** etxea*, la casa de Miren |
+| ***-ko*** | *nongo?*, ¿de dónde?, ¿de qué sitio? | *Bilbo**ko** kaleak*, las calles de Bilbao |
+*-ko* sirve también para el tiempo: *atzo**ko** egunkaria*, el periódico de ayer.
+Los dos van **delante** del nombre: primero el dueño, después la cosa.
+? Casos de la declinación
+# absolutivo; que es el absolutivo; absolutivo en euskera; que es el absolutivo en euskera; diferencia entre absolutivo y ergativo; absolutivo y ergativo; diferencia entre nor y nork; nor y nork | ergatiboa aditza
+| Caso | Quién lo lleva | Ejemplo |
+| **Absolutivo** (*nor*), sin marca | quien va o es, y lo que alguien hace o compra | ***Ane** etorri da. Anek **liburua** erosi du.* |
+| **Ergativo** (*nork*), con *-k* | quien le hace algo a algo | ***Anek** liburua erosi du.* |
+Mira el auxiliar: con *da*, solo hay absolutivo. Con *du*, hay alguien que hace, con *-k*, y algo hecho, sin nada.
+? Ergativo en euskera ; Nor-nork
+# diferencia entre -a y -ak; que significa -ak en euskera; el articulo en euskera; articulo en euskera; plural en euskera; como se hace el plural en euskera; singular y plural en euskera; lagunak | ergatiboa
+En euskera el artículo va pegado al final.
+| Forma | Significa | Ejemplo |
+| ***-a*** | el, la | *Lagun**a** etorri da*, ha venido el amigo |
+| ***-ak*** con *dira* | los, las | *Lagun**ak** etorri dira*, han venido los amigos |
+| ***-ak*** con *du* | el amigo, que hace algo | *Lagun**ak** ogia erosi du*, el amigo ha comprado pan |
+| ***-ek*** con *dute* | los amigos, que hacen algo | *Lagun**ek** ogia erosi dute*, los amigos han comprado pan |
+*Un amigo* es ***lagun bat***: *bat* va detrás y suelto.
+? Ergativo en euskera
+# ergativo en euskera; que es el ergativo; que es el ergativo en euskera; zer da ergatiboa; ergatiboa zer da; para que sirve la k en euskera; cuando se pone la k en euskera; cuando se usa el ergativo | ergatiboa
+La **-k** que lleva quien **le hace algo a algo**.
+- *Ane etorri da*: viene y ya está. **Sin -k**.
+- ***Anek** liburua irakurri du*: lee un libro. **Con -k**.
+**Cómo se pega**: tras vocal, *-k* (*Ane**k***); tras consonante, *-ek* (*Jon**ek***).
+**Truco**: si el auxiliar es *dut, duzu, du, dugu, duzue, dute*, busca una -k.
+? Diferencia entre absolutivo y ergativo ; Diferencia entre -a y -ak
+# futuro en euskera; el futuro en euskera; como se dice el futuro en euskera; como se hace el futuro en euskera; geroaldia; etorkizuna en euskera; ko o go en euskera | aldiak
+Se añade ***-ko*** al participio, y el auxiliar se queda en presente:
+- *ikusi*, ***ikusiko** dut*: veré.
+- *etorri*, ***etorriko** naiz*: vendré.
+Si acaba en *n*, ***-go***: *egin, **egingo***; *joan, **joango***; *esan, **esango***.
+? Pasado en euskera ; Tiempos verbales en euskera
+# pasado en euskera; el pasado en euskera; como se hace el pasado en euskera; iragana en euskera; lehenaldia; lehenaldia euskaraz; nintzen zinen zen; nuen zenuen zuen | aldiak aditza
+| Frase | Significa |
+| *ikusi **dut*** | he visto, hace poco |
+| *ikusi **nuen*** | vi, queda lejos |
+| *ikus**ten nuen*** | veía, era costumbre |
+En el pasado cambia el **auxiliar**:
+| | Nor | Nor-nork |
+| yo | *nintzen* | *nuen* |
+| tú | *zinen* | *zenuen* |
+| él, ella | *zen* | *zuen* |
+| nosotros | *ginen* | *genuen* |
+| vosotros | *zineten* | *zenuten* |
+| ellos | *ziren* | *zuten* |
+? Futuro en euskera
+# verbos sinteticos en euskera; aditz trinkoak; trinkoak; verbos sinteticos; nago zaude dago; noa zoaz doa; dakit dakizu daki; daukat daukazu dauka; nator zatoz dator | aditza aldiak
+Unos pocos verbos se conjugan solos, sin auxiliar:
+| *Nor* | *egon*, estar | *joan*, ir | *etorri*, venir |
+| ni | *nago* | *noa* | *nator* |
+| zu | *zaude* | *zoaz* | *zatoz* |
+| hura | *dago* | *doa* | *dator* |
+| gu | *gaude* | *goaz* | *gatoz* |
+| zuek | *zaudete* | *zoazte* | *zatozte* |
+| haiek | *daude* | *doaz* | *datoz* |
+Estos dos llevan *nork*, con *-k*:
+| *Nork* | *jakin*, saber | *eduki*, tener |
+| nik | *dakit* | *daukat* |
+| zuk | *dakizu* | *daukazu* |
+| hark | *daki* | *dauka* |
+| guk | *dakigu* | *daukagu* |
+| zuek | *dakizue* | *daukazue* |
+| haiek | *dakite* | *daukate* |
+? Nor-nork ; Pasado en euskera
+# como hacer un resumen en euskera; resumen en euskera; laburpena; laburpena nola egin; que es la laburpena; como se hace un resumen en euskera | testua
+1. **Gaia**, el tema: de qué habla el texto. *Testuak … buruz hitz egiten du.*
+2. **Tesia**, lo que defiende quien escribe. *Egilearen ustez, …*
+3. **Arrazoiak**, sus razones, en orden. *Lehenik… Gainera…*
+4. **Ondorioa**, el cierre. *Azkenean, …*
+Con tus palabras, en tercera persona y sin dar tu opinión.
+? Redacción en euskera ; Conectores en euskera
+# argumento de obabakoak; de que va obabakoak; de que trata obabakoak; resumen de obabakoak; obabakoak temas; temas de obabakoak | narrativa-eus
+Libro de **Bernardo Atxaga**, de **1988**. No es una sola historia: son muchos relatos unidos por **Obaba**, un pueblo inventado. El título significa «los de Obaba».
+**Qué hay dentro**: recuerdos de infancia, una maestra que llega al pueblo, un hombre que busca la última palabra, cuentos que hablan de otros cuentos.
+**Temas**: la soledad, la memoria, la mezcla de lo real y lo fantástico, el gusto por contar.
+Ganó el Premio Nacional de Narrativa en 1989 y llevó la literatura en euskera a otras muchas lenguas.
+? Bernardo Atxaga ; Literatura vasca
+# argumento de bilbao-new york-bilbao; de que va bilbao-new york-bilbao; de que trata bilbao-new york-bilbao; bilbao new york bilbao argumento; de que va bilbao new york bilbao | narrativa-eus
+Novela de **Kirmen Uribe**, de **2008**. Un escritor vuela de Bilbao a Nueva York y, durante el viaje, piensa en la novela que quiere escribir: la de **tres generaciones** de su familia, marineros de Ondarroa.
+Se mezclan recuerdos, cartas, correos y datos reales. Es una novela que enseña cómo se hace.
+Ganó el Premio Nacional de Narrativa en 2009.
+? Literatura vasca
 # literatura vasca; historia de la literatura vasca; euskal literatura; euskal literaturaren historia; autores vascos; euskal idazleak | literatura-eus narrativa-eus
 | Autor | Obra | Cuándo |
 | Bernat Etxepare | *Linguae Vasconum Primitiae*, el primer libro impreso en euskera | 1545 |

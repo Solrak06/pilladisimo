@@ -313,7 +313,7 @@ a) Dibújese, de manera esquemática, la región acotada del plano limitada por 
 $$y=\sqrt{6x};\quad y=\frac{x^2}6$$
 b) Calcúlese el área de la región descrita en el apartado anterior.
 ~ Entre una raíz y una parábola | areas representacion
-> Las dos curvas son la misma parábola girada: una es la inversa de la otra y se cortan en la diagonal.
+> Las dos curvas son la misma parábola girada: en el primer cuadrante, una es la inversa de la otra, y se cortan en la diagonal.
 ## a)
 - $\sqrt{6x}=\frac{x^2}6$: $6x=\frac{x^4}{36}$, $x(x^3-216)=0$, así que $x=0$ y $x=6$.
 - En $x=1$, $\sqrt6>\frac16$: la raíz va por encima.
@@ -374,7 +374,7 @@ $$f(x)=24x-15x^2+2x^3+2$$
 a) Determínense sus intervalos de crecimiento y decrecimiento.
 b) Hállense sus extremos relativos y sus puntos de inflexión.
 ~ Estudio de un polinomio de tercer grado | monotonia curvatura
-> En un polinomio de grado 3 el punto de inflexión está justo en medio de los dos extremos: sirve de comprobación.
+> Si un polinomio de grado 3 tiene máximo y mínimo, el punto de inflexión está justo en medio de los dos: sirve de comprobación.
 ## a)
 - $f'(x)=6x^2-30x+24=6(x-1)(x-4)$.
 = Crece en $(-\infty,1)$ y $(4,+\infty)$; decrece en $(1,4)$.
@@ -692,7 +692,7 @@ b) Calcúlese $\displaystyle\int f(x)\,dx$.
 ## b)
 - $\frac{(2x+3)^6}{6*2}+\frac{e^{2x}}2$.
 = $\frac{(2x+3)^6}{12}+\frac{e^{2x}}2+C$
-! Desarrollar la quinta potencia.
+! Desarrollar la quinta potencia: sale, pero con muchas más cuentas.
 # 15.10.4
 En una universidad de Madrid el 65 % del profesorado es funcionario. Por otro lado, el 60 % del profesorado son mujeres de las cuales el 70 % son funcionarias. Calcúlese la probabilidad de que un miembro del profesorado tomado al azar:
 a) Sea funcionario y hombre.

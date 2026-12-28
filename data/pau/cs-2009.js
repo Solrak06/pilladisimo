@@ -270,7 +270,7 @@ c) Calcúlese el área del recinto plano acotado limitado por la gráfica de $f$
 - Triángulos: $\frac{9*18}2=81$ y $\frac{13*13}2=\frac{169}2$.
 - $\int_{-3}^2(x^2+9)\,dx=\frac{35}3+45=\frac{170}3$.
 = $\frac{1333}6\approx222.17$ u²
-! Buscar cortes de la parábola con el eje: $x^2+9$ nunca vale 0.
+! Buscar cortes de la parábola con el eje: no los hay, $x^2+9$ nunca vale 0.
 %f 0 | 2*x+24 ; -40 ; -3 & x^2+9 ; -3 ; 2 & -x+15 ; 2 ; 60 | | -14 17 -3 21
 %f 2 | 2*x+24 ; -40 ; -3 & x^2+9 ; -3 ; 2 & -x+15 ; 2 ; 60 | | -14 17 -3 21
 %area 2 -12 15 1333/6
