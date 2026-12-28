@@ -4,6 +4,81 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# que paso despues de la primera guerra mundial; que viene despues de la primera guerra mundial; que paso tras la primera guerra mundial; que paso entre las dos guerras mundiales; periodo de entreguerras; que es el periodo de entreguerras; entreguerras | alfonso-xiii primo-de-rivera
+- **1919**: Tratado de Versalles. Alemania pierde tierras, colonias y ejército, y paga indemnizaciones.
+- Desaparecen cuatro imperios: alemán, austrohúngaro, ruso y otomano. En Rusia mandan los bolcheviques desde 1917.
+- **Años veinte**: crecimiento y crédito fácil, hasta el hundimiento de la bolsa de Nueva York en **1929**.
+- **Años treinta**: paro y dictaduras. Mussolini ya gobernaba desde 1922; **Hitler** llega en 1933.
+- **1939**: empieza la Segunda Guerra Mundial.
+**En España**, que fue neutral, se acaban los buenos negocios de la guerra: huelga de 1917, pistolerismo, Annual y, en 1923, la dictadura de Primo de Rivera.
+? Qué fue el desastre de Annual ; Qué fue la crisis de 1917
+# quien gano la guerra fria; por que se llama guerra fria; como acabo la guerra fria; por que acabo la guerra fria; cuando acabo la guerra fria; cuando termino la guerra fria | espana-europa-mundo economia-franquismo
+**Por qué «fría»**: Estados Unidos y la Unión Soviética nunca combatieron uno contra otro. Se midieron en armas, propaganda, espacio y guerras de otros, como Corea o Vietnam.
+**Cómo acabó**: sin batalla. La economía soviética no aguantaba el gasto en armas y **Gorbachov** intentó reformarla. En **1989** cae el muro de Berlín y en **1991** desaparece la URSS.
+**Quién ganó**: se suele decir que Estados Unidos y el capitalismo, porque el otro bloque se deshizo. Más que una victoria, fue un hundimiento.
+**Y España**: el anticomunismo de Franco pasó a ser útil. Pactos con Estados Unidos en 1953, y ONU en 1955.
+? Qué fueron los pactos de Madrid de 1953
+# que paso despues de franco; que paso despues de la muerte de franco; que paso tras la muerte de franco; que paso cuando murio franco; que vino despues de franco; que viene despues de franco; que vino despues del franquismo; que paso despues del franquismo; quien goberno despues de franco | transicion constitucion-1978
+La **Transición**, sin guerra y desde las propias leyes de Franco:
+- **Noviembre de 1975**: Juan Carlos I, rey. Arias Navarro sigue de presidente.
+- **Julio de 1976**: el rey elige a **Adolfo Suárez**. Ley para la Reforma Política, votada en diciembre.
+- **1977**: se legaliza el PCE en abril y en junio hay elecciones libres. Pactos de la Moncloa en octubre.
+- **1978**: se aprueba la **Constitución**, el 6 de diciembre.
+- **1981**: fracasa el golpe del 23 de febrero.
+- **1982**: gana el PSOE y gobierna **Felipe González**. Muchos cierran aquí la Transición.
+? Qué es la Transición ; Quién fue Adolfo Suárez
+# quien hizo la constitucion de 1876; quien redacto la constitucion de 1876; quien escribio la constitucion de 1876; que decia la constitucion de 1876 de la religion; la religion en la constitucion de 1876; que dice la constitucion de 1876 de la religion | restauracion
+La idea es de **Cánovas**. Preparó el texto una comisión de notables con Alonso Martínez al frente, y la aprobaron unas Cortes en junio de **1876**.
+**La religión**, en el artículo 11, a medio camino entre 1845 y 1869:
+- el Estado es **católico** y mantiene al clero;
+- nadie será molestado por sus creencias;
+- los demás cultos, solo **en privado**, sin ceremonias en la calle.
+? Características de la Constitución de 1876
+# que es la reforma; la reforma protestante; que fue la reforma; que fue la reforma protestante; causas de la reforma protestante; consecuencias de la reforma protestante; que es la contrarreforma y la reforma; diferencia entre reforma y contrarreforma; reforma y contrarreforma | monarquia-hispanica austrias-mayores
+La ruptura de media Europa con Roma. Empieza en **1517**, cuando **Lutero** critica en sus noventa y cinco tesis la venta de indulgencias.
+| | Reforma | Contrarreforma |
+| Quién | Lutero, Calvino; Enrique VIII en Inglaterra | La Iglesia católica |
+| Qué salva | La fe | La fe y las obras |
+| La Biblia | Cada uno la lee en su lengua | La explica la Iglesia |
+| Qué hacen | Sin papa; dos sacramentos | **Concilio de Trento** (1545-1563), jesuitas |
+**En España**: Carlos I lucha contra los príncipes protestantes y en 1555 tiene que aceptar que cada uno elija la religión de sus tierras (paz de Augsburgo). Felipe II cierra la península a esas ideas, con la Inquisición.
+Si hablas de la **Reforma agraria** o la **militar**, son de la Segunda República.
+? Qué fue el Concilio de Trento ; La reforma agraria
+# que fue la canadiense; huelga de la canadiense; la canadiense; la huelga de la canadiense; por que se consiguio la jornada de ocho horas; cuando se consiguio la jornada de ocho horas; jornada de ocho horas en espana | alfonso-xiii movimiento-obrero
+Una huelga de **1919** en la compañía eléctrica de Barcelona, a la que llamaban así porque su capital venía de Canadá. Empezó por el despido de unos empleados de oficina y la extendió la **CNT**: la ciudad se quedó sin luz, sin tranvías y con las fábricas paradas unas seis semanas.
+**Qué consiguió**: el decreto de la **jornada de ocho horas**, en abril de 1919.
+**Qué vino después**: la patronal contestó con el cierre de empresas, y Barcelona entró en los años del **pistolerismo** (1919-1923).
+? Qué fue el pistolerismo ; Qué es la CNT
+# que fue el psoe en la restauracion; el psoe en la restauracion; psoe en la restauracion; el socialismo en la restauracion; cuando se fundo el psoe y quien lo fundo; pablo iglesias y el psoe | movimiento-obrero restauracion
+Un partido obrero que nace **fuera del turno**. Lo funda en Madrid, en **1879**, un grupo de tipógrafos con **Pablo Iglesias** al frente. En 1888 nace su sindicato, la **UGT**.
+- **Qué quería**: el socialismo marxista, pero participando en las elecciones. Ahí se separa del anarquismo, que las rechaza.
+- **Dónde tenía fuerza**: Madrid, Vizcaya y las minas de Asturias. En Cataluña y Andalucía ganaba el anarquismo.
+- **Por qué tardó tanto en entrar en las Cortes**: el caciquismo decidía los resultados. Iglesias sale diputado en **1910**, aliado con los republicanos.
+? Qué es el caciquismo ; Quién fue Pablo Iglesias
+# que cambio la constitucion de 1812; que cambia la constitucion de 1812; que supuso la constitucion de 1812; importancia de la constitucion de 1812; que novedades trae la constitucion de 1812; con que rompe la constitucion de 1812 | cadiz-1812
+Antes mandaba el rey y cada estamento tenía sus leyes. Con *la Pepa*:
+| | Antiguo Régimen | Constitución de 1812 |
+| De quién es el poder | Del rey, por la gracia de Dios | De la **nación** |
+| Quién hace las leyes | El rey | Las **Cortes con el rey** |
+| Poderes | Juntos | **Separados** |
+| Ante la ley | Privilegios por estamento | **Igualdad** de los españoles |
+| Quién vota | Nadie | Varones de más de 25 años, en varios grados |
+Lo que no cambió: la religión católica siguió siendo la única permitida, y las mujeres y las castas de origen africano quedaron fuera.
+Duró poco: Fernando VII la anuló en 1814. Volvió en 1820-1823 y unos meses en 1836-1837, y fue modelo en Portugal, Italia y América.
+? Quiénes eran los liberales y los absolutistas ; Qué hicieron las Cortes de Cádiz
+# diferencia entre valido y secretario; diferencia entre un valido y un secretario; que diferencia hay entre valido y secretario; diferencia entre un valido y un ministro | austrias-menores austrias-mayores
+| | Secretario | Valido |
+| Época | Carlos I y Felipe II, sobre todo | Felipe III y Felipe IV |
+| Origen | Letrado, vive de su cargo | Gran **noble** |
+| De dónde sale su poder | De un cargo: lleva los papeles entre el rey y los Consejos | De la **amistad** del rey, sin cargo que lo diga |
+| Quién decide | El rey | Muchas veces, él |
+| Ejemplo | Antonio Pérez | Duque de Lerma, conde-duque de Olivares |
+Con los Borbones, los **secretarios de Despacho** se parecen ya a los ministros de hoy.
+? Quién fue el duque de Lerma
+# que reyes hubo entre carlos iii y fernando vii; que rey hubo entre carlos iii y fernando vii; quien reino entre carlos iii y fernando vii; que reyes hay entre carlos iii y fernando vii | crisis-antiguo-regimen
+**Carlos IV**, de 1788 a 1808, con Godoy como favorito. En marzo de 1808, el motín de Aranjuez lo obliga a dejar el trono a su hijo, Fernando VII.
+Fernando reina entonces solo unas semanas: en Bayona, Napoleón los hace renunciar a los dos y pone a su hermano, **José I** (1808-1813). Fernando vuelve en 1814.
+? Qué fue el motín de Aranjuez ; Qué fueron las abdicaciones de Bayona
 # que es el alzamiento nacional; alzamiento nacional; el alzamiento; que es el alzamiento; golpe de estado de 1936; sublevacion de 1936; que paso el 18 de julio de 1936; golpe del 18 de julio; quien dio el golpe de estado de 1936 | guerra-civil fases-guerra
 Es el nombre que le puso el propio **bando sublevado** al golpe militar de julio de 1936. En el examen escribe «golpe de Estado» o «sublevación militar».
 - **Quién**: lo preparó el general **Mola**; el jefe iba a ser **Sanjurjo**, que murió en un accidente de avión. Franco se unió casi al final.
@@ -1179,7 +1254,7 @@ Empieza en **Gran Bretaña** a finales del siglo XVIII, porque allí se juntan v
 - **Inestabilidad**: guerras carlistas y cambios de gobierno.
 Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
 ? ¿Qué es el proteccionismo? ; Ley de Ferrocarriles
-# romanizacion consecuencias; que cambios trajo la romanizacion; que cambios trajeron los romanos; que trajo la romanizacion; herencia de roma; legado de roma en hispania; que dejo roma en espana; que nos dejaron los romanos | roma-visigodos raices
+# romanizacion consecuencias; que cambios trajo la romanizacion; que cambios trajeron los romanos; que trajo la romanizacion; herencia de roma; legado de roma en hispania; que dejo roma en espana; que nos dejaron los romanos; que aportaron los romanos a hispania; que aportaron los romanos; legado romano en hispania; legado de roma en espana; que es la romanizacion y que dejo; herencia romana en espana | roma-visigodos raices
 - **La lengua**: del latín salen el castellano, el catalán y el gallego.
 - **El derecho**, base de nuestras leyes.
 - **Ciudades y calzadas**: Mérida, Tarragona, Zaragoza; la Vía de la Plata.
@@ -1256,6 +1331,62 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# que es el subjuntivo; cuando se usa el subjuntivo; diferencia entre indicativo y subjuntivo; diferencia entre subjuntivo e indicativo; indicativo o subjuntivo; ejemplos de subjuntivo; para que sirve el subjuntivo; que es el modo subjuntivo; que es el indicativo; que es el modo indicativo; modos verbales; que son los modos verbales; cuales son los modos verbales | morfologia
+El **modo** dice cómo ve quien habla lo que cuenta:
+| Modo | Qué expresa | Ejemplo |
+| **Indicativo** | Un hecho, algo que se da por seguro | Sé que **viene** |
+| **Subjuntivo** | Deseo, duda, algo que no se afirma | Quiero que **venga** |
+| **Imperativo** | Una orden | **Ven** |
+Tiempos del subjuntivo: presente (*venga*), imperfecto (*viniera, viniese*), perfecto (*haya venido*) y pluscuamperfecto (*hubiera venido*).
+Suele ir en subordinadas, detrás de *querer que*, *dudar que*, *para que*, *ojalá*. A veces el modo cambia el sentido: «busco a alguien que **sabe** griego» (existe) y «que **sepa** griego» (no sé si existe).
+# a que generacion pertenece lorca; generacion de lorca; a que generacion pertenecio lorca; lorca es de la generacion del 27; a que grupo pertenece lorca | generacion-27
+A la **generación del 27**, con Alberti, Cernuda, Salinas, Guillén, Aleixandre, Dámaso Alonso, Gerardo Diego, Altolaguirre y Prados.
+El nombre viene del homenaje a **Góngora** en Sevilla, en 1927, a los trescientos años de su muerte.
+En él se ve muy bien lo que los une: el romance popular con metáforas de vanguardia, en el *Romancero gitano*.
+? Características de la generación del 27 ; Qué escritoras hubo en el 27
+# quien invento el soneto; de donde viene el soneto; origen del soneto; historia del soneto; quien trajo el soneto a espana; cuando llega el soneto a espana | generacion-27
+Nace en **Sicilia**, hacia 1230, en la corte de Federico II; se le atribuye a **Giacomo da Lentini**. **Petrarca** lo hace famoso en el siglo XIV con los poemas a Laura.
+En castellano lo intenta el Marqués de Santillana en el XV, y lo asientan **Boscán** y **Garcilaso** en el XVI. Después, Góngora, Lope y Quevedo; en el XX, Lorca, Miguel Hernández y Blas de Otero.
+? Ejemplo de soneto ; Cómo se mide un verso
+# ejemplo de soneto; ejemplos de sonetos; dime un soneto; ponme un ejemplo de soneto; un soneto famoso; sonetos famosos; soneto de lope de vega; un soneto me manda hacer violante | generacion-27
+El más útil para aprender cómo es, porque se explica solo. Lope de Vega, *La niña de plata*:
+*Un soneto me manda hacer Violante,*
+*que en mi vida me he visto en tanto aprieto;*
+*catorce versos dicen que es soneto:*
+*burla burlando van los tres delante.*
+Es el primer **cuarteto**: cuatro endecasílabos con rima consonante **ABBA** (*Violante, aprieto, soneto, delante*).
+Otros para citar: «En tanto que de rosa y azucena», de Garcilaso; «Mientras por competir con tu cabello», de Góngora; «Cerrar podrá mis ojos la postrera», de Quevedo.
+? Cómo se mide un verso ; Quién inventó el soneto
+# representantes del modernismo; autores del modernismo; escritores modernistas; poetas modernistas; quien representa el modernismo; que obra del modernismo me conviene citar; obras del modernismo literario; que obra citar del modernismo | lit-98-27
+- **Rubén Darío**, el que lo trae: *Azul…* (1888), *Prosas profanas* (1896), *Cantos de vida y esperanza* (1905).
+- **Manuel Machado**: *Alma* (1902).
+- **Antonio Machado**, al principio: *Soledades* (1903), más íntimo.
+- **Juan Ramón Jiménez**, en su primera etapa: *Arias tristes* (1903).
+- **Valle-Inclán**, en prosa: las cuatro *Sonatas* (1902-1905).
+En América, también José Martí y Amado Nervo.
+Para citar una sola, *Prosas profanas*: cisnes, princesas y música en cada verso.
+? Características del modernismo ; Diferencia entre modernismo y generación del 98
+# que verso es volveran las oscuras golondrinas; volveran las oscuras golondrinas; metrica de volveran las oscuras golondrinas; de quien es volveran las oscuras golondrinas; de que va volveran las oscuras golondrinas; rima liii; rima 53 de becquer; comentario de volveran las oscuras golondrinas | lit-realismo generacion-27
+Es la **rima LIII** de Gustavo Adolfo **Bécquer**.
+- **Métrica**: estrofas de cuatro versos, tres **endecasílabos** y un **heptasílabo** al final. Rima **asonante** en los pares, y los impares sueltos.
+- Cuidado al contar: «en tu balcón sus nidos a **colgar**» y «jugando llama**rán**» acaban en aguda y suman una sílaba.
+- **De qué va**: volverán las golondrinas, las flores y otros amores; **aquellas**, las que nos vieron, no volverán.
+- **Cómo lo hace**: anáfora y paralelismo (*Volverán…*, *Pero aquellas…*), y el *no* cada vez más seco: «ésas… ¡no volverán!», «¡así no te querrán!».
+? Quién fue Bécquer ; Cómo se mide un verso
+# que diferencia hay entre el burlador de sevilla y don juan tenorio; diferencia entre el burlador de sevilla y don juan tenorio; diferencia entre don juan tenorio y el burlador de sevilla; el burlador de sevilla y don juan tenorio; don juan de tirso y de zorrilla; diferencia entre el don juan de tirso y el de zorrilla | teatro-posguerra
+El mismo personaje, con dos finales opuestos:
+| | *El burlador de Sevilla* | *Don Juan Tenorio* |
+| Autoría | Se atribuye a **Tirso de Molina** | **José Zorrilla** |
+| Época | Hacia 1630, Barroco | 1844, Romanticismo |
+| Don Juan | Engaña por diversión: «¡Qué largo me lo fiáis!» | Apuesta y engaña, pero **se enamora** de doña Inés |
+| Final | La estatua lo arrastra al **infierno** | Doña Inés lo **salva** |
+| Idea de fondo | No se puede dejar el arrepentimiento para el final | El amor puede con todo |
+? De qué va Don Juan Tenorio ; De qué va El burlador de Sevilla
+# se escribe con b o con v haber; haber con b o con v; haber se escribe con b; como se escribe haber; se escribe haber o a ver | errores-frecuentes
+**Haber**, con *h* y con *b*, es el verbo: «puede haber gente», «había», «hubo», «habrá».
+**A ver**, separado y con *v*, es *ver*: «vamos a ver la película», «a ver si llamas».
+Truco: si puedes poner «mirar», es *a ver*.
+Y en singular aunque haya muchos: «**había** tres personas», nunca «habían».
 # diferencia entre subordinada sustantiva y adjetiva; diferencia entre subordinada adjetiva y sustantiva; como distinguir una sustantiva de una adjetiva; sustantiva o adjetiva; diferencia entre una oracion subordinada sustantiva y una oracion subordinada adjetiva | compuesta relativas
 Cámbiala entera por una palabra:
 | | Sustantiva | Adjetiva o de relativo |
@@ -2724,6 +2855,13 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# por que nietzsche critica a socrates; que critica nietzsche a socrates; nietzsche contra socrates; nietzsche y socrates; que dice nietzsche de socrates; por que nietzsche critica a platon; que critica nietzsche a platon | nietzsche
+Porque con ellos empieza, según él, el error de Occidente.
+- **Con Sócrates**, la razón pasa a mandar sobre los instintos: hay que entenderlo todo para vivir bien. Lo **apolíneo** aplasta a lo **dionisíaco**, y muere la tragedia, que unía los dos. Para Nietzsche eso es síntoma de una vida cansada.
+- **Con Platón**, además, se inventa **otro mundo**, el de las Ideas, y este queda como una copia. Lo que cambia, el cuerpo y los sentidos, se desprecia.
+- El **cristianismo** lo hereda: «platonismo para el pueblo».
+Lo llama **decadencia**: decir que no a la vida tal como es.
+? Qué es lo apolíneo y lo dionisíaco ; Qué es el nihilismo
 # que decian los sofistas; que defendian los sofistas; que ensenaban los sofistas; quienes eran los sofistas; que pensaban los sofistas; que hacian los sofistas; por que socrates criticaba a los sofistas | socrates
 Maestros que iban de ciudad en ciudad y **cobraban** por enseñar a hablar en público, muy útil en la democracia ateniense.
 - **Protágoras**: «el hombre es la medida de todas las cosas». La verdad depende de quien mira: **relativismo**.
@@ -3876,6 +4014,34 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# diferencia entre campo electrico y magnetico; diferencia entre el campo electrico y el magnetico; diferencia entre campo magnetico y electrico; diferencia entre el campo magnetico y el campo electrico; diferencia entre el campo electrico y el campo magnetico; en que se parecen el campo electrico y el magnetico; campo electrico y magnetico; diferencia entre campo electrico y campo magnetico; comparar campo electrico y magnetico; relacion entre el campo electrico y el campo magnetico | campo-electrico campo-magnetico corrientes
+| | Eléctrico | Magnético |
+| Quién lo crea | Una carga, quieta o en movimiento | Solo cargas **en movimiento** (corrientes) e imanes |
+| A quién empuja | A cualquier carga | Solo a cargas que se mueven |
+| Hacia dónde | En la dirección del campo | **Perpendicular** al campo y a la velocidad |
+| Fuerza | $\vec F=q\,\vec E$ | $\vec F=q\,(\vec v\times\vec B)$ |
+| Trabajo | Sí: cambia la rapidez | No: solo la curva |
+| Líneas | Salen de $+$ y entran en $-$ | **Cerradas**: no hay polos sueltos |
+| Es conservativo | Sí | No |
+| Unidad | N/C o V/m | Tesla |
+**En qué se parecen**: los dos salen de las cargas, actúan a distancia y se suman como vectores. Y si uno cambia, crea el otro: así nace una **onda electromagnética**.
+# relacion entre frecuencia y periodo; relacion entre la frecuencia y el periodo; relacion entre el periodo y la frecuencia; relacion entre periodo y frecuencia; diferencia entre frecuencia y periodo; diferencia entre periodo y frecuencia; como se relacionan el periodo y la frecuencia; relacion entre frecuencia, periodo y pulsacion | mas movimiento-ondulatorio
+Una es la **inversa** de la otra:
+$$f=\frac1T\qquad T=\frac1f$$
+- **Frecuencia** $f$: cuántas veces se repite en un segundo. En hercios, $\mathrm{Hz}=\mathrm{s^{-1}}$.
+- **Periodo** $T$: cuánto tarda en repetirse una vez. En segundos.
+La corriente de casa va a 50 Hz: cada vuelta tarda $1/50=0{,}02$ s.
+La **pulsación** cuenta lo mismo en radianes: $\omega=2\pi f=\dfrac{2\pi}{T}$.
+# que es el periodo de semidesintegracion; que es la semivida; semivida; que es el periodo de una muestra radiactiva; que significa periodo de semidesintegracion; diferencia entre periodo de semidesintegracion y vida media; diferencia entre semivida y vida media | desintegracion
+Lo que tarda en desintegrarse **la mitad** de los núcleos de una muestra. Pasado otro periodo queda la mitad de la mitad: un cuarto, no cero.
+$$T_{1/2}=\frac{\ln 2}{\lambda}$$
+No depende de cuánta muestra tengas, ni de la temperatura: es de cada isótopo. El carbono 14 tarda 5730 años; el yodo 131, unos 8 días.
+La **vida media**, $\tau=\dfrac1\lambda$, es otra cosa: lo que dura un núcleo por término medio. Es mayor: $\tau=1{,}44\,T_{1/2}$.
+? Ley de desintegración radiactiva ; Qué es la actividad radiactiva
+# por que los satelites no gastan combustible; por que un satelite no gasta combustible; necesita combustible un satelite; los satelites gastan combustible; por que un satelite no necesita motor | orbitas energia-orbital
+Porque en órbita **nada lo frena** y la gravedad no gasta energía: tira hacia el centro, perpendicular a la velocidad, y una fuerza perpendicular al movimiento **no hace trabajo**. Le dobla el camino sin quitarle rapidez.
+Solo hace falta combustible para tres cosas: subirlo, darle la velocidad de lado y **corregir** la órbita. A pocos cientos de kilómetros aún queda algo de aire, y sin correcciones acabaría cayendo.
+? Por qué no se cae la Luna ; Cómo se calcula la velocidad orbital
 # por que un satelite no se cae; por que no se cae un satelite; por que la luna no se cae; por que no se cae la luna; por que los satelites no se caen; por que orbitan los satelites; por que los satelites dan vueltas; por que un satelite se mantiene en orbita; por que no se caen los satelites; por que los satelites no caen | orbitas
 Sí cae, todo el rato. Pero va tan deprisa de lado que, mientras cae, la Tierra se curva debajo y nunca la alcanza. La gravedad no lo frena: solo le dobla el camino. Hace de **fuerza centrípeta**.
 $$G\frac{Mm}{r^2}=\frac{mv^2}{r}\ \to\ v=\sqrt{\frac{GM}{r}}$$
@@ -4394,6 +4560,21 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que el agua moja; por que moja el agua; por que el agua no moja algunas cosas; por que el mercurio no moja; por que el agua forma gotas; por que las gotas son redondas; que es la tension superficial; por que un insecto anda sobre el agua | intermoleculares
+Mojar es un tira y afloja entre dos fuerzas:
+- **Adhesión**: el agua se pega a la superficie.
+- **Cohesión**: las moléculas de agua se pegan entre ellas, con **enlaces de hidrógeno**.
+En el vidrio, el papel o la piel gana la adhesión, porque tienen zonas polares: el agua se extiende y **moja**. En la cera o el teflón, que son apolares, gana la cohesión y el agua se queda en **gotas**.
+El mercurio no moja el vidrio: sus átomos se atraen mucho más entre sí.
+Las moléculas de la superficie solo tienen vecinas a los lados y abajo, así que tiran hacia dentro: es la **tensión superficial**. Por eso la gota es redonda y hay insectos que andan sobre el agua.
+# que es una reaccion acido base; que es una reaccion acido-base; reaccion acido base; que pasa cuando se mezcla un acido y una base; que es una neutralizacion; que es una reaccion de neutralizacion; ejemplo de reaccion acido base; que se forma en una neutralizacion | acido-base
+Una reacción en la que un **protón** ($\mathrm{H^+}$) pasa del ácido a la base.
+$$\mathrm{HCl+NH_3\longrightarrow NH_4^++Cl^-}$$
+Si la base es un hidróxido, se llama **neutralización** y da **sal y agua**:
+$$\mathrm{HCl+NaOH\longrightarrow NaCl+H_2O}$$
+Nadie cambia de número de oxidación: por eso **no es redox**.
+Neutralizar no siempre deja pH 7: solo si los dos son fuertes. Con un ácido débil y una base fuerte queda básico.
+? Cómo se hace una valoración ; Qué es una base conjugada
 # por que el oxigeno es mas electronegativo que el nitrogeno; por que el fluor es el mas electronegativo; por que aumenta la electronegatividad en un periodo; por que la electronegatividad aumenta hacia la derecha; por que baja la electronegatividad en un grupo; como cambia la electronegatividad en la tabla periodica | iones tabla-periodica
 **Hacia la derecha sube.** Las dos capas de fuera son la misma, pero hay más protones en el núcleo: tira más de los electrones del enlace. El oxígeno (8 protones) gana al nitrógeno (7), y el flúor (9), a los dos.
 **Hacia abajo baja.** Hay más capas: los electrones quedan lejos y tapados por los de dentro.
@@ -4417,7 +4598,7 @@ Si ya ha pasado, sal de ahí, abre las ventanas desde fuera si puedes y llama al
 Hace espuma: es una reacción **ácido-base** que suelta dióxido de carbono.
 $$\mathrm{CH_3COOH+NaHCO_3\to CH_3COONa+H_2O+CO_2\uparrow}$$
 El ácido acético cede un protón al bicarbonato, y el ácido carbónico que sale se rompe en agua y $\mathrm{CO_2}$. Al acabar queda casi solo agua con sal: juntos limpian peor que cada uno por su lado.
-# por que el limon es acido; que acido tiene el limon; que acido tiene el vinagre; acidos y bases de casa; ejemplos de acidos y bases cotidianos; que ph tiene el limon; que ph tiene la sangre; que ph tiene el agua del mar; que ph tiene la lejia; que ph tiene el jabon; que ph tiene el estomago; ph de cosas de casa; que ph tiene la lluvia; ejemplos de ph | acido-base
+# por que el limon es acido; que acido tiene el limon; que acido tiene el vinagre; acidos y bases de casa; ejemplos de acidos y bases cotidianos; que ph tiene el limon; que ph tiene la sangre; que ph tiene el agua del mar; que ph tiene la lejia; que ph tiene el jabon; que ph tiene el estomago; ph de cosas de casa; que ph tiene la lluvia; ejemplos de ph; ph del vinagre; que ph tiene el vinagre; cual es el ph del vinagre; cual es el ph de la lejia; ph del limon; cual es el ph del limon; ph de la sangre; cual es el ph de la sangre; ph del jabon; escala de ph con ejemplos | acido-base
 | Qué | pH más o menos | Por qué |
 | Jugo del estómago | 1,5 | Ácido clorhídrico |
 | Limón | 2 | Ácido cítrico |
@@ -4948,6 +5129,31 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# que es la respiracion; que es la respiracion celular; la respiracion celular; que es la respiracion aerobia; en que consiste la respiracion celular; para que sirve la respiracion celular | respiracion
+Sacar la energía de la glucosa **poco a poco**, con oxígeno, y guardarla en **ATP**.
+$$\mathrm{C_6H_{12}O_6+6\,O_2\longrightarrow 6\,CO_2+6\,H_2O}+\text{ATP}$$
+1. **Glucólisis**, en el citosol: la glucosa se parte en dos piruvatos.
+2. **Ciclo de Krebs**, en la matriz de la mitocondria: sale $\mathrm{CO_2}$ y se cargan NADH y FADH₂.
+3. **Cadena respiratoria**, en la membrana interna: sus electrones llegan al oxígeno, se forma agua y se fabrica casi todo el ATP.
+No es lo mismo que **respirar**: los pulmones traen el oxígeno que hace falta para esto.
+? Diferencia entre fotosíntesis y respiración ; Diferencia entre fermentación y respiración ; Cuántos ATP da la glucosa
+# que es km y vmax; km y vmax; diferencia entre km y vmax; que es la km y la vmax; que indica la km; que significa una km baja; ecuacion de michaelis menten; michaelis menten; grafica de michaelis menten; curva de una enzima | enzimas
+Los dos números que describen a una enzima, sacados de la gráfica de velocidad frente a sustrato:
+- $V_{max}$: el techo. Todas las enzimas están ocupadas y añadir sustrato ya no acelera nada.
+- $K_M$: la concentración de sustrato con la que se llega a **la mitad** de $V_{max}$. Mide la afinidad **al revés**: $K_M$ baja, mucha afinidad.
+$$v=\frac{V_{max}\,[S]}{K_M+[S]}$$
+Con un inhibidor **competitivo**, sube $K_M$ y $V_{max}$ no cambia. Con uno **no competitivo**, baja $V_{max}$ y $K_M$ no cambia.
+? Qué es una enzima ; Diferencia entre inhibidor competitivo y no competitivo
+# por que somos distintos de una planta; en que nos diferenciamos de una planta; diferencia entre un animal y una planta; diferencia entre animales y plantas; diferencias entre una persona y una planta; diferencias entre plantas y animales | tipos-celula
+Por dentro nos parecemos mucho: mismo código genético, mismas mitocondrias, misma membrana. Cambia esto:
+| | Animal | Planta |
+| Nutrición | Heterótrofa: come materia orgánica | Autótrofa: la fabrica con luz |
+| Cloroplastos | No | Sí |
+| Pared celular | No | Sí, de celulosa |
+| Vacuola | Pequeñas, si las hay | Una grande, que da rigidez |
+| Reserva | Glucógeno | Almidón |
+| Centriolos | Sí | No en las superiores |
+Lo que decide que salga una cosa u otra son los **genes**: qué proteínas se fabrican, cuándo y dónde.
 # por que necesitamos respirar; para que respiramos; por que respiramos; para que sirve el oxigeno que respiramos; que hace el oxigeno en el cuerpo; por que nos morimos sin oxigeno | respiracion
 Porque el **oxígeno es el último en coger los electrones** en la cadena respiratoria, dentro de la mitocondria. Sin él, la cadena se atasca y casi no sale ATP: de unos 30 por glucosa se pasa a 2, los de la fermentación. El cerebro aguanta así muy pocos minutos.
 Los electrones y el oxígeno dan **agua**. El $\mathrm{CO_2}$ que sueltas viene de la comida, no del oxígeno.
@@ -6032,6 +6238,25 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# diferencia entre clima oceanico y mediterraneo; diferencia entre el clima oceanico y el mediterraneo; diferencia entre el clima mediterraneo y el oceanico; diferencia entre clima mediterraneo y oceanico; clima oceanico y mediterraneo; comparar clima oceanico y mediterraneo; diferencia entre el clima oceanico y el clima mediterraneo; diferencia entre el clima mediterraneo y el clima oceanico | climas-peninsula vegetacion
+| | Oceánico | Mediterráneo |
+| Lluvia al año | Más de 800 mm | Entre 300 y 800 mm |
+| Reparto | Todo el año, sin mes seco | **Verano seco**; más en otoño y primavera |
+| Verano | Fresco | Caluroso |
+| Amplitud | Poca: el mar la templa | Poca en la costa, mucha en el interior |
+| Dónde | De Galicia a los Pirineos occidentales | Casi todo lo demás |
+| Bosque | Caducifolio: haya y roble | Perennifolio: encina y alcornoque |
+En el climograma, mira **julio y agosto**: si las barras quedan por debajo de la línea, es mediterráneo.
+? Climas de España ; Cómo se comenta un climograma
+# donde esta el clima oceanico; donde hay clima oceanico; donde se da el clima oceanico; donde esta el clima mediterraneo; donde hay clima mediterraneo; donde se da el clima mediterraneo; donde esta cada clima en espana; donde esta cada clima | climas-peninsula climas-extremos
+| Clima | Dónde, en España |
+| **Oceánico** | Franja del norte: Galicia, Asturias, Cantabria, País Vasco y norte de Navarra |
+| **Mediterráneo de costa** | Litoral de Cataluña, Comunidad Valenciana, Baleares y Andalucía |
+| **Mediterráneo de interior** | Las dos mesetas, el valle del Ebro y el interior de Andalucía |
+| **Mediterráneo seco** | Sureste: Almería, Murcia y sur de Alicante |
+| **De montaña** | Por encima de unos 1000 m: Pirineos, Cordillera Cantábrica, Sistema Central, Sierra Nevada |
+| **Subtropical** | Canarias |
+? Climas de España
 # que energias se usan en espana; que energia se usa mas en espana; cual es la energia mas usada en espana; que energia renovable produce mas en espana; cual es la primera fuente de electricidad en espana; que fuentes de energia usa espana | energia-espana
 Depende de qué cuentes.
 - **Toda la energía** (coches, calefacción, fábricas): el **petróleo**, casi la mitad, y después el gas. Se importan casi por completo.
@@ -8035,6 +8260,23 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# completa if i had known i would have; if i had known i would have; if i had known; como se completa if i had known; if i had known que condicional es | conditionals-passive
+Es la **tercera condicional**: algo que ya no tiene arreglo.
+**If + had + participio, would have + participio**
+- *If I had known, I would have **told** you.* Si lo hubiera sabido, te lo habría dicho.
+- *If I had known, I would have **come** earlier.*
+Lo que va detrás de *would have* es siempre un **participio**: *gone, seen, done, helped*. Nunca *would have went*.
+Más formal, sin *if*: ***Had I known**, I would have told you.*
+? Cuáles son los tipos de condicionales
+# que nota me ponen en el writing; que nota me pones en el writing; corrigeme el writing; corrige mi writing; me corriges el writing; me corriges la redaccion de ingles; que nota tiene mi writing; como se corrige el writing; que miran en el writing; como puntuan el writing | writing
+La nota no te la puedo poner: hace falta leerlo entero, y yo solo corrijo **frases sueltas**. Pega una y te digo si hay algún fallo.
+Lo que suelen mirar, y con lo que te puedes corregir:
+- **Contestar a lo que piden** y con las palabras que piden.
+- **Orden**: entrada, dos ideas y cierre, con conectores.
+- **Gramática**: tiempos, la *-s* de la tercera persona, sujeto en todas las frases.
+- **Vocabulario**: sin repetir y sin traducir palabra a palabra.
+El reparto exacto está en los criterios de tu comunidad.
+? Cómo se hace un opinion essay ; Conectores en inglés
 # diferencia entre in on y at; in on at; in on y at; cuando se usa in on o at; cuando se usa in on y at; preposiciones de tiempo en ingles; preposiciones de lugar en ingles; in on at tiempo; in on at lugar; cuando se pone in y cuando on | confusing-words rephrasing
 De lo grande a lo exacto: **in**, **on**, **at**.
 | | Tiempo | Lugar |
@@ -8365,7 +8607,7 @@ En negativa y pregunta, el primero pierde la d: *I didn't use to smoke*.
 | now, today, tomorrow | then, that day, the next day |
 | here, this | there, that |
 Las órdenes van con infinitivo: *She told me **to wait***. Las preguntas, sin *do* y en orden normal: *He asked where I lived*.
-# passive voice; pasiva en ingles; como se forma la pasiva en ingles; tabla de la pasiva en ingles; voz pasiva en ingles | passive-voice conditionals-passive
+# passive voice; pasiva en ingles; como se forma la pasiva en ingles; tabla de la pasiva en ingles; voz pasiva en ingles; pasiva en futuro; voz pasiva en futuro; pasiva en presente; pasiva en pasado; pasiva con will; pasiva en presente perfecto | passive-voice conditionals-passive
 *Be* en el tiempo del verbo activo, y participio:
 | Activa | Pasiva |
 | They make cars | Cars **are made** |
@@ -8651,6 +8893,59 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 - ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
 - ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
+# quien empezo el impresionismo; quien invento el impresionismo; origen del impresionismo; cuando empezo el impresionismo; como empezo el impresionismo; por que se llama impresionismo el impresionismo; primera exposicion impresionista; quien creo el impresionismo | impresionismo
+Un grupo de amigos a los que rechazaba el Salón oficial de París: **Monet**, **Renoir**, **Pissarro**, **Sisley**, **Degas** y **Berthe Morisot**.
+- **Antes**: Manet, con su pintura plana y sus temas de hoy; Turner y Constable, con la luz; los pintores de Barbizon, al aire libre.
+- **1874**: exponen por su cuenta en el estudio del fotógrafo Nadar. Un crítico se burla de *Impresión, sol naciente*, de Monet, y de ahí sale el nombre.
+- **Qué lo hizo posible**: la pintura en tubo, para salir al campo; la fotografía, que ya copiaba; y las estampas japonesas.
+Hicieron ocho exposiciones, la última en 1886.
+? Características del Impresionismo ; Cuadros impresionistas
+# cuadros impresionistas; cuadros del impresionismo; obras del impresionismo; obras impresionistas; ejemplos de impresionismo; ejemplos del impresionismo; que cuadros hay del impresionismo | impresionismo escultoras-impresionistas
+| Obra | De quién | Cuándo |
+| *Impresión, sol naciente* | Monet | 1872 |
+| *La cuna* | Berthe Morisot | 1872 |
+| *La clase de danza* | Degas | 1874 |
+| *Baile en el Moulin de la Galette* | Renoir | 1876 |
+| *La estación de Saint-Lazare* | Monet | 1877 |
+| *Catedral de Ruan*, la serie | Monet | 1892-1894 |
+| *Nenúfares*, la serie | Monet | Desde finales de los noventa hasta 1926 |
+? Quién empezó el Impresionismo ; Características del Impresionismo
+# ejemplos de romanico; ejemplos del romanico; donde se ve el romanico; donde hay romanico; obras del romanico; obras romanicas; edificios romanicos; iglesias romanicas; ejemplos de arte romanico; ejemplos de arquitectura romanica | romanico imagen-medieval
+Para citar sin dudar:
+- **Iglesias en España**: San Martín de **Frómista**, San Clemente de **Tahull**, San Isidoro de **León**, catedrales de **Jaca** y de **Santiago**.
+- **Fuera**: San Sernín de Toulouse, Santa Fe de Conques, la catedral de Pisa.
+- **Escultura**: el claustro de **Silos** y el **Pórtico de la Gloria**.
+- **Pintura**: el Pantocrátor de San Clemente de Tahull y el Panteón de los Reyes de León.
+? El románico en España ; Características del románico
+# ejemplos de gotico; ejemplos del gotico; donde se ve el gotico; donde hay gotico; obras del gotico; obras goticas; edificios goticos; catedrales goticas; ejemplos de arte gotico; ejemplos de arquitectura gotica | gotico imagen-medieval
+Para citar sin dudar:
+- **En Francia**: Saint-Denis, donde empieza; **Chartres**, **Reims**, Amiens, Notre-Dame de París y la **Sainte-Chapelle**.
+- **En España**: catedrales de **León**, **Burgos** y **Toledo**; Santa María del Mar, en Barcelona; la Lonja de Valencia.
+- **Escultura**: la Anunciación y la Visitación de Reims; la puerta del Sarmental, en Burgos.
+- **Pintura**: Giotto en Padua; Van Eyck, *El matrimonio Arnolfini*.
+? El gótico en España ; Características del gótico
+# quien hizo el romanico; quien hizo el gotico; quien invento el gotico; quien invento el romanico; autores del gotico; autores del romanico; arquitectos del gotico; arquitectos del romanico; artistas del gotico; artistas del romanico; representantes del gotico; representantes del romanico | gotico romanico
+Nadie en concreto: son estilos de siglos, y casi todas las obras son **anónimas**. Se trabajaba en talleres, a las órdenes de un maestro de obras. Algunos nombres que sí se conocen:
+- **El abad Suger**: quiso luz en Saint-Denis, cerca de París, hacia 1140. Con esa obra empieza el Gótico.
+- **El maestro Mateo**: Pórtico de la Gloria, en Santiago (1188).
+- **Gislebertus**: firmó en Autun, algo muy raro en el Románico.
+- **Giotto**, **Duccio** y **Van Eyck**, ya en la pintura gótica.
+? Ejemplos del gótico ; Diferencia entre románico y gótico
+# quien fue david; quien es david el pintor; david pintor; david pintor neoclasico; que pinto david; que pinto jacques louis david; obras de david; el pintor david | rococo-neoclasicismo
+Depende de cuál:
+- **Jacques-Louis David** (1748-1825), el pintor del **Neoclasicismo** francés. *El juramento de los Horacios* (1784), *La muerte de Marat* (1793) y *La coronación de Napoleón* (1805-1807). Dibujo nítido, fondo desnudo, figuras como estatuas y un ejemplo moral. Fue diputado en la Revolución y después pintor de Napoleón.
+- **El David de la Biblia**, el que vence a Goliat: lo esculpieron **Donatello**, **Verrocchio**, **Miguel Ángel** y **Bernini**.
+? Comenta el David de Miguel Ángel ; Comenta La muerte de Marat
+# que edificio hizo gaudi en 1906; que hizo gaudi en 1906; que construyo gaudi en 1906; obras de gaudi por fechas; edificios de gaudi por fechas; cronologia de gaudi; obras de gaudi en orden | gaudi
+En **1906** acaba la **Casa Batlló** (1904-1906) y empieza la **Casa Milà**, *la Pedrera* (1906-1912).
+En orden:
+- **Casa Vicens**, 1883-1888.
+- **Sagrada Familia**, desde 1883 hasta su muerte, en 1926, y sigue.
+- **Palacio Güell**, 1886-1890.
+- **Park Güell**, 1900-1914.
+- **Casa Batlló** y **Casa Milà**.
+- **Cripta de la Colonia Güell**, 1908-1914.
+? Comenta la Casa Milà ; Qué es el Modernismo en arquitectura
 # por que los impresionistas pintaban borroso; por que los cuadros impresionistas estan borrosos; por que los impresionistas pintaban con manchas; como pintaban los impresionistas; tecnica de los impresionistas; por que los impresionistas no dibujaban | impresionismo
 Porque no pintaban cosas, sino la **luz de un momento**, y la luz se va en minutos. Había que ir deprisa.
 - **Pincelada suelta y corta**, sin dibujar antes el contorno.
@@ -9484,6 +9779,14 @@ Manuel de Falla (1876-1946), de Cádiz, el compositor español más conocido del
 2. **Neoclasicismo**: más desnudo, mira al Siglo de Oro. *El retablo de maese Pedro* (1923) y el *Concierto para clave*.
 Murió en Argentina, con la cantata *Atlántida* sin acabar.
 @ coro
+# impostar la voz; que es impostar la voz; que es la impostacion; que es la voz impostada; impostacion de la voz; como se imposta la voz; que significa colocar la voz | registros voz
+Colocar la voz para que **suene más sin gritar**. El sonido nace en los pliegues vocales, pero el volumen y el color los dan los resonadores: garganta, boca y cavidades de la cara.
+Qué hace falta:
+- aire sostenido por el **diafragma**, sin subir los hombros;
+- garganta suelta y paladar blando alto, como al empezar un bostezo;
+- notar que vibra la cara, no que aprieta el cuello.
+Si raspa o cansa, no está bien colocada: para.
+? Qué es el apoyo en el canto ; Cómo cuido la voz
 # como se afina un coro; como afinar en un coro; como afina un coro; como se afina cantando; por que desafina un coro; como cantar afinado; como canto afinado | cantar-juntos montar-una-pieza
 - **Parte de una nota segura**: la del diapasón o el piano. Cántala por dentro antes de abrir la boca.
 - **Escucha más de lo que cantas**: si no oyes a quien tienes al lado, cantas demasiado fuerte.
@@ -9644,6 +9947,29 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# cuando uso la binomial y cuando la normal; binomial o normal; como se si es binomial o normal; diferencia entre binomial y normal; diferencia entre la binomial y la normal; diferencia entre la distribucion binomial y la normal; cuando uso la binomial; cuando uso la normal; cuando se usa la binomial; cuando se usa la normal | binomial normal
+Mira qué se mide:
+| | Binomial | Normal |
+| La variable | **Cuenta** aciertos: 0, 1, 2… | **Mide**: peso, altura, tiempo, nota |
+| Te dan | $n$ y $p$ | $\mu$ y $\sigma$ |
+| Pistas | «10 tiradas», «el 5 % son defectuosas», «se eligen 8» | «sigue una normal», «media… y desviación típica…» |
+| Se calcula con | $\binom nk p^k(1-p)^{n-k}$ | Tipificar y tabla |
+| $P(X=5)$ | Un número | Cero: solo hay zonas |
+**Las dos a la vez**: si $n$ es grande y $np$ y $n(1-p)$ pasan de 5, la binomial se aproxima por $N\big(np,\sqrt{np(1-p)}\big)$, con corrección de medio punto.
+? Cuándo se aproxima la binomial a la normal
+# que significa que un sistema sea compatible determinado; que es un sistema compatible determinado; que significa compatible determinado; que significa compatible indeterminado; que significa que un sistema sea incompatible; que es un sistema compatible indeterminado; que es un sistema incompatible; que significa scd; que significa sci; compatible determinado indeterminado e incompatible | sistemas
+| | Soluciones | Rangos | En el espacio, tres planos |
+| **Compatible determinado** | Una | $rg A=rg A^*=n$ | Se cortan en un punto |
+| **Compatible indeterminado** | Infinitas | $rg A=rg A^*\lt n$ | Comparten una recta o son el mismo |
+| **Incompatible** | Ninguna | $rg A\lt rg A^*$ | No hay ningún punto en los tres |
+$n$ es el número de incógnitas. *Compatible* quiere decir que tiene solución; *determinado*, que solo una.
+? Cómo se discute un sistema con parámetros
+# cuando uso bayes; cuando se usa bayes; cuando se usa el teorema de bayes; como se si es bayes; bayes o probabilidad total; diferencia entre bayes y probabilidad total; diferencia entre probabilidad total y bayes; cuando uso la probabilidad total; como se si es probabilidad total o bayes | bayes
+Mira **qué te dan por sabido**. En un árbol siempre hay un primer paso (de qué máquina, qué grupo) y un segundo (qué pasa).
+- **Probabilidad total**: te piden el segundo paso, sin saber el primero. «¿Qué probabilidad hay de que salga defectuosa?» Sumas todos los caminos que acaban ahí.
+- **Bayes**: ya sabes cómo ha acabado y te preguntan **de dónde venía**. «Ha salido defectuosa: ¿qué probabilidad hay de que sea de la máquina A?» Divides ese camino entre la suma de todos.
+La pista está en las palabras: *sabiendo que*, *si ha resultado*, *se ha elegido una y es*…
+Bayes casi siempre necesita antes la total: es su denominador.
 # puntos de corte con los ejes; corte con los ejes; como se calculan los puntos de corte con los ejes; como hallar los puntos de corte con los ejes; que es el corte con los ejes; cortes con los ejes de una funcion; puntos de corte de una funcion | representacion
 - **Con el eje X**: donde la función vale cero. Iguala $f(x)=0$ y resuelve. Puede haber varios o ninguno: $(x_1,0)$, $(x_2,0)$…
 - **Con el eje Y**: donde $x=0$. Calcula $f(0)$. Hay uno como mucho: $(0,f(0))$. Si 0 no está en el dominio, ninguno.
@@ -10418,6 +10744,10 @@ Dos cosas distintas:
 | Regiduría | Da las señales durante la función: entradas, luces, telón |
 | Producción | Dinero, permisos, calendario |
 @ dramatica
+# accion fisica; que es una accion fisica; que es la accion fisica; metodo de las acciones fisicas; acciones fisicas de stanislavski; que son las acciones fisicas; diferencia entre accion y movimiento en teatro | teatro-moderno tension-espacio
+Una acción **concreta, con el cuerpo y con un objetivo**: cerrar la puerta *para que no la oigan*, doblar una carta *para no llorar*. Si no tiene un para qué, es solo movimiento.
+**Stanislavski**, al final de su vida, trabajó desde ahí: no se puede mandar a un sentimiento que aparezca, pero sí hacer una acción verdadera, y la emoción llega detrás.
+? Quién fue Stanislavski
 # argumento de don juan tenorio; de que va don juan tenorio; resumen de don juan tenorio | siglo-de-oro-romanticismo
 **Don Juan** apuesta con don Luis quién hará más daño en un año. Gana, y apuesta otra vez que seducirá a una novicia, **doña Inés**. Se enamora de verdad, pero mata al padre de ella y huye. Cinco años después, la estatua del padre viene a llevárselo al infierno, y el fantasma de Inés lo **salva por amor**.
 # argumento de el burlador de sevilla; de que va el burlador de sevilla; resumen de el burlador de sevilla | teatro-espanol
@@ -10478,6 +10808,10 @@ Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Bue
 ? comentar una escena ; diferencia entre tragedia y comedia
 
 @ geologia
+# geosinclinal; que es un geosinclinal; que era un geosinclinal; teoria del geosinclinal; teoria de los geosinclinales | tectonica
+La explicación de las montañas **antes de la tectónica de placas**. Un geosinclinal era una cuenca marina larga que se iba hundiendo mientras se llenaba de kilómetros de sedimentos; después, se comprimía y se levantaba como cordillera.
+Acertaba en algo: muchas cordilleras están hechas de sedimentos marinos. No sabía decir **qué fuerza** los apretaba. Desde los años sesenta lo explica el choque de placas.
+? Cómo se forma una cordillera
 # por que hay fosiles marinos en las montanas; por que hay conchas en las montanas; como llegaron los fosiles marinos a la montana; fosiles marinos en la montana; por que hay fosiles de mar en lo alto de una montana; por que hay fosiles marinos en el himalaya | bordes pliegues-fallas
 Porque esas rocas se formaron **en el fondo del mar**. Los sedimentos taparon conchas y corales y se hicieron caliza. Mucho después, dos placas chocaron, el mar se cerró y las capas se **plegaron y subieron**.
 Pasa en los Pirineos, los Alpes y hasta en la cima del Everest, que es caliza con restos de animales marinos.
@@ -10953,6 +11287,14 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
 @ tecnologia
+# que es el regulador; que es un regulador; que hace el regulador; regulador en un sistema de control; que es el controlador; que hace un controlador; diferencia entre regulador y comparador; regulador pid; que es un regulador pid | automaticos bloques-pid
+El **cerebro** de un sistema de control de lazo cerrado. Recibe el **error**, la diferencia entre lo que quieres y lo que hay, y decide cuánta orden mandar al actuador.
+Tres maneras de reaccionar, que se suman en un **PID**:
+- **P**, proporcional: cuanto mayor el error, más fuerte actúa. Solo, suele dejar un error pequeño.
+- **I**, integral: suma el error que se va acumulando y acaba quitándolo.
+- **D**, derivativa: mira a qué ritmo cambia y frena antes de pasarse.
+No es lo mismo que el **comparador**, que solo resta la señal medida de la consigna y saca el error.
+? Qué es un sistema de lazo cerrado
 # rendimiento de un motor electrico; que rendimiento tiene un motor electrico; como se calcula el rendimiento de un motor electrico; perdidas de un motor electrico; perdidas en un motor electrico; rendimiento de una maquina electrica | electricidad
 La potencia **útil**, la que sale por el eje, entre la **absorbida**, la que toma de la red:
 $$\eta=\dfrac{P_{útil}}{P_{abs}}=\dfrac{M\,\omega}{U\,I}$$

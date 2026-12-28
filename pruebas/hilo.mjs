@@ -90,4 +90,16 @@ charla(['cuándo se usa', /Me falta saber/]); charla(['quién lo pintó', /Me fa
 for (const q of ['qué es la mitosis', 'causas de la guerra civil', 'cuándo se usa el present perfect', 'quién ganó la guerra civil', 'cómo se calcula el ph', 'hola', 'gracias', 'no lo entiendo', 'siguiente', 'por qué', 'quién fue el Cid', 'qué es la desamortización de Madoz', 'diferencia entre mitosis y meiosis']) { const L = H.completa(q, { q: 'qué es el van', a: 'el van', b: 'el tir', p: 'qué es @' }); if (L.length) mal.push(`«${q}» no es una pregunta corta: ${L[0].q}`); else bien++; }
 // y con cualquier cosa delante no se atasca
 { const V = ['y', 'y y y', 'y la', 'y el de', 'la de', 'qué es k', '¿?', '   ', 'y (((', 'y [a-z]+*', 'y 3 m', 'y de 5 $&', 'despeja \\', 'cuál es la @'.replace('@', 'normal'), 'x'.repeat(400), 'y ' + 'la '.repeat(200)], A = ['el van', '@', '(((', '', '$&', 'la primera ley de @']; const t0 = Date.now(); for (const v of V) for (const a of A) try { H.completa(v, { q: `qué es ${a} 5 m`, a, b: a, p: 'qué es @' }); H.nota(v, { a, b: '', p: '' }); bien++; } catch (e) { mal.push(`se rompe con «${v.slice(0, 20)}» y «${a}»: ${e.message}`); } if (Date.now() - t0 > 1500) mal.push('demasiado lento'); }
-if (mal.length) console.log(mal.join('\n')); console.log(`${bien} bien, ${mal.length} mal`); console.log(mal.length ? 'MAL' : 'BIEN'); process.exit(mal.length ? 1 : 0);
+if (mal.length) console.log(mal.join('\n')); charla('quién fue Platón', ['qué dice del alma', /Racional/], ['y del conocimiento', /sensible/i], ['qué obras escribió', /rep[úu]blica/i], ['y Aristóteles', /Nicómaco/], ['en qué se diferencian', /Ideas[\s\S]*materia/]);
+charla('quién fue Kant', ['qué dice de la moral', /imperativo/], ['y Hume', /empirismo/], ['en qué se diferencian', /experiencia/]);
+charla('qué es el modernismo', ['quién lo representa', /Rubén Darío/]);
+charla('qué es la frecuencia', ['y el periodo', /inverso/], ['qué relación tienen', /inversa/], ['si la frecuencia es 50 Hz cuánto vale el periodo', /0,02/]);
+charla('qué es el pH', ['cuál es el del vinagre', /Vinagre\s*3/], ['y el de la lejía', /Lejía\s*12/]);
+charla('qué es la guerra fría', ['cuándo empezó', /1947/], ['quién la ganó', /Gorbachov/], ['por qué se llama así', /nunca combatieron/]);
+charla('quién fue Franco', ['cuándo murió', /1975/], ['qué pasó después', /Suárez/]);
+charla('qué es la novena sinfonía', ['quién la compuso', /Beethoven/], ['qué más compuso', /Quinta/], ['cuándo murió', /1827/]);
+charla('qué es una derivada', ['cómo se calcula', /tangente|l[ií]m|deriv/i], ['la de x^2', /2x/], ['y la de sen x', /cos/]);
+charla('qué es un soneto', ['quién lo inventó', /Lentini/], ['ponme un ejemplo', /Violante/]);
+charla('qué es la constitución de 1876', ['qué decía de la religión', /en privado/]);
+charla('qué es el románico', ['dónde se ve', /Frómista/], ['y el gótico', /Chartres/], ['quién lo hizo', /anónimas/]);
+console.log(`${bien} bien, ${mal.length} mal`); console.log(mal.length ? 'MAL' : 'BIEN'); process.exit(mal.length ? 1 : 0);

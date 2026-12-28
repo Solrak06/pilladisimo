@@ -1941,6 +1941,8 @@ Theodor Schwann | celula | Biólogo alemán (1810-1882). En 1839 extendió a los
 Rudolf Virchow | celula | Médico alemán (1821-1902). Completó la teoría celular: toda célula viene de otra célula.
 Karl Landsteiner | herencia-especial | Médico austriaco (1868-1943), Nobel de 1930. Descubrió los grupos sanguíneos A, B y 0.
 @ geologia
+intrusión salina; intrusión marina; salinización de un acuífero | acuiferos | El agua de mar que entra en un acuífero de la costa cuando se saca más agua dulce de la que se repone. El pozo se vuelve salado y recuperarlo lleva muchos años. Pasa en el litoral mediterráneo.
+pH del suelo; acidez del suelo | suelo-residuos | Si la tierra es ácida o básica. Depende de la roca y de la lluvia: sobre granito y con mucha lluvia, **ácida**; sobre caliza, **básica**. Decide qué plantas crecen, porque cambia los nutrientes que pueden tomar.
 textura; textura de una roca | igneas | Cómo son y cómo están puestos los granos de una roca. **Granuda**: cristales que se ven a simple vista. **Porfídica**: grandes entre otros pequeños. **Vítrea**: sin cristales. Dice si se enfrió despacio o deprisa.
 matriz; matriz y cemento; cemento | sedimentarias-metamorficas | En una roca hecha de trozos, la **matriz** es el grano fino que rellena los huecos. El **cemento** es un mineral que precipita del agua y los pega.
 Paleógeno | eras | Primer período del Cenozoico, de hace 66 a 23 millones de años. Los mamíferos ocupan el sitio de los dinosaurios, se levantan los Pirineos y empiezan los Alpes.
@@ -2130,6 +2132,12 @@ Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). E
 Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
 Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
+central hidroeléctrica; energía hidroeléctrica; energía hidráulica | energia-espana | El agua de un embalse cae por una tubería, mueve una **turbina** y esta, un alternador. Es renovable y se enciende en minutos, pero depende de la lluvia y la presa inunda un valle y corta el río.
+central de bombeo; bombeo hidráulico | energia-espana | Una hidroeléctrica con dos embalses. Cuando sobra electricidad sube agua al de arriba; cuando falta, la deja caer. Es la manera de **guardar** energía a lo grande.
+parque eólico; central eólica | energia-espana | Un conjunto de aerogeneradores en un sitio de viento constante: crestas, llanuras altas o el mar. En España pesan mucho Castilla y León, Aragón, Castilla-La Mancha y Galicia.
+energía geotérmica; geotermia | energia-espana | El calor del interior de la Tierra. A mucha profundidad o cerca de volcanes da vapor para producir electricidad, como en Islandia; a pocos metros, sirve para calentar y enfriar casas.
+energía mareomotriz; energía de las mareas | energia-espana | La que se saca de la subida y bajada del mar, con turbinas en un estuario cerrado. La de las **olas** es otra, la undimotriz: hay una planta en Mutriku, en Guipúzcoa.
+fachada atlántica; vertiente atlántica | conceptos-clima-agua | El lado de la Península que mira al Atlántico. La **vertiente** es la más grande: van a ella el Miño, el Duero, el Tajo, el Guadiana y el Guadalquivir, largos porque la Meseta se inclina hacia el oeste.
 páramo; mesa | paisajes-roca | Superficie alta y llana, protegida por una capa dura de caliza que tapa la arcilla de debajo. La cortan los valles de los ríos, como en la Alcarria.
 cerro testigo; cerros testigo | paisajes-roca | Cerro de cima plana que queda suelto delante de un páramo. Es lo que resiste cuando los ríos se llevan lo de alrededor: enseña hasta dónde llegaba.
 eurorregión; cooperación transfronteriza | union-europea | Regiones vecinas de países distintos que se unen para hacer cosas juntas, como carreteras, turismo o sanidad: Galicia y el norte de Portugal, por ejemplo. No es un gobierno por encima de ellas.
@@ -2358,6 +2366,7 @@ río | agua-guardada | Una corriente de agua que va por un cauce hasta el mar, u
 isla | conceptos-mapa-relieve | Tierra rodeada de agua por todas partes. Un conjunto de islas es un **archipiélago**, como Canarias o Baleares.
 país | espana-mundo | Un territorio con su gente y, casi siempre, con su propio Estado y sus fronteras.
 @ empresa
+plantilla; plantilla de una empresa; personal de una empresa | contratar | Las personas que trabajan contratadas por una empresa. Su tamaño es uno de los datos que deciden si es microempresa (menos de 10), pequeña (menos de 50), mediana (menos de 250) o grande.
 bien público; bienes públicos | empresa-entorno | Lo que usan todos a la vez y de lo que no se puede dejar fuera a nadie, como una farola o la defensa de un país. Como nadie pagaría por su cuenta, lo paga el Estado con impuestos.
 nicho; nicho de mercado | estrategia | Un grupo pequeño de clientes con una necesidad que casi nadie atiende: zapatos de tallas muy grandes, comida para celíacos. Hay poca competencia, pero también pocas ventas.
 externalidad; externalidades; efecto externo | empresa-entorno | El efecto de una actividad sobre gente que ni compra ni vende, y que no aparece en el precio. **Negativa**: el humo de una fábrica. **Positiva**: una vacuna, que protege también a los demás.
@@ -2496,7 +2505,7 @@ precio; promoción; publicidad; merchandising; relaciones públicas | cuatro-p |
 comunicación | cuatro-p | Una de las cuatro P: dar a conocer el producto. Publicidad, promoción de ventas, relaciones públicas, venta personal y redes.
 distribución | cuatro-p | Llevar el producto hasta quien lo compra. El canal es directo, sin intermediarios; corto, con uno, o largo, con mayorista y minorista.
 fijación de precios; estrategias de precios | cuatro-p | Decidir cuánto se cobra: sumando un margen al coste, mirando a la competencia o según lo que el cliente cree que vale.
-recursos humanos; selección de personal; reclutamiento; formación; funciones de recursos humanos; plantilla | direccion-organizacion | Buscar gente (**reclutamiento**), elegirla (**selección**), acogerla, formarla, pagarla y cuidar que quiera quedarse.
+recursos humanos; selección de personal; reclutamiento; formación; funciones de recursos humanos | direccion-organizacion | Buscar gente (**reclutamiento**), elegirla (**selección**), acogerla, formarla, pagarla y cuidar que quiera quedarse.
 Taylor | motivacion | Frederick Taylor (1856-1915), padre de la organización científica del trabajo: medir cada tarea, separar a quien piensa de quien ejecuta y pagar por lo producido.
 Mayo | motivacion | Elton Mayo: en la fábrica de Hawthorne vio que rinde más quien se siente tenido en cuenta. El **grupo** importa, no solo el sueldo.
 motivación | motivacion | Lo que hace que alguien quiera esforzarse: el sueldo, la seguridad, el grupo, el reconocimiento o el propio trabajo.
@@ -3516,6 +3525,7 @@ jonio | alfabeto-declinaciones | Dialecto griego de la costa de Asia Menor. En �
 Licurgo | grecia | El legislador al que los espartanos atribuían sus leyes y su educación militar. No es seguro que existiera.
 Leónidas; Termópilas | guerras-griegas | Rey de Esparta. En 480 a. C. frenó unos días a los persas en el paso de las **Termópilas**, con trescientos espartanos y otros griegos, y murió allí.
 @ generales
+especie invasora; especies invasoras; especie exótica invasora | relaciones-nicho | La que llega de otro lugar, casi siempre traída por personas, y se extiende a costa de las de aquí: compite con ellas, se las come o les contagia. El mejillón cebra, el visón americano, el jacinto de agua.
 biomasa | ecosistemas | La materia que forma los seres vivos de un nivel o de un ecosistema, en masa por superficie. Casi siempre baja de un nivel a otro de la cadena. Como **fuente de energía**: quemar leña, restos agrícolas o biogás.
 producción primaria; producción primaria neta | ecosistemas | La materia que fabrican las plantas en un tiempo. La **bruta** es toda; la **neta**, lo que queda después de lo que gastan ellas al respirar.
 hidrosfera | relieve-suelo | Toda el agua del planeta: océanos, hielo, aguas subterráneas, ríos y lagos. Cerca del 97 % es salada.
