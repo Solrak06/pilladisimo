@@ -598,7 +598,7 @@ independencia de América; emancipación de América | fernando-vii | Entre 1810
 Simón Bolívar; Bolívar | fernando-vii | Militar y político de Caracas (1783-1830), «el Libertador». Dirigió la independencia del norte de Sudamérica, de Venezuela al Perú. Bolivia lleva su nombre.
 San Martín; José de San Martín | fernando-vii | Militar nacido en la actual Argentina (1778-1850). Dirigió la independencia en el sur: cruzó los Andes, venció en Chile y entró en Lima en 1821.
 Ayacucho; batalla de Ayacucho | fernando-vii | La batalla de diciembre de 1824, en Perú, que acabó con el poder español en la América continental. Quedaron Cuba y Puerto Rico.
-primera guerra carlista | isabel-ii | Guerras entre quienes querían de rey a don Carlos y los que apoyaban a Isabel II. La primera, de 1833 a 1840: **Zumalacárregui** manda en el norte y muere en el sitio de Bilbao; el **Convenio de Vergara** (1839) la acaba allí. **Cabrera** resiste hasta 1840.
+primera guerra carlista | isabel-ii | La de 1833 a 1840, entre quienes querían de rey a don Carlos y quienes apoyaban a Isabel II. **Zumalacárregui** manda en el norte y muere en el sitio de Bilbao; el **Convenio de Vergara** (1839) la acaba allí. **Cabrera** resiste hasta 1840.
 Cabrera | isabel-ii | Ramón Cabrera, el general carlista del Maestrazgo. No aceptó el Convenio de Vergara y resistió hasta 1840.
 Zumalacárregui | isabel-ii | El general que organizó el ejército carlista del norte en la primera guerra. Murió en 1835, herido en el sitio de Bilbao.
 regencia de María Cristina; regencias; regencia de Espartero | isabel-ii | Mientras Isabel II era menor: su madre, **María Cristina** (1833-1840), que se apoyó en los liberales contra el carlismo, y el general **Espartero** (1840-1843), que cayó tras bombardear Barcelona.
@@ -1249,7 +1249,7 @@ defectos de la visión; defectos del ojo; defectos de la vista | ojo-espejos | M
 cuanto de energía; hipótesis de Planck | fisica-moderna | La energía se intercambia en paquetes: $E=hf$. Con esa idea, Planck explicó en 1900 la luz que emite un cuerpo caliente.
 fotón | fisica-moderna | El paquete más pequeño de luz. Su energía depende solo de la frecuencia: $E=hf$.
 efecto fotoeléctrico | fisica-moderna | La luz arranca electrones de un metal, pero solo si su frecuencia pasa de un mínimo. Más luz da más electrones, no más rápidos.
-trabajo de extracción; función de trabajo | fisica-moderna | La energía mínima para arrancar un electrón de un metal: $W=hf_0$.
+trabajo de extracción; función de trabajo; función trabajo | fisica-moderna | La energía mínima para arrancar un electrón de un metal: $W=hf_0$.
 potencial de frenado | fisica-moderna | La tensión que para justo a los electrones más rápidos: $eV_0=E_{c}$.
 dualidad onda-corpúsculo; hipótesis de De Broglie; De Broglie | dualidad | Toda partícula lleva asociada una onda: $\lambda=\frac{h}{mv}$. Solo se nota en cosas tan pequeñas como un electrón.
 principio de incertidumbre; principio de indeterminación; Heisenberg | dualidad | No se pueden conocer a la vez, con toda la precisión que se quiera, la posición y la velocidad: $\Delta x\,\Delta p\ge\frac{h}{4\pi}$.
@@ -2132,6 +2132,7 @@ Charles Richter | terremotos-volcanes | Sismólogo estadounidense (1900-1985). E
 Giuseppe Mercalli | terremotos-volcanes | Sacerdote y vulcanólogo italiano (1850-1914). Su escala mide la intensidad: cuánto se nota y qué destroza un terremoto en cada sitio.
 Friedrich Mohs | minerales-rocas | Geólogo alemán (1773-1839). Ordenó diez minerales por su dureza, del talco al diamante: cada uno raya a los de antes.
 @ geografia
+PNB; producto nacional bruto; RNB; renta nacional bruta | conceptos-economia | Lo que producen en un año las personas y empresas **del país**, estén donde estén. El PIB, en cambio, cuenta lo que se produce **dentro** del país. Hoy se le llama renta nacional bruta.
 central hidroeléctrica; energía hidroeléctrica; energía hidráulica | energia-espana | El agua de un embalse cae por una tubería, mueve una **turbina** y esta, un alternador. Es renovable y se enciende en minutos, pero depende de la lluvia y la presa inunda un valle y corta el río.
 central de bombeo; bombeo hidráulico | energia-espana | Una hidroeléctrica con dos embalses. Cuando sobra electricidad sube agua al de arriba; cuando falta, la deja caer. Es la manera de **guardar** energía a lo grande.
 parque eólico; central eólica | energia-espana | Un conjunto de aerogeneradores en un sitio de viento constante: crestas, llanuras altas o el mar. En España pesan mucho Castilla y León, Aragón, Castilla-La Mancha y Galicia.
@@ -2366,6 +2367,7 @@ río | agua-guardada | Una corriente de agua que va por un cauce hasta el mar, u
 isla | conceptos-mapa-relieve | Tierra rodeada de agua por todas partes. Un conjunto de islas es un **archipiélago**, como Canarias o Baleares.
 país | espana-mundo | Un territorio con su gente y, casi siempre, con su propio Estado y sus fronteras.
 @ empresa
+equilibrio de mercado; precio de equilibrio; equilibrio | marketing-rrhh | El precio al que lo que se quiere comprar es justo lo que se quiere vender. En la gráfica es donde se cruzan la oferta y la demanda.
 plantilla; plantilla de una empresa; personal de una empresa | contratar | Las personas que trabajan contratadas por una empresa. Su tamaño es uno de los datos que deciden si es microempresa (menos de 10), pequeña (menos de 50), mediana (menos de 250) o grande.
 bien público; bienes públicos | empresa-entorno | Lo que usan todos a la vez y de lo que no se puede dejar fuera a nadie, como una farola o la defensa de un país. Como nadie pagaría por su cuenta, lo paga el Estado con impuestos.
 nicho; nicho de mercado | estrategia | Un grupo pequeño de clientes con una necesidad que casi nadie atiende: zapatos de tallas muy grandes, comida para celíacos. Hay poca competencia, pero también pocas ventas.
@@ -2509,7 +2511,10 @@ recursos humanos; selección de personal; reclutamiento; formación; funciones d
 Taylor | motivacion | Frederick Taylor (1856-1915), padre de la organización científica del trabajo: medir cada tarea, separar a quien piensa de quien ejecuta y pagar por lo producido.
 Mayo | motivacion | Elton Mayo: en la fábrica de Hawthorne vio que rinde más quien se siente tenido en cuenta. El **grupo** importa, no solo el sueldo.
 motivación | motivacion | Lo que hace que alguien quiera esforzarse: el sueldo, la seguridad, el grupo, el reconocimiento o el propio trabajo.
-departamentalización; delegación; organización informal | direccion-organizacion | **Dirigir** es planificar, organizar, gestionar personas y controlar. **Departamentos**: por función, zona, producto o cliente. **Delegar**: pasar tarea y autoridad. **Informal**: las relaciones que nadie ha diseñado.
+departamentalización; departamento; departamentos de una empresa | direccion-organizacion | Agrupar los puestos en departamentos: por función (ventas, producción), por zona, por producto o por tipo de cliente.
+delegación; delegar | direccion-organizacion | Pasar a otra persona una tarea y la autoridad para hacerla. La responsabilidad última sigue siendo de quien delega.
+organización informal | direccion-organizacion | Las relaciones que surgen solas entre quienes trabajan juntos: amistades, grupos, quién escucha a quién. No sale en el organigrama y pesa mucho.
+habilidades directivas; habilidad directiva; habilidades de un directivo | direccion-organizacion | Lo que tiene que saber hacer quien dirige. **Técnicas**: conocer el oficio. **Humanas**: escuchar, motivar y negociar. **Conceptuales**: ver la empresa entera y decidir. Cuanto más arriba se está, más pesan las últimas.
 descentralización | direccion-organizacion | Repartir las decisiones hacia abajo, para que las tome quien está más cerca del problema. En una empresa **centralizada** decide casi todo la dirección: va más ordenada, pero más lenta.
 planificación | direccion-organizacion | Decidir los objetivos y los pasos, el dinero y los plazos para conseguirlos.
 funciones de la dirección | direccion-organizacion | Planificar, organizar, dirigir a las personas y controlar.
@@ -3178,13 +3183,16 @@ sonorización | evolucion-latin | Entre vocales, *p, t, k* se ablandan en *b, d,
 cursus honorum | sociedad-romana | La carrera de cargos de un político romano: cuestor, edil, pretor y cónsul.
 patricios; patricios y plebeyos | sociedad-romana | Patricios: las familias que mandaban al principio. Plebeyos: el resto de los ciudadanos, que fueron ganando derechos.
 plebeyos; plebe | sociedad-romana | Los ciudadanos romanos que no eran patricios. Al principio no podían tener cargos ni casarse con ellos. En dos siglos de lucha consiguieron sus **tribunos**, leyes escritas y llegar al consulado.
-carpe diem; beatus ille; locus amoenus; tempus fugit | lirica-latina | Tópicos latinos: aprovecha el día, dichoso el que vive en el campo, el lugar agradable y el tiempo vuela.
+carpe diem | lirica-latina | «Coge el día»: aprovecha el momento, porque la vida es corta. Es de **Horacio**, en la *Oda* 11 del libro I. Después lo repiten Garcilaso y Góngora.
+tempus fugit | lirica-latina | «El tiempo huye». Sale de un verso de **Virgilio**, en las *Geórgicas*: ***fugit inreparabile tempus***, «huye el tiempo que no vuelve».
+beatus ille | lirica-latina | «Dichoso aquel»: feliz quien vive en el campo, lejos de la ciudad y de los negocios. Así empieza el *Epodo* II de **Horacio**. Lo sigue fray Luis de León.
+locus amoenus | lirica-latina | «Lugar agradable»: un prado con sombra, agua, flores y pájaros. Está en las *Bucólicas* de **Virgilio** y, en castellano, en las *Églogas* de Garcilaso.
 hexámetro; dístico elegíaco; pentámetro | lirica-latina | **Hexámetro**: verso de seis pies, el de la épica. **Dístico elegíaco**: un hexámetro y un pentámetro, el de la elegía amorosa. En latín el ritmo lo dan las sílabas largas y breves, no la rima.
 historiografía; historiografía latina; historiografía romana; historia en Roma | prosa-latina | El género que cuenta la historia. En Roma, **César** narra sus guerras, **Salustio** la conjuración de Catilina, **Tito Livio** la ciudad desde su fundación y **Tácito** a los emperadores. Buscaban enseñar con ejemplos, además de informar.
 Virgilio | literatura-latina | Poeta de la época de Augusto (70-19 a. C.). Escribió las *Bucólicas*, con pastores; las *Geórgicas*, sobre el campo, y la *Eneida*, la epopeya de Roma.
 Eneas | literatura-latina | El troyano que huye de la ciudad en llamas con su padre a hombros. Tras un largo viaje llega a Italia, y de su familia saldrán los fundadores de Roma. Es el héroe de la *Eneida*, y su virtud es la *pietas*, el deber.
 Dido | literatura-latina | La reina de Cartago que se enamora de Eneas en la *Eneida*. Él la deja porque los dioses le mandan seguir, y ella se mata.
-Horacio | lirica-latina | Poeta de la época de Augusto (65-8 a. C.). En sus *Odas* están el *carpe diem* y la *aurea mediocritas*; en el *Épodo* II, el *beatus ille*. También escribió *Sátiras* y el *Arte poética*.
+Horacio | lirica-latina | Poeta de la época de Augusto (65-8 a. C.). En sus *Odas* están el *carpe diem* y la *aurea mediocritas*; en el *Epodo* II, el *beatus ille*. También escribió *Sátiras* y el *Arte poética*.
 Ovidio; Metamorfosis | lirica-latina | Ovidio (43 a. C.-17 d. C.) escribió las *Metamorfosis*, unas doscientas cincuenta historias de seres que cambian de forma; el *Arte de amar*, y los *Tristes*, desde el destierro al que lo mandó Augusto.
 Catulo; Lesbia | lirica-latina | Catulo (siglo I a. C.) escribe de sí mismo y de su amor por **Lesbia**, nombre poético de una mujer real. Suyo es el *odi et amo*: «odio y amo».
 elegía latina | lirica-latina | Poesía de amor en dísticos: el poeta se declara esclavo de una mujer que le hace sufrir. **Tibulo** canta a Delia; **Propercio**, a Cintia; **Ovidio**, a Corina.

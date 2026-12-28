@@ -4,6 +4,14 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# como funcionaba el caciquismo; en que consistia el caciquismo; como actuaban los caciques; que hacian los caciques; caciquismo y oligarquia; oligarquia y caciquismo; por que habia caciquismo; causas del caciquismo | restauracion
+1. En Madrid se decide quién gana, y Gobernación reparte los escaños: el **encasillado**.
+2. El **gobernador civil** lleva la lista a cada provincia.
+3. El **cacique** de la comarca la cumple. Da trabajo, rebaja un impuesto o arregla un papeleo a quien vota bien. A quien no, lo amenaza.
+4. Si no basta, **pucherazo**: se cambian los votos, votan los muertos o se rompe la urna.
+**Por qué funciona**: es un país de campo, con mucha gente sin leer ni escribir que depende del dueño de la tierra. En las ciudades falla antes.
+**Quien lo denuncia**: Joaquín Costa, en *Oligarquía y caciquismo* (1901).
+? Cómo funcionaba el turno de partidos ; Quién fue Joaquín Costa
 # que paso despues de la primera guerra mundial; que viene despues de la primera guerra mundial; que paso tras la primera guerra mundial; que paso entre las dos guerras mundiales; periodo de entreguerras; que es el periodo de entreguerras; entreguerras | alfonso-xiii primo-de-rivera
 - **1919**: Tratado de Versalles. Alemania pierde tierras, colonias y ejército, y paga indemnizaciones.
 - Desaparecen cuatro imperios: alemán, austrohúngaro, ruso y otomano. En Rusia mandan los bolcheviques desde 1917.
@@ -174,7 +182,7 @@ Felipe III y su valido, el duque de Lerma, los expulsan entre **1609 y 1614**: u
 | 1982-2000 | Democracia asentada | Gobiernos del PSOE y, desde 1996, del PP; entrada en la CEE en 1986 |
 **El hilo**: de una monarquía que se hunde a una democracia, con dos dictaduras y una guerra en medio.
 ? Esquema del siglo XIX en España ; Causas de la Guerra Civil
-# presidentes de la segunda republica; quien presidio la segunda republica; presidentes de la republica española; quien gobernaba en la segunda republica; jefes de gobierno de la segunda republica; gobiernos de la segunda republica; quien fue presidente de la segunda republica | segunda-republica retaguardias
+# presidentes de la segunda republica; quien presidio la segunda republica; presidentes de la republica española; quien gobernaba en la segunda republica; jefes de gobierno de la segunda republica; gobiernos de la segunda republica; quien fue presidente de la segunda republica; quien fue el primer presidente de la segunda republica; primer presidente de la segunda republica; quien fue el primer presidente de la ii republica; quien fue el primer presidente de la republica | segunda-republica retaguardias
 **Presidentes de la República**, los jefes del Estado: **Niceto Alcalá-Zamora**, de 1931 a 1936, y **Manuel Azaña**, desde mayo de 1936.
 **Quién dirigía el Gobierno**
 | Cuándo | Quién |
@@ -975,7 +983,7 @@ Francia y Reino Unido optaron por la no intervención.
 2. **Bienio reformista, 1931-1933.** Azaña: reforma agraria, militar, educativa y laboral, y Estatuto de Cataluña de 1932.
 3. **Bienio radical-cedista, 1933-1936.** Lerroux y la CEDA frenan las reformas. En octubre de 1934, revolución en Asturias y proclamación en Cataluña.
 4. **Frente Popular, de febrero a julio de 1936.** Vuelven las reformas, sube la violencia y se prepara el golpe.
-# reformas de la segunda republica; reformas del bienio reformista; que hizo la segunda republica; reformas de azana; que reformas hizo azaña; que reformas hizo azana; reformas de manuel azaña; que hizo azaña | reformas-republica
+# reformas de la segunda republica; reformas del bienio reformista; que hizo la segunda republica; reformas de azana; que reformas hizo azaña; que reformas hizo azana; reformas de manuel azaña; que hizo azaña; que reformas hizo la segunda republica; que reformas hizo la ii republica | reformas-republica
 - **Agraria**: la ley de 1932 permite expropiar grandes fincas para asentar campesinos. Va lenta y defrauda a unos y otros.
 - **Militar**: menos oficiales y juramento de lealtad a la República.
 - **Religiosa**: Estado laico, divorcio y matrimonio civil, y límites a las órdenes religiosas.
@@ -1044,7 +1052,7 @@ En septiembre de 1868, Topete, Prim y Serrano se sublevan y la reina se va a Fra
 2. **1871-1873, Amadeo I.** Llega sin su valedor, asesinado días antes. Guerra en Cuba, guerra carlista y seis gobiernos. Abdica.
 3. **1873-1874, Primera República.** Cuatro presidentes en once meses. En enero de 1874, golpe de Pavía.
 4. **1874, gobierno de Serrano.** En diciembre, Martínez Campos proclama rey a Alfonso XII en Sagunto.
-# por que cayo la segunda republica; por que fracaso la segunda republica; por que fracaso la republica; por que cayo la republica; causas de la caida de la segunda republica; causas del fracaso de la segunda republica; por que termino la segunda republica; por que acabo la segunda republica | bienio-frente-popular guerra-civil
+# por que cayo la segunda republica; por que fracaso la segunda republica; por que fracaso la republica; por que cayo la republica; causas de la caida de la segunda republica; causas del fracaso de la segunda republica; por que termino la segunda republica; por que acabo la segunda republica; por que fracaso la ii republica | bienio-frente-popular guerra-civil
 Cayó por las armas: una parte del ejército se sublevó en julio de 1936 y ganó la guerra en 1939. Antes ya estaba debilitada.
 - **Reformas a medias**: la agraria fue lenta y no contentó ni a los jornaleros ni a los propietarios.
 - **Enemigos desde el principio**: parte del ejército, de la Iglesia y de los grandes propietarios. Sanjurjo ya lo intentó en 1932.
@@ -1081,7 +1089,7 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 | Quieren | Monarquía absoluta, religión y fueros | Monarquía liberal |
 | Apoyos | Campesinos, bajo clero y parte de la nobleza rural | Ciudades, burguesía y la mayor parte del ejército |
 | Fuertes en | País Vasco, Navarra, el interior de Cataluña y el Maestrazgo | El resto y casi todas las ciudades |
-# diferencia entre la desamortizacion de mendizabal y la de madoz; diferencias entre mendizabal y madoz; mendizabal y madoz; desamortizacion de madoz y mendizabal diferencias; desamortizacion de mendizabal y madoz; desamortizaciones de mendizabal y madoz; las desamortizaciones; comparar las desamortizaciones | constituciones-desamortizacion
+# diferencia entre la desamortizacion de mendizabal y la de madoz; diferencias entre mendizabal y madoz; mendizabal y madoz; desamortizacion de madoz y mendizabal diferencias; desamortizacion de mendizabal y madoz; desamortizaciones de mendizabal y madoz; las desamortizaciones; comparar las desamortizaciones; quien hizo la desamortizacion; quienes hicieron las desamortizaciones; quien hizo las desamortizaciones; quien hizo la primera desamortizacion | constituciones-desamortizacion
 | | Mendizábal | Madoz |
 | Cuándo | 1836, en plena guerra carlista | 1855, en el Bienio Progresista |
 | Qué se vende | Conventos y tierras del clero regular | Lo que quedaba de la Iglesia y las tierras de los ayuntamientos |
@@ -1089,7 +1097,7 @@ En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 | Quién pierde | Las órdenes religiosas | Los vecinos que usaban las tierras comunes |
 En las dos se vende en **subasta** y compra quien ya tenía dinero: la tierra cambia de dueño, pero no se reparte.
 ? Consecuencias de las desamortizaciones
-# consecuencias de las desamortizaciones; consecuencias de la desamortizacion; causas y consecuencias de la desamortizacion; causas de la desamortizacion; causas de las desamortizaciones; por que se hicieron las desamortizaciones; efectos de la desamortizacion; objetivos de la desamortizacion | constituciones-desamortizacion
+# consecuencias de las desamortizaciones; consecuencias de la desamortizacion; causas y consecuencias de la desamortizacion; causas de la desamortizacion; causas de las desamortizaciones; por que se hicieron las desamortizaciones; efectos de la desamortizacion; objetivos de la desamortizacion; para que se hizo la desamortizacion; para que sirvio la desamortizacion; para que se hicieron las desamortizaciones; por que se hizo la desamortizacion | constituciones-desamortizacion
 **Para qué se hicieron**: pagar la deuda, ganar apoyos para los liberales y poner en cultivo tierras paradas.
 - La tierra acabó en manos de quien ya tenía dinero: hubo más grandes propietarios, no más campesinos con tierra.
 - Los pueblos perdieron los bienes comunales de los que vivían muchas familias.
@@ -1329,8 +1337,36 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 - **Consecuencias**: empieza el **Sexenio Democrático**. Constitución de 1869 con sufragio universal masculino, un rey elegido, Amadeo I, y la Primera República.
 - **A la vez** estallan la guerra de Cuba y otra guerra carlista. En 1874 vuelven los Borbones.
 ? etapas del Sexenio Democrático ; Constitución de 1869
-
+# segunda guerra carlista; que es la segunda guerra carlista; que fue la segunda guerra carlista; por que empezo la segunda guerra carlista; causas de la segunda guerra carlista; quien gano la segunda guerra carlista; guerra dels matiners; guerra de los matiners; que fue la guerra dels matiners | isabel-ii
+**Cuándo y dónde**: de 1846 a 1849, casi toda en Cataluña. Allí se la llama **guerra dels Matiners**, los madrugadores.
+**Por qué empieza**: había un plan para casar a Isabel II con el pretendiente carlista, el conde de Montemolín, y unir así las dos ramas. En 1846 ella se casa con Francisco de Asís. Se junta con el enfado del campo catalán por los impuestos y las quintas.
+**Quién la gana**: el bando de Isabel II. Fue la más corta y la menos extendida de las tres.
+? Guerras carlistas ; Tercera guerra carlista
+# tercera guerra carlista; que es la tercera guerra carlista; que fue la tercera guerra carlista; por que empezo la tercera guerra carlista; causas de la tercera guerra carlista; quien gano la tercera guerra carlista; consecuencias de la tercera guerra carlista; cuando fue la tercera guerra carlista | sexenio restauracion
+**Cuándo y dónde**: de 1872 a 1876, sobre todo en el País Vasco, Navarra y Cataluña.
+**Por qué empieza**: los carlistas, con **Carlos VII**, no aceptan a Amadeo I, un rey extranjero elegido por las Cortes. La guerra sigue contra la Primera República.
+**Quién la gana**: el ejército de **Alfonso XII**, en 1876.
+**Qué deja**: la ley de julio de 1876 acaba con los fueros vascos. Desde 1878 los sustituyen los conciertos económicos.
+? Guerras carlistas ; Causas de las guerras carlistas
+# quien gano las guerras carlistas; quien gano la primera guerra carlista; como acabo la primera guerra carlista; como termino la primera guerra carlista; quien gano la guerra carlista | isabel-ii
+Las tres las gana el **bando liberal**, el que gobierna.
+- **Primera**: en 1839 Maroto y Espartero firman el **Convenio de Vergara**, que respeta los grados militares carlistas y promete llevar los fueros a las Cortes. Cabrera resiste en el Maestrazgo hasta 1840.
+- **Segunda**: se apaga en 1849.
+- **Tercera**: la derrota Alfonso XII en 1876.
+? Causas de las guerras carlistas ; Tercera guerra carlista
 @ lengua
+# cuando se usa el gerundio; uso del gerundio; usos del gerundio; gerundio incorrecto; gerundio de posterioridad; cuando es incorrecto el gerundio; gerundio mal usado; ejemplos de gerundio; ejemplo de gerundio; como se usa el gerundio; gerundio correcto e incorrecto | sintaxis
+**Vale** cuando la acción pasa a la vez que la otra, o justo antes:
+- «Entró **cantando**»: dice cómo entró.
+- «**Habiendo cenado**, se acostó»: primero cena.
+- «Está **lloviendo**»: con *estar, seguir, llevar* forma una perífrasis.
+**No vale**
+| Mal | Bien | Por qué |
+| Se cayó, *rompiéndose* el brazo un rato después | Se cayó y se rompió el brazo | La acción es posterior y no inmediata |
+| Una caja *conteniendo* libros | Una caja que contiene libros | Acompaña a un nombre como si fuera un adjetivo |
+| Se busca chica *hablando* inglés | Se busca chica que hable inglés | Lo mismo |
+*Agua hirviendo* y *clavo ardiendo* son excepciones admitidas.
+? Qué es una perífrasis verbal ; Cuáles son las formas no personales del verbo
 # que es el subjuntivo; cuando se usa el subjuntivo; diferencia entre indicativo y subjuntivo; diferencia entre subjuntivo e indicativo; indicativo o subjuntivo; ejemplos de subjuntivo; para que sirve el subjuntivo; que es el modo subjuntivo; que es el indicativo; que es el modo indicativo; modos verbales; que son los modos verbales; cuales son los modos verbales | morfologia
 El **modo** dice cómo ve quien habla lo que cuenta:
 | Modo | Qué expresa | Ejemplo |
@@ -3572,7 +3608,7 @@ Agustín de Hipona pondrá después esas Ideas en la mente de Dios. Para el prob
 - Conocer empieza en los **sentidos**. El entendimiento **abstrae** lo común y forma el concepto.
 Para comparar: contra Platón, la forma no está en otro mundo; separarla solo lo duplica.
 ? Cuatro causas de Aristóteles ; Diferencia entre Platón y Aristóteles
-# ser humano en aristoteles; problema del ser humano en aristoteles; antropologia de aristoteles; concepcion del ser humano en aristoteles; hombre en aristoteles; alma y cuerpo en aristoteles; alma en aristoteles; cuerpo en aristoteles; alma y el cuerpo en aristoteles; mente y cuerpo en aristoteles | etica-aristoteles
+# ser humano en aristoteles; problema del ser humano en aristoteles; antropologia de aristoteles; concepcion del ser humano en aristoteles; hombre en aristoteles; alma y cuerpo en aristoteles; alma en aristoteles; cuerpo en aristoteles; alma y el cuerpo en aristoteles; mente y cuerpo en aristoteles; partes de el alma para aristoteles; partes del alma para aristoteles; partes del alma en aristoteles; tipos de alma en aristoteles; que es el alma para aristoteles; el alma para aristoteles | etica-aristoteles
 - El alma es la **forma del cuerpo**: juntos son una sola sustancia. No viaja de un cuerpo a otro.
 - Hay tres clases de alma: **vegetativa** (plantas), **sensitiva** (animales) y **racional** (nosotros, que tenemos las tres funciones).
 - Lo propio del ser humano es la **razón**, y vivir según ella es la felicidad.
@@ -3991,11 +4027,12 @@ Para comparar: Epicuro busca el placer tranquilo.
 **Se parecen** en que los dos ponen la vida buena en el centro y escriben con imágenes: la caverna, el camello y el león.
 ? comparar Platón con otro autor ; Dios en Nietzsche
 
-# mito de la caverna; el mito de la caverna; mito de la caverna y su significado; mito de la caverna significado; significado del mito de la caverna; alegoria de la caverna; que representa la caverna de platon; caverna de platon; explicacion del mito de la caverna; que cuenta el mito de la caverna; simbolos del mito de la caverna | platon alma-ciudad
+# mito de la caverna; el mito de la caverna; mito de la caverna y su significado; mito de la caverna significado; significado del mito de la caverna; alegoria de la caverna; que representa la caverna de platon; caverna de platon; explicacion del mito de la caverna; que cuenta el mito de la caverna; simbolos del mito de la caverna; los prisioneros en el mito de la caverna; que representan los prisioneros en el mito de la caverna; que significan los prisioneros en el mito de la caverna; las sombras en el mito de la caverna; que significan las sombras en el mito de la caverna; el sol en el mito de la caverna; que significa el sol en el mito de la caverna; que significa salir de la caverna | platon alma-ciudad
 Unos presos viven atados mirando una pared. Solo ven sombras, y creen que son la realidad. Uno se suelta, sale y ve las cosas a la luz del sol. Vuelve a contarlo y nadie le cree.
 | En el mito | Lo que significa |
 | La caverna | El mundo sensible, el que vemos |
 | Las sombras | Las cosas que cambian: de ellas solo hay opinión |
+| Los presos | Nosotros, que tomamos lo que vemos por lo único que hay |
 | Soltarse y subir | Educarse. Cuesta y duele |
 | Lo de fuera | El mundo inteligible: las Ideas |
 | El sol | La Idea del Bien, que hace posible conocer las demás |
@@ -4014,6 +4051,12 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# quien descubrio el efecto fotoelectrico; quien explico el efecto fotoelectrico; efecto fotoelectrico einstein; efecto fotoelectrico hertz; cuando se descubrio el efecto fotoelectrico; historia del efecto fotoelectrico | fisica-moderna
+- **Hertz** lo vio en **1887**, sin saber explicarlo: una chispa saltaba mejor si le daba luz ultravioleta.
+- **Lenard** midió que la energía de los electrones dependía del color y no de la intensidad. Con ondas no se entendía.
+- **Einstein** lo explicó en **1905**: la luz llega en paquetes de energía $hf$, los fotones. Por esto le dieron el Nobel de 1921.
+- **Millikan** comprobó su ecuación midiendo, hacia 1915.
+? Fórmula del efecto fotoeléctrico ; Por qué hace falta una frecuencia mínima
 # diferencia entre campo electrico y magnetico; diferencia entre el campo electrico y el magnetico; diferencia entre campo magnetico y electrico; diferencia entre el campo magnetico y el campo electrico; diferencia entre el campo electrico y el campo magnetico; en que se parecen el campo electrico y el magnetico; campo electrico y magnetico; diferencia entre campo electrico y campo magnetico; comparar campo electrico y magnetico; relacion entre el campo electrico y el campo magnetico | campo-electrico campo-magnetico corrientes
 | | Eléctrico | Magnético |
 | Quién lo crea | Una carga, quieta o en movimiento | Solo cargas **en movimiento** (corrientes) e imanes |
@@ -4560,6 +4603,17 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# como funciona un tampon; por que un tampon no cambia de ph; ejemplo de tampon; ejemplos de tampon; ejemplos de disoluciones reguladoras; ejemplo de disolucion reguladora; como funciona una disolucion reguladora; para que sirve un tampon; para que sirve una disolucion reguladora; que es una disolucion reguladora | valoraciones
+Lleva dos cosas a la vez: un **ácido débil** y su **base conjugada**, en cantidades parecidas.
+- Si echas ácido, la base se come los H₃O⁺.
+- Si echas base, el ácido se come los OH⁻.
+El cociente entre los dos cambia poco, y el pH también.
+**Ejemplos**
+| Mezcla | pH cercano a |
+| Ácido acético y acetato de sodio | 4,7 |
+| Amoniaco y cloruro de amonio | 9,3 |
+| Ácido carbónico e hidrogenocarbonato, en la sangre | 7,4 |
+? pH de un tampón ; Qué es el pH
 # por que el agua moja; por que moja el agua; por que el agua no moja algunas cosas; por que el mercurio no moja; por que el agua forma gotas; por que las gotas son redondas; que es la tension superficial; por que un insecto anda sobre el agua | intermoleculares
 Mojar es un tira y afloja entre dos fuerzas:
 - **Adhesión**: el agua se pega a la superficie.
@@ -4958,7 +5012,7 @@ De más floja a más fuerte, con moléculas de tamaño parecido:
 2. **Dipolo-dipolo**: en las polares.
 3. **Enlace de hidrógeno**: con H unido a F, O o N.
 Mandan en el punto de ebullición: por eso el agua hierve a 100 °C y el $\mathrm{H_2S}$ es un gas.
-# numeros cuanticos; valores de los numeros cuanticos; combinaciones de numeros cuanticos | configuracion
+# numeros cuanticos; valores de los numeros cuanticos; combinaciones de numeros cuanticos; que significa l en los numeros cuanticos; que significa n en los numeros cuanticos; que significa m en los numeros cuanticos; que significa s en los numeros cuanticos; que significa ml en los numeros cuanticos; que significa ms en los numeros cuanticos; para que sirven los numeros cuanticos | configuracion
 | Número | Dice | Valores |
 | $n$ | Nivel y tamaño | 1, 2, 3… |
 | $l$ | Forma: s, p, d, f | De 0 a $n-1$ |
@@ -5129,6 +5183,20 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# para que sirve la meiosis; funcion de la meiosis; por que es necesaria la meiosis; importancia biologica de la meiosis; para que se hace la meiosis | meiosis
+- **Para tener hijos sin doblar los cromosomas**: los gametos llevan la mitad. Al juntarse óvulo y espermatozoide, vuelve a salir el número de siempre: 23 + 23 = 46.
+- **Para que todos sean distintos**: los cromosomas se cruzan y luego se reparten al azar. Esa variedad es lo que la selección natural puede elegir.
+? Diferencia entre mitosis y meiosis ; Por qué la meiosis da variabilidad
+# inhibicion enzimatica; que es la inhibicion enzimatica; que inhibe una enzima; que inhibe las enzimas; que inhibe a las enzimas; como se inhibe una enzima; diferencia entre inhibidor competitivo y no competitivo; inhibidor competitivo y no competitivo; inhibicion competitiva y no competitiva; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
+Un **inhibidor** es una molécula que frena a la enzima.
+| | Competitivo | No competitivo |
+| Dónde se une | En el centro activo, porque se parece al sustrato | En otro sitio, y cambia la forma de la enzima |
+| Con mucho sustrato | Se vence | No se vence |
+| Vmax | Igual | Baja |
+| Km | Sube | Igual |
+**Irreversible**: se une para siempre y la enzima queda inútil, como hacen algunos venenos.
+La célula también lo usa para regularse: el producto final de una ruta frena la primera enzima.
+? Qué son la Km y la Vmax ; Factores que afectan a las enzimas
 # que es la respiracion; que es la respiracion celular; la respiracion celular; que es la respiracion aerobia; en que consiste la respiracion celular; para que sirve la respiracion celular | respiracion
 Sacar la energía de la glucosa **poco a poco**, con oxígeno, y guardarla en **ATP**.
 $$\mathrm{C_6H_{12}O_6+6\,O_2\longrightarrow 6\,CO_2+6\,H_2O}+\text{ATP}$$
@@ -5758,7 +5826,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 | ADN polimerasa | Añade nucleótidos en sentido 5′→3′ y corrige errores |
 | Ligasa | Une los fragmentos de Okazaki |
 Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas las dos hebras.
-# factores que afectan a las enzimas; factores que influyen en la actividad enzimatica; factores que afectan a la actividad enzimatica; factores que modifican la actividad enzimatica; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
+# factores que afectan a las enzimas; factores que influyen en la actividad enzimatica; factores que afectan a la actividad enzimatica; factores que modifican la actividad enzimatica | enzimas
 - **Temperatura**: sube la velocidad hasta un óptimo; después la enzima se desnaturaliza.
 - **pH**: cada enzima tiene el suyo.
 - **Sustrato**: sube la velocidad hasta que todas las enzimas están ocupadas.
@@ -5832,7 +5900,7 @@ Depende del libro: **de 30 a 32 ATP** con los cálculos de hoy; **36 o 38** con 
 | Krebs | Matriz | 2 GTP, 6 NADH y 2 FADH₂ |
 | Cadena respiratoria | Crestas | El resto: cada NADH da unos 2,5 ATP y cada FADH₂, 1,5 |
 En fermentación, solo 2.
-# por que son hemofilicos sobre todo los hombres; por que hay mas hombres daltonicos; por que los hombres son mas daltonicos; por que la hemofilia afecta mas a los hombres | ligada-sexo
+# por que son hemofilicos sobre todo los hombres; por que hay mas hombres daltonicos; por que los hombres son mas daltonicos; por que la hemofilia afecta mas a los hombres; por que la herencia ligada al sexo afecta mas a los hombres; por que hay mas daltonicos que daltonicas; por que el daltonismo afecta mas a los hombres; por que los hombres tienen mas daltonismo; por que hay mas hemofilicos que hemofilicas; por que hay mas hombres hemofilicos | ligada-sexo
 El gen está en el **cromosoma X** y el alelo dañado es recesivo. Un hombre tiene un solo X: si lo lleva, se nota. A una mujer le hacen falta los dos; con uno es **portadora**.
 # por que las plantas son verdes; por que son verdes las plantas; por que las hojas son verdes | fotosintesis
 La clorofila aprovecha sobre todo el rojo y el azul. El **verde** lo refleja, y es el que te llega.
@@ -6238,6 +6306,18 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# pib de espana; cual es el pib de espana; cuanto es el pib de espana; pib per capita de espana; pib por habitante de espana; a cuanto asciende el pib de espana | conceptos-economia espana-mundo
+En 2025, **1,69 billones de euros** (un billón es un millón de millones), según el INE. Creció un 2,6 %, ya sin contar la subida de los precios.
+Son unos 34.000 € por habitante: el PIB dividido entre algo más de 49 millones de personas.
+**De dónde sale**: sobre todo de los servicios, unas tres cuartas partes; después la industria, la construcción y, con menos del 3 %, el campo y la pesca.
+La cifra cambia cada año y el INE la corrige varias veces: en el examen basta con el orden de magnitud y el año.
+? Cómo se calcula el PIB ; Diferencia entre PIB nominal y real
+# diferencia entre pib y pnb; diferencia entre pib y rnb; pib y pnb; pib y rnb; diferencia entre el pib y la renta nacional | conceptos-economia
+- **PIB**: lo que se produce **dentro del país**, lo haga quien lo haga.
+- **PNB**: lo que producen **los del país**, estén donde estén. Hoy se llama **renta nacional bruta** (RNB).
+Se pasa de uno a otro así: PIB, más lo que ganan fuera los de aquí, menos lo que ganan aquí los de fuera.
+**Ejemplo**: una fábrica alemana en Zaragoza suma al PIB de España. Los beneficios que manda a Alemania no están en el PNB de España.
+? Cómo se calcula el PIB ; Cuál es el PIB de España
 # diferencia entre clima oceanico y mediterraneo; diferencia entre el clima oceanico y el mediterraneo; diferencia entre el clima mediterraneo y el oceanico; diferencia entre clima mediterraneo y oceanico; clima oceanico y mediterraneo; comparar clima oceanico y mediterraneo; diferencia entre el clima oceanico y el clima mediterraneo; diferencia entre el clima mediterraneo y el clima oceanico | climas-peninsula vegetacion
 | | Oceánico | Mediterráneo |
 | Lluvia al año | Más de 800 mm | Entre 300 y 800 mm |
@@ -6987,6 +7067,14 @@ Una llanura alta y antigua que ocupa el centro de la península y se inclina hac
 ? cómo se calcula la tasa de paro ; población activa
 
 @ empresa
+# que pasa si sube el precio; que pasa con la demanda si sube el precio; ley de la demanda; ley de la oferta; ley de la oferta y la demanda; ley de oferta y demanda; que pasa con la oferta si sube el precio; oferta y demanda; diferencia entre oferta y demanda; que pasa si baja el precio | marketing-rrhh
+- **Demanda**: si el precio **sube**, se compra **menos**. La curva baja.
+- **Oferta**: si el precio **sube**, a las empresas les interesa vender **más**. La curva sube.
+Donde se cruzan está el **precio de equilibrio**: lo que se quiere comprar es justo lo que se quiere vender.
+- Por encima de ese precio **sobra** producto, y el precio tiende a bajar.
+- Por debajo **falta**, y tiende a subir.
+Cuánto cambia la demanda con el precio lo mide la **elasticidad**: el pan casi no cambia; un viaje, mucho.
+? Qué es la oferta ; Qué es la demanda
 # cuanto dinero hace falta para montar una empresa; cuanto dinero hace falta para crear una empresa; cuanto cuesta crear una empresa; capital minimo para crear una empresa; cuanto cuesta montar una empresa | formas-juridicas
 Lo que pide la **ley** y lo que hace falta de **verdad** son cosas distintas.
 | Forma | Capital mínimo |
@@ -7323,7 +7411,7 @@ Una empresa nueva que busca un negocio que pueda **crecer muy deprisa** sin que 
 - **Mucho riesgo**: la mayoría cierra.
 Una peluquería nueva es una empresa, pero no una *start-up*: para atender al doble de gente necesita el doble de sillas.
 ? qué es un producto mínimo viable ; qué es el capital riesgo
-# activo corriente menor que el pasivo corriente; activo corriente es menor que el pasivo corriente; pasivo corriente mayor que el activo corriente; fondo de maniobra negativo; que pasa si el fondo de maniobra es negativo; suspension de pagos; diferencia entre suspension de pagos y quiebra; suspension de pagos y quiebra; como se arregla un fondo de maniobra negativo; desequilibrio financiero | liquidez
+# activo corriente menor que el pasivo corriente; activo corriente es menor que el pasivo corriente; pasivo corriente mayor que el activo corriente; fondo de maniobra negativo; que pasa si el fondo de maniobra es negativo; suspension de pagos; diferencia entre suspension de pagos y quiebra; suspension de pagos y quiebra; como se arregla un fondo de maniobra negativo; desequilibrio financiero; como se arregla el fondo de maniobra; como se soluciona un fondo de maniobra negativo; como se arregla el fondo de maniobra negativo | liquidez
 Si el activo corriente es menor que el pasivo corriente, el **fondo de maniobra es negativo**: lo que la empresa cobrará pronto no llega para lo que debe pagar pronto. Corre riesgo de **suspensión de pagos** (hoy, concurso de acreedores).
 | Situación | Cómo se ve |
 | Equilibrio | Activo corriente mayor que pasivo corriente |
@@ -7609,6 +7697,16 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# de quien es carpe diem; quien dijo carpe diem; quien escribio carpe diem; de quien es el carpe diem; de donde sale carpe diem | lirica-latina
+De **Horacio**, en la *Oda* 11 del libro I, dedicada a Leucónoe: ***carpe diem, quam minimum credula postero***, «coge el día y fíate lo menos posible del siguiente».
+? De quién es tempus fugit ; De quién es beatus ille
+# de quien es tempus fugit; quien dijo tempus fugit; quien escribio tempus fugit; de donde sale tempus fugit | lirica-latina
+De **Virgilio**, en el libro III de las *Geórgicas*. El verso dice ***fugit inreparabile tempus***, «huye el tiempo que no vuelve»; *tempus fugit* es la versión corta que ha quedado en los relojes.
+? De quién es carpe diem ; Tópicos literarios
+# de quien es beatus ille; quien dijo beatus ille; quien escribio beatus ille; de donde sale beatus ille | lirica-latina
+De **Horacio**: es como empieza el *Epodo* II, ***beatus ille qui procul negotiis***, «dichoso aquel que, lejos de los negocios…». Al final se descubre que quien habla es un prestamista que no piensa dejar la ciudad.
+Fray Luis de León lo recoge en «Qué descansada vida».
+? De quién es carpe diem ; Tópicos literarios
 # como se si es dativo o ablativo; diferencia entre dativo y ablativo; dativo o ablativo; como distinguir dativo y ablativo; como distinguir el dativo del ablativo; dativo y ablativo iguales | declinaciones analisis-latin
 En plural son **siempre iguales**, y en singular también en la 2.ª: *domino*. Decide el resto de la frase:
 - Lleva **preposición** (*in, cum, a, de, ex, sine, pro*): **ablativo**. El dativo no la lleva nunca.
@@ -8260,6 +8358,14 @@ Votaba una minoría: ni mujeres, ni esclavos, ni metecos.
 ? diferencia entre Atenas y Esparta ; la democracia ateniense
 
 @ ingles
+# reported questions; estilo indirecto en ingles con una pregunta; estilo indirecto en ingles preguntas; como paso una pregunta a estilo indirecto en ingles; preguntas en estilo indirecto en ingles; preguntas en reported speech; reported speech questions; indirect questions; como se hacen las reported questions | reported-speech
+La pregunta **deja de tener orden de pregunta**: sujeto y luego verbo, sin *do*, *does* ni *did*.
+| La pregunta | Cómo se cuenta | Ejemplo |
+| Con *what, where, why…* | *asked* + esa palabra + sujeto + verbo | "Where do you live?" · She asked me **where I lived**. |
+| De sí o no | *asked* + **if** o **whether** + sujeto + verbo | "Do you like it?" · He asked me **if I liked it**. |
+El tiempo da un paso atrás, como siempre: *live* pasa a *lived*, *have done* a *had done*, *will* a *would*.
+No lleva signo de interrogación.
+? Reglas del reported speech ; Diferencia entre say y tell
 # completa if i had known i would have; if i had known i would have; if i had known; como se completa if i had known; if i had known que condicional es | conditionals-passive
 Es la **tercera condicional**: algo que ya no tiene arreglo.
 **If + had + participio, would have + participio**
@@ -8596,7 +8702,7 @@ Pídeme los de un verbo: «phrasal verbs con get».
 | be used to + -ing o nombre | Estar acostumbrado | *I am used to getting up early* |
 | get used to + -ing o nombre | Acostumbrarse | *You will get used to living here* |
 En negativa y pregunta, el primero pierde la d: *I didn't use to smoke*.
-# reported speech; reglas del reported speech; tabla de reported speech; estilo indirecto en ingles; cambios del reported speech | reported-speech
+# reported speech; reglas del reported speech; tabla de reported speech; estilo indirecto en ingles; cambios del reported speech; que cambia en el estilo indirecto en ingles; que cambia en el reported speech | reported-speech
 | Dijo | Lo cuentas |
 | present simple: *I work* | past simple: *she said she worked* |
 | present continuous: *I am working* | *was working* |
@@ -9779,6 +9885,11 @@ Manuel de Falla (1876-1946), de Cádiz, el compositor español más conocido del
 2. **Neoclasicismo**: más desnudo, mira al Siglo de Oro. *El retablo de maese Pedro* (1923) y el *Concierto para clave*.
 Murió en Argentina, con la cantata *Atlántida* sin acabar.
 @ coro
+# que voz es la mas aguda; cual es la voz mas aguda; que voz es la mas grave; cual es la voz mas grave; voz mas aguda y mas grave; voz mas grave de un coro; voz mas aguda de un coro | voz registros
+- **La más aguda**: la **soprano**. Entre los hombres, el **tenor**; por encima de él canta el contratenor, con falsete.
+- **La más grave**: el **bajo**. Entre las mujeres, la **contralto**.
+De arriba abajo: soprano, mezzosoprano, contralto, tenor, barítono y bajo.
+? Tipos de voces ; Qué es la tesitura
 # impostar la voz; que es impostar la voz; que es la impostacion; que es la voz impostada; impostacion de la voz; como se imposta la voz; que significa colocar la voz | registros voz
 Colocar la voz para que **suene más sin gritar**. El sonido nace en los pliegues vocales, pero el volumen y el color los dan los resonadores: garganta, boca y cavidades de la cara.
 Qué hace falta:
@@ -11042,7 +11153,7 @@ Con capas, **foliada** (pizarra); sin ellas, **no foliada** (mármol).
 - **Detríticas**, por el tamaño del grano: conglomerado, arenisca, arcilla.
 - **Químicas**: caliza, yeso, sal gema.
 - **Orgánicas**: carbón, petróleo, algunas calizas.
-# tipos de bordes de placas; bordes de placas; limites de placas; tipos de limites de placas | bordes
+# tipos de bordes de placas; bordes de placas; limites de placas; tipos de limites de placas; tipos de limites en la tectonica de placas; tipos de limites de la tectonica de placas; tipos de bordes en la tectonica de placas; que tipos de limites de placas hay | bordes
 | Borde | Las placas | Qué hay |
 | Divergente | Se separan | Dorsal, volcanes tranquilos, suelo nuevo |
 | Convergente, océano y continente | Una se hunde | Fosa, volcanes, los Andes |
