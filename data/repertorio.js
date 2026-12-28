@@ -827,7 +827,7 @@ Es de **1959** y lo preparan los tecnócratas con apoyo del FMI, porque España 
 - **Al principio**: un ajuste duro, con menos consumo y más paro. Muchos emigran a Europa.
 - **Después**: el **desarrollismo** de los sesenta, pagado por turistas, emigrantes e inversión extranjera.
 - **El precio**: éxodo rural y un país muy desigual, con industria en pocas zonas.
-# causas de la guerra civil; origen de la guerra civil; por que empezo la guerra civil; por que hubo guerra civil | bienio-frente-popular guerra-civil
+# causas de la guerra civil; origen de la guerra civil; por que empezo la guerra civil; por que hubo guerra civil; como empezo la guerra civil; como empieza la guerra civil; por que empieza la guerra civil | bienio-frente-popular guerra-civil
 No hay una sola causa: se juntan problemas viejos y una decisión concreta, la de dar un golpe militar.
 - **Problemas sin resolver**: la tierra mal repartida, el peso de la Iglesia y del ejército, la autonomía de Cataluña y del País Vasco.
 - **Reformas de la República**: unos las ven lentas y otros, una amenaza.
@@ -1220,6 +1220,101 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# argumento de martes de carnaval; de que va martes de carnaval; resumen de martes de carnaval | machado-valle
+Tres **esperpentos** de Valle-Inclán contra el ejército y la España oficial.
+- ***Las galas del difunto***: un soldado repatriado de Cuba roba el traje a un muerto.
+- ***Los cuernos de don Friolera***: a un teniente le dicen que su mujer lo engaña y que tiene que matarla por honor. Mata por error a su hija.
+- ***La hija del capitán***: un crimen que se tapa con un golpe de Estado, burla del de Primo de Rivera.
+«Martes» son los militares, por el dios Marte.
+# argumento de sonatas; de que va sonatas; resumen de sonatas | machado-valle
+Cuatro novelas modernistas de Valle-Inclán: *Otoño*, *Estío*, *Primavera* e *Invierno*. El **marqués de Bradomín**, un donjuán «feo, católico y sentimental», recuerda sus amores. Cada una es una estación y una edad de su vida, en una prosa que cuida la música y el lujo.
+# argumento de tirano banderas; de que va tirano banderas; resumen de tirano banderas | machado-valle
+Los últimos días de **Santos Banderas**, dictador de un país americano inventado, hasta que la revolución lo derrota. Antes de caer mata a su hija para que no se la lleven. Esperpento en novela, con una lengua que mezcla palabras de toda América. Abre el camino a las **novelas de dictador**.
+# argumento de campos de castilla; de que va campos de castilla; resumen de campos de castilla | machado-valle
+Machado sale de sí mismo y mira **Castilla**: su paisaje, su pobreza y su gente. Dentro van *A orillas del Duero*, el romance *La tierra de Alvargonzález* y los *Proverbios y cantares*. En la edición de 1917 entran los poemas a la enfermedad y la muerte de **Leonor**, su mujer, como *A un olmo seco*.
+? Símbolos de Machado
+# argumento de soledades; de que va soledades; resumen de soledades | machado-valle
+El Machado más íntimo: el **tiempo** que pasa, el sueño, la infancia y el amor que no llegó. Todo dicho con símbolos: la tarde, la fuente, el camino. Modernismo sin adornos, hacia dentro.
+? Símbolos de Machado
+# argumento de romancero gitano; de que va romancero gitano; resumen de romancero gitano | generacion-27
+Dieciocho romances de Lorca en una Andalucía de mito. Los gitanos chocan con un mundo que los persigue, y casi todo acaba en **sangre**: el *Romance sonámbulo*, *La casada infiel*, el *Romance de la Guardia Civil española*. Une el romance popular con metáforas de vanguardia.
+? Símbolos de Lorca
+# argumento de poeta en nueva york; de que va poeta en nueva york; resumen de poeta en nueva york | generacion-27
+Lorca llega a Nueva York en 1929, el año del hundimiento de la bolsa, y ve una ciudad de cemento, números y soledad. Denuncia el dinero y defiende a los **negros de Harlem**. Verso libre e imágenes surrealistas: *La aurora*.
+? Símbolos de Lorca
+# argumento de marinero en tierra; de que va marinero en tierra; resumen de marinero en tierra | generacion-27
+Alberti, de El Puerto de Santa María, vive en Madrid y **echa de menos el mar**. Canciones cortas, de aire popular, en las que el mar es la infancia perdida. Le dio el Premio Nacional de Literatura.
+# argumento de sobre los angeles; de que va sobre los angeles; resumen de sobre los angeles | generacion-27
+Una crisis: Alberti pierde la fe y el amor, y los **ángeles** son las fuerzas que lleva dentro, crueles, muertos o tontos. Verso libre y surrealismo.
+# argumento de la voz a ti debida; de que va la voz a ti debida; resumen de la voz a ti debida | generacion-27
+La historia de un amor, de que nace a que acaba, dicha **de tú a tú**. Salinas no describe a la amada: busca quién es por debajo de su nombre y de su ropa. Versos cortos, sin apenas adornos. El título viene de Garcilaso.
+# argumento de la realidad y el deseo; de que va la realidad y el deseo; resumen de la realidad y el deseo | generacion-27
+El título con el que Cernuda reunió **toda su poesía**, y que fue creciendo hasta 1964. El deseo pide y la realidad no da: amor homosexual vivido sin esconderse, soledad y exilio.
+# argumento de cantico; de que va cantico; resumen de cantico | generacion-27
+Guillén celebra estar vivo: «el mundo está bien hecho». Poesía pura, exacta, con muchas exclamaciones y frases sin verbo. Le siguió *Clamor*, donde sí entra el dolor de la historia.
+# argumento de la destruccion o el amor; de que va la destruccion o el amor; resumen de la destruccion o el amor | generacion-27
+Para Aleixandre, amar es **deshacerse en el otro** y en la naturaleza: el amor y la muerte son lo mismo. Versos largos, animales, mar y selva, con imágenes surrealistas.
+# argumento de platero y yo; de que va platero y yo; resumen de platero y yo | lit-98-27
+Escenas cortas en prosa poética: el poeta pasea por **Moguer** con Platero, un burro pequeño y suave, y le habla de lo que ve. Hay ternura, pero también pobreza, crueldad y muerte. Al final, Platero muere. No se escribió como un libro para niños.
+# argumento de diario de un poeta recien casado; de que va diario de un poeta recien casado; resumen de diario de un poeta recien casado | lit-98-27
+El viaje de Juan Ramón a Nueva York para casarse con **Zenobia Camprubí**, y la vuelta. El mar lo cambia todo: verso libre, prosa y palabra desnuda. Abre su etapa de **poesía pura**.
+? Etapas de Juan Ramón Jiménez
+# argumento de azul; de que va azul; resumen de azul | lit-98-27
+Cuentos y poemas de Rubén Darío, publicados en Chile. Hadas, artistas pobres, palacios y un color que es el del ideal. Se suele tomar como el **comienzo del modernismo**.
+# argumento de prosas profanas; de que va prosas profanas; resumen de prosas profanas | lit-98-27
+Son **poemas**, pese al título. El Darío más brillante: princesas, cisnes, Versalles y ritmos nuevos. «La princesa está triste…» es de aquí, de la *Sonatina*.
+# argumento de cantos de vida y esperanza; de que va cantos de vida y esperanza; resumen de cantos de vida y esperanza | lit-98-27
+Darío se vuelve más hondo: la juventud que se va, la muerte (*Lo fatal*) y la América hispana frente a Estados Unidos (*A Roosevelt*).
+# argumento de la voluntad; de que va la voluntad; resumen de la voluntad | lit-98-27
+**Antonio Azorín**, un joven que lee y piensa mucho, no logra querer nada con fuerza y acaba vencido en un pueblo. Casi no hay acción: conversaciones, paisaje y detalles. El autor tomó de él su firma.
+# argumento de episodios nacionales; de que va episodios nacionales; resumen de episodios nacionales | lit-realismo
+**Cuarenta y seis novelas** en las que Galdós cuenta la historia de España de Trafalgar (1805) a la Restauración. Los personajes inventados viven junto a los de verdad. La primera es *Trafalgar*, vista por el joven Gabriel Araceli.
+# argumento de la cuestion palpitante; de que va la cuestion palpitante; resumen de la cuestion palpitante | lit-realismo
+Artículos de Pardo Bazán en los que explica el **naturalismo** de Zola. Le gusta su manera de observar, pero no acepta que todo esté decidido por la herencia y el ambiente: es católica y cree en la libertad. Armó un escándalo.
+# argumento de pepita jimenez; de que va pepita jimenez; resumen de pepita jimenez | lit-realismo
+**Luis de Vargas**, seminarista de veintidós años, pasa unos días en su pueblo antes de ordenarse y se enamora de **Pepita**, una viuda joven a la que pretende su padre. Lo cuenta en cartas a su tío. Al final deja la Iglesia y se casa con ella.
+# argumento de hijos de la ira; de que va hijos de la ira; resumen de hijos de la ira | poesia-posguerra
+Dámaso Alonso grita contra la injusticia, el odio y el silencio de Dios en la posguerra. «Madrid es una ciudad de más de un millón de cadáveres», empieza *Insomnio*. Verso libre muy largo. Es la **poesía desarraigada**.
+# argumento de viento del pueblo; de que va viento del pueblo; resumen de viento del pueblo | poesia-posguerra
+Miguel Hernández, en plena guerra, pone su voz al servicio del **pueblo**: *El niño yuntero*, *Aceituneros*, *Vientos del pueblo me llevan*. Se leía a los soldados en el frente.
+# argumento de el rayo que no cesa; de que va el rayo que no cesa; resumen de el rayo que no cesa | poesia-posguerra
+El amor como herida, casi todo en **sonetos**. El rayo, el cuchillo y el **toro** son el deseo que no se cumple. Dentro va la *Elegía* a su amigo **Ramón Sijé**.
+# argumento de cancionero y romancero de ausencias; de que va cancionero y romancero de ausencias; resumen de cancionero y romancero de ausencias | poesia-posguerra
+Lo que falta: su primer hijo, muerto con diez meses, su mujer y la libertad. Escrito en gran parte en la **cárcel**, en versos cortos y desnudos: vida, amor y muerte.
+# argumento de nanas de la cebolla; de que va nanas de la cebolla; resumen de nanas de la cebolla | poesia-posguerra
+Miguel Hernández, preso, recibe una carta de su mujer: solo come **pan y cebolla**, y está criando a su segundo hijo. Le escribe al niño esta nana para que se ría y no sepa lo que pasa. Son seguidillas.
+# argumento de el cuarto de atras; de que va el cuarto de atras; resumen de el cuarto de atras | novela-hoy
+Una noche de tormenta, un hombre vestido de negro visita a una escritora que no puede dormir. Hablan de su infancia, la guerra y las **mujeres del franquismo**. Al irse, hay un montón de folios escritos: esa novela. Memoria y misterio a la vez.
+# argumento de senas de identidad; de que va senas de identidad; resumen de senas de identidad; argumento de señas de identidad; de que va señas de identidad; resumen de señas de identidad | novela-experimental
+**Álvaro Mendiola**, fotógrafo exiliado en París, vuelve a España y busca quién es entre papeles y recuerdos. Acaba sin sentirse de ninguna parte. Cambia de persona, mezcla lenguas y quita la puntuación.
+# argumento de ultimas tardes con teresa; de que va ultimas tardes con teresa; resumen de ultimas tardes con teresa | novela-experimental
+El **Pijoaparte**, un ladrón de motos del Carmelo, se hace pasar por obrero comunista para conquistar a **Teresa**, universitaria rica que juega a la revolución. Cada uno ama lo que imagina del otro. Acaba detenido. Burla de los señoritos de izquierda de Barcelona.
+# argumento de la verdad sobre el caso savolta; de que va la verdad sobre el caso savolta; resumen de la verdad sobre el caso savolta | novela-hoy
+Barcelona, 1917-1919: pistoleros, huelgas y una fábrica que vende armas en la Primera Guerra Mundial. Matan a su dueño, **Savolta**. **Javier Miranda** lo recuerda años después ante un juez. Mezcla cartas, declaraciones y novela policíaca.
+# argumento de la deshumanizacion del arte; de que va la deshumanizacion del arte; resumen de la deshumanizacion del arte | vanguardias
+Ortega explica por qué el **arte nuevo** no gusta a la mayoría: ya no cuenta historias humanas con las que emocionarse, solo juega con formas y metáforas. Lo describe más que lo defiende, y marcó a la generación del 27.
+# argumento de en la ardiente oscuridad; de que va en la ardiente oscuridad; resumen de en la ardiente oscuridad | teatro-posguerra
+En un colegio de ciegos todos fingen que no les pasa nada. Llega **Ignacio**, que dice en alto que son ciegos y quiere ver, y contagia su inquietud. **Carlos**, el alumno modelo, lo mata, y después repite sus palabras. La ceguera es la España que no quiere ver.
+# argumento de escuadra hacia la muerte; de que va escuadra hacia la muerte; resumen de escuadra hacia la muerte | teatro-posguerra
+Cinco soldados y un cabo castigados esperan solos en una avanzadilla, en una tercera guerra mundial. El cabo **Goban** los trata sin piedad y lo matan. El enemigo no llega, y cada uno tiene que decidir qué hacer con su culpa. La censura la prohibió a los tres días.
+# argumento de conversacion en la catedral; de que va conversacion en la catedral; resumen de conversacion en la catedral | boom
+En un bar de Lima, La Catedral, **Santiago Zavala** habla cuatro horas con **Ambrosio**, que fue chófer de su padre. «¿En qué momento se había jodido el Perú?». De esa charla salen decenas de voces y tiempos mezclados: el Perú corrupto de la dictadura de **Odría**.
+# argumento de la fiesta del chivo; de que va la fiesta del chivo; resumen de la fiesta del chivo | boom
+La dictadura de **Trujillo**, el Chivo, en la República Dominicana, contada en tres hilos: **Urania**, que vuelve a Santo Domingo treinta y cinco años después; el último día del dictador, en 1961; y quienes esperan para matarlo.
+# argumento de ficciones; de que va ficciones; resumen de ficciones | lit-actual-hispanoamerica
+Cuentos de ideas, casi sin sentimientos. *La biblioteca de Babel*: un universo que es una biblioteca infinita. *El jardín de senderos que se bifurcan*: un tiempo con todos los futuros a la vez. *Funes el memorioso*: un hombre que no puede olvidar nada.
+# argumento de el aleph; de que va el aleph; resumen de el aleph | lit-actual-hispanoamerica
+En el sótano de una casa de Buenos Aires hay un punto, el **Aleph**, donde se ve todo el universo a la vez. Es el cuento que da título al libro. Otros hablan de la inmortalidad, del destino y del laberinto, como *La casa de Asterión*, contada por el Minotauro.
+# argumento de la casa de los espiritus; de que va la casa de los espiritus; resumen de la casa de los espiritus | lit-actual-hispanoamerica
+Cuatro generaciones de la familia **Trueba**: Clara, que habla con los espíritus, su marido Esteban, terrateniente duro, su hija y su nieta **Alba**. La historia acaba en un golpe militar como el de Chile en 1973. Realismo mágico y política, con las mujeres en el centro.
+# argumento de veinte poemas de amor y una cancion desesperada; de que va veinte poemas de amor y una cancion desesperada; resumen de veinte poemas de amor y una cancion desesperada; argumento de veinte poemas de amor; de que va veinte poemas de amor; resumen de veinte poemas de amor | lit-actual-hispanoamerica
+Neruda, con diecinueve años, escribe de un amor físico, unido a la tierra y al mar, y de su pérdida. El más famoso es el 20: «Puedo escribir los versos más tristes esta noche».
+# argumento de el buscon; de que va el buscon; resumen de el buscon; argumento de la vida del buscon; de que va la vida del buscon; resumen de la vida del buscon | lit-realismo
+**Pablos**, hijo de un barbero ladrón y de una bruja, quiere ser caballero y no lo consigue nunca: pasa hambre con el **dómine Cabra**, engaña, se junta con maleantes y acaba yéndose a América. Quevedo no le tiene pena: se ríe de él con un lenguaje brillante.
+# argumento de el conde lucanor; de que va el conde lucanor; resumen de el conde lucanor | lit-realismo
+El conde pide consejo a su criado **Patronio** ante un problema, y este le responde con un **cuento** que se le parece. Al final, dos versos resumen la enseñanza. Son cincuenta y uno en la primera parte: el de doña Truhana, el del rey desnudo, el de la mujer brava.
+# argumento de rimas; de que va rimas; resumen de rimas; argumento de rimas de becquer; de que va rimas de becquer; resumen de rimas de becquer | lit-98-27
+Unas ochenta poesías cortas. Se suelen leer en cuatro grupos: la **poesía** misma, el **amor** que ilusiona, el **desengaño** y la **soledad** ante la muerte. Rima asonante, palabras sencillas y tono de confidencia. Las publicaron sus amigos en 1871, cuando él acababa de morir.
 # hay ahi o ay; hay o ahi; ahi o hay; diferencia entre hay ahi y ay; cuando se escribe hay; cuando se escribe ahi; hay ahi ay | errores-frecuentes
 - **hay**: del verbo haber. «Hay tres opciones». Se puede cambiar por *existe*.
 - **ahí**: un lugar. «Está ahí». Se puede cambiar por *en ese sitio*.
@@ -2553,6 +2648,63 @@ Es de primero. El temario de segundo empieza en el último cuarto del siglo XIX,
 ? figuras literarias ; el Realismo
 
 @ filosofia
+# argumento de la republica; de que va la republica; de que trata la republica; argumento de la republica de platon; de que va la republica de platon; resumen de la republica de platon | platon
+Qué es la **justicia**. Platón la busca primero en grande, en una ciudad: gobernantes sabios, guardianes valientes y productores moderados, cada cual en lo suyo. Lo mismo vale para el alma. Dentro va el **mito de la caverna**, y la idea de que tienen que gobernar los filósofos.
+# argumento de fedon; de que va fedon; resumen de fedon | platon
+El último día de **Sócrates**, antes de beber la cicuta. Habla con sus amigos de por qué el **alma es inmortal**: ya conocía las ideas antes de nacer, y se parece más a ellas que al cuerpo. Filosofar es prepararse para morir.
+# argumento de la ciudad de dios; de que va la ciudad de dios; resumen de la ciudad de dios | medieval
+Agustín responde a quienes culpaban al cristianismo del saqueo de Roma en 410. La historia es la lucha de **dos ciudades** mezcladas: la de quienes aman a Dios más que a sí mismos y la de quienes se aman a sí mismos más que a Dios. Solo se separarán al final.
+# argumento de discurso del metodo; de que va discurso del metodo; resumen de discurso del metodo | descartes
+Descartes cuenta su vida y por qué lo aprendido no le bastaba. Da **cuatro reglas**: evidencia, análisis, síntesis y repaso. Duda de todo y llega al **«pienso, luego existo»**. Lo escribió en francés, y no en latín, para que lo leyera cualquiera.
+? Reglas del método de Descartes
+# argumento de meditaciones metafisicas; de que va meditaciones metafisicas; resumen de meditaciones metafisicas | descartes
+Seis días de pensar a solas. Duda de los sentidos, de si sueña y hasta de un **genio maligno** que lo engaña. Encuentra el «yo existo», demuestra que **Dios** existe y no engaña, y con eso recupera el mundo y separa alma y cuerpo.
+? Pasos de la duda metódica
+# argumento de leviatan; de que va leviatan; resumen de leviatan | politica-moderna
+Sin Estado, dice Hobbes, la vida es una **guerra de todos contra todos**, «solitaria, pobre, sucia, brutal y breve». Por miedo, la gente pacta y entrega su poder a un soberano que lo tiene todo. El Leviatán es un monstruo de la Biblia.
+# argumento de dos tratados sobre el gobierno civil; de que va dos tratados sobre el gobierno civil; resumen de dos tratados sobre el gobierno civil; argumento de segundo tratado sobre el gobierno civil; de que va segundo tratado sobre el gobierno civil; resumen de segundo tratado sobre el gobierno civil | politica-moderna
+El primero niega que los reyes manden por derecho divino. El segundo dice de dónde viene el poder: las personas nacen con **derechos** a la vida, la libertad y la propiedad, y hacen un Estado para protegerlos. Si no cumple, se puede cambiar.
+# argumento de tratado de la naturaleza humana; de que va tratado de la naturaleza humana; resumen de tratado de la naturaleza humana | hume
+Hume quiere estudiar al ser humano como Newton estudió la naturaleza: con **experiencia**. Todo lo que hay en la mente son impresiones o ideas. De ahí salen sus críticas a la causa, al yo y a que la razón decida lo que está bien.
+# argumento de investigacion sobre el entendimiento humano; de que va investigacion sobre el entendimiento humano; resumen de investigacion sobre el entendimiento humano | hume
+La versión corta y clara del primer libro del *Tratado*, que nadie había leído. Relaciones de ideas y cuestiones de hecho, la **causa** como costumbre y la crítica a los milagros. A los libros sin números ni experiencia, dice, hay que echarlos al fuego.
+# argumento de el contrato social; de que va el contrato social; resumen de el contrato social | politica-moderna
+«El hombre ha nacido libre, y en todas partes está encadenado». Rousseau busca un pacto en el que, al obedecer, cada uno se obedezca a sí mismo: la ley la hace la **voluntad general**, lo que conviene a todos. La soberanía es del pueblo y no se cede.
+# argumento de el espiritu de las leyes; de que va el espiritu de las leyes; resumen de el espiritu de las leyes; argumento de del espiritu de las leyes; de que va del espiritu de las leyes; resumen de del espiritu de las leyes | poderes
+Montesquieu compara las leyes de muchos países y ve que dependen del clima, las costumbres y el tamaño. Para que nadie abuse, el poder tiene que **frenar al poder**: legislativo, ejecutivo y judicial, separados.
+# argumento de vindicacion de los derechos de la mujer; de que va vindicacion de los derechos de la mujer; resumen de vindicacion de los derechos de la mujer | primer-feminismo
+Wollstonecraft contesta a Rousseau: si las mujeres parecen menos racionales es porque **no se las educa**. Pide la misma enseñanza para niñas y niños y que ellas puedan ganarse la vida. La razón no tiene sexo.
+# argumento de el nacimiento de la tragedia; de que va el nacimiento de la tragedia; resumen de el nacimiento de la tragedia | nietzsche
+La tragedia griega unía dos fuerzas: lo **apolíneo**, la forma y la medida, y lo **dionisíaco**, la embriaguez y el exceso. **Sócrates** la mató al querer explicarlo todo con la razón. Desde entonces, dice Nietzsche, Occidente está enfermo.
+# argumento de asi hablo zaratustra; de que va asi hablo zaratustra; resumen de asi hablo zaratustra | superhombre
+**Zaratustra** baja de la montaña tras diez años solo y anuncia que Dios ha muerto. Habla en parábolas de las **tres transformaciones** (camello, león y niño), del superhombre, de la voluntad de poder y del eterno retorno. Está escrito como un libro sagrado, para darle la vuelta.
+# argumento de la gaya ciencia; de que va la gaya ciencia; resumen de la gaya ciencia | nietzsche
+Aforismos: ideas en pocos párrafos. En uno, un **loco** entra en el mercado con un farol encendido de día y grita: «**Dios ha muerto**, y lo hemos matado nosotros». En otro aparece por primera vez el eterno retorno. «Gaya» es alegre.
+# argumento de la genealogia de la moral; de que va la genealogia de la moral; resumen de la genealogia de la moral | nietzsche
+Nietzsche investiga de dónde salen «bueno» y «malo». Primero, bueno era el noble y fuerte. Los débiles, por **resentimiento**, le dieron la vuelta: bueno es el humilde. Es la rebelión de los esclavos, la **moral de esclavos**. Después explica la culpa y el ideal del sacerdote.
+# argumento de el crepusculo de los idolos; de que va el crepusculo de los idolos; resumen de el crepusculo de los idolos | nietzsche
+«Cómo se filosofa a **martillazos**»: golpear los ídolos para oír que están huecos. Contra Sócrates, contra quien separa un mundo verdadero de otro aparente y contra la moral que va contra la vida. Es corto y resume casi todo Nietzsche.
+? Cómo el mundo verdadero se convirtió en fábula
+# argumento de la rebelion de las masas; de que va la rebelion de las masas; resumen de la rebelion de las masas | ortega-zambrano
+El **hombre masa** no es el pobre: es quien se cree con derecho a todo y no se exige nada. Disfruta de la técnica y de la democracia como si crecieran solas. Ortega ve ahí el peligro del fascismo y del bolchevismo, y propone una Europa unida.
+# argumento de meditaciones del quijote; de que va meditaciones del quijote; resumen de meditaciones del quijote | ortega-zambrano
+El primer libro de Ortega. Aquí está **«Yo soy yo y mi circunstancia, y si no la salvo a ella no me salvo yo»**: no hay un yo suelto, sino alguien en un sitio y un tiempo. También, que cada cual ve el bosque desde donde está.
+# argumento de el tema de nuestro tiempo; de que va el tema de nuestro tiempo; resumen de el tema de nuestro tiempo | ortega-zambrano
+La tarea de su época, dice Ortega, es poner la **razón al servicio de la vida**, y no al revés. Ni racionalismo, que olvida la vida, ni relativismo, que olvida la verdad: cada perspectiva ve una parte real. Es la base de la **razón vital** y del perspectivismo.
+# argumento de claros del bosque; de que va claros del bosque; resumen de claros del bosque | ortega-zambrano
+Zambrano compara conocer con dar con un **claro del bosque**: no se busca, se encuentra. Hay verdades que llegan esperando y escuchando, no conquistando. Es su **razón poética**, escrita ya como poesía.
+# argumento de el segundo sexo; de que va el segundo sexo; resumen de el segundo sexo | libertad-beauvoir
+**«No se nace mujer: se llega a serlo»**. Lo que se llama femenino lo hacen la educación y la costumbre, no la biología. El hombre se ha puesto como lo normal, y la mujer ha quedado como **lo Otro**. La salida: trabajo propio y libertad.
+# argumento de los origenes del totalitarismo; de que va los origenes del totalitarismo; resumen de los origenes del totalitarismo | arendt
+Arendt estudia el **nazismo** y el **estalinismo** como algo nuevo, distinto de una dictadura corriente. Nacen de una sociedad de gente sola y sin lazos, y mandan con **ideología** y **terror**. Los campos querían demostrar que todo es posible, hasta hacer superfluas a las personas.
+# argumento de eichmann en jerusalen; de que va eichmann en jerusalen; resumen de eichmann en jerusalen | arendt
+Arendt sigue el juicio a **Eichmann**, que organizó los trenes a los campos. Esperaba un monstruo y vio a un funcionario que hablaba con frases hechas y no se paraba a **pensar**. De ahí sale la **banalidad del mal**: no es un mal pequeño, es que puede hacerlo gente corriente.
+# argumento de la condicion humana; de que va la condicion humana; resumen de la condicion humana | arendt
+Tres maneras de estar activo: la **labor**, que mantiene el cuerpo; el **trabajo**, que fabrica cosas que duran; y la **acción**, hablar y actuar con los demás, que es la política. Arendt avisa de que hoy la labor y el consumo se lo comen todo.
+# argumento de investigaciones filosoficas; de que va investigaciones filosoficas; resumen de investigaciones filosoficas | juegos-lenguaje
+El segundo Wittgenstein corrige al primero: el lenguaje no es un retrato del mundo, sino una **caja de herramientas**. El significado de una palabra es su **uso** en un juego de lenguaje, con sus reglas. Muchos problemas filosóficos salen de usarla fuera de su juego.
+# argumento de la nausea; de que va la nausea; resumen de la nausea | existencialismo
+**Antoine Roquentin**, un historiador solo en una ciudad de provincias, siente asco ante las cosas. Delante de la raíz de un castaño lo entiende: existen **sin motivo**, y él también. Es la contingencia, que da vértigo y, a la vez, libertad.
 # que dice kant sobre la felicidad; felicidad en kant; kant y la felicidad; la felicidad segun kant; felicidad para kant | etica-kant
 Kant no está contra la felicidad, pero no la pone como base de la moral.
 - **Cada uno la entiende a su manera**: no da una ley igual para todos.
@@ -6783,6 +6935,12 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# argumento de bucolicas; de que va bucolicas; resumen de bucolicas | literatura-latina
+Diez poemas de **pastores** que cantan y compiten en un campo ideal, la **Arcadia**. Por debajo se oye la guerra civil: a algunos les han quitado las tierras. La cuarta anuncia un niño que traerá una edad de oro, y en la Edad Media se leyó como una profecía de Cristo.
+# argumento de arte de amar; de que va arte de amar; resumen de arte de amar; argumento de el arte de amar; de que va el arte de amar; resumen de el arte de amar | lirica-latina
+Un manual en broma para **ligar** en Roma. Los dos primeros libros son para hombres: dónde encontrarlas y cómo conservarlas. El tercero, para mujeres. Parodia los poemas que enseñan a cultivar. A Augusto, que legislaba contra el adulterio, no le hizo gracia: pudo ser una razón del destierro de Ovidio.
+# argumento de adelphoe; de que va adelphoe; resumen de adelphoe; argumento de los hermanos; de que va los hermanos; resumen de los hermanos; argumento de adelfos; de que va adelfos; resumen de adelfos | comedia-latina
+Dos hermanos crían a dos muchachos: **Démeas**, con mano dura, y **Mición**, con confianza. Los dos chicos se meten en líos de amor a escondidas. Terencio se pregunta cómo hay que **educar**, y al final ninguno de los dos tiene toda la razón.
 # los siete reyes de roma; siete reyes de roma; reyes de roma; quienes fueron los reyes de roma; monarquia romana; reyes de la monarquia romana; cuales fueron los reyes de roma | roma
 1. **Rómulo**: funda la ciudad en 753 a. C.
 2. **Numa Pompilio**: los sacerdotes y el calendario.
@@ -8654,6 +8812,32 @@ Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una 
 ? características del Románico ; cómo distinguir Románico y Gótico
 
 @ musica
+# argumento de la flauta magica; de que va la flauta magica; resumen de la flauta magica | opera-ballet
+El príncipe **Tamino** va a rescatar a **Pamina**, hija de la Reina de la Noche, con una flauta mágica y un cazador de pájaros, **Papageno**. Descubre que el malo no era Sarastro, sino la reina, y pasa unas pruebas de silencio, fuego y agua. En alemán y con partes habladas: es un *singspiel*.
+# argumento de don giovanni; de que va don giovanni; resumen de don giovanni | opera-ballet
+El **don Juan** de siempre: seduce, engaña y mata al Comendador. Su criado **Leporello** lleva la lista de conquistas. Invita a cenar a la estatua del muerto, y la estatua se lo lleva al infierno. Mezcla risa y drama.
+# argumento de las bodas de figaro; de que va las bodas de figaro; resumen de las bodas de figaro | opera-ballet
+**Fígaro** y **Susanna**, criados, se van a casar, pero el conde de Almaviva quiere a la novia. Entre ella y la condesa lo dejan en ridículo y tiene que pedir perdón. Es una **ópera bufa** en la que los criados son más listos que el noble.
+# argumento de la traviata; de que va la traviata; resumen de la traviata | opera-nacionalismos
+**Violetta**, cortesana de París, enferma de tuberculosis, deja su vida por **Alfredo**. El padre de él le pide que lo abandone por el buen nombre de la familia, y ella lo hace sin explicarle por qué. Se reencuentran cuando ella ya se muere. *La traviata* es «la extraviada». De aquí es el brindis.
+# argumento de aida; de que va aida; resumen de aida | opera-nacionalismos
+**Aida**, princesa etíope esclava en Egipto, y **Radamés**, el general que va a luchar contra su pueblo, se quieren. Él revela sin querer un secreto militar y lo condenan a morir encerrado. Aida se esconde en la tumba para morir con él. Se estrenó en El Cairo.
+# argumento de tristan e isolda; de que va tristan e isolda; resumen de tristan e isolda | opera-nacionalismos
+**Tristán** lleva a **Isolda** a casarse con su tío, el rey Marke. Beben por error un filtro de amor y ya no pueden separarse más que muriendo. El primer acorde, el **acorde de Tristán**, no se resuelve hasta el final: abre el camino a la música sin tonalidad.
+# argumento de el anillo del nibelungo; de que va el anillo del nibelungo; resumen de el anillo del nibelungo | opera-nacionalismos
+Cuatro óperas, unas quince horas: *El oro del Rin*, *La valquiria*, *Sigfrido* y *El ocaso de los dioses*. Un anillo da el poder a quien renuncie al amor, y trae la ruina a dioses, enanos y héroes. Wagner une todo con el **leitmotiv**. La *Cabalgata de las valquirias* es de la segunda.
+# argumento de el barbero de sevilla; de que va el barbero de sevilla; resumen de el barbero de sevilla | opera-ballet
+El conde de Almaviva quiere a **Rosina**, a la que su tutor, don Bartolo, tiene encerrada para casarse con ella. Lo ayuda **Fígaro**, el barbero que lo arregla todo. Disfraces, enredo y voces ágiles: **ópera bufa** y *bel canto*. Lo que pasa después lo contó Mozart en *Las bodas de Fígaro*, treinta años antes.
+# argumento de el lago de los cisnes; de que va el lago de los cisnes; resumen de el lago de los cisnes | danza-historia
+Un brujo ha convertido a **Odette** en cisne, y solo vuelve a ser mujer de noche. El príncipe **Sigfrido** le jura amor, pero el brujo le presenta a su hija **Odile**, idéntica y de negro, y rompe el juramento. Según la versión, mueren o vencen. La que se baila hoy es la de Petipa e Ivánov, de 1895.
+# argumento de la consagracion de la primavera; de que va la consagracion de la primavera; resumen de la consagracion de la primavera | siglo-xx-musica
+En la Rusia pagana, una tribu elige a una muchacha para que **baile hasta morir** y vuelva la primavera. Stravinski usa ritmos que cambian a cada compás y acordes que chocan. El estreno en París, en 1913, con baile de **Nijinski**, acabó a gritos.
+# argumento de el amor brujo; de que va el amor brujo; resumen de el amor brujo | opera-nacionalismos
+A **Candela**, gitana, la persigue el fantasma de su antiguo amante cada vez que quiere besar a **Carmelo**. Lo echa con la *Danza ritual del fuego*, y una amiga distrae al fantasma hasta que amanece. Falla usa el cante jondo sin copiar melodías.
+# argumento de el sombrero de tres picos; de que va el sombrero de tres picos; resumen de el sombrero de tres picos | opera-nacionalismos
+Un **corregidor** viejo, con su sombrero de tres picos, intenta conquistar a la **molinera**. Ella y su marido se burlan de él, y acaba manteado. Sale de una novela de Alarcón. Decorados y trajes de **Picasso**.
+# argumento de el barberillo de lavapies; de que va el barberillo de lavapies; resumen de el barberillo de lavapies | opera-nacionalismos
+Madrid, en tiempos de Carlos III. El barbero **Lamparilla** y la costurera **Paloma** se ven metidos en una conspiración de nobles para cambiar al ministro. Zarzuela grande, con seguidillas y tiranas del pueblo de Madrid.
 # diferencia entre fuga y canon; diferencia entre canon y fuga; que es una fuga y en que se diferencia de un canon; que es un canon y en que se diferencia de una fuga | barroco-clasicismo
 | | Canon | Fuga |
 | Qué se repite | La melodía entera, igual | Un tema corto, el **sujeto** |
@@ -9736,6 +9920,14 @@ Dos cosas distintas:
 | Regiduría | Da las señales durante la función: entradas, luces, telón |
 | Producción | Dinero, permisos, calendario |
 @ dramatica
+# argumento de don juan tenorio; de que va don juan tenorio; resumen de don juan tenorio | siglo-de-oro-romanticismo
+**Don Juan** apuesta con don Luis quién hará más daño en un año. Gana, y apuesta otra vez que seducirá a una novicia, **doña Inés**. Se enamora de verdad, pero mata al padre de ella y huye. Cinco años después, la estatua del padre viene a llevárselo al infierno, y el fantasma de Inés lo **salva por amor**.
+# argumento de el burlador de sevilla; de que va el burlador de sevilla; resumen de el burlador de sevilla | teatro-espanol
+**Don Juan** engaña a cuatro mujeres, nobles y plebeyas, y se ríe de quien le avisa: «¡Qué largo me lo fiais!». Mata a don Gonzalo y, por burla, invita a cenar a su **estatua**. La estatua acude, le devuelve la invitación y se lo lleva al infierno. Aquí no hay perdón.
+# argumento de el si de las niñas; de que va el si de las niñas; resumen de el si de las niñas | siglo-de-oro-romanticismo
+A **doña Francisca**, de dieciséis años, su madre la quiere casar con **don Diego**, de cincuenta y nueve. Ella ama a otro, que resulta ser el sobrino de don Diego. Él lo descubre y se aparta. Moratín critica los matrimonios obligados, con las tres unidades y en prosa.
+# argumento de macbeth; de que va macbeth; resumen de macbeth | generos-dramaticos
+Tres brujas anuncian a **Macbeth**, general escocés, que será rey. Empujado por su mujer, mata al rey mientras duerme en su casa. Para conservar el trono tiene que seguir matando. **Lady Macbeth** enloquece lavándose una sangre que no está, y a él lo mata Macduff. La ambición y la culpa.
 # argumento de fuenteovejuna; de que va fuenteovejuna; resumen de fuenteovejuna; temas de fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
 El comendador Fernán Gómez abusa de las mujeres del pueblo y maltrata a los vecinos. Cuando se lleva a **Laurencia** el día de su boda, ella avergüenza a los hombres por no defenderla y el pueblo entero lo mata.
 El juez tortura para saber quién fue, y todos responden lo mismo: «**Fuenteovejuna, señor**». Los Reyes Católicos los perdonan.
@@ -11388,6 +11580,7 @@ Palacio Medici Riccardi; El palacio Medici Riccardi; Palacio Médici | Michelozz
 Palacio Farnesio; Palacio Farnese; El palacio Farnesio | Antonio da Sangallo el Joven y Miguel Ángel | desde 1517 | palacio; está en Roma | arte/arquitectura-clave | Fachada lisa con ventanas de frontones ; La cornisa y el balcón central son de Miguel Ángel ; Patio con los órdenes superpuestos, como el Coliseo
 Biblioteca Laurenciana; La biblioteca Laurenciana; Escalera de la Biblioteca Laurenciana | Miguel Ángel | desde 1524 | biblioteca; está en San Lorenzo, Florencia | arte/arquitectura-clave | Columnas metidas en el muro, que no parecen sostener ; Una escalera que se derrama por el suelo ; Rompe las reglas a propósito: Manierismo
 Teatro Olímpico; El teatro Olímpico; Teatro Olímpico de Vicenza | Andrea Palladio, con la escena de Scamozzi | 1580-1585 | teatro; está en Vicenza, Italia | arte/arquitectura-clave | Un teatro romano, pero cubierto ; Detrás de la escena, calles en perspectiva que parecen largas y no lo son
+La primavera; La primavera de Botticelli; Alegoría de la primavera | Sandro Botticelli | hacia 1480 | temple sobre tabla; está en los Uffizi, Florencia | arte/gran-pintura | Venus en el centro, un poco atrás y enmarcada por los árboles ; A la derecha, el viento Céfiro atrapa a Cloris, que se convierte en Flora, la de las flores ; A la izquierda, las tres Gracias bailan y Mercurio aparta las nubes ; La línea manda: contornos finos, cuerpos sin peso y casi sin profundidad ; Lee el mito como lo hacían los sabios de la Florencia de los Médici: el amor que mejora el alma
 Cristo muerto de Mantegna; El Cristo muerto de Mantegna; Lamentación sobre Cristo muerto de Mantegna | Andrea Mantegna | hacia 1480 | pintura al temple; está en la Pinacoteca de Brera, Milán | arte/gran-pintura | Escorzo: el cuerpo visto desde los pies ; Pocos colores, como de piedra ; Te coloca al borde de la losa
 La Virgen del jilguero; Virgen del jilguero; La Madonna del jilguero | Rafael | hacia 1505-1506 | pintura; está en los Uffizi, Florencia | arte/gran-pintura | Pirámide con la Virgen y los dos niños ; Contornos suaves, aprendidos de Leonardo ; El pájaro anuncia la Pasión
 Los desposorios de la Virgen; Los desposorios de la Virgen de Rafael | Rafael | 1504 | pintura; está en la Pinacoteca de Brera, Milán | arte/gran-pintura | Las líneas del suelo llevan a la puerta del templo ; Templo redondeado, como los que dibuja Bramante ; Delante, un pretendiente rechazado rompe su vara

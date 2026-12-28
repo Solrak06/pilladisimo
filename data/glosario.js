@@ -470,7 +470,8 @@ paz de Utrecht; tratados de Utrecht | borbones | Los acuerdos de 1713 que cierra
 ley Mon; reforma de Mon; reforma tributaria de 1845; ley Mon-Santillán | isabel-ii | La reforma de los impuestos de 1845, de los ministros Mon y Santillán. Cambia un montón de tributos antiguos por unos pocos iguales en todo el país, directos y sobre el consumo.
 ley de contratos de trabajo; jurados mixtos; ley de jurados mixtos | reformas-republica | Las leyes laborales de **Largo Caballero** en 1931: regulan los convenios, el salario y las vacaciones pagadas, y crean jurados de patronos y obreros para resolver los conflictos.
 Reforma protestante; reforma luterana; protestantismo | monarquia-hispanica | La ruptura con Roma que empieza **Lutero** en 1517: salva la fe, no las obras, y cada uno lee la Biblia. Carlos I y Felipe II la combatieron.
-Contrarreforma; Concilio de Trento; reforma católica | monarquia-hispanica | La respuesta católica al protestantismo, fijada en el **Concilio de Trento** (1545-1563): defensa de las obras, los santos y las imágenes, y clero mejor preparado. España la apoyó.
+Contrarreforma; reforma católica | monarquia-hispanica | La respuesta católica al protestantismo, fijada en el **Concilio de Trento** (1545-1563): defensa de las obras, los santos y las imágenes, y clero mejor preparado. España la apoyó.
+Concilio de Trento | monarquia-hispanica | La reunión de obispos (1545-1563) con la que la Iglesia católica contesta a Lutero. Mantiene los siete sacramentos, los santos y las buenas obras, y manda formar mejor a los curas, en **seminarios**. Felipe II lo hizo ley en España.
 sufragismo; sufragistas | mujeres-movimientos | El movimiento que pidió el voto para las mujeres desde mediados del siglo XIX. En España lo defendió en las Cortes de 1931 **Clara Campoamor**, y se estrenó en unas generales en 1933.
 Restauración | restauracion | El periodo que empieza con la vuelta de los Borbones, a fin de 1874. Su sistema de partidos duró hasta 1923.
 Cánovas; Cánovas del Castillo | restauracion | El político conservador que diseñó la Restauración, la Constitución de 1876 y el turno de partidos. Lo asesinó un anarquista en 1897.
@@ -491,7 +492,8 @@ anarquismo | movimiento-obrero | Movimiento obrero que rechaza el Estado y los p
 PSOE; Partido Socialista | movimiento-obrero | Partido fundado en 1879 por Pablo Iglesias. Su sindicato, la UGT, nació en 1888.
 CNT; Confederación Nacional del Trabajo | movimiento-obrero | El gran sindicato anarquista, fundado en Barcelona en 1910. Rechazaba las elecciones y confiaba en la **acción directa** y la huelga general. Consiguió la jornada de ocho horas con la huelga de La Canadiense, en 1919, y en la guerra colectivizó fábricas y tierras.
 quinta columna; quintacolumnistas | guerra-civil | Los partidarios de Franco que actuaban a escondidas en Madrid. El nombre viene de una frase que se atribuye al general Mola: cuatro columnas avanzaban hacia la capital y la quinta ya estaba dentro.
-Expo 92; Expo del 92; Expo de Sevilla; Exposición Universal de Sevilla; Juegos Olímpicos de Barcelona; Barcelona 92 | democracia | En 1992 España acogió la **Exposición Universal de Sevilla** y los **Juegos Olímpicos de Barcelona**, y estrenó el AVE entre Madrid y Sevilla. Fue el escaparate de un país ya democrático y europeo.
+Expo 92; Expo del 92; Expo de Sevilla; Exposición Universal de Sevilla; Barcelona 92 | democracia | En 1992 España acogió la **Exposición Universal de Sevilla** y los **Juegos Olímpicos de Barcelona**, y estrenó el AVE entre Madrid y Sevilla. Fue el escaparate de un país ya democrático y europeo.
+Juegos Olímpicos de Barcelona | democracia | Los de 1992, el mismo verano que la **Expo de Sevilla**. Cambiaron la ciudad, que se abrió al mar, y enseñaron al mundo una España democrática y moderna.
 procés; el procés; proceso independentista catalán; referéndum del 1 de octubre; 1-O | retos-actuales | El movimiento político por la independencia de Cataluña de la década de 2010. Su momento más tenso llega en 2017: el 1 de octubre se vota en un referéndum que el Tribunal Constitucional había suspendido, y el 27 el Parlament declara la independencia y el Senado autoriza aplicar el **artículo 155**.
 Semana Trágica | alfonso-xiii | La revuelta de Barcelona de julio de 1909 contra el envío de reservistas a Marruecos. Acabó con la ejecución de Ferrer Guardia.
 crisis de 1917 | alfonso-xiii | Tres protestas en un año: la de los militares, la de los parlamentarios en Barcelona y la huelga general.
@@ -545,7 +547,8 @@ pueblos prerromanos | raices | Los pueblos de la Península antes de Roma. **Íb
 celtíberos | raices | Los pueblos del centro de la península, con rasgos de celtas y de íberos. **Numancia** resistió a Roma hasta el 133 a. C.
 celtas | raices | Los pueblos del norte y el oeste de la península antes de Roma. Vivían del ganado y en poblados en alto, los castros. En el centro se mezclaron con los íberos: los celtíberos.
 íberos | raices | Los pueblos del sur y el este de la península antes de Roma. Tenían ciudades amuralladas, escritura y trato con griegos y fenicios.
-Gadir; Emporion; pueblos colonizadores | raices | Llegaron por mar a comerciar con metales. **Fenicios**: Gadir, hoy Cádiz. **Griegos**: Emporion, hoy Ampurias. **Cartagineses**: Cartago Nova, hoy Cartagena; su guerra con Roma trajo a los romanos en el 218 a. C.
+Gadir; pueblos colonizadores | raices | Llegaron por mar a comerciar con metales. **Fenicios**: Gadir, hoy Cádiz. **Griegos**: Emporion, hoy Ampurias. **Cartagineses**: Cartago Nova, hoy Cartagena; su guerra con Roma trajo a los romanos en el 218 a. C.
+Emporion | raices | Colonia griega fundada en el siglo VI a. C. por gente de **Focea** en la costa de Girona, hoy **Ampurias**. El nombre quiere decir «mercado». Por ahí entraron también los romanos en 218 a. C.
 cartagineses | raices | De Cartago, en el actual Túnez. Fundaron **Cartago Nova**, hoy Cartagena. Su guerra con Roma trajo a los romanos en el 218 a. C.
 griegos en la península | raices | Llegaron a comerciar a la costa de Cataluña y fundaron **Emporion**, hoy Ampurias.
 fenicios | raices | Comerciantes del actual Líbano. Llegaron al sur de la península a por metales y fundaron **Gadir**, hoy Cádiz.
@@ -601,7 +604,8 @@ Madoz; Pascual Madoz | constituciones-desamortizacion | Los dos ministros de las
 Mendizábal; Juan Álvarez Mendizábal | constituciones-desamortizacion | Político progresista, ministro de Hacienda de Isabel II. En 1836 puso en venta los bienes del clero regular, para pagar la guerra carlista y ganar apoyos.
 Narváez; Ramón María Narváez; espadones | isabel-ii | Los generales que mandaban en política, los **espadones**. **Espartero**, progresista, regente de 1840 a 1843. **Narváez**, moderado, el hombre fuerte de la Década Moderada (1844-1854).
 Espartero; Baldomero Espartero | isabel-ii | General progresista (1793-1879). Firmó el Convenio de Vergara, fue regente de 1840 a 1843 y volvió al Gobierno en el Bienio Progresista (1854-1856).
-Constitución de 1837; Constitución de 1845; diferencia entre la Constitución de 1837 y la de 1845 | constituciones-desamortizacion | **1837**, progresista: soberanía nacional, más derechos y dos cámaras. **1845**, moderada: soberanía compartida del rey y las Cortes, religión católica como única, y voto para muy pocos.
+Constitución de 1837; diferencia entre la Constitución de 1837 y la de 1845 | constituciones-desamortizacion | **1837**, progresista: soberanía nacional, más derechos y dos cámaras. **1845**, moderada: soberanía compartida del rey y las Cortes, religión católica como única, y voto para muy pocos.
+Constitución de 1845 | constituciones-desamortizacion | La de los **moderados**, con Narváez. La soberanía la comparten el rey y las Cortes, la religión es solo la católica, el Senado lo nombra la Corona y votan muy pocos, los más ricos. Duró hasta 1868.
 Bienio Progresista | isabel-ii | De 1854 a 1856, tras la **Vicalvarada**, el golpe de O'Donnell, y el **Manifiesto de Manzanares**. Gobierna Espartero. Dos leyes de 1855: la desamortización de Madoz y la de ferrocarriles.
 Vicalvarada; revolución de 1854 | isabel-ii | El pronunciamiento de O'Donnell en Vicálvaro, junto a Madrid, en junio de 1854. Los progresistas se le sumaron tras el Manifiesto de Manzanares, y así empezó el **Bienio Progresista**.
 Manifiesto de Manzanares | isabel-ii | El texto de julio de 1854 con el que O'Donnell buscó el apoyo de los progresistas: menos impuestos, una ley electoral mejor y la Milicia Nacional. Lo escribió Cánovas, muy joven entonces.
@@ -673,7 +677,8 @@ Fuero de los Españoles | franquismo | Ley Fundamental de 1945. Parecía una lis
 Ley de Sucesión; Ley de Sucesión en la Jefatura del Estado | franquismo | Ley Fundamental de 1947. Declara España un **reino** sin rey: Franco es jefe del Estado de por vida y elige a quien le sucederá. En 1969 eligió a Juan Carlos de Borbón.
 Cortes franquistas; Cortes del franquismo | franquismo | La cámara que creó una ley de 1942. Los españoles no la elegían libremente: sus miembros, los procuradores, venían del sindicato único, los ayuntamientos y el propio régimen, y aprobaban lo que proponía el Gobierno.
 democracia orgánica; familias del régimen | franquismo | **Democracia orgánica**: se representa a la familia, el municipio y el sindicato, no a los ciudadanos. **Nacionalcatolicismo**: la Iglesia y el Estado juntos en la escuela y la moral. **Familias**: militares, falangistas, católicos, monárquicos y, después, tecnócratas.
-tecnócratas; Opus Dei; planes de desarrollo; Plan de Estabilización de 1959 | economia-franquismo | **Tecnócratas**: ministros expertos en economía, varios del **Opus Dei**, desde 1957. Abrieron la economía con el **Plan de Estabilización** (1959) y siguieron con los **planes de desarrollo**.
+tecnócratas; planes de desarrollo; Plan de Estabilización de 1959 | economia-franquismo | **Tecnócratas**: ministros expertos en economía, varios del **Opus Dei**, desde 1957. Abrieron la economía con el **Plan de Estabilización** (1959) y siguieron con los **planes de desarrollo**.
+Opus Dei | economia-franquismo | Organización católica fundada por **Escrivá de Balaguer** en 1928. En la historia de España importa por los **tecnócratas**: varios ministros de Franco desde 1957 eran miembros y abrieron la economía.
 Sección Femenina; Servicio Social | mujeres-dictadura-democracia | La rama de mujeres de Falange, dirigida por **Pilar Primo de Rivera** hasta 1977. Enseñaba a ser esposa y madre. El **Servicio Social** era obligatorio para sacar títulos, pasaporte o empleo público.
 Pilar Primo de Rivera | mujeres-dictadura-democracia | Hermana de José Antonio (1907-1991). Dirigió la **Sección Femenina** de Falange desde 1934 hasta 1977: enseñaba a las mujeres a ser esposas y madres.
 cartilla de racionamiento; racionamiento; años del hambre | economia-franquismo | El cuaderno que decía cuánta comida podía comprar cada familia, de 1939 a 1952. No llegaba: quien podía compraba en el mercado negro, el estraperlo.
@@ -711,7 +716,8 @@ Argantonio | raices | El único rey de **Tartesos** del que se sabe algo seguro,
 Dama de Elche | raices | Busto ibero de piedra, de los siglos V o IV a. C., con grandes rodetes a los lados de la cara. Hallado en 1897 y hoy en el Museo Arqueológico Nacional.
 Recaredo | roma-visigodos | Rey visigodo, hijo de Leovigildo. Se hizo católico hacia 587, y en 589, en el III Concilio de Toledo, lo hizo oficial para todo el reino.
 III Concilio de Toledo | roma-visigodos | La reunión de obispos y nobles de 589 en la que **Recaredo** cambió la religión del reino: del arrianismo al catolicismo. Acabó con la barrera religiosa entre visigodos e hispanorromanos.
-Recesvinto; Liber Iudiciorum | roma-visigodos | **Recesvinto** es el rey visigodo que en 654 dio una sola ley para visigodos e hispanorromanos: el *Liber Iudiciorum*.
+Recesvinto | roma-visigodos | **Recesvinto** es el rey visigodo que en 654 dio una sola ley para visigodos e hispanorromanos: el *Liber Iudiciorum*.
+Liber Iudiciorum; Fuero Juzgo | roma-visigodos | El código de leyes que promulga **Recesvinto** en 654: una sola ley para visigodos e hispanorromanos. Siguió usándose siglos después, y en castellano se llamó *Fuero Juzgo*.
 reyes visigodos | roma-visigodos | **Leovigildo** une casi toda la península. **Recaredo** hace católico al reino en 589, en el III Concilio de Toledo. **Recesvinto** da una ley para todos, el *Liber Iudiciorum* (654). **Rodrigo** pierde en Guadalete en 711.
 Guadalete; batalla de Guadalete | roma-visigodos | La batalla de 711 en la que Tariq venció a don Rodrigo, el último rey visigodo. Después, los musulmanes ocuparon casi toda la península en pocos años.
 Leovigildo | roma-visigodos | Rey visigodo de 568 a 586. Unió casi toda la península desde Toledo.
@@ -748,7 +754,8 @@ Macià | reformas-republica | Fundador de Esquerra Republicana. Proclamó la Rep
 Companys | reformas-republica | Presidente de la Generalitat desde enero de 1934. En octubre de ese año proclamó el Estado catalán dentro de una República federal, y fue a la cárcel. Franco lo mandó fusilar en 1940.
 Sanjurjada; golpe de Sanjurjo | bienio-frente-popular | El golpe fallido del general Sanjurjo contra la República, en agosto de 1932. Solo triunfó unas horas en Sevilla.
 escándalo del estraperlo | bienio-frente-popular | En 1935 se supo que gente cercana a **Lerroux** había cobrado por permitir una ruleta trucada, la *Straperlo*. Hundió a su partido, el Radical.
-no intervención; ayuda extranjera en la guerra civil; CTV; oro de Moscú | fases-guerra | Francia y el Reino Unido acuerdan no meterse; Alemania (**Legión Cóndor**) e Italia (**CTV**) ayudan a Franco igualmente. La URSS vende armas a la República, pagadas con el oro del Banco de España. **Brigadas Internacionales**: unos 35 000 voluntarios.
+no intervención; ayuda extranjera en la guerra civil; oro de Moscú | fases-guerra | Francia y el Reino Unido acuerdan no meterse; Alemania (**Legión Cóndor**) e Italia (**CTV**) ayudan a Franco igualmente. La URSS vende armas a la República, pagadas con el oro del Banco de España. **Brigadas Internacionales**: unos 35 000 voluntarios.
+CTV; Corpo Truppe Volontarie | fases-guerra | *Corpo Truppe Volontarie*: los soldados que **Mussolini** mandó a ayudar a Franco, unos 70.000 en total. Perdieron en **Guadalajara**, en marzo de 1937.
 Tribunal de Orden Público; TOP | oposicion-franquismo | **Responsabilidades Políticas** (1939): castiga haber apoyado a la República desde 1934. **TOP** (1963-1977): juzga delitos políticos. **Proceso de Burgos** (1970), contra ETA. **Proceso 1001** (1973), contra Comisiones Obreras.
 Suárez | transicion | Adolfo Suárez, presidente de 1976 a 1981. Con **Fernández-Miranda** saca adelante la Ley para la Reforma Política; legaliza el PCE el 9 de abril de 1977 y gana las primeras elecciones, el 15 de junio, con la **UCD**.
 Arias Navarro | transicion | Carlos Arias Navarro, último presidente del Gobierno de Franco y primero del rey Juan Carlos. Sus reformas se quedaron cortas. Dimitió en julio de 1976 y lo relevó Suárez.
@@ -1870,7 +1877,8 @@ tampón biológico; sistema tampón; bicarbonato en la sangre | biomoleculas | S
 topoisomerasa; girasa | genetica-molecular | La enzima que quita la tensión que se crea por delante al abrir la doble hélice.
 apoenzima; holoenzima | enzimas | **Apoenzima**: la parte de proteína de una enzima. Con su **cofactor** ya puesto es la **holoenzima**, que es la que trabaja.
 alosterismo | enzimas | Que una molécula se una a la enzima fuera del centro activo y le cambie la forma, para activarla o frenarla. Así se regulan muchas rutas.
-constante de Michaelis; Km; Vmax; Km de una enzima; Km en una enzima | enzimas | **Vmax**: la velocidad cuando todas las enzimas están ocupadas. **Km**: la concentración de sustrato con la que va a la mitad de esa velocidad. Cuanto menor es Km, más afinidad.
+Vmax; velocidad máxima de una enzima | enzimas | La velocidad de una enzima cuando todas sus moléculas están ocupadas: por mucho sustrato que se añada, ya no sube.
+Km; Km de una enzima; Km en una enzima; constante de Michaelis | enzimas | La concentración de sustrato con la que la enzima va a **la mitad de su velocidad máxima**. Cuanto menor es, más afinidad tiene: con poco sustrato ya trabaja deprisa.
 gluconeogénesis | metabolismo | Fabricar glucosa nueva a partir de moléculas que no son glúcidos, como el lactato o algunos aminoácidos. Ocurre sobre todo en el hígado.
 glucogenólisis; glucogenogénesis | metabolismo | **Glucogenogénesis**: guardar glucosa como glucógeno; la favorece la insulina. **Glucogenólisis**: romperlo para sacar glucosa; la favorece el glucagón.
 beta oxidación; betaoxidación; β-oxidación | metabolismo | La ruta que rompe los ácidos grasos en la matriz de la mitocondria. En cada vuelta corta dos carbonos, que salen como acetil-CoA.
@@ -2035,7 +2043,8 @@ corteza; manto; núcleo; astenosfera; capas de la Tierra; estructura de la Tierr
 borde divergente; tipos de bordes de placa; límites de placa | bordes | **Divergente**: se separan y nace suelo oceánico (dorsal). **Convergente**: chocan; una subduce o se levanta una cordillera. **Transformante**: se rozan de lado, con terremotos (San Andrés).
 borde convergente | bordes | Donde dos placas chocan. Si una es oceánica, se hunde bajo la otra: volcanes, terremotos y fosas, como en los Andes. Si las dos son continentales, se levanta una cordillera, como el Himalaya.
 borde transformante | bordes | Donde dos placas se rozan de lado, sin crear ni destruir corteza. Hay terremotos y casi nunca volcanes: la falla de San Andrés.
-deriva continental; Wegener; Pangea; pruebas de la deriva continental | pruebas-placas | La idea de **Alfred Wegener** (1912): los continentes estuvieron juntos en **Pangea**. Pruebas: costas que encajan, los mismos fósiles y rocas a los dos lados del mar, huellas de glaciares en sitios cálidos. No supo decir qué los movía.
+deriva continental; Wegener; pruebas de la deriva continental | pruebas-placas | La idea de **Alfred Wegener** (1912): los continentes estuvieron juntos en **Pangea**. Pruebas: costas que encajan, los mismos fósiles y rocas a los dos lados del mar, huellas de glaciares en sitios cálidos. No supo decir qué los movía.
+Pangea | pruebas-placas | El continente único que había hace unos 300 millones de años, con toda la tierra junta. Empezó a romperse hace unos 200: al norte, **Laurasia**; al sur, **Gondwana**.
 expansión del fondo oceánico | pruebas-placas | El suelo del mar nace en la dorsal y se aleja a los dos lados. Lo demuestran las **bandas magnéticas**, iguales a un lado y a otro, y que cuanto más lejos de la dorsal, más viejo es.
 paleomagnetismo; inversiones magnéticas | pruebas-placas | El campo magnético de otras épocas, grabado en las rocas: al enfriarse la lava, sus minerales de hierro se quedan apuntando al norte de entonces. Ese norte se ha invertido muchas veces, y por eso hay **bandas** iguales a los dos lados de una dorsal.
 metamorfismo de contacto; metamorfismo regional; mármol | sedimentarias-metamorficas | **De contacto**: por el calor de un magma cercano; de la caliza sale mármol. **Regional**: por presión y temperatura en una cordillera; de la arcilla, según sube, salen pizarra, esquisto y gneis.
@@ -2165,7 +2174,8 @@ trasvase | agua-guardada | Llevar agua de una cuenca a otra, como el del Tajo al
 isla de calor; isla de calor urbana; clima urbano; microclima urbano | vivir-ciudad | La ciudad está más caliente que el campo de alrededor, sobre todo de noche: el asfalto guarda el calor del día, hay menos árboles y salen calor y humo de coches y edificios.
 fordismo; modelo fordista; postfordismo; producción en cadena | areas-industriales | **Fordismo**: hacer mucho, igual y barato en una cadena de montaje, donde cada persona repite una tarea. Viene de Henry Ford, que la puso en marcha en 1913. **Postfordismo**: desde los setenta, series cortas, robots y partes del trabajo encargadas a otras empresas.
 hub; aeropuerto de conexión; nodo de transporte | transporte | Aeropuerto o puerto donde se cruzan viajes de muchos sitios y se cambia de uno a otro. Madrid-Barajas lo es entre Europa y América.
-zona económica exclusiva; ZEE; 200 millas; aguas territoriales | pac-pesca | **Zona económica exclusiva**: franja de mar, hasta 200 millas de la costa, cuyos recursos son del país. **Aguas territoriales**: las 12 primeras millas, que son como su territorio.
+zona económica exclusiva; ZEE; 200 millas | pac-pesca | El mar hasta **200 millas** de la costa. El país decide quién pesca y quién saca gas o petróleo, pero cualquier barco puede pasar.
+aguas territoriales; mar territorial | pac-pesca | Las 12 primeras millas de mar desde la costa. Son como el territorio del país: valen sus leyes.
 Ley de Costas | proteger-medio | Ley de 1988, suavizada en 2013. Dice que la orilla del mar es de todos y protege una franja de tierra junto a ella, donde no se pueden hacer casas nuevas.
 mancomunidad; mancomunidad de municipios | territorio | Municipios que se juntan para dar un servicio que a cada uno le saldría caro solo, como la basura, el agua o los bomberos.
 ruta de la Plata; vía de la Plata | transporte | Calzada romana que unía Mérida con Astorga. Hoy ese eje del oeste lo sigue la autovía A-66, de Gijón a Sevilla.
@@ -2226,7 +2236,8 @@ estacionalidad; turismo de masas | turismo-transporte | Estacionalidad: que el t
 huella ecológica | proteger-medio | La superficie de tierra y mar que haría falta para dar lo que consumes y absorber lo que ensucias.
 desarrollo sostenible | proteger-medio | Vivir bien hoy sin quitar a los que vienen la posibilidad de hacerlo. Tiene tres patas: economía, sociedad y medio ambiente.
 ODS; objetivos de desarrollo sostenible; Agenda 2030 | proteger-medio | Las 17 metas que la ONU aprobó en 2015 para cumplir en 2030: acabar con la pobreza y el hambre, energía limpia, frenar el cambio climático y otras.
-longitud; altitud; meridiano; Greenwich | espana-mundo | **Latitud**: distancia al ecuador, de 0 a 90° norte o sur; la marcan los **paralelos**. **Longitud**: distancia al meridiano de **Greenwich**, este u oeste; la marcan los **meridianos**. **Altitud**: metros sobre el mar.
+longitud; altitud; meridiano | espana-mundo | **Latitud**: distancia al ecuador, de 0 a 90° norte o sur; la marcan los **paralelos**. **Longitud**: distancia al meridiano de **Greenwich**, este u oeste; la marcan los **meridianos**. **Altitud**: metros sobre el mar.
+Greenwich; meridiano de Greenwich | espana-mundo | Barrio de Londres por el que pasa el **meridiano 0**, desde el que se cuentan la longitud y los husos horarios. En España cruza por Aragón y la Comunidad Valenciana.
 paralelo | espana-mundo | Cada círculo imaginario que rodea la Tierra a la misma distancia del ecuador. Marca la **latitud**.
 coordenadas geográficas | espana-mundo | Los dos números que sitúan un punto en la Tierra: latitud, al norte o al sur del ecuador, y longitud, al este o al oeste de Greenwich.
 cordillera; depresión; macizo antiguo; zócalo | conceptos-mapa-relieve | **Zócalo**: rocas viejas y duras. **Macizo antiguo**: zócalo vuelto a levantar, como el Galaico. **Cordillera alpina**: plegada en el Terciario, como los Pirineos. **Depresión** o cuenca: hundida y rellena, como el Ebro.
@@ -2376,7 +2387,6 @@ cooperativa | formas-juridicas | Empresa de sus socios, que deciden con un voto 
 empresario individual; autónomo | formas-juridicas | Persona que trabaja por su cuenta y responde de las deudas con todo lo suyo.
 responsabilidad limitada; responsabilidad ilimitada | formas-juridicas | Limitada: pierdes como mucho lo que pusiste. Ilimitada: respondes también con tus bienes.
 responsabilidad social corporativa; RSC; RSE | entorno-innovacion | Lo que una empresa hace de más, sin que la ley la obligue, por su plantilla, la sociedad y el medio ambiente.
-I+D+i | entorno-innovacion | Investigación, desarrollo e innovación: descubrir, convertirlo en algo y llevarlo al mercado.
 matriz de Ansoff; Ansoff | ansoff | Cuatro caminos para crecer: penetración, desarrollo de mercados, desarrollo de productos y diversificación.
 matriz BCG; BCG | vida-cuota | Clasifica los productos por crecimiento del mercado y cuota: estrella, interrogante, vaca y perro. La vaca da el dinero para los demás.
 crecimiento interno | crecer-investigar | Crecer invirtiendo en lo propio: más tiendas, más máquinas, productos nuevos. Es más lento que comprar otra empresa, pero más fácil de controlar.
@@ -2464,7 +2474,8 @@ punto de pedido | almacen-maduracion | La cantidad de almacén que, al llegar a 
 existencias | almacen-maduracion | Lo que la empresa guarda en el almacén: materias primas, productos a medias y productos acabados. También se dice *stock*.
 inventario | almacen-maduracion | La lista de todo lo que tiene la empresa, con su cantidad y su valor.
 método ABC | almacen-maduracion | Clasificar las existencias por el dinero que mueven al año: cantidad por coste. **A**: pocas, pero suman casi todo el valor; se vigilan mucho. **B**: intermedias. **C**: muchas y suman poco; se vigilan menos.
-calidad total; I+D; innovación | crecer-investigar | **Investigación** básica y aplicada, **desarrollo** e **innovación**: llevarlo al mercado. **Patente**: 20 años de uso exclusivo de un invento. **Calidad total**: la buscan todos y en todo momento, no solo al final.
+I+D; I+D+i; innovación; investigación y desarrollo | crecer-investigar | **Investigación**: buscar conocimiento nuevo. **Desarrollo**: convertirlo en un producto que funcione. **Innovación**: llevarlo al mercado o cambiar la manera de hacerlo. En España, la primera es sobre todo pública.
+calidad total | crecer-investigar | La calidad la buscan todos, en cada paso y siempre, no solo quien revisa al final. Un fallo sale más barato si se evita que si se arregla.
 círculo de calidad | crecer-investigar | Grupo pequeño de trabajadores que se reúne por voluntad propia para proponer mejoras.
 ISO 9001 | crecer-investigar | La norma internacional que certifica que una empresa tiene un sistema para controlar y mejorar la calidad.
 control de calidad | crecer-investigar | Comprobar que lo que se fabrica cumple lo previsto, durante el proceso y al final.
@@ -3222,7 +3233,9 @@ Numancia | hispania | Ciudad celtíbera, junto a Soria, que resistió a Roma dur
 Viriato | hispania | El jefe lusitano que venció varias veces a los romanos con ataques por sorpresa. Lo mataron unos suyos, comprados por Roma, en el 139 a. C.
 romanización | hispania | El proceso por el que los pueblos conquistados tomaron la lengua, las leyes y la vida de Roma. Llegó con soldados, ciudades, calzadas y comercio. Lo más fuerte que dejó aquí es la lengua.
 Edicto de Caracalla; ciudadanía romana | sociedad-romana | La **ciudadanía** protegía ante los jueces, dejaba casarse y tener bienes según la ley romana y, a los hombres, votar. Caracalla la dio en el **212** a casi todos los hombres y mujeres libres del Imperio.
-Constantino; Edicto de Milán; Edicto de Tesalónica; Teodosio | roma | **Constantino** permitió el cristianismo en el **313**, con el Edicto de Milán. **Teodosio** lo hizo religión oficial en el **380**, con el de Tesalónica.
+Constantino; Teodosio | roma | **Constantino** permitió el cristianismo en el **313**, con el Edicto de Milán. **Teodosio** lo hizo religión oficial en el **380**, con el de Tesalónica.
+Edicto de Tesalónica | roma | Año **380**: Teodosio hace del **cristianismo** la religión oficial del Imperio. Los demás cultos pasan a estar perseguidos.
+Edicto de Milán | roma | Año **313**: Constantino y Licinio permiten todas las religiones del Imperio, también el **cristianismo**, y devuelven a la Iglesia lo que le habían quitado. Aún no es la religión oficial.
 toga; túnica | sociedad-romana | La **túnica** la llevaba todo el mundo. La **toga**, grande y de lana blanca, era solo para el ciudadano y para actos oficiales.
 perifrástica activa; participio de futuro | infinitivo-participio | El participio en *-urus* con *sum*: ***amaturus sum***, «voy a amar», «estoy a punto de amar». La perifrástica pasiva, con *-ndus*, es otra cosa: obligación.
 gerundio latino; gerundio en latín | infinitivo-participio | El nombre del verbo, con *-ndi, -ndo, -ndum*: ***ars amandi***, «el arte de amar»; ***ad legendum***, «para leer». No concuerda con nada; el gerundivo, sí.
@@ -3358,7 +3371,8 @@ Alejandro Magno; Alejandro | guerras-griegas | Rey de Macedonia (356-323 a. C.),
 helenismo; helenismos | etimologias | Una palabra que viene del griego: «teatro», «democracia», «teléfono». También se llama Helenismo a la época que empieza con la muerte de Alejandro.
 Solón | grecia | Político ateniense. Hacia el 594 a. C. prohibió esclavizar a alguien por sus deudas y repartió los derechos según la riqueza, no según la familia.
 Clístenes | grecia | El político que, hacia el 508 a. C., mezcló a los atenienses en diez tribus nuevas para romper el poder de las grandes familias. Con él empieza la democracia.
-oráculo de Delfos; oráculo; Pitia | mitos-griegos | El santuario de Apolo en Delfos, donde la **Pitia**, su sacerdotisa, contestaba a quien preguntaba por el futuro. Sus respuestas solían tener doble sentido.
+oráculo de Delfos; oráculo | mitos-griegos | El santuario de Apolo en Delfos, donde la **Pitia**, su sacerdotisa, contestaba a quien preguntaba por el futuro. Sus respuestas solían tener doble sentido.
+Pitia | mitos-griegos | La sacerdotisa de Apolo en **Delfos**. Sentada en un trípode, contestaba a quien preguntaba por el futuro, y sus respuestas solían tener doble sentido.
 Juegos Olímpicos; olimpiada; juegos olímpicos antiguos | legado-griego | Competiciones en honor de Zeus, en Olimpia, cada cuatro años. La fecha tradicional de los primeros es el 776 a. C. **Olimpiada** eran los cuatro años entre unos juegos y los siguientes.
 simposio; banquete griego | grecia | Reunión de hombres para beber vino, conversar y recitar después de cenar.
 gineceo; mujer en Grecia; mujer griega | grecia | En Atenas, la mujer no votaba y dependía siempre de un varón: el padre, el marido o el hijo. Vivía sobre todo en casa, en el **gineceo**. Las espartanas tenían más libertad: hacían ejercicio y podían tener tierras.
@@ -4010,7 +4024,8 @@ semiótica; semiología | lenguaje-escenico | El estudio de los **signos**: cóm
 
 @ catalan
 Mercè Rodoreda; La plaça del Diamant; Mirall trencat; Colometa | avantguarda-postguerra | Narradora barcelonina (1908-1983). *La plaça del Diamant* (1962) conta, en primera persona, la vida de Natàlia, a qui el marit posa de nom Colometa, de la República a la postguerra. També va escriure *Mirall trencat* (1974).
-Joan Maragall; El comte Arnau | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
+Joan Maragall | modernisme-noucentisme | Poeta modernista (1860-1911), autor de l'*Oda a Espanya*, *La vaca cega* i *El comte Arnau*. Defensava la «paraula viva»: el poema que surt sencer, sense retocar-lo.
+El comte Arnau | modernisme-noucentisme | Poema llarg de **Joan Maragall** sobre una llegenda: un comte condemnat a cavalcar per sempre pels seus pecats, que se salva quan una noia el canta. L'obra va créixer durant deu anys.
 vitalisme | modernisme-noucentisme | El corrent del Modernisme que exalta la vida, l'energia i l'acció, sota la influència de Nietzsche. És el de Joan Maragall, i s'oposa al **decadentisme**, que busca la malaltia, el somni i la tristesa.
 Àngel Guimerà; Terra baixa | modernisme-noucentisme | Dramaturg (1845-1924). A *Terra baixa*, Manelic, un pastor de la muntanya, s'enfronta a Sebastià, l'amo que ho domina tot. L'enfrontament és també el de la muntanya neta contra la terra corrompuda.
 Santiago Rusiñol; L'auca del senyor Esteve | modernisme-noucentisme | Pintor i escriptor modernista (1861-1931). *L'auca del senyor Esteve* parla del xoc entre l'artista i el botiguer que només pensa en el negoci.
@@ -4026,7 +4041,8 @@ Joan Salvat-Papasseit | avantguarda-postguerra | Poeta d'avantguarda (1894-1924)
 J. V. Foix; Foix | avantguarda-postguerra | Poeta (1893-1987) que barreja la tradició medieval amb el somni i l'avantguarda. *Sol, i de dol*. És seva la frase «m'exalta el nou i m'enamora el vell».
 Salvador Espriu; La pell de brau | avantguarda-postguerra | Poeta, narrador i dramaturg (1913-1985). A *La pell de brau* (1960) demana diàleg i respecte entre els pobles de Sefarad, que és com anomena Espanya.
 Pere Calders; Cròniques de la veritat oculta | avantguarda-postguerra | Contista (1912-1994) que fa passar coses impossibles dins la vida més normal, i amb humor. *Cròniques de la veritat oculta* (1955).
-Pere Quart; Joan Oliver | avantguarda-postguerra | **Pere Quart** és el nom de poeta de **Joan Oliver** (1899-1986). Ironia i crítica: *Corrandes d'exili*, *Vacances pagades*.
+Pere Quart | avantguarda-postguerra | **Pere Quart** és el nom de poeta de **Joan Oliver** (1899-1986). Ironia i crítica: *Corrandes d'exili*, *Vacances pagades*.
+Joan Oliver | avantguarda-postguerra | Poeta de Sabadell (1899-1986), que signava la poesia com a **Pere Quart**. Ironia i crítica: *Corrandes d'exili*, *Vacances pagades*.
 Josep Pla; El quadern gris | avantguarda-postguerra | Escriptor i periodista empordanès (1897-1981), el gran prosista català del segle XX. *El quadern gris* és un dietari de joventut que va anar refent.
 Jesús Moncada; Camí de sirga | avantguarda-postguerra | Narrador (1941-2005). *Camí de sirga* (1988) explica la història de Mequinensa fins que les aigües d'un pantà cobreixen el poble vell.
 Jacint Verdaguer; L'Atlàntida; Canigó | literatura-cat | Poeta i capellà (1845-1902), el gran autor de la Renaixença. Va escriure dos poemes llargs, *L'Atlàntida* i *Canigó*.
@@ -4058,7 +4074,8 @@ Joan Fuster; Nosaltres, els valencians; Diccionari per a ociosos | fuster-estell
 Enric Valor; Rondalles valencianes; Sense la terra promesa | narrativa-teatre | Escriptor i gramàtic de Castalla (1911-2000). Va recollir i reescriure les *Rondalles valencianes*, i va fer la trilogia del *Cicle de Cassana*, que comença amb *Sense la terra promesa*.
 Carme Riera; Te deix, amor, la mar com a penyora | narrativa-teatre | Escriptora mallorquina (1948). *Te deix, amor, la mar com a penyora* (1975) són contes escrits com si es parlara a algú, amb llengua col·loquial i un final que ho capgira tot.
 Isabel-Clara Simó | narrativa-teatre | Escriptora i periodista d'Alcoi (1943-2020). Les seues novel·les, com *Júlia*, miren la vida de les dones i la societat valenciana.
-teatre dels anys 70; teatre independent; Rodolf Sirera; El verí del teatre | narrativa-teatre | Als setanta, grups de **teatre independent** renoven l'escena fora dels circuits comercials. **Rodolf Sirera** (València, 1948) és el dramaturg valencià més conegut: *El verí del teatre* juga amb els límits entre actuar i viure.
+teatre dels anys 70; teatre independent; Rodolf Sirera | narrativa-teatre | Als setanta, grups de **teatre independent** renoven l'escena fora dels circuits comercials. **Rodolf Sirera** (València, 1948) és el dramaturg valencià més conegut: *El verí del teatre* juga amb els límits entre actuar i viure.
+El verí del teatre | narrativa-teatre | Obra de **Rodolf Sirera** (1978). Al París del 1784, un marquès convida un actor i li fa creure que l'ha enverinat, per veure una mort de veritat. On acaba el teatre?
 novel·la dels anys 70; narrativa dels setanta | narrativa-teatre | Una generació nova trenca amb la novel·la tradicional: temes tabú, crítica, experiments i llengua col·loquial. Alguns noms: Montserrat Roig, Terenci Moix, Carme Riera, Isabel-Clara Simó.
 Renaixença valenciana | literatura-val | Al País Valencià, la Renaixença té dues cares: la de **Teodor Llorente**, conservadora i centrada en la poesia, i la de **Constantí Llombart**, més popular i progressista, que va impulsar Lo Rat Penat (1878).
 Constantí Llombart | literatura-val | Escriptor republicà (1848-1893), veu de la **Renaixença** més popular. Volia una llengua viva també en la política i el treball. Va impulsar *Lo Rat Penat*, el 1878.
@@ -4204,7 +4221,9 @@ Picasso | abstraccion | Pablo Picasso, pintor malagueño (1881-1973). Etapas azu
 Braque | abstraccion | Georges Braque, pintor francés (1882-1963). Creó el cubismo con Picasso, trabajando casi a la vez. Fue el primero en pegar papel en un cuadro, en 1912.
 Las señoritas de Avignon | abstraccion | Cuadro de Picasso (1907): cinco mujeres con cuerpos en planos cortantes y caras como máscaras. Abre el camino del Cubismo.
 Juan Gris | abstraccion | Pintor madrileño (1887-1927), del Cubismo sintético: ordenado, claro y con color. *La botella de anís*.
-abstracción; arte abstracto; Mondrian; neoplasticismo; De Stijl | abstraccion | Arte sin cosas reconocibles. **Kandinsky**, color y música. **Malévich**, formas puras. **Mondrian** y **De Stijl**, líneas rectas y colores primarios.
+abstracción; arte abstracto | abstraccion | Arte sin cosas reconocibles: hablan el color, la línea y la forma. **Kandinsky**, color y música. **Malévich**, formas puras. **Mondrian**, líneas rectas y colores primarios.
+De Stijl; neoplasticismo | abstraccion | Grupo holandés de 1917, con **Mondrian** y Van Doesburg: solo líneas rectas, colores primarios y blanco, negro y gris, en la pintura y en la casa entera.
+Mondrian; Piet Mondrian | abstraccion | Pintor holandés (1872-1944). Fue quitando cosas a un árbol hasta quedarse con líneas negras, rectángulos y rojo, amarillo y azul.
 Kandinsky | abstraccion | Pintor ruso (1866-1944), de los primeros en dejar las cosas y quedarse con color y forma. Lo comparaba con la música.
 Malévich | abstraccion | Pintor nacido en Kiev (1879-1935), de la vanguardia rusa, creador del **suprematismo**: solo formas puras. *Cuadrado negro*, de 1915.
 surrealismo | surrealismo | Desde 1924, con el manifiesto de **Breton**: el sueño y el inconsciente. **Dalí**, **Magritte**, **Remedios Varo**; en cine, **Buñuel**. **Frida Kahlo** pintó su vida y su dolor, y decía que ella no pintaba sueños.
@@ -4328,12 +4347,14 @@ Bauhaus; Marcel Breuer; silla Wassily | bauhaus | Escuela alemana (1919-1933) qu
 Walter Gropius | bauhaus | Arquitecto alemán (1883-1969). Fundó la Bauhaus en Weimar en 1919 y la dirigió hasta 1928. Suyo es el edificio de **Dessau**, con su fachada de cristal.
 Marianne Brandt | bauhaus | Diseñadora de la Bauhaus (1893-1983). Teteras y lámparas de metal con formas geométricas puras.
 De Stijl; neoplasticismo; Gerrit Rietveld; silla roja y azul | quien-hizo-que | Holanda, 1917: líneas rectas, planos y colores primarios con blanco, negro y gris. **Mondrian** en pintura; **Rietveld**, con la silla Roja y Azul y la casa Schröder.
-constructivismo; constructivismo ruso; El Lissitzky; Ródchenko | quien-hizo-que | Rusia, tras la Revolución de 1917: arte útil, para la propaganda y la fábrica. Diagonales, rojo y negro, letras grandes y fotomontaje. **Ródchenko**, **El Lissitzky**, **Várvara Stepánova**.
+constructivismo; constructivismo ruso; Ródchenko | quien-hizo-que | Rusia, tras la Revolución de 1917: arte útil, para la propaganda y la fábrica. Diagonales, rojo y negro, letras grandes y fotomontaje. **Ródchenko**, **El Lissitzky**, **Várvara Stepánova**.
+El Lissitzky | quien-hizo-que | Artista ruso (1890-1941) del **constructivismo**. Carteles, libros y salas de exposición con formas geométricas: *Golpead a los blancos con la cuña roja* (1919). Influyó en la Bauhaus.
 art déco | quien-hizo-que | Años veinte y treinta: geometría, simetría, lujo y velocidad. En el cartel, **Cassandre** y sus barcos y trenes.
 Cassandre | quien-hizo-que | Cartelista del *art déco* (1901-1968). Barcos y trenes enormes, vistos desde abajo y casi sin detalles: *Normandie*, *Nord Express*.
 funcionalismo; la forma sigue a la función; Louis Sullivan | funcionalismo | La idea de que la forma de un objeto sale de su uso, sin adornos. «La forma sigue a la función» es de **Louis Sullivan**, arquitecto de Chicago.
 escuela suiza; estilo internacional; Helvetica; retícula | funcionalismo | Años cincuenta: **retícula**, letra sin remates, foto y mucho espacio vacío, para que la información mande. De ahí sale la **Helvetica** (1957).
-Dieter Rams; Braun; diez principios del buen diseño | funcionalismo | **Dieter Rams** diseñó para Braun aparatos sencillos y ordenados. Su lema: «menos, pero mejor». Entre sus diez principios, que un buen diseño es útil, honesto, dura y es lo menos diseño posible.
+Dieter Rams; diez principios del buen diseño | funcionalismo | **Dieter Rams** diseñó para Braun aparatos sencillos y ordenados. Su lema: «menos, pero mejor». Entre sus diez principios, que un buen diseño es útil, honesto, dura y es lo menos diseño posible.
+Braun | funcionalismo | Marca alemana de electrodomésticos. Con **Dieter Rams**, desde los años cincuenta, hizo radios, afeitadoras y calculadoras blancas, ordenadas y fáciles de usar. Apple aprendió mucho de ella.
 escuela de Ulm; HfG Ulm; Hochschule für Gestaltung | funcionalismo | La escuela alemana (1953-1968) que siguió el camino de la Bauhaus, con más método y más ciencia y menos arte. La fundaron **Max Bill**, Inge Scholl y **Otl Aicher**, y de su trabajo con **Braun** salieron aparatos sobrios y fáciles de usar.
 Memphis; grupo Memphis; Ettore Sottsass; diseño posmoderno | diseno-hoy | Milán, 1981: colores chillones, laminado de plástico y formas absurdas, en broma contra el «menos es más». **Ettore Sottsass**, con la estantería Carlton.
 ecodiseño; diseño sostenible | diseno-hoy | **Ecodiseño**: pensar desde el principio en cuánto contamina un objeto, de la materia prima a la basura. **Obsolescencia programada**: hacerlo para que dure poco. **Economía circular**: que el residuo vuelva a ser material.
@@ -4399,7 +4420,8 @@ plumilla; caña | tinta-cera | Punta de metal o de caña que se moja en tinta. A
 cera; esgrafiado | tinta-cera | La cera repele el agua: de ahí la **reserva**, pintar encima y que no agarre. **Esgrafiado**: rascar la capa de arriba para que asome la de abajo.
 encáustica | tinta-cera | Pintar con pigmentos mezclados con **cera caliente**. Seca enseguida, brilla y aguanta siglos: así están hechos los retratos de El Fayum, en el Egipto romano.
 batik | tinta-cera | Teñir una tela tapando con cera lo que no debe coger color. Se tiñe, se quita la cera y se repite con otro tono. Viene de Indonesia, sobre todo de Java.
-frottage; collage; dripping; Max Ernst | palabras-dibujo | **Frottage**: frotar un lápiz sobre un papel puesto encima de una textura (Max Ernst). **Grattage**: rascar pintura. **Collage**: pegar papeles u objetos. **Décollage**: arrancarlos. **Dripping**: dejar gotear la pintura (Pollock).
+frottage; collage; dripping | palabras-dibujo | **Frottage**: frotar un lápiz sobre un papel puesto encima de una textura (Max Ernst). **Grattage**: rascar pintura. **Collage**: pegar papeles u objetos. **Décollage**: arrancarlos. **Dripping**: dejar gotear la pintura (Pollock).
+Max Ernst | palabras-dibujo | Pintor alemán (1891-1976), dadaísta y surrealista. Inventó el ***frottage***, frotar un lápiz sobre un papel puesto encima de una textura, para que el azar le diera las imágenes.
 grattage | palabras-dibujo | Rascar la pintura para que salga la capa de debajo. Lo usó Max Ernst.
 décollage | palabras-dibujo | Lo contrario del collage: pegar capas, sobre todo carteles, y **arrancarlas** para que asome lo de abajo.
 Jackson Pollock | palabras-dibujo | Pintor estadounidense (1912-1956), del expresionismo abstracto. Goteaba la pintura sobre el lienzo en el suelo: *dripping*.
@@ -4512,7 +4534,10 @@ periodo; periodo musical; antecedente; consecuente; antecedente y consecuente | 
 registro; registro de un instrumento | instrumentos | Cada zona de la altura de un instrumento o de una voz: grave, media o aguda. El clarinete suena oscuro en el grave y brillante en el agudo.
 tensión; tensión y reposo | cadencias | Lo que pide seguir. El acorde de **dominante** deja la música en el aire y el de **tónica** la hace descansar. Casi toda la música tonal es ese ir y venir.
 célula; célula musical; motivo; motivo musical; célula y motivo | analisis | **Célula**: el trozo más pequeño que se reconoce, dos o tres notas o un ritmo. **Motivo**: una idea corta hecha con ellas, como las cuatro notas con que empieza la Quinta de Beethoven.
-forma binaria; forma ternaria; rondó; estrofa y estribillo; AB; ABA | analisis | El plano de una pieza. **Binaria**: AB. **Ternaria**: ABA, vuelve el principio. **Rondó**: ABACA, un estribillo entre partes nuevas. Las canciones suelen alternar **estrofa** y **estribillo**, con un puente.
+forma binaria; AB; forma AB | analisis | Una pieza en dos partes: una idea y otra distinta. Es la de casi todas las danzas barrocas.
+forma ternaria; ABA; forma ABA | analisis | Una pieza en tres partes: una idea, otra que contrasta y la primera otra vez. Volver al principio da sensación de final.
+rondó; ABACA | analisis | Un estribillo que vuelve una y otra vez, con partes nuevas en medio: ABACA.
+estrofa y estribillo; estribillo | analisis | En una canción, la **estrofa** cambia de letra y cuenta; el **estribillo** se repite igual y es lo que se recuerda. A veces los separa un **puente**.
 análisis musical | analisis | Escuchar o leer una pieza y explicar su ritmo, melodía, armonía, textura, timbre, forma y época.
 forma musical; forma | analisis | Cómo se ordenan las partes de una pieza, con letras: lo que se repite y lo que cambia.
 tema con variaciones; variaciones; fuga | variaciones-fuga | **Variaciones**: el mismo tema, cada vez vestido de otra manera. **Fuga**: una voz dice el **sujeto** y las demás lo repiten por turnos. **Sonata**: **exposición** de dos temas, **desarrollo** y **reexposición**.
@@ -4626,8 +4651,10 @@ afinación; afinar; desafinar | montar-una-pieza | Cantar la nota a su altura ex
 diapasón; la 440 | montar-una-pieza | La horquilla de metal que da siempre el mismo sonido, un **la** de 440 vibraciones por segundo. De ella parte la afinación.
 respiración escalonada; empaste; equilibrio de voces | agrupaciones | **Empaste**: que muchas voces suenen a una. **Equilibrio**: que se oiga la que tiene la melodía. **Respiración escalonada**: cada uno respira en un sitio distinto, y así el coro no se corta.
 fusión | agrupaciones | Que muchas voces suenen como una sola: mismas vocales, mismo volumen y mismo color.
-coro mixto; coro de voces blancas; coro a capela; orfeón; SATB | agrupaciones | **Mixto** o SATB: sopranos, contraltos, tenores y bajos. **De voces blancas**: de niños o de voces agudas. **A capela**: sin instrumentos. **Orfeón**: coro grande de aficionados.
-a capela; a cappella; cantar a capela; canto a capela | agrupaciones | Cantar sin instrumentos. Viene del italiano, «como en la capilla».
+coro mixto; SATB | agrupaciones | El de mujeres y hombres: sopranos, contraltos, tenores y bajos. **SATB** son sus iniciales, de aguda a grave.
+coro de voces blancas; voces blancas | agrupaciones | El de niñas y niños, o solo de voces agudas.
+orfeón | agrupaciones | Coro grande de personas aficionadas. Muchos nacieron en el XIX entre obreros: el Orfeó Català, el Orfeón Donostiarra.
+a capela; a cappella; cantar a capela; canto a capela; coro a capela | agrupaciones | Cantar sin instrumentos. Viene del italiano, «como en la capilla».
 canon; canon a cuatro voces; quodlibet | agrupaciones | Todos cantan la misma melodía, pero cada voz entra un poco después, como en *Frère Jacques*. Es la forma más sencilla de polifonía.
 silábico; melismático; melisma; canto silábico | silabico-melismatico | **Silábico**: una nota por sílaba. **Neumático**: unas pocas. **Melismático**: muchas notas en una sola sílaba, como en un «aleluya».
 neumático | silabico-melismatico | Canto con **unas pocas notas** por sílaba, de dos a cuatro más o menos. Está entre el silábico y el melismático.
