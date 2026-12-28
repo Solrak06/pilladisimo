@@ -1256,6 +1256,29 @@ Septiembre de **1868**: la marina se subleva en Cádiz con Topete, Prim y Serran
 ? etapas del Sexenio Democrático ; Constitución de 1869
 
 @ lengua
+# diferencia entre subordinada sustantiva y adjetiva; diferencia entre subordinada adjetiva y sustantiva; como distinguir una sustantiva de una adjetiva; sustantiva o adjetiva; diferencia entre una oracion subordinada sustantiva y una oracion subordinada adjetiva | compuesta relativas
+Cámbiala entera por una palabra:
+| | Sustantiva | Adjetiva o de relativo |
+| Se cambia por | **eso**: «quiero que vengas», quiero eso | Un **adjetivo**: «el libro que leo», el libro leído |
+| Delante lleva | Casi siempre un verbo | Un nombre, el **antecedente** |
+| Qué función hace | La de un nombre: sujeto, CD, término… | Complemento de ese nombre |
+| El *que* | Solo une | Es *el cual*: tiene su función dentro |
+La trampa: «la idea **de que** vengas» lleva un nombre delante, pero es **sustantiva**, complemento de ese nombre.
+# cuanto tiene que ocupar el resumen; cuanto ocupa el resumen; cuantas lineas tiene el resumen; cuantas palabras tiene el resumen; cuantas palabras hay que poner en el resumen; longitud del resumen; de cuantas lineas es el resumen | comentario-texto
+Lo que diga el enunciado. En Madrid se piden **de 40 a 50 palabras**: unas cuatro líneas a mano. Si no lo dice, la quinta parte del texto o menos.
+Cuenta una línea tuya y multiplica: no hace falta contarlas todas.
+Si te sobra, quita ejemplos y adjetivos; si te falta, es que te has dejado una idea.
+? Cómo se hace un resumen
+# que es el surrealismo en lorca; surrealismo de lorca; surrealismo en poeta en nueva york; por que es surrealista poeta en nueva york; lorca surrealista; que es poeta en nueva york; de que trata poeta en nueva york | generacion-27
+*Poeta en Nueva York* (escrito en 1929-1930 y publicado en 1940). Lorca llega en plena crisis, la suya y la de la Bolsa, y ya no le vale el romance.
+- **Versículos** largos, sin rima ni medida.
+- **Imágenes que no se explican** con lógica: «La aurora de Nueva York tiene cuatro columnas de cieno».
+- **Tema**: la ciudad que aplasta, el dinero, los negros de Harlem y los que sufren.
+No es escritura automática pura: las imágenes son libres, pero lo que denuncia está claro.
+# que es niebla de unamuno; que es la niebla de unamuno; por que se llama niebla; que significa niebla en unamuno; que significa la niebla de unamuno; que es una nivola; que significa nivola | lit-98-27
+*Niebla* (1914) es una **nivola**: así llamó Unamuno a sus novelas sin apenas paisaje ni descripciones, hechas de diálogos y de dudas.
+Augusto Pérez vive sin saber para qué: esa es la **niebla**. Se enamora, lo engañan y decide matarse. Antes va a Salamanca a ver a **Unamuno**, que le dice que no puede: es un personaje suyo y ya ha decidido que muera. Augusto le contesta que también él, y quien lee, morirá.
+El tema de fondo: si somos dueños de nuestra vida o la sueña otro.
 # que caracteristicas tiene un editorial; caracteristicas de un editorial; caracteristicas del editorial; como es un editorial; que es un editorial; caracteristicas de un articulo de opinion; caracteristicas de una columna; como se reconoce un articulo de opinion; caracteristicas de los textos periodisticos de opinion; diferencia entre editorial y articulo de opinion | medios texto-argumentativo
 | | Editorial | Artículo o columna |
 | Firma | **No lleva**: habla el periódico | Lleva el nombre de quien escribe |
@@ -1528,7 +1551,7 @@ En el comentario mira los turnos de palabra, los pronombres de tratamiento, *tú
 - **Al** es *a + el*, y **del**, *de + el*.
 Dos o más palabras que hacen lo mismo son una **locución preposicional**: *a causa de, junto a, por encima de*.
 ? Qué es un complemento de régimen ; Qué es una locución adverbial
-# que relativo o que conjuncion; como saber si un que es relativo; como se si un que es relativo; cuando es relativo un que; diferencia entre que relativo y que conjuncion; como saber si que es relativo o conjuncion; como diferencio el que relativo del que conjuncion; diferencia entre el que relativo y el que conjuncion; diferencia entre pronombre relativo y conjuncion | relativas compuesta
+# que relativo o que conjuncion; como saber si un que es relativo; como se si un que es relativo; cuando es relativo un que; diferencia entre que relativo y que conjuncion; como saber si que es relativo o conjuncion; como diferencio el que relativo del que conjuncion; diferencia entre el que relativo y el que conjuncion; diferencia entre pronombre relativo y conjuncion; como se si es relativo o completiva; diferencia entre relativa y completiva; diferencia entre completiva y de relativo | relativas compuesta
 Prueba a cambiarlo por **el cual, la cual, los cuales…**, aunque suene raro. Es una prueba para reconocerlo, no una frase que se pueda escribir.
 | | Relativo | Conjunción |
 | Se cambia por *el cual* | **Sí** | No |
@@ -1702,7 +1725,7 @@ Casi siempre los cuartetos plantean el tema y los tercetos lo resuelven. El últ
 Viene de Italia: lo asientan en castellano **Boscán y Garcilaso** en el XVI. Los del 27 lo recuperan: *Sonetos del amor oscuro*, de Lorca. Los modernistas prueban con versos de catorce.
 En letras: mayúscula para los versos de más de ocho sílabas (*A*), minúscula para los cortos (*a*).
 ? Cómo mido un verso ; Tipos de estrofas
-# simbolos de la casa de bernarda alba; que significa el luto en bernarda alba; simbolos en bernarda alba; que simboliza el luto; simbolismo de la casa de bernarda alba; que simboliza el baston de bernarda; que simboliza el caballo en bernarda alba; que simboliza el vestido verde; simbologia de la casa de bernarda alba | lit-teatro-xx
+# simbolos de la casa de bernarda alba; que significa el luto en bernarda alba; simbolos en bernarda alba; que simboliza el luto; simbolismo de la casa de bernarda alba; que simboliza el baston de bernarda; que simboliza el caballo en bernarda alba; que simboliza el vestido verde; simbologia de la casa de bernarda alba; que simboliza el luto en la casa de bernarda alba; que simboliza el blanco en la casa de bernarda alba; que simboliza el agua en la casa de bernarda alba; que simboliza el caballo en la casa de bernarda alba; que simboliza el vestido verde de adela | lit-teatro-xx
 - **Luto y negro**: ocho años de encierro. La norma y la muerte.
 - **Blanco** de las paredes: la casa tiene que parecer limpia, aunque no lo esté. Se va apagando de un acto a otro.
 - **Verde**, el vestido de Adela: rebeldía y deseo. En Lorca anuncia también la muerte.
@@ -4371,6 +4394,10 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# por que el oxigeno es mas electronegativo que el nitrogeno; por que el fluor es el mas electronegativo; por que aumenta la electronegatividad en un periodo; por que la electronegatividad aumenta hacia la derecha; por que baja la electronegatividad en un grupo; como cambia la electronegatividad en la tabla periodica | iones tabla-periodica
+**Hacia la derecha sube.** Las dos capas de fuera son la misma, pero hay más protones en el núcleo: tira más de los electrones del enlace. El oxígeno (8 protones) gana al nitrógeno (7), y el flúor (9), a los dos.
+**Hacia abajo baja.** Hay más capas: los electrones quedan lejos y tapados por los de dentro.
+Orden que conviene saber: **F > O > Cl ≈ N**. Los gases nobles casi no se cuentan, porque apenas forman enlaces.
 # por que el grafito escribe; por que el grafito pinta; por que el lapiz escribe; por que el grafito conduce la electricidad; por que el grafito es blando; por que el grafito conduce y el diamante no; diferencia entre diamante y grafito; diamante y grafito; por que el diamante es tan duro; por que el diamante no conduce | fuerzas-solidos
 Los dos son carbono puro. Cambia cómo se atan los átomos.
 | | Diamante | Grafito |
@@ -10894,6 +10921,12 @@ La imagen sale siempre **al revés** que en la plancha.
 | Encáustica | Cera | Nada: se funde con calor | Al enfriarse |
 | Fresco | La cal del muro | Agua | En horas |
 @ cs
+# como se elige el tamano de la muestra; como se halla el tamano de la muestra; cuanta gente hay que preguntar; a cuantos hay que preguntar en una encuesta; por que se redondea hacia arriba el tamano de la muestra; tamano minimo de la muestra | tamano intervalos
+Decides cuánto **error** admites y con qué **confianza**, y despejas $n$ de la fórmula del error:
+- **Media**: $n\ge\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$
+- **Proporción**: $n\ge\dfrac{z_{\alpha/2}^2\,p(1-p)}{E^2}$. Si no sabes $p$, pon 0,5, que es el peor caso.
+Se redondea **siempre hacia arriba**: con una persona menos, el error ya se pasa.
+Para la mitad de error hace falta **cuatro veces** más gente.
 # tipos de muestreo; clases de muestreo; muestreo aleatorio simple; muestreo sistematico; muestreo estratificado; muestreo por conglomerados; diferencia entre estratos y conglomerados | muestreo
 | Tipo | Qué se hace | Ejemplo en un instituto |
 | **Aleatorio simple** | se sortean personas de la lista entera | 60 números al azar |

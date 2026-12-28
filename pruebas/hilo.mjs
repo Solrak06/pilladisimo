@@ -9,7 +9,7 @@ function charla(...P) {
   let u = null; for (const p of P) { const [q, espera] = Array.isArray(p) ? p : [p]; const r = C.responde(q, { azar: () => 0, mias: ['mat', 'lengua', 'historia', 'ingles', 'fisica'], ...(u || {}) }) || {};
     const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null, l = (r.fuentes || []).map(f => /^#\/m\/([\w-]+)\/([\w-]+)$/.exec(f.u)).find(Boolean), d = r.sec || r.ejer || d0 || (l && { m: l[1], t: l[2] }); if (d && !r.nose) u = { m: d.m, t: d.t, s: d.s, e: d.e, g: d.g, ej: r.ejer ? 1 : 0, o: r.o }; else if (r.o) u = { ...(u || {}), o: r.o }; if (r.hilo) u = { ...(u || {}), h: r.hilo };
     if (!espera) continue; const s = `${C.plano(r.h || JSON.stringify(r))} ${(r.fuentes || []).map(f => f.u).join(' ')}`; if (espera.test(s)) bien++; else mal.push(`${P.map(x => (Array.isArray(x) ? x[0] : x)).join(' > ')}\n   «${q}»${r.dice ? ` [${r.dice}]` : ''}: ${s.slice(0, 160)}`); } }
-charla('qué es una oración subordinada sustantiva', ['y una adjetiva', /relativ/], ['cómo las distingo', /sustantiva[\s\S]*adjetiva/]);
+charla('qué es una oración subordinada sustantiva', ['y una adjetiva', /relativ/], ['cómo las distingo', /sustantiva[\s\S]*adjetiva/i]);
 charla('explícame la guerra fría', ['y en España qué pasó', /Pactos de Madrid/]);
 charla('qué es la entropía', ['ponme un ejemplo con números', /ejercicios/], ['y si es negativa', /menos moles de gas/], ['qué tiene que ver con la espontaneidad', /Delta G/]);
 charla('qué es un ácido débil', ['cómo se calcula su pH', /K_a/], ['y si le añado agua', /pH sube/], ['y una base débil', /amoniaco/]);
