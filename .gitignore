@@ -4,6 +4,7 @@ __pycache__/
 .env*
 *.pdf
 !data/pdf/**/*.pdf
+!data/pdf-formulas/*.pdf
 Thumbs.db
 desktop.ini
 .hyperframes/

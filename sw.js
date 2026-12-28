@@ -3,7 +3,7 @@
    Letras, imágenes y bibliotecas no cambian de contenido: esas salen directamente de lo guardado. */
 const CAJA = 'selectividad-2', FIJO = /\/(fuentes|vendor|data\/arte|data\/labs|iconos)\//;
 const BASE = ['./', 'css/letras.css', 'css/styles.css', 'vendor/katex/katex.min.css', 'fuentes/gabarito-latin.woff2', 'fuentes/instrument-sans-latin.woff2',
-  'js/inicio.js', 'js/materias.js', 'js/indice.js', 'js/temario.js', 'js/temario/titulos.js', 'js/repaso.js', 'js/partido.js', 'js/nucleo.js', 'js/piezas.js', 'js/decorado.js', 'js/buscar.js', 'js/app.js'];
+  'js/inicio.js', 'js/materias.js', 'js/indice.js', 'js/pdfs-formulas.js', 'js/temario.js', 'js/temario/titulos.js', 'js/repaso.js', 'js/partido.js', 'js/nucleo.js', 'js/piezas.js', 'js/decorado.js', 'js/buscar.js', 'js/app.js'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('selectividad-') && n !== CAJA).map(n => caches.delete(n)))).then(() => self.clients.claim())));

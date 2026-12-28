@@ -1,5 +1,5 @@
 /* La carrera: un minuto de preguntas rápidas de una materia o de un bloque. Cada acierto salta una valla; tres seguidas, y corre más. También sin reloj.
-   Las preguntas no se escriben aquí: salen de los juegos y las pruebas de cada lección (parejas, cajas, orden y las de opciones cortas) y de las frases de «verdadero o falso».
+   Donde se calcula, son cuentas de cabeza con números nuevos (js/carrera-cuentas.js). En lo demás salen de lo más corto de cada lección: parejas, cajas, orden, preguntas de pocas palabras y frases de «verdadero o falso».
    CARRERA.preguntas(lecciones) las saca, sin tocar la página; CARRERA.vista(app, m, n) la pinta (n: el bloque, o nada para la materia entera). La mejor marca, en prog.car. */
 (function () {
   'use strict';
@@ -9,6 +9,11 @@
   /* ---------- de dónde salen ---------- */
   // cada una: { c: de qué va el juego, q: lo que se pregunta, o: [la buena, otras…], t: la lección, k: el tipo, f: por qué }
   function preguntas(T, m) {
+    const Q = window.CUENTAS_RAPIDAS ? CUENTAS_RAPIDAS.de(m, T.map(t => t.id)) : [], P = sueltas(T, m), facil = q => { const k = { par: [36, 34], caja: [42, 34], orden: [20, 42], vf: [66, 20], test: [62, 28] }[q.k]; return corto(q.q, k[0]) && q.o.every(x => corto(x, k[1])); }, F = P.filter(facil), G = F.length < 20 ? P : F;
+    if (Q.length < 18) return [...Q, ...G]; if (m === 'mat' || m === 'cs') return Q; return [...Q, ...mezcla(F).slice(0, Math.round(Q.length / 4))]; // con cuentas de sobra, solo una de cada cinco es de otra cosa
+  }
+  const mezcla = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  function sueltas(T, m) {
     const R = []; if (m && window.AFIRMA) { const de = new Set(T.map(t => t.id)); AFIRMA.banco().forEach(b => { if (b.mano && b.m === (m === 'cs' ? 'mat' : m) && de.has(b.t) && corto(b.f[0], 96)) R.push({ c: 'Verdadero o falso', q: b.f[0], o: b.v ? ['Verdadero', 'Falso'] : ['Falso', 'Verdadero'], t: b.t, k: 'vf', de: 'Verdadero o falso', f: b.p }); }); } // las frases de «verdadero o falso» (data/afirma.js)
     T.forEach(({ id, X }) => {
       (X.juegos || []).forEach(J => {
@@ -20,10 +25,10 @@
     });
     return R;
   }
-  if (typeof document === 'undefined') { globalThis.CARRERA = { preguntas }; return; }
+  if (typeof document === 'undefined') { globalThis.CARRERA = { preguntas, sueltas }; return; }
 
   const { $, $$, esc, ruta, tema, temasDe, prog, guardaProg, montar, formulas, cargar } = N, { pieza, gesto, cara, QUIETO } = PIEZAS, L = lineaTema;
-  const al = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const al = mezcla;
   const may = (s, m) => /^(ingles|frances|aleman|italiano|portugues|latin|griego|catalan|valenciano|gallego|euskera)$/.test(m) ? s : s.replace(/^[a-záéíóúñ](?=[a-záéíóúñ]{2,}(\s|,|$))/, c => c.toUpperCase()); // en un idioma, la mayúscula puede ser parte de la respuesta
   const mates = el => { if (/\$/.test(el.textContent)) window.renderMathInElement ? formulas(el) : montar(el); }; // con KaTeX ya cargado se pintan en el acto, sin que se vea el código
   let quita = () => { }; const limpia = () => { quita(); quita = () => { }; };
@@ -31,15 +36,28 @@
   function baraja(P) { const F = al(P), S = []; while (F.length) { const u = S[S.length - 1]; let i = F.slice(0, 14).findIndex(x => !u || x.t !== u.t); if (i < 0) i = 0; S.push(F.splice(i, 1)[0]); } return S; }
   const VALLA = '<svg viewBox="0 0 70 80" aria-hidden="true"><path d="M10,80V12M60,80V12" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/><rect x="2" y="14" width="66" height="20" rx="6" fill="#fff"/><path d="M4,34l14,-20h14l-14,20ZM34,34l14,-20h14l-14,20Z" fill="var(--k)"/><rect x="2" y="14" width="66" height="20" rx="6" fill="none" stroke="var(--ink)" stroke-width="4"/></svg>';
 
+  // el paisaje: curvas que se repiten sin costura, unas detrás de otras y cada una a su paso. La forma y los árboles cambian con la materia
+  function paisaje(m) {
+    let z = [...m].reduce((a, x) => (a * 31 + x.charCodeAt(0)) % 2147483647, 7); const r = (a, b) => { z = z * 48271 % 2147483647; return a + (b - a) * z / 2147483647; }, A = 1600, H = 420;
+    // una ladera: tres ondas que caben enteras en el tramo, para que el final empalme con el principio
+    const loma = (y, h, F) => { const O = F.map(([k, p]) => [k, p, r(0, 6.283)]), t = O.reduce((a, o) => a + o[1], 0); return x => y - h * O.reduce((a, [k, p, f]) => a + p * Math.sin(k * 2 * Math.PI * x / A + f), 0) / t; };
+    const traza = f => { let d = `M0,${H + 2}L0,${f(0).toFixed(1)}`; for (let x = 0; x < A * 3; x += 40) d += `Q${x + 20},${(2 * f(x + 20) - (f(x) + f(x + 40)) / 2).toFixed(1)} ${x + 40},${f(x + 40).toFixed(1)}`; return d + `V${H + 2}Z`; };
+    const g = materia(m).grupo, i = [...new Set(MATERIAS.map(x => x.grupo))].indexOf(g) % 3, copa = (x, y, s) => [`M${x},${y}V${y - s * .9}`, i === 0 ? `<ellipse cx="${x}" cy="${y - s * 1.25}" rx="${s * .52}" ry="${s * .6}"/>` : i === 1 ? `<path d="M${x},${y - s * 2.1}q${s * .16},${s * .8} ${s * .56},${s * 1.6}q${-s * .56},${s * .22} ${-s * 1.12},0q${s * .4},${-s * .8} ${s * .56},${-s * 1.6}Z"/>` : `<ellipse cx="${x}" cy="${y - s * 1.3}" rx="${s * .27}" ry="${s * .95}"/>`];
+    const bosque = (f, n, s0, s1) => { const L = Array.from({ length: n }, (_, k) => { const x = (k + r(.15, .85)) * A / n, s = r(s0, s1); return [x, s]; }); let t = '', c = ''; for (let v = 0; v < 3; v++) L.forEach(([x, s]) => { const [a, b] = copa(+(x + v * A).toFixed(0), +(f(x) + 6).toFixed(0), +s.toFixed(0)); t += a; c += b; }); return `<path class="tr" d="${t}"/>${c}`; };
+    const nube = (x, y, s) => `<path d="M${x},${y}q${-s * .1},${-s * .34} ${s * .3},${-s * .36}q${s * .14},${-s * .34} ${s * .5},${-s * .22}q${s * .36},${-s * .14} ${s * .44},${s * .2}q${s * .4},${-s * .02} ${s * .36},${s * .38}q${-s * .8},${s * .12} ${-s * 1.6},0Z"/>`, N_ = Array.from({ length: 4 }, (_, k) => [(k + r(.1, .7)) * A / 4, r(70, 170), r(70, 130)]);
+    const capa = (c, t, h) => `<svg class="cr-l ${c}" data-t="${t}" viewBox="0 0 ${A * 3} ${H}" preserveAspectRatio="xMinYMax meet">${h}</svg>`, f1 = loma(200, 74, [[2, 1], [3, .8], [5, .35]]), f2 = loma(285, 40, [[2, 1], [3, .7]]), f3 = loma(362, 20, [[3, 1], [5, .5]]);
+    return `<div class="cr-f"><i class="cr-sol"></i>${capa('l0', 150000, [0, 1, 2].map(v => N_.map(([x, y, s]) => nube(+(x + v * A).toFixed(0), +y.toFixed(0), +s.toFixed(0))).join('')).join(''))}${capa('l1', 84000, `<path d="${traza(f1)}"/>`)}${capa('l2', 40000, `<path d="${traza(f2)}"/>${bosque(f2, 7, 34, 58)}`)}${capa('l3', 17000, `<path d="${traza(f3)}"/>`)}</div>`;
+  }
+
   function vista(app, m, n) {
-    limpia(); const B = [...new Set(temasDe(m).map(t => t.bloque))][n - 1], T = temasDe(m).filter(t => !B || t.bloque === B), P = preguntas(T.map(t => ({ id: t.id, X: SESION.contenido(m, t.id) })), m), M = materia(m), clave = B ? `${m}:${n}` : m, mejor = () => (prog.car || {})[clave] || 0, K = PIEZAS.color(m);
+    limpia(); let P; const B = [...new Set(temasDe(m).map(t => t.bloque))][n - 1], T = temasDe(m).filter(t => !B || t.bloque === B), saca = () => preguntas(T.map(t => ({ id: t.id, X: SESION.contenido(m, t.id) })), m), M = materia(m), clave = B ? `${m}:${n}` : m, mejor = () => (prog.car || {})[clave] || 0, K = PIEZAS.color(m); P = saca();
     app.innerHTML = `<div class="cr" style="--k:${K};--kt:${PIEZAS.sobre(K)}"><div class="cr-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">Carrera de ${esc(B || M.nombre)}</h1><p class="cr-m" aria-hidden="true"><b>0</b> m</p><p class="cr-r" aria-hidden="true"></p><p class="cr-t" role="timer" aria-label="Segundos que quedan"></p></div>
-      <div class="cr-w" aria-hidden="true"><div class="cr-f">${DECO(m)}${DECO(m)}${DECO(m)}</div><div class="cr-s"></div><div class="cr-v">${VALLA}</div><div class="cr-y">${pieza(m)}</div></div><div class="cr-b"><i></i></div><div class="cr-p"></div></div>`;
-    const W = $('.cr-w', app), Y = $('.cr-y', app), V = $('.cr-v', app), z = $('.pz', Y), Z = $('.cr-p', app), me = $('.cr-m b', app), ra = $('.cr-r', app), re = $('.cr-t', app), ba = $('.cr-b i', app); $$('.dp', W).forEach(x => { x.style.animation = 'none'; });
+      <div class="cr-w" aria-hidden="true">${paisaje(m)}<div class="cr-s"></div><div class="cr-v">${VALLA}</div><div class="cr-y">${pieza(m)}</div></div><div class="cr-b"><i></i></div><div class="cr-p"></div></div>`;
+    const W = $('.cr-w', app), Y = $('.cr-y', app), V = $('.cr-v', app), z = $('.pz', Y), Z = $('.cr-p', app), me = $('.cr-m b', app), ra = $('.cr-r', app), re = $('.cr-t', app), ba = $('.cr-b i', app);
     let viva = true, cola = [], Q = null, queda = 0, conReloj = true, ultimo = 0, para = true, metros = 0, seg = 0, larga = 0, bien = 0, hechas = 0, fallos = [], tm = 0, iv = 0, foco = false;
 
     // el mundo: el fondo y el suelo pasan más o menos deprisa
-    const an = QUIETO() ? [] : [$('.cr-f', app).animate([{ translate: '0 0' }, { translate: 'calc(-100%/3) 0' }], { duration: 26000, iterations: Infinity }), $('.cr-s', app).animate([{ backgroundPositionX: '0px' }, { backgroundPositionX: '-120px' }], { duration: 420, iterations: Infinity })]; an.forEach(a => a.pause());
+    const an = QUIETO() ? [] : [...$$('.cr-l', app).map(x => x.animate([{ translate: '0 0' }, { translate: 'calc(-100%/3) 0' }], { duration: +x.dataset.t, iterations: Infinity })), $('.cr-s', app).animate([{ backgroundPositionX: '0px' }, { backgroundPositionX: '-120px' }], { duration: 420, iterations: Infinity })]; an.forEach(a => a.pause());
     const ritmo = v => { an.forEach(a => { if (!v) a.pause(); else { a.play(); a.updatePlaybackRate(v); } }); Y.classList.toggle('anda-r', v > 0); Y.style.setProperty('--paso', `${Math.max(.16, .34 / Math.max(1, v ** .5)).toFixed(2)}s`); }, base = () => Math.min(2.6, 1 + seg * .2);
     let va = null, x = 0; const ancho = () => W.clientWidth, yo = () => Y.offsetLeft + Y.offsetWidth / 2, donde = () => V.getBoundingClientRect().left - W.getBoundingClientRect().left;
     const mueve = (de, a, ms, ease = 'linear') => { if (va) va.cancel(); x = a; V.style.translate = `${a}px 0`; if (QUIETO()) return; va = V.animate([{ translate: `${de}px 0` }, { translate: `${a}px 0` }], { duration: ms, easing: ease }); };
@@ -71,7 +89,7 @@
       Z.innerHTML = `<div class="cr-e"><div><h2 tabindex="-1">${metros} metros</h2><p>${bien} de ${hechas} bien${larga > 2 ? `, ${larga} seguidas` : ''}. ${!conReloj ? 'Sin reloj no cuenta como marca.' : marca ? an_ ? `Es tu mejor marca: antes, ${an_}.` : 'Ya tienes marca.' : `Tu mejor marca, ${an_}.`}</p><p class="fila"><button class="btn" data-va>Otra carrera</button><a class="enlace" href="${ruta(m)}">Volver a ${esc(M.corto)}</a></p></div>${T_.length ? `<div><h3>Lo que se te ha escapado</h3><ul class="indice">${T_.map(f => `<li><a href="${ruta(m, f.t)}"><span>${f.k === 'orden' ? `${L(may(f.o[0], m))}, antes que ${L(f.o[1])}` : L(may(f.q, m))}<small>${f.k === 'orden' ? L(f.de) : L(f.o[0])}</small></span><i></i><em>${esc(tema(m, f.t).titulo)}</em></a></li>`).join('')}</ul></div>` : ''}</div>`;
       mates(Z); $('[data-va]', Z).onclick = () => corre(conReloj); $('h2', Z).focus({ preventScroll: true });
     }
-    function corre(r) { conReloj = r; queda = TIEMPO * 1000; metros = seg = larga = bien = hechas = 0; fallos = []; cola = baraja(P); $('.cr', app).classList.remove('cr-fin'); $('.cr', app).classList.add('cr-va'); pinta(); clearInterval(iv); iv = setInterval(tic, 100); otra(); const f = $('.fic', Z); if (f) f.focus({ preventScroll: true }); }
+    function corre(r) { conReloj = r; queda = TIEMPO * 1000; metros = seg = larga = bien = hechas = 0; fallos = []; P = saca(); cola = baraja(P); $('.cr', app).classList.remove('cr-fin'); $('.cr', app).classList.add('cr-va'); pinta(); clearInterval(iv); iv = setInterval(tic, 100); otra(); const f = $('.fic', Z); if (f) f.focus({ preventScroll: true }); }
 
     const tecla = e => { if (e.ctrlKey || e.metaKey || e.altKey || !/^[1-4]$/.test(e.key) || !Q || document.querySelector('dialog[open]') || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return; const b = $$('.cr-o .fic', Z)[e.key - 1]; if (b && !b.disabled) b.click(); }; document.addEventListener('keydown', tecla);
     quita = () => { viva = false; clearTimeout(tm); clearInterval(iv); an.forEach(a => a.cancel()); document.removeEventListener('keydown', tecla); };

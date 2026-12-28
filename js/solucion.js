@@ -56,20 +56,23 @@
   /* ---------- pasos de una explicación ---------- */
   function lineas(e) {
     const L = []; if (e.idea) L.push({ k: 'idea', h: e.idea, a: 'Idea' });
-    (e.apartados || []).forEach((a, i) => { const n = (a.label || (e.apartados.length > 1 ? `Parte ${i + 1}` : 'Resolución')); (a.pasos || []).forEach((h, j) => L.push({ k: 'paso', h, a: n, cab: j === 0 && a.label ? a.label : '', en: a.en && a.en[j], dx: a.esc })); if (a.resultado) L.push({ k: 'res', h: a.resultado, a: n, dx: a.esc }); });
+    (e.apartados || []).forEach((a, i) => { const n = (a.label || (e.apartados.length > 1 ? `Parte ${i + 1}` : 'Resolución')); (a.pasos || []).forEach((h, j) => L.push({ k: 'paso', de: [i, j], h, a: n, cab: j === 0 && a.label ? a.label : '', en: a.en && a.en[j], dx: a.esc })); if (a.resultado) L.push({ k: 'res', de: [i, 'r'], h: a.resultado, a: n, dx: a.esc }); });
     if (e.errores && e.errores.length) L.push({ k: 'ojo', h: `<ul>${e.errores.map(x => `<li>${x}</li>`).join('')}</ul>`, a: 'Cuidado', voz: e.errores.join('. ') }); return L;
   }
+  // lo que hay detrás de cada renglón, solo en Matemáticas: lo calcula js/porque.js con los números del propio paso
+  function detras(p, e, L) { const M_ = new Map(); if (window.PORQUE && N.esMates(p.m || p.s)) L.forEach(l => { const x = l.de && PORQUE.de(e, l.de[0], l.de[1], (window.ENUN || {})[clave(p)]); if (x) M_.set(l, x); }); return M_; }
+  const boton = (x, si) => `<button class="como-b" aria-expanded="${!!si}">${x.t}</button><div class="como"${si ? '' : ' hidden'}>${PORQUE.html(x)}</div>`;
   const texto = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
 
   function conPasos(el, p, e, modo = 'ver') {
-    const L = lineas(e), F = window.FIGURAS && FIGURAS[clave(p)], V = e.esc, FG = F || V; let R = null, Z = null; let puesta = V;
+    const L = lineas(e), tras = detras(p, e, L), abre_ = () => N.store.get('cuentas', false), F = window.FIGURAS && FIGURAS[clave(p)], V = e.esc, FG = F || V; let R = null, Z = null; let puesta = V;
     // el dibujo se queda donde estaba hasta el siguiente paso que lo mueve; si el texto no lo lleva hasta el final, lo terminan los renglones que quedan en ese apartado
     const llega = {}; if (V) { const u = {}; L.forEach(l => { const d = l.dx || V; l.pone = l.en !== undefined; if (l.pone) u[d] = l.en; l.en = u[d] || 0; }); }
     const reparte = (d, K) => {
       if (llega[d]) return; llega[d] = 1; const de = L.map((l, i) => i).filter(i => (L[i].dx || V) === d && /^(paso|res)$/.test(L[i].k)), u = de.findLastIndex(i => L[i].pone), m = u < 0 ? 0 : L[de[u]].en; if (!de.length || de.some(i => L[i].pone && L[i].en >= K - 1)) return;
       const q = de.slice(u + 1).filter(i => L[i].a === L[de[Math.max(u, 0)]].a); q.forEach((i, j) => { L[i].en = Math.round(m + (K - 1 - m) * (j + 1) / q.length); }); if (q.length) L.forEach((l, i) => { if (i > q[q.length - 1] && (l.dx || V) === d) l.en = K - 1; });
     };
-    el.innerHTML = `<div class="modo" role="group" aria-label="Cómo quieres verla">${[['ver', 'Paso a paso'], ['yo', 'Hacerla yo'], ['todo', 'Entera']].map(([m, n]) => `<button data-mo="${m}" aria-pressed="${m === modo}">${n}</button>`).join('')}</div><div class="sol-m ${FG ? '' : 'sola'}${V ? ' conesc' + (/^(version|hoja|poema|tiempo|tabla|compara|oracion)\b/.test(V) ? ' alta' : '') : ''}"><div><ol class="pasos-s">${RUEDA}</ol><div data-q></div></div>${F ? '<div class="fig"></div>' : V ? '<div class="fig"><div class="esc-d"></div></div>' : ''}</div><div class="man"></div>`; if (V) { el.style.setProperty('--k', 'inherit'); Z = ESC.monta($('.fig .esc-d', el), V, p.m || p.s); reparte(V, Z.K); }
+    el.innerHTML = `<div class="modo" role="group" aria-label="Cómo quieres verla">${[['ver', 'Paso a paso'], ['yo', 'Hacerla yo'], ['todo', 'Entera']].map(([m, n]) => `<button data-mo="${m}" aria-pressed="${m === modo}">${n}</button>`).join('')}</div>${tras.size ? `<button class="enlace con-c" aria-pressed="${abre_()}">${abre_() ? 'Cerrar las cuentas' : 'Abrir todas las cuentas'}</button>` : ''}<div class="sol-m ${FG ? '' : 'sola'}${V ? ' conesc' + (/^(version|hoja|poema|tiempo|tabla|compara|oracion)\b/.test(V) ? ' alta' : '') : ''}"><div><ol class="pasos-s">${RUEDA}</ol><div data-q></div></div>${F ? '<div class="fig"></div>' : V ? '<div class="fig"><div class="esc-d"></div></div>' : ''}</div><div class="man"></div>`; if (V) { el.style.setProperty('--k', 'inherit'); Z = ESC.monta($('.fig .esc-d', el), V, p.m || p.s); reparte(V, Z.K); }
     const ol = $('.pasos-s', el), rueda = $('.rueda', el), man = $('.man', el), Q = $('[data-q]', el);
     const limpia = () => { $$('li', ol).filter(x => x.parentElement === ol).forEach(x => x.remove()); fi = -1; };
     let sueltos = []; let fi = -1; // la figura que toca en cada apartado
@@ -77,7 +80,7 @@
     // escribe las líneas 0…n; las que ya estaban no se repiten
     function hasta(n) {
       const H_ = $$(':scope>li[data-l]', ol); H_.filter(x => +x.dataset.l > n).forEach(x => { const c = x.previousElementSibling; if (c && c.classList.contains('ap')) c.remove(); x.remove(); }); let k = $$(':scope>li[data-l]', ol).length;
-      for (; k <= n; k++) { const l = L[k]; if (l.cab) ol.insertAdjacentHTML('beforeend', `<li class="ap">${l.cab}</li>`); ol.insertAdjacentHTML('beforeend', `<li class="${l.k}" data-l="${k}"><div style="--d:${Math.min(1.6, .5 + texto(l.h).length / 120).toFixed(2)}s">${l.h}</div></li>`); }
+      for (; k <= n; k++) { const l = L[k]; if (l.cab) ol.insertAdjacentHTML('beforeend', `<li class="ap">${l.cab}</li>`); ol.insertAdjacentHTML('beforeend', `<li class="${l.k}" data-l="${k}"><div style="--d:${Math.min(1.6, .5 + texto(l.h).length / 120).toFixed(2)}s">${l.h}</div>${tras.has(l) ? boton(tras.get(l), abre_()) : ''}</li>`); }
       const T = $$(':scope>li[data-l]', ol), u = T[n]; T.forEach((x, i) => x.classList.toggle('ya', i < n && !x.classList.contains('res'))); montar(ol); if (window.GLOSA) GLOSA.marca(ol, p.m || p.s, p.id, { examen: true, abre: () => { if (R) R.para(); } });
       requestAnimationFrame(() => { gira(rueda, u.offsetTop + Math.min(u.offsetHeight / 2, 24) - 22); boca(rueda, L[n].k === 'res' ? 'bien' : L[n].k === 'ojo' ? 'ojo' : ''); const r = u.getBoundingClientRect(); if (R && (R.on || R.i) && (r.bottom > innerHeight - 150 || r.top < 60)) u.scrollIntoView({ block: 'center', behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); });
       if (L[n].k === 'res') gesto(rueda, 'salta'); enciende(n);
@@ -99,6 +102,9 @@
     // toda escrita de una vez, para leerla o imprimirla
     function todo() { if (R) { R.para(); R = null; } Q.innerHTML = ''; man.hidden = true; limpia(); ol.classList.add('sol-e'); hasta(L.length - 1);
       sueltos.forEach(z => z.quita()); sueltos = []; const u = {}; L.forEach((l, i) => { if (l.dx) u[l.dx] = i; }); Object.entries(u).forEach(([d, i]) => { const x = $(`:scope>li[data-l="${i}"]`, ol); if (!x || !V) return; x.insertAdjacentHTML('beforebegin', '<li class="dib-ap"><div class="esc-d"></div></li>'); const z = ESC.monta(x.previousElementSibling.firstChild, d, p.m || p.s); z.fijo(99); sueltos.push(z); }); }
+    // la cuenta de un paso: al abrirla, la reproducción espera; al cerrar la última, sigue
+    ol.addEventListener('click', ev => { const b = ev.target.closest('.como-b'); if (!b || b.parentElement.parentElement !== ol) return; const c = b.nextElementSibling, si = c.hidden; c.hidden = !si; b.setAttribute('aria-expanded', si); if (R) { if (si) R.aparta(); else if (!abre_() && !$('.como:not([hidden])', ol)) R.reanuda(); } });
+    const T_ = $('.con-c', el); if (T_) T_.onclick = () => { const si = !abre_(); N.store.set('cuentas', si); T_.setAttribute('aria-pressed', si); T_.textContent = si ? 'Cerrar las cuentas' : 'Abrir todas las cuentas'; $$('.como', ol).forEach(c => { c.hidden = !si; c.previousElementSibling.setAttribute('aria-expanded', si); }); };
     const abre = () => { ol.classList.remove('sol-e'); ({ ver, yo, todo })[modo](); };
     $$('[data-mo]', el).forEach(b => { b.onclick = () => { if (b.dataset.mo === modo) return; modo = b.dataset.mo; $$('[data-mo]', el).forEach(x => x.setAttribute('aria-pressed', x === b)); abre(); }; }); abre(); return { para() { if (R) R.para(); if (Z) Z.quita(); sueltos.forEach(z => z.quita()); } };
   }
@@ -106,5 +112,5 @@
   let viva = []; const clave = p => p.k || MATES.gk(p);
   // modo: 'ver' (paso a paso), 'yo' (se elige el paso que toca) o 'todo'
   async function monta(el, p, modo) { el.classList.add('sol-p'); const e = EXPL[clave(p)]; await N.cargar('figuras', 'graficos', ...(N.esMates(p.m || p.s) ? [] : ['glosa-' + (p.m || p.s)]), ...(e.esc ? ['escenas', ...(/^atlas/.test(e.esc) ? ['mapas'] : [])] : [])); if (el.isConnected) viva.push(conPasos(el, p, e, modo)); }
-  window.SOL = { monta, para() { viva.forEach(c => c.para()); viva = []; }, lineas, figura };
+  window.SOL = { monta, para() { viva.forEach(c => c.para()); viva = []; }, lineas, detras, figura };
 })();
