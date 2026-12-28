@@ -4,6 +4,17 @@
    =clave | otro título; otro | (opcional) qué señalar: más nombres para una obra que ya está en data/arte.js */
 window.REPERTORIO = String.raw`
 @ historia
+# causas del motin de esquilache; causas de motin de esquilache; por que fue el motin de esquilache; consecuencias del motin de esquilache; consecuencias de motin de esquilache; que paso en el motin de esquilache | reformismo-ilustrado
+**Causas**
+- **El pan caro**: malas cosechas y libertad de precio para el grano desde 1765.
+- **El bando** que prohíbe capas largas y sombreros de ala ancha. Es la chispa, no el fondo.
+- **El rechazo a un ministro extranjero**: Esquilache era italiano, como otros que trajo Carlos III.
+- **El malestar** de parte de la nobleza y del clero con las reformas.
+**Consecuencias**
+- En marzo de 1766 el rey cede, se va a Aranjuez y destituye a Esquilache. Baja el pan.
+- Llega al gobierno el **conde de Aranda**.
+- Culpan a los **jesuitas** y los expulsan en 1767.
+? Quién fue Carlos III ; Reformas de los Borbones
 # cuando se derogo la constitucion de 1812; cuanto duro la constitucion de 1812; quien derogo la constitucion de 1812; vigencia de la constitucion de 1812; cuando estuvo en vigor la constitucion de 1812; por que se derogo la constitucion de 1812 | cadiz-1812
 Se derogó y volvió varias veces:
 - **1812-1814**: del 19 de marzo de 1812 a mayo de 1814, cuando **Fernando VII** la anula al volver de Francia.
@@ -1450,6 +1461,235 @@ En **diciembre de 1813**, el Tratado de Valençay devuelve el trono a **Fernando
 **Lo que se le critica**: la ley de Amnistía de 1977 dejó sin juzgar los crímenes de la dictadura, y las víctimas de la guerra quedaron sin atender.
 ? Fases de la Transición ; ¿Qué fue el 23-F?
 @ lengua
+# personajes del quijote; personajes de don quijote; personajes de don quijote de la mancha; personajes de el quijote; protagonistas del quijote; quienes son los personajes del quijote | lit-realismo
+- **Don Quijote**: Alonso Quijano, hidalgo de unos cincuenta años. Loco en lo de la caballería, sensato en todo lo demás.
+- **Sancho Panza**: su vecino y escudero. Práctico y refranero; poco a poco se contagia de sus sueños.
+- **Dulcinea**: la dama perfecta. Solo existe en su cabeza: detrás hay una labradora, Aldonza Lorenzo.
+- **El cura** y **el barbero**: amigos que queman sus libros e intentan llevarlo a casa.
+- **Sansón Carrasco**: el bachiller que lo vence en Barcelona, disfrazado de caballero de la Blanca Luna.
+- **Los duques**: se divierten a su costa en la segunda parte.
+- **Cide Hamete Benengeli**: el historiador moro que, según Cervantes, escribió la historia de verdad.
+? Temas del Quijote ; De qué va el Quijote
+# temas del quijote; temas de don quijote; temas de don quijote de la mancha; temas de el quijote; tema del quijote; de que habla el quijote | lit-realismo
+- **Locura y cordura**: quién está loco, ¿él o los que se ríen?
+- **Realidad y ficción**: molinos que son gigantes, y personajes que han leído el libro en el que salen.
+- **La parodia** de los libros de caballerías, que se queda pequeña enseguida.
+- **La libertad**: «es uno de los más preciosos dones que a los hombres dieron los cielos».
+- **La justicia** y defender al débil, aunque salga mal.
+- **La amistad**: don Quijote y Sancho se van pareciendo.
+? Personajes del Quijote ; De qué va el Quijote
+# personajes de la celestina; personajes de celestina; protagonistas de la celestina; protagonistas de celestina; quienes son los personajes de la celestina; quienes son los personajes de celestina | 
+- **Calisto**: joven noble, loco por Melibea. Muere al caer de una escala.
+- **Melibea**: lo rechaza al principio y luego decide por sí misma. Se tira de una torre.
+- **Celestina**: vieja alcahueta, lista y codiciosa. Los criados la matan por no repartir la cadena de oro.
+- **Sempronio** y **Pármeno**: los criados de Calisto. Al primero lo mueve el dinero; al segundo, leal al principio, lo compran.
+- **Elicia** y **Areúsa**: las muchachas de Celestina. Buscan vengar las muertes.
+- **Pleberio** y **Alisa**: los padres de Melibea. El llanto de Pleberio cierra la obra.
+? Temas de La Celestina ; De qué va La Celestina
+# temas de la celestina; temas de celestina; tema de la celestina; tema de celestina; de que habla la celestina | 
+- **El amor** como locura, lejos del amor cortés del que se burla.
+- **La codicia**: criados y alcahueta mueren por ella.
+- **La muerte** y **la fortuna**, que lo cambia todo de golpe.
+- **Un mundo que se acaba**: los criados ya no sirven por lealtad, sino por dinero.
+- **La magia**: Celestina hace un conjuro para que Melibea ceda.
+? Personajes de La Celestina ; De qué va La Celestina
+
+# personajes de lazarillo de tormes; personajes del lazarillo; personajes de el lazarillo; personajes de lazarillo; protagonistas de lazarillo de tormes; protagonistas del lazarillo; protagonistas de el lazarillo; protagonistas de lazarillo; quienes son los personajes de lazarillo de tormes; quienes son los personajes del lazarillo | lit-realismo
+- **Lázaro**: cuenta su vida en primera persona, de niño con hambre a pregonero de Toledo.
+- **El ciego**: su primer amo. Cruel y astuto, le enseña a sobrevivir.
+- **El clérigo de Maqueda**: avaro. Guarda el pan en un arca bajo llave.
+- **El escudero**: no tiene nada y presume de honra. Lázaro acaba dándole de comer.
+- **El fraile de la Merced**, **el buldero**, que vende bulas con trampas, y otros amos más breves.
+- **El arcipreste de San Salvador**: lo casa con su criada, y todos murmuran.
+- **Vuestra Merced**: a quien va dirigida la carta. No sabemos quién es.
+? Temas de Lazarillo de Tormes ; De qué va Lazarillo de Tormes
+# temas de lazarillo de tormes; temas del lazarillo; temas de el lazarillo; temas de lazarillo; tema de lazarillo de tormes; tema del lazarillo; tema de el lazarillo; tema de lazarillo; de que habla lazarillo de tormes | lit-realismo
+- **El hambre**, que lo mueve todo en los primeros tratados.
+- **La honra**: apariencia sin nada detrás, como en el escudero.
+- **La crítica al clero**: cinco de sus nueve amos son gente de Iglesia o viven de ella.
+- **Aprender a golpes**: Lázaro se hace como los que lo rodean.
+- **El caso**: escribe para justificar una situación poco honrosa.
+? Personajes de Lazarillo de Tormes ; De qué va Lazarillo de Tormes
+
+# personajes del buscon; personajes de el buscon; personajes de buscon; protagonistas del buscon; protagonistas de el buscon; protagonistas de buscon; quienes son los personajes del buscon; quienes son los personajes de el buscon | lit-realismo
+- **Pablos**: hijo de un barbero ladrón y de una mujer acusada de bruja. Quiere ser caballero.
+- **Don Diego Coronel**: el amigo rico al que sirve, y quien al final lo desenmascara.
+- **El dómine Cabra**: el maestro que mata de hambre a sus pupilos. Es la caricatura más famosa de Quevedo.
+- **Alonso Ramplón**: su tío, verdugo de Segovia.
+- **La Grajales**: la mujer con la que embarca hacia América.
+? Temas de El Buscón ; De qué va El Buscón
+# temas del buscon; temas de el buscon; temas de buscon; tema del buscon; tema de el buscon; tema de buscon; de que habla el buscon | lit-realismo
+- **No se puede subir**: Pablos intenta salir de su clase y fracasa cada vez.
+- **La honra falsa**: caballeros que se hacen pasar por ricos.
+- **El hambre** y la picaresca de la calle.
+- **El ingenio**: el tema es casi una excusa para el juego de palabras, la caricatura y el conceptismo.
+? Personajes de El Buscón ; De qué va El Buscón
+
+# personajes de fortunata y jacinta; protagonistas de fortunata y jacinta; quienes son los personajes de fortunata y jacinta | lit-realismo
+- **Fortunata**: joven del pueblo, sincera y apasionada. Quiere a Juanito toda la vida.
+- **Jacinta**: la esposa, de buena familia. No puede tener hijos y eso la obsesiona.
+- **Juanito Santa Cruz**: el señorito, encantador e irresponsable. Va de una a otra.
+- **Maximiliano Rubín**: farmacéutico débil y soñador. Se casa con Fortunata y acaba perdiendo la razón.
+- **Doña Lupe**, su tía prestamista; **Mauricia la Dura** y **Guillermina Pacheco**, dedicada a la caridad.
+? Temas de Fortunata y Jacinta ; De qué va Fortunata y Jacinta
+# temas de fortunata y jacinta; tema de fortunata y jacinta; de que habla fortunata y jacinta | lit-realismo
+- **Las clases sociales** de Madrid: el comercio rico y los barrios bajos.
+- **El matrimonio** y lo que la sociedad perdona a ellos y no a ellas.
+- **La maternidad**: al morir, Fortunata entrega su hijo a Jacinta.
+- **La historia de España**, de 1869 a 1876, como fondo de la vida privada.
+? Personajes de Fortunata y Jacinta ; De qué va Fortunata y Jacinta
+
+# personajes de los pazos de ulloa; personajes de pazos de ulloa; protagonistas de los pazos de ulloa; protagonistas de pazos de ulloa; quienes son los personajes de los pazos de ulloa; quienes son los personajes de pazos de ulloa | lit-realismo
+- **Julián**: el capellán, joven, bueno y sin carácter.
+- **Don Pedro Moscoso**: el dueño de los pazos, al que llaman marqués. Bruto y mandado por su criado.
+- **Primitivo**: el mayordomo. Es quien de verdad manda.
+- **Sabel**: su hija, criada y amante de don Pedro. **Perucho**, el hijo de los dos.
+- **Nucha**: la prima con la que se casa don Pedro. Sufre maltrato y muere.
+? Temas de Los pazos de Ulloa ; De qué va Los pazos de Ulloa
+# temas de los pazos de ulloa; temas de pazos de ulloa; tema de los pazos de ulloa; tema de pazos de ulloa; de que habla los pazos de ulloa | lit-realismo
+- **La decadencia** de la nobleza rural gallega.
+- **Naturaleza contra civilización**: el campo embrutece a quien no se resiste.
+- **La violencia** contra las mujeres dentro de casa.
+- **El caciquismo**: las elecciones amañadas, vistas por dentro.
+? Personajes de Los pazos de Ulloa ; De qué va Los pazos de Ulloa
+
+# personajes de los intereses creados; personajes de intereses creados; protagonistas de los intereses creados; protagonistas de intereses creados; quienes son los personajes de los intereses creados; quienes son los personajes de intereses creados | lit-teatro-xx
+- **Crispín**: el criado pícaro. Mueve los hilos de todos.
+- **Leandro**: su amigo, que se hace pasar por gran señor y se enamora de verdad.
+- **Silvia**: la joven rica a la que quieren conquistar.
+- **Polichinela**: el padre de Silvia, rico y con un pasado turbio.
+- **Doña Sirena**, **Colombina**, **Arlequín** y **el Capitán**: vienen de la comedia del arte.
+? Temas de Los intereses creados ; De qué va Los intereses creados
+# temas de los intereses creados; temas de intereses creados; tema de los intereses creados; tema de intereses creados; de que habla los intereses creados | lit-teatro-xx
+- **El interés**: la gente te ayuda si le conviene. «Mejor que crear afectos es crear intereses».
+- **La apariencia**: basta con parecer rico para que te fíen.
+- **El amor**, lo único que se salva.
+? Personajes de Los intereses creados ; De qué va Los intereses creados
+
+# personajes de yerma; protagonistas de yerma; quienes son los personajes de yerma | lit-teatro-xx
+- **Yerma**: quiere un hijo por encima de todo. Su nombre significa tierra que no da fruto.
+- **Juan**: su marido. Solo piensa en el campo y en la honra.
+- **Víctor**: el pastor por el que ella sintió algo y del que no habla.
+- **María**: la amiga que sí es madre.
+- **La Vieja**: descreída y libre. Le propone irse con su hijo.
+- **Las lavanderas**: hacen de coro, comentan y juzgan. **Las cuñadas** la vigilan.
+? Temas de Yerma ; De qué va Yerma
+# temas de yerma; tema de yerma; de que habla yerma | lit-teatro-xx
+- **La maternidad** que no llega y se vuelve obsesión.
+- **La honra**: Yerma no concibe tener un hijo con otro.
+- **Una sociedad** que solo da a la mujer un papel, el de madre.
+- **El deseo contra la norma**, como en *Bodas de sangre* y *Bernarda Alba*.
+? Personajes de Yerma ; De qué va Yerma
+
+# personajes de la familia de pascual duarte; personajes de familia de pascual duarte; protagonistas de la familia de pascual duarte; protagonistas de familia de pascual duarte; quienes son los personajes de la familia de pascual duarte; quienes son los personajes de familia de pascual duarte | lit-posguerra
+- **Pascual Duarte**: campesino extremeño condenado a muerte. Cuenta su vida desde la cárcel.
+- **Su madre**: dura y sin cariño. Es la última víctima que cuenta.
+- **Rosario**: su hermana, a la que quiere.
+- **Lola**: su primera mujer. **Esperanza**, la segunda.
+- **El Estirao**: chulo de Rosario y enemigo de Pascual.
+? Temas de La familia de Pascual Duarte ; De qué va La familia de Pascual Duarte
+# temas de la familia de pascual duarte; temas de familia de pascual duarte; tema de la familia de pascual duarte; tema de familia de pascual duarte; de que habla la familia de pascual duarte | lit-posguerra
+- **La violencia**, contada sin adornos: de ahí el **tremendismo**.
+- **El destino**: «Yo, señor, no soy malo, aunque no me faltarían motivos para serlo».
+- **La miseria** del campo y la falta de cariño como origen del crimen.
+? Personajes de La familia de Pascual Duarte ; De qué va La familia de Pascual Duarte
+
+# personajes de tiempo de silencio; protagonistas de tiempo de silencio; quienes son los personajes de tiempo de silencio | novela-experimental
+- **Pedro**: médico joven que investiga el cáncer con ratones traídos de Estados Unidos.
+- **Amador**: su ayudante en el laboratorio.
+- **El Muecas**: cría esos ratones en su chabola. **Florita**, su hija, muere tras un aborto.
+- **Cartucho**: el novio de Florita. Culpa a Pedro y se venga matando a Dorita.
+- **Dorita**: la nieta de la dueña de la pensión, novia de Pedro. **Matías**, el amigo rico.
+? Temas de Tiempo de silencio ; De qué va Tiempo de silencio
+# temas de tiempo de silencio; tema de tiempo de silencio; de que habla tiempo de silencio | novela-experimental
+- **El fracaso**: Pedro acaba expulsado del laboratorio y sin protestar.
+- **La miseria** del Madrid de posguerra, de las chabolas a los salones.
+- **El atraso científico** de España.
+- **El silencio**: nadie puede decir lo que pasa.
+- Todo contado con **monólogo interior**, ironía y un lenguaje muy culto.
+? Personajes de Tiempo de silencio ; De qué va Tiempo de silencio
+
+# personajes de ultimas tardes con teresa; protagonistas de ultimas tardes con teresa; quienes son los personajes de ultimas tardes con teresa | novela-experimental
+- **Manolo, el Pijoaparte**: joven del Carmelo que roba motos y sueña con subir.
+- **Teresa Serrat**: universitaria rica y progresista. Cree que él es un obrero militante.
+- **Maruja**: la criada de los Serrat. Es la primera que se enamora de él.
+? Temas de Últimas tardes con Teresa ; De qué va Últimas tardes con Teresa
+# temas de ultimas tardes con teresa; tema de ultimas tardes con teresa; de que habla ultimas tardes con teresa | novela-experimental
+- **Las clases sociales**: cada uno quiere del otro algo que no existe.
+- **La burla** de los señoritos que juegan a la revolución.
+- **La ambición** y el desengaño, en la Barcelona de los años cincuenta.
+? Personajes de Últimas tardes con Teresa ; De qué va Últimas tardes con Teresa
+
+# personajes de tres sombreros de copa; protagonistas de tres sombreros de copa; quienes son los personajes de tres sombreros de copa | teatro-posguerra
+- **Dionisio**: se casa mañana. Pasa su última noche de soltero en un hotel de provincias.
+- **Paula**: bailarina de una compañía de revista. Le enseña otra vida.
+- **Don Rosario**: el dueño del hotel, cariñoso hasta el absurdo.
+- **Don Sacramento**: el futuro suegro, con todas las normas de la gente decente.
+- **Buby Barton**, jefe de la compañía, y **el Odioso Señor**, el rico que quiere comprar a Paula.
+? Temas de Tres sombreros de copa ; De qué va Tres sombreros de copa
+# temas de tres sombreros de copa; tema de tres sombreros de copa; de que habla tres sombreros de copa | teatro-posguerra
+- **Libertad o costumbre**: el circo de Paula contra la boda y los huevos fritos del desayuno.
+- **La burguesía** y sus manías, en broma.
+- **La renuncia**: Dionisio se casa igual. La risa acaba triste.
+? Personajes de Tres sombreros de copa ; De qué va Tres sombreros de copa
+
+# personajes de la fundacion; personajes de fundacion; protagonistas de la fundacion; protagonistas de fundacion; quienes son los personajes de la fundacion; quienes son los personajes de fundacion | teatro-posguerra
+- **Tomás**: cree que vive en una fundación para investigadores. El público ve lo que él ve.
+- **Asel**: el mayor y el más sereno. Ayuda a Tomás a volver a la realidad.
+- **Tulio** y **Lino**: compañeros de celda.
+- **Max**: el delator.
+- **Berta**: la novia, que solo está en la cabeza de Tomás.
+? Temas de La Fundación ; De qué va La Fundación
+# temas de la fundacion; temas de fundacion; tema de la fundacion; tema de fundacion; de que habla la fundacion | teatro-posguerra
+- **La verdad**, aunque duela: la fundación es una cárcel y están condenados a muerte.
+- **La culpa**: Tomás delató a los suyos bajo tortura.
+- **La libertad**: cada cárcel está dentro de otra, y hay que ir saliendo.
+- Es el mejor ejemplo del **efecto de inmersión** de Buero.
+? Personajes de La Fundación ; De qué va La Fundación
+
+# personajes de pedro paramo; protagonistas de pedro paramo; quienes son los personajes de pedro paramo | boom
+- **Juan Preciado**: llega a Comala a buscar a su padre.
+- **Pedro Páramo**: el cacique. Se queda con las tierras y deja morir al pueblo.
+- **Dolores Preciado**: la madre de Juan. En su lecho de muerte lo manda a buscarlo.
+- **Susana San Juan**: el amor de toda la vida de Pedro, que nunca lo quiso.
+- **Miguel Páramo**: el hijo violento, que muere a caballo.
+- **Abundio**, **Eduviges** y **el padre Rentería**: voces del pueblo. Casi todos están muertos.
+? Temas de Pedro Páramo ; De qué va Pedro Páramo
+# temas de pedro paramo; tema de pedro paramo; de que habla pedro paramo | boom
+- **La muerte**: en Comala hablan los muertos, y el lector tarda en darse cuenta.
+- **El poder** del cacique en el campo mexicano.
+- **El padre** que no está.
+- **La culpa** y la falta de perdón.
+- **El amor imposible** de Pedro por Susana.
+? Personajes de Pedro Páramo ; De qué va Pedro Páramo
+
+# personajes de rayuela; protagonistas de rayuela; quienes son los personajes de rayuela | boom
+- **Horacio Oliveira**: argentino en París. Lo piensa todo y no se decide a nada.
+- **La Maga**: uruguaya, intuitiva y libre. **Rocamadour**, su hijo pequeño, muere.
+- **El Club de la Serpiente**: los amigos de París, que hablan de jazz, arte y filosofía.
+- **Traveler** y **Talita**: la pareja de Buenos Aires de la segunda parte.
+- **Morelli**: un escritor viejo. Por su boca habla Cortázar de cómo tendría que ser una novela.
+? Temas de Rayuela ; De qué va Rayuela
+# temas de rayuela; tema de rayuela; de que habla rayuela | boom
+- **La búsqueda**: de un sentido, de la Maga, de un centro.
+- **Razón e intuición**: Oliveira y la Maga.
+- **El juego**: con el lenguaje y con el orden de los capítulos. El lector tiene que participar.
+- **Estar fuera**: París y Buenos Aires, «el lado de allá» y «el lado de acá».
+? Personajes de Rayuela ; De qué va Rayuela
+
+# personajes de la casa de los espiritus; personajes de casa de los espiritus; protagonistas de la casa de los espiritus; protagonistas de casa de los espiritus; quienes son los personajes de la casa de los espiritus; quienes son los personajes de casa de los espiritus | lit-actual-hispanoamerica
+- **Clara del Valle**: ve el futuro, mueve objetos y apunta la vida en cuadernos.
+- **Esteban Trueba**: su marido. Patrón violento y senador conservador.
+- **Blanca**: la hija, enamorada de **Pedro Tercero García**, hijo del capataz.
+- **Alba**: la nieta. Escribe la historia a partir de los cuadernos de Clara.
+- **Férula**: la hermana de Esteban. **Esteban García**, el nieto que nadie reconoció y que se venga.
+? Temas de La casa de los espíritus ; De qué va La casa de los espíritus
+# temas de la casa de los espiritus; temas de casa de los espiritus; tema de la casa de los espiritus; tema de casa de los espiritus; de que habla la casa de los espiritus | lit-actual-hispanoamerica
+- **Cuatro generaciones** de mujeres que resisten.
+- **La lucha social** y el golpe militar: Chile, aunque no lo nombra.
+- **La memoria**: escribir para no olvidar y para no odiar.
+- **Lo mágico** dentro de lo cotidiano, como en el realismo mágico.
+? Personajes de La casa de los espíritus ; De qué va La casa de los espíritus
 # que critica la regenta; que critica clarin en la regenta; critica social en la regenta; critica social de la regenta; que critica clarin | la-regenta
 A **Vetusta**, que es Oviedo y es cualquier ciudad de provincias de la Restauración:
 - **La Iglesia**: el Magistral usa la confesión para mandar.
@@ -1925,7 +2165,7 @@ Las escenas **II, VI y XI**, las más políticas, se añadieron en 1924.
 3. **V a VII**: Andrés prueba a vivir. Médico en Alcolea, médico en Madrid, el matrimonio con Lulú y el final.
 Capítulos muy cortos, muchos personajes que aparecen y se van, y un protagonista casi siempre en escena. Es típico de **Baroja**: la novela como la vida, sin orden aparente.
 ? Argumento de El árbol de la ciencia ; Quién fue Pío Baroja
-# argumento de don quijote de la mancha; argumento de don quijote; de que va don quijote; don quijote de la mancha; el quijote; don quijote; argumento del quijote; de que va el quijote; resumen del quijote; temas del quijote; personajes del quijote; por que es importante el quijote | lit-realismo
+# argumento de don quijote de la mancha; argumento de don quijote; de que va don quijote; don quijote de la mancha; el quijote; don quijote; argumento del quijote; de que va el quijote; resumen del quijote; por que es importante el quijote | lit-realismo
 Un hidalgo pobre lee tantos libros de caballerías que se cree caballero. Sale al mundo con un caballo viejo, Rocinante, y con un vecino de escudero, **Sancho Panza**. Donde hay molinos ve gigantes; donde hay una labradora, su dama, **Dulcinea**.
 - **Primera parte**, 1605: dos salidas, aventuras y palos.
 - **Segunda parte**, 1615: todos han leído ya la primera y se burlan de él. Vuelve a casa, recobra el juicio y muere.
@@ -1933,7 +2173,7 @@ Un hidalgo pobre lee tantos libros de caballerías que se cree caballero. Sale a
 **Por qué importa**: se tiene por la primera novela **moderna**. Los personajes cambian, hay varios narradores y el libro habla de sí mismo. De ahí aprenden Galdós y casi todos.
 Se estudia en 1.º de Bachillerato. Es de **Miguel de Cervantes**.
 ? Qué es el Realismo ; Quién fue Galdós
-# argumento del lazarillo de tormes; argumento del lazarillo; de que va el lazarillo; el lazarillo; lazarillo de tormes; resumen del lazarillo; temas del lazarillo; el lazarillo de tormes; quien escribio el lazarillo | lit-realismo
+# argumento del lazarillo de tormes; argumento del lazarillo; de que va el lazarillo; el lazarillo; lazarillo de tormes; resumen del lazarillo; el lazarillo de tormes; quien escribio el lazarillo | lit-realismo
 Lázaro, ya adulto, escribe una carta para explicar su «caso». Cuenta que nació pobre y sirvió a varios amos: un ciego, un clérigo avaro, un escudero que finge ser rico, un fraile… De todos aprende a engañar. Acaba de pregonero en Toledo, casado con la criada de un arcipreste, y prefiere no enterarse de lo que se dice de ella.
 **Autor desconocido**, 1554. Abre la novela **picaresca**: primera persona, un protagonista sin honor, muchos amos y crítica a la Iglesia y a las apariencias. Se estudia en 1.º de Bachillerato.
 ? Qué es la novela picaresca ; Qué es el Realismo
@@ -2362,7 +2602,7 @@ Casi ningún texto es puro: di cuál domina y cuál aparece también.
 - **Adecuación**: encaja con la situación, el lector y el tono que toca.
 - **Coherencia**: tiene un solo tema y las ideas no se contradicen. Es cosa del significado.
 - **Cohesión**: las frases están atadas con repeticiones, sinónimos, pronombres y conectores. Es cosa de la forma.
-# clases de palabras; categorias gramaticales; tipos de palabras | morfologia
+# clases de palabras; categorias gramaticales; tipos de palabras; palabras invariables; palabras variables; categorias invariables; categorias variables | morfologia
 **Cambian de forma**: nombre, adjetivo, determinante, pronombre y verbo.
 **No cambian**: adverbio, preposición, conjunción e interjección.
 Una misma palabra puede ser dos cosas: en «el alto» es un nombre y en «el muro alto», un adjetivo. Manda lo que hace en la frase.
@@ -3683,7 +3923,7 @@ Kant dijo que Hume lo despertó de su «sueño dogmático».
 # diferencia entre etica material y etica formal; diferencia entre eticas materiales y formales | etica-kant
 - **Material**: dice qué es lo bueno (la felicidad, el placer) y qué hacer para lograrlo. Sus normas valen si quieres ese fin. Aristóteles, Epicuro.
 - **Formal**: no dice qué hacer, sino cómo decidir: que la norma pueda valer para cualquiera. Kant.
-# diferencia entre imperativo hipotetico y categorico; tipos de imperativos; formulas del imperativo categorico | etica-kant
+# diferencia entre imperativo hipotetico y categorico; tipos de imperativos; formulas del imperativo categorico; formulaciones del imperativo categorico; formulaciones de imperativo categorico; formulaciones del imperativo; formulacion del imperativo categorico | etica-kant
 - **Hipotético**: vale si quieres algo. «Si quieres aprobar, estudia».
 - **Categórico**: vale siempre y sin condición. «No mientas».
 Kant lo formula de varias maneras:
@@ -4269,6 +4509,24 @@ Está en el libro VII de la *República*.
 ? ética de Kant ; ética de Aristóteles
 
 @ fisica
+# mcu; que es el mcu; movimiento circular uniforme; que es el movimiento circular uniforme; formulas del mcu; formulas del movimiento circular uniforme; movimiento circular; m.c.u | orbitas campo-magnetico
+Girar siempre a la misma rapidez. La velocidad no cambia de tamaño, pero sí de **dirección**: por eso hay aceleración.
+| Qué | Fórmula | En |
+| **Periodo** y **frecuencia** | $T=\dfrac1f$ | s, Hz |
+| **Velocidad angular** | $\omega=\dfrac{2\pi}{T}=2\pi f$ | rad/s |
+| **Velocidad** | $v=\omega\,r$ | m/s |
+| **Aceleración centrípeta** | $a_c=\dfrac{v^2}{r}=\omega^2r$, hacia el centro | m/s² |
+| **Fuerza centrípeta** | $F_c=m\,\dfrac{v^2}{r}$ | N |
+La fuerza centrípeta no es una fuerza más: es la que haga girar en cada caso. En un satélite, el peso; en una carga dentro de un campo magnético, la magnética.
+? Velocidad orbital ; Radio de una carga en un campo magnético
+# que es el mas; que es un mas; formulas del mas; ecuaciones del mas; mas en fisica; m.a.s; que es el m.a.s; ecuacion del mas | mas
+**Movimiento armónico simple**: ir y venir alrededor de un punto, con una fuerza que tira hacia el centro y crece con la distancia.
+| Qué | Ecuación | Máximo |
+| **Posición** | $x=A\cos(\omega t+\varphi_0)$ | $A$, en los extremos |
+| **Velocidad** | $v=-A\omega\sin(\omega t+\varphi_0)$ | $A\omega$, en el centro |
+| **Aceleración** | $a=-\omega^2x$ | $A\omega^2$, en los extremos |
+Con un muelle, $\omega=\sqrt{k/m}$; con un péndulo, $\omega=\sqrt{g/L}$. La energía total no cambia: $E=\tfrac12kA^2$.
+? Periodo de un péndulo ; Energía de un muelle
 # de que depende el periodo de un movimiento armonico simple; de que depende el periodo; de que depende el periodo de un muelle; de que depende el periodo movimiento armonico simple; de que depende el periodo del movimiento armonico simple; de que depende el periodo de un pendulo; el periodo depende de la amplitud; depende el periodo de la amplitud; periodo de un muelle y de un pendulo; de que depende periodo | mas energia-mas
 | | Fórmula | Depende de | No depende de |
 | **Muelle** | $T=2\pi\sqrt{\dfrac{m}{k}}$ | La masa y la constante del muelle | La amplitud, la gravedad |
@@ -4835,6 +5093,14 @@ Una bola de gas que brilla porque en su centro el hidrógeno se fusiona en helio
 ? qué es un agujero negro ; zona habitable de una estrella
 
 @ quimica
+# ejemplo de electrolisis; ejemplos de electrolisis; electrolisis ejemplo resuelto; problema resuelto de electrolisis | electrolisis
+Pasan **10 A** durante **965 s** por una disolución de $\mathrm{CuSO_4}$. ¿Cuánto cobre se deposita?
+1. Carga: $Q=I\,t=10\cdot965=9650$ C.
+2. Moles de electrones: $\dfrac{9650}{96\,500}=0{,}1$ mol.
+3. $\mathrm{Cu^{2+}+2\,e^-\to Cu}$: cada átomo gasta dos. Moles de cobre: $\dfrac{0{,}1}{2}=0{,}05$ mol.
+4. Masa: $0{,}05\cdot63{,}5=3{,}2$ g, y se deposita en el **cátodo**.
+Otros usos: sacar aluminio de la alúmina, obtener cloro de la sal fundida o disuelta y cromar piezas.
+? Leyes de Faraday de la electrólisis ; Diferencia entre pila y electrólisis
 # ejemplos de compuestos ionicos; ejemplos de enlace ionico; ejemplos enlace ionico; ejemplo de enlace ionico; ejemplos de sustancias ionicas; ejemplos de enlace covalente; ejemplos enlace covalente; ejemplo de enlace covalente; ejemplos de compuestos covalentes; ejemplos de enlace metalico; ejemplos de cada enlace; ejemplos de los tres enlaces; ejemplos de solidos covalentes; ejemplos de redes covalentes | enlace fuerzas-solidos
 | Enlace | Entre | Ejemplos |
 | **Iónico** | Metal y no metal | NaCl (sal), KBr, CaO, $\mathrm{MgF_2}$, $\mathrm{CaCl_2}$ |
@@ -5408,7 +5674,7 @@ El agua es polar: rodea a cada ion y lo arranca. El aceite es apolar, y al agua 
 Hacia la derecha hay más protones tirando de la misma capa. Hacia abajo, una capa más, más lejos.
 # por que un catalizador acelera la reaccion; como actua un catalizador; que hace un catalizador; que es un catalizador y para que sirve; para que sirve un catalizador | cinetica
 Abre **otro camino** con menos energía de activación. Más moléculas pueden saltar, y va más rápido. No cambia $\Delta H$ ni la constante de equilibrio, y al final sigue ahí.
-# que pasa si aumenta la temperatura en un equilibrio; que le pasa al equilibrio si subo la temperatura; como afecta la temperatura al equilibrio; como afecta la presion al equilibrio; que pasa si aumenta la presion en un equilibrio; factores que afectan al equilibrio; factores que desplazan el equilibrio; factores que influyen en el equilibrio; principio de le chatelier ejemplos | le-chatelier
+# que pasa si aumenta la temperatura en un equilibrio; que le pasa al equilibrio si subo la temperatura; como afecta la temperatura al equilibrio; como afecta la presion al equilibrio; que pasa si aumenta la presion en un equilibrio; factores que afectan al equilibrio; factores que desplazan el equilibrio; factores que influyen en el equilibrio; principio de le chatelier ejemplos; presion en le chatelier; temperatura en le chatelier; concentracion en le chatelier; volumen en le chatelier; catalizador en le chatelier; presion en el equilibrio quimico; temperatura en el equilibrio quimico; concentracion en el equilibrio quimico; volumen en el equilibrio quimico | le-chatelier
 | Si… | …va hacia |
 | Subes la temperatura | El lado que **absorbe** calor. Es lo único que cambia $K$ |
 | Subes la presión | Donde hay **menos moles de gas** |
@@ -5455,6 +5721,15 @@ Las fuerzas entre las moléculas son las mismas. Lo que cambia es la presión de
 ? por qué el agua hierve a 100 grados ; comparar puntos de ebullición
 
 @ biologia
+# reproduccion asexual; reproduccion asexual y sexual; reproduccion sexual y asexual; diferencia entre reproduccion sexual y asexual; ventajas de la reproduccion asexual; ventajas de la reproduccion sexual; que es la reproduccion asexual | meiosis
+| | Asexual | Sexual |
+| **Quién** | Un solo individuo | Normalmente dos |
+| **División** | Mitosis, o bipartición en bacterias | Meiosis para hacer gametos, y fecundación |
+| **Hijos** | Iguales al padre: clones | Distintos entre sí y de los padres |
+| **A favor** | Rápida, sin buscar pareja | Da variedad: algunos resistirán si el ambiente cambia |
+| **En contra** | Si algo mata a uno, los mata a todos | Más lenta, y cuesta más energía |
+Ejemplos de asexual: bipartición (bacterias), gemación (levaduras, hidra), esporas (hongos) y esquejes (plantas).
+? Diferencia entre mitosis y meiosis ; ¿Para qué sirve la meiosis?
 # por que son importantes las enzimas; por que son importantes una enzima; importancia de las enzimas; de que esta hecha una enzima; de que estan hechas las enzimas; para que sirven las enzimas; que pasaria sin enzimas; caracteristicas de las enzimas; propiedades de las enzimas | enzimas
 **De qué están hechas**: casi todas son **proteínas**, a veces con un **cofactor** que no lo es, como un ion o una coenzima. Unas pocas son de ARN: las **ribozimas**.
 **Por qué importan**: a 37 °C, casi ninguna reacción de la célula iría lo bastante deprisa por sí sola. Las enzimas bajan la energía de activación y las aceleran millones de veces.
@@ -6629,6 +6904,14 @@ La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol 
 # por que se calienta el planeta; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
 Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
+# energias no renovables; energia no renovable; ventajas e inconvenientes de las energias no renovables; ventajas de las energias no renovables; inconvenientes de las energias no renovables; que son las energias no renovables; tipos de energias no renovables; fuentes no renovables | energia-espana
+Las que se gastan más deprisa de lo que se forman: **petróleo**, **gas natural**, **carbón** y **uranio**.
+| A favor | En contra |
+| Dan energía cuando hace falta, no cuando sopla el viento | Se acaban |
+| Mucha energía en poco sitio | El petróleo, el gas y el carbón sueltan CO₂ y calientan el planeta |
+| Las redes y los motores ya están hechos | España las compra casi todas fuera |
+| La nuclear apenas emite CO₂ | La nuclear deja residuos que duran miles de años |
+? Energías renovables en España ; Problemas de la energía en España
 # donde hay rias; donde hay rias en españa; donde hay una ria; rias de españa; que rias hay en españa; rias gallegas; cuales son las rias gallegas; rias altas y rias bajas; diferencia entre rias altas y rias bajas; diferencia entre ria y fiordo; ria y fiordo | formacion-relieve
 Sobre todo en **Galicia**, y también en Asturias, Cantabria y el País Vasco, con la ría de Bilbao. En Huelva hay una, la del Tinto y el Odiel.
 - **Rías Bajas**: Muros y Noia, Arousa, Pontevedra y Vigo. Anchas, largas y abrigadas.
@@ -8063,6 +8346,56 @@ En el examen, los porcentajes los da el enunciado.
 ? teorías de la motivación ; funciones de la dirección
 
 @ latin
+# personajes de la eneida; personajes de eneida; protagonistas de la eneida; protagonistas de eneida; quienes son los personajes de la eneida; quienes son los personajes de eneida | literatura-latina
+- **Eneas**: troyano, hijo de Venus. Su virtud es la *pietas*: cumple con los dioses, los suyos y su pueblo.
+- **Anquises**: su padre, al que saca de Troya a hombros. **Ascanio** o **Julo**, su hijo, de quien decía venir la familia de César.
+- **Dido**: reina de Cartago. Se mata cuando él se marcha.
+- **Turno**: rey de los rútulos y su rival en Italia.
+- **Latino** y su hija **Lavinia**, con la que se casará Eneas.
+- **Palante**: el joven aliado al que mata Turno.
+- **Juno**, en contra; **Venus**, a favor; **Júpiter**, el que hace cumplir el destino.
+? Temas de La Eneida ; De qué va La Eneida
+# temas de la eneida; temas de eneida; tema de la eneida; tema de eneida; de que habla la eneida | literatura-latina
+- **El destino** (*fatum*): Roma tiene que existir.
+- **La *pietas***: el deber por encima del deseo. Por eso deja a Dido.
+- **La gloria de Roma** y de Augusto.
+- **El precio de la guerra**: Virgilio llora también a los vencidos.
+- **El exilio**: empezar de cero en otra tierra.
+? Personajes de La Eneida ; De qué va La Eneida
+# estructura de la eneida; estructura de eneida; partes de la eneida; como se divide la eneida; cuantos libros tiene la eneida; cuantos cantos tiene la eneida | literatura-latina
+Doce libros en hexámetros, en dos mitades:
+| Libros | Qué pasa | Modelo |
+| **1-6** | El viaje: la tempestad y Cartago (1), la caída de Troya (2), Dido (4), el mundo de los muertos (6) | *Odisea* |
+| **7-12** | La guerra en el Lacio: el escudo de Eneas (8), la muerte de Palante (10), el duelo con Turno (12) | *Ilíada* |
+Empieza *in medias res*, como la *Odisea*. Virgilio murió sin darle el último repaso: quedan versos a medias.
+? Personajes de La Eneida ; Temas de La Eneida
+
+# personajes de la aulularia; personajes de aulularia; protagonistas de la aulularia; protagonistas de aulularia; quienes son los personajes de la aulularia; quienes son los personajes de aulularia | comedia-latina
+- **Euclión**: el viejo que ha encontrado una olla de oro. No vive, vigilándola.
+- **Fedria**: su hija. Está a punto de dar a luz y casi no aparece: se la oye.
+- **Megadoro**: el vecino rico que la pide sin dote.
+- **Licónides**: el joven que la quiere, sobrino de Megadoro. Su **esclavo** roba la olla.
+- **Estáfila**: la criada vieja. **El dios Lar** de la casa cuenta el prólogo.
+? Temas de La Aulularia ; De qué va La Aulularia
+# temas de la aulularia; temas de aulularia; tema de la aulularia; tema de aulularia; de que habla la aulularia | comedia-latina
+- **La avaricia**: el oro no le da nada, solo miedo.
+- **La sospecha**: cree que cualquier amabilidad es para robarle.
+- **La dote** y el matrimonio como negocio.
+? Personajes de La Aulularia ; De qué va La Aulularia
+
+# personajes de miles gloriosus; protagonistas de miles gloriosus; quienes son los personajes de miles gloriosus | comedia-latina
+- **Pirgopolinices**: el soldado fanfarrón. Presume de batallas y de que todas lo quieren.
+- **Palestrión**: el esclavo listo que organiza el engaño.
+- **Filocomasia**: la joven que el soldado se ha llevado. **Pleusicles**, su enamorado.
+- **Periplectómeno**: el vecino viejo que los ayuda desde la casa de al lado.
+- **Escéledro**: el esclavo que la vigila y al que hacen dudar de sus ojos.
+- **Artotrogo**: el parásito que le ríe las gracias.
+? Temas de Miles gloriosus ; De qué va Miles gloriosus
+# temas de miles gloriosus; tema de miles gloriosus; de que habla miles gloriosus | comedia-latina
+- **La vanidad** castigada.
+- **El ingenio** del esclavo, que puede más que el amo.
+- **El enredo**: puertas, dobles y mentiras.
+? Personajes de Miles gloriosus ; De qué va Miles gloriosus
 # de quien es carpe diem; quien dijo carpe diem; quien escribio carpe diem; de quien es el carpe diem; de donde sale carpe diem | lirica-latina
 De **Horacio**, en la *Oda* 11 del libro I, dedicada a Leucónoe: ***carpe diem, quam minimum credula postero***, «coge el día y fíate lo menos posible del siguiente».
 ? De quién es tempus fugit ; De quién es beatus ille
@@ -8385,6 +8718,81 @@ Los dos adaptan comedias griegas, sobre todo de Menandro.
 ? argumento de Miles gloriosus ; la comedia latina
 
 @ griego
+# personajes de la odisea; personajes de odisea; protagonistas de la odisea; protagonistas de odisea; quienes son los personajes de la odisea; quienes son los personajes de odisea | odisea-lirica
+- **Odiseo** (Ulises): astuto, paciente y mentiroso cuando hace falta.
+- **Penélope**: su mujer. Teje de día y desteje de noche para no volver a casarse.
+- **Telémaco**: el hijo, que crece buscando noticias de su padre.
+- **Atenea**: lo protege. **Poseidón**: lo persigue, porque cegó a su hijo **Polifemo**, el cíclope.
+- **Calipso** y **Circe**: lo retienen en sus islas. **Nausícaa** lo encuentra en la playa de los feacios.
+- **Los pretendientes**, con **Antínoo** al frente, se comen su casa.
+- **Eumeo**, el porquero; **Euriclea**, la nodriza que lo reconoce por la cicatriz, y **Argos**, el perro.
+? Temas de La Odisea ; De qué va La Odisea
+# temas de la odisea; temas de odisea; tema de la odisea; tema de odisea; de que habla la odisea | odisea-lirica
+- **El regreso** a casa, el *nostos*.
+- **La astucia** antes que la fuerza: lo contrario que Aquiles.
+- **La hospitalidad**: se juzga a cada pueblo por cómo trata al extranjero.
+- **La fidelidad** de Penélope y de los criados.
+- **La venganza** y el orden que vuelve.
+? Personajes de La Odisea ; De qué va La Odisea
+# estructura de la odisea; estructura de odisea; partes de la odisea; como se divide la odisea; cuantos cantos tiene la odisea | odisea-lirica
+Veinticuatro cantos, y no empieza por el principio:
+1. **Cantos 1-4, la Telemaquia**: Telémaco sale a buscar noticias de su padre.
+2. **Cantos 5-12, los viajes**: Odiseo deja a Calipso, naufraga entre los feacios y les cuenta lo anterior: el cíclope, Circe, los muertos, las sirenas.
+3. **Cantos 13-24, la vuelta**: llega a Ítaca disfrazado de mendigo, mata a los pretendientes y Penélope lo reconoce.
+Empezar por el medio y contar lo de antes después se llama ***in medias res***.
+? Personajes de La Odisea ; Temas de La Odisea
+# estructura de la iliada; estructura de iliada; partes de la iliada; como se divide la iliada; cuantos cantos tiene la iliada | literatura-griega
+Veinticuatro cantos y unos quince mil versos para contar unas semanas del último año de guerra:
+1. **Canto 1**: Agamenón le quita a Briseida, y Aquiles deja de luchar.
+2. **Cantos 2-15**: sin él, los griegos van perdiendo. En el 9 le piden que vuelva y se niega.
+3. **Cantos 16-22**: Patroclo sale con sus armas y muere a manos de Héctor. Aquiles vuelve y mata a Héctor.
+4. **Cantos 23-24**: juegos por Patroclo. Príamo pide el cuerpo de su hijo, y Aquiles se lo da.
+No salen ni el caballo de madera ni la muerte de Aquiles.
+? Personajes de la Ilíada ; Estructura de la Odisea
+
+# personajes de edipo rey; protagonistas de edipo rey; quienes son los personajes de edipo rey | tragicos
+- **Edipo**: rey de Tebas, listo y seguro de sí mismo. Busca a un asesino que es él.
+- **Yocasta**: su mujer y, sin saberlo, su madre. Lo entiende antes que él.
+- **Creonte**: hermano de Yocasta. Edipo lo acusa de conspirar.
+- **Tiresias**: el adivino ciego. Es el que ve.
+- **El mensajero de Corinto** y **el pastor**: entre los dos completan la verdad.
+- **El coro**: los ancianos de Tebas.
+? Temas de Edipo rey ; De qué va Edipo rey
+# temas de edipo rey; tema de edipo rey; de que habla edipo rey | tragicos
+- **El destino**: cuanto más huye del oráculo, más lo cumple.
+- **Saber**: quiere la verdad cueste lo que cueste.
+- **Ver y no ver**: Tiresias, ciego, ve; Edipo, que ve, está ciego, y acaba sacándose los ojos.
+- **La *hybris***: el exceso de confianza.
+? Personajes de Edipo rey ; De qué va Edipo rey
+
+# personajes de antigona; protagonistas de antigona; quienes son los personajes de antigona | tragicos
+- **Antígona**: hija de Edipo. Entierra a su hermano aunque le cueste la vida.
+- **Ismene**: su hermana, que tiene miedo y no se atreve.
+- **Creonte**: el rey. Confunde la ciudad con su voluntad.
+- **Hemón**: hijo de Creonte y prometido de Antígona. Se mata junto a ella.
+- **Tiresias**: el adivino que avisa tarde. **Eurídice**, la reina, también se quita la vida.
+- **Polinices** y **Eteocles**: los hermanos muertos. No salen a escena.
+? Temas de Antígona ; De qué va Antígona
+# temas de antigona; tema de antigona; de que habla antigona | tragicos
+- **Dos leyes**: la de los dioses y la familia, y la de la ciudad.
+- **La desobediencia** a una ley injusta. Por eso se sigue representando.
+- **El poder** que no escucha: a Creonte lo castiga su terquedad.
+- **La mujer** que habla donde no se espera que hable.
+? Personajes de Antígona ; De qué va Antígona
+
+# personajes de medea; protagonistas de medea; quienes son los personajes de medea | tragicos
+- **Medea**: extranjera y maga. Lo dejó todo por Jasón.
+- **Jasón**: la abandona para casarse con la hija del rey.
+- **Creonte**: rey de Corinto. La destierra, pero le concede un día.
+- **Egeo**: rey de Atenas. Le promete refugio.
+- **La nodriza** y **el pedagogo**, que cuidan a los niños, y **el coro** de mujeres de Corinto.
+? Temas de Medea ; De qué va Medea
+# temas de medea; tema de medea; de que habla medea | tragicos
+- **La venganza**: mata a sus propios hijos para herir a Jasón.
+- **Razón y pasión**: sabe que está mal y lo hace.
+- **La extranjera** sin derechos en la ciudad.
+- **La mujer**: «prefiero tres veces la guerra a parir una sola vez», dice al coro.
+? Personajes de Medea ; De qué va Medea
 # cuanto dura el viaje de ulises; cuanto dura el viaje de odiseo; cuanto tarda ulises en volver; cuanto tarda odiseo en volver; cuanto dura la odisea; cuanto dura el viaje odisea; cuantos años tarda ulises en volver a itaca; cuantos años esta fuera ulises | odisea-lirica
 **Diez años** de regreso, que se suman a los diez de la guerra de Troya: falta de casa **veinte**.
 Pero el poema cuenta poco más de un mes. Empieza casi al final, con Odiseo retenido por **Calipso**, y él mismo cuenta lo anterior a los feacios. Empezar así se llama ***in medias res***.
@@ -9192,7 +9600,7 @@ Donde el castellano dice *estar*, a veces va otro verbo:
 - Estar haciendo algo: *Je mange*, o *Je suis en train de manger* si está pasando ahora mismo.
 Con el hambre o el frío, *avoir*, como en castellano: *J'ai faim*, *j'ai froid*.
 ? Cuándo se usa être o avoir ; Conjuga être en imparfait
-# avoir o etre; diferencia entre etre y avoir; diferencia entre avoir y etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances | verbes
+# avoir o etre; diferencia entre etre y avoir; diferencia entre avoir y etre; passe compose con etre; verbos con etre en frances; auxiliar etre; que verbos llevan etre; passe compose; cuando se usa avoir o etre; cuando se usa etre o avoir; avoir ou etre; verbos que van con etre; verbos con etre; auxiliar en frances; que auxiliar uso en frances; passe compose avec etre; etre ou avoir; verbes avec etre | verbes
 En el *passé composé*, casi todos con **avoir**: *j'ai mangé*. Con **être**, solo estos:
 1. **Ir, venir y cambiar de estado**: *aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir…*
 2. **Los pronominales**: *je me suis levé*.
@@ -10140,6 +10548,63 @@ Si no tienes lista, estudia dos obras de cada estilo: una de arquitectura y una 
 ? características del Románico ; cómo distinguir Románico y Gótico
 
 @ musica
+# personajes de carmen; protagonistas de carmen; personajes de la opera carmen | opera-nacionalismos
+- **Carmen**: cigarrera de Sevilla, libre hasta el final. No quiere que nadie mande en ella.
+- **Don José**: el soldado que lo deja todo por ella y acaba matándola.
+- **Escamillo**: el torero.
+- **Micaela**: la joven del pueblo que quiere a don José.
+? De qué va Carmen ; ¿Quién compuso Carmen?
+# personajes de don giovanni; protagonistas de don giovanni; quienes son los personajes de don giovanni | opera-ballet
+- **Don Giovanni**: el seductor. No se arrepiente ni ante la muerte.
+- **Leporello**: su criado, cómico. Canta la lista de conquistas.
+- **Donna Anna**: hija del Comendador; busca justicia. **Don Ottavio**, su prometido.
+- **Donna Elvira**: abandonada, y aún lo quiere.
+- **Zerlina** y **Masetto**: los campesinos que se casan.
+- **El Comendador**: muere en la primera escena y vuelve como estatua.
+? De qué va Don Giovanni ; ¿A qué movimiento pertenece Don Giovanni?
+
+# personajes de la flauta magica; personajes de flauta magica; protagonistas de la flauta magica; protagonistas de flauta magica; quienes son los personajes de la flauta magica; quienes son los personajes de flauta magica | opera-ballet
+- **Tamino**: el príncipe que supera las pruebas. **Pamina**, su amada.
+- **Papageno**: el pajarero, que solo quiere comer, beber y una **Papagena**.
+- **La Reina de la Noche**: madre de Pamina. Parece la víctima y es la mala. Su aria es de las más agudas que hay.
+- **Sarastro**: el sacerdote sabio, un bajo muy grave.
+- **Monostatos**: el vigilante traidor.
+? De qué va La flauta mágica ; ¿A qué movimiento pertenece La flauta mágica?
+
+# personajes de las bodas de figaro; personajes de bodas de figaro; protagonistas de las bodas de figaro; protagonistas de bodas de figaro; quienes son los personajes de las bodas de figaro; quienes son los personajes de bodas de figaro | opera-ballet
+- **Fígaro** y **Susanna**: los criados que se casan hoy.
+- **El conde de Almaviva**: persigue a Susanna.
+- **La condesa**: triste y digna. Con Susanna prepara el engaño.
+- **Cherubino**: el paje enamorado de todas. Lo canta una mujer.
+- **Marcellina** y **Bartolo**: resultan ser los padres de Fígaro.
+? De qué va Las bodas de Fígaro ; ¿A qué movimiento pertenece Las bodas de Fígaro?
+
+# personajes del barbero de sevilla; personajes de el barbero de sevilla; personajes de barbero de sevilla; protagonistas del barbero de sevilla; protagonistas de el barbero de sevilla; protagonistas de barbero de sevilla; quienes son los personajes del barbero de sevilla; quienes son los personajes de el barbero de sevilla | opera-ballet
+- **Fígaro**: el barbero que lo arregla todo.
+- **El conde de Almaviva**: se hace pasar por Lindoro, un estudiante pobre.
+- **Rosina**: lista y decidida, encerrada por su tutor.
+- **Bartolo**: el tutor, que quiere casarse con ella. **Basilio**, el maestro de música, experto en calumnias.
+? De qué va El barbero de Sevilla ; ¿A qué movimiento pertenece El barbero de Sevilla?
+
+# personajes de la traviata; personajes de traviata; protagonistas de la traviata; protagonistas de traviata; quienes son los personajes de la traviata; quienes son los personajes de traviata | opera-nacionalismos
+- **Violetta Valéry**: cortesana de París, enferma de tuberculosis.
+- **Alfredo Germont**: el joven de buena familia que la quiere.
+- **Giorgio Germont**: el padre. Le pide a ella que lo deje, por el qué dirán.
+? De qué va La traviata ; ¿A qué movimiento pertenece La traviata?
+
+# personajes de aida; protagonistas de aida; quienes son los personajes de aida | opera-nacionalismos
+- **Aida**: princesa etíope, esclava en Egipto.
+- **Radamés**: el capitán egipcio que la quiere.
+- **Amneris**: hija del faraón, celosa. También quiere a Radamés.
+- **Amonasro**: el padre de Aida, rey de Etiopía.
+? De qué va Aida ; ¿A qué movimiento pertenece Aida?
+
+# personajes de tristan e isolda; protagonistas de tristan e isolda; quienes son los personajes de tristan e isolda | opera-nacionalismos
+- **Tristán**: el caballero que lleva a Isolda a casarse con su rey.
+- **Isolda**: princesa irlandesa.
+- **El rey Marke**: tío de Tristán y prometido de Isolda.
+- **Brangäne**: la doncella que cambia el veneno por un filtro de amor. **Kurwenal**, el escudero de Tristán.
+? De qué va Tristán e Isolda ; ¿A qué movimiento pertenece Tristán e Isolda?
 # quien compuso mas sinfonias; quien compuso mas sinfonia; quien escribio mas sinfonias; cuantas sinfonias compuso haydn; cuantas sinfonias compuso mozart; cuantas sinfonias compuso beethoven; cuantas sinfonias tiene beethoven; cuantas sinfonias tiene haydn; cuantas sinfonias tiene mozart; por que haydn es el padre de la sinfonia | clasicismo-musical
 De los que entran en el temario, **Haydn**: más de **cien** (la última lleva el número 104). Trabajaba para los Esterházy, con orquesta propia y estrenos continuos. Por eso lo llaman padre de la sinfonía.
 - **Mozart**: la última lleva el número **41**, *Júpiter*.
@@ -10492,6 +10957,46 @@ Orden de los sostenidos: fa, do, sol, re, la, mi, si. El de los bemoles, al rev�
 ? tipos de acordes ; cadencias
 
 @ mat
+# hipotesis del teorema de bolzano; hipotesis teorema de bolzano; hipotesis de bolzano; condiciones del teorema de bolzano; condiciones teorema de bolzano; ejemplo del teorema de bolzano; ejemplo teorema de bolzano; ejemplo de bolzano; interpretacion geometrica del teorema de bolzano; cuando se usa el teorema de bolzano; para que sirve el teorema de bolzano | teoremas
+**Hipótesis**: $f$ es **continua en $[a,b]$** y **$f(a)$ y $f(b)$ tienen signos distintos**.
+**Tesis**: hay al menos un $c$ dentro de $(a,b)$ con $f(c)=0$. En el dibujo: para pasar de debajo a encima del eje sin levantar el lápiz, hay que cruzarlo.
+**Ejemplo**: ¿tiene solución $x^3+x-1=0$ entre 0 y 1?
+1. $f(x)=x^3+x-1$ es un polinomio: continua en $[0,1]$.
+2. $f(0)=-1$ y $f(1)=1$: signos distintos.
+3. Por Bolzano, hay al menos una solución en $(0,1)$.
+Bolzano no dice cuántas hay. Para probar que es la única: $f'(x)=3x^2+1\gt0$, así que $f$ siempre crece y solo cruza una vez.
+? Diferencia entre Bolzano y Darboux ; Hipótesis del teorema de Rolle
+# diferencia entre bolzano y darboux; diferencia entre darboux y bolzano; bolzano y darboux; diferencia entre bolzano y valores intermedios; diferencia entre el teorema de bolzano y el de darboux; diferencia entre teorema de bolzano y darboux | teoremas
+Los dos piden que $f$ sea **continua en $[a,b]$**.
+- **Bolzano**: si $f(a)$ y $f(b)$ tienen signos distintos, la función pasa por **cero**.
+- **Darboux**, o de los valores intermedios: pasa por **cualquier valor** que esté entre $f(a)$ y $f(b)$.
+Bolzano es Darboux con el valor 0. Y Darboux sale de Bolzano: para el valor $k$, se aplica a $g(x)=f(x)-k$.
+? Hipótesis del teorema de Bolzano ; Teorema de Weierstrass
+# solucion grafica de un sistema; solucion grafica del sistema; solucion grafica; interpretacion geometrica de un sistema; interpretacion grafica de un sistema; metodo grafico de un sistema; resolver un sistema graficamente | posiciones discusion
+Cada ecuación es un dibujo, y la solución son los puntos que están en todos.
+| Sistema | Con dos letras: rectas | Con tres letras: planos |
+| **Una solución** | se cortan en un punto | se cortan en un punto |
+| **Infinitas** | son la misma recta | comparten una recta, o son el mismo plano |
+| **Ninguna** | son paralelas | son paralelos, o se cortan dos a dos |
+Para dibujar una recta bastan dos puntos: da un valor a $x$ y saca $y$, dos veces.
+? Cuándo un sistema es compatible indeterminado ; Posición relativa de tres planos
+# ejemplo de rectas paralelas; ejemplos de rectas paralelas; ejemplo de rectas perpendiculares; ejemplos de rectas perpendiculares; rectas perpendiculares; condicion de rectas perpendiculares; condicion de rectas paralelas | posiciones
+**En el plano**, mira la pendiente $m$ de $y=mx+n$:
+- **Paralelas**: la misma pendiente. $y=2x+1$ y $y=2x-5$.
+- **Perpendiculares**: las pendientes multiplicadas dan $-1$. $y=2x+1$ y $y=-\frac12x+3$.
+**En el espacio**, mira los vectores directores:
+- **Paralelas**: uno es el otro por un número. $(1,2,-1)$ y $(2,4,-2)$. Si además comparten un punto, son la misma recta.
+- **Perpendiculares**: producto escalar cero. $(1,2,-1)\cdot(3,-1,1)=3-2-1=0$. Pueden no tocarse: se cruzan.
+? Posición relativa de dos rectas ; Ángulo entre dos rectas
+# ejemplo de la regla de la cadena; ejemplos de la regla de la cadena; ejemplo regla de la cadena; ejemplo de regla de la cadena; ejemplos de regla de la cadena | derivadas
+Deriva lo de fuera sin tocar lo de dentro, y multiplica por la derivada de lo de dentro.
+- $(x^2+1)^5\;\to\;5(x^2+1)^4\cdot2x$
+- $e^{3x}\;\to\;e^{3x}\cdot3$
+- $\ln(x^2+4)\;\to\;\dfrac{1}{x^2+4}\cdot2x$
+- $\operatorname{sen}(5x)\;\to\;\cos(5x)\cdot5$
+- $\sqrt{x^2+1}\;\to\;\dfrac{1}{2\sqrt{x^2+1}}\cdot2x$
+Con tres capas, tres factores: $\operatorname{sen}^2(3x)\to2\operatorname{sen}(3x)\cdot\cos(3x)\cdot3$.
+? Derivada de e^(x^2) ; Reglas de derivación
 # teorema de rolle; que dice el teorema de rolle; hipotesis del teorema de rolle; hipotesis teorema de rolle; interpretacion geometrica del teorema de rolle; interpretacion geometrica teorema de rolle; ejemplo del teorema de rolle; ejemplo teorema de rolle; para que sirve el teorema de rolle | teoremas
 **Hipótesis**: $f$ continua en $[a,b]$, derivable en $(a,b)$ y $f(a)=f(b)$.
 **Dice**: hay al menos un $c$ en $(a,b)$ con $f'(c)=0$.
@@ -11137,6 +11642,23 @@ Ejemplo: $(1+\lambda,\,2,\,\lambda)$ y $x+y+z=7$. Queda $3+2\lambda=7$, $\lambda
 ? distancia de un punto a un plano ; ángulo entre recta y plano
 
 @ diseno
+# cuando se usa serif; cuando se usa serif y sans serif; serif o sans serif; cual uso en tipografia; diferencia entre serif y sans serif; que tipografia uso; que letra uso para un cartel; que tipografia uso para un cartel; que tipografia elijo; cuando se usa sans serif | diseno-grafico
+| | Con remates (serif) | Sin remates (sans serif) |
+| **Ejemplo** | Garamond, Times | Helvetica, Futura |
+| **Suena a** | Tradición, seriedad, libro | Actual, limpio, directo |
+| **Va bien en** | Textos largos impresos | Carteles, señales, pantallas |
+Con **dos letras** basta: una para el título y otra para el texto, que se distingan bien. Y antes que el estilo, que se lea a la distancia a la que se va a mirar.
+? Qué es la tipografía ; Cómo combinar colores
+# caracteristicas de la bauhaus; caracteristicas de bauhaus; rasgos de la bauhaus; influencia de la bauhaus; influencia de bauhaus; importancia de la bauhaus; por que es importante la bauhaus; que aporto la bauhaus | bauhaus historia-diseno
+Escuela alemana de arte y diseño (1919-1933), fundada por **Walter Gropius** en Weimar.
+**Rasgos**
+- **La forma sigue a la función**: se quita el adorno.
+- **Figuras simples** y colores primarios.
+- **Materiales industriales**: tubo de acero, vidrio, hormigón.
+- **Arte, taller e industria juntos**: se aprende haciendo, y se piensa para fabricar en serie.
+- **Letra sin remates** y composición ordenada.
+**Influencia**: al cerrarla los nazis en 1933, sus profesores se fueron, muchos a Estados Unidos. De allí salen el Movimiento Moderno, la escuela de Ulm y buena parte de los muebles y carteles de hoy.
+? Quién estaba en la Bauhaus ; ¿Qué es el funcionalismo?
 # que es la bauhaus y quien estaba; quien estaba en la bauhaus; profesores de la bauhaus; quien daba clase en la bauhaus; directores de la bauhaus; artistas de la bauhaus; quien estudio en la bauhaus | bauhaus
 Escuela alemana de arte, diseño y arquitectura (1919-1933). Quería que lo útil estuviera bien hecho y se pudiera fabricar en serie.
 | Quién | Qué hacía |
@@ -11263,6 +11785,15 @@ El diseño del envase y el embalaje. Tiene que:
 | Estilo suizo | 1950 en adelante | Retícula y orden |
 | Memphis | 1981-1988 | Color y broma |
 @ escenicas
+# obras de brecht; obras de bertolt brecht; que escribio brecht; obra mas famosa de brecht; teatro de brecht | politico-crueldad
+De **Bertolt Brecht**, dramaturgo alemán (1898-1956):
+- ***La ópera de cuatro cuartos*** (1928), con música de Kurt Weill: ladrones que se comportan como banqueros.
+- ***Madre Coraje y sus hijos***: una vendedora vive de la guerra, y la guerra le quita a sus hijos.
+- ***Vida de Galileo***: ¿callar para seguir vivo o decir la verdad?
+- ***La buena persona de Sezuan***: es difícil ser bueno en un mundo que no lo es.
+- ***El círculo de tiza caucasiano***: de quién es un niño, de quien lo tuvo o de quien lo cuidó.
+En todas usa el **distanciamiento**: que el público piense, no que se deje llevar.
+? Qué es el distanciamiento ; Diferencia entre Stanislavski y Brecht
 # partes de un escenario; partes del escenario; partes de un teatro a la italiana; escenario a la italiana partes; que son las bambalinas; que son las patas en un teatro; que es el proscenio; que es el foro; que es el telar; que es el ciclorama | escenografia-luces luz-ropa-espacio
 - **Embocadura** o boca: el marco por el que mira el público. La tapa el **telón**.
 - **Proscenio**: lo que queda por delante del telón, cerca del público.
@@ -11315,6 +11846,116 @@ Dos cosas distintas:
 | Regiduría | Da las señales durante la función: entradas, luces, telón |
 | Producción | Dinero, permisos, calendario |
 @ dramatica
+# monologo de segismundo; monologo de la vida es sueno; monologo en la vida es sueno; monologos de la vida es sueno; soliloquio de segismundo; que es la vida un frenesi; los suenos suenos son | teatro-espanol comentar-escena
+Hay dos, y los dos están en **décimas**:
+1. **Primera jornada**, en la torre: «¡Ay mísero de mí, ay, infelice!». Se compara con el ave, el bruto, el pez y el arroyo. Todos valen menos que él y todos son más libres.
+2. **Final de la segunda**, de vuelta en la torre: cree que lo de palacio fue un sueño. «¿Qué es la vida? Un frenesí. ¿Qué es la vida? Una ilusión, una sombra, una ficción, y el mayor bien es pequeño; que toda la vida es sueño, y los sueños, sueños son».
+**Para comentarlo**: preguntas que se contesta él mismo, listas que crecen y todo recogido en el último verso. Es muy del Barroco: nada es lo que parece y todo pasa.
+? Temas de La vida es sueño ; Qué es una décima
+# personajes de don juan tenorio; protagonistas de don juan tenorio; quienes son los personajes de don juan tenorio | siglo-de-oro-romanticismo
+- **Don Juan**: seductor y pendenciero. Apuesta y gana, hasta que se enamora.
+- **Doña Inés**: la novicia. Lo quiere incluso muerta, y lo salva.
+- **Don Luis Mejía**: el rival de la apuesta.
+- **Don Gonzalo de Ulloa**: el Comendador, padre de Inés. Su estatua vuelve a buscar a don Juan.
+- **Brígida**: la beata que hace de alcahueta. **Ciutti**: el criado.
+? Temas de Don Juan Tenorio ; De qué va Don Juan Tenorio
+# temas de don juan tenorio; tema de don juan tenorio; de que habla don juan tenorio | siglo-de-oro-romanticismo
+- **El amor que salva**: es lo que cambia Zorrilla. El burlador de Tirso se condena.
+- **El arrepentimiento** en el último segundo.
+- **La muerte** y el más allá: cementerio, estatuas y fantasmas, muy del Romanticismo.
+- **El honor** y la apuesta.
+? Personajes de Don Juan Tenorio ; De qué va Don Juan Tenorio
+
+# personajes del burlador de sevilla; personajes de el burlador de sevilla; personajes de burlador de sevilla; protagonistas del burlador de sevilla; protagonistas de el burlador de sevilla; protagonistas de burlador de sevilla; quienes son los personajes del burlador de sevilla; quienes son los personajes de el burlador de sevilla | teatro-espanol
+- **Don Juan Tenorio**: engaña, o lo intenta, a cuatro mujeres. A cada aviso responde «¡Qué largo me lo fiais!».
+- **Catalinón**: su criado, el gracioso. Le avisa de lo que le espera.
+- **Isabela** y **doña Ana**: nobles. **Tisbea**, pescadora, y **Aminta**, campesina.
+- **Don Gonzalo de Ulloa**: el Comendador al que mata. Su estatua lo arrastra al infierno.
+? Temas de El burlador de Sevilla ; De qué va El burlador de Sevilla
+# temas del burlador de sevilla; temas de el burlador de sevilla; temas de burlador de sevilla; tema del burlador de sevilla; tema de el burlador de sevilla; tema de burlador de sevilla; de que habla el burlador de sevilla | teatro-espanol
+- **La justicia de Dios**: «quien tal hace, que tal pague». No le da tiempo a arrepentirse.
+- **El engaño** y la palabra de matrimonio que no se cumple.
+- **La honra**, en nobles y en villanos.
+- **El abuso** de quien se cree protegido por su familia y por el rey.
+? Personajes de El burlador de Sevilla ; De qué va El burlador de Sevilla
+
+# personajes de la vida es sueno; personajes de vida es sueno; protagonistas de la vida es sueno; protagonistas de vida es sueno; quienes son los personajes de la vida es sueno; quienes son los personajes de vida es sueno | teatro-espanol siglo-de-oro-romanticismo
+- **Segismundo**: el príncipe encerrado en una torre desde que nació.
+- **Basilio**: su padre, rey de Polonia. Se fía de los astros.
+- **Clotaldo**: el carcelero y maestro de Segismundo, y padre de Rosaura.
+- **Rosaura**: llega vestida de hombre para recuperar su honor.
+- **Astolfo** y **Estrella**: los primos que aspiran al trono.
+- **Clarín**: el gracioso. Muere por esconderse.
+? Temas de La vida es sueño ; De qué va La vida es sueño
+# temas de la vida es sueno; temas de vida es sueno; tema de la vida es sueno; tema de vida es sueno; de que habla la vida es sueno | teatro-espanol siglo-de-oro-romanticismo
+- **Destino o libertad**: los astros inclinan, pero no obligan.
+- **Realidad y sueño**: si no sabes si sueñas, obra bien.
+- **El poder** y cómo se educa a quien va a mandar.
+- **El honor**, con la historia de Rosaura.
+? Personajes de La vida es sueño ; De qué va La vida es sueño
+
+# personajes de fuenteovejuna; protagonistas de fuenteovejuna; quienes son los personajes de fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
+- **Laurencia**: se resiste al Comendador. Su discurso levanta al pueblo.
+- **Frondoso**: el labrador que la quiere y la defiende.
+- **Fernán Gómez**: el Comendador, que abusa del pueblo.
+- **Esteban**: el alcalde, padre de Laurencia.
+- **Mengo**: el gracioso. Aguanta el tormento sin delatar a nadie.
+- **Los Reyes Católicos**: perdonan al pueblo.
+- El protagonista de verdad es **colectivo**: el pueblo entero.
+? Temas de Fuenteovejuna ; De qué va Fuenteovejuna
+# temas de fuenteovejuna; tema de fuenteovejuna; de que habla fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
+- **El abuso de poder** y la rebelión de todos a una.
+- **La honra** también es de los villanos, no solo de los nobles.
+- **La solidaridad**: «¿Quién mató al Comendador? Fuenteovejuna, señor».
+- **El rey justo**, que está por encima del señor y pone orden.
+- **El amor**, entre Laurencia y Frondoso.
+? Personajes de Fuenteovejuna ; De qué va Fuenteovejuna
+
+# personajes de hamlet; protagonistas de hamlet; quienes son los personajes de hamlet | generos-dramaticos teatro-dentro
+- **Hamlet**: el príncipe de Dinamarca. Duda, piensa y finge estar loco.
+- **Claudio**: su tío. Mató al rey y se casó con la reina.
+- **Gertrudis**: la madre de Hamlet.
+- **Ofelia**: lo quiere, enloquece y se ahoga.
+- **Polonio**: consejero, padre de Ofelia y de **Laertes**. Hamlet lo mata por error.
+- **Horacio**: el amigo fiel que queda para contarlo. **El fantasma**: el rey muerto.
+? Temas de Hamlet ; De qué va Hamlet
+# temas de hamlet; tema de hamlet; de que habla hamlet | generos-dramaticos teatro-dentro
+- **La venganza** y si es justa.
+- **La duda**: «Ser o no ser». Pensar demasiado frena la acción.
+- **Apariencia y verdad**: todos espían y fingen, y una obra de teatro destapa el crimen.
+- **La locura**, fingida en él y real en Ofelia.
+- **La muerte**: la calavera de Yorick iguala a reyes y bufones.
+? Personajes de Hamlet ; De qué va Hamlet
+
+# personajes de romeo y julieta; protagonistas de romeo y julieta; quienes son los personajes de romeo y julieta | generos-dramaticos
+- **Romeo**, de los Montesco: apasionado, va de un extremo al otro.
+- **Julieta**, de los Capuleto: tiene trece años y es la más decidida de los dos.
+- **Mercucio**: el amigo burlón. Su muerte convierte la comedia en tragedia.
+- **Teobaldo**: el primo de Julieta, siempre con la espada en la mano.
+- **Fray Lorenzo**: los casa en secreto e idea el plan del veneno falso.
+- **El ama**: cuida y encubre a Julieta. **Paris**: el novio que le buscan sus padres.
+? Temas de Romeo y Julieta ; De qué va Romeo y Julieta
+# temas de romeo y julieta; tema de romeo y julieta; de que habla romeo y julieta | generos-dramaticos
+- **El amor** contra el odio de las familias.
+- **El destino**: «amantes con mala estrella», y una carta que no llega.
+- **La prisa**: todo pasa en unos cinco días.
+- **Jóvenes y mayores**: los hijos pagan una pelea que no es suya.
+? Personajes de Romeo y Julieta ; De qué va Romeo y Julieta
+
+# personajes de macbeth; protagonistas de macbeth; quienes son los personajes de macbeth | generos-dramaticos
+- **Macbeth**: general escocés valiente. Mata para ser rey y ya no puede parar.
+- **Lady Macbeth**: lo empuja al crimen. La culpa la hace andar dormida, frotándose las manos.
+- **Las tres brujas**: anuncian el futuro con frases de doble sentido.
+- **Duncan**: el rey al que asesinan.
+- **Banquo**: su amigo. Macbeth lo manda matar y ve su fantasma en un banquete.
+- **Macduff**: quien lo mata. **Malcolm**, el heredero.
+? Temas de Macbeth ; De qué va Macbeth
+# temas de macbeth; tema de macbeth; de que habla macbeth | generos-dramaticos
+- **La ambición** sin freno.
+- **La culpa**: sangre que no se quita, insomnio, visiones.
+- **Destino o decisión**: las brujas anuncian, pero mata él.
+- **El poder** ganado con violencia solo se mantiene con más violencia.
+? Personajes de Macbeth ; De qué va Macbeth
 # accion fisica; que es una accion fisica; que es la accion fisica; metodo de las acciones fisicas; acciones fisicas de stanislavski; que son las acciones fisicas; diferencia entre accion y movimiento en teatro | teatro-moderno tension-espacio
 Una acción **concreta, con el cuerpo y con un objetivo**: cerrar la puerta *para que no la oigan*, doblar una carta *para no llorar*. Si no tiene un para qué, es solo movimiento.
 **Stanislavski**, al final de su vida, trabajó desde ahí: no se puede mandar a un sentimiento que aparezca, pero sí hacer una acción verdadera, y la emoción llega detrás.
@@ -11327,21 +11968,21 @@ Una acción **concreta, con el cuerpo y con un objetivo**: cerrar la puerta *par
 A **doña Francisca**, de dieciséis años, su madre la quiere casar con **don Diego**, de cincuenta y nueve. Ella ama a otro, que resulta ser el sobrino de don Diego. Él lo descubre y se aparta. Moratín critica los matrimonios obligados, con las tres unidades y en prosa.
 # argumento de macbeth; de que va macbeth; resumen de macbeth | generos-dramaticos
 Tres brujas anuncian a **Macbeth**, general escocés, que será rey. Empujado por su mujer, mata al rey mientras duerme en su casa. Para conservar el trono tiene que seguir matando. **Lady Macbeth** enloquece lavándose una sangre que no está, y a él lo mata Macduff. La ambición y la culpa.
-# argumento de fuenteovejuna; de que va fuenteovejuna; resumen de fuenteovejuna; temas de fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
+# argumento de fuenteovejuna; de que va fuenteovejuna; resumen de fuenteovejuna | teatro-espanol siglo-de-oro-romanticismo
 El comendador Fernán Gómez abusa de las mujeres del pueblo y maltrata a los vecinos. Cuando se lleva a **Laurencia** el día de su boda, ella avergüenza a los hombres por no defenderla y el pueblo entero lo mata.
 El juez tortura para saber quién fue, y todos responden lo mismo: «**Fuenteovejuna, señor**». Los Reyes Católicos los perdonan.
 **Temas**: el honor también es de los campesinos, la unión frente al abuso y el rey como última justicia. Es de **Lope de Vega**, publicada en 1619, y parte de un hecho real de 1476.
 ? Comedia nueva ; Quién fue Lope de Vega
-# argumento de la vida es sueno; de que va la vida es sueno; resumen de la vida es sueno; temas de la vida es sueno | teatro-espanol siglo-de-oro-romanticismo
+# argumento de la vida es sueno; de que va la vida es sueno; resumen de la vida es sueno | teatro-espanol siglo-de-oro-romanticismo
 Al nacer **Segismundo**, los astros anuncian que será un tirano. Su padre, el rey **Basilio**, lo encierra en una torre. Años después lo prueba: lo duerme y lo despierta en palacio. Segismundo, criado como una fiera, se porta como una fiera, y lo devuelven a la torre diciéndole que lo ha soñado.
 Cuando el pueblo lo libera, ya no sabe si sueña, y decide **obrar bien** por si acaso. Vence a su padre y lo perdona.
 **Temas**: libertad contra destino, qué es real y cómo se educa a quien va a mandar. Es de **Calderón**, 1635: teatro barroco con fondo de filosofía.
 ? Comedia nueva ; Quién fue Calderón de la Barca
-# argumento de hamlet; de que va hamlet; resumen de hamlet; temas de hamlet; ser o no ser | generos-dramaticos teatro-dentro
+# argumento de hamlet; de que va hamlet; resumen de hamlet; ser o no ser | generos-dramaticos teatro-dentro
 El fantasma del rey de Dinamarca cuenta a su hijo **Hamlet** que lo ha envenenado su propio hermano, **Claudio**, que ahora reina y se ha casado con la viuda. Hamlet se finge loco, duda, y hace que unos actores representen el crimen para ver la cara del asesino. La venganza llega tarde y mueren casi todos.
 **Temas**: la duda y la acción, la venganza, lo que se finge. «Ser o no ser» es su pregunta: si vale la pena vivir. Es de **Shakespeare**, hacia 1600.
 ? Qué es la tragedia ; Qué es el teatro dentro del teatro
-# argumento de romeo y julieta; de que va romeo y julieta; resumen de romeo y julieta; temas de romeo y julieta | generos-dramaticos
+# argumento de romeo y julieta; de que va romeo y julieta; resumen de romeo y julieta | generos-dramaticos
 En Verona, los **Montesco** y los **Capuleto** se odian. Romeo y Julieta, uno de cada familia, se enamoran y se casan en secreto. Romeo mata en una pelea al primo de ella y lo destierran. Para no casarse con otro, Julieta toma algo que la hace parecer muerta. El aviso no llega a Romeo, que se envenena a su lado; ella despierta y se mata. Las familias hacen las paces ante los cuerpos.
 Es de **Shakespeare**, hacia 1595.
 ? Qué es la tragedia ; Qué es la hamartía
@@ -11845,6 +12486,13 @@ La imagen sale siempre **al revés** que en la plancha.
 | Encáustica | Cera | Nada: se funde con calor | Al enfriarse |
 | Fresco | La cal del muro | Agua | En horas |
 @ cs
+# solucion multiple; solucion multiple en programacion lineal; soluciones multiples en programacion lineal; solucion multiple de la programacion lineal; infinitas soluciones en programacion lineal; region factible no acotada; region no acotada; problema sin solucion en programacion lineal; tipos de solucion en programacion lineal | pl
+- **Única**: el mejor valor sale en un solo vértice. Lo normal.
+- **Múltiple**: dos vértices seguidos dan el mismo mejor valor. Vale cualquier punto del lado que los une. Pasa cuando la función objetivo es paralela a ese lado.
+- **Sin óptimo**: la región no está acotada, se va hacia el infinito, y la función crece sin parar por ahí. Puede tener mínimo y no máximo.
+- **Sin solución**: las condiciones se contradicen y no hay región.
+**Al redactar la múltiple**: «el máximo es 60 y se alcanza en $A$, en $B$ y en todos los puntos del segmento $AB$». Si se piden unidades enteras, solo valen los puntos enteros.
+? Pasos de programación lineal ; Qué es la función objetivo
 # como se halla el equilibrio; como se halla el precio de equilibrio; como se calcula el precio de equilibrio; como se halla el punto de equilibrio; punto de equilibrio entre oferta y demanda; equilibrio entre oferta y demanda; como se halla el equilibrio funcion de demanda; como se calcula el equilibrio de oferta y demanda; precio de equilibrio | economia
 Se **igualan** las dos funciones: a ese precio se compra justo lo que se vende.
 1. Escribe $D(p)=O(p)$ y despeja $p$: es el **precio de equilibrio**.
@@ -12087,6 +12735,20 @@ Se evita con pintura, con un baño de cinc (**galvanizado**), con acero inoxidab
 ? tipos de aceros ; tipos de pilas
 
 @ dibujo
+# circunferencia tangente a tres rectas; circunferencias tangentes a tres rectas; tangente a tres rectas; circunferencia inscrita en un triangulo; circunferencia inscrita; circunferencias exinscritas; circunferencia exinscrita; incentro | tangencias
+El centro está a la misma distancia de las tres rectas, así que está en las **bisectrices**.
+1. Si las tres se cortan dos a dos, forman un triángulo. Traza las bisectrices de dos de sus ángulos: se cortan en el **incentro**.
+2. Desde él, la perpendicular a un lado. Donde lo corta está el punto de tangencia, y esa distancia es el radio.
+3. Con las bisectrices de los ángulos **exteriores** salen tres más: las **exinscritas**, una por lado.
+**En total, cuatro soluciones**. Si dos rectas son paralelas, dos. Si lo son las tres, ninguna.
+? Circunferencia tangente a dos rectas ; Potencia de un punto
+# razon de homologia; razon de una homologia; caracteristica de una homologia; caracteristica de la homologia; razon doble; coeficiente de homologia; razon de afinidad; coeficiente de afinidad | homologia afinidad
+Es el número que vale lo mismo para **todas** las parejas de puntos.
+- **Homología**: en la recta que une $A$ con su homólogo $A'$ están también el centro $O$ y el punto $M$ del eje. Es la razón doble de esos cuatro: $\dfrac{OA}{OA'}:\dfrac{MA}{MA'}$.
+- **Afinidad**: el centro está en el infinito y queda más corta, $\dfrac{MA'}{MA}$. Si vale $-1$ y la dirección es perpendicular al eje, es una simetría axial.
+- **Homotecia**: el eje está en el infinito, y es $\dfrac{OA'}{OA}$.
+Con signo: es negativa si los dos puntos caen a lados distintos.
+? Elementos de una homología ; ¿Qué es la afinidad?
 # como se hace la seccion de una piramide; seccion de una piramide; como hago la seccion de una piramide; como se halla la seccion de una piramide; seccion plana de una piramide; seccion de un prisma; como se hace la seccion de un prisma | secciones
 - Halla dónde corta el plano a **cada arista**: las laterales y, si llega, las de la base. Si el plano es proyectante, los puntos salen directos en una proyección y se llevan a la otra.
 - Une los puntos **en el mismo orden** que los vértices de la base.
@@ -12162,7 +12824,7 @@ Las curvas que salen al **cortar un cono con un plano**:
 | **Parábola** | paralelo a una generatriz | igual de lejos del foco que de la directriz |
 | **Hipérbola** | paralelo a dos generatrices, por ejemplo al eje | la **resta** de distancias a los focos, la mayor menos la menor, no cambia: $2a$ |
 ? Cómo se dibuja una elipse ; Cómo se construye una parábola
-# como se construye una parabola; como se dibuja una parabola; construir una parabola por puntos; parabola por puntos; parabola dado el foco y la directriz | hiperbola-parabola
+# como se construye una parabola; como se dibuja una parabola; construir una parabola por puntos; parabola por puntos; parabola dado el foco y la directriz; como se dibuja parabola; como se dibuja la parabola | hiperbola-parabola
 Con el foco $F$ y la directriz $d$, por puntos:
 1. Traza por $F$ la perpendicular a $d$: es el **eje**. El **vértice** está a mitad de camino entre $F$ y $d$.
 2. Dibuja una paralela a $d$, a una distancia $x$ mayor que la que hay al vértice, del lado del foco.
@@ -12295,7 +12957,7 @@ Traza la **mediatriz** entre dos de los puntos, y otra entre otros dos. Se corta
 - **Perfil izquierdo**: desde la izquierda; va **a la derecha** del alzado.
 Es el sistema europeo, el del primer diedro. Lo que se ve, línea gruesa; lo escondido, a trazos; ejes, fina de raya y punto. Las medidas de una vista tienen que cuadrar con las otras.
 
-# como dibujar una elipse; como se dibuja una elipse; trazar una elipse; construir una elipse; elipse por puntos; elipse por afinidad; elipse dados los ejes; construccion de la elipse | conicas
+# como dibujar una elipse; como se dibuja una elipse; trazar una elipse; construir una elipse; elipse por puntos; elipse por afinidad; elipse dados los ejes; construccion de la elipse; como se dibuja elipse; como se dibuja la elipse; elipse como se dibuja | conicas
 Con los dos ejes, **por puntos**:
 1. Halla los focos: con centro en un extremo del eje menor y radio $a$, medio eje mayor, corta al eje mayor en $F_1$ y $F_2$.
 2. Marca un punto $N$ en el eje mayor, entre los focos. Sus extremos son $A$ y $B$.
